@@ -54,6 +54,15 @@ class HttpRangeFile(io.RawIOBase):
         return len(data)
 
 
+def decode(raw):
+    """A few transcripts are UTF-16; normalise everything to UTF-8 with \\n line endings."""
+    if raw.startswith((b"\xff\xfe", b"\xfe\xff")):
+        text = raw.decode("utf-16")
+    else:
+        text = raw.decode("utf-8-sig", errors="replace")
+    return text.replace("\r\n", "\n")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     remote = io.BufferedReader(HttpRangeFile(URL), buffer_size=1 << 16)
@@ -67,7 +76,7 @@ def main():
             target = OUT / name
             if target.exists():
                 continue
-            target.write_bytes(z.read(info))
+            target.write_text(decode(z.read(info)), encoding="utf-8")
     print(f"Saved to {OUT}: {len(list(OUT.glob('*.txt')))} files")
 
 
