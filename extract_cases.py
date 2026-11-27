@@ -15,6 +15,7 @@ from pathlib import Path
 from openai import OpenAI
 
 from patient import load_env
+from tracing import traced_chat
 
 ROOT = Path(__file__).parent
 TRANSCRIPTS = ROOT / "data" / "fareez" / "transcripts"
@@ -87,13 +88,15 @@ def norm(s):
 
 
 def extract(client, model, case_id, transcript):
-    resp = client.chat.completions.create(
+    content = traced_chat(
+        client,
         model=model,
         temperature=0,
         messages=[{"role": "system", "content": PROMPT}, {"role": "user", "content": transcript}],
         response_format={"type": "json_schema", "json_schema": {"name": "case", "strict": True, "schema": SCHEMA}},
+        tags={"app": "extract-cases", "case": case_id},
     )
-    case = json.loads(resp.choices[0].message.content)
+    case = json.loads(content)
     case = {"case_id": case_id, "source_transcript": f"data/fareez/transcripts/{case_id}.txt", **case}
     # Flag quotes that do not appear in the transcript, for the hand spot-check.
     text = norm(transcript)
@@ -123,6 +126,8 @@ def main():
         (OUT / f"{p.stem}.json").write_text(json.dumps(case, indent=2, ensure_ascii=False) + "\n")
         flag = f"  !! {len(unverified)} quote(s) not found verbatim: {unverified}" if unverified else ""
         print(f"{p.stem}: {len(case['facts'])} facts, dx={case['diagnosis']} ({case['diagnosis_source']}){flag}")
+    if todo:
+        print("\nSpend so far: python tracing.py")
 
 
 if __name__ == "__main__":
