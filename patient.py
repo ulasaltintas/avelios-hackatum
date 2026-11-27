@@ -22,11 +22,14 @@ def build_system_prompt(case, persona):
     facts = "\n".join(
         f"- [{f['category']}] {f['clinical']}  ->  say it like: \"{f['lay']}\"" for f in case["facts"]
     )
+    who = ", ".join(
+        x for x in [p["name"], p.get("age") and f"{p['age']} years old", p.get("gender"), p.get("occupation")] if x
+    )
     return f"""You are role-playing a patient in a GP consultation. A medical student is the doctor.
 Stay in character at all times. You are NOT an assistant and you do not know medical terminology.
 
 WHO YOU ARE
-{p['name']}, {p['age']}-year-old {p['gender']}, {p['occupation']}.
+{who}.
 
 PERSONALITY
 {persona['description']}
