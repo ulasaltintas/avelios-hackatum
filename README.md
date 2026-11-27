@@ -56,6 +56,23 @@ git clone https://github.com/ulasaltintas/avelios-hackatum.git
 cd avelios-hackatum
 ```
 
+### Text patient prototype (Python)
+
+```bash
+cp .env.example .env          # add your OPENAI_API_KEY
+python -m venv .venv && .venv/Scripts/activate   # macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python patient.py             # optional: python patient.py cases/x.json personas/y.json
+```
+
+### LLM tracing ($30 budget)
+
+Every OpenAI call should go through `traced_chat` in `tracing.py`. It logs tokens, estimated cost and latency (time to first token + total) to `logs/traces.jsonl` (git-ignored). Check spend with:
+
+```bash
+python tracing.py
+```
+
 ### Frontend (React + Vite + Tailwind)
 
 ```bash

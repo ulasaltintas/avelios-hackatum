@@ -6,6 +6,8 @@ from pathlib import Path
 
 from openai import OpenAI
 
+from tracing import new_session_id, traced_chat
+
 ROOT = Path(__file__).parent
 
 
@@ -61,6 +63,8 @@ def main():
     client = OpenAI()
     model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
     messages = [{"role": "system", "content": build_system_prompt(case, persona)}]
+    session_id = new_session_id()
+    tags = {"app": "patient-text", "case": case["case_id"], "persona": persona["persona_id"]}
 
     print(f"Virtual patient: {case['patient']['name']} ({persona['persona_id']}). Type 'quit' to end.\n")
     opening = case.get("opening_line", "Hi, doctor.")
@@ -79,13 +83,11 @@ def main():
         messages.append({"role": "user", "content": question})
 
         print("Patient: ", end="", flush=True)
-        reply = ""
-        stream = client.chat.completions.create(model=model, messages=messages, temperature=0.7, stream=True)
-        for chunk in stream:
-            if chunk.choices and chunk.choices[0].delta.content:
-                piece = chunk.choices[0].delta.content
-                reply += piece
-                print(piece, end="", flush=True)
+        reply = traced_chat(
+            client, model=model, messages=messages, temperature=0.7,
+            session_id=session_id, tags=tags,
+            on_token=lambda piece: print(piece, end="", flush=True),
+        )
         print("\n")
         messages.append({"role": "assistant", "content": reply})
 
