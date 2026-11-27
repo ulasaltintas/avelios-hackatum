@@ -56,7 +56,15 @@ git clone https://github.com/ulasaltintas/avelios-hackatum.git
 cd avelios-hackatum
 ```
 
-_TODO: Setup / run instructions._
+### Frontend (React + Vite + Tailwind)
+
+```bash
+cd frontend
+npm install
+npm run dev   # http://localhost:5173
+```
+
+Onboarding preferences (training stage, specialties, skills, personalities, difficulty) are defined in `frontend/src/onboarding/options.ts` and saved to `localStorage` under `vip.preferences`. Later they'll pick which patient cases to serve.
 
 ## Team
 
