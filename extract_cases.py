@@ -112,7 +112,7 @@ def main():
 
     load_env()
     client = OpenAI()
-    model = os.environ.get("EXTRACT_MODEL", "gpt-4o")
+    model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
     OUT.mkdir(parents=True, exist_ok=True)
 
     paths = [TRANSCRIPTS / f"{i}.txt" for i in args.ids] if args.ids else sorted(TRANSCRIPTS.glob("*.txt"))
