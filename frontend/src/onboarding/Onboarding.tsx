@@ -5,12 +5,11 @@ import {
   PERSONALITIES,
   SKILLS,
   SPECIALTIES,
-  STUDY_STAGES,
   type Option,
   type Preferences,
 } from './options'
 
-const STEPS = ['welcome', 'stage', 'specialties', 'skills', 'personality', 'done'] as const
+const STEPS = ['welcome', 'specialties', 'skills', 'personality', 'done'] as const
 type Step = (typeof STEPS)[number]
 
 type Props = {
@@ -41,7 +40,6 @@ export default function Onboarding({ initial, onComplete }: Props) {
   if (step === 'welcome') return <Welcome onStart={next} />
 
   const canContinue =
-    (step === 'stage' && prefs.stage !== null) ||
     (step === 'specialties' && prefs.specialties.length > 0) ||
     (step === 'skills' && prefs.skills.length > 0) ||
     step === 'personality' ||
@@ -60,25 +58,6 @@ export default function Onboarding({ initial, onComplete }: Props) {
         <Progress value={Math.min(index, STEPS.length - 2) / (STEPS.length - 2)} />
 
         <main key={step} className="animate-rise flex-1 py-8 sm:py-12">
-          {step === 'stage' && (
-            <Section
-              title="Where are you in your training?"
-              subtitle="We'll match how much your patient gives away to your level."
-            >
-              <div className="grid gap-3 sm:grid-cols-2">
-                {STUDY_STAGES.map((o) => (
-                  <Choice
-                    key={o.id}
-                    option={o}
-                    selected={prefs.stage === o.id}
-                    onClick={() => setPrefs((p) => ({ ...p, stage: o.id }))}
-                    radio
-                  />
-                ))}
-              </div>
-            </Section>
-          )}
-
           {step === 'specialties' && (
             <Section
               title="Which patients do you want to meet?"
@@ -235,7 +214,6 @@ function Summary({ prefs }: { prefs: Preferences }) {
     ids.map((id) => list.find((o) => o.id === id)?.label ?? id)
 
   const rows: [string, string[]][] = [
-    ['Training', label(STUDY_STAGES, prefs.stage ? [prefs.stage] : [])],
     ['Patients', label(SPECIALTIES, prefs.specialties)],
     ['Skills', label(SKILLS, prefs.skills)],
     ['Personalities', prefs.personalities.length ? label(PERSONALITIES, prefs.personalities) : ['Surprise me']],

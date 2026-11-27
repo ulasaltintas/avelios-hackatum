@@ -8,23 +8,14 @@ export type Option = {
   hint: string
 }
 
-export type StudyStage = 'preclinical' | 'clinical' | 'final-year' | 'resident'
 export type Difficulty = 'gentle' | 'realistic' | 'challenging'
 
 export type Preferences = {
-  stage: StudyStage | null
   specialties: string[]
   skills: string[]
   personalities: string[]
   difficulty: Difficulty
 }
-
-export const STUDY_STAGES: { id: StudyStage; label: string; hint: string }[] = [
-  { id: 'preclinical', label: 'Pre-clinical', hint: 'Years 1–2, first patient contact' },
-  { id: 'clinical', label: 'Clinical years', hint: 'Rotations and clerkships' },
-  { id: 'final-year', label: 'Final year / PJ', hint: 'Getting exam-ready' },
-  { id: 'resident', label: 'Resident', hint: 'Sharpening communication' },
-]
 
 // Hints are written as the patient would say it — lay language, not diagnoses.
 export const SPECIALTIES: Option[] = [
@@ -67,7 +58,6 @@ export const DIFFICULTIES: { id: Difficulty; label: string; hint: string }[] = [
 ]
 
 export const DEFAULT_PREFERENCES: Preferences = {
-  stage: null,
   specialties: [],
   skills: [],
   personalities: [],
