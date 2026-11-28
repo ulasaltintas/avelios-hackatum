@@ -92,18 +92,36 @@ and to test the patient against real interviews (`scripts/replay_test.py`).
 ```bash
 git clone https://github.com/ulasaltintas/avelios-hackatum.git
 cd avelios-hackatum
-python run.py            # then open http://127.0.0.1:8000
+npm install --prefix frontend   # once
+npm run dev                     # then open http://localhost:5173
 ```
+
+`npm run dev` starts the Python server (`run.py`, port 8000) and the React app (`frontend/`, port 5173)
+together: the onboarding (areas, skills, personalities, difficulty) and the chat with voice. The Python side
+needs nothing installed. The older one-page UI is still served by `python run.py` alone at
+http://127.0.0.1:8000.
 
 Without an API key this starts in **mock mode**. For the real patient:
 
 1. Copy `.env.example` to `.env` (git ignores `.env`, so your key is never committed).
 2. Put your key after `OPENAI_API_KEY=`.
-3. Restart `python run.py`. The badge in the top-right corner switches from "mock mode" to "OpenAI".
+3. Restart `npm run dev` (or `python run.py`). In mock mode the chat says so at the top.
 
 `python run.py --mock` forces mock mode even when a key is set, so nothing is spent.
 
-### Using it
+### Using the React app (`npm run dev`)
+
+The onboarding asks which patients you want to meet (several areas; paediatrics means a child or a parent
+speaking for one, geriatrics 65 or older), what you want to practise, which personalities (or a surprise mix)
+and how hard it should be. Each patient is a real recorded interview from those areas. You start the
+conversation: type, or hold the mic button to speak. **Voice on** in the header makes the patient speak
+(OpenAI voice with a key, the browser's voice in mock mode); with voice off the reply appears word by word.
+Speaking while the patient talks interrupts them. Say goodbye ("take care") and the consultation ends for
+certain; **See your feedback** (or **End consultation and get feedback** at any time) opens the results:
+the facts you uncovered, checked against the transcript, the key ones you missed, the diagnosis (hidden until
+you reveal it) and written feedback. Feedback costs one short call, so it only runs when you ask for it.
+
+### Using the one-page UI (`python run.py`)
 
 Choose **Real interview** (the default: an instant patient from a recorded consultation, every fact checked
 against what the real patient said) or **Generate a new patient** (written for you in 10-30 s). Pick an area of
@@ -168,7 +186,8 @@ listed under `generated` in the case file; medical history is never invented.
 ```
 run.py              start the server
 vip/                patient session, patient generator, prompts, OpenAI client, voice, feedback, web server
-web/                browser UI
+frontend/           React app (onboarding, chat, voice, results); npm run dev
+web/                one-page browser UI served by python run.py
 cases/              hand-checked case files (asthma_daniel, chest_pain_marcus from Fareez CAR0001)
 cases/<dataset>/    real-interview cases: fareez/, primock57/, agentclinic/ (scripts/extract_cases.py)
 cases/generated/    older auto-extracted cases and saved generated patients

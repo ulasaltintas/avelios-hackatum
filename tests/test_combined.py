@@ -21,7 +21,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import extract_cases  # noqa: E402
 import fill_missing  # noqa: E402
 
-from test_vip import get, post, start  # noqa: E402
+from test_vip import FakeOpenAI, get, post, post_stream, start  # noqa: E402
+from http.server import ThreadingHTTPServer  # noqa: E402
 
 DATASET = list_dataset_cases()
 PERSONAS = list_personas()
@@ -130,6 +131,51 @@ class ServerTests(unittest.TestCase):
             self.assertFalse(g["real"])
         finally:
             server.shutdown()
+
+
+class ReactOnboardingTests(unittest.TestCase):
+    """The React UI (frontend/) sends main's onboarding choices: several areas and personalities."""
+
+    def setUp(self):
+        self.server = start(make_server(replace(get_settings(), api_key="", port=0)))
+        self.base = f"http://127.0.0.1:{self.server.server_address[1]}"
+
+    def tearDown(self):
+        self.server.shutdown(); self.server.server_close()
+
+    def test_areas_and_personalities_from_onboarding(self):
+        for _ in range(5):
+            code, s = post(self.base, "/api/session", {"specialties": ["cardiology", "msk"], "skills": ["history-taking"],
+                                                      "personalities": ["downplaying"], "difficulty": "gentle"})
+            self.assertEqual(200, code, s)
+            self.assertTrue(s["real"])
+            self.assertEqual("downplayer", s["persona"]["persona_id"])
+            self.assertIn(s["specialty"], ("Heart & circulation", "Muscles & joints"), s)
+            self.assertEqual("gentle", s["difficulty"])
+        _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
+        self.assertTrue(kid["speaker"] != "patient" or kid["patient"]["age"] < 16, kid)
+        _, none = post(self.base, "/api/session", {"specialties": ["womens-health"], "personalities": []})
+        self.assertTrue(none["real"])
+        self.assertIn("No real interviews", none["note"])
+
+    def test_reply_text_streams_when_asked(self):
+        fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
+        settings = replace(get_settings(), api_key="test-key", port=0,
+                           base_url=f"http://127.0.0.1:{fake.server_address[1]}/v1")
+        server = start(make_server(settings))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        try:
+            _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious"})
+            events = post_stream(base, {"session_id": s["session_id"], "text": "Where is the pain?",
+                                        "speak": False, "text_stream": True})
+            types = [e["type"] for e in events]
+            self.assertEqual(("transcript", "done"), (types[0], types[-1]))
+            texts = [e["text"] for e in events if e["type"] == "text"]
+            self.assertTrue(texts)
+            self.assertTrue(events[-1]["reply"].startswith(texts[-1]))
+        finally:
+            server.shutdown(); server.server_close()
+            fake.shutdown(); fake.server_close()
 
 
 class PipelineTests(unittest.TestCase):

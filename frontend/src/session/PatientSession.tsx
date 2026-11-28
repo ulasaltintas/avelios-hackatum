@@ -1,0 +1,360 @@
+import { useEffect, useRef, useState, type FormEvent } from 'react'
+import type { Preferences } from '../onboarding/options'
+import { createSession, endSession, getStatus, sendTurn, type Results, type SessionInfo, type Status } from './api'
+import ResultsView from './Results'
+import { Player, Recorder, type Heard } from './voice'
+
+type Message = { role: 'doctor' | 'patient'; text: string }
+
+const EMOJI: Record<string, string> = {
+  neutral: '😐', anxious: '😰', worried: '😟', in_pain: '😣', tired: '😴', embarrassed: '😳',
+  irritated: '😠', sad: '😢', relieved: '😌', amused: '😄',
+}
+
+export default function PatientSession({ prefs, onEditPreferences }: { prefs: Preferences; onEditPreferences: () => void }) {
+  const [status, setStatus] = useState<Status | null>(null)
+  const [session, setSession] = useState<SessionInfo | null>(null)
+  const [messages, setMessages] = useState<Message[]>([])
+  const [input, setInput] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const [ended, setEnded] = useState(false)
+  const [emotion, setEmotion] = useState('neutral')
+  const [voiceOn, setVoiceOn] = useState(false) // the patient speaks (OpenAI voice costs a little per reply)
+  const [listening, setListening] = useState(false)
+  const [speaking, setSpeaking] = useState(false)
+  const [results, setResults] = useState<Results | null>(null)
+  const [scoring, setScoring] = useState(false)
+  const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
+  const bottom = useRef<HTMLDivElement>(null)
+  const player = useRef(new Player())
+  const recorder = useRef<Recorder | null>(null)
+  // The reply being spoken: what the student has heard so far, so an interruption is remembered right.
+  const current = useRef<{ heard: string[]; full: string; finished: boolean } | null>(null)
+  const sendRef = useRef<(input: Heard) => void>(() => {})
+
+  async function start() {
+    player.current.stop()
+    current.current = null
+    setError(null)
+    setSession(null)
+    setMessages([])
+    setEnded(false)
+    setResults(null)
+    setEmotion('neutral')
+    try {
+      const st = status ?? (await getStatus())
+      setStatus(st)
+      if (!recorder.current)
+        recorder.current = new Recorder(
+          st.voice === 'openai',
+          (heard) => sendRef.current(heard),
+          (message) => setError(message),
+          (interim) => setInput(interim),
+        )
+      const s = await createSession(prefs)
+      setSession(s) // the doctor speaks first, so the chat starts empty
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e))
+    }
+  }
+
+  useEffect(() => {
+    player.current.onSpeaking = setSpeaking
+    if (started.current) return
+    started.current = true
+    start()
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- start once on mount
+  }, [])
+
+  useEffect(() => {
+    bottom.current?.scrollIntoView({ behavior: 'smooth' })
+  }, [messages, ended])
+
+  const setLast = (text: string) =>
+    setMessages((m) => {
+      const last = m[m.length - 1]
+      return last?.role === 'patient' ? [...m.slice(0, -1), { ...last, text }] : m
+    })
+
+  async function send(heard: Heard) {
+    if (!session || ended) return
+    // Talking over the patient cuts them off; the server is told what was actually heard.
+    const prev = current.current
+    let interrupted: string | undefined
+    if (prev && !prev.finished) {
+      player.current.stop()
+      prev.finished = true
+      interrupted = prev.heard.join(' ')
+      setLast(interrupted ? `${interrupted} —` : '—')
+    }
+    const voiced = voiceOn && status?.voice === 'openai'
+    const turn = { heard: [] as string[], full: '', finished: false }
+    current.current = turn
+    setBusy(true)
+    setError(null)
+    setMessages((m) => [...m, ...('text' in heard ? [{ role: 'doctor' as const, text: heard.text }] : []), { role: 'patient', text: '' }])
+    try {
+      const result = await sendTurn(
+        session.session_id,
+        { ...heard, ...(interrupted !== undefined ? { interrupted_heard: interrupted } : {}) },
+        voiced,
+        {
+          onTranscript: (text) => {
+            if ('text' in heard) return
+            setMessages((m) => [...m.slice(0, -1), { role: 'doctor', text }, m[m.length - 1]])
+          },
+          onText: setLast,
+          onAudio: (piece) =>
+            player.current.enqueue(piece.src, () => {
+              if (turn.finished) return
+              turn.heard.push(piece.text)
+              setLast(turn.heard.join(' '))
+              setEmotion(piece.emotion)
+            }),
+        },
+      )
+      turn.full = result.reply
+      setEmotion(result.emotion)
+      if (!voiced) {
+        setLast(result.reply)
+        if (voiceOn && status?.voice === 'browser') player.current.say(result.reply, session.patient.gender)
+      }
+      setBusy(false)
+      await player.current.whenIdle()
+      if (current.current === turn && !turn.finished) {
+        turn.finished = true
+        setLast(result.reply)
+      }
+      if (result.ending && current.current === turn) {
+        setEnded(true)
+        recorder.current?.release() // microphone off
+      }
+    } catch (err) {
+      // The server takes a failed turn back, so don't leave half a reply on screen.
+      player.current.stop()
+      turn.finished = true
+      setError(err instanceof Error ? err.message : String(err))
+      setMessages((m) => (m[m.length - 1]?.role === 'patient' ? m.slice(0, -1) : m))
+    } finally {
+      setBusy(false)
+    }
+  }
+  useEffect(() => {
+    sendRef.current = send // the recorder calls the latest send
+  })
+
+  function onSubmit(e: FormEvent) {
+    e.preventDefault()
+    const text = input.trim()
+    if (!text || !session || busy || ended) return
+    setInput('')
+    send({ text })
+  }
+
+  async function finish() {
+    if (!session) return
+    player.current.stop()
+    recorder.current?.release()
+    setScoring(true)
+    setError(null)
+    try {
+      setResults(await endSession(session.session_id))
+      setEnded(true)
+    } catch (err) {
+      setError(`Couldn't write your feedback: ${err instanceof Error ? err.message : String(err)}`)
+    } finally {
+      setScoring(false)
+    }
+  }
+
+  const talk = {
+    down: () => {
+      if (!session || ended || busy) return
+      setListening(true)
+      recorder.current?.start()
+    },
+    up: () => {
+      setListening(false)
+      recorder.current?.stop()
+    },
+  }
+
+  const p = session?.patient
+  const carer = session && session.speaker.toLowerCase() !== 'patient'
+  const age = p ? (p.age_text ?? `${p.age} years`) : null
+
+  if (results && session) {
+    return <ResultsView results={results} session={session} onNext={start} onEditPreferences={onEditPreferences} />
+  }
+
+  return (
+    <div className="bg-aurora flex h-screen flex-col">
+      <header className="border-b border-white/10">
+        <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
+          <div className="min-w-0">
+            <h1 className="truncate text-lg font-semibold">
+              {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : 'Finding your patient…'}
+            </h1>
+            {session && (
+              <p className="truncate text-sm text-white/50">
+                {carer ? `You are talking to the ${session.speaker}` : 'You are talking to the patient'} ·{' '}
+                {session.persona.label} · <span className={speaking ? 'text-mint' : ''}>{EMOJI[emotion] ?? '😐'}</span>
+              </p>
+            )}
+          </div>
+          <div className="flex shrink-0 gap-2">
+            {status && (
+              <button
+                onClick={() => {
+                  if (voiceOn) player.current.stop()
+                  setVoiceOn(!voiceOn)
+                }}
+                aria-pressed={voiceOn}
+                title={voiceOn ? 'The patient speaks their answers' : 'The patient answers in text only'}
+                className={`rounded-full px-4 py-2 text-sm font-medium transition ${
+                  voiceOn ? 'bg-mint/15 text-mint' : 'text-white/70 hover:bg-white/5 hover:text-white'
+                }`}
+              >
+                {voiceOn ? 'Voice on' : 'Voice off'}
+              </button>
+            )}
+            <button
+              onClick={start}
+              disabled={busy || scoring}
+              className="rounded-full border border-mint/40 px-4 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
+            >
+              New patient
+            </button>
+            <button
+              onClick={onEditPreferences}
+              className="rounded-full px-4 py-2 text-sm font-medium text-white/70 transition hover:bg-white/5 hover:text-white"
+            >
+              Preferences
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main className="flex-1 overflow-y-auto">
+        <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-6 sm:px-8">
+          {status?.mode === 'mock' && (
+            <p className="text-center text-sm text-white/50">
+              Mock mode (no API key): the patient gives simple offline answers and nothing is spent.
+            </p>
+          )}
+          {session?.note && <p className="text-center text-sm text-white/50">{session.note}</p>}
+          {session && messages.length === 0 && (
+            <p className="text-center text-sm text-white/50">
+              The patient has just sat down. You start: greet them or ask what brings them in. Type, or hold the mic
+              to speak.
+            </p>
+          )}
+          {messages.map((m, i) => (
+            <div
+              key={i}
+              className={`max-w-[85%] rounded-2xl px-4 py-3 ${
+                m.role === 'doctor'
+                  ? 'self-end bg-mint text-navy-950'
+                  : 'self-start border border-white/10 bg-navy-900/80 text-white'
+              }`}
+            >
+              {m.text || <span className="text-white/40">…</span>}
+            </div>
+          ))}
+          {ended && (
+            <div className="mt-4 self-center text-center">
+              <p className="text-sm font-medium text-white/70">Consultation ended</p>
+              <div className="mt-3 flex justify-center gap-2">
+                <button
+                  onClick={finish}
+                  disabled={scoring}
+                  className="rounded-full bg-mint px-5 py-2 text-sm font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
+                >
+                  {scoring ? 'Writing feedback…' : 'See your feedback'}
+                </button>
+                <button
+                  onClick={start}
+                  disabled={scoring}
+                  className="rounded-full border border-mint/40 px-5 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
+                >
+                  Next patient
+                </button>
+              </div>
+            </div>
+          )}
+          {error && (
+            <p className="self-center rounded-xl bg-rose/15 px-4 py-2 text-sm text-rose">
+              {error} — is the API running? (`npm run dev` starts it)
+            </p>
+          )}
+          <div ref={bottom} />
+        </div>
+      </main>
+
+      <form onSubmit={onSubmit} className="border-t border-white/10">
+        <div className="mx-auto flex max-w-3xl gap-2 px-4 py-4 sm:px-8">
+          <button
+            type="button"
+            onPointerDown={(e) => {
+              e.preventDefault()
+              talk.down()
+            }}
+            onPointerUp={talk.up}
+            onPointerLeave={() => listening && talk.up()}
+            disabled={!session || ended || busy}
+            aria-label="Hold to talk"
+            title="Hold to talk"
+            className={`grid h-12 w-12 shrink-0 place-items-center rounded-full border transition disabled:opacity-40 ${
+              listening
+                ? 'border-mint bg-mint text-navy-950 shadow-[0_0_0_6px_rgb(29_233_182/0.2)]'
+                : 'border-white/15 bg-navy-900/80 text-white/80 hover:border-mint/60'
+            }`}
+          >
+            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
+              <rect x="9" y="3" width="6" height="11" rx="3" />
+              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" strokeLinecap="round" />
+            </svg>
+          </button>
+          <input
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            placeholder={
+              !session
+                ? 'Waiting for patient…'
+                : ended
+                  ? 'Consultation ended'
+                  : listening
+                    ? 'Listening… let go to send'
+                    : messages.length === 0
+                      ? 'Say hello to the patient…'
+                      : 'Ask the patient a question…'
+            }
+            disabled={!session || ended}
+            autoFocus
+            className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
+          />
+          <button
+            type="submit"
+            disabled={!session || busy || ended || !input.trim()}
+            className="rounded-full bg-mint px-6 py-3 font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
+          >
+            Send
+          </button>
+        </div>
+        {session && !ended && messages.length > 1 && (
+          <div className="mx-auto -mt-2 max-w-3xl px-4 pb-3 text-right sm:px-8">
+            <button
+              type="button"
+              onClick={finish}
+              disabled={busy || scoring}
+              className="text-sm font-medium text-white/50 transition hover:text-mint disabled:opacity-40"
+            >
+              {scoring ? 'Writing feedback…' : 'End consultation and get feedback'}
+            </button>
+          </div>
+        )}
+      </form>
+    </div>
+  )
+}

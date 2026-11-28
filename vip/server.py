@@ -20,7 +20,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from .cases import CaseError, case_summary, list_cases, list_dataset_cases, list_personas, persona_summary
+from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, is_carer, list_cases, list_dataset_cases,
+                    list_personas, persona_summary)
 from .config import ROOT, Settings, get_settings
 from .feedback import assess_coverage, coverage, llm_feedback
 from .prompts import DIFFICULTY
@@ -37,6 +38,8 @@ PATIENT_DIR = ROOT / "logs" / "patients"  # every generated case is saved here f
 RESULTS_DIR = ROOT / "logs" / "results"   # every results screen, with the conversation
 MAX_BODY = 25 * 1024 * 1024
 SESSION_TTL = 3 * 3600
+# The React onboarding's personality ids that differ from the persona files.
+PERSONA_ALIASES = {"downplaying": "downplayer"}
 TURN_TIMEOUT = 200  # seconds; longer than one voice/chat call including its retries
 
 
@@ -152,17 +155,45 @@ class App:
         note = f"No real interviews for {SPECIALTIES.get(specialty, specialty)} yet, so here is one from another area."
         return self.rng.choice(list(self.dataset_cases.values())), note
 
+    def real_case_for(self, wanted: list[str]) -> tuple[dict | None, str | None]:
+        """A random real-interview case matching any of the onboarding's areas (none chosen = any).
+
+        Areas are main's onboarding ids (cardiology, gastro, ...) or this server's; paediatrics means a
+        child or a carer speaking for one, geriatrics a patient of 65 or older."""
+        areas = {SPECIALTY_MAP.get(w, w) for w in wanted}
+
+        def fits(case: dict) -> bool:
+            age = age_years(case["patient"].get("age_text") or case["patient"].get("age"))
+            return (case.get("specialty") in areas
+                    or ("paediatrics" in areas and (is_carer(case) or (age is not None and age < 16)))
+                    or ("geriatrics" in areas and age is not None and age >= 65))
+
+        pool = [c for c in self.dataset_cases.values() if not areas or fits(c)]
+        if pool:
+            return self.rng.choice(pool), None
+        if not self.dataset_cases:
+            return None, None
+        return (self.rng.choice(list(self.dataset_cases.values())),
+                "No real interviews for the areas you chose yet, so here is one from another area.")
+
     def create_session(self, body: dict) -> dict:
         persona_id = body.get("persona_id") or "random"
         difficulty = body.get("difficulty") or "realistic"
         if difficulty not in DIFFICULTY:
             raise ApiError("Unknown difficulty.")
         note = None
+        if isinstance(body.get("personalities"), list):  # the React onboarding: pick one of those chosen
+            chosen = [PERSONA_ALIASES.get(p, p) for p in body["personalities"]]
+            persona_id = self.rng.choice([p for p in chosen if p in self.personas] or sorted(self.personas))
         if persona_id == "random":
             persona_id = self.rng.choice(sorted(self.personas))
         persona = self.personas.get(persona_id)
         if body.get("case_id"):  # a fixed, bundled case (used by tests and replay)
             case = self.cases.get(body["case_id"])
+        elif isinstance(body.get("specialties"), list):  # the React onboarding: several areas, real interviews
+            case, note = self.real_case_for([str(x) for x in body["specialties"]])
+            if case is None:
+                case = self.new_patient("any", None)
         else:
             specialty = body.get("specialty") or "any"
             if specialty != "any" and specialty not in SPECIALTIES:
@@ -257,6 +288,7 @@ class App:
         start()
         write({"type": "transcript", "text": text})
         want_voice = bool(self.voice and body.get("speak", True))
+        want_text = not want_voice and bool(body.get("text_stream"))  # the reply's words as they are written
         events: queue.Queue = queue.Queue()
         first: dict = {}
         cancelled = threading.Event()  # set if the turn fails or the browser goes away
@@ -272,6 +304,11 @@ class App:
                 events.put(("error", err))
 
         def on_text(so_far: str) -> None:  # runs while the model is still writing
+            if want_text:
+                reply, _ = partial_field(so_far, "reply")
+                if reply:
+                    events.put(("text", reply))
+                return
             if first:
                 return
             emotion, emotion_done = partial_field(so_far, "emotion")
@@ -284,7 +321,7 @@ class App:
 
         def think() -> None:
             try:
-                answer = session.ask(text, on_text if want_voice else None)
+                answer = session.ask(text, on_text if (want_voice or want_text) else None)
             except Exception as err:  # noqa: BLE001
                 events.put(("error", err))
                 return
@@ -297,7 +334,7 @@ class App:
         self.turn_pool.submit(think)
         answer, delivered = None, False
         try:
-            expected, emitted, ready = None, 0, {}
+            expected, emitted, ready, sent_text = None, 0, {}, ""
             while expected is None or emitted < expected:
                 try:
                     event = events.get(timeout=TURN_TIMEOUT)
@@ -307,6 +344,11 @@ class App:
                 if event[0] == "error":
                     err = event[1]
                     raise err if isinstance(err, (OpenAIError, ApiError)) else OpenAIError(_msg(err))
+                if event[0] == "text":
+                    if event[1] != sent_text:
+                        sent_text = event[1]
+                        write({"type": "text", "text": sent_text})
+                    continue
                 if event[0] == "answer":
                     answer = event[1]
                     timings["llm"] = answer["llm_ms"]

@@ -1,0 +1,132 @@
+import type { Preferences } from '../onboarding/options'
+
+// The Python server (python run.py, vip/server.py). The Vite dev server proxies /api to it.
+
+export type Status = { mode: 'mock' | 'openai'; voice: 'browser' | 'openai' }
+
+export type SessionInfo = {
+  session_id: string
+  patient: { name: string; age: number; age_text: string | null; gender: string; occupation: string }
+  speaker: string
+  persona: { persona_id: string; label: string }
+  specialty: string
+  real: boolean
+  difficulty: string
+  note: string | null
+}
+
+/** What the patient said in one turn. `ending` means the consultation is over. */
+export type TurnResult = { reply: string; emotion: string; ending: boolean; transcript: string }
+
+/** One spoken piece of the reply (its first sentence, then the rest), in order. */
+export type AudioPiece = { text: string; emotion: string; src: string }
+
+type Fact = { clinical: string; key?: boolean; evidence?: string; missing?: string }
+export type Results = {
+  coverage: {
+    percent: number | null
+    key_percent: number | null
+    missed_key: string[]
+    partial_key?: Fact[]
+    categories: { category: string; found: Fact[]; partial?: Fact[]; missed: Fact[] }[]
+  }
+  coverage_method: 'live' | 'evidence'
+  diagnosis: string | null
+  turns: number
+  feedback: null | {
+    overall: string
+    strengths: string[]
+    improvements: string[]
+    likely_diagnoses_from_history: string[]
+    communication: { open_questions: string; empathy: string; structure: string; jargon_used: string[] }
+  }
+  feedback_note: string | null
+}
+
+async function post<T>(path: string, body: unknown): Promise<T> {
+  const res = await fetch(path, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify(body),
+  })
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(data.error || `Server error ${res.status}`)
+  return data as T
+}
+
+export async function getStatus(): Promise<Status> {
+  const res = await fetch('/api/status')
+  if (!res.ok) throw new Error(`Server error ${res.status}`)
+  return res.json()
+}
+
+export function createSession(prefs: Preferences): Promise<SessionInfo> {
+  return post('/api/session', prefs)
+}
+
+export function endSession(sessionId: string): Promise<Results> {
+  return post('/api/end', { session_id: sessionId })
+}
+
+type TurnInput = { text?: string; audio_b64?: string; audio_name?: string; interrupted_heard?: string }
+
+/**
+ * One turn. Text mode: onText gets the reply as it is written. Voice mode: onAudio gets each spoken piece.
+ * onTranscript gets what the server heard (useful when the student spoke).
+ */
+export async function sendTurn(
+  sessionId: string,
+  input: TurnInput,
+  voiced: boolean,
+  handlers: {
+    onTranscript?: (text: string) => void
+    onText?: (soFar: string) => void
+    onAudio?: (piece: AudioPiece) => void
+  },
+): Promise<TurnResult> {
+  const res = await fetch('/api/turn', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ session_id: sessionId, stream: true, speak: voiced, text_stream: !voiced, ...input }),
+  })
+  if (!res.ok || !res.body) {
+    const data = await res.json().catch(() => ({}))
+    throw new Error(data.error || `Patient did not answer (${res.status})`)
+  }
+  let done: TurnResult | null = null
+  for await (const ev of readEvents(res.body)) {
+    if (ev.type === 'transcript') handlers.onTranscript?.(ev.text)
+    else if (ev.type === 'text') handlers.onText?.(ev.text)
+    else if (ev.type === 'audio')
+      handlers.onAudio?.({ text: ev.text, emotion: ev.emotion, src: `data:${ev.mime};base64,${ev.audio_b64}` })
+    else if (ev.type === 'done') done = ev
+    else if (ev.type === 'error') throw new Error(ev.error)
+  }
+  if (!done) throw new Error('The connection ended before the patient finished.')
+  return done
+}
+
+// Newline-delimited JSON events.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- events are checked by their type field
+async function* readEvents(body: ReadableStream<Uint8Array>): AsyncGenerator<any> {
+  const reader = body.getReader()
+  const decoder = new TextDecoder()
+  let buffer = ''
+  try {
+    for (;;) {
+      const { value, done } = await reader.read()
+      if (done) break
+      buffer += decoder.decode(value, { stream: true })
+      let i
+      while ((i = buffer.indexOf('\n')) >= 0) {
+        const line = buffer.slice(0, i).trim()
+        buffer = buffer.slice(i + 1)
+        if (line) yield JSON.parse(line)
+      }
+    }
+    buffer += decoder.decode()
+    if (buffer.trim()) yield JSON.parse(buffer)
+  } finally {
+    reader.cancel().catch(() => {})
+  }
+}
