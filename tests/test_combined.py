@@ -203,12 +203,12 @@ class ReactOnboardingTests(unittest.TestCase):
     def test_patients_spread_evenly_over_age_groups(self):
         from collections import Counter
         groups, ids = Counter(), []
-        for _ in range(60):
+        for _ in range(100):
             _, s = post(self.base, "/api/session", {"specialties": [], "personalities": []})
             age = s["patient"]["age"]
             groups["child" if age < 16 else "older" if age >= 65 else "adult"] += 1
             ids.append(s["session_id"])
-        self.assertEqual({"child": 20, "adult": 20, "older": 20}, dict(groups))  # one third each
+        self.assertEqual({"child": 30, "adult": 45, "older": 25}, dict(groups))  # adults (16+) 70%, children 30%
         app = make_server.__globals__["Handler"].app
         self.assertEqual(len(app.recent), len(set(app.recent)))  # no repeats among the recent ones
         _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})

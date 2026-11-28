@@ -161,19 +161,26 @@ class App:
                 "specialties": [{"id": "any", "label": "Surprise me"}]
                 + [{"id": k, "label": v} for k, v in SPECIALTIES.items()]}
 
+    # Share of patients per age group: adults (16+) about 70%, children about 30%.
+    AGE_SHARE = {"child": 0.30, "adult": 0.45, "older": 0.25}
+
     @staticmethod
     def age_group(case: dict) -> str:
         age = age_years(case["patient"].get("age_text") or case["patient"].get("age"))
         return "child" if age is not None and age < 16 else "older" if age is not None and age >= 65 else "adult"
 
     def pick_balanced(self, pool: list[dict]) -> dict:
-        """Not plain random (most cases are respiratory adults): the age group (child / adult / 65+) served least
-        so far, then the area served least within it, then a case not among the last few. Chosen areas still
+        """Not plain random (the data is mostly respiratory): the age group furthest below its share in AGE_SHARE
+        (children 30%, adults 16-64 45%, 65+ 25%), then the area served least within it, then a case not among
+        the last few. Chosen areas still
         decide what is in the pool; this only spreads the picks evenly across it."""
         with self.lock:
             fresh = [c for c in pool if c["case_id"] not in self.recent] or pool
             groups = {self.age_group(c) for c in fresh}
-            group = min(sorted(groups), key=lambda g: (self.served.get(g, 0), self.rng.random()))
+            total = sum(self.served.get(g, 0) for g in self.AGE_SHARE) + 1
+            share = {g: self.AGE_SHARE[g] for g in groups}
+            norm = sum(share.values())
+            group = max(sorted(groups), key=lambda g: (share[g] / norm * total - self.served.get(g, 0), self.rng.random()))
             in_group = [c for c in fresh if self.age_group(c) == group]
             areas = {c.get("specialty") or "other" for c in in_group}
             area = min(sorted(areas), key=lambda a: (self.served.get("area:" + a, 0), self.rng.random()))
