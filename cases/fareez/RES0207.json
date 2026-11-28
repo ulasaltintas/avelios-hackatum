@@ -25,7 +25,8 @@
       "lay": "I woke up this morning and I was just feeling suddenly feeling very short of breath.",
       "source_quote": "I woke up this morning and I was just feeling suddenly feeling very short of breath.",
       "importance": "key",
-      "key_reason": "Acute onset of dyspnea is a key presenting symptom that helps define the current illness and its severity."
+      "key_reason": "Acute onset of dyspnea is a key presenting symptom that helps define the current illness and its severity.",
+      "key_label": "Onset of dyspnea: this morning, sudden"
     },
     {
       "id": "cough_onset",
@@ -34,7 +35,8 @@
       "lay": "I have a cough that started this morning.",
       "source_quote": "Yeah.",
       "importance": "key",
-      "key_reason": "Acute onset of cough is central to the diagnosis of acute bronchitis and helps distinguish it from chronic respiratory conditions."
+      "key_reason": "Acute onset of cough is central to the diagnosis of acute bronchitis and helps distinguish it from chronic respiratory conditions.",
+      "key_label": "Onset of cough: this morning, acute"
     },
     {
       "id": "cough_character",
@@ -43,7 +45,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "Um it's a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is characteristic of early acute bronchitis and helps differentiate it from pneumonia (which often has a productive cough) or other causes."
+      "key_reason": "A dry cough is characteristic of early acute bronchitis and helps differentiate it from pneumonia (which often has a productive cough) or other causes.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "fever_present",
@@ -242,7 +245,7 @@
   },
   "key_points": [
     {
-      "label": "Acute shortness of breath",
+      "label": "Sudden onset shortness of breath",
       "fact_ids": [
         "shortness_of_breath_onset"
       ]
@@ -254,5 +257,6 @@
         "cough_character"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

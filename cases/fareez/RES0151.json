@@ -23,7 +23,8 @@
       "lay": "It's been probably like five or six days since my cough started.",
       "source_quote": "P: A bit less than that, I would say it's been probably like five or six days.",
       "importance": "key",
-      "key_reason": "The onset and duration of cough are essential to establish the timeline and acuity of the illness, which is typical for a viral URI."
+      "key_reason": "The onset and duration of cough are essential to establish the timeline and acuity of the illness, which is typical for a viral URI.",
+      "key_label": "Cough onset: 5-6 days ago"
     },
     {
       "id": "cough_character",
@@ -32,7 +33,8 @@
       "lay": "It's mainly like a dry cough.",
       "source_quote": "P: No, it's mainly like a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is characteristic of viral URIs and helps distinguish from bacterial or lower respiratory tract infections."
+      "key_reason": "A dry cough is characteristic of viral URIs and helps distinguish from bacterial or lower respiratory tract infections.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "nasal_discharge_character",
@@ -41,7 +43,8 @@
       "lay": "It's more like kind of a clear to maybe whitish discharge.",
       "source_quote": "P: Yeah, it's more like kind of a clear to maybe whitish discharge.",
       "importance": "key",
-      "key_reason": "Clear to whitish nasal discharge supports a viral etiology and helps differentiate from bacterial sinusitis, which often presents with purulent discharge."
+      "key_reason": "Clear to whitish nasal discharge supports a viral etiology and helps differentiate from bacterial sinusitis, which often presents with purulent discharge.",
+      "key_label": "Nasal discharge: clear to whitish"
     },
     {
       "id": "congestion_duration",
@@ -113,7 +116,8 @@
       "lay": "Uh no.",
       "source_quote": "P: Uh no.",
       "importance": "key",
-      "key_reason": "Excluding shortness of breath is crucial to rule out more serious lower respiratory tract involvement or complications."
+      "key_reason": "Excluding shortness of breath is crucial to rule out more serious lower respiratory tract involvement or complications.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_eye_redness",
@@ -136,7 +140,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "P: No, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of fever helps distinguish a mild viral URI from more serious infections like influenza or pneumonia."
+      "key_reason": "Absence of fever helps distinguish a mild viral URI from more serious infections like influenza or pneumonia.",
+      "key_label": "No fever or chills"
     },
     {
       "id": "no_night_sweats",
@@ -382,5 +387,6 @@
         "no_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

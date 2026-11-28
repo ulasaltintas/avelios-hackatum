@@ -23,7 +23,8 @@
       "lay": "I feel like I'm just I'm suffocating and I just can't breathe.",
       "source_quote": "Hi I just want to talk about these, these times when I feel like I'm just I'm suffocating and I just can't breathe.",
       "importance": "key",
-      "key_reason": "Shortness of breath is the main presenting symptom and is a cardinal feature of panic attacks."
+      "key_reason": "Shortness of breath is the main presenting symptom and is a cardinal feature of panic attacks.",
+      "key_label": "Shortness of breath: feels like suffocating, can't breathe"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -32,7 +33,8 @@
       "lay": "It lasts like 15 minutes, 15, 20 minutes.",
       "source_quote": "Like 15 minutes 15, 20 minutes.",
       "importance": "key",
-      "key_reason": "The short, self-limited duration (15-20 minutes) is characteristic of panic attacks and helps distinguish them from other causes of dyspnea."
+      "key_reason": "The short, self-limited duration (15-20 minutes) is characteristic of panic attacks and helps distinguish them from other causes of dyspnea.",
+      "key_label": "Shortness of breath duration: 15-20 minutes"
     },
     {
       "id": "shortness_of_breath_triggers",
@@ -41,7 +43,8 @@
       "lay": "Sometimes, like before interviews, sometimes just kind of random.",
       "source_quote": "Sometimes, like before interviews, sometimes just kind of random.",
       "importance": "key",
-      "key_reason": "Episodes are triggered by stress (e.g., job interviews), which is highly suggestive of panic disorder rather than a physical or organic cause."
+      "key_reason": "Episodes are triggered by stress (e.g., job interviews), which is highly suggestive of panic disorder rather than a physical or organic cause.",
+      "key_label": "Shortness of breath triggers: stress, especially interviews"
     },
     {
       "id": "chest_pain",
@@ -50,7 +53,8 @@
       "lay": "I kind of feel like this pressure at that time is just like yeah, someone's like pressing my chest inwards.",
       "source_quote": "Yeah, I kind of feel like this pressure at that time is just like yeah, someone's like pressing my chest inwards, kind of.",
       "importance": "key",
-      "key_reason": "Chest pain is a common symptom during panic attacks and must be identified to differentiate from cardiac or respiratory causes."
+      "key_reason": "Chest pain is a common symptom during panic attacks and must be identified to differentiate from cardiac or respiratory causes.",
+      "key_label": "Chest pain: pressure sensation"
     },
     {
       "id": "chest_pain_duration",
@@ -143,7 +147,8 @@
       "lay": "No, no, no.",
       "source_quote": "No, no, no.",
       "importance": "key",
-      "key_reason": "Absence of chest pain during exercise helps rule out cardiac ischemia as a cause of symptoms."
+      "key_reason": "Absence of chest pain during exercise helps rule out cardiac ischemia as a cause of symptoms.",
+      "key_label": "No chest pain with exercise"
     },
     {
       "id": "no_phlegm",
@@ -348,7 +353,7 @@
   },
   "key_points": [
     {
-      "label": "Shortness of breath episodes",
+      "label": "Shortness of breath details",
       "fact_ids": [
         "shortness_of_breath",
         "shortness_of_breath_duration",
@@ -356,11 +361,12 @@
       ]
     },
     {
-      "label": "Chest pain details",
+      "label": "Chest pain characteristics",
       "fact_ids": [
         "chest_pain",
         "no_chest_pain_with_exercise"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

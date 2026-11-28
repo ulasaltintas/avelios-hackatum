@@ -19,7 +19,8 @@
         "chest pain",
         "duration",
         "week"
-      ]
+      ],
+      "key_label": "Chest pain duration: just over a week"
     },
     {
       "id": "trouble_breathing",
@@ -30,19 +31,21 @@
       "keywords": [
         "trouble breathing",
         "chest pain"
-      ]
+      ],
+      "key_label": "Trouble breathing with chest pain"
     },
     {
       "id": "pain_start_date",
       "category": "presenting complaint",
       "clinical": "Pain started approximately 8 days ago",
       "lay": "I think maybe 8 days ago",
-      "importance": "key",
+      "importance": "supporting",
       "keywords": [
         "pain start",
         "duration",
         "days"
-      ]
+      ],
+      "key_duplicate_of": "chest_pain_duration"
     },
     {
       "id": "constant_pain",
@@ -54,7 +57,8 @@
         "constant pain",
         "breathing",
         "worse"
-      ]
+      ],
+      "key_label": "Chest pain is constant, worse with deep breaths"
     },
     {
       "id": "pain_character",
@@ -66,7 +70,8 @@
         "chest pain",
         "sharp",
         "character"
-      ]
+      ],
+      "key_label": "Chest pain is sharp"
     },
     {
       "id": "pain_duration",
@@ -102,7 +107,8 @@
         "shortness of breath",
         "exertion",
         "walking"
-      ]
+      ],
+      "key_label": "Shortness of breath with exertion"
     },
     {
       "id": "shortness_of_breath_severity",
@@ -114,7 +120,8 @@
         "shortness of breath",
         "severity",
         "scale"
-      ]
+      ],
+      "key_label": "Shortness of breath severity: 7-8 on exertion"
     },
     {
       "id": "walking_distance_before_rest",
@@ -326,21 +333,21 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Chest pain features and onset",
+      "label": "Chest pain features",
       "fact_ids": [
         "chest_pain_duration",
-        "pain_start_date",
         "constant_pain",
         "pain_character"
       ]
     },
     {
-      "label": "Shortness of breath details",
+      "label": "Breathing difficulties",
       "fact_ids": [
         "trouble_breathing",
         "shortness_of_breath_exertion",
         "shortness_of_breath_severity"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

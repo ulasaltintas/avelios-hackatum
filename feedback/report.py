@@ -52,6 +52,15 @@ def print_report(record: dict) -> None:
         if comm.get("jargon_used"):
             print(f"\nJargon you used: {', '.join(comm['jargon_used'])}")
 
+    check = record.get("diagnosis_check")
+    if check:
+        verdict = {"correct": "CORRECT", "partly": "PARTLY RIGHT", "incorrect": "INCORRECT",
+                   "not_stated": "NOT GIVEN"}[check["verdict"]]
+        said = f' (you said "{check["stated"]}", turn {", ".join(map(str, check["evidence_turns"]))})' if check["stated"] else ""
+        print(f"\nYour diagnosis: {verdict}{said}\n  {check['explanation']}\n  Case diagnosis: {record.get('diagnosis')}")
+    if record.get("too_short"):
+        print("\nToo little conversation to give feedback.")
+
     fb = record.get("feedback")
     if fb:
         for title, key in (("What went well", "strengths"), ("What to improve", "improvements")):

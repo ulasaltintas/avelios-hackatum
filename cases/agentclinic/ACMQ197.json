@@ -32,7 +32,8 @@
         "syncope",
         "sports",
         "baseball"
-      ]
+      ],
+      "key_label": "Sudden loss of consciousness during activity"
     },
     {
       "id": "no_history_of_trauma",
@@ -59,7 +60,8 @@
         "CPR",
         "consciousness",
         "emergency"
-      ]
+      ],
+      "key_label": "Regained consciousness after CPR"
     },
     {
       "id": "no_neurological_problems",
@@ -206,11 +208,12 @@
   },
   "key_points": [
     {
-      "label": "Loss and recovery of consciousness",
+      "label": "Collapse and resuscitation",
       "fact_ids": [
         "sudden_loss_of_consciousness",
         "regained_consciousness_after_cpr"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

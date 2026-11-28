@@ -23,7 +23,8 @@
       "lay": "I've just been feeling really short of breath for the last couple days.",
       "source_quote": "I've just been feeling really short of breath really rundown.",
       "importance": "key",
-      "key_reason": "Shortness of breath is a key presenting symptom that can indicate a viral lower respiratory tract infection and helps define the acuity and severity."
+      "key_reason": "Shortness of breath is a key presenting symptom that can indicate a viral lower respiratory tract infection and helps define the acuity and severity.",
+      "key_label": "Shortness of breath: last couple days"
     },
     {
       "id": "fatigue_duration",
@@ -53,7 +54,8 @@
       "lay": "I felt really hot yesterday.",
       "source_quote": "I felt I think I felt really hot yesterday.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral infection and helps distinguish infectious from non-infectious causes."
+      "key_reason": "Fever is a cardinal symptom of viral infection and helps distinguish infectious from non-infectious causes.",
+      "key_label": "Felt hot yesterday"
     },
     {
       "id": "loss_of_appetite",
@@ -69,7 +71,8 @@
       "lay": "I couldn't really taste my breakfast.",
       "source_quote": "I couldn't really taste my breakfast.",
       "importance": "key",
-      "key_reason": "Loss of taste is a discriminating feature, particularly suggestive of certain viral infections such as COVID-19, and helps differentiate from other respiratory illnesses."
+      "key_reason": "Loss of taste is a discriminating feature, particularly suggestive of certain viral infections such as COVID-19, and helps differentiate from other respiratory illnesses.",
+      "key_label": "Loss of taste at breakfast"
     },
     {
       "id": "loss_of_smell",
@@ -78,7 +81,8 @@
       "lay": "Yeah, kind of.",
       "source_quote": "I haven't thought about it too hard, but yeah, kind of.",
       "importance": "key",
-      "key_reason": "Loss of smell is a discriminating symptom that is strongly associated with viral infections like COVID-19 and less common in other respiratory conditions."
+      "key_reason": "Loss of smell is a discriminating symptom that is strongly associated with viral infections like COVID-19 and less common in other respiratory conditions.",
+      "key_label": "Decreased sense of smell"
     },
     {
       "id": "dry_cough",
@@ -171,7 +175,8 @@
       "lay": "My grandson has a cold.",
       "source_quote": "my grandson has a cold.",
       "importance": "key",
-      "key_reason": "Recent exposure to a sick grandchild is a decisive risk factor for acquiring a viral infection."
+      "key_reason": "Recent exposure to a sick grandchild is a decisive risk factor for acquiring a viral infection.",
+      "key_label": "Exposure: grandson with a cold"
     },
     {
       "id": "no_travel",
@@ -319,5 +324,6 @@
         "exposure_to_sick_person"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -25,7 +25,8 @@
       "lay": "The pain's just right in the lower back.",
       "source_quote": "So the pain's just right in the in the lower back.",
       "importance": "key",
-      "key_reason": "Precise localization of pain to the lower back is essential to identify the anatomical region involved and is the starting point for diagnosing lumbar radiculopathy."
+      "key_reason": "Precise localization of pain to the lower back is essential to identify the anatomical region involved and is the starting point for diagnosing lumbar radiculopathy.",
+      "key_label": "Low back pain: localized to lower back"
     },
     {
       "id": "low_back_pain_onset",
@@ -62,7 +63,8 @@
       "lay": "I also feel the pain into my right leg.",
       "source_quote": "I also feel the pain uh into my right leg.",
       "importance": "key",
-      "key_reason": "Radiation of pain into the right leg is a key discriminating feature that suggests nerve root involvement, distinguishing radiculopathy from simple mechanical back pain."
+      "key_reason": "Radiation of pain into the right leg is a key discriminating feature that suggests nerve root involvement, distinguishing radiculopathy from simple mechanical back pain.",
+      "key_label": "Pain radiates into right leg"
     },
     {
       "id": "right_leg_pain_character",
@@ -176,7 +178,8 @@
       "lay": "No numbness or tingling.",
       "source_quote": "Uh no numbness or tingling.",
       "importance": "key",
-      "key_reason": "Absence of numbness is important to rule out significant nerve root compression or evolving neurological deficit."
+      "key_reason": "Absence of numbness is important to rule out significant nerve root compression or evolving neurological deficit.",
+      "key_label": "No numbness or tingling"
     },
     {
       "id": "no_muscle_weakness",
@@ -185,7 +188,8 @@
       "lay": "No muscle weakness.",
       "source_quote": "Uh no muscle weakness.",
       "importance": "key",
-      "key_reason": "No muscle weakness helps exclude severe or progressive neurological compromise, which would require urgent intervention."
+      "key_reason": "No muscle weakness helps exclude severe or progressive neurological compromise, which would require urgent intervention.",
+      "key_label": "No muscle weakness"
     },
     {
       "id": "no_erectile_dysfunction",
@@ -201,7 +205,8 @@
       "lay": "I haven't had any problems with bowel or bladder incontinence.",
       "source_quote": "Uh no, I haven't had any problems with bowel or bladder incontinence.",
       "importance": "key",
-      "key_reason": "No bowel or bladder incontinence is crucial to rule out cauda equina syndrome, a surgical emergency that can present with lumbar radiculopathy symptoms."
+      "key_reason": "No bowel or bladder incontinence is crucial to rule out cauda equina syndrome, a surgical emergency that can present with lumbar radiculopathy symptoms.",
+      "key_label": "No bowel or bladder incontinence"
     },
     {
       "id": "type_2_diabetes",
@@ -346,24 +351,20 @@
   },
   "key_points": [
     {
-      "label": "Low back pain with leg radiation",
+      "label": "Low back pain radiating to right leg",
       "fact_ids": [
         "low_back_pain_location",
         "low_back_pain_radiation"
       ]
     },
     {
-      "label": "No numbness or weakness",
+      "label": "No numbness, weakness, or incontinence",
       "fact_ids": [
         "no_numbness",
-        "no_muscle_weakness"
-      ]
-    },
-    {
-      "label": "No bowel or bladder incontinence",
-      "fact_ids": [
+        "no_muscle_weakness",
         "no_incontinence"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

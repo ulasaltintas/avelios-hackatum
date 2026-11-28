@@ -32,7 +32,8 @@
         "headache",
         "onset",
         "job change"
-      ]
+      ],
+      "key_label": "Headache onset: after changing jobs"
     },
     {
       "id": "headache_character",
@@ -45,7 +46,8 @@
         "headache",
         "location",
         "frontal"
-      ]
+      ],
+      "key_label": "Headache character: frontal, non-radiating"
     },
     {
       "id": "headache_nausea",
@@ -58,7 +60,8 @@
         "headache",
         "nausea",
         "symptoms"
-      ]
+      ],
+      "key_label": "Headache nausea: mild"
     },
     {
       "id": "appetite_loss",
@@ -71,7 +74,8 @@
         "appetite",
         "loss",
         "eating"
-      ]
+      ],
+      "key_label": "Appetite: reduced"
     },
     {
       "id": "weight_loss",
@@ -84,7 +88,8 @@
         "weight",
         "loss",
         "unintentional"
-      ]
+      ],
+      "key_label": "Weight loss: 5 pounds unintentionally"
     },
     {
       "id": "palpitations",
@@ -97,7 +102,8 @@
         "palpitations",
         "heart",
         "symptoms"
-      ]
+      ],
+      "key_label": "Palpitations"
     },
     {
       "id": "short_breath",
@@ -202,7 +208,7 @@
   },
   "key_points": [
     {
-      "label": "Headache features and associated nausea",
+      "label": "Headache features",
       "fact_ids": [
         "headache_onset",
         "headache_character",
@@ -210,7 +216,7 @@
       ]
     },
     {
-      "label": "Appetite loss and weight loss",
+      "label": "Appetite and weight loss",
       "fact_ids": [
         "appetite_loss",
         "weight_loss"
@@ -222,5 +228,6 @@
         "palpitations"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

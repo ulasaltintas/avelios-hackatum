@@ -23,7 +23,8 @@
       "lay": "I had a fall just waking up coming down the stairs.",
       "source_quote": "I had a fall just waking up coming down the stairs.",
       "importance": "key",
-      "key_reason": "A fall is the classic precipitating event for a hip fracture, especially in older adults."
+      "key_reason": "A fall is the classic precipitating event for a hip fracture, especially in older adults.",
+      "key_label": "Fall while descending stairs"
     },
     {
       "id": "fall_time",
@@ -39,7 +40,8 @@
       "lay": "It's the right hip.",
       "source_quote": "It's the right hip.",
       "importance": "key",
-      "key_reason": "Severe, localized pain in the hip is a defining feature of hip fracture."
+      "key_reason": "Severe, localized pain in the hip is a defining feature of hip fracture.",
+      "key_label": "Right hip pain"
     },
     {
       "id": "pain_severity",
@@ -69,7 +71,8 @@
       "lay": "I can't even put any weight on it.",
       "source_quote": "I can't even put any weight on it.",
       "importance": "key",
-      "key_reason": "Inability to bear weight on the affected leg is a key feature of hip fracture and helps distinguish it from less severe injuries."
+      "key_reason": "Inability to bear weight on the affected leg is a key feature of hip fracture and helps distinguish it from less severe injuries.",
+      "key_label": "Unable to bear weight on right leg"
     },
     {
       "id": "swelling",
@@ -288,7 +291,8 @@
       "lay": "I think it's a bit, but look at it a bit, like outward turning.",
       "source_quote": "I think it's a bit, but look at it a bit, like outward turning.",
       "importance": "key",
-      "key_reason": "External rotation of the affected leg is a classic sign of hip fracture and helps differentiate it from soft tissue injuries."
+      "key_reason": "External rotation of the affected leg is a classic sign of hip fracture and helps differentiate it from soft tissue injuries.",
+      "key_label": "Right leg outward turning"
     },
     {
       "id": "difficulty_standing",
@@ -359,14 +363,10 @@
       "label": "Right hip pain and function",
       "fact_ids": [
         "right_hip_pain",
-        "weight_bearing"
-      ]
-    },
-    {
-      "label": "Right leg outward turning",
-      "fact_ids": [
+        "weight_bearing",
         "outward_turning_leg"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

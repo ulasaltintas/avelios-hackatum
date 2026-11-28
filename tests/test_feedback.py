@@ -112,7 +112,7 @@ class ChecklistTests(unittest.TestCase):
                        summarises={"rating": "no", "evidence_turns": [3], "comment": "x"})
         result = by_id(evaluate_session(FakeClient(items), "m", HISTORY))
         self.assertEqual("no", result["greets_introduces"]["rating"])
-        self.assertIn("Not counted: no example", result["greets_introduces"]["comment"])
+        self.assertEqual("No clear example of this was found in your questions.", result["greets_introduces"]["comment"])
         self.assertEqual("no", result["timeline"]["rating"])
         self.assertEqual([5], result["empathy"]["evidence_turns"])  # deduplicated, patient turn dropped
         self.assertEqual([], result["summarises"]["evidence_turns"])  # a "no" on a once point cites nothing
@@ -161,6 +161,33 @@ class ChecklistTests(unittest.TestCase):
         self.assertEqual(("no", [3]), (item["rating"], item["evidence_turns"]))
         self.assertIn("dyspnoea, nocturnal", item["comment"])
         self.assertEqual(["dyspnoea", "nocturnal"], result["jargon_used"])
+
+    def test_naming_the_diagnosis_is_not_jargon(self):
+        history = [{"role": "doctor", "text": "What brings you in?"},
+                   {"role": "patient", "text": "Chest pain when I walk.", "emotion": "worried"},
+                   {"role": "doctor", "text": "I think this is angina, so we'll do some tests."}]
+        item = by_id(evaluate_session(FakeClient(), "m", history, diagnosis_names=["Stable angina", None]))["plain_language"]
+        self.assertEqual("yes", item["rating"])  # "angina" is the diagnosis's name
+        asked = history + [{"role": "patient", "text": "Okay.", "emotion": "neutral"},
+                           {"role": "doctor", "text": "Does the pain radiate? Any dyspnoea?"}]
+        result = evaluate_session(FakeClient(), "m", asked, diagnosis_names=["Stable angina", "angina"])
+        item = by_id(result)["plain_language"]
+        self.assertEqual(("no", [5]), (item["rating"], item["evidence_turns"]))  # asking with jargon still counts
+        self.assertEqual(["dyspnoea"], result["jargon_used"])
+
+    def test_model_objecting_only_to_the_diagnosis_name_is_overruled(self):
+        history = [{"role": "doctor", "text": "What brings you in?"},
+                   {"role": "patient", "text": "High blood pressure in his arm.", "emotion": "worried"},
+                   {"role": "doctor", "text": "I think he has coarctation of the aorta."}]
+        names = ["Coarctation of the aorta", "Coarctation of the aorta"]
+        only_name = answer(plain_language={"rating": "no", "evidence_turns": [3],
+                                           "comment": "You used the term 'Coarctation of the aorta' without explanation."})
+        item = by_id(evaluate_session(FakeClient(only_name), "m", history, diagnosis_names=names))["plain_language"]
+        self.assertEqual("yes", item["rating"])
+        other_term = answer(plain_language={"rating": "no", "evidence_turns": [3],
+                                            "comment": "You used 'aortic gradient' without explaining it."})
+        item = by_id(evaluate_session(FakeClient(other_term), "m", history, diagnosis_names=names))["plain_language"]
+        self.assertEqual("no", item["rating"])  # a different term still counts
 
     def test_counts(self):
         result = evaluate_session(FakeClient(), "m", HISTORY)  # everything yes except plain language
@@ -224,3 +251,133 @@ class KeyPointTests(unittest.TestCase):
         from feedback import coverage
         case = {"facts": self.CASE["facts"]}
         self.assertEqual(4, len(coverage(case, [])["key_points"]))
+
+
+class DiagnosisTests(unittest.TestCase):
+    TALK = [
+        {"role": "doctor", "text": "What brings you in?"},
+        {"role": "patient", "text": "I can't stop wheezing.", "emotion": "worried"},
+        {"role": "doctor", "text": "Do you have asthma?"},
+        {"role": "patient", "text": "Not that I know of.", "emotion": "neutral"},
+        {"role": "doctor", "text": "I think this sounds like asthma, so we'll try an inhaler.", "emotion": None},
+    ]
+
+    class Client:
+        def __init__(self, answer):
+            self.answer, self.calls = answer, []
+
+        def chat_json(self, model, messages, name, schema, temperature=0.7, max_tokens=None):
+            self.calls.append(name)
+            return self.answer, {"prompt_tokens": 500, "completion_tokens": 50}
+
+    def judge(self, answer, diagnosis="Asthma"):
+        from feedback import judge_diagnosis
+        return judge_diagnosis(self.Client(answer), "m", diagnosis, self.TALK)
+
+    def test_correct_with_evidence(self):
+        result = self.judge({"evidence_turns": [5], "stated": "asthma", "verdict": "correct", "explanation": "you named it."})
+        self.assertEqual(("correct", [5]), (result["verdict"], result["evidence_turns"]))
+        self.assertEqual("You named it.", result["explanation"])
+
+    def test_forgotten_turn_is_found_from_the_words(self):
+        result = self.judge({"evidence_turns": [], "stated": "sounds like asthma", "verdict": "correct", "explanation": "x"})
+        self.assertEqual([5], result["evidence_turns"])
+
+    def test_invented_diagnosis_does_not_count(self):
+        result = self.judge({"evidence_turns": [], "stated": "a chest infection", "verdict": "partly", "explanation": "x"})
+        self.assertEqual(("not_stated", ""), (result["verdict"], result["stated"]))
+
+    def test_a_question_cited_as_evidence_still_needs_a_stated_diagnosis(self):
+        result = self.judge({"evidence_turns": [3], "stated": "", "verdict": "correct", "explanation": "x"})
+        self.assertEqual("not_stated", result["verdict"])
+
+    def test_no_case_diagnosis_no_check(self):
+        self.assertIsNone(self.judge({}, diagnosis=None))
+
+    def test_minimum_conversation_length(self):
+        from feedback import MIN_STUDENT_TURNS
+        self.assertEqual(3, MIN_STUDENT_TURNS)
+
+
+class WrittenFeedbackTests(unittest.TestCase):
+    """The written feedback must agree with the verified checklist and diagnosis verdict."""
+
+    CASE = {"diagnosis": "Asthma", "facts": [
+        {"id": "f1", "category": "presenting", "clinical": "Wheeze at night", "importance": "key"}]}
+
+    def prompt(self, **kwargs):
+        from feedback import llm_feedback
+        client = FakeClient()
+        client.answer = {"strengths": [], "improvements": []}
+        llm_feedback(client, "m", self.CASE, DiagnosisTests.TALK, **kwargs)
+        system, user = (m["content"] for m in client.calls[0]["messages"])
+        return system, user
+
+    def test_checklist_and_verdict_are_in_the_prompt(self):
+        checklist = evaluate_session(FakeClient(answer(empathy={"rating": "no", "evidence_turns": [],
+                                                                "comment": "You did not respond to her worry."})),
+                                     "m", DiagnosisTests.TALK)
+        verdict = {"verdict": "partly", "stated": "a chest problem", "evidence_turns": [5]}
+        system, user = self.prompt(checklist=checklist, diagnosis_check=verdict)
+        failed = user.split("FAILED:")[1].split("\n\n")[0]
+        self.assertIn("Showed empathy: You did not respond to her worry.", failed)
+        self.assertNotIn("Showed empathy", user.split("PASSED:")[1].split("FAILED:")[0])
+        self.assertIn("Never praise a FAILED point", system)
+        self.assertIn('"a chest problem": only PARTLY right', user)
+        self.assertIn("Do not name the case diagnosis unless the verdict is CORRECT", system)
+
+    def test_without_results_the_prompt_is_unchanged(self):
+        system, user = self.prompt()
+        self.assertNotIn("checklist", system.lower())
+        self.assertNotIn("Communication checklist", user)
+
+
+class KeyOnlyCoverageTests(unittest.TestCase):
+    """assess_coverage(only_key=True): only the key facts are sent and checked; the rest stay live."""
+
+    CASE = {"case_id": "c", "facts": [
+        {"id": "k1", "category": "presenting", "clinical": "Wheeze at night", "importance": "key"},
+        {"id": "s1", "category": "social", "clinical": "Has a cat", "importance": "supporting"}]}
+    TALK = [{"role": "doctor", "text": "When is it worse?"}, {"role": "patient", "text": "I wheeze at night."}]
+
+    def run_check(self, only_key):
+        from feedback import assess_coverage
+        client = FakeClient()
+        client.answer = {"facts": [
+            {"id": "k1", "details": [{"detail": "wheeze at night", "said": True, "evidence": "I wheeze at night"}]},
+            {"id": "s1", "details": [{"detail": "has a cat", "said": True, "evidence": "I wheeze at night"}]}]}
+        assessment, _ = assess_coverage(client, "m", self.CASE, self.TALK, only_key=only_key)
+        return assessment, client.calls[0]["messages"][1]["content"]
+
+    def test_only_key_facts_are_sent_and_returned(self):
+        assessment, prompt = self.run_check(only_key=True)
+        self.assertIn("k1: Wheeze at night", prompt)
+        self.assertNotIn("Has a cat", prompt)
+        self.assertEqual({"k1"}, set(assessment))
+        self.assertEqual("covered", assessment["k1"]["status"])
+
+    def test_default_still_checks_every_fact(self):  # the team's scripts (replay_test.py) are unchanged
+        assessment, prompt = self.run_check(only_key=False)
+        self.assertIn("Has a cat", prompt)
+        self.assertEqual({"k1", "s1"}, set(assessment))
+
+
+class EvidenceCheckTests(unittest.TestCase):
+    def test_a_stray_word_far_away_does_not_spoil_a_close_quote(self):
+        from feedback import quote_found
+        line = "Just, she becomes pale sometimes and has episodes where she gets a bit blue."
+        self.assertTrue(quote_found("she has episodes where she gets a bit blue", [line]))
+        self.assertFalse(quote_found("she has episodes where she gets a bit blue three days", [line]))
+
+    def test_a_number_or_duration_needs_one_in_the_quote(self):
+        from feedback import assess_coverage
+        case = {"case_id": "c", "facts": [
+            {"id": "onset", "category": "presenting", "clinical": "Cough started three days ago", "importance": "key",
+             "lay": "It started three days ago."}]}
+        talk = [{"role": "doctor", "text": "What brings you in?"}, {"role": "patient", "text": "I've had some cough lately."}]
+        client = FakeClient()
+        client.answer = {"facts": [{"id": "onset", "details": [
+            {"detail": "cough started three days ago", "said": True, "evidence": "I've had some cough lately."}]}]}
+        assessment, _ = assess_coverage(client, "m", case, talk, only_key=True)
+        self.assertEqual("not_covered", assessment["onset"]["status"])
+        self.assertIn('meaning: "It started three days ago."', client.calls[0]["messages"][1]["content"])

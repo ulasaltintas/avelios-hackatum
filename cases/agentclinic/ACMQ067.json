@@ -31,7 +31,8 @@
         "sleep",
         "breathing",
         "episodes"
-      ]
+      ],
+      "key_label": "Apnea during sleep: occasional episodes"
     },
     {
       "id": "increased_apneic_frequency",
@@ -44,7 +45,8 @@
         "increased frequency",
         "apnea",
         "episodes"
-      ]
+      ],
+      "key_label": "Apneic episodes: increasing frequency"
     },
     {
       "id": "pale_conjunctiva",
@@ -70,7 +72,8 @@
         "premature",
         "birth",
         "placental insufficiency"
-      ]
+      ],
+      "key_label": "Premature birth: 32 weeks gestation"
     },
     {
       "id": "respiratory_support",
@@ -202,17 +205,18 @@
   },
   "key_points": [
     {
-      "label": "Sleep apnea episodes and frequency",
+      "label": "Sleep apnea episodes increasing",
       "fact_ids": [
         "apnea_in_sleep",
         "increased_apneic_frequency"
       ]
     },
     {
-      "label": "Premature birth history",
+      "label": "History of premature birth",
       "fact_ids": [
         "premature_birth"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

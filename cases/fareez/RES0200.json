@@ -25,7 +25,8 @@
       "lay": "I've just been really short of breath, even if I walk a little bit.",
       "source_quote": "So that's just in the last few days.",
       "importance": "key",
-      "key_reason": "Acute onset of shortness of breath is the key presenting symptom of a COPD exacerbation and must be established."
+      "key_reason": "Acute onset of shortness of breath is the key presenting symptom of a COPD exacerbation and must be established.",
+      "key_label": "Shortness of breath: last few days"
     },
     {
       "id": "cough_duration",
@@ -41,7 +42,8 @@
       "lay": "I've been coughing a lot more over the last week.",
       "source_quote": "Yeah, I've been coughing a lot more.",
       "importance": "key",
-      "key_reason": "Worsening of cough over the last week is a cardinal feature of a COPD exacerbation and helps distinguish it from stable COPD."
+      "key_reason": "Worsening of cough over the last week is a cardinal feature of a COPD exacerbation and helps distinguish it from stable COPD.",
+      "key_label": "Cough worsened: last week"
     },
     {
       "id": "cough_character",
@@ -50,7 +52,8 @@
       "lay": "It's been more yellow in color.",
       "source_quote": "but this past week it's been more yellow in color.",
       "importance": "key",
-      "key_reason": "Change in sputum character (yellow phlegm) is a defining feature of infective COPD exacerbation and guides management."
+      "key_reason": "Change in sputum character (yellow phlegm) is a defining feature of infective COPD exacerbation and guides management.",
+      "key_label": "Cough: yellow phlegm"
     },
     {
       "id": "no_hemoptysis",
@@ -87,7 +90,8 @@
       "lay": "I do have a COPD diagnosis which I was diagnosed with like a couple years ago, but this is this seems to be much worse.",
       "source_quote": "I do have a COPD diagnosis which I was diagnosed with like a couple years ago.",
       "importance": "key",
-      "key_reason": "A prior diagnosis of COPD is essential to confirm that this is an exacerbation rather than a new diagnosis or another cause of symptoms."
+      "key_reason": "A prior diagnosis of COPD is essential to confirm that this is an exacerbation rather than a new diagnosis or another cause of symptoms.",
+      "key_label": "COPD diagnosis: about five years ago"
     },
     {
       "id": "puffer_usage",
@@ -292,7 +296,8 @@
       "lay": "Probably half a pack a day.",
       "source_quote": "Probably half a pack a day.",
       "importance": "key",
-      "key_reason": "Ongoing smoking is a major risk factor for COPD exacerbations and is crucial for both diagnosis and management."
+      "key_reason": "Ongoing smoking is a major risk factor for COPD exacerbations and is crucial for both diagnosis and management.",
+      "key_label": "Smoking: half pack per day"
     },
     {
       "id": "alcohol_use",
@@ -368,14 +373,9 @@
   },
   "key_points": [
     {
-      "label": "Shortness of breath onset",
+      "label": "Breathing and cough symptoms",
       "fact_ids": [
-        "shortness_of_breath_onset"
-      ]
-    },
-    {
-      "label": "Cough worsening and sputum",
-      "fact_ids": [
+        "shortness_of_breath_onset",
         "cough_worsening_duration",
         "cough_character"
       ]
@@ -387,5 +387,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

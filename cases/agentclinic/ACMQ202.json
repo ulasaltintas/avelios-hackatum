@@ -30,7 +30,8 @@
         "weakness",
         "fatigue",
         "energy levels"
-      ]
+      ],
+      "key_label": "Generalized weakness: for last few months"
     },
     {
       "id": "unintentional_weight_loss",
@@ -43,7 +44,8 @@
         "weight loss",
         "diet",
         "exercise"
-      ]
+      ],
+      "key_label": "Unintentional weight loss: no change in diet or exercise"
     },
     {
       "id": "no_urinary_symptoms",
@@ -95,7 +97,8 @@
         "kidney disease",
         "family history",
         "concerns"
-      ]
+      ],
+      "key_label": "Family history of kidney disease: concerned about own risk"
     },
     {
       "id": "non_smoker",
@@ -196,14 +199,9 @@
   },
   "key_points": [
     {
-      "label": "Generalized weakness",
+      "label": "Generalized weakness and weight loss",
       "fact_ids": [
-        "generalized_weakness"
-      ]
-    },
-    {
-      "label": "Unintentional weight loss",
-      "fact_ids": [
+        "generalized_weakness",
         "unintentional_weight_loss"
       ]
     },
@@ -213,5 +211,6 @@
         "family_history_kidney_disease"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

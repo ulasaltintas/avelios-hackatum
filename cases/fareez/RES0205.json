@@ -23,7 +23,8 @@
       "lay": "I've had this cough for the past two weeks.",
       "source_quote": "I've had this cough for the past two weeks and it just doesn't go.",
       "importance": "key",
-      "key_reason": "A cough lasting two weeks is the defining feature of acute bronchitis and distinguishes it from shorter viral illnesses."
+      "key_reason": "A cough lasting two weeks is the defining feature of acute bronchitis and distinguishes it from shorter viral illnesses.",
+      "key_label": "Cough duration: two weeks"
     },
     {
       "id": "cough_duration_previous",
@@ -39,7 +40,8 @@
       "lay": "There was some mucus earlier on, but now it's a dry cough.",
       "source_quote": "There was some mucus um earlier on, but now it's it's all, it’s a dry cough.",
       "importance": "key",
-      "key_reason": "An initial productive cough with mucus is typical of acute bronchitis and helps differentiate it from other causes of cough such as asthma or post-nasal drip."
+      "key_reason": "An initial productive cough with mucus is typical of acute bronchitis and helps differentiate it from other causes of cough such as asthma or post-nasal drip.",
+      "key_label": "Initial cough: productive with mucus"
     },
     {
       "id": "cough_character_current",
@@ -48,7 +50,8 @@
       "lay": "Now it's a dry cough.",
       "source_quote": "Now, it's dry.",
       "importance": "key",
-      "key_reason": "A transition from productive to dry cough is characteristic of the natural course of acute bronchitis."
+      "key_reason": "A transition from productive to dry cough is characteristic of the natural course of acute bronchitis.",
+      "key_label": "Current cough: dry"
     },
     {
       "id": "cough_mucus_duration",
@@ -85,7 +88,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of difficulty breathing is important to rule out more serious conditions like pneumonia or acute asthma exacerbation."
+      "key_reason": "Absence of difficulty breathing is important to rule out more serious conditions like pneumonia or acute asthma exacerbation.",
+      "key_label": "Difficulty breathing: none"
     },
     {
       "id": "fever",
@@ -94,7 +98,8 @@
       "lay": "No.",
       "source_quote": "Uhm, no.",
       "importance": "key",
-      "key_reason": "Absence of fever helps distinguish acute bronchitis from pneumonia, which is more likely to present with fever."
+      "key_reason": "Absence of fever helps distinguish acute bronchitis from pneumonia, which is more likely to present with fever.",
+      "key_label": "Fever: none"
     },
     {
       "id": "sore_throat",
@@ -268,7 +273,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: 2 weeks, changed from productive to dry",
+      "label": "Cough: 2 weeks, productive to dry",
       "fact_ids": [
         "cough_duration",
         "cough_character_initial",
@@ -282,5 +287,6 @@
         "fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

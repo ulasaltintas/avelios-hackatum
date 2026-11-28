@@ -24,7 +24,8 @@
       "lay": "I've been experiencing double vision for a month.",
       "source_quote": "a 1-month history of experiencing double vision (diplopia)",
       "importance": "key",
-      "key_reason": "Diplopia is a classic presenting symptom of myasthenia gravis, especially with ocular involvement."
+      "key_reason": "Diplopia is a classic presenting symptom of myasthenia gravis, especially with ocular involvement.",
+      "key_label": "Double vision: 1 month"
     },
     {
       "id": "difficulty_climbing_stairs",
@@ -33,7 +34,8 @@
       "lay": "I have difficulty climbing stairs.",
       "source_quote": "difficulty in climbing stairs",
       "importance": "key",
-      "key_reason": "Proximal muscle weakness, such as difficulty climbing stairs, is a hallmark of myasthenia gravis."
+      "key_reason": "Proximal muscle weakness, such as difficulty climbing stairs, is a hallmark of myasthenia gravis.",
+      "key_label": "Difficulty climbing stairs"
     },
     {
       "id": "upper_limbs_weakness",
@@ -49,7 +51,8 @@
       "lay": "My symptoms tend to worsen after physical activity.",
       "source_quote": "these symptoms tend to worsen after physical activity",
       "importance": "key",
-      "key_reason": "Worsening of symptoms with activity (fatigability) is a key feature that distinguishes myasthenia gravis from other neuromuscular disorders."
+      "key_reason": "Worsening of symptoms with activity (fatigability) is a key feature that distinguishes myasthenia gravis from other neuromuscular disorders.",
+      "key_label": "Symptoms worsen with activity"
     },
     {
       "id": "symptoms_improve_with_rest",
@@ -58,7 +61,8 @@
       "lay": "My symptoms improve significantly after a few hours of rest.",
       "source_quote": "improve significantly after a few hours of rest",
       "importance": "key",
-      "key_reason": "Improvement of symptoms with rest is characteristic of myasthenia gravis and helps differentiate it from other causes of weakness."
+      "key_reason": "Improvement of symptoms with rest is characteristic of myasthenia gravis and helps differentiate it from other causes of weakness.",
+      "key_label": "Symptoms improve with rest"
     },
     {
       "id": "no_significant_past_medical_history",
@@ -179,18 +183,24 @@
   },
   "key_points": [
     {
-      "label": "Ocular and limb weakness",
+      "label": "Double vision for 1 month",
       "fact_ids": [
-        "double_vision_duration",
+        "double_vision_duration"
+      ]
+    },
+    {
+      "label": "Difficulty climbing stairs",
+      "fact_ids": [
         "difficulty_climbing_stairs"
       ]
     },
     {
-      "label": "Fatigability of symptoms",
+      "label": "Symptoms fluctuate with activity and rest",
       "fact_ids": [
         "symptoms_worsen_with_activity",
         "symptoms_improve_with_rest"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

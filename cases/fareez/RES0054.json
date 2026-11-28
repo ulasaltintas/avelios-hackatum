@@ -33,7 +33,8 @@
       "lay": "It's been going on for a couple of months.",
       "source_quote": "I've just been a little bit worried, that last the couple of months I've noticed that I've been getting more and more out of breath when I've been doing exercise.",
       "importance": "key",
-      "key_reason": "Chronic duration of shortness of breath is a defining feature of COPD and distinguishes it from acute causes."
+      "key_reason": "Chronic duration of shortness of breath is a defining feature of COPD and distinguishes it from acute causes.",
+      "key_label": "Shortness of breath duration: couple of months"
     },
     {
       "id": "shortness_of_breath_exertion",
@@ -49,7 +50,8 @@
       "lay": "The gunk that I bring up is yellow, sometimes a little brown.",
       "source_quote": "Uh, yellow, sometimes a little brown.",
       "importance": "key",
-      "key_reason": "A productive cough with yellow or brown phlegm is characteristic of chronic bronchitis, a major component of COPD."
+      "key_reason": "A productive cough with yellow or brown phlegm is characteristic of chronic bronchitis, a major component of COPD.",
+      "key_label": "Cough: yellow or brown phlegm"
     },
     {
       "id": "cough_morning",
@@ -58,7 +60,8 @@
       "lay": "Usually in the morning I just bring up a little bit of gunk.",
       "source_quote": "Usually in the morning I just bring up a little bit of gunk.",
       "importance": "key",
-      "key_reason": "Morning predominance of cough is typical of COPD and helps distinguish it from other causes of chronic cough."
+      "key_reason": "Morning predominance of cough is typical of COPD and helps distinguish it from other causes of chronic cough.",
+      "key_label": "Cough worse in morning"
     },
     {
       "id": "wheezing",
@@ -284,7 +287,8 @@
       "lay": "I was pretty much a pack a day. Maybe, well, when it was bad, 2 packs a day.",
       "source_quote": "I was pretty much a pack a day. Maybe, well, when it was bad, 2 packs a day.",
       "importance": "key",
-      "key_reason": "A long history of heavy smoking is the most important risk factor for developing COPD."
+      "key_reason": "A long history of heavy smoking is the most important risk factor for developing COPD.",
+      "key_label": "Smoking history: up to 2 packs a day"
     },
     {
       "id": "marijuana_use",
@@ -397,23 +401,24 @@
   },
   "key_points": [
     {
-      "label": "Chronic shortness of breath",
-      "fact_ids": [
-        "shortness_of_breath_duration"
-      ]
-    },
-    {
-      "label": "Productive morning cough",
+      "label": "Chronic cough with phlegm",
       "fact_ids": [
         "cough_character",
         "cough_morning"
       ]
     },
     {
-      "label": "Heavy past smoking",
+      "label": "Longstanding shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath_duration"
+      ]
+    },
+    {
+      "label": "Significant smoking history",
       "fact_ids": [
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

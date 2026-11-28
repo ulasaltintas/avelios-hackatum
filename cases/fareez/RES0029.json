@@ -25,7 +25,8 @@
       "lay": "It's like the whole pretty much the left side of my chest.",
       "source_quote": "I would say it's like the whole pretty much the left side of my chest.",
       "importance": "key",
-      "key_reason": "Pain localized to the left side of the chest helps focus the assessment on possible rib, lung, or cardiac injury from trauma."
+      "key_reason": "Pain localized to the left side of the chest helps focus the assessment on possible rib, lung, or cardiac injury from trauma.",
+      "key_label": "Chest pain: left side"
     },
     {
       "id": "chest_pain_onset",
@@ -41,7 +42,8 @@
       "lay": "I was riding my bicycle and just fell off.",
       "source_quote": "I actually was riding my bicycle and just fell off on, kind of just slipped.",
       "importance": "key",
-      "key_reason": "The pain was triggered by a fall from a bicycle, which is a clear traumatic event and essential for diagnosing chest trauma."
+      "key_reason": "The pain was triggered by a fall from a bicycle, which is a clear traumatic event and essential for diagnosing chest trauma.",
+      "key_label": "Pain triggered by fall from bicycle"
     },
     {
       "id": "chest_pain_character",
@@ -57,7 +59,8 @@
       "lay": "I'd say over the last two hours it's been getting worse.",
       "source_quote": "I'd say over the last two hours it's been getting worse.",
       "importance": "key",
-      "key_reason": "Increasing pain severity over two hours may indicate evolving or worsening injury, such as developing pneumothorax or internal bleeding."
+      "key_reason": "Increasing pain severity over two hours may indicate evolving or worsening injury, such as developing pneumothorax or internal bleeding.",
+      "key_label": "Pain severity increased over 2 hours"
     },
     {
       "id": "chest_pain_breathing",
@@ -66,7 +69,8 @@
       "lay": "If I try to take a deep breath it just really hurts.",
       "source_quote": "If I try to take a deep breath it just really hurts.",
       "importance": "key",
-      "key_reason": "Pain that worsens with deep breaths suggests pleuritic involvement, such as rib fracture or pneumothorax, distinguishing trauma-related pain from other causes."
+      "key_reason": "Pain that worsens with deep breaths suggests pleuritic involvement, such as rib fracture or pneumothorax, distinguishing trauma-related pain from other causes.",
+      "key_label": "Pain worse with deep breaths"
     },
     {
       "id": "shortness_of_breath",
@@ -75,7 +79,8 @@
       "lay": "I feel like I can't catch my breath.",
       "source_quote": "I feel like I can't catch my breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath after chest trauma is a red flag for serious complications like pneumothorax or pulmonary contusion."
+      "key_reason": "Shortness of breath after chest trauma is a red flag for serious complications like pneumothorax or pulmonary contusion.",
+      "key_label": "Shortness of breath"
     },
     {
       "id": "no_previous_chest_pain",
@@ -291,19 +296,20 @@
   },
   "key_points": [
     {
-      "label": "Chest pain: left side, post-fall, worsening",
+      "label": "Chest pain features and triggers",
       "fact_ids": [
         "chest_pain_location",
         "chest_pain_trigger",
-        "chest_pain_severity"
+        "chest_pain_severity",
+        "chest_pain_breathing"
       ]
     },
     {
-      "label": "Breathing: pain on deep breath, SOB",
+      "label": "Shortness of breath",
       "fact_ids": [
-        "chest_pain_breathing",
         "shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

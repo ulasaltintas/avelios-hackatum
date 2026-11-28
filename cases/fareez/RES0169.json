@@ -32,7 +32,8 @@
       "lay": "The fever started two days ago.",
       "source_quote": "I think the fever started two days ago.",
       "importance": "key",
-      "key_reason": "The onset of fever is essential to characterize the main complaint and helps distinguish acute viral infections from other causes."
+      "key_reason": "The onset of fever is essential to characterize the main complaint and helps distinguish acute viral infections from other causes.",
+      "key_label": "Fever onset: two days ago"
     },
     {
       "id": "fever_duration",
@@ -40,8 +41,8 @@
       "clinical": "Duration of fever",
       "lay": "I've had the fever for the last couple of days.",
       "source_quote": "I've been having uh, this fever, the last couple of days.",
-      "importance": "key",
-      "key_reason": "Duration of fever is key for assessing the likely etiology and severity of the illness."
+      "importance": "supporting",
+      "key_duplicate_of": "fever_onset"
     },
     {
       "id": "fever_severity",
@@ -64,7 +65,8 @@
       "lay": "The cough started four days ago.",
       "source_quote": "Cough started four days ago.",
       "importance": "key",
-      "key_reason": "Onset of cough is important as it helps define the syndrome and supports a viral respiratory infection."
+      "key_reason": "Onset of cough is important as it helps define the syndrome and supports a viral respiratory infection.",
+      "key_label": "Cough onset: four days ago"
     },
     {
       "id": "cough_character",
@@ -87,7 +89,8 @@
       "lay": "That started about four days ago as well, so about the same time as the cough.",
       "source_quote": "Yeah, yeah, sorry that started about four days ago as well, so about the same time as the cough.",
       "importance": "key",
-      "key_reason": "Onset of runny nose is a classic feature of viral upper respiratory tract infections and helps distinguish from other causes."
+      "key_reason": "Onset of runny nose is a classic feature of viral upper respiratory tract infections and helps distinguish from other causes.",
+      "key_label": "Runny nose onset: about four days ago"
     },
     {
       "id": "runny_nose_character",
@@ -267,23 +270,18 @@
   },
   "key_points": [
     {
-      "label": "Fever onset and duration",
+      "label": "Fever: started two days ago",
       "fact_ids": [
-        "fever_onset",
-        "fever_duration"
+        "fever_onset"
       ]
     },
     {
-      "label": "Cough onset",
+      "label": "Cough and runny nose: four days ago",
       "fact_ids": [
-        "cough_onset"
-      ]
-    },
-    {
-      "label": "Runny nose onset",
-      "fact_ids": [
+        "cough_onset",
         "runny_nose_onset"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

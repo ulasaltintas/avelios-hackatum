@@ -40,7 +40,8 @@
       "lay": "I guess it's throbbing.",
       "source_quote": "I guess it's throbbing.",
       "importance": "key",
-      "key_reason": "A throbbing headache is characteristic of migraine and helps distinguish it from other headache types."
+      "key_reason": "A throbbing headache is characteristic of migraine and helps distinguish it from other headache types.",
+      "key_label": "Headache character: throbbing"
     },
     {
       "id": "headache_severity",
@@ -56,7 +57,8 @@
       "lay": "I just feel like I need to vomit.",
       "source_quote": "I just feel like I need to vomit.",
       "importance": "key",
-      "key_reason": "Nausea (and vomiting) are common associated symptoms of migraine and support the diagnosis."
+      "key_reason": "Nausea (and vomiting) are common associated symptoms of migraine and support the diagnosis.",
+      "key_label": "Nausea: feels like vomiting"
     },
     {
       "id": "vomiting",
@@ -72,7 +74,8 @@
       "lay": "I noticed some zig-zag lines in my vision a few minutes before the headache started.",
       "source_quote": "I noticed some zig-zag lines in my vision a few minutes before the headache started.",
       "importance": "key",
-      "key_reason": "The presence of a visual aura (zig-zag lines) is a classic feature of migraine with aura and helps differentiate it from tension or cluster headaches."
+      "key_reason": "The presence of a visual aura (zig-zag lines) is a classic feature of migraine with aura and helps differentiate it from tension or cluster headaches.",
+      "key_label": "Visual aura: zig-zag lines before headache"
     },
     {
       "id": "blurred_vision",
@@ -88,7 +91,8 @@
       "lay": "The light's really hurting my eyes.",
       "source_quote": "the light's really hurting my eyes.",
       "importance": "key",
-      "key_reason": "Sensitivity to light is a key associated symptom of migraine and helps distinguish it from other causes of headache."
+      "key_reason": "Sensitivity to light is a key associated symptom of migraine and helps distinguish it from other causes of headache.",
+      "key_label": "Photophobia: light hurts eyes"
     },
     {
       "id": "no_fever",
@@ -125,7 +129,8 @@
       "lay": "My mum has migraines.",
       "source_quote": "My mum has, has migraines.",
       "importance": "key",
-      "key_reason": "A family history of migraines increases the likelihood of this diagnosis in the patient."
+      "key_reason": "A family history of migraines increases the likelihood of this diagnosis in the patient.",
+      "key_label": "Family history: mother has migraines"
     },
     {
       "id": "family_history_thyroid",
@@ -234,5 +239,6 @@
         "family_history_migraines"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

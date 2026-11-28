@@ -34,7 +34,8 @@
         "itchy",
         "upper extremities",
         "duration"
-      ]
+      ],
+      "key_label": "Pruritic rash on both upper extremities for 5 months"
     },
     {
       "id": "rash_worsening",
@@ -47,7 +48,8 @@
         "rash",
         "worsening",
         "resolved"
-      ]
+      ],
+      "key_label": "Rash occasionally worsens, never fully resolves"
     },
     {
       "id": "no_recent_illnesses",
@@ -207,14 +209,10 @@
     {
       "label": "Chronic pruritic rash",
       "fact_ids": [
-        "pruritic_rash_duration"
-      ]
-    },
-    {
-      "label": "Rash occasionally worsens",
-      "fact_ids": [
+        "pruritic_rash_duration",
         "rash_worsening"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

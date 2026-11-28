@@ -23,7 +23,8 @@
       "lay": "I've been coughing for the past three days.",
       "source_quote": "I've been coughing for the past three days and it I can't seem to stop.",
       "importance": "key",
-      "key_reason": "The duration of cough (three days) is essential to characterize the acute nature of the illness, supporting a viral etiology."
+      "key_reason": "The duration of cough (three days) is essential to characterize the acute nature of the illness, supporting a viral etiology.",
+      "key_label": "Cough: three days"
     },
     {
       "id": "cough_character",
@@ -32,7 +33,8 @@
       "lay": "It's dry.",
       "source_quote": "No, it's it's dry.",
       "importance": "key",
-      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or other causes with productive cough."
+      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or other causes with productive cough.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "cough_severity",
@@ -55,7 +57,8 @@
       "lay": "I even feel hot like I have a fever or something.",
       "source_quote": "now I even feel hot like I have a fever or something.",
       "importance": "key",
-      "key_reason": "The acute onset of fever is a key feature of viral infections and helps define the timeline of illness."
+      "key_reason": "The acute onset of fever is a key feature of viral infections and helps define the timeline of illness.",
+      "key_label": "Fever: started today"
     },
     {
       "id": "fever_duration",
@@ -162,7 +165,8 @@
       "lay": "Um no, no chest pain no.",
       "source_quote": "Um no, no chest pain no.",
       "importance": "key",
-      "key_reason": "No chest pain helps exclude pneumonia or other serious causes of cough and fever."
+      "key_reason": "No chest pain helps exclude pneumonia or other serious causes of cough and fever.",
+      "key_label": "No chest pain"
     },
     {
       "id": "no_shortness_of_breath",
@@ -171,7 +175,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement or complications."
+      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement or complications.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_wheezing",
@@ -264,7 +269,8 @@
       "lay": "My husband has been throwing up for the past two days and I think he was feeling a little hot too.",
       "source_quote": "My husband has been throwing up for the past two days and I think he was feeling a little hot too.",
       "importance": "key",
-      "key_reason": "Recent illness in a close contact (husband) increases the likelihood of a transmissible viral infection."
+      "key_reason": "Recent illness in a close contact (husband) increases the likelihood of a transmissible viral infection.",
+      "key_label": "Husband: vomiting and fever, two days"
     },
     {
       "id": "no_husband_assessment",
@@ -358,7 +364,7 @@
   },
   "key_points": [
     {
-      "label": "Cough and fever",
+      "label": "Cough and fever details",
       "fact_ids": [
         "cough_duration",
         "cough_character",
@@ -373,10 +379,11 @@
       ]
     },
     {
-      "label": "Family member unwell",
+      "label": "Household contact unwell",
       "fact_ids": [
         "husband_sick"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

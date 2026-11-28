@@ -32,7 +32,8 @@
       "lay": "It's just at the base of my thumb.",
       "source_quote": "P: It's just at the base of my thumb.",
       "importance": "key",
-      "key_reason": "Pain at the base of the thumb is the classic location for De Quervain's tenosynovitis and distinguishes it from other hand conditions."
+      "key_reason": "Pain at the base of the thumb is the classic location for De Quervain's tenosynovitis and distinguishes it from other hand conditions.",
+      "key_label": "Pain location: base of thumb"
     },
     {
       "id": "left_hand_pain_character",
@@ -69,7 +70,8 @@
       "lay": "I do a lot of work at the computer.",
       "source_quote": "P: So I do a lot of work at the computer.",
       "importance": "key",
-      "key_reason": "Repetitive hand movements, such as those involved in computer work, are a known risk factor for developing De Quervain's tenosynovitis."
+      "key_reason": "Repetitive hand movements, such as those involved in computer work, are a known risk factor for developing De Quervain's tenosynovitis.",
+      "key_label": "Repetitive computer work"
     },
     {
       "id": "left_hand_dominance",
@@ -155,7 +157,8 @@
       "lay": "It's just when I'm moving the thumb.",
       "source_quote": "P: It's just when I'm moving the thumb.",
       "importance": "key",
-      "key_reason": "Pain specifically with thumb movement is a hallmark of De Quervain's and helps differentiate it from other causes of hand pain."
+      "key_reason": "Pain specifically with thumb movement is a hallmark of De Quervain's and helps differentiate it from other causes of hand pain.",
+      "key_label": "Pain with thumb movement"
     },
     {
       "id": "no_pain_with_wrist_rotation",
@@ -171,7 +174,8 @@
       "lay": "Yes, that is very painful.",
       "source_quote": "P: Yes, that is very painful.",
       "importance": "key",
-      "key_reason": "Pain on ulnar deviation (Finkelstein's test) is highly specific for De Quervain's tenosynovitis."
+      "key_reason": "Pain on ulnar deviation (Finkelstein's test) is highly specific for De Quervain's tenosynovitis.",
+      "key_label": "Pain with ulnar deviation"
     },
     {
       "id": "pmh_none_known",
@@ -247,7 +251,7 @@
   },
   "key_points": [
     {
-      "label": "Thumb and wrist pain features",
+      "label": "Thumb base pain and movement",
       "fact_ids": [
         "left_hand_pain_location",
         "pain_with_thumb_movement",
@@ -260,5 +264,6 @@
         "repetitive_work_computer"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

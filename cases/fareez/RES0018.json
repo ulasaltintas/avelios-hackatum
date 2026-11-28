@@ -23,7 +23,8 @@
       "lay": "The cough started a few days ago.",
       "source_quote": "I've just been having this this cough over the last few days.",
       "importance": "key",
-      "key_reason": "The acute onset of cough is essential to establish the presenting complaint and its timeline, which is typical for viral respiratory infections."
+      "key_reason": "The acute onset of cough is essential to establish the presenting complaint and its timeline, which is typical for viral respiratory infections.",
+      "key_label": "Cough onset: a few days ago"
     },
     {
       "id": "dry_cough",
@@ -32,7 +33,8 @@
       "lay": "It's been pretty much like a dry cough.",
       "source_quote": "No, not really. It's been pretty much like a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is characteristic of many viral infections and helps distinguish from bacterial or other causes that often produce sputum."
+      "key_reason": "A dry cough is characteristic of many viral infections and helps distinguish from bacterial or other causes that often produce sputum.",
+      "key_label": "Dry cough, no phlegm"
     },
     {
       "id": "cough_duration",
@@ -90,7 +92,8 @@
       "lay": "I can't really taste my food.",
       "source_quote": "I definitely notice I can't really taste my food.",
       "importance": "key",
-      "key_reason": "Loss of taste is a discriminating symptom, particularly suggestive of certain viral infections such as COVID-19, and is uncommon in most other respiratory illnesses."
+      "key_reason": "Loss of taste is a discriminating symptom, particularly suggestive of certain viral infections such as COVID-19, and is uncommon in most other respiratory illnesses.",
+      "key_label": "Loss of taste"
     },
     {
       "id": "no_phlegm",
@@ -260,7 +263,8 @@
       "lay": "One of my coworkers was coughing just last week.",
       "source_quote": "One of my coworkers was coughing just last week.",
       "importance": "key",
-      "key_reason": "Recent exposure to a symptomatic coworker is a decisive risk factor for acquiring a viral infection."
+      "key_reason": "Recent exposure to a symptomatic coworker is a decisive risk factor for acquiring a viral infection.",
+      "key_label": "Coworker had symptoms last week"
     },
     {
       "id": "no_travel",
@@ -368,7 +372,7 @@
   },
   "key_points": [
     {
-      "label": "Cough onset and character",
+      "label": "Cough: recent onset, dry",
       "fact_ids": [
         "cough_onset",
         "dry_cough"
@@ -381,10 +385,11 @@
       ]
     },
     {
-      "label": "Exposure to symptomatic coworker",
+      "label": "Exposure: coworker had symptoms",
       "fact_ids": [
         "coworker_symptoms"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

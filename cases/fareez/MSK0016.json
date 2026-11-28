@@ -116,7 +116,8 @@
       "lay": "Yeah, it's just the uh my thumb index finger and ring finger.",
       "source_quote": "Yeah, it's just the uh my thumb index finger and ring finger.",
       "importance": "key",
-      "key_reason": "Numbness affecting the thumb, index, and part of the ring finger is classic for median nerve distribution and distinguishes carpal tunnel syndrome from other neuropathies."
+      "key_reason": "Numbness affecting the thumb, index, and part of the ring finger is classic for median nerve distribution and distinguishes carpal tunnel syndrome from other neuropathies.",
+      "key_label": "Numbness: thumb, index, and part of ring finger"
     },
     {
       "id": "muscle_weakness",
@@ -216,7 +217,8 @@
       "lay": "Um I have hypothyroidism, so I take um like uh thyroxine for that.",
       "source_quote": "Um I have hypothyroidism, so I take um like uh thyroxine for that.",
       "importance": "key",
-      "key_reason": "Hypothyroidism is a known risk factor for carpal tunnel syndrome and must be identified in the history."
+      "key_reason": "Hypothyroidism is a known risk factor for carpal tunnel syndrome and must be identified in the history.",
+      "key_label": "History of hypothyroidism"
     },
     {
       "id": "thyroid_medication",
@@ -365,7 +367,8 @@
       "lay": "Maybe uh a little less muscle bulk on the, like where my thumb is.",
       "source_quote": "Um maybe uh a little less muscle bulk on the, like where my thumb is.",
       "importance": "key",
-      "key_reason": "Atrophy of the hand muscles is a red flag indicating possible chronic or severe median nerve compression requiring urgent attention."
+      "key_reason": "Atrophy of the hand muscles is a red flag indicating possible chronic or severe median nerve compression requiring urgent attention.",
+      "key_label": "Slight atrophy at left thumb base"
     },
     {
       "id": "pain_elbows",
@@ -409,7 +412,8 @@
       "lay": "I do, yeah.",
       "source_quote": "I do, yeah.",
       "importance": "key",
-      "key_reason": "Positive Tinel's and Phalen's signs are specific clinical tests that support the diagnosis of carpal tunnel syndrome."
+      "key_reason": "Positive Tinel's and Phalen's signs are specific clinical tests that support the diagnosis of carpal tunnel syndrome.",
+      "key_label": "Positive Tinel's and Phalen's signs"
     },
     {
       "id": "other_allergies",
@@ -438,16 +442,16 @@
   },
   "key_points": [
     {
-      "label": "Nocturnal symptoms and hand atrophy",
+      "label": "Nocturnal symptoms",
       "fact_ids": [
-        "symptoms_waking_night",
-        "left_hand_atrophy"
+        "symptoms_waking_night"
       ]
     },
     {
-      "label": "Numbness in median nerve distribution",
+      "label": "Sensory and motor hand changes",
       "fact_ids": [
-        "numbness_fingers"
+        "numbness_fingers",
+        "left_hand_atrophy"
       ]
     },
     {
@@ -457,10 +461,11 @@
       ]
     },
     {
-      "label": "History of hypothyroidism",
+      "label": "Relevant medical history",
       "fact_ids": [
         "hypothyroidism"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

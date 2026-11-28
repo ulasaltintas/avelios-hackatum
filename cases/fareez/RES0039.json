@@ -30,7 +30,8 @@
       "lay": "I've had it for about four weeks.",
       "source_quote": "Uhm, I've had it for uhm, yeah, about about four weeks.",
       "importance": "key",
-      "key_reason": "A cough lasting more than two to three weeks is a key feature of pulmonary tuberculosis and distinguishes it from most acute respiratory infections."
+      "key_reason": "A cough lasting more than two to three weeks is a key feature of pulmonary tuberculosis and distinguishes it from most acute respiratory infections.",
+      "key_label": "Cough: four weeks"
     },
     {
       "id": "cough_character",
@@ -53,7 +54,8 @@
       "lay": "I coughed up some phlegm and there was some blood in it.",
       "source_quote": "I coughed up some phlegm and there was some blood in it.",
       "importance": "key",
-      "key_reason": "Hemoptysis (blood in sputum) is a classic and potentially serious sign of pulmonary tuberculosis and must be specifically elicited."
+      "key_reason": "Hemoptysis (blood in sputum) is a classic and potentially serious sign of pulmonary tuberculosis and must be specifically elicited.",
+      "key_label": "Blood in sputum: this morning"
     },
     {
       "id": "blood_in_sputum_frequency",
@@ -90,7 +92,8 @@
       "lay": "I've been having ah, so fevers throughout the day.",
       "source_quote": "Yeah, I've been having ah, so fevers throughout the day.",
       "importance": "key",
-      "key_reason": "Fever, especially when persistent, is a key systemic symptom of tuberculosis and supports the diagnosis."
+      "key_reason": "Fever, especially when persistent, is a key systemic symptom of tuberculosis and supports the diagnosis.",
+      "key_label": "Fever: throughout the day"
     },
     {
       "id": "night_sweats",
@@ -99,7 +102,8 @@
       "lay": "I've what woke up soaked.",
       "source_quote": "Uhm, also a few times this past week, I've what woke up soaked.",
       "importance": "key",
-      "key_reason": "Night sweats are a hallmark systemic symptom of tuberculosis and help distinguish it from other causes of chronic cough."
+      "key_reason": "Night sweats are a hallmark systemic symptom of tuberculosis and help distinguish it from other causes of chronic cough.",
+      "key_label": "Night sweats: a few times this week"
     },
     {
       "id": "fatigue",
@@ -171,7 +175,8 @@
       "lay": "I think I'm down like 15 pounds since the summer time, which is great.",
       "source_quote": "Yeah, I think I'm down like 15 pounds since the summer time, which is great.",
       "importance": "key",
-      "key_reason": "Unintentional weight loss is a classic constitutional symptom of tuberculosis and is important for diagnosis."
+      "key_reason": "Unintentional weight loss is a classic constitutional symptom of tuberculosis and is important for diagnosis.",
+      "key_label": "Weight loss: 15 pounds since summer"
     },
     {
       "id": "appendix_surgery",
@@ -321,10 +326,11 @@
       ]
     },
     {
-      "label": "Unintentional weight loss",
+      "label": "Significant weight loss",
       "fact_ids": [
         "weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

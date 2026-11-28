@@ -23,7 +23,8 @@
       "lay": "I've had this cough ongoing for a couple of months now.",
       "source_quote": "I've had this cough ongoing for a couple of months now, uhm, and recently I've started to notice some blood.",
       "importance": "key",
-      "key_reason": "A chronic cough lasting six months is a cardinal presenting symptom of lung cancer and is essential to establish the chronicity and seriousness of the complaint."
+      "key_reason": "A chronic cough lasting six months is a cardinal presenting symptom of lung cancer and is essential to establish the chronicity and seriousness of the complaint.",
+      "key_label": "Cough duration: ongoing for a couple of months"
     },
     {
       "id": "cough_type",
@@ -39,7 +40,8 @@
       "lay": "I would say, maybe two or three teaspoons.",
       "source_quote": "I would say, maybe two or three teaspoons.",
       "importance": "key",
-      "key_reason": "Coughing up blood (hemoptysis) is a classic red flag for lung cancer and must be specifically elicited as it strongly suggests a malignant or serious pulmonary process."
+      "key_reason": "Coughing up blood (hemoptysis) is a classic red flag for lung cancer and must be specifically elicited as it strongly suggests a malignant or serious pulmonary process.",
+      "key_label": "Hemoptysis: two or three teaspoons daily"
     },
     {
       "id": "cough_constant",
@@ -90,7 +92,8 @@
       "lay": "I've lost some weight over the last few months.",
       "source_quote": "I've lost some weight over the last few months.",
       "importance": "key",
-      "key_reason": "Unintentional weight loss is a key systemic red flag for malignancy, including lung cancer, and indicates possible advanced disease."
+      "key_reason": "Unintentional weight loss is a key systemic red flag for malignancy, including lung cancer, and indicates possible advanced disease.",
+      "key_label": "Weight loss: over the last few months"
     },
     {
       "id": "weight_loss_amount",
@@ -120,7 +123,8 @@
       "lay": "I started smoking when I was probably fifteen.",
       "source_quote": "I started smoking when I was probably fifteen.",
       "importance": "key",
-      "key_reason": "A long history of heavy smoking is the most significant risk factor for lung cancer and must be established in the history."
+      "key_reason": "A long history of heavy smoking is the most significant risk factor for lung cancer and must be established in the history.",
+      "key_label": "Smoking history: started at age 15"
     },
     {
       "id": "smoking_attempts_to_quit",
@@ -253,23 +257,24 @@
   },
   "key_points": [
     {
-      "label": "Cough and haemoptysis",
+      "label": "Cough and hemoptysis",
       "fact_ids": [
         "cough_duration",
         "blood_in_cough"
       ]
     },
     {
-      "label": "Unintentional weight loss",
+      "label": "Weight loss",
       "fact_ids": [
         "weight_loss"
       ]
     },
     {
-      "label": "Long-term smoking history",
+      "label": "Smoking history",
       "fact_ids": [
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

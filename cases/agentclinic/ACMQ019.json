@@ -31,7 +31,8 @@
         "duration",
         "onset",
         "severity"
-      ]
+      ],
+      "key_label": "Vaginal bleeding: past hour"
     },
     {
       "id": "abdominal_pain_severity",
@@ -44,7 +45,8 @@
         "abdominal pain",
         "severity",
         "character"
-      ]
+      ],
+      "key_label": "Abdominal pain: severe"
     },
     {
       "id": "contractions_stopped",
@@ -57,7 +59,8 @@
         "contractions",
         "cessation",
         "bleeding"
-      ]
+      ],
+      "key_label": "Contractions stopped when bleeding began"
     },
     {
       "id": "previous_cesarean_section",
@@ -192,10 +195,11 @@
       ]
     },
     {
-      "label": "Contractions stopped",
+      "label": "Contractions stopped with bleeding",
       "fact_ids": [
         "contractions_stopped"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

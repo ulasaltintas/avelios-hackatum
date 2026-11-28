@@ -30,7 +30,8 @@
         "fatigue",
         "tiredness",
         "energy levels"
-      ]
+      ],
+      "key_label": "Fatigue: persistent"
     },
     {
       "id": "flank_pain",
@@ -43,7 +44,8 @@
         "flank pain",
         "side pain",
         "abdominal pain"
-      ]
+      ],
+      "key_label": "Flank pain"
     },
     {
       "id": "persistent_fever",
@@ -56,7 +58,8 @@
         "fever",
         "temperature",
         "illness"
-      ]
+      ],
+      "key_label": "Fever: persistent"
     },
     {
       "id": "resolved_rash",
@@ -213,7 +216,7 @@
   },
   "key_points": [
     {
-      "label": "Fatigue",
+      "label": "Persistent fatigue",
       "fact_ids": [
         "fatigue"
       ]
@@ -230,5 +233,6 @@
         "persistent_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

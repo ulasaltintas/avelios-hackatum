@@ -34,7 +34,8 @@
         "duration",
         "progressive",
         "worsening"
-      ]
+      ],
+      "key_label": "Shortness of breath: worsening over 2 months"
     },
     {
       "id": "shortness_of_breath_at_rest",
@@ -48,7 +49,8 @@
         "rest",
         "activity",
         "exertion"
-      ]
+      ],
+      "key_label": "Shortness of breath at rest: absent"
     },
     {
       "id": "dry_cough",
@@ -179,7 +181,7 @@
   },
   "key_points": [
     {
-      "label": "Shortness of breath details",
+      "label": "Shortness of breath history",
       "fact_ids": [
         "shortness_of_breath_duration",
         "shortness_of_breath_at_rest"
@@ -191,5 +193,6 @@
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

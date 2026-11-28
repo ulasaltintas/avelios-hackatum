@@ -26,7 +26,8 @@
       "lay": "I removed a tick from behind my left knee.",
       "source_quote": "Yes I did, it was uh it was behind my left uh knee kind of in like the joint behind where it bends.",
       "importance": "key",
-      "key_reason": "A recent tick bite is the essential exposure for Lyme disease and must be established."
+      "key_reason": "A recent tick bite is the essential exposure for Lyme disease and must be established.",
+      "key_label": "Tick removal: behind left knee"
     },
     {
       "id": "tick_redness",
@@ -35,7 +36,8 @@
       "lay": "It's still kind of red and tender there.",
       "source_quote": "it's still kind of red and tender there.",
       "importance": "key",
-      "key_reason": "Redness and tenderness at the bite site are key early features of Lyme disease and help distinguish it from asymptomatic bites."
+      "key_reason": "Redness and tenderness at the bite site are key early features of Lyme disease and help distinguish it from asymptomatic bites.",
+      "key_label": "Redness and tenderness: behind left knee"
     },
     {
       "id": "tick_soreness",
@@ -51,7 +53,8 @@
       "lay": "I was hiking on Friday.",
       "source_quote": "I was hiking on Friday.",
       "importance": "key",
-      "key_reason": "Recent hiking in an endemic area is a decisive risk factor for tick exposure and Lyme disease."
+      "key_reason": "Recent hiking in an endemic area is a decisive risk factor for tick exposure and Lyme disease.",
+      "key_label": "Recent hiking"
     },
     {
       "id": "tick_previous_treatment",
@@ -225,17 +228,18 @@
   },
   "key_points": [
     {
-      "label": "Tick exposure and removal",
+      "label": "Tick bite and local reaction",
       "fact_ids": [
         "tick_removal",
-        "tick_hiking"
+        "tick_redness"
       ]
     },
     {
-      "label": "Redness and tenderness behind knee",
+      "label": "Recent hiking exposure",
       "fact_ids": [
-        "tick_redness"
+        "tick_hiking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

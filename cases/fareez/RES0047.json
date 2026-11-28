@@ -35,7 +35,8 @@
       "lay": "I've been short of breath and it's gotten worse over the last few days.",
       "source_quote": "P: I think the shortness of breath has gotten a bit worse over the um last few days.",
       "importance": "key",
-      "key_reason": "Acute worsening of breathlessness is a defining feature of a COPD exacerbation and helps distinguish it from stable COPD."
+      "key_reason": "Acute worsening of breathlessness is a defining feature of a COPD exacerbation and helps distinguish it from stable COPD.",
+      "key_label": "Shortness of breath worsened over 3 days"
     },
     {
       "id": "cough_duration",
@@ -44,7 +45,8 @@
       "lay": "I've had a cough now for a few years, but over this past three days it's gotten quite a bit worse.",
       "source_quote": "P: So I've had a cough now for a few years, um but over this past uh three days it's gotten quite a bit worse.",
       "importance": "key",
-      "key_reason": "A chronic cough that has acutely worsened is a hallmark of a COPD exacerbation and distinguishes it from other acute respiratory illnesses."
+      "key_reason": "A chronic cough that has acutely worsened is a hallmark of a COPD exacerbation and distinguishes it from other acute respiratory illnesses.",
+      "key_label": "Cough for years, worse past 3 days"
     },
     {
       "id": "cough_character",
@@ -60,7 +62,8 @@
       "lay": "The sputum I'm bringing up is greenish.",
       "source_quote": "P: Greenish.",
       "importance": "key",
-      "key_reason": "Change in sputum color (from clear/white to greenish) suggests an infective trigger for the exacerbation, which is a key feature of COPD exacerbations."
+      "key_reason": "Change in sputum color (from clear/white to greenish) suggests an infective trigger for the exacerbation, which is a key feature of COPD exacerbations.",
+      "key_label": "Sputum: greenish"
     },
     {
       "id": "sputum_blood",
@@ -153,7 +156,8 @@
       "lay": "I've been told I have COPD before.",
       "source_quote": "P: Um, well, I use uh these inhalers um and I think I've been told I have COPD before.",
       "importance": "key",
-      "key_reason": "A prior diagnosis of COPD is essential to diagnosing a COPD exacerbation, as it defines the underlying chronic disease."
+      "key_reason": "A prior diagnosis of COPD is essential to diagnosing a COPD exacerbation, as it defines the underlying chronic disease.",
+      "key_label": "History of COPD"
     },
     {
       "id": "high_blood_pressure",
@@ -197,7 +201,8 @@
       "lay": "I started when I was a teenager, so probably like 35.",
       "source_quote": "P: Uh well, I started when I was a teenager, so probably like 35.",
       "importance": "key",
-      "key_reason": "A long history of smoking is the primary risk factor for COPD and supports the diagnosis."
+      "key_reason": "A long history of smoking is the primary risk factor for COPD and supports the diagnosis.",
+      "key_label": "Smoking history: 35 years"
     },
     {
       "id": "alcohol_use",
@@ -365,15 +370,10 @@
   },
   "key_points": [
     {
-      "label": "Breathing and cough worsening",
+      "label": "Breathing and cough symptoms",
       "fact_ids": [
         "shortness_of_breath_onset",
-        "cough_duration"
-      ]
-    },
-    {
-      "label": "Green sputum",
-      "fact_ids": [
+        "cough_duration",
         "sputum_color"
       ]
     },
@@ -384,5 +384,6 @@
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

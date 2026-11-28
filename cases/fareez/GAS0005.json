@@ -26,7 +26,8 @@
       "lay": "It started around like I would say 3 days ago.",
       "source_quote": "so it started around like I would say 3 days ago",
       "importance": "key",
-      "key_reason": "Onset and nature of abdominal pain are essential to establish the main complaint and differentiate gastroenteritis from other causes of abdominal pain."
+      "key_reason": "Onset and nature of abdominal pain are essential to establish the main complaint and differentiate gastroenteritis from other causes of abdominal pain.",
+      "key_label": "Onset of abdominal pain: 3 days ago"
     },
     {
       "id": "vomiting_count",
@@ -35,7 +36,8 @@
       "lay": "In total he's vomited six times.",
       "source_quote": "he's vomited in total six times over the last two days",
       "importance": "key",
-      "key_reason": "The number of vomiting episodes is key to assessing severity and dehydration risk in gastroenteritis."
+      "key_reason": "The number of vomiting episodes is key to assessing severity and dehydration risk in gastroenteritis.",
+      "key_label": "Vomiting episodes: six times"
     },
     {
       "id": "fever_onset",
@@ -44,7 +46,8 @@
       "lay": "Yesterday he also developed a fever.",
       "source_quote": "yesterday he also developed a fever as well",
       "importance": "key",
-      "key_reason": "Fever onset helps confirm an infectious etiology and is a core symptom in gastroenteritis."
+      "key_reason": "Fever onset helps confirm an infectious etiology and is a core symptom in gastroenteritis.",
+      "key_label": "Onset of fever: yesterday"
     },
     {
       "id": "fever_measurement",
@@ -74,7 +77,8 @@
       "lay": "He's had to go probably around like six or seven times.",
       "source_quote": "he's had to go probably even just in the last day, probably around like six or seven times",
       "importance": "key",
-      "key_reason": "Frequency of diarrhea is central to diagnosing gastroenteritis and gauging fluid loss."
+      "key_reason": "Frequency of diarrhea is central to diagnosing gastroenteritis and gauging fluid loss.",
+      "key_label": "Diarrhea episodes: six or seven times"
     },
     {
       "id": "diarrhea_character",
@@ -83,7 +87,8 @@
       "lay": "It's definitely just very very watery.",
       "source_quote": "It's definitely just very very watery.",
       "importance": "key",
-      "key_reason": "The character of diarrhea (e.g., watery, bloody) helps distinguish gastroenteritis from other causes like surgical abdomen or inflammatory bowel disease."
+      "key_reason": "The character of diarrhea (e.g., watery, bloody) helps distinguish gastroenteritis from other causes like surgical abdomen or inflammatory bowel disease.",
+      "key_label": "Diarrhea character: very watery"
     },
     {
       "id": "irritability",
@@ -92,7 +97,8 @@
       "lay": "He was a bit just irritable and just not himself.",
       "source_quote": "at first with the stomach pain he was a bit just irritable and just not himself",
       "importance": "key",
-      "key_reason": "Irritability in a child with gastroenteritis may indicate significant dehydration or systemic illness, which are red flags."
+      "key_reason": "Irritability in a child with gastroenteritis may indicate significant dehydration or systemic illness, which are red flags.",
+      "key_label": "Irritability: not himself"
     },
     {
       "id": "fatigue",
@@ -378,13 +384,13 @@
   },
   "key_points": [
     {
-      "label": "Abdominal pain onset",
+      "label": "Abdominal pain onset 3 days ago",
       "fact_ids": [
         "stomach_ache_onset"
       ]
     },
     {
-      "label": "Vomiting and diarrhea details",
+      "label": "Vomiting and watery diarrhea episodes",
       "fact_ids": [
         "vomiting_count",
         "diarrhea_count",
@@ -392,16 +398,17 @@
       ]
     },
     {
-      "label": "Fever onset",
+      "label": "Fever started yesterday",
       "fact_ids": [
         "fever_onset"
       ]
     },
     {
-      "label": "Behavioral change: irritability",
+      "label": "Irritability and not himself",
       "fact_ids": [
         "irritability"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

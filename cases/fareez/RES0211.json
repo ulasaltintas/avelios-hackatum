@@ -23,7 +23,8 @@
       "lay": "I've been having this really dry cough for three or four days.",
       "source_quote": "I’ve been having this really dry cough and my throat feels really scratchy.",
       "importance": "key",
-      "key_reason": "The duration of a dry cough (3-4 days) is essential to characterize the acute onset typical of a viral upper respiratory infection."
+      "key_reason": "The duration of a dry cough (3-4 days) is essential to characterize the acute onset typical of a viral upper respiratory infection.",
+      "key_label": "Dry cough: 3-4 days"
     },
     {
       "id": "scratchy_throat_onset",
@@ -32,7 +33,8 @@
       "lay": "I first noticed that my throat was kind of scratchy.",
       "source_quote": "I first noticed that my throat was kind of scratchy and then I started coughing, but it's really like dry.",
       "importance": "key",
-      "key_reason": "The onset of a scratchy throat before the cough helps establish the sequence of symptoms, which is characteristic of viral URTI."
+      "key_reason": "The onset of a scratchy throat before the cough helps establish the sequence of symptoms, which is characteristic of viral URTI.",
+      "key_label": "Scratchy throat: started before cough"
     },
     {
       "id": "dry_cough_character",
@@ -41,7 +43,8 @@
       "lay": "It's really like dry.",
       "source_quote": "I started coughing, but it's really like dry.",
       "importance": "key",
-      "key_reason": "The dry nature of the cough helps distinguish viral URTI from bacterial infections or lower respiratory tract involvement, which are more likely to produce a productive cough."
+      "key_reason": "The dry nature of the cough helps distinguish viral URTI from bacterial infections or lower respiratory tract involvement, which are more likely to produce a productive cough.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "headache_present",
@@ -57,7 +60,8 @@
       "lay": "I have felt really hot.",
       "source_quote": "I have felt really hot.",
       "importance": "key",
-      "key_reason": "Fever is a common feature of viral URTI and helps differentiate it from non-infectious causes of cough such as allergies."
+      "key_reason": "Fever is a common feature of viral URTI and helps differentiate it from non-infectious causes of cough such as allergies.",
+      "key_label": "Fever: feels hot"
     },
     {
       "id": "night_sweats",
@@ -73,7 +77,8 @@
       "lay": "I haven't been bringing anything up with it.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of phlegm supports a diagnosis of viral URTI over bacterial bronchitis or pneumonia, which often present with productive cough."
+      "key_reason": "Absence of phlegm supports a diagnosis of viral URTI over bacterial bronchitis or pneumonia, which often present with productive cough.",
+      "key_label": "No phlegm with cough"
     },
     {
       "id": "no_nausea",
@@ -287,7 +292,7 @@
   },
   "key_points": [
     {
-      "label": "Dry cough features and duration",
+      "label": "Cough: dry, 3-4 days, no phlegm",
       "fact_ids": [
         "dry_cough_duration",
         "dry_cough_character",
@@ -295,16 +300,17 @@
       ]
     },
     {
-      "label": "Scratchy throat onset",
+      "label": "Throat: scratchy, started before cough",
       "fact_ids": [
         "scratchy_throat_onset"
       ]
     },
     {
-      "label": "Fever symptoms",
+      "label": "Fever: feels hot",
       "fact_ids": [
         "fever_present"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

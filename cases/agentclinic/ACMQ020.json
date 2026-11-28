@@ -32,7 +32,8 @@
         "onset",
         "exercise",
         "acute"
-      ]
+      ],
+      "key_label": "Sharp lower back pain"
     },
     {
       "id": "pain_radiation",
@@ -46,7 +47,8 @@
         "leg",
         "foot",
         "symptoms"
-      ]
+      ],
+      "key_label": "Pain radiating down leg into foot"
     },
     {
       "id": "pain_worsens_with_movement",
@@ -73,7 +75,8 @@
         "onset",
         "pain",
         "activity"
-      ]
+      ],
+      "key_label": "Onset during physical activity"
     },
     {
       "id": "no_prior_episodes",
@@ -221,9 +224,15 @@
       "label": "Back and leg pain features",
       "fact_ids": [
         "sharp_back_pain_onset",
-        "pain_radiation",
+        "pain_radiation"
+      ]
+    },
+    {
+      "label": "Pain triggered by exercise",
+      "fact_ids": [
         "exercise_trigger"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -23,7 +23,8 @@
       "lay": "I've had this cough for over a week now.",
       "source_quote": "I've had this cough for over a week now, and it just hasn't gone away.",
       "importance": "key",
-      "key_reason": "A cough lasting over a week is a key presenting feature of community acquired pneumonia and helps distinguish it from acute bronchitis or viral URTI."
+      "key_reason": "A cough lasting over a week is a key presenting feature of community acquired pneumonia and helps distinguish it from acute bronchitis or viral URTI.",
+      "key_label": "Cough: over a week"
     },
     {
       "id": "sputum_color",
@@ -109,7 +110,8 @@
       "lay": "I've felt chills.",
       "source_quote": "Yeah, I've felt chills.",
       "importance": "key",
-      "key_reason": "Chills are a classic systemic symptom of pneumonia, indicating infection with possible systemic involvement."
+      "key_reason": "Chills are a classic systemic symptom of pneumonia, indicating infection with possible systemic involvement.",
+      "key_label": "Chills: present"
     },
     {
       "id": "chills_duration",
@@ -139,7 +141,8 @@
       "lay": "I feel it, like more, like it does hurt when when I'm coughing.",
       "source_quote": "Yeah, I feel it, like more, like it does hurt when when I'm coughing.",
       "importance": "key",
-      "key_reason": "Chest pain that is pleuritic (worse with coughing) is characteristic of pneumonia and helps distinguish it from other causes of cough such as bronchitis."
+      "key_reason": "Chest pain that is pleuritic (worse with coughing) is characteristic of pneumonia and helps distinguish it from other causes of cough such as bronchitis.",
+      "key_label": "Chest pain: worse with coughing"
     },
     {
       "id": "chest_pain_breathing",
@@ -268,22 +271,23 @@
   },
   "key_points": [
     {
-      "label": "Cough and duration",
+      "label": "Cough duration",
       "fact_ids": [
         "cough_duration"
       ]
     },
     {
-      "label": "Chills",
+      "label": "Chills present",
       "fact_ids": [
         "chills"
       ]
     },
     {
-      "label": "Chest pain worse with cough",
+      "label": "Chest pain on coughing",
       "fact_ids": [
         "chest_pain_coughing"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

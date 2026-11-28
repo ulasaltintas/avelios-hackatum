@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react'
-import type { CheckItem, Communication, Count, FactStatus, KeyPoint, Rating, Results, SessionInfo } from './api'
+import type { CheckItem, Communication, Count, DiagnosisCheck, FactStatus, KeyPoint, Rating, Results, SessionInfo } from './api'
 import { downloadTranscriptPdf, uniqueQuote } from './transcriptPdf'
 
 // The consultation report. Top: the numbers that matter and the hidden diagnosis. Then the summary, what
@@ -24,6 +24,8 @@ export default function ResultsView({
   const keyPoints = c.key_points ?? []
   const keyFound = keyPoints.filter((k) => k.status === 'covered').length
   const keyPartly = keyPoints.filter((k) => k.status === 'partial').length
+  const tooShort = r.too_short === true
+  const check = r.diagnosis_check ?? null
   const p = session.patient
 
   return (
@@ -67,6 +69,9 @@ export default function ResultsView({
         </header>
 
         <main className="animate-rise mt-6 space-y-5">
+          {tooShort && <TooShort questions={r.turns} diagnosis={r.diagnosis} />}
+
+          {!tooShort && (
           <div className="grid gap-3 sm:grid-cols-3">
             <Stat
               label="Key points found"
@@ -81,20 +86,24 @@ export default function ResultsView({
                 hint="Calgary-Cambridge points"
               />
             )}
-            <DiagnosisCard diagnosis={r.diagnosis} />
+            <DiagnosisCard diagnosis={r.diagnosis} check={check} />
           </div>
+          )}
 
-          {r.feedback_note && <p className="rounded-xl bg-white/5 px-4 py-2 text-sm text-white/60">{r.feedback_note}</p>}
+          {r.feedback_note && !tooShort && (
+            <p className="rounded-xl bg-white/5 px-4 py-2 text-sm text-white/60">{r.feedback_note}</p>
+          )}
 
-          {f && (
+          {!tooShort && f && (
             <div className="grid gap-3 sm:grid-cols-2">
               <Points title="What went well" items={f.strengths} good />
               <Points title="What to improve" items={f.improvements} good={false} />
             </div>
           )}
 
-          {comm && <CommunicationCard comm={comm} />}
+          {!tooShort && comm && <CommunicationCard comm={comm} />}
 
+          {!tooShort && (
           <section className="rounded-2xl border border-white/10 bg-navy-800/50 p-5 backdrop-blur">
             <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
               <div className="flex flex-wrap items-center gap-2">
@@ -120,6 +129,7 @@ export default function ResultsView({
               <p className="mt-2 text-sm text-white/50">Key facts haven't been defined for this case yet, so the history isn't scored.</p>
             )}
           </section>
+          )}
 
           <p className="px-1 text-xs leading-relaxed text-white/45">
             Practice feedback written by an AI, not a formal assessment of clinical skills. The patient was simulated
@@ -220,15 +230,54 @@ function capitalise(text: string) {
   return text.charAt(0).toUpperCase() + text.slice(1)
 }
 
-function DiagnosisCard({ diagnosis }: { diagnosis: string | null }) {
+const MIN_QUESTIONS = 3 // the same minimum as feedback.MIN_STUDENT_TURNS on the server
+
+/** Shown instead of the scores when the student asked too few questions to evaluate. */
+function TooShort({ questions, diagnosis }: { questions: number; diagnosis: string | null }) {
+  return (
+    <div className="grid gap-3 sm:grid-cols-3">
+      <section className="flex gap-4 rounded-2xl border border-amber-300/30 bg-amber-300/10 p-5 sm:col-span-2">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-amber-300 text-lg font-bold text-navy-950">
+          !
+        </span>
+        <div>
+          <h2 className="text-lg font-semibold">Too little conversation to give feedback</h2>
+          <p className="mt-1 text-sm text-white/70">
+            You asked {questions} {questions === 1 ? 'question' : 'questions'}. Ask the patient at least {MIN_QUESTIONS}{' '}
+            questions to get feedback on your history taking, your communication and your diagnosis.
+          </p>
+        </div>
+      </section>
+      <DiagnosisCard diagnosis={diagnosis} />
+    </div>
+  )
+}
+
+const VERDICT: Record<DiagnosisCheck['verdict'], { text: string; mark: MarkKind; className: string }> = {
+  correct: { text: 'Correct', mark: 'yes', className: 'text-mint' },
+  partly: { text: 'Partly right', mark: 'partly', className: 'text-amber-300' },
+  incorrect: { text: 'Incorrect', mark: 'no', className: 'text-rose' },
+  not_stated: { text: 'Not given', mark: 'na', className: 'text-white/60' },
+}
+
+/** The diagnosis, in one card. With a check of what the student told the patient: "Correct" shows the
+ *  diagnosis right away; otherwise the verdict (Incorrect, Partly right, Not given) and a reveal button.
+ *  Without a check (too short, older results): just the reveal button. */
+function DiagnosisCard({ diagnosis, check = null }: { diagnosis: string | null; check?: DiagnosisCheck | null }) {
   const [shown, setShown] = useState(false)
+  const v = check ? VERDICT[check.verdict] : null
+  const answer = diagnosis ? capitalise(diagnosis.trim()) : 'Not given for this case'
   return (
     <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5 backdrop-blur">
       <p className="text-sm text-white/50">Diagnosis</p>
-      {shown ? (
-        <p className="mt-1.5 text-base leading-snug font-semibold text-white">
-          {diagnosis ? capitalise(diagnosis.trim()) : 'Not given for this case'}
+      {v && (
+        <p className={`mt-1.5 flex items-center gap-2 text-2xl font-bold ${v.className}`}>
+          <Mark kind={v.mark} />
+          {v.text}
         </p>
+      )}
+      {check?.verdict === 'correct' || shown ? (
+        <p className="mt-1.5 text-base leading-snug font-semibold text-white">{answer}</p>
       ) : (
         <button
           onClick={() => setShown(true)}

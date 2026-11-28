@@ -38,7 +38,8 @@
       "lay": "It started after we went for a walk last evening.",
       "source_quote": "I think it started, uh, after we went for a walk last uh, evening.",
       "importance": "key",
-      "key_reason": "Sudden onset of elbow pain after a specific event is typical for radial head subluxation and helps distinguish it from gradual or atraumatic causes."
+      "key_reason": "Sudden onset of elbow pain after a specific event is typical for radial head subluxation and helps distinguish it from gradual or atraumatic causes.",
+      "key_label": "Elbow pain onset: after walk last evening"
     },
     {
       "id": "elbow_pain_duration",
@@ -82,7 +83,8 @@
       "lay": "She was about to fall like right, like right on to the playground pavement.",
       "source_quote": "I think like just uh, she was playing and then um, she was about to fall like right, like right on to the playground pavement.",
       "importance": "key",
-      "key_reason": "A clear history of a near fall or traction injury is classic for radial head subluxation (nursemaid's elbow) and is essential for diagnosis."
+      "key_reason": "A clear history of a near fall or traction injury is classic for radial head subluxation (nursemaid's elbow) and is essential for diagnosis.",
+      "key_label": "Elbow injury trigger: near fall while playing"
     },
     {
       "id": "no_previous_pain",
@@ -210,7 +212,8 @@
       "lay": "No, I don't see that. No, I don't see any changes.",
       "source_quote": "P: No, I don't see that. No, I don't see any changes.",
       "importance": "key",
-      "key_reason": "Absence of redness or swelling helps rule out septic arthritis or fracture, which are important differentials in a child with acute elbow pain."
+      "key_reason": "Absence of redness or swelling helps rule out septic arthritis or fracture, which are important differentials in a child with acute elbow pain.",
+      "key_label": "No redness or swelling in right elbow"
     },
     {
       "id": "no_muscle_atrophy_or_skin_changes",
@@ -271,7 +274,7 @@
   },
   "key_points": [
     {
-      "label": "Elbow pain and injury trigger",
+      "label": "Elbow pain after near fall",
       "fact_ids": [
         "elbow_pain_onset",
         "elbow_injury_trigger"
@@ -283,5 +286,6 @@
         "no_redness_or_swelling"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

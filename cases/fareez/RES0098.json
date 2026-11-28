@@ -28,7 +28,8 @@
       "lay": "I've been getting shortness of breath for the last day.",
       "source_quote": "I've been just getting shortness of breath.",
       "importance": "key",
-      "key_reason": "Acute onset of shortness of breath is the cardinal presenting symptom of an asthma exacerbation and is essential to establish the acuity of the episode."
+      "key_reason": "Acute onset of shortness of breath is the cardinal presenting symptom of an asthma exacerbation and is essential to establish the acuity of the episode.",
+      "key_label": "Shortness of breath: started yesterday"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -58,7 +59,8 @@
       "lay": "I do still have a little bit of wheezing.",
       "source_quote": "I do still have a little bit of wheezing.",
       "importance": "key",
-      "key_reason": "Wheezing is a classic symptom of asthma exacerbation and helps distinguish it from other causes of shortness of breath."
+      "key_reason": "Wheezing is a classic symptom of asthma exacerbation and helps distinguish it from other causes of shortness of breath.",
+      "key_label": "Wheezing: still present"
     },
     {
       "id": "cough",
@@ -165,7 +167,8 @@
       "lay": "I do have asthma, like I was diagnosed ten years ago.",
       "source_quote": "I do have asthma. Uh, like I was diagnosed ten years ago.",
       "importance": "key",
-      "key_reason": "A prior diagnosis of asthma is a decisive risk factor and necessary to confirm that this is an exacerbation rather than a new diagnosis."
+      "key_reason": "A prior diagnosis of asthma is a decisive risk factor and necessary to confirm that this is an exacerbation rather than a new diagnosis.",
+      "key_label": "Asthma: diagnosed about 10 years ago"
     },
     {
       "id": "asthma_stable",
@@ -297,17 +300,13 @@
   },
   "key_points": [
     {
-      "label": "Breathing: acute shortness of breath, wheezing",
+      "label": "Breathing symptoms and asthma history",
       "fact_ids": [
         "shortness_of_breath_onset",
-        "wheezing"
-      ]
-    },
-    {
-      "label": "Asthma history since childhood",
-      "fact_ids": [
+        "wheezing",
         "asthma_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

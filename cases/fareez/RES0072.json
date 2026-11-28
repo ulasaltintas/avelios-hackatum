@@ -27,7 +27,8 @@
       "lay": "It started, really, yesterday.",
       "source_quote": "P: Yeah, I've had this sore throat. It started, really, yesterday and I've been having problems with eating and drinking.",
       "importance": "key",
-      "key_reason": "Onset of sore throat is essential to establish the presenting complaint and timeline for strep throat."
+      "key_reason": "Onset of sore throat is essential to establish the presenting complaint and timeline for strep throat.",
+      "key_label": "Onset: yesterday"
     },
     {
       "id": "sore_throat_duration",
@@ -36,7 +37,8 @@
       "lay": "It's been pretty constant, yeah.",
       "source_quote": "P: It's been pretty constant, yeah.",
       "importance": "key",
-      "key_reason": "Duration helps distinguish acute bacterial pharyngitis (like strep) from chronic or viral causes."
+      "key_reason": "Duration helps distinguish acute bacterial pharyngitis (like strep) from chronic or viral causes.",
+      "key_label": "Sore throat: constant"
     },
     {
       "id": "sore_throat_severity",
@@ -108,7 +110,8 @@
       "lay": "No, I haven't had a cough.",
       "source_quote": "P: No, I haven't had a cough.",
       "importance": "key",
-      "key_reason": "Absence of cough is a key Centor criterion that helps differentiate strep throat from viral pharyngitis."
+      "key_reason": "Absence of cough is a key Centor criterion that helps differentiate strep throat from viral pharyngitis.",
+      "key_label": "No cough"
     },
     {
       "id": "no_sputum",
@@ -138,7 +141,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "P: No, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of runny nose supports a bacterial rather than viral etiology, helping to distinguish strep throat from common viral URTIs."
+      "key_reason": "Absence of runny nose supports a bacterial rather than viral etiology, helping to distinguish strep throat from common viral URTIs.",
+      "key_label": "No runny nose"
     },
     {
       "id": "no_fever",
@@ -287,7 +291,7 @@
   },
   "key_points": [
     {
-      "label": "Sore throat onset and duration",
+      "label": "Sore throat details",
       "fact_ids": [
         "sore_throat_onset",
         "sore_throat_duration"
@@ -300,5 +304,6 @@
         "no_runny_nose"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

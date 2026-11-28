@@ -23,7 +23,8 @@
       "lay": "I've just had this cough for the past week.",
       "source_quote": "I've just had this cough for the past week and I was worried I might have Covid.",
       "importance": "key",
-      "key_reason": "The duration of cough (one week) is essential to characterize the presenting complaint and distinguish acute from chronic causes."
+      "key_reason": "The duration of cough (one week) is essential to characterize the presenting complaint and distinguish acute from chronic causes.",
+      "key_label": "Cough: present for one week"
     },
     {
       "id": "cough_persistent",
@@ -39,7 +40,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "No, it's a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is a classic feature of ACE inhibitor-induced cough and helps differentiate from productive or infective causes."
+      "key_reason": "A dry cough is a classic feature of ACE inhibitor-induced cough and helps differentiate from productive or infective causes.",
+      "key_label": "Cough: dry"
     },
     {
       "id": "cough_improvement",
@@ -62,7 +64,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath helps rule out more serious respiratory or cardiac causes that would require urgent attention."
+      "key_reason": "Absence of shortness of breath helps rule out more serious respiratory or cardiac causes that would require urgent attention.",
+      "key_label": "Shortness of breath: not present"
     },
     {
       "id": "no_phlegm",
@@ -78,7 +81,8 @@
       "lay": "No, no.",
       "source_quote": "No, no.",
       "importance": "key",
-      "key_reason": "No blood in cough is important to exclude serious underlying pathology such as malignancy or pulmonary embolism."
+      "key_reason": "No blood in cough is important to exclude serious underlying pathology such as malignancy or pulmonary embolism.",
+      "key_label": "Hemoptysis: not present"
     },
     {
       "id": "no_wheeze",
@@ -213,7 +217,8 @@
       "lay": "My family Doc started me on uh ramipril about two weeks ago.",
       "source_quote": "My family Doc started me on uh ramipril about two weeks ago.",
       "importance": "key",
-      "key_reason": "Recent initiation of ramipril (an ACE inhibitor) is a decisive risk factor for medication-induced cough."
+      "key_reason": "Recent initiation of ramipril (an ACE inhibitor) is a decisive risk factor for medication-induced cough.",
+      "key_label": "Ramipril: started two weeks ago"
     },
     {
       "id": "no_allergies",
@@ -361,10 +366,11 @@
       ]
     },
     {
-      "label": "Recent ramipril initiation",
+      "label": "Ramipril started two weeks ago",
       "fact_ids": [
         "ramipril"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -23,7 +23,8 @@
       "lay": "I've had a fever for about the past four days.",
       "source_quote": "that's been going on for about the past four days",
       "importance": "key",
-      "key_reason": "Fever of four days' duration is a key presenting symptom for viral infection and helps define the acute onset."
+      "key_reason": "Fever of four days' duration is a key presenting symptom for viral infection and helps define the acute onset.",
+      "key_label": "Fever: four days"
     },
     {
       "id": "cough_duration",
@@ -32,7 +33,8 @@
       "lay": "I've had a cough for the past four days.",
       "source_quote": "you said that you've had a cough for the past four days",
       "importance": "key",
-      "key_reason": "Cough of four days' duration is a core symptom and helps establish the timeline and acute nature of the illness."
+      "key_reason": "Cough of four days' duration is a core symptom and helps establish the timeline and acute nature of the illness.",
+      "key_label": "Cough: four days"
     },
     {
       "id": "cough_character",
@@ -41,7 +43,8 @@
       "lay": "It's been pretty dry.",
       "source_quote": "it's been pretty dry",
       "importance": "key",
-      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes."
+      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "cough_worsening",
@@ -57,7 +60,8 @@
       "lay": "My head hurts and that started four days ago as well.",
       "source_quote": "that started four days ago as well?",
       "importance": "key",
-      "key_reason": "Headache for four days is a significant symptom that, in combination with fever and cough, supports a viral etiology."
+      "key_reason": "Headache for four days is a significant symptom that, in combination with fever and cough, supports a viral etiology.",
+      "key_label": "Headache: four days"
     },
     {
       "id": "headache_location",
@@ -157,7 +161,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of chest pain or difficulty breathing is important to rule out severe complications such as pneumonia or COVID-19 progression."
+      "key_reason": "Absence of chest pain or difficulty breathing is important to rule out severe complications such as pneumonia or COVID-19 progression.",
+      "key_label": "No chest pain or difficulty breathing"
     },
     {
       "id": "no_palpitations",
@@ -376,7 +381,7 @@
   },
   "key_points": [
     {
-      "label": "Fever, cough, and headache duration",
+      "label": "Fever, cough, and headache for 4 days",
       "fact_ids": [
         "fever_duration",
         "cough_duration",
@@ -384,11 +389,17 @@
       ]
     },
     {
-      "label": "Cough character and chest symptoms",
+      "label": "Dry cough",
       "fact_ids": [
-        "cough_character",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "No chest pain or breathing difficulty",
+      "fact_ids": [
         "no_chest_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -25,7 +25,8 @@
       "lay": "I've had this cough now, it's been going on for about two weeks.",
       "source_quote": "Yeah, so I've had this cough now, it's been going on for about two weeks, just, just hasn't gone away.",
       "importance": "key",
-      "key_reason": "A cough lasting more than two weeks is the defining feature of a post-viral cough and distinguishes it from acute viral infections."
+      "key_reason": "A cough lasting more than two weeks is the defining feature of a post-viral cough and distinguishes it from acute viral infections.",
+      "key_label": "Cough: lasting for two weeks"
     },
     {
       "id": "cough_character",
@@ -41,7 +42,8 @@
       "lay": "No, it's been about the same.",
       "source_quote": "No, it's been about the same.",
       "importance": "key",
-      "key_reason": "The fact that the cough has not worsened helps distinguish post-viral cough from progressive or more serious causes like pneumonia or malignancy."
+      "key_reason": "The fact that the cough has not worsened helps distinguish post-viral cough from progressive or more serious causes like pneumonia or malignancy.",
+      "key_label": "Cough: not worsened over two weeks"
     },
     {
       "id": "hemoptysis",
@@ -50,7 +52,8 @@
       "lay": "No, I haven't noticed any blood.",
       "source_quote": "No, I haven't noticed any blood.",
       "importance": "key",
-      "key_reason": "Absence of hemoptysis is important to rule out serious causes such as tuberculosis or malignancy."
+      "key_reason": "Absence of hemoptysis is important to rule out serious causes such as tuberculosis or malignancy.",
+      "key_label": "Hemoptysis: none"
     },
     {
       "id": "fever",
@@ -59,7 +62,8 @@
       "lay": "Not, no.",
       "source_quote": "Not, no.",
       "importance": "key",
-      "key_reason": "Absence of fever helps exclude ongoing infection or pneumonia, supporting a benign post-viral process."
+      "key_reason": "Absence of fever helps exclude ongoing infection or pneumonia, supporting a benign post-viral process.",
+      "key_label": "Fever: none reported"
     },
     {
       "id": "runny_nose",
@@ -68,7 +72,8 @@
       "lay": "Yeah, my nose was a bit runny last week, but it's, that's better now.",
       "source_quote": "Yeah, my nose was a bit runny last week, but it's, that's better now.",
       "importance": "key",
-      "key_reason": "A preceding runny nose suggests a recent upper respiratory tract infection, supporting a post-viral etiology."
+      "key_reason": "A preceding runny nose suggests a recent upper respiratory tract infection, supporting a post-viral etiology.",
+      "key_label": "Runny nose: last week, now improved"
     },
     {
       "id": "sore_throat",
@@ -77,7 +82,8 @@
       "lay": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue.",
       "source_quote": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue.",
       "importance": "key",
-      "key_reason": "A recent sore throat further supports a preceding viral illness, which is typical in post-viral cough."
+      "key_reason": "A recent sore throat further supports a preceding viral illness, which is typical in post-viral cough.",
+      "key_label": "Sore throat: last week, three days"
     },
     {
       "id": "symptoms_duration",
@@ -281,5 +287,6 @@
         "sore_throat"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

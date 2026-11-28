@@ -26,7 +26,8 @@
       "lay": "It started hurting more last couple of days, maybe 3 days ago.",
       "source_quote": "started hurting more last couple of days, maybe 3 days ago I think.",
       "importance": "key",
-      "key_reason": "The onset of abdominal pain is essential to establish the acute nature of the presentation."
+      "key_reason": "The onset of abdominal pain is essential to establish the acute nature of the presentation.",
+      "key_label": "Onset: pain worsened over last 3 days"
     },
     {
       "id": "abdominal_pain_character",
@@ -42,7 +43,8 @@
       "lay": "Kinda like near my right hip, mainly just in that right lower side.",
       "source_quote": "kinda like near my right hip like lower where my stomach is that kind of right and below my belly button.",
       "importance": "key",
-      "key_reason": "Right lower quadrant pain is the classic location for appendicitis and is crucial for diagnosis."
+      "key_reason": "Right lower quadrant pain is the classic location for appendicitis and is crucial for diagnosis.",
+      "key_label": "Abdominal pain location: right lower quadrant"
     },
     {
       "id": "abdominal_pain_duration",
@@ -51,7 +53,8 @@
       "lay": "It's been hurting more for the last three days.",
       "source_quote": "for the last three days you said it's been hurting more.",
       "importance": "key",
-      "key_reason": "A three-day duration helps distinguish acute appendicitis from more chronic or non-urgent causes."
+      "key_reason": "A three-day duration helps distinguish acute appendicitis from more chronic or non-urgent causes.",
+      "key_label": "Abdominal pain duration: 3 days"
     },
     {
       "id": "abdominal_pain_severity",
@@ -60,7 +63,8 @@
       "lay": "I feel it's been getting worse to be honest.",
       "source_quote": "I feel it's been getting worse to be honest.",
       "importance": "key",
-      "key_reason": "Worsening severity is typical of appendicitis and helps differentiate it from self-limiting causes."
+      "key_reason": "Worsening severity is typical of appendicitis and helps differentiate it from self-limiting causes.",
+      "key_label": "Abdominal pain severity: worsening"
     },
     {
       "id": "abdominal_pain_triggers",
@@ -90,7 +94,8 @@
       "lay": "Felt a bit hot the other day, didn't take a temperature though.",
       "source_quote": "Felt a bit hot the other day, didn't take a temperature though.",
       "importance": "key",
-      "key_reason": "Fever suggests systemic involvement and possible progression to perforation or sepsis in appendicitis."
+      "key_reason": "Fever suggests systemic involvement and possible progression to perforation or sepsis in appendicitis.",
+      "key_label": "Fever: felt hot, no temperature taken"
     },
     {
       "id": "bowel_habits_change",
@@ -251,7 +256,7 @@
   },
   "key_points": [
     {
-      "label": "Abdominal pain: onset, location, duration, severity",
+      "label": "Abdominal pain: 3 days, worsening, right lower quadrant",
       "fact_ids": [
         "abdominal_pain_onset",
         "abdominal_pain_location",
@@ -265,5 +270,6 @@
         "fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

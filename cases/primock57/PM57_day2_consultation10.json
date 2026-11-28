@@ -33,7 +33,8 @@
         "duration",
         "woke up",
         "morning"
-      ]
+      ],
+      "key_label": "Headache duration: since early morning"
     },
     {
       "id": "headache_severity",
@@ -47,7 +48,8 @@
         "severity",
         "pain",
         "history"
-      ]
+      ],
+      "key_label": "Headache severity: severe"
     },
     {
       "id": "headache_location",
@@ -61,7 +63,8 @@
         "location",
         "left side",
         "pain"
-      ]
+      ],
+      "key_label": "Headache location: left side"
     },
     {
       "id": "no_neck_stiffness",
@@ -206,12 +209,13 @@
   },
   "key_points": [
     {
-      "label": "Headache features: duration, severity, location",
+      "label": "Headache features",
       "fact_ids": [
         "headache_duration",
         "headache_severity",
         "headache_location"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

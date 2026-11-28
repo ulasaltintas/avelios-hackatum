@@ -31,7 +31,8 @@
         "edema",
         "ankles",
         "eyes"
-      ]
+      ],
+      "key_label": "Edema: around eyes and ankles"
     },
     {
       "id": "edema_duration",
@@ -44,7 +45,8 @@
         "duration",
         "days",
         "onset"
-      ]
+      ],
+      "key_label": "Edema duration: several days"
     },
     {
       "id": "fatigue",
@@ -109,7 +111,8 @@
         "Hodgkin's lymphoma",
         "diagnosis",
         "cancer"
-      ]
+      ],
+      "key_label": "Recent Hodgkin's lymphoma diagnosis"
     },
     {
       "id": "non_smoker",
@@ -201,17 +204,18 @@
   },
   "key_points": [
     {
-      "label": "Edema: eyes and ankles, days duration",
+      "label": "Edema: eyes, ankles, several days",
       "fact_ids": [
         "edema_location",
         "edema_duration"
       ]
     },
     {
-      "label": "Recent Hodgkin's lymphoma diagnosis",
+      "label": "Recent Hodgkin's lymphoma",
       "fact_ids": [
         "recent_hodgkins_lymphoma"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

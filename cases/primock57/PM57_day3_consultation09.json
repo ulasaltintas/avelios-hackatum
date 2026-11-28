@@ -33,7 +33,8 @@
         "numbness",
         "left arm",
         "movement difficulty"
-      ]
+      ],
+      "key_label": "Left arm numbness"
     },
     {
       "id": "numbness_duration",
@@ -46,7 +47,8 @@
         "duration",
         "numbness",
         "time frame"
-      ]
+      ],
+      "key_label": "Numbness duration: at least two weeks"
     },
     {
       "id": "tingling_fingers",
@@ -59,7 +61,8 @@
         "tingling",
         "fingertips",
         "sensation"
-      ]
+      ],
+      "key_label": "Tingling in fingertips"
     },
     {
       "id": "numbness_fingers",
@@ -72,7 +75,8 @@
         "numbness",
         "fingers",
         "left hand"
-      ]
+      ],
+      "key_label": "Numbness: 2nd-4th left fingers"
     },
     {
       "id": "weakness_grasping",
@@ -85,7 +89,8 @@
         "weakness",
         "grasping",
         "piano playing"
-      ]
+      ],
+      "key_label": "Weakness grasping objects"
     },
     {
       "id": "visual_disturbance",
@@ -98,7 +103,8 @@
         "visual disturbance",
         "left eye",
         "peripheral vision"
-      ]
+      ],
+      "key_label": "Left peripheral visual disturbance: 20 minutes"
     },
     {
       "id": "recent_cold",
@@ -208,25 +214,21 @@
   },
   "key_points": [
     {
-      "label": "Left arm and finger numbness/tingling",
+      "label": "Left arm sensory and motor symptoms",
       "fact_ids": [
         "left_arm_numbness",
         "numbness_duration",
         "tingling_fingers",
-        "numbness_fingers"
-      ]
-    },
-    {
-      "label": "Weakness in left hand grasp",
-      "fact_ids": [
+        "numbness_fingers",
         "weakness_grasping"
       ]
     },
     {
-      "label": "Transient left visual disturbance",
+      "label": "Transient visual disturbance",
       "fact_ids": [
         "visual_disturbance"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

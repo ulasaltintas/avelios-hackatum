@@ -26,7 +26,8 @@
       "lay": "The cough started about two days ago.",
       "source_quote": "the cough started but it only really started getting noticeably different about the night of the first day, about two days ago.",
       "importance": "key",
-      "key_reason": "The acute onset of cough (two days ago) is typical for a viral infection and helps distinguish it from chronic or allergic causes."
+      "key_reason": "The acute onset of cough (two days ago) is typical for a viral infection and helps distinguish it from chronic or allergic causes.",
+      "key_label": "Cough onset: about two days ago"
     },
     {
       "id": "cough_character",
@@ -35,7 +36,8 @@
       "lay": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh.",
       "source_quote": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh.",
       "importance": "key",
-      "key_reason": "A barky, harsh cough is characteristic of viral upper respiratory infections (such as croup) in young children and helps differentiate from other causes like asthma or bacterial pneumonia."
+      "key_reason": "A barky, harsh cough is characteristic of viral upper respiratory infections (such as croup) in young children and helps differentiate from other causes like asthma or bacterial pneumonia.",
+      "key_label": "Cough character: barky and harsh"
     },
     {
       "id": "cough_triggers",
@@ -107,7 +109,8 @@
       "lay": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose.",
       "source_quote": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose.",
       "importance": "key",
-      "key_reason": "Initial runny nose is a common prodrome in viral infections and supports the diagnosis over non-infectious causes."
+      "key_reason": "Initial runny nose is a common prodrome in viral infections and supports the diagnosis over non-infectious causes.",
+      "key_label": "Runny nose: initially, now less frequent"
     },
     {
       "id": "sore_throat",
@@ -207,7 +210,8 @@
       "lay": "You know, like 5 days ago we had a playdate with his cousin.",
       "source_quote": "You know, like 5 days ago we had a playdate with his cousin.",
       "importance": "key",
-      "key_reason": "Recent contact with a sick cousin is a key risk factor for acquiring a viral infection in a young child."
+      "key_reason": "Recent contact with a sick cousin is a key risk factor for acquiring a viral infection in a young child.",
+      "key_label": "Contact with sick cousin five days ago"
     },
     {
       "id": "travel_history",
@@ -299,23 +303,24 @@
   },
   "key_points": [
     {
-      "label": "Cough onset and character",
+      "label": "Cough: recent, barky and harsh",
       "fact_ids": [
         "cough_onset",
         "cough_character"
       ]
     },
     {
-      "label": "Runny nose history",
+      "label": "Runny nose: initially, now less frequent",
       "fact_ids": [
         "runny_nose"
       ]
     },
     {
-      "label": "Recent sick contact",
+      "label": "Contact with sick cousin",
       "fact_ids": [
         "contact_with_sick_people"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

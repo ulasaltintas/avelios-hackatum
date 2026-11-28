@@ -65,7 +65,8 @@
       "lay": "The numbness and tingling is just like in thumb and the 1st 2 digits.",
       "source_quote": "the numbness and tingling is just like in thumb an the 1st 2 digits.",
       "importance": "key",
-      "key_reason": "Numbness in the thumb and first two digits is classic for median nerve compression in carpal tunnel syndrome and helps distinguish it from other causes of wrist pain."
+      "key_reason": "Numbness in the thumb and first two digits is classic for median nerve compression in carpal tunnel syndrome and helps distinguish it from other causes of wrist pain.",
+      "key_label": "Numbness: thumb and first two digits"
     },
     {
       "id": "wrist_symptoms_worsening",
@@ -88,7 +89,8 @@
       "lay": "It's also waking me up from sleep.",
       "source_quote": "it's also waking me up from sleep.",
       "importance": "key",
-      "key_reason": "Symptoms waking the patient from sleep are highly characteristic of carpal tunnel syndrome and help differentiate it from other neuropathies or musculoskeletal conditions."
+      "key_reason": "Symptoms waking the patient from sleep are highly characteristic of carpal tunnel syndrome and help differentiate it from other neuropathies or musculoskeletal conditions.",
+      "key_label": "Symptoms waking from sleep"
     },
     {
       "id": "wrist_symptoms_relief",
@@ -97,7 +99,8 @@
       "lay": "If I take a rest and kind of just shake my hands a little bit, then it gets better.",
       "source_quote": "if I take a rest and kind of just shake my hands a little bit, then it gets better.",
       "importance": "key",
-      "key_reason": "Improvement of symptoms with rest and shaking the hand is a classic feature of carpal tunnel syndrome and helps distinguish it from other causes of wrist pain."
+      "key_reason": "Improvement of symptoms with rest and shaking the hand is a classic feature of carpal tunnel syndrome and helps distinguish it from other causes of wrist pain.",
+      "key_label": "Symptoms improve with rest and shaking"
     },
     {
       "id": "no_previous_injury",
@@ -358,14 +361,9 @@
   },
   "key_points": [
     {
-      "label": "Wrist numbness and affected digits",
+      "label": "Wrist numbness and sleep disturbance",
       "fact_ids": [
-        "wrist_numbness"
-      ]
-    },
-    {
-      "label": "Symptoms wake patient from sleep",
-      "fact_ids": [
+        "wrist_numbness",
         "wrist_symptoms_waking_from_sleep"
       ]
     },
@@ -375,5 +373,6 @@
         "wrist_symptoms_relief"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

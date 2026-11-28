@@ -23,7 +23,8 @@
       "lay": "The chest pain started last night.",
       "source_quote": "I've been having this chest pain for the since last night.",
       "importance": "key",
-      "key_reason": "The onset of chest pain is essential to characterize the presenting complaint and helps distinguish acute from chronic causes."
+      "key_reason": "The onset of chest pain is essential to characterize the presenting complaint and helps distinguish acute from chronic causes.",
+      "key_label": "Onset: chest pain started last night"
     },
     {
       "id": "chest_pain_character",
@@ -32,7 +33,8 @@
       "lay": "The pain feels crampy.",
       "source_quote": "I felt this crampy pain in my chest.",
       "importance": "key",
-      "key_reason": "The crampy character of the chest pain is a key feature that helps narrow the differential diagnosis."
+      "key_reason": "The crampy character of the chest pain is a key feature that helps narrow the differential diagnosis.",
+      "key_label": "Character: crampy chest pain"
     },
     {
       "id": "chest_pain_location",
@@ -55,7 +57,8 @@
       "lay": "The pain goes up to around my throat area maybe.",
       "source_quote": "center of my chest going up to around my throat area maybe.",
       "importance": "key",
-      "key_reason": "Radiation of pain to the throat is important as it can be seen in both cardiac and non-cardiac causes, but its presence or absence helps refine the differential."
+      "key_reason": "Radiation of pain to the throat is important as it can be seen in both cardiac and non-cardiac causes, but its presence or absence helps refine the differential.",
+      "key_label": "Radiation: pain goes to throat area"
     },
     {
       "id": "chest_pain_worsening_with_breath",
@@ -64,7 +67,8 @@
       "lay": "Taking in a deep breath makes the pain worse.",
       "source_quote": "I guess taking in a deep breath.",
       "importance": "key",
-      "key_reason": "Pain that worsens with deep breathing suggests a pleuritic or pulmonary cause, helping distinguish from typical cardiac pain."
+      "key_reason": "Pain that worsens with deep breathing suggests a pleuritic or pulmonary cause, helping distinguish from typical cardiac pain.",
+      "key_label": "Worse with deep breath"
     },
     {
       "id": "chest_pain_change_in_character",
@@ -94,7 +98,8 @@
       "lay": "The shortness of breath started around the same time as the chest pain.",
       "source_quote": "Around the same time.",
       "importance": "key",
-      "key_reason": "The simultaneous onset of shortness of breath with chest pain is crucial for identifying potentially serious cardiopulmonary conditions."
+      "key_reason": "The simultaneous onset of shortness of breath with chest pain is crucial for identifying potentially serious cardiopulmonary conditions.",
+      "key_label": "Onset: shortness of breath with chest pain"
     },
     {
       "id": "shortness_of_breath_character",
@@ -138,7 +143,8 @@
       "lay": "I have diabetes.",
       "source_quote": "I have diabetes.",
       "importance": "key",
-      "key_reason": "Diabetes is a major risk factor for cardiovascular disease and acute coronary syndromes, making it essential to elicit in this context."
+      "key_reason": "Diabetes is a major risk factor for cardiovascular disease and acute coronary syndromes, making it essential to elicit in this context.",
+      "key_label": "Diabetes: type 2"
     },
     {
       "id": "diabetes_medication",
@@ -392,5 +398,6 @@
         "diabetes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

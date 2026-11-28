@@ -23,7 +23,8 @@
       "lay": "I've had a cough that's been bugging me for the last several months now.",
       "source_quote": "I've had uh, a cough that's been um, bugging me for the last several months now.",
       "importance": "key",
-      "key_reason": "A chronic cough lasting several months is a cardinal symptom of lung cancer and is essential to establish the timeline and chronicity of the presenting complaint."
+      "key_reason": "A chronic cough lasting several months is a cardinal symptom of lung cancer and is essential to establish the timeline and chronicity of the presenting complaint.",
+      "key_label": "Cough: several months"
     },
     {
       "id": "cough_onset",
@@ -46,7 +47,8 @@
       "lay": "The blood in my cough started about two weeks ago.",
       "source_quote": "So that started about, uh, about two weeks ago.",
       "importance": "key",
-      "key_reason": "Recent onset of hemoptysis (coughing up blood) is a red flag symptom highly suggestive of a serious underlying pathology such as lung cancer."
+      "key_reason": "Recent onset of hemoptysis (coughing up blood) is a red flag symptom highly suggestive of a serious underlying pathology such as lung cancer.",
+      "key_label": "Hemoptysis onset: two weeks ago"
     },
     {
       "id": "hemoptysis_amount",
@@ -260,7 +262,8 @@
       "lay": "I smoke maybe half a pack a day now.",
       "source_quote": "I do, yes. Yeah, I, I smoke um, I don't know, maybe half a pack a day now.",
       "importance": "key",
-      "key_reason": "Current smoking is the most significant modifiable risk factor for lung cancer and must be elicited."
+      "key_reason": "Current smoking is the most significant modifiable risk factor for lung cancer and must be elicited.",
+      "key_label": "Current smoker: half pack per day"
     },
     {
       "id": "smoking_history",
@@ -372,10 +375,11 @@
       ]
     },
     {
-      "label": "Current smoking",
+      "label": "Current smoker",
       "fact_ids": [
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

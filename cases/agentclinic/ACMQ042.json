@@ -31,7 +31,8 @@
         "pain",
         "sexual activity",
         "intercourse"
-      ]
+      ],
+      "key_label": "Discomfort during sexual activity"
     },
     {
       "id": "difficulty_conceiving_duration",
@@ -45,7 +46,8 @@
         "conceiving",
         "duration",
         "15 months"
-      ]
+      ],
+      "key_label": "Infertility for over 15 months"
     },
     {
       "id": "pelvic_floor_muscle_tension",
@@ -58,7 +60,8 @@
         "pelvic floor",
         "muscle tension",
         "sexual activity"
-      ]
+      ],
+      "key_label": "Pelvic floor muscle tension during sexual activity"
     },
     {
       "id": "husband_erectile_dysfunction",
@@ -184,17 +187,18 @@
   },
   "key_points": [
     {
-      "label": "Sexual activity pain and muscle tension",
+      "label": "Sexual activity discomfort and muscle tension",
       "fact_ids": [
         "discomfort_sexual_activity",
         "pelvic_floor_muscle_tension"
       ]
     },
     {
-      "label": "Infertility duration over 15 months",
+      "label": "Infertility for 15 months",
       "fact_ids": [
         "difficulty_conceiving_duration"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

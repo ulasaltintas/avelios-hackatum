@@ -23,7 +23,8 @@
       "lay": "I've had this pretty bad cough for like the last couple of days.",
       "source_quote": "I've noticed I've had this pretty bad cough for like the last couple of days.",
       "importance": "key",
-      "key_reason": "A cough of acute onset (3 days) is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
+      "key_reason": "A cough of acute onset (3 days) is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions.",
+      "key_label": "Cough: present for 3 days"
     },
     {
       "id": "cough_onset",
@@ -46,7 +47,8 @@
       "lay": "It's like this yellow custard, it’s got like well spots are red on it on Sunday.",
       "source_quote": "It's like this yellow custard, it’s got like well spots are red on it on Sunday.",
       "importance": "key",
-      "key_reason": "Yellow sputum with red spots (suggesting hemoptysis) is characteristic of a lower respiratory tract infection like pneumonia and helps distinguish it from viral URTI or asthma."
+      "key_reason": "Yellow sputum with red spots (suggesting hemoptysis) is characteristic of a lower respiratory tract infection like pneumonia and helps distinguish it from viral URTI or asthma.",
+      "key_label": "Sputum: yellow with red spots"
     },
     {
       "id": "sputum_onset",
@@ -62,7 +64,8 @@
       "lay": "So that started, the Monday really is when I first started.",
       "source_quote": "So that started, the Monday really is when I first started.",
       "importance": "key",
-      "key_reason": "Fever starting soon after cough onset is a cardinal symptom of pneumonia and helps differentiate it from non-infectious causes of cough."
+      "key_reason": "Fever starting soon after cough onset is a cardinal symptom of pneumonia and helps differentiate it from non-infectious causes of cough.",
+      "key_label": "Fever: started on Monday"
     },
     {
       "id": "fever_duration",
@@ -85,7 +88,8 @@
       "lay": "I feel a little bit winded doing things.",
       "source_quote": "I feel a little bit winded doing things.",
       "importance": "key",
-      "key_reason": "Shortness of breath, even if mild, is a red flag for pneumonia severity and possible respiratory compromise."
+      "key_reason": "Shortness of breath, even if mild, is a red flag for pneumonia severity and possible respiratory compromise.",
+      "key_label": "Dyspnea: winded with exertion"
     },
     {
       "id": "chest_pain",
@@ -101,7 +105,8 @@
       "lay": "It's kind of always there. It gets a little bit worse with coughing and when I take a pretty big deep breath.",
       "source_quote": "It's kind of always there. It gets a little bit worse with coughing and when I take a pretty big deep breath.",
       "importance": "key",
-      "key_reason": "Pleuritic chest pain (worse with deep breaths and coughing) is typical of pneumonia and helps distinguish it from cardiac or musculoskeletal causes of chest pain."
+      "key_reason": "Pleuritic chest pain (worse with deep breaths and coughing) is typical of pneumonia and helps distinguish it from cardiac or musculoskeletal causes of chest pain.",
+      "key_label": "Chest pain: dull, worse with deep breaths and coughing"
     },
     {
       "id": "sore_throat",
@@ -208,7 +213,8 @@
       "lay": "Got a pack a day.",
       "source_quote": "Got a pack a day.",
       "importance": "key",
-      "key_reason": "Current smoking is a major risk factor for pneumonia due to impaired mucociliary clearance and increased susceptibility to infection."
+      "key_reason": "Current smoking is a major risk factor for pneumonia due to impaired mucociliary clearance and increased susceptibility to infection.",
+      "key_label": "Smoking: one pack per day"
     },
     {
       "id": "smoking_duration",
@@ -301,5 +307,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

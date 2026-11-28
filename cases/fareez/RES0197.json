@@ -41,7 +41,8 @@
       "lay": "Yes.",
       "source_quote": "Yes.",
       "importance": "key",
-      "key_reason": "Frequent use of short-acting inhaler (>10 times/week) is a key indicator of poor asthma control and possible exacerbation."
+      "key_reason": "Frequent use of short-acting inhaler (>10 times/week) is a key indicator of poor asthma control and possible exacerbation.",
+      "key_label": "Short-acting inhaler use: more than 10 times last week"
     },
     {
       "id": "school_days_missed",
@@ -57,7 +58,8 @@
       "lay": "I woke up twice last week.",
       "source_quote": "I woke up twice last week.",
       "importance": "key",
-      "key_reason": "Nocturnal symptoms are a hallmark of asthma exacerbation and indicate severity and poor control."
+      "key_reason": "Nocturnal symptoms are a hallmark of asthma exacerbation and indicate severity and poor control.",
+      "key_label": "Woke up twice last week due to symptoms"
     },
     {
       "id": "cough_character",
@@ -108,7 +110,8 @@
       "lay": "It's been helping temporarily, but it definitely doesn't help as much as it used to.",
       "source_quote": "Ventilin um it's been helping temporarily, but it definitely doesn't help as much as it used to.",
       "importance": "key",
-      "key_reason": "Reduced effectiveness of reliever inhaler is a red flag for worsening asthma and risk of severe exacerbation."
+      "key_reason": "Reduced effectiveness of reliever inhaler is a red flag for worsening asthma and risk of severe exacerbation.",
+      "key_label": "Ventilin: temporary relief, less effective than before"
     },
     {
       "id": "no_recent_travel",
@@ -303,12 +306,13 @@
   },
   "key_points": [
     {
-      "label": "Asthma control and symptoms",
+      "label": "Asthma control and inhaler use",
       "fact_ids": [
         "short_acting_inhaler_frequency",
         "waking_night_symptoms",
         "ventilin_effectiveness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

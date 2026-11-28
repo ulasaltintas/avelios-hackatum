@@ -23,7 +23,8 @@
       "lay": "This just happened a couple hours ago.",
       "source_quote": "I just came in because of I just got into like this uh, incident while I was playing rugby. I kind of got tackled and then fell onto my right shoulder. Um, and after I got up, I haven't, I've just been, this just happened a couple hours ago actually.",
       "importance": "key",
-      "key_reason": "An acute traumatic onset is essential for diagnosing a shoulder dislocation, as it distinguishes it from atraumatic or chronic causes of shoulder pain."
+      "key_reason": "An acute traumatic onset is essential for diagnosing a shoulder dislocation, as it distinguishes it from atraumatic or chronic causes of shoulder pain.",
+      "key_label": "Onset: a couple hours ago"
     },
     {
       "id": "shoulder_pain_duration",
@@ -53,7 +54,8 @@
       "lay": "I can't move my shoulder whatsoever.",
       "source_quote": "I can't move my shoulder whatsoever.",
       "importance": "key",
-      "key_reason": "Inability to move the shoulder is a key presenting feature of dislocation and helps differentiate it from less severe injuries like sprains."
+      "key_reason": "Inability to move the shoulder is a key presenting feature of dislocation and helps differentiate it from less severe injuries like sprains.",
+      "key_label": "Shoulder immobility"
     },
     {
       "id": "shoulder_fingers_movement",
@@ -62,7 +64,8 @@
       "lay": "I could move my fingers and hand and elbow.",
       "source_quote": "I could move my fingers and hand and elbow, but um, elbow a little bit.",
       "importance": "key",
-      "key_reason": "Preserved finger and elbow movement suggests no major nerve or vascular compromise, which must be checked in all limb dislocations."
+      "key_reason": "Preserved finger and elbow movement suggests no major nerve or vascular compromise, which must be checked in all limb dislocations.",
+      "key_label": "Fingers and elbow movement intact"
     },
     {
       "id": "shoulder_numbness",
@@ -71,7 +74,8 @@
       "lay": "I do feel some numbness just above my shoulder.",
       "source_quote": "I do feel some like numbness just above my shoulder.",
       "importance": "key",
-      "key_reason": "Numbness above the shoulder raises concern for axillary nerve injury, a critical complication of shoulder dislocation that must be identified early."
+      "key_reason": "Numbness above the shoulder raises concern for axillary nerve injury, a critical complication of shoulder dislocation that must be identified early.",
+      "key_label": "Numbness above shoulder"
     },
     {
       "id": "no_tingling",
@@ -241,7 +245,8 @@
       "lay": "I do feel like kind of uh, like my shoulder's dropped and like there's just kind of this uh, little, like divots, where like the shoulder should be.",
       "source_quote": "Um, deformity, I, I do feel like kind of uh, like my shoulder's dropped and like there's just kind of this uh, little, like divots, where like the shoulder should be.",
       "importance": "key",
-      "key_reason": "Visible deformity is a classic sign of shoulder dislocation and helps distinguish it from fractures or soft tissue injuries."
+      "key_reason": "Visible deformity is a classic sign of shoulder dislocation and helps distinguish it from fractures or soft tissue injuries.",
+      "key_label": "Right shoulder deformity"
     },
     {
       "id": "shoulder_tenderness",
@@ -324,24 +329,25 @@
   },
   "key_points": [
     {
-      "label": "Acute traumatic shoulder injury",
+      "label": "Shoulder injury and deformity",
       "fact_ids": [
-        "shoulder_injury_onset"
-      ]
-    },
-    {
-      "label": "Shoulder movement loss, visible deformity",
-      "fact_ids": [
-        "shoulder_movement_limitations",
+        "shoulder_injury_onset",
         "shoulder_deformity"
       ]
     },
     {
-      "label": "Fingers and elbow move, numbness above shoulder",
+      "label": "Shoulder movement and sensation",
       "fact_ids": [
-        "shoulder_fingers_movement",
+        "shoulder_movement_limitations",
         "shoulder_numbness"
       ]
+    },
+    {
+      "label": "Fingers and elbow movement intact",
+      "fact_ids": [
+        "shoulder_fingers_movement"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

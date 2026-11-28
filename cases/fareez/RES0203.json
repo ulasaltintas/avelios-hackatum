@@ -23,7 +23,8 @@
       "lay": "It's been two days since I noticed I can't smell things as well.",
       "source_quote": "Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them.",
       "importance": "key",
-      "key_reason": "Acute onset loss of smell is a key presenting symptom of COVID-19 and helps define the main complaint."
+      "key_reason": "Acute onset loss of smell is a key presenting symptom of COVID-19 and helps define the main complaint.",
+      "key_label": "Loss of smell: two days"
     },
     {
       "id": "loss_of_taste_duration",
@@ -32,7 +33,8 @@
       "lay": "I've lost my sense of taste for two days.",
       "source_quote": "Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them and I seem to have lost my sense of taste as well.",
       "importance": "key",
-      "key_reason": "Acute loss of taste is a main presenting symptom and, together with loss of smell, is highly suggestive of COVID-19."
+      "key_reason": "Acute loss of taste is a main presenting symptom and, together with loss of smell, is highly suggestive of COVID-19.",
+      "key_label": "Loss of taste: two days"
     },
     {
       "id": "dry_cough_duration",
@@ -41,7 +43,8 @@
       "lay": "I've had this mild dry cough for two days.",
       "source_quote": "And I have this mild dry cough.",
       "importance": "key",
-      "key_reason": "Dry cough of recent onset is a core symptom of COVID-19 and helps define the main complaint."
+      "key_reason": "Dry cough of recent onset is a core symptom of COVID-19 and helps define the main complaint.",
+      "key_label": "Dry cough: two days"
     },
     {
       "id": "loss_of_smell_character",
@@ -106,7 +109,8 @@
       "lay": "I have no difficulty breathing.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of difficulty breathing is important to rule out severe COVID-19 or other respiratory emergencies."
+      "key_reason": "Absence of difficulty breathing is important to rule out severe COVID-19 or other respiratory emergencies.",
+      "key_label": "No difficulty breathing"
     },
     {
       "id": "no_headaches",
@@ -320,14 +324,14 @@
   },
   "key_points": [
     {
-      "label": "Loss of smell and taste for 2 days",
+      "label": "Loss of smell and taste: 2 days",
       "fact_ids": [
         "loss_of_smell_duration",
         "loss_of_taste_duration"
       ]
     },
     {
-      "label": "Dry cough for 2 days",
+      "label": "Dry cough: 2 days",
       "fact_ids": [
         "dry_cough_duration"
       ]
@@ -338,5 +342,6 @@
         "no_difficulty_breathing"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

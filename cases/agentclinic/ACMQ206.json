@@ -30,7 +30,8 @@
         "sleepiness",
         "unresponsive",
         "alertness"
-      ]
+      ],
+      "key_label": "Somnolence: really sleepy and not responding much"
     },
     {
       "id": "high_fever",
@@ -43,7 +44,8 @@
         "fever",
         "temperature",
         "sweating"
-      ]
+      ],
+      "key_label": "High fever"
     },
     {
       "id": "hypertension",
@@ -205,7 +207,7 @@
   },
   "key_points": [
     {
-      "label": "Altered mental status",
+      "label": "Somnolence and non-responsiveness",
       "fact_ids": [
         "somnolence_non_responsiveness"
       ]
@@ -216,5 +218,6 @@
         "high_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

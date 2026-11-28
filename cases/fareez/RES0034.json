@@ -25,7 +25,8 @@
       "lay": "The fever started around three to four days ago.",
       "source_quote": "So they started around three to four days ago.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral upper respiratory infection and its onset is essential to establish the timeline and acuity of illness."
+      "key_reason": "Fever is a cardinal symptom of viral upper respiratory infection and its onset is essential to establish the timeline and acuity of illness.",
+      "key_label": "Fever onset: 3-4 days ago"
     },
     {
       "id": "cough_onset",
@@ -34,7 +35,8 @@
       "lay": "The cough started around three to four days ago.",
       "source_quote": "So they started around three to four days ago.",
       "importance": "key",
-      "key_reason": "Cough is a defining feature of viral URTI and its onset helps confirm the diagnosis and rule out other causes."
+      "key_reason": "Cough is a defining feature of viral URTI and its onset helps confirm the diagnosis and rule out other causes.",
+      "key_label": "Cough onset: 3-4 days ago"
     },
     {
       "id": "runny_nose_onset",
@@ -206,7 +208,8 @@
       "lay": "No, like she's not wheezing or anything.",
       "source_quote": "Uh, no, like she's not wheezing or anything.",
       "importance": "key",
-      "key_reason": "Absence of noisy breathing or wheeze helps rule out lower respiratory tract involvement or airway compromise, which are red flags."
+      "key_reason": "Absence of noisy breathing or wheeze helps rule out lower respiratory tract involvement or airway compromise, which are red flags.",
+      "key_label": "No noisy breathing or wheezing"
     },
     {
       "id": "no_retractions",
@@ -215,7 +218,8 @@
       "lay": "Uh no, I I don't think I've noticed that, no.",
       "source_quote": "Uh no, I I don't think I've noticed that, no.",
       "importance": "key",
-      "key_reason": "No retractions indicates the child is not in respiratory distress, which is a key red flag to exclude."
+      "key_reason": "No retractions indicates the child is not in respiratory distress, which is a key red flag to exclude.",
+      "key_label": "No retractions"
     },
     {
       "id": "no_bluish_discoloration",
@@ -252,7 +256,8 @@
       "lay": "She's not herself and she's still like pretty active.",
       "source_quote": "Uh, she's not herself and she's still like pretty active.",
       "importance": "key",
-      "key_reason": "No lethargy is crucial to establish that the child is not systemically unwell or at risk of serious illness."
+      "key_reason": "No lethargy is crucial to establish that the child is not systemically unwell or at risk of serious illness.",
+      "key_label": "No lethargy; still active"
     },
     {
       "id": "dry_mouth",
@@ -460,7 +465,7 @@
   },
   "key_points": [
     {
-      "label": "Fever, cough, and runny nose onset",
+      "label": "Fever, cough, runny nose onset",
       "fact_ids": [
         "fever_onset",
         "cough_onset",
@@ -475,10 +480,11 @@
       ]
     },
     {
-      "label": "No lethargy, remains active",
+      "label": "No lethargy, still active",
       "fact_ids": [
         "no_lethargy"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

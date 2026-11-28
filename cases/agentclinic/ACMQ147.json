@@ -47,7 +47,8 @@
         "cardiovascular",
         "medication",
         "monitoring"
-      ]
+      ],
+      "key_label": "History of hypertension"
     },
     {
       "id": "knee_osteoarthritis",
@@ -62,7 +63,8 @@
         "pain",
         "mobility",
         "treatment"
-      ]
+      ],
+      "key_label": "History of knee osteoarthritis"
     },
     {
       "id": "acetaminophen_use",
@@ -315,16 +317,17 @@
   },
   "key_points": [
     {
-      "label": "History of hypertension",
+      "label": "Past medical history: hypertension",
       "fact_ids": [
         "hypertension"
       ]
     },
     {
-      "label": "History of knee osteoarthritis",
+      "label": "Past medical history: knee osteoarthritis",
       "fact_ids": [
         "knee_osteoarthritis"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

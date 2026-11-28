@@ -17,7 +17,8 @@
       "importance": "key",
       "keywords": [
         "low back pain"
-      ]
+      ],
+      "key_label": "Low back pain"
     },
     {
       "id": "location_of_pain",
@@ -28,7 +29,8 @@
       "keywords": [
         "lower back",
         "location of pain"
-      ]
+      ],
+      "key_label": "Pain localized to lower back"
     },
     {
       "id": "onset_of_pain",
@@ -39,7 +41,8 @@
       "keywords": [
         "onset",
         "when pain started"
-      ]
+      ],
+      "key_label": "Onset: yesterday while unloading groceries"
     },
     {
       "id": "pain_characteristics",
@@ -50,7 +53,8 @@
       "keywords": [
         "pain characteristics",
         "stabbing pain"
-      ]
+      ],
+      "key_label": "Stabbing pain in lower back"
     },
     {
       "id": "pain_scale",
@@ -72,7 +76,8 @@
       "keywords": [
         "pain aggravation",
         "worsening factors"
-      ]
+      ],
+      "key_label": "Pain worsens with movement, bending, or coughing"
     },
     {
       "id": "pain_duration",
@@ -105,7 +110,8 @@
       "keywords": [
         "radiation of pain",
         "pain in leg"
-      ]
+      ],
+      "key_label": "Pain radiates into right leg"
     },
     {
       "id": "leg_pain_characteristics",
@@ -304,7 +310,8 @@
       "keywords": [
         "past medical history",
         "diabetes"
-      ]
+      ],
+      "key_label": "Type 2 diabetes diagnosed"
     },
     {
       "id": "medications",
@@ -315,7 +322,8 @@
       "keywords": [
         "medications",
         "insulin"
-      ]
+      ],
+      "key_label": "Insulin for diabetes"
     },
     {
       "id": "other_medications",
@@ -424,7 +432,8 @@
       "keywords": [
         "smoking history",
         "cigarettes"
-      ]
+      ],
+      "key_label": "Smokes a pack per day for 40 years"
     },
     {
       "id": "recreational_drugs",
@@ -503,27 +512,23 @@
         "location_of_pain",
         "onset_of_pain",
         "pain_characteristics",
-        "pain_aggravation"
-      ]
-    },
-    {
-      "label": "Pain radiates to right leg",
-      "fact_ids": [
+        "pain_aggravation",
         "radiation_of_pain"
       ]
     },
     {
-      "label": "Diabetes and insulin use",
+      "label": "Diabetes history and treatment",
       "fact_ids": [
         "past_medical_history",
         "medications"
       ]
     },
     {
-      "label": "Long-term heavy smoking",
+      "label": "Smoking history",
       "fact_ids": [
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

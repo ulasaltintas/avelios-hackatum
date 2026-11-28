@@ -25,7 +25,8 @@
       "lay": "It's been pretty dry.",
       "source_quote": "And it's been pretty dry.",
       "importance": "key",
-      "key_reason": "A dry cough is a classic presenting symptom of asthma and helps distinguish it from productive coughs seen in infections."
+      "key_reason": "A dry cough is a classic presenting symptom of asthma and helps distinguish it from productive coughs seen in infections.",
+      "key_label": "Cough: dry"
     },
     {
       "id": "cough_frequency",
@@ -41,7 +42,8 @@
       "lay": "I'm feeling very short of breath.",
       "source_quote": "I'm feeling very short of breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath is a cardinal symptom of asthma and is essential for diagnosis."
+      "key_reason": "Shortness of breath is a cardinal symptom of asthma and is essential for diagnosis.",
+      "key_label": "Shortness of breath"
     },
     {
       "id": "bronchodilator_usage",
@@ -64,7 +66,8 @@
       "lay": "Now I'm using it like almost everyday like five six times a week.",
       "source_quote": "But now I'm using it like almost everyday like five six times a week.",
       "importance": "key",
-      "key_reason": "Markedly increased bronchodilator use indicates poor asthma control and is crucial for assessing severity."
+      "key_reason": "Markedly increased bronchodilator use indicates poor asthma control and is crucial for assessing severity.",
+      "key_label": "Bronchodilator use: 5-6 times/week"
     },
     {
       "id": "exercise_trigger",
@@ -73,7 +76,8 @@
       "lay": "I find I use it more after I run around after gym during recess.",
       "source_quote": "I find I use it more, both like when it when it's right after I like, run around after gym during recess.",
       "importance": "key",
-      "key_reason": "Symptoms triggered by exercise are highly suggestive of asthma and help differentiate it from other causes of cough."
+      "key_reason": "Symptoms triggered by exercise are highly suggestive of asthma and help differentiate it from other causes of cough.",
+      "key_label": "Cough worse after exercise"
     },
     {
       "id": "cold_trigger",
@@ -103,7 +107,8 @@
       "lay": "I've been having it maybe like every other day or like you know, every two days or so.",
       "source_quote": "I been having it maybe like every other day or like you know, every two days or so.",
       "importance": "key",
-      "key_reason": "Nocturnal symptoms are characteristic of asthma and help distinguish it from other respiratory conditions."
+      "key_reason": "Nocturnal symptoms are characteristic of asthma and help distinguish it from other respiratory conditions.",
+      "key_label": "Night symptoms: every other day"
     },
     {
       "id": "chest_tightness",
@@ -196,7 +201,8 @@
       "lay": "I think my sister has asthma too.",
       "source_quote": "I think my sister has asthma too.",
       "importance": "key",
-      "key_reason": "A family history of asthma is a strong risk factor and supports the diagnosis in this child."
+      "key_reason": "A family history of asthma is a strong risk factor and supports the diagnosis in this child.",
+      "key_label": "Sister has asthma"
     },
     {
       "id": "no_other_family_breathing_problems",
@@ -293,18 +299,18 @@
   },
   "key_points": [
     {
-      "label": "Respiratory symptoms and triggers",
+      "label": "Cough and triggers",
       "fact_ids": [
         "cough_character",
-        "shortness_of_breath",
-        "exercise_trigger",
-        "night_symptoms"
+        "exercise_trigger"
       ]
     },
     {
-      "label": "Bronchodilator use frequency",
+      "label": "Breathing symptoms and frequency",
       "fact_ids": [
-        "bronchodilator_frequency_current"
+        "shortness_of_breath",
+        "bronchodilator_frequency_current",
+        "night_symptoms"
       ]
     },
     {
@@ -313,5 +319,6 @@
         "sister_asthma"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

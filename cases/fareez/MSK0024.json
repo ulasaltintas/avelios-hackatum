@@ -23,7 +23,8 @@
       "lay": "I've been having this back pain for the past month.",
       "source_quote": "I've been having this back pain for the past month.",
       "importance": "key",
-      "key_reason": "Establishing the onset of back pain is essential to characterize the presenting complaint and distinguish acute from chronic causes."
+      "key_reason": "Establishing the onset of back pain is essential to characterize the presenting complaint and distinguish acute from chronic causes.",
+      "key_label": "Back pain: for the past month"
     },
     {
       "id": "back_pain_first_time",
@@ -74,7 +75,8 @@
       "lay": "I think I may have lifted a really heavy box or lifted it in an improper position because that's when my back started hurting.",
       "source_quote": "I think I may have like lifted a really heavy box or lifted it in an improper position because that's when, that night is when my back started hurting.",
       "importance": "key",
-      "key_reason": "A history of injury is a key discriminating feature for mechanical back pain, as it helps differentiate it from non-mechanical or systemic causes."
+      "key_reason": "A history of injury is a key discriminating feature for mechanical back pain, as it helps differentiate it from non-mechanical or systemic causes.",
+      "key_label": "Back pain injury: after lifting heavy box"
     },
     {
       "id": "work_duration",
@@ -97,7 +99,8 @@
       "lay": "No, it doesn't shoot down my legs at all.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of pain radiation to the legs helps distinguish mechanical back pain from radiculopathy or nerve root compression."
+      "key_reason": "Absence of pain radiation to the legs helps distinguish mechanical back pain from radiculopathy or nerve root compression.",
+      "key_label": "Pain radiation: none to legs"
     },
     {
       "id": "numbness_or_tingling",
@@ -106,7 +109,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Asking about numbness or tingling is crucial to rule out neurological involvement, which would suggest a more serious cause than simple mechanical pain."
+      "key_reason": "Asking about numbness or tingling is crucial to rule out neurological involvement, which would suggest a more serious cause than simple mechanical pain.",
+      "key_label": "Numbness or tingling: none in extremities"
     },
     {
       "id": "fevers_or_chills",
@@ -171,7 +175,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Urinary or fecal retention/incontinence are red flags for cauda equina syndrome, a surgical emergency that must be excluded in back pain presentations."
+      "key_reason": "Urinary or fecal retention/incontinence are red flags for cauda equina syndrome, a surgical emergency that must be excluded in back pain presentations.",
+      "key_label": "Urinary/fecal retention: none"
     },
     {
       "id": "high_blood_pressure",
@@ -326,19 +331,20 @@
   },
   "key_points": [
     {
-      "label": "Back pain onset and injury",
+      "label": "Back pain after lifting, 1 month",
       "fact_ids": [
         "back_pain_onset",
         "back_pain_injury"
       ]
     },
     {
-      "label": "No neurological or urinary symptoms",
+      "label": "No leg symptoms or retention",
       "fact_ids": [
         "pain_radiation",
         "numbness_or_tingling",
         "urinary_fecal_retention"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

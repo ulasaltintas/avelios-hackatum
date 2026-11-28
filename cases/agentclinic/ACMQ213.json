@@ -33,7 +33,8 @@
         "diarrhea",
         "duration",
         "intermittent"
-      ]
+      ],
+      "key_label": "Diarrhea: intermittent for one month"
     },
     {
       "id": "blood_in_stool",
@@ -46,7 +47,8 @@
         "blood",
         "stool",
         "loose"
-      ]
+      ],
+      "key_label": "Stool: often loose with blood"
     },
     {
       "id": "abdominal_pain",
@@ -59,7 +61,8 @@
         "abdominal pain",
         "lower",
         "diarrhea"
-      ]
+      ],
+      "key_label": "Lower abdominal pain with diarrhea"
     },
     {
       "id": "no_recent_travel",
@@ -247,14 +250,9 @@
   },
   "key_points": [
     {
-      "label": "Diarrhea and duration",
+      "label": "Diarrhea and blood in stool",
       "fact_ids": [
-        "diarrhea_duration"
-      ]
-    },
-    {
-      "label": "Blood in stool",
-      "fact_ids": [
+        "diarrhea_duration",
         "blood_in_stool"
       ]
     },
@@ -264,5 +262,6 @@
         "abdominal_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

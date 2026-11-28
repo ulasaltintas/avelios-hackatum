@@ -30,7 +30,8 @@
         "arm pain",
         "range of motion",
         "pain severity"
-      ]
+      ],
+      "key_label": "Right arm pain with limited range of motion"
     },
     {
       "id": "diarrhea",
@@ -121,7 +122,8 @@
         "ER visits",
         "medical history",
         "symptom recurrence"
-      ]
+      ],
+      "key_label": "Frequent ER visits for similar issues"
     },
     {
       "id": "no_known_allergies",
@@ -212,10 +214,11 @@
       ]
     },
     {
-      "label": "Frequent ER visits for similar issues",
+      "label": "Frequent ER visits for pain",
       "fact_ids": [
         "frequent_er_visits"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

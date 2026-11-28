@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import type { ReportProgress as Progress } from './api'
 
-// The report takes 30-60 s: three LLM calls (fact check ~25-45 s, then written feedback ~7 s, with the
-// communication checklist ~10-25 s running at the same time). The server tells us when each step is done;
+// The report takes about 10-25 s: the key-fact check, the communication checklist and the diagnosis check
+// run at the same time (the checklist, ~5-15 s, is usually the slowest), then the written feedback (~7 s),
+// which reads all their results. The server tells us when each step is done;
 // between those moments the bar creeps on, so it never looks stuck, but it only fills up when the report
 // has really arrived.
 const CREEP_SECONDS = 12 // how fast the bar creeps towards the next checkpoint
@@ -33,7 +34,7 @@ export default function ReportProgress({ progress }: { progress: Progress | null
         <h2 className="text-lg font-semibold">
           {allDone ? 'Putting your report together…' : 'Formulating your report…'}
         </h2>
-        <p className="mt-1 text-sm text-white/50">This usually takes 30-60 seconds.</p>
+        <p className="mt-1 text-sm text-white/50">This usually takes 15-30 seconds.</p>
 
         <div
           role="progressbar"

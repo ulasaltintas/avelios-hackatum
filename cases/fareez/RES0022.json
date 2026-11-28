@@ -26,7 +26,8 @@
       "lay": "I've been feeling really short of breath this week.",
       "source_quote": "It's just over the last week I can't like do anything without just feeling really like short of breath.",
       "importance": "key",
-      "key_reason": "Acute onset of shortness of breath is a key presenting feature in COVID-19 and helps distinguish it from chronic baseline symptoms."
+      "key_reason": "Acute onset of shortness of breath is a key presenting feature in COVID-19 and helps distinguish it from chronic baseline symptoms.",
+      "key_label": "Shortness of breath: this week"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -98,7 +99,8 @@
       "lay": "I've felt like really hot.",
       "source_quote": "I have felt like really hot.",
       "importance": "key",
-      "key_reason": "Fever is a common presenting symptom in COVID-19 and is important for identifying infectious causes of respiratory distress."
+      "key_reason": "Fever is a common presenting symptom in COVID-19 and is important for identifying infectious causes of respiratory distress.",
+      "key_label": "Fever: feels hot, no thermometer"
     },
     {
       "id": "loss_of_taste",
@@ -107,7 +109,8 @@
       "lay": "I couldn't really taste my breakfast.",
       "source_quote": "I'm pretty sure I couldn't really taste my breakfast.",
       "importance": "key",
-      "key_reason": "Loss of taste is a highly discriminating symptom for COVID-19 compared to other respiratory illnesses."
+      "key_reason": "Loss of taste is a highly discriminating symptom for COVID-19 compared to other respiratory illnesses.",
+      "key_label": "Loss of taste"
     },
     {
       "id": "loss_of_smell",
@@ -116,7 +119,8 @@
       "lay": "I don't think I've really been smelling much.",
       "source_quote": "I don't think I've really been smelling much.",
       "importance": "key",
-      "key_reason": "Loss of smell is a hallmark symptom of COVID-19 and helps differentiate it from other causes of respiratory symptoms."
+      "key_reason": "Loss of smell is a hallmark symptom of COVID-19 and helps differentiate it from other causes of respiratory symptoms.",
+      "key_label": "Loss of smell"
     },
     {
       "id": "no_nasal_congestion",
@@ -382,23 +386,24 @@
   },
   "key_points": [
     {
-      "label": "Breathing: acute shortness of breath",
+      "label": "Breathing: shortness of breath onset",
       "fact_ids": [
         "shortness_of_breath_onset"
       ]
     },
     {
-      "label": "Fever: subjective, unmeasured",
+      "label": "Fever: subjective feeling hot",
       "fact_ids": [
         "fever_symptoms"
       ]
     },
     {
-      "label": "Taste and smell loss",
+      "label": "Taste and smell: both lost",
       "fact_ids": [
         "loss_of_taste",
         "loss_of_smell"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

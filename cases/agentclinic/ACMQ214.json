@@ -31,7 +31,8 @@
         "forehead",
         "brown",
         "greasy"
-      ]
+      ],
+      "key_label": "Forehead lesions: brown, greasy"
     },
     {
       "id": "lesions_onset",
@@ -44,7 +45,8 @@
         "onset",
         "appearance",
         "weeks"
-      ]
+      ],
+      "key_label": "Lesions onset: a few weeks ago"
     },
     {
       "id": "no_change_in_size_color",
@@ -70,7 +72,8 @@
         "remove",
         "scrape",
         "unsuccessful"
-      ]
+      ],
+      "key_label": "Tried to remove lesions: unsuccessful"
     },
     {
       "id": "no_pain_or_itching",
@@ -222,12 +225,18 @@
   },
   "key_points": [
     {
-      "label": "Forehead lesions: recent, removal attempts failed",
+      "label": "Forehead lesions: appearance and onset",
       "fact_ids": [
         "lesions_on_forehead",
-        "lesions_onset",
+        "lesions_onset"
+      ]
+    },
+    {
+      "label": "Unsuccessful removal attempts",
+      "fact_ids": [
         "attempts_to_remove_lesions"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

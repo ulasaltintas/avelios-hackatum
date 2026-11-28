@@ -28,7 +28,8 @@
       "lay": "It's been a few days now.",
       "source_quote": "it's been a few days now.",
       "importance": "key",
-      "key_reason": "The acute onset and duration of itchy skin is essential to establish the presenting complaint and differentiate from chronic or non-eczematous causes."
+      "key_reason": "The acute onset and duration of itchy skin is essential to establish the presenting complaint and differentiate from chronic or non-eczematous causes.",
+      "key_label": "Itchy skin: a few days"
     },
     {
       "id": "itchy_skin_location",
@@ -37,7 +38,8 @@
       "lay": "It's mostly like my chest, my hands, my arms.",
       "source_quote": "mostly like my chest, my, my hands, my arms.",
       "importance": "key",
-      "key_reason": "The distribution of itch (chest, hands, arms) is typical for eczema and helps distinguish it from other dermatoses."
+      "key_reason": "The distribution of itch (chest, hands, arms) is typical for eczema and helps distinguish it from other dermatoses.",
+      "key_label": "Itchy skin: chest, hands, arms"
     },
     {
       "id": "itchy_skin_character",
@@ -60,7 +62,8 @@
       "lay": "Earlier I was like prescribed for my eczema.",
       "source_quote": "I was like prescribed for my eczema.",
       "importance": "key",
-      "key_reason": "A personal history of eczema is a strong risk factor and supports the diagnosis of a flare."
+      "key_reason": "A personal history of eczema is a strong risk factor and supports the diagnosis of a flare.",
+      "key_label": "History of eczema"
     },
     {
       "id": "eczema_symptoms_difference",
@@ -69,7 +72,8 @@
       "lay": "It's much more like itchy.",
       "source_quote": "it's much more like itchy.",
       "importance": "key",
-      "key_reason": "Symptoms being more widespread and itchier than previous episodes may suggest a more severe or atypical flare, or possible complications."
+      "key_reason": "Symptoms being more widespread and itchier than previous episodes may suggest a more severe or atypical flare, or possible complications.",
+      "key_label": "Current symptoms: itchier, more widespread than before"
     },
     {
       "id": "cracked_skin",
@@ -78,7 +82,8 @@
       "lay": "My skin is a bit cracked in some parts.",
       "source_quote": "my skin is a bit cracked in some parts.",
       "importance": "key",
-      "key_reason": "Cracked skin is a key feature of eczema and helps distinguish it from other pruritic conditions."
+      "key_reason": "Cracked skin is a key feature of eczema and helps distinguish it from other pruritic conditions.",
+      "key_label": "Cracked skin in some areas"
     },
     {
       "id": "no_bleeding_or_discharge",
@@ -169,24 +174,20 @@
   },
   "key_points": [
     {
-      "label": "Itchy skin details",
+      "label": "Itchy and cracked skin",
       "fact_ids": [
         "itchy_skin_duration",
-        "itchy_skin_location"
+        "itchy_skin_location",
+        "cracked_skin"
       ]
     },
     {
-      "label": "Eczema history and symptom change",
+      "label": "Eczema history and worsening symptoms",
       "fact_ids": [
         "eczema_history",
         "eczema_symptoms_difference"
       ]
-    },
-    {
-      "label": "Cracked skin",
-      "fact_ids": [
-        "cracked_skin"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

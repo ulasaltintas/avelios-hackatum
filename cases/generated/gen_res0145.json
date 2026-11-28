@@ -19,7 +19,8 @@
         "sore throat",
         "duration",
         "pain"
-      ]
+      ],
+      "key_label": "Sore throat: four days"
     },
     {
       "id": "cough_duration",
@@ -31,7 +32,8 @@
         "cough",
         "dry",
         "duration"
-      ]
+      ],
+      "key_label": "Dry cough: started last week"
     },
     {
       "id": "cough_improvement",
@@ -54,7 +56,8 @@
       "keywords": [
         "difficulty swallowing",
         "sore throat"
-      ]
+      ],
+      "key_label": "Difficulty swallowing: due to sore throat"
     },
     {
       "id": "feverish_symptoms",
@@ -66,7 +69,8 @@
         "fever",
         "duration",
         "symptoms"
-      ]
+      ],
+      "key_label": "Feverish: two days"
     },
     {
       "id": "itchy_eyes_runny_nose",
@@ -90,7 +94,8 @@
         "tonsillitis",
         "history",
         "frequency"
-      ]
+      ],
+      "key_label": "Tonsillitis: four times in past few years"
     },
     {
       "id": "no_other_medical_conditions",
@@ -126,7 +131,8 @@
         "peanut allergy",
         "anaphylaxis",
         "EpiPen"
-      ]
+      ],
+      "key_label": "Peanut allergy: anaphylaxis"
     },
     {
       "id": "living_arrangement",
@@ -206,7 +212,7 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Throat and swallowing symptoms",
+      "label": "Throat symptoms and swallowing",
       "fact_ids": [
         "sore_throat_duration",
         "difficulty_swallowing"
@@ -220,11 +226,17 @@
       ]
     },
     {
-      "label": "Tonsillitis history and peanut allergy",
+      "label": "History of tonsillitis",
       "fact_ids": [
-        "past_medical_history_tonsillitis",
+        "past_medical_history_tonsillitis"
+      ]
+    },
+    {
+      "label": "Peanut allergy with anaphylaxis",
+      "fact_ids": [
         "peanut_allergy"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

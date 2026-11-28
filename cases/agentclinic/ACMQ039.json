@@ -31,7 +31,8 @@
         "bilious",
         "newborn",
         "episodes"
-      ]
+      ],
+      "key_label": "Bilious vomiting: several episodes"
     },
     {
       "id": "feeding_intolerance",
@@ -45,7 +46,8 @@
         "intolerance",
         "newborn",
         "birth"
-      ]
+      ],
+      "key_label": "Feeding intolerance since birth"
     },
     {
       "id": "vomiting_onset",
@@ -59,7 +61,8 @@
         "onset",
         "newborn",
         "birth"
-      ]
+      ],
+      "key_label": "Vomiting onset: within first day after birth"
     },
     {
       "id": "no_fever",
@@ -178,7 +181,7 @@
   },
   "key_points": [
     {
-      "label": "Vomiting: bilious, early onset",
+      "label": "Vomiting: bilious, onset first day",
       "fact_ids": [
         "bilious_vomiting",
         "vomiting_onset"
@@ -190,5 +193,6 @@
         "feeding_intolerance"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

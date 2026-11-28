@@ -46,7 +46,8 @@
       "lay": "The trouble swallowing started yesterday.",
       "source_quote": "that started yesterday as well.",
       "importance": "key",
-      "key_reason": "Acute onset of difficulty swallowing is a key presenting feature of epiglottitis and helps distinguish it from other causes of fever in children."
+      "key_reason": "Acute onset of difficulty swallowing is a key presenting feature of epiglottitis and helps distinguish it from other causes of fever in children.",
+      "key_label": "Difficulty swallowing onset: yesterday"
     },
     {
       "id": "difficulty_swallowing_duration",
@@ -62,7 +63,8 @@
       "lay": "Shortness of breath started yesterday.",
       "source_quote": "Shortness of breath started yesterday as well.",
       "importance": "key",
-      "key_reason": "Acute onset of shortness of breath is a red flag for impending airway compromise in epiglottitis."
+      "key_reason": "Acute onset of shortness of breath is a red flag for impending airway compromise in epiglottitis.",
+      "key_label": "Shortness of breath onset: yesterday"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -78,7 +80,8 @@
       "lay": "She's been drooling a little bit today.",
       "source_quote": "Yeah, a little bit today.",
       "importance": "key",
-      "key_reason": "Sudden onset of drooling is highly suggestive of epiglottitis and helps differentiate it from other upper respiratory tract infections."
+      "key_reason": "Sudden onset of drooling is highly suggestive of epiglottitis and helps differentiate it from other upper respiratory tract infections.",
+      "key_label": "Drooling onset: today"
     },
     {
       "id": "irritability",
@@ -136,7 +139,8 @@
       "lay": "Her immunizations are up to date except for the H. flu vaccine.",
       "source_quote": "Um, yes, she didn't get the H. flu vaccine though.",
       "importance": "key",
-      "key_reason": "Incomplete immunization against Haemophilus influenzae type b is a major risk factor for epiglottitis in young children."
+      "key_reason": "Incomplete immunization against Haemophilus influenzae type b is a major risk factor for epiglottitis in young children.",
+      "key_label": "H. flu vaccine not up to date"
     },
     {
       "id": "hospitalization_negatives",
@@ -238,28 +242,24 @@
   },
   "key_points": [
     {
-      "label": "Difficulty swallowing onset",
+      "label": "Swallowing and breathing symptoms since yesterday",
       "fact_ids": [
-        "difficulty_swallowing_onset"
-      ]
-    },
-    {
-      "label": "Shortness of breath onset",
-      "fact_ids": [
+        "difficulty_swallowing_onset",
         "shortness_of_breath_onset"
       ]
     },
     {
-      "label": "Drooling onset",
+      "label": "Drooling started today",
       "fact_ids": [
         "drooling_onset"
       ]
     },
     {
-      "label": "H. flu immunization status",
+      "label": "H. flu vaccine not up to date",
       "fact_ids": [
         "immunization_status"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

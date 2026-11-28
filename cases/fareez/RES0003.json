@@ -25,7 +25,8 @@
       "lay": "He's had a sore throat now for the last couple of days.",
       "source_quote": "who he's had a sore throat now for the last couple of days.",
       "importance": "key",
-      "key_reason": "The duration of sore throat is essential to characterize the illness and distinguish acute from chronic causes."
+      "key_reason": "The duration of sore throat is essential to characterize the illness and distinguish acute from chronic causes.",
+      "key_label": "Sore throat: last couple of days"
     },
     {
       "id": "sore_throat_onset",
@@ -41,7 +42,8 @@
       "lay": "He says it's hard to swallow.",
       "source_quote": "He does say it hurts to swallow as well.",
       "importance": "key",
-      "key_reason": "Difficulty swallowing is a key symptom of strep throat and helps assess severity and functional impact."
+      "key_reason": "Difficulty swallowing is a key symptom of strep throat and helps assess severity and functional impact.",
+      "key_label": "Difficulty swallowing solids"
     },
     {
       "id": "decreased_appetite",
@@ -57,7 +59,8 @@
       "lay": "His temperature was pretty high, like 39.4.",
       "source_quote": "it's pretty high actually, it was like 39.4.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal feature of strep throat and helps differentiate it from milder viral pharyngitis."
+      "key_reason": "Fever is a cardinal feature of strep throat and helps differentiate it from milder viral pharyngitis.",
+      "key_label": "Fever: 39.4°C"
     },
     {
       "id": "no_swollen_lymph_nodes",
@@ -94,7 +97,8 @@
       "lay": "No cough.",
       "source_quote": "No cough.",
       "importance": "key",
-      "key_reason": "Absence of cough is a classic discriminating feature that favors strep throat over viral pharyngitis."
+      "key_reason": "Absence of cough is a classic discriminating feature that favors strep throat over viral pharyngitis.",
+      "key_label": "No cough"
     },
     {
       "id": "no_body_aches",
@@ -376,7 +380,7 @@
       ]
     },
     {
-      "label": "Fever present",
+      "label": "Fever",
       "fact_ids": [
         "fever"
       ]
@@ -387,5 +391,6 @@
         "no_cough"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

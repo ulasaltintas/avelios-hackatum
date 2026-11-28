@@ -32,7 +32,8 @@
       "lay": "In the last 3 days, my symptoms have gotten a lot worse.",
       "source_quote": "But just in the last like 3 days I feel like it's gotten a lot worse.",
       "importance": "key",
-      "key_reason": "The acute worsening of symptoms over 3 days defines the current exacerbation and is essential for diagnosis."
+      "key_reason": "The acute worsening of symptoms over 3 days defines the current exacerbation and is essential for diagnosis.",
+      "key_label": "Symptom worsening: last 3 days"
     },
     {
       "id": "cough_frequency",
@@ -41,7 +42,8 @@
       "lay": "I feel like I'm coughing more often.",
       "source_quote": "I feel like I'm coughing more often.",
       "importance": "key",
-      "key_reason": "Increased cough frequency is a key symptom of a COPD exacerbation and helps confirm the diagnosis."
+      "key_reason": "Increased cough frequency is a key symptom of a COPD exacerbation and helps confirm the diagnosis.",
+      "key_label": "Cough: increased frequency"
     },
     {
       "id": "sputum_character",
@@ -50,7 +52,8 @@
       "lay": "I'm producing more sputum, kind of like a green yellowy sputum, and I've noticed a little bit of blood a couple times.",
       "source_quote": "I'm now, uh, kind of producing more sputum. Kind of like a green yellowy sputum uhm. I even notice that there is like a little bit of blood a couple times.",
       "importance": "key",
-      "key_reason": "Change in sputum color and presence of blood suggest infection or more severe exacerbation, distinguishing it from stable COPD."
+      "key_reason": "Change in sputum color and presence of blood suggest infection or more severe exacerbation, distinguishing it from stable COPD.",
+      "key_label": "Sputum: green-yellow, occasional blood streaks"
     },
     {
       "id": "shortness_of_breath",
@@ -59,7 +62,8 @@
       "lay": "I've been finding it harder to breathe than usual.",
       "source_quote": "I’ve been finding it like harder to breathe than usual.",
       "importance": "key",
-      "key_reason": "Increased shortness of breath is a cardinal symptom of a COPD exacerbation and must be elicited."
+      "key_reason": "Increased shortness of breath is a cardinal symptom of a COPD exacerbation and must be elicited.",
+      "key_label": "Shortness of breath: increased"
     },
     {
       "id": "hospitalizations_for_copd",
@@ -166,7 +170,8 @@
       "lay": "I used to smoke half a pack a day for probably 20 years, but I quit once they said I have COPD.",
       "source_quote": "I used to. I quit once they said I have COPD.",
       "importance": "key",
-      "key_reason": "A history of smoking is the primary risk factor for COPD and is crucial to establish the underlying diagnosis."
+      "key_reason": "A history of smoking is the primary risk factor for COPD and is crucial to establish the underlying diagnosis.",
+      "key_label": "Smoking: quit after COPD diagnosis"
     },
     {
       "id": "marijuana_use",
@@ -235,7 +240,7 @@
   },
   "key_points": [
     {
-      "label": "COPD exacerbation timeline",
+      "label": "COPD exacerbation duration",
       "fact_ids": [
         "copd_exacerbation_duration"
       ]
@@ -248,7 +253,7 @@
       ]
     },
     {
-      "label": "Worsening breathlessness",
+      "label": "Increased shortness of breath",
       "fact_ids": [
         "shortness_of_breath"
       ]
@@ -259,5 +264,6 @@
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

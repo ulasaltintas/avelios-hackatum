@@ -37,7 +37,8 @@
         "sick",
         "illness",
         "feeling unwell"
-      ]
+      ],
+      "key_label": "Illness duration: several days"
     },
     {
       "id": "cough_character",
@@ -52,7 +53,8 @@
         "productive",
         "morning",
         "cold"
-      ]
+      ],
+      "key_label": "Cough: mainly dry, some morning production"
     },
     {
       "id": "sore_throat",
@@ -67,7 +69,8 @@
         "throat",
         "discomfort",
         "swallowing"
-      ]
+      ],
+      "key_label": "Sore throat"
     },
     {
       "id": "fever_symptoms",
@@ -196,22 +199,23 @@
   },
   "key_points": [
     {
-      "label": "Illness duration",
+      "label": "Illness duration: several days",
       "fact_ids": [
         "illness_duration"
       ]
     },
     {
-      "label": "Cough character",
+      "label": "Cough: dry, some morning sputum",
       "fact_ids": [
         "cough_character"
       ]
     },
     {
-      "label": "Sore throat",
+      "label": "Sore throat present",
       "fact_ids": [
         "sore_throat"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

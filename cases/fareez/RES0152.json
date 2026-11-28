@@ -23,7 +23,8 @@
       "lay": "It's almost like three weeks now.",
       "source_quote": "I would say it's almost I would say almost like three weeks now.",
       "importance": "key",
-      "key_reason": "A cough lasting more than two weeks is a cardinal symptom of pulmonary tuberculosis and distinguishes it from acute respiratory infections."
+      "key_reason": "A cough lasting more than two weeks is a cardinal symptom of pulmonary tuberculosis and distinguishes it from acute respiratory infections.",
+      "key_label": "Cough duration: almost three weeks"
     },
     {
       "id": "sputum_initial_character",
@@ -39,7 +40,8 @@
       "lay": "I've also been noticing some blood in it as well.",
       "source_quote": "but now over the last week I've been also noticing um some blood in it as well.",
       "importance": "key",
-      "key_reason": "Hemoptysis (coughing up blood) is a red flag for serious lung pathology, including tuberculosis."
+      "key_reason": "Hemoptysis (coughing up blood) is a red flag for serious lung pathology, including tuberculosis.",
+      "key_label": "Hemoptysis: blood mixed with sputum"
     },
     {
       "id": "blood_amount",
@@ -111,7 +113,8 @@
       "lay": "I would say two days out of the last week I've had night sweats where my sheets were kind of just drenched.",
       "source_quote": "Uhm now that you mention it like I I would say two two days out of the last week I've had night sweats where my sheets were kind of just drenched when I, and then I woke up noticing that.",
       "importance": "key",
-      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help distinguish it from other causes of chronic cough."
+      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help distinguish it from other causes of chronic cough.",
+      "key_label": "Night sweats: two days out of last week"
     },
     {
       "id": "weight_loss",
@@ -120,7 +123,8 @@
       "lay": "I think I've lost maybe 10 pounds in the last couple months.",
       "source_quote": "Yeah, I think I've lost maybe 10 pounds in the last couple months.",
       "importance": "key",
-      "key_reason": "Unintentional weight loss is a key systemic symptom of tuberculosis and helps differentiate it from less severe respiratory illnesses."
+      "key_reason": "Unintentional weight loss is a key systemic symptom of tuberculosis and helps differentiate it from less severe respiratory illnesses.",
+      "key_label": "Weight loss: 10 pounds in last couple months"
     },
     {
       "id": "weight_loss_attempt",
@@ -248,7 +252,8 @@
       "lay": "There's definitely people who have had tuberculosis in the past.",
       "source_quote": "Um yeah, there's been, not anyone that I know of, but there's definitely like even where I worked and things like that, there's definitely people who have had tuberculosis in the past.",
       "importance": "key",
-      "key_reason": "A history of potential exposure to tuberculosis in an endemic country is a decisive risk factor for developing active TB."
+      "key_reason": "A history of potential exposure to tuberculosis in an endemic country is a decisive risk factor for developing active TB.",
+      "key_label": "TB exposure: in the Philippines"
     },
     {
       "id": "smoking",
@@ -382,7 +387,7 @@
   },
   "key_points": [
     {
-      "label": "Cough and haemoptysis",
+      "label": "Cough and hemoptysis",
       "fact_ids": [
         "cough_duration",
         "sputum_blood"
@@ -396,10 +401,11 @@
       ]
     },
     {
-      "label": "TB exposure risk",
+      "label": "TB exposure history",
       "fact_ids": [
         "tuberculosis_exposure"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

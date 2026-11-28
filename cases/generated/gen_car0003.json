@@ -19,7 +19,8 @@
         "breathlessness",
         "duration",
         "two months"
-      ]
+      ],
+      "key_label": "Breathlessness: worsening over two months"
     },
     {
       "id": "breathlessness_trigger",
@@ -31,7 +32,8 @@
         "breathlessness",
         "exertion",
         "trigger"
-      ]
+      ],
+      "key_label": "Breathlessness on exertion: walking >50 meters"
     },
     {
       "id": "cough",
@@ -66,7 +68,8 @@
         "breathlessness",
         "lying flat",
         "positional"
-      ]
+      ],
+      "key_label": "Orthopnea: gasping for air when lying down"
     },
     {
       "id": "night_breathlessness",
@@ -101,7 +104,8 @@
         "swelling",
         "legs",
         "symptoms"
-      ]
+      ],
+      "key_label": "Leg swelling: present"
     },
     {
       "id": "past_medical_history",
@@ -113,7 +117,8 @@
         "high blood pressure",
         "diabetes",
         "cholesterol"
-      ]
+      ],
+      "key_label": "Past medical history: hypertension, diabetes, hypercholesterolemia"
     },
     {
       "id": "heart_attack_history",
@@ -125,7 +130,8 @@
         "heart attack",
         "history",
         "medical"
-      ]
+      ],
+      "key_label": "History of heart attack: four years ago"
     },
     {
       "id": "medications",
@@ -194,7 +200,7 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Breathlessness: chronic, exertional, orthopnea",
+      "label": "Breathlessness features",
       "fact_ids": [
         "breathlessness_duration",
         "breathlessness_trigger",
@@ -202,17 +208,18 @@
       ]
     },
     {
-      "label": "Leg swelling present",
+      "label": "Leg swelling",
       "fact_ids": [
         "leg_swelling"
       ]
     },
     {
-      "label": "Relevant medical and cardiac history",
+      "label": "Relevant medical history",
       "fact_ids": [
         "past_medical_history",
         "heart_attack_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

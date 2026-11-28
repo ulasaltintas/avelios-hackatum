@@ -37,7 +37,8 @@
       "lay": "It's dry.",
       "source_quote": "It's dry.",
       "importance": "key",
-      "key_reason": "A dry cough is a key presenting feature of COVID-19 and helps distinguish it from other causes of cough with sputum."
+      "key_reason": "A dry cough is a key presenting feature of COVID-19 and helps distinguish it from other causes of cough with sputum.",
+      "key_label": "Cough: dry"
     },
     {
       "id": "no_sputum",
@@ -53,7 +54,8 @@
       "lay": "I feel, uh, I have felt feverish.",
       "source_quote": "I feel, uh, I have felt feverish.",
       "importance": "key",
-      "key_reason": "Recent onset of fever is a main complaint and a cardinal symptom of COVID-19."
+      "key_reason": "Recent onset of fever is a main complaint and a cardinal symptom of COVID-19.",
+      "key_label": "Feverish feeling: recent onset"
     },
     {
       "id": "fever_duration",
@@ -111,7 +113,8 @@
       "lay": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah.",
       "source_quote": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah.",
       "importance": "key",
-      "key_reason": "Loss of smell and taste is a highly discriminating symptom for COVID-19 compared to other viral respiratory illnesses."
+      "key_reason": "Loss of smell and taste is a highly discriminating symptom for COVID-19 compared to other viral respiratory illnesses.",
+      "key_label": "Loss of smell and taste"
     },
     {
       "id": "loss_of_smell_taste_onset",
@@ -141,7 +144,8 @@
       "lay": "Um I'm a nurse actually at the at a um a walk in clinic.",
       "source_quote": "Um I'm a nurse actually at the at a um a walk in clinic.",
       "importance": "key",
-      "key_reason": "Being a nurse is a significant risk factor for COVID-19 due to increased exposure to infected patients."
+      "key_reason": "Being a nurse is a significant risk factor for COVID-19 due to increased exposure to infected patients.",
+      "key_label": "Occupation: nurse"
     },
     {
       "id": "no_exposure_to_covid",
@@ -320,5 +324,6 @@
         "occupation_nurse"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

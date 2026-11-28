@@ -31,7 +31,8 @@
         "duration",
         "progressive",
         "worsening"
-      ]
+      ],
+      "key_label": "Left leg pain: progressively worse over 2 months"
     },
     {
       "id": "leg_pain_interference_sleep",
@@ -44,7 +45,8 @@
         "sleep",
         "interference",
         "pain"
-      ]
+      ],
+      "key_label": "Pain interferes with sleep"
     },
     {
       "id": "ibuprofen_no_improvement",
@@ -57,7 +59,8 @@
         "ibuprofen",
         "no improvement",
         "pain relief"
-      ]
+      ],
+      "key_label": "No improvement with ibuprofen"
     },
     {
       "id": "trauma_to_leg",
@@ -230,17 +233,13 @@
   },
   "key_points": [
     {
-      "label": "Progressive left leg pain",
+      "label": "Left leg pain details",
       "fact_ids": [
-        "left_leg_pain_duration"
-      ]
-    },
-    {
-      "label": "Pain disrupts sleep, not relieved by ibuprofen",
-      "fact_ids": [
+        "left_leg_pain_duration",
         "leg_pain_interference_sleep",
         "ibuprofen_no_improvement"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

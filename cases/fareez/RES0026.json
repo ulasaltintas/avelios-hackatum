@@ -37,7 +37,8 @@
       "lay": "The cough has stayed the same for four days.",
       "source_quote": "The cough has stayed the same.",
       "importance": "key",
-      "key_reason": "A new cough of four days' duration is a cardinal symptom of COVID-19 and is essential to establish the timeline and infectious risk."
+      "key_reason": "A new cough of four days' duration is a cardinal symptom of COVID-19 and is essential to establish the timeline and infectious risk.",
+      "key_label": "Cough: four days, unchanged"
     },
     {
       "id": "fever_duration",
@@ -46,7 +47,8 @@
       "lay": "I feel hot like I have a fever, and I've had it for the past two days.",
       "source_quote": "I think I've had for the past two days.",
       "importance": "key",
-      "key_reason": "Fever for two days is a key symptom of COVID-19 and helps distinguish it from other causes of cough and headache."
+      "key_reason": "Fever for two days is a key symptom of COVID-19 and helps distinguish it from other causes of cough and headache.",
+      "key_label": "Fever: two days"
     },
     {
       "id": "cough_blood",
@@ -55,7 +57,8 @@
       "lay": "Sometimes I cough up bits that look like blood.",
       "source_quote": "sometimes I cough up, like bits of like. You know little bits that look like blood or something.",
       "importance": "key",
-      "key_reason": "Coughing up blood is a red flag that may indicate severe infection or complications and must be specifically elicited."
+      "key_reason": "Coughing up blood is a red flag that may indicate severe infection or complications and must be specifically elicited.",
+      "key_label": "Coughing up blood: small amounts"
     },
     {
       "id": "cough_triggers",
@@ -449,7 +452,8 @@
       "lay": "We went on a hiking trail that was outside the city recently.",
       "source_quote": "We went up to we just went to um like a, we went on a hiking trail that was outside the city recently.",
       "importance": "key",
-      "key_reason": "Recent travel to a crowded area without mask use is a significant risk factor for COVID-19 exposure."
+      "key_reason": "Recent travel to a crowded area without mask use is a significant risk factor for COVID-19 exposure.",
+      "key_label": "Recent travel: crowded hiking trail"
     },
     {
       "id": "mask_usage",
@@ -550,5 +554,6 @@
         "recent_travel"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

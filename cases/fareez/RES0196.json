@@ -23,7 +23,8 @@
       "lay": "She started having ear pain about 3 days ago.",
       "source_quote": "I noticed it like 3 days ago.",
       "importance": "key",
-      "key_reason": "Onset of ear pain is essential to establish the acute nature of the presenting complaint, which is key for diagnosing acute otitis media."
+      "key_reason": "Onset of ear pain is essential to establish the acute nature of the presenting complaint, which is key for diagnosing acute otitis media.",
+      "key_label": "Ear pain onset: 3 days ago"
     },
     {
       "id": "ear_pain_location",
@@ -32,7 +33,8 @@
       "lay": "It's in her right ear.",
       "source_quote": "It's the right ear.",
       "importance": "key",
-      "key_reason": "Location of ear pain helps confirm that the pain is otologic and not referred from another source, supporting the diagnosis of otitis media."
+      "key_reason": "Location of ear pain helps confirm that the pain is otologic and not referred from another source, supporting the diagnosis of otitis media.",
+      "key_label": "Ear pain location: right ear"
     },
     {
       "id": "ear_pain_character",
@@ -55,7 +57,8 @@
       "lay": "She's had a fever for the past two days.",
       "source_quote": "she's had a fever for the past two days.",
       "importance": "key",
-      "key_reason": "Duration of fever is important as fever commonly accompanies acute otitis media and helps distinguish it from non-infective causes of ear pain."
+      "key_reason": "Duration of fever is important as fever commonly accompanies acute otitis media and helps distinguish it from non-infective causes of ear pain.",
+      "key_label": "Fever duration: 2 days"
     },
     {
       "id": "fever_measurement",
@@ -106,7 +109,8 @@
       "lay": "I didn't notice any drainage coming out of her ears.",
       "source_quote": "No, I didn't notice that.",
       "importance": "key",
-      "key_reason": "Absence of ear drainage helps distinguish uncomplicated acute otitis media from otitis media with perforation or otitis externa."
+      "key_reason": "Absence of ear drainage helps distinguish uncomplicated acute otitis media from otitis media with perforation or otitis externa.",
+      "key_label": "No ear drainage"
     },
     {
       "id": "no_cough",
@@ -317,14 +321,14 @@
   },
   "key_points": [
     {
-      "label": "Ear pain onset and location",
+      "label": "Right ear pain for 3 days",
       "fact_ids": [
         "ear_pain_onset",
         "ear_pain_location"
       ]
     },
     {
-      "label": "Fever duration",
+      "label": "Fever for 2 days",
       "fact_ids": [
         "fever_duration"
       ]
@@ -335,5 +339,6 @@
         "no_drainage"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

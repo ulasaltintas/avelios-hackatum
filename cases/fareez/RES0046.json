@@ -25,7 +25,8 @@
       "lay": "My cough started four days ago.",
       "source_quote": "I've had this cough that started four days ago.",
       "importance": "key",
-      "key_reason": "The acute onset of cough is a key presenting feature of a viral respiratory infection."
+      "key_reason": "The acute onset of cough is a key presenting feature of a viral respiratory infection.",
+      "key_label": "Cough onset: four days ago"
     },
     {
       "id": "cough_duration",
@@ -76,7 +77,8 @@
       "lay": "It's dry.",
       "source_quote": "It's it's dry.",
       "importance": "key",
-      "key_reason": "A dry cough helps distinguish viral infections from bacterial causes, which are more likely to produce a productive cough."
+      "key_reason": "A dry cough helps distinguish viral infections from bacterial causes, which are more likely to produce a productive cough.",
+      "key_label": "Cough is dry"
     },
     {
       "id": "no_hemoptysis",
@@ -155,7 +157,8 @@
       "lay": "I've had problems with both taste and smell.",
       "source_quote": "I feel like I've um had problems with both taste and smell.",
       "importance": "key",
-      "key_reason": "Sudden changes in taste and smell are characteristic of certain viral infections (notably COVID-19) and help differentiate from other causes of cough and diarrhea."
+      "key_reason": "Sudden changes in taste and smell are characteristic of certain viral infections (notably COVID-19) and help differentiate from other causes of cough and diarrhea.",
+      "key_label": "Taste and smell changes: started this morning"
     },
     {
       "id": "taste_smell_onset",
@@ -199,7 +202,8 @@
       "lay": "I've had a bit of muscle aches and fatigue.",
       "source_quote": "maybe I've had a bit of uh muscle aches um and fatigue.",
       "importance": "key",
-      "key_reason": "Myalgia and fatigue are common systemic symptoms of viral infections and support the diagnosis."
+      "key_reason": "Myalgia and fatigue are common systemic symptoms of viral infections and support the diagnosis.",
+      "key_label": "Muscle aches and fatigue"
     },
     {
       "id": "diarrhea_onset",
@@ -208,7 +212,8 @@
       "lay": "I've had diarrhea for the last two days.",
       "source_quote": "maybe the last like two days.",
       "importance": "key",
-      "key_reason": "The onset of diarrhea alongside respiratory symptoms suggests a viral etiology with gastrointestinal involvement."
+      "key_reason": "The onset of diarrhea alongside respiratory symptoms suggests a viral etiology with gastrointestinal involvement.",
+      "key_label": "Diarrhea onset: two days ago"
     },
     {
       "id": "diarrhea_frequency",
@@ -406,7 +411,8 @@
       "lay": "My wife was talking about being really fatigued and she did mention a cough coming on.",
       "source_quote": "my my wife was talking about being really fatigued and uh she did mention a cough coming on.",
       "importance": "key",
-      "key_reason": "Having a household contact with similar symptoms increases the likelihood of a transmissible viral infection."
+      "key_reason": "Having a household contact with similar symptoms increases the likelihood of a transmissible viral infection.",
+      "key_label": "Wife: fatigue and cough"
     },
     {
       "id": "no_recent_exposure_to_sick_people",
@@ -465,10 +471,11 @@
       ]
     },
     {
-      "label": "Wife: fatigue and cough",
+      "label": "Wife has fatigue and cough",
       "fact_ids": [
         "wife_symptoms"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

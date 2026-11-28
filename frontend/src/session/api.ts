@@ -51,10 +51,19 @@ export type Results = {
   }
   conversation?: { role: 'doctor' | 'patient'; text: string; at?: number }[] // for the transcript download
   communication?: Communication | null // feedback/checklist.py; older results have another shape
+  diagnosis_check?: DiagnosisCheck | null // did the student tell the patient the right diagnosis
+  too_short?: boolean // fewer than 3 questions: no feedback is given
   feedback_note: string | null
 }
 
 /** One Calgary-Cambridge point: "yes", "no", or "n_a" (the situation never came up). */
+/** What the student told the patient is wrong, judged against the case diagnosis (feedback/diagnosis.py). */
+export type DiagnosisCheck = {
+  verdict: 'correct' | 'partly' | 'incorrect' | 'not_stated'
+  stated: string
+  evidence_turns: number[]
+  explanation: string
+}
 export type Rating = 'yes' | 'no' | 'n_a'
 export type CheckItem = {
   id: string
@@ -118,7 +127,7 @@ export type ReportProgress = { steps: ReportStep[]; done: string[] }
 
 /**
  * End the consultation and get the results. The server streams one event as each step finishes
- * (vip/server.py end_stream), so onProgress can show real progress during the 30-60 s of LLM calls.
+ * (vip/server.py end_stream), so onProgress can show real progress during the 15-30 s of LLM calls.
  */
 export type Hint = {
   hint?: string

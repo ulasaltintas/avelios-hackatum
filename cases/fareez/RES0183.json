@@ -52,7 +52,8 @@
       "lay": "It sounds pretty dry, yeah.",
       "source_quote": "It sounds pretty dry, yeah.",
       "importance": "key",
-      "key_reason": "A barking, dry cough is the classic main complaint and hallmark of croup, distinguishing it from other causes of cough in children."
+      "key_reason": "A barking, dry cough is the classic main complaint and hallmark of croup, distinguishing it from other causes of cough in children.",
+      "key_label": "Cough: barking and dry"
     },
     {
       "id": "cough_time",
@@ -68,7 +69,8 @@
       "lay": "It's more when he inhales that I hear it.",
       "source_quote": "It's more when he inhales that I hear it.",
       "importance": "key",
-      "key_reason": "Inspiratory stridor (wheezing on inhalation) is a key discriminating feature of croup, helping to differentiate it from lower respiratory tract infections."
+      "key_reason": "Inspiratory stridor (wheezing on inhalation) is a key discriminating feature of croup, helping to differentiate it from lower respiratory tract infections.",
+      "key_label": "Wheezing: on inhalation"
     },
     {
       "id": "fever",
@@ -245,11 +247,17 @@
   },
   "key_points": [
     {
-      "label": "Cough and breathing sounds",
+      "label": "Cough: barking and dry",
       "fact_ids": [
-        "cough_character",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Wheezing on inhalation",
+      "fact_ids": [
         "wheezing_inhalation"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

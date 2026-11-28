@@ -33,7 +33,8 @@ ITEMS = [
     ("greets_introduces", "initiating", "Greeted and introduced yourself", "once",
      "Says hello AND gives their name and role (e.g. 'I'm Peter, one of the medical students').", False),
     ("open_question", "initiating", "Opened with an open question", "once",
-     "Asks why the patient came with an open question (e.g. 'What brings you in today?').", False),
+     "Asks why the patient came with an open question (e.g. 'What brings you in today?', 'How can I help?'). "
+     "It still counts if the wording is clumsy or ungrammatical ('what can you help you?').", False),
     ("screens_problems", "initiating", "Asked about other problems", "once",
      "Early on, asks whether anything ELSE is bothering the patient, i.e. other problems (e.g. 'Is there anything "
      "else you'd like to talk about today?'). A question about the same problem ('Anything that makes it worse?') "
@@ -43,19 +44,27 @@ ITEMS = [
     ("timeline", "gathering", "Established the timeline", "once",
      "Asks when the problem started or how it has changed over time.", False),
     ("clarifies", "gathering", "Clarified vague answers", "once",
-     "Follows up a vague patient answer (e.g. 'What do you mean by nothing special?', 'When you say it comes "
-     "and goes, how often?'). A patient answer is VAGUE if it is hedged or unclear ('kinda', 'sort of', 'a "
+     "Follows up a vague patient answer by asking for specifics (e.g. 'What do you mean by nothing special?', "
+     "'When you say it comes and goes, how often?', or after 'it seemed a bit high': 'Do you remember the exact "
+     "reading?'). A patient answer is VAGUE if it is hedged or unclear ('kinda', 'sort of', 'a "
      "bit', 'comes and goes', 'nothing special', 'I guess') or does not answer the question asked. Rephrasing "
      "your own question because the patient didn't understand it does NOT count. Answer n_a ONLY if no patient "
      "answer in the whole conversation was vague.", True),
     ("plain_language", "gathering", "Used plain language", "throughout",
-     "No unexplained medical jargon. 'no' if the student used a medical term the patient would not know, be linient thought, as long as it is not really technical, and it is words that non-medical educated people should know, then it is not jargon", False),
+     "No unexplained medical jargon in the student's questions and explanations. 'no' only for a technical "
+     "medical term that a person without medical training would not know (e.g. 'any dyspnoea?', 'does it "
+     "radiate?'). Be lenient: everyday words that non-medical people know are not jargon. Naming the diagnosis "
+     "when telling the patient what you think is wrong is fine (they need to hear its name).", False),
     ("ideas_concerns", "perspective", "Asked about ideas, concerns or expectations", "once",
      "Asks what the patient thinks is going on, what worries them, or what they hope for.", False),
     ("empathy", "perspective", "Showed empathy", "once",
-     "Names or validates a feeling at least once (e.g. 'that sounds worrying').", False),
+     "Names or validates the patient's feeling at least once (e.g. 'that sounds worrying', 'I can see this is "
+     "scary for you'). Calling the patient's worry 'interesting' or 'cool', or changing the subject, is NOT "
+     "empathy.", False),
     ("respectful", "relationship", "Respectful and non-judgemental", "throughout",
-     "No dismissive or judging remark (e.g. about smoking, drinking or not taking medicines).", False),
+     "No dismissive or judging remark: 'no' if the student judges the patient (e.g. about smoking, drinking or "
+     "not taking medicines) or makes light of their worry (e.g. 'that sounds interesting, super cool' when the "
+     "patient is scared).", False),
     ("summarises", "closing", "Summarised", "once",
      "Repeats the patient's information back to them or restates the patients inquiry and future plan discussed during the meeting (e.g. 'So it started three weeks ago and is worse on the "
      "bike?'). Thanks or 'that's everything' is NOT a summary.", False),
@@ -170,7 +179,7 @@ def _validate(raw: dict, turns: list[dict]) -> dict:
         if rating == "n_a":  # n/a isn't an option here: fall back to the rule's default
             rating = "no" if rule == "once" else "yes"
         if rule == "once" and rating == "yes" and not evidence:
-            rating, comment = "no", f"(Not counted: no example from your questions.) {comment}".strip()
+            rating, comment = "no", "No clear example of this was found in your questions."
         if rule == "throughout" and rating == "no" and not evidence:
             rating, comment = "yes", "No example of this was found in your questions."
         if not comment:  # the model sometimes leaves a "yes" on a throughout point without a comment
@@ -213,8 +222,16 @@ def ask_checklist(client: OpenAIClient | None, model: str | None, history: list[
     return raw, chat_cost(model, usage)
 
 
-def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bool = False) -> dict:
-    """The fast part, all code: apply the rules and the jargon list, count the yes answers."""
+def _jargon_outside_diagnosis(text: str, names: str) -> list[str]:
+    """Jargon-list terms in the text, except those that are part of a diagnosis name: naming the diagnosis
+    to the patient is fine ("I think this is angina"), using medical terms to ask or explain is not."""
+    return [term for term in find_jargon(text) if term not in names]
+
+
+def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bool = False,
+                    diagnosis_names: list[str | None] | None = None) -> dict:
+    """The fast part, all code: apply the rules and the jargon list, count the yes answers.
+    diagnosis_names: the case diagnosis and what the student told the patient; their words aren't jargon."""
     turns = to_turns(history)
     has_student = any(t["speaker"] == "student" for t in turns)
     if has_student:
@@ -222,9 +239,16 @@ def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bo
     else:
         rated = {item_id: {"rating": "n_a", "evidence_turns": [], "comment": "There were no student turns to judge."}
                  for item_id, *_ in ITEMS}
-    jargon = find_jargon(" ".join(t["text"] for t in turns if t["speaker"] == "student"))
-    if jargon:  # the jargon list overrules the model: any hit is a "no"
-        cited = [t["turn"] for t in turns if t["speaker"] == "student" and find_jargon(t["text"])]
+    names = " ".join(n for n in (diagnosis_names or []) if n).lower()
+    plain = rated["plain_language"]
+    quoted = re.findall(r"['\"‘“]([^'\"‘’“”]{3,})['\"’”]", plain["comment"])
+    if plain["rating"] == "no" and names and quoted and all(_norm(q) in _norm(names) for q in quoted):
+        # the model only objected to the diagnosis's own name: naming the diagnosis is fine
+        rated["plain_language"] = {"rating": "yes", "evidence_turns": [],
+                                   "comment": "You used plain language (naming the diagnosis is fine)."}
+    jargon = _jargon_outside_diagnosis(" ".join(t["text"] for t in turns if t["speaker"] == "student"), names)
+    if jargon:  # the jargon list overrules the model: any hit outside a diagnosis name is a "no"
+        cited = [t["turn"] for t in turns if t["speaker"] == "student" and _jargon_outside_diagnosis(t["text"], names)]
         rated["plain_language"] = {"rating": "no", "evidence_turns": cited,
                                    "comment": f"You used medical terms without explaining them: {', '.join(jargon)}."}
 
@@ -247,11 +271,11 @@ def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bo
 
 
 def evaluate_session(client: OpenAIClient | None, model: str | None, history: list[dict],
-                     fixed: bool = False) -> dict:
+                     fixed: bool = False, diagnosis_names: list[str | None] | None = None) -> dict:
     """The communication checklist for one consultation (vip history format), in one go.
 
     fixed=True skips the LLM call (no client needed). Returns
     {"turns", "checklist", "sections", "total", "group_labels", "jargon_used", "cost_usd", "fixed"?}.
     """
     raw, cost = ask_checklist(client, model, history, fixed)
-    return score_checklist(history, raw, cost, fixed)
+    return score_checklist(history, raw, cost, fixed, diagnosis_names)

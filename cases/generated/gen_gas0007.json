@@ -19,7 +19,8 @@
         "abdominal pain",
         "duration",
         "three days"
-      ]
+      ],
+      "key_label": "Pain duration: three days"
     },
     {
       "id": "abdominal_pain_character",
@@ -31,7 +32,8 @@
         "abdominal pain",
         "crampy",
         "worsening"
-      ]
+      ],
+      "key_label": "Pain character: crampy and worsening"
     },
     {
       "id": "abdominal_pain_location",
@@ -43,7 +45,8 @@
         "abdominal pain",
         "location",
         "right lower quadrant"
-      ]
+      ],
+      "key_label": "Pain location: right lower quadrant"
     },
     {
       "id": "pain_on_touch",
@@ -91,7 +94,8 @@
         "bowel habits",
         "constipation",
         "change"
-      ]
+      ],
+      "key_label": "Bowel habits: constipation for five days"
     },
     {
       "id": "diabetes_type",
@@ -103,7 +107,8 @@
         "diabetes",
         "type 2",
         "medical history"
-      ]
+      ],
+      "key_label": "Diabetes type: type 2"
     },
     {
       "id": "medication_metformin",
@@ -115,7 +120,8 @@
         "medication",
         "Metformin",
         "diabetes"
-      ]
+      ],
+      "key_label": "Taking Metformin"
     },
     {
       "id": "surgery_history",
@@ -223,7 +229,8 @@
         "concerns",
         "abdominal issues",
         "expectations"
-      ]
+      ],
+      "key_label": "Concern: abdominal issues"
     }
   ],
   "source": "Fareez OSCE GAS0007 (auto-extracted with gpt-4o-mini)",
@@ -231,7 +238,7 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Abdominal pain: 3 days, crampy, RLQ",
+      "label": "Abdominal pain: 3 days, crampy, RLQ, worsening",
       "fact_ids": [
         "abdominal_pain_duration",
         "abdominal_pain_character",
@@ -239,7 +246,7 @@
       ]
     },
     {
-      "label": "Bowel habits: constipation",
+      "label": "Bowel habits: constipation for five days",
       "fact_ids": [
         "bowel_habits_change"
       ]
@@ -252,10 +259,11 @@
       ]
     },
     {
-      "label": "Concern: abdominal issues",
+      "label": "Concerned about abdominal issues",
       "fact_ids": [
         "concerns"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

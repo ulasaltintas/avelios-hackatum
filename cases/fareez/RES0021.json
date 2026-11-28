@@ -22,8 +22,8 @@
       "clinical": "Onset of fever",
       "lay": "I've been feeling a little hot for the past two days.",
       "source_quote": "I've been feeling a little hot for the past two days.",
-      "importance": "key",
-      "key_reason": "The onset of fever is essential to characterize the presenting illness and helps distinguish acute viral infections from other causes."
+      "importance": "supporting",
+      "key_duplicate_of": "fever_duration"
     },
     {
       "id": "fever_duration",
@@ -32,7 +32,8 @@
       "lay": "This started two days ago.",
       "source_quote": "Ah yes, two days ago.",
       "importance": "key",
-      "key_reason": "Duration of fever is key to differentiating self-limited viral infections from more serious or chronic conditions."
+      "key_reason": "Duration of fever is key to differentiating self-limited viral infections from more serious or chronic conditions.",
+      "key_label": "Fever duration: started two days ago"
     },
     {
       "id": "fever_measurement",
@@ -48,7 +49,8 @@
       "lay": "I've had this awful cough.",
       "source_quote": "I've had this awful cough.",
       "importance": "key",
-      "key_reason": "Onset of cough is important to establish the timeline and association with fever, supporting a viral etiology."
+      "key_reason": "Onset of cough is important to establish the timeline and association with fever, supporting a viral etiology.",
+      "key_label": "Cough onset: recent"
     },
     {
       "id": "cough_duration",
@@ -64,7 +66,8 @@
       "lay": "It's a dry cough and it's awful.",
       "source_quote": "It's it's a dry cough and it's awful.",
       "importance": "key",
-      "key_reason": "The character of the cough (dry vs productive) helps distinguish viral infections from bacterial or other respiratory illnesses."
+      "key_reason": "The character of the cough (dry vs productive) helps distinguish viral infections from bacterial or other respiratory illnesses.",
+      "key_label": "Cough character: dry and awful"
     },
     {
       "id": "fatigue_onset",
@@ -462,9 +465,8 @@
   },
   "key_points": [
     {
-      "label": "Fever onset and duration",
+      "label": "Fever duration and onset",
       "fact_ids": [
-        "fever_onset",
         "fever_duration"
       ]
     },
@@ -475,5 +477,6 @@
         "cough_character"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

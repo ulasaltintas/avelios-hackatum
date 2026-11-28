@@ -30,7 +30,8 @@
         "fatigue",
         "tiredness",
         "duration"
-      ]
+      ],
+      "key_label": "Generalized fatigue: 3 weeks"
     },
     {
       "id": "easy_bruising_duration",
@@ -43,7 +44,8 @@
         "bruising",
         "easy bruising",
         "duration"
-      ]
+      ],
+      "key_label": "Easy bruising: 3 weeks"
     },
     {
       "id": "fever_onset",
@@ -56,7 +58,8 @@
         "fever",
         "onset",
         "duration"
-      ]
+      ],
+      "key_label": "Fever: developed over the past week"
     },
     {
       "id": "severe_leg_pain_duration",
@@ -69,7 +72,8 @@
         "leg pain",
         "sleep disturbance",
         "duration"
-      ]
+      ],
+      "key_label": "Severe leg pain: disturbs sleep, 1 week"
     },
     {
       "id": "no_cough",
@@ -245,18 +249,24 @@
   },
   "key_points": [
     {
-      "label": "Fatigue and bruising for 3 weeks",
+      "label": "Fatigue and bruising: 3 weeks",
       "fact_ids": [
         "generalized_fatigue_duration",
         "easy_bruising_duration"
       ]
     },
     {
-      "label": "Fever and leg pain for 1 week",
+      "label": "Fever: past week",
       "fact_ids": [
-        "fever_onset",
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Severe leg pain: 1 week, disturbs sleep",
+      "fact_ids": [
         "severe_leg_pain_duration"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

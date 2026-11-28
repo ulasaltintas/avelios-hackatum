@@ -32,7 +32,8 @@
         "difficulty breathing",
         "shortness of breath",
         "respiratory distress"
-      ]
+      ],
+      "key_label": "Difficulty breathing"
     },
     {
       "id": "bee_sting_onset",
@@ -46,7 +47,8 @@
         "bee sting",
         "wasp sting",
         "onset"
-      ]
+      ],
+      "key_label": "Onset: a few minutes ago"
     },
     {
       "id": "lip_swelling",
@@ -59,7 +61,8 @@
         "lip swelling",
         "angioedema",
         "allergic reaction"
-      ]
+      ],
+      "key_label": "Lip swelling"
     },
     {
       "id": "no_anaphylaxis_history",
@@ -203,17 +206,18 @@
   },
   "key_points": [
     {
-      "label": "Breathing and lip swelling after sting",
+      "label": "Breathing and swelling symptoms",
       "fact_ids": [
         "difficulty_breathing",
         "lip_swelling"
       ]
     },
     {
-      "label": "Recent insect sting",
+      "label": "Recent bee sting",
       "fact_ids": [
         "bee_sting_onset"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

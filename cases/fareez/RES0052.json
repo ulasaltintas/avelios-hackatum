@@ -67,7 +67,8 @@
       "lay": "That was just yesterday.",
       "source_quote": "That was just yesterday.",
       "importance": "key",
-      "key_reason": "The onset of pink eye is the defining feature of the presenting complaint and is essential for diagnosing conjunctivitis."
+      "key_reason": "The onset of pink eye is the defining feature of the presenting complaint and is essential for diagnosing conjunctivitis.",
+      "key_label": "Pink eye onset: yesterday"
     },
     {
       "id": "pink_eye_discharge",
@@ -76,7 +77,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of discharge helps distinguish viral conjunctivitis from bacterial conjunctivitis, which typically presents with purulent discharge."
+      "key_reason": "Absence of discharge helps distinguish viral conjunctivitis from bacterial conjunctivitis, which typically presents with purulent discharge.",
+      "key_label": "Eye discharge: none"
     },
     {
       "id": "pink_eye_itchiness",
@@ -85,7 +87,8 @@
       "lay": "She's been rubbing it and so it's possibly itchy.",
       "source_quote": "She's been rubbing it and so it's possibly itchy.",
       "importance": "key",
-      "key_reason": "Itchiness is a common symptom of conjunctivitis and helps characterize the main complaint."
+      "key_reason": "Itchiness is a common symptom of conjunctivitis and helps characterize the main complaint.",
+      "key_label": "Eye itchiness: possibly itchy from rubbing"
     },
     {
       "id": "nasal_congestion",
@@ -401,12 +404,13 @@
   },
   "key_points": [
     {
-      "label": "Eye symptoms: recent onset, itchy, no discharge",
+      "label": "Pink eye onset and symptoms",
       "fact_ids": [
         "pink_eye_onset",
         "pink_eye_discharge",
         "pink_eye_itchiness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

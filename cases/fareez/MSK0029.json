@@ -25,7 +25,8 @@
       "lay": "My neck started hurting after a car accident yesterday.",
       "source_quote": "this morning I woke up and my neck is just really painful.",
       "importance": "key",
-      "key_reason": "Neck pain starting after a car accident is the defining feature of whiplash injury and establishes the causal trauma."
+      "key_reason": "Neck pain starting after a car accident is the defining feature of whiplash injury and establishes the causal trauma.",
+      "key_label": "Neck pain onset: after car accident yesterday"
     },
     {
       "id": "neck_pain_duration",
@@ -62,7 +63,8 @@
       "lay": "It's worse with movement.",
       "source_quote": "it's worse with movement.",
       "importance": "key",
-      "key_reason": "Pain that worsens with neck movement is characteristic of whiplash and helps distinguish it from other causes of neck pain such as referred pain or infection."
+      "key_reason": "Pain that worsens with neck movement is characteristic of whiplash and helps distinguish it from other causes of neck pain such as referred pain or infection.",
+      "key_label": "Neck pain worse with movement"
     },
     {
       "id": "pain_radiation",
@@ -99,7 +101,8 @@
       "lay": "No, I haven't had anything like that.",
       "source_quote": "No, I haven't had anything like that.",
       "importance": "key",
-      "key_reason": "Absence of tingling or numbness is important to rule out nerve root or spinal cord involvement, which would be a red flag requiring urgent attention."
+      "key_reason": "Absence of tingling or numbness is important to rule out nerve root or spinal cord involvement, which would be a red flag requiring urgent attention.",
+      "key_label": "No tingling or numbness"
     },
     {
       "id": "no_dizziness",
@@ -392,5 +395,6 @@
         "no_tingling_or_numbness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

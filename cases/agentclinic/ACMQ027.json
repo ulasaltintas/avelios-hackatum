@@ -30,7 +30,8 @@
         "bladder discomfort",
         "duration",
         "history"
-      ]
+      ],
+      "key_label": "Bladder discomfort: worsening over 5 months"
     },
     {
       "id": "bladder_discomfort_relief",
@@ -43,7 +44,8 @@
         "relief",
         "voiding",
         "bladder discomfort"
-      ]
+      ],
+      "key_label": "Bladder discomfort relief: after voiding"
     },
     {
       "id": "urination_frequency",
@@ -56,7 +58,8 @@
         "urination",
         "frequency",
         "voiding"
-      ]
+      ],
+      "key_label": "Urination frequency: 10-15 times during day"
     },
     {
       "id": "nocturia",
@@ -69,7 +72,8 @@
         "nocturia",
         "nighttime urination",
         "waking"
-      ]
+      ],
+      "key_label": "Nocturia: 2-3 times per night"
     },
     {
       "id": "painful_intercourse",
@@ -241,18 +245,19 @@
   },
   "key_points": [
     {
-      "label": "Bladder discomfort features",
+      "label": "Bladder discomfort: chronic, relieved by voiding",
       "fact_ids": [
         "bladder_discomfort_duration",
         "bladder_discomfort_relief"
       ]
     },
     {
-      "label": "Urinary frequency and nocturia",
+      "label": "Urinary frequency: day and night",
       "fact_ids": [
         "urination_frequency",
         "nocturia"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -29,7 +29,8 @@
       "lay": "A headache started at the beginning two days ago.",
       "source_quote": "I’ve been having for the last two days, uh, it just started randomly.",
       "importance": "key",
-      "key_reason": "The onset of headache two days ago is essential to establish the timeline and acute nature of the illness."
+      "key_reason": "The onset of headache two days ago is essential to establish the timeline and acute nature of the illness.",
+      "key_label": "Headache onset: two days ago"
     },
     {
       "id": "headache_duration",
@@ -66,7 +67,8 @@
       "lay": "My body just started aching throughout the day.",
       "source_quote": "my body just started aching throughout the day.",
       "importance": "key",
-      "key_reason": "Generalized muscle aches starting two days ago are a key symptom of viral illnesses and help define the syndrome."
+      "key_reason": "Generalized muscle aches starting two days ago are a key symptom of viral illnesses and help define the syndrome.",
+      "key_label": "Muscle aches onset: two days ago"
     },
     {
       "id": "muscle_aches_character",
@@ -82,7 +84,8 @@
       "lay": "I just developed, I think it was a fever, I didn't really get a chance to check.",
       "source_quote": "yesterday I just developed, I think it was a fever.",
       "importance": "key",
-      "key_reason": "Feverish feeling developing yesterday is a cardinal symptom of viral infections and helps distinguish from non-infectious causes."
+      "key_reason": "Feverish feeling developing yesterday is a cardinal symptom of viral infections and helps distinguish from non-infectious causes.",
+      "key_label": "Feverish feeling onset: yesterday"
     },
     {
       "id": "cough_character",
@@ -91,7 +94,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "It's a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is a common feature of many viral illnesses and helps differentiate from bacterial or other causes."
+      "key_reason": "A dry cough is a common feature of many viral illnesses and helps differentiate from bacterial or other causes.",
+      "key_label": "Cough: dry"
     },
     {
       "id": "no_hemoptysis",
@@ -107,7 +111,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is crucial to rule out more severe respiratory or systemic illness requiring urgent intervention."
+      "key_reason": "Absence of shortness of breath is crucial to rule out more severe respiratory or systemic illness requiring urgent intervention.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_flu_like_symptoms",
@@ -351,5 +356,6 @@
         "no_shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

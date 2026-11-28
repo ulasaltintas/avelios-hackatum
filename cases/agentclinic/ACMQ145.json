@@ -30,7 +30,8 @@
         "confusion",
         "mental status",
         "cognition"
-      ]
+      ],
+      "key_label": "Altered mental status: feeling confused"
     },
     {
       "id": "high_fever",
@@ -43,7 +44,8 @@
         "fever",
         "temperature",
         "heat"
-      ]
+      ],
+      "key_label": "High fever: had a high fever"
     },
     {
       "id": "sweating",
@@ -56,7 +58,8 @@
         "sweating",
         "perspiration",
         "heat"
-      ]
+      ],
+      "key_label": "Sweating: sweating a lot"
     },
     {
       "id": "minimal_muscle_tone",
@@ -213,22 +216,23 @@
   },
   "key_points": [
     {
-      "label": "Altered mental status from heat",
+      "label": "Confusion",
       "fact_ids": [
         "altered_mental_status"
       ]
     },
     {
-      "label": "High fever with heat exposure",
+      "label": "Fever",
       "fact_ids": [
         "high_fever"
       ]
     },
     {
-      "label": "Profuse sweating due to heat",
+      "label": "Heavy sweating",
       "fact_ids": [
         "sweating"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

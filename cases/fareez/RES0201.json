@@ -23,7 +23,8 @@
       "lay": "The sore throat started about four days ago.",
       "source_quote": "the sore throat it started about four days ago.",
       "importance": "key",
-      "key_reason": "The onset of sore throat is essential to characterize the presenting complaint and guide urgency and possible causes."
+      "key_reason": "The onset of sore throat is essential to characterize the presenting complaint and guide urgency and possible causes.",
+      "key_label": "Onset of sore throat: about four days ago"
     },
     {
       "id": "sore_throat_duration",
@@ -46,7 +47,8 @@
       "lay": "I'm having some issues swallowing food.",
       "source_quote": "I'm even having some issues swallowing food.",
       "importance": "key",
-      "key_reason": "Difficulty swallowing helps distinguish between simple pharyngitis and more serious causes like epiglottitis or abscess."
+      "key_reason": "Difficulty swallowing helps distinguish between simple pharyngitis and more serious causes like epiglottitis or abscess.",
+      "key_label": "Difficulty swallowing food"
     },
     {
       "id": "sore_throat_progression",
@@ -62,7 +64,8 @@
       "lay": "That actually started yesterday.",
       "source_quote": "that actually started yesterday.",
       "importance": "key",
-      "key_reason": "Onset of difficulty breathing is crucial as it may indicate a potentially life-threatening airway compromise."
+      "key_reason": "Onset of difficulty breathing is crucial as it may indicate a potentially life-threatening airway compromise.",
+      "key_label": "Onset of difficulty breathing: yesterday"
     },
     {
       "id": "difficulty_breathing_duration",
@@ -78,7 +81,8 @@
       "lay": "It's getting worse, yeah.",
       "source_quote": "the, well, I guess it's getting worse, yeah.",
       "importance": "key",
-      "key_reason": "Progression of breathing difficulty is a red flag for impending airway obstruction and requires urgent assessment."
+      "key_reason": "Progression of breathing difficulty is a red flag for impending airway obstruction and requires urgent assessment.",
+      "key_label": "Difficulty breathing worsening"
     },
     {
       "id": "reduced_taste_onset",
@@ -280,11 +284,12 @@
       ]
     },
     {
-      "label": "Breathing difficulty onset and progression",
+      "label": "Breathing difficulty, recent and worsening",
       "fact_ids": [
         "difficulty_breathing_onset",
         "difficulty_breathing_progression"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

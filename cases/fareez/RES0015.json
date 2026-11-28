@@ -30,7 +30,8 @@
       "lay": "The cough started around the same time the breathlessness started, so around six weeks.",
       "source_quote": "I'd say around the same time the breathlessness started, so around six weeks.",
       "importance": "key",
-      "key_reason": "Chronic cough is a cardinal symptom of pulmonary tuberculosis and its onset/duration is essential for diagnosis."
+      "key_reason": "Chronic cough is a cardinal symptom of pulmonary tuberculosis and its onset/duration is essential for diagnosis.",
+      "key_label": "Cough onset: about six weeks ago"
     },
     {
       "id": "fever_duration",
@@ -83,7 +84,8 @@
       "lay": "There are some people living in my house that have a bad cough over the last few weeks.",
       "source_quote": "there are some people living in my house that have a bad cough over the last few weeks.",
       "importance": "key",
-      "key_reason": "Contact with individuals with chronic cough or known TB is a major risk factor for tuberculosis transmission."
+      "key_reason": "Contact with individuals with chronic cough or known TB is a major risk factor for tuberculosis transmission.",
+      "key_label": "Sick contacts: household members with cough"
     },
     {
       "id": "sputum_color",
@@ -106,7 +108,8 @@
       "lay": "I've been getting it more frequently, like every other night.",
       "source_quote": "I think in the last two weeks I've been getting it more frequently, like I would say every other night.",
       "importance": "key",
-      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help differentiate it from other respiratory illnesses."
+      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help differentiate it from other respiratory illnesses.",
+      "key_label": "Night sweats: every other night"
     },
     {
       "id": "weight_loss",
@@ -115,7 +118,8 @@
       "lay": "I think I'm losing a little bit of weight over the last couple weeks.",
       "source_quote": "I would say I think I'm losing a little bit of weight over the last couple weeks.",
       "importance": "key",
-      "key_reason": "Unintentional weight loss is a key systemic feature of tuberculosis and helps distinguish it from other causes of cough and breathlessness."
+      "key_reason": "Unintentional weight loss is a key systemic feature of tuberculosis and helps distinguish it from other causes of cough and breathlessness.",
+      "key_label": "Weight loss: over the last couple weeks"
     },
     {
       "id": "pink_sputum",
@@ -369,19 +373,14 @@
   },
   "key_points": [
     {
-      "label": "Cough onset",
+      "label": "Cough and fever duration",
       "fact_ids": [
-        "cough_onset"
-      ]
-    },
-    {
-      "label": "Fever duration",
-      "fact_ids": [
+        "cough_onset",
         "fever_duration"
       ]
     },
     {
-      "label": "Sick contacts",
+      "label": "Sick contacts with cough",
       "fact_ids": [
         "sick_contacts"
       ]
@@ -393,5 +392,6 @@
         "weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

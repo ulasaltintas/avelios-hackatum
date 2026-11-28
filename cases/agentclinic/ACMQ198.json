@@ -34,7 +34,8 @@
         "duration",
         "intermittent",
         "history"
-      ]
+      ],
+      "key_label": "Flank pain: intermittent, 5 months"
     },
     {
       "id": "uti_history",
@@ -47,7 +48,8 @@
         "urinary tract infections",
         "history",
         "frequency"
-      ]
+      ],
+      "key_label": "UTI history: five in 2 years"
     },
     {
       "id": "no_recent_fever",
@@ -197,10 +199,11 @@
       ]
     },
     {
-      "label": "Recurrent urinary tract infections",
+      "label": "Recurrent UTIs",
       "fact_ids": [
         "uti_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -26,7 +26,8 @@
       "lay": "I started to get really nauseous around three or four days ago.",
       "source_quote": "Yeah, so uh, like around three or four days ago I started, uh to get really nauseous...",
       "importance": "key",
-      "key_reason": "Onset of nausea is a key presenting symptom in gastroenteritis and helps define the timeline of illness."
+      "key_reason": "Onset of nausea is a key presenting symptom in gastroenteritis and helps define the timeline of illness.",
+      "key_label": "Nausea onset: three or four days ago"
     },
     {
       "id": "vomiting_onset",
@@ -35,7 +36,8 @@
       "lay": "The vomiting started maybe two days ago.",
       "source_quote": "...maybe the vomiting was more like 2 days ago it started...",
       "importance": "key",
-      "key_reason": "Onset of vomiting is a core feature of gastroenteritis and helps distinguish it from other causes of gastrointestinal upset."
+      "key_reason": "Onset of vomiting is a core feature of gastroenteritis and helps distinguish it from other causes of gastrointestinal upset.",
+      "key_label": "Vomiting onset: two days ago"
     },
     {
       "id": "diarrhea_onset",
@@ -44,7 +46,8 @@
       "lay": "Diarrhea started just yesterday.",
       "source_quote": "...and then diarrhea kind of the last day.",
       "importance": "key",
-      "key_reason": "Onset of diarrhea is essential for diagnosing gastroenteritis and differentiating it from non-diarrheal illnesses."
+      "key_reason": "Onset of diarrhea is essential for diagnosing gastroenteritis and differentiating it from non-diarrheal illnesses.",
+      "key_label": "Diarrhea onset: yesterday"
     },
     {
       "id": "nausea_duration",
@@ -109,7 +112,8 @@
       "lay": "I just got back from a trip in the US for work.",
       "source_quote": "I just got back from a trip in the US was there for work.",
       "importance": "key",
-      "key_reason": "Recent travel is a decisive risk factor for infectious gastroenteritis, especially from exposure to contaminated food or water."
+      "key_reason": "Recent travel is a decisive risk factor for infectious gastroenteritis, especially from exposure to contaminated food or water.",
+      "key_label": "Recent travel: returned from US for work"
     },
     {
       "id": "travel_method",
@@ -139,7 +143,8 @@
       "lay": "I started to feel hot this morning.",
       "source_quote": "I've I started to feel hot this morning.",
       "importance": "key",
-      "key_reason": "Fever is a common feature in infectious gastroenteritis and helps distinguish it from non-infectious causes of gastrointestinal symptoms."
+      "key_reason": "Fever is a common feature in infectious gastroenteritis and helps distinguish it from non-infectious causes of gastrointestinal symptoms.",
+      "key_label": "Fever: started this morning"
     },
     {
       "id": "no_chills",
@@ -324,7 +329,7 @@
   },
   "key_points": [
     {
-      "label": "Gastrointestinal symptoms onset",
+      "label": "Gastrointestinal symptoms timeline",
       "fact_ids": [
         "nausea_onset",
         "vomiting_onset",
@@ -332,16 +337,17 @@
       ]
     },
     {
-      "label": "Fever present",
-      "fact_ids": [
-        "fever_present"
-      ]
-    },
-    {
-      "label": "Recent travel history",
+      "label": "Recent travel to US",
       "fact_ids": [
         "recent_travel"
       ]
+    },
+    {
+      "label": "Fever onset today",
+      "fact_ids": [
+        "fever_present"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

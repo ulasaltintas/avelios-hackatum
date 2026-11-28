@@ -23,7 +23,8 @@
       "lay": "She's been having a cough for the past two weeks.",
       "source_quote": "who has just been having a cough for the past um, two weeks.",
       "importance": "key",
-      "key_reason": "A prolonged cough (over 2 weeks) is a hallmark of pertussis and distinguishes it from most viral URTIs."
+      "key_reason": "A prolonged cough (over 2 weeks) is a hallmark of pertussis and distinguishes it from most viral URTIs.",
+      "key_label": "Cough duration: two weeks"
     },
     {
       "id": "cough_character",
@@ -39,7 +40,8 @@
       "lay": "She just has these episodes where she just coughs and coughs and coughs.",
       "source_quote": "Yeah, she just has these episodes where she just coughs and coughs and coughs.",
       "importance": "key",
-      "key_reason": "Paroxysmal (episodic) coughing fits are characteristic of pertussis and help differentiate it from other causes of chronic cough."
+      "key_reason": "Paroxysmal (episodic) coughing fits are characteristic of pertussis and help differentiate it from other causes of chronic cough.",
+      "key_label": "Cough in episodes"
     },
     {
       "id": "cough_wheeze",
@@ -55,7 +57,8 @@
       "lay": "There’s been times when she just turns blue, she's coughing so much.",
       "source_quote": "And then um, there's been times when she just turns blue, she's coughing so much.",
       "importance": "key",
-      "key_reason": "Cyanosis during coughing episodes is a red flag for severe disease and possible hypoxia, requiring urgent attention."
+      "key_reason": "Cyanosis during coughing episodes is a red flag for severe disease and possible hypoxia, requiring urgent attention.",
+      "key_label": "Coughing episodes with cyanosis"
     },
     {
       "id": "vomiting",
@@ -64,7 +67,8 @@
       "lay": "She's also vomited once or twice.",
       "source_quote": "She's also vomited once or twice.",
       "importance": "key",
-      "key_reason": "Post-tussive vomiting is a classic feature of pertussis and helps distinguish it from other causes of cough in children."
+      "key_reason": "Post-tussive vomiting is a classic feature of pertussis and helps distinguish it from other causes of cough in children.",
+      "key_label": "Vomiting: once or twice"
     },
     {
       "id": "no_hemoptysis",
@@ -213,7 +217,8 @@
       "lay": "I don't vaccinate my daughter and I haven't been.",
       "source_quote": "I don't vaccinate my daughter and I haven't been.",
       "importance": "key",
-      "key_reason": "Lack of vaccination is a major risk factor for pertussis and is crucial for both diagnosis and public health management."
+      "key_reason": "Lack of vaccination is a major risk factor for pertussis and is crucial for both diagnosis and public health management.",
+      "key_label": "Not vaccinated"
     },
     {
       "id": "no_vaccination_belief",
@@ -276,7 +281,7 @@
       ]
     },
     {
-      "label": "Vomiting with episodes",
+      "label": "Vomiting: once or twice",
       "fact_ids": [
         "vomiting"
       ]
@@ -287,5 +292,6 @@
         "no_vaccinations"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

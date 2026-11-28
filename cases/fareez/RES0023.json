@@ -23,7 +23,8 @@
       "lay": "I've had this cough for about five days.",
       "source_quote": "Um about five days 5 days.",
       "importance": "key",
-      "key_reason": "The duration of cough (5 days) is essential to characterize the illness as acute and supports a viral etiology."
+      "key_reason": "The duration of cough (5 days) is essential to characterize the illness as acute and supports a viral etiology.",
+      "key_label": "Cough duration: 5 days"
     },
     {
       "id": "cough_worsening",
@@ -39,7 +40,8 @@
       "lay": "It's really dry.",
       "source_quote": "It it's really dry.",
       "importance": "key",
-      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes."
+      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "cough_interfering_sleep",
@@ -55,7 +57,8 @@
       "lay": "I've been feeling pretty hot and sweaty.",
       "source_quote": "I've been feeling pretty sweaty so that that's where I I feel like I have a fever.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral infections and helps define the systemic nature of the illness."
+      "key_reason": "Fever is a cardinal symptom of viral infections and helps define the systemic nature of the illness.",
+      "key_label": "Fever symptoms: hot and sweaty"
     },
     {
       "id": "exhaustion",
@@ -78,7 +81,8 @@
       "lay": "My smell is definitely been off.",
       "source_quote": "Um yeah, my smell is definitely been off ahh, which is kind of weird.",
       "importance": "key",
-      "key_reason": "Change in sense of smell is a discriminating feature, particularly relevant for certain viral infections like COVID-19."
+      "key_reason": "Change in sense of smell is a discriminating feature, particularly relevant for certain viral infections like COVID-19.",
+      "key_label": "Change in smell"
     },
     {
       "id": "smell_change_onset",
@@ -241,10 +245,11 @@
       ]
     },
     {
-      "label": "Smell: change in sense of smell",
+      "label": "Change in smell",
       "fact_ids": [
         "smell_change"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

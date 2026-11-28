@@ -25,7 +25,8 @@
       "lay": "It's just been going on for a few months now.",
       "source_quote": "I feel really stiff in the morning and um yeah, it's just been going on for a few months now.",
       "importance": "key",
-      "key_reason": "Chronic back pain (several months) is a defining feature of ankylosing spondylitis and distinguishes it from acute causes."
+      "key_reason": "Chronic back pain (several months) is a defining feature of ankylosing spondylitis and distinguishes it from acute causes.",
+      "key_label": "Back pain duration: several months"
     },
     {
       "id": "back_pain_character",
@@ -62,7 +63,8 @@
       "lay": "It's worse in the morning.",
       "source_quote": "It's worse in the morning.",
       "importance": "key",
-      "key_reason": "Morning stiffness is a hallmark of inflammatory back pain and helps differentiate ankylosing spondylitis from mechanical back pain."
+      "key_reason": "Morning stiffness is a hallmark of inflammatory back pain and helps differentiate ankylosing spondylitis from mechanical back pain.",
+      "key_label": "Morning stiffness worse"
     },
     {
       "id": "stiffness_duration",
@@ -71,7 +73,8 @@
       "lay": "I would say maybe 30 to 60 minutes.",
       "source_quote": "I would say maybe 30 to 60 minutes.",
       "importance": "key",
-      "key_reason": "Stiffness lasting more than 30 minutes after waking is characteristic of inflammatory back pain, supporting the diagnosis of ankylosing spondylitis."
+      "key_reason": "Stiffness lasting more than 30 minutes after waking is characteristic of inflammatory back pain, supporting the diagnosis of ankylosing spondylitis.",
+      "key_label": "Morning stiffness duration: 30-60 minutes"
     },
     {
       "id": "no_radiation",
@@ -185,7 +188,8 @@
       "lay": "Yeah my mother has a uh psoriasis.",
       "source_quote": "Yeah my mother has a uh psoriasis.",
       "importance": "key",
-      "key_reason": "A family history of psoriasis increases the risk of spondyloarthropathies, including ankylosing spondylitis."
+      "key_reason": "A family history of psoriasis increases the risk of spondyloarthropathies, including ankylosing spondylitis.",
+      "key_label": "Family history: mother has psoriasis"
     },
     {
       "id": "living_with_partner",
@@ -259,7 +263,7 @@
   },
   "key_points": [
     {
-      "label": "Chronic back pain and morning stiffness",
+      "label": "Chronic back pain and stiffness",
       "fact_ids": [
         "back_pain_duration",
         "morning_stiffness",
@@ -272,5 +276,6 @@
         "family_history_psoriasis"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

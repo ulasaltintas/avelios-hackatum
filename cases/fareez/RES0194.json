@@ -23,7 +23,8 @@
       "lay": "The cough started three days ago.",
       "source_quote": "It started three days ago.",
       "importance": "key",
-      "key_reason": "The acute onset of cough is a key presenting symptom for a viral infection and helps define the timeline of illness."
+      "key_reason": "The acute onset of cough is a key presenting symptom for a viral infection and helps define the timeline of illness.",
+      "key_label": "Cough onset: three days ago"
     },
     {
       "id": "cough_character",
@@ -32,7 +33,8 @@
       "lay": "It's dry.",
       "source_quote": "It's dry.",
       "importance": "key",
-      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes."
+      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "no_sputum",
@@ -48,7 +50,8 @@
       "lay": "I've also started to have these headaches and been feeling really kinda achy all over.",
       "source_quote": "I've come in today because I had this cough. It started three days ago and since that time I've also started to have um these headaches and been feeling really kinda achy all over.",
       "importance": "key",
-      "key_reason": "Generalized muscle aches (myalgia) are common in viral infections and help support the diagnosis."
+      "key_reason": "Generalized muscle aches (myalgia) are common in viral infections and help support the diagnosis.",
+      "key_label": "Muscle aches onset: three days ago"
     },
     {
       "id": "muscle_aches_character",
@@ -99,7 +102,8 @@
       "lay": "Maybe within the last couple of days as well.",
       "source_quote": "Um yeah, maybe within the last couple of days as well.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral infections and its onset helps establish the acute nature of the illness."
+      "key_reason": "Fever is a cardinal symptom of viral infections and its onset helps establish the acute nature of the illness.",
+      "key_label": "Feverish feeling onset: two days ago"
     },
     {
       "id": "no_chills",
@@ -136,7 +140,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is important to rule out more severe or complicated respiratory illness."
+      "key_reason": "Absence of shortness of breath is important to rule out more severe or complicated respiratory illness.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "diarrhea_onset",
@@ -376,5 +381,6 @@
         "no_shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

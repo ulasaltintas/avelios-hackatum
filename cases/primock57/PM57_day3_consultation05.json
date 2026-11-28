@@ -31,7 +31,8 @@
         "onset",
         "time",
         "duration"
-      ]
+      ],
+      "key_label": "Onset: about two hours ago"
     },
     {
       "id": "room_spinning",
@@ -45,7 +46,8 @@
         "vertigo",
         "dizziness",
         "sensation"
-      ]
+      ],
+      "key_label": "Room spinning sensation"
     },
     {
       "id": "nausea",
@@ -59,7 +61,8 @@
         "sick",
         "vomiting",
         "symptoms"
-      ]
+      ],
+      "key_label": "Nausea"
     },
     {
       "id": "ear_buzzing",
@@ -73,7 +76,8 @@
         "tinnitus",
         "hearing",
         "symptoms"
-      ]
+      ],
+      "key_label": "Ear buzzing"
     },
     {
       "id": "no_recent_viral_illness",
@@ -242,23 +246,19 @@
   },
   "key_points": [
     {
-      "label": "Dizziness and vertigo",
+      "label": "Acute dizziness and vertigo",
       "fact_ids": [
         "dizziness_onset",
         "room_spinning"
       ]
     },
     {
-      "label": "Nausea",
+      "label": "Nausea and ear buzzing",
       "fact_ids": [
-        "nausea"
-      ]
-    },
-    {
-      "label": "Ear buzzing",
-      "fact_ids": [
+        "nausea",
         "ear_buzzing"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

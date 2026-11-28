@@ -25,7 +25,8 @@
       "lay": "He started to have a bit of like a cough.",
       "source_quote": "he started to have a bit of like a cough.",
       "importance": "key",
-      "key_reason": "Onset of cough is essential to establish the presenting complaint and timeline for a possible viral infection."
+      "key_reason": "Onset of cough is essential to establish the presenting complaint and timeline for a possible viral infection.",
+      "key_label": "Cough: started recently"
     },
     {
       "id": "cough_duration",
@@ -34,7 +35,8 @@
       "lay": "It's been more like 3 days.",
       "source_quote": "Its been more like like 3 days.",
       "importance": "key",
-      "key_reason": "Duration of cough (3 days) helps distinguish acute viral illness from chronic or more serious causes."
+      "key_reason": "Duration of cough (3 days) helps distinguish acute viral illness from chronic or more serious causes.",
+      "key_label": "Cough duration: 3 days"
     },
     {
       "id": "cough_character",
@@ -43,7 +45,8 @@
       "lay": "I think it's dry.",
       "source_quote": "I think it's dry.",
       "importance": "key",
-      "key_reason": "A dry cough is typical of many viral infections and helps differentiate from bacterial or other causes with productive cough."
+      "key_reason": "A dry cough is typical of many viral infections and helps differentiate from bacterial or other causes with productive cough.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "cough_severity",
@@ -59,7 +62,8 @@
       "lay": "He was like having a bit of a cough. Then yesterday it seemed to get a little bit worse and he was really tired.",
       "source_quote": "Then yesterday it seemed to get a little bit worse and he was really tired.",
       "importance": "key",
-      "key_reason": "Onset of fever is a key symptom in viral infections and helps define the acute illness."
+      "key_reason": "Onset of fever is a key symptom in viral infections and helps define the acute illness.",
+      "key_label": "Fever onset: yesterday, with worsening tiredness"
     },
     {
       "id": "fever_max_temp",
@@ -68,7 +72,8 @@
       "lay": "It was like over 100 though.",
       "source_quote": "It was like over 100 though.",
       "importance": "key",
-      "key_reason": "Maximum temperature over 100°F supports the presence of a febrile illness, which is common in viral infections."
+      "key_reason": "Maximum temperature over 100°F supports the presence of a febrile illness, which is common in viral infections.",
+      "key_label": "Fever max temperature: over 100°F"
     },
     {
       "id": "no_productive_cough",
@@ -325,7 +330,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: onset, duration, dry character",
+      "label": "Cough: recent, 3 days, dry",
       "fact_ids": [
         "cough_onset",
         "cough_duration",
@@ -333,11 +338,12 @@
       ]
     },
     {
-      "label": "Fever: onset and max temperature",
+      "label": "Fever: started yesterday, >100°F",
       "fact_ids": [
         "fever_onset",
         "fever_max_temp"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

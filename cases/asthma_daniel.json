@@ -15,7 +15,8 @@
       "clinical": "Episodic shortness of breath and wheeze for 3 weeks",
       "lay": "For about three weeks I keep getting out of breath, and sometimes there's a whistling sound when I breathe.",
       "importance": "key",
-      "key_reason": "Episodic shortness of breath and wheeze are the cardinal symptoms of asthma and must be elicited to support the diagnosis."
+      "key_reason": "Episodic shortness of breath and wheeze are the cardinal symptoms of asthma and must be elicited to support the diagnosis.",
+      "key_label": "Episodic shortness of breath and wheeze for 3 weeks"
     },
     {
       "id": "onset",
@@ -41,7 +42,8 @@
       "clinical": "Partner got a cat 2 months ago; symptoms worse when staying at her flat",
       "lay": "My girlfriend got a cat a couple of months ago. Now that you mention it, it's worse when I stay over at hers.",
       "importance": "key",
-      "key_reason": "Worsening of symptoms when exposed to a new cat is a key discriminating feature for allergic asthma, distinguishing it from other causes of wheeze."
+      "key_reason": "Worsening of symptoms when exposed to a new cat is a key discriminating feature for allergic asthma, distinguishing it from other causes of wheeze.",
+      "key_label": "Symptoms worse at partner's flat with new cat"
     },
     {
       "id": "night_symptoms",
@@ -49,7 +51,8 @@
       "clinical": "Nocturnal cough waking him 2-3 times per week",
       "lay": "I wake up coughing at night, two or three times a week.",
       "importance": "key",
-      "key_reason": "Nocturnal cough and symptoms are classic for asthma and help differentiate it from other respiratory conditions."
+      "key_reason": "Nocturnal cough and symptoms are classic for asthma and help differentiate it from other respiratory conditions.",
+      "key_label": "Nocturnal cough waking him 2-3 times per week"
     },
     {
       "id": "cough",
@@ -93,7 +96,8 @@
       "clinical": "Had an inhaler as a child for 'wheezy chest', outgrew it by about age 12",
       "lay": "Actually, I had an inhaler when I was a kid, for a wheezy chest. I stopped needing it around twelve.",
       "importance": "key",
-      "key_reason": "A history of childhood wheeze and inhaler use is a strong risk factor for adult asthma relapse."
+      "key_reason": "A history of childhood wheeze and inhaler use is a strong risk factor for adult asthma relapse.",
+      "key_label": "Childhood inhaler use for wheezy chest, stopped by age 12"
     },
     {
       "id": "eczema",
@@ -131,7 +135,8 @@
       "clinical": "Mother has asthma; father has high blood pressure",
       "lay": "My mum has asthma. My dad has high blood pressure.",
       "importance": "key",
-      "key_reason": "A family history of asthma increases the likelihood of asthma in this patient."
+      "key_reason": "A family history of asthma increases the likelihood of asthma in this patient.",
+      "key_label": "Mother has asthma; father has high blood pressure"
     },
     {
       "id": "smoking",
@@ -184,19 +189,25 @@
   },
   "key_points": [
     {
-      "label": "Breathing symptoms and triggers",
+      "label": "Breathing symptoms and nocturnal cough",
       "fact_ids": [
         "chief_complaint",
-        "triggers_cat",
         "night_symptoms"
       ]
     },
     {
-      "label": "Personal and family asthma history",
+      "label": "Symptoms triggered by new cat exposure",
+      "fact_ids": [
+        "triggers_cat"
+      ]
+    },
+    {
+      "label": "History of asthma and family risk",
       "fact_ids": [
         "childhood_history",
         "family_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

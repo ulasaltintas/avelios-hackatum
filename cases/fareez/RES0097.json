@@ -26,7 +26,8 @@
       "lay": "He's had this cough for the past three or four days.",
       "source_quote": "He's had this cough for the past three or four days.",
       "importance": "key",
-      "key_reason": "The duration of cough (3-4 days) is essential to establish the timeline and acuity of the presenting illness in a child with cystic fibrosis."
+      "key_reason": "The duration of cough (3-4 days) is essential to establish the timeline and acuity of the presenting illness in a child with cystic fibrosis.",
+      "key_label": "Cough duration: 3-4 days"
     },
     {
       "id": "cough_severity",
@@ -35,7 +36,8 @@
       "lay": "Gotten a bit worse, I would say.",
       "source_quote": "Gotten a bit worse, I would say.",
       "importance": "key",
-      "key_reason": "Worsening cough is a key feature of a CF exacerbation and helps distinguish it from baseline symptoms."
+      "key_reason": "Worsening cough is a key feature of a CF exacerbation and helps distinguish it from baseline symptoms.",
+      "key_label": "Cough worsened"
     },
     {
       "id": "no_sputum",
@@ -107,7 +109,8 @@
       "lay": "Yeah, I did, I did. It was uh, 39 last night.",
       "source_quote": "Yeah, I did, I did. It was uh, 39 last night.",
       "importance": "key",
-      "key_reason": "Fever (39°C) is a red flag in a child with CF, indicating possible infection and risk of rapid deterioration."
+      "key_reason": "Fever (39°C) is a red flag in a child with CF, indicating possible infection and risk of rapid deterioration.",
+      "key_label": "Fever: 39°C last night"
     },
     {
       "id": "chills_present",
@@ -165,7 +168,8 @@
       "lay": "Yeah, he's he's had about, uh, one hospitalization every two years?",
       "source_quote": "Yeah, he's he's had about, uh, one hospitalization every two years?",
       "importance": "key",
-      "key_reason": "A history of hospitalizations every two years suggests a pattern of severe or recurrent exacerbations, increasing risk for complications."
+      "key_reason": "A history of hospitalizations every two years suggests a pattern of severe or recurrent exacerbations, increasing risk for complications.",
+      "key_label": "Hospitalizations: about every two years"
     },
     {
       "id": "followed_by_respirologist",
@@ -335,23 +339,24 @@
   },
   "key_points": [
     {
-      "label": "Cough: worsened, 3-4 days duration",
+      "label": "Cough: worsened, 3-4 days",
       "fact_ids": [
         "cough_duration",
         "cough_severity"
       ]
     },
     {
-      "label": "Fever: 39°C present",
+      "label": "Fever: 39°C last night",
       "fact_ids": [
         "fever_present"
       ]
     },
     {
-      "label": "Hospitalizations: every two years",
+      "label": "Hospitalizations every two years",
       "fact_ids": [
         "hospitalizations_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

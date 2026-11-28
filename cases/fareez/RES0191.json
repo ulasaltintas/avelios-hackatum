@@ -23,7 +23,8 @@
       "lay": "I've been having this nasal obstruction for the past week.",
       "source_quote": "I have been having this nasal obstruction and discharge for the past week and it doesn't seem to be going away and it's bothering me so I thought I would get it checked out by you.",
       "importance": "key",
-      "key_reason": "Duration of nasal obstruction is essential to establish the acute onset and time course typical of viral rhinosinusitis."
+      "key_reason": "Duration of nasal obstruction is essential to establish the acute onset and time course typical of viral rhinosinusitis.",
+      "key_label": "Nasal obstruction: past week"
     },
     {
       "id": "nasal_discharge_duration",
@@ -32,7 +33,8 @@
       "lay": "I've been having this discharge for the past week.",
       "source_quote": "I have been having this nasal obstruction and discharge for the past week and it doesn't seem to be going away and it's bothering me so I thought I would get it checked out by you.",
       "importance": "key",
-      "key_reason": "Duration of nasal discharge helps confirm the acute, self-limiting nature of viral rhinosinusitis and distinguishes it from chronic or allergic causes."
+      "key_reason": "Duration of nasal discharge helps confirm the acute, self-limiting nature of viral rhinosinusitis and distinguishes it from chronic or allergic causes.",
+      "key_label": "Nasal discharge: past week"
     },
     {
       "id": "nasal_discharge_character",
@@ -41,7 +43,8 @@
       "lay": "It's mostly clear, it doesn't have a color to it.",
       "source_quote": "Yeah, it's a. It's mostly clear, it doesn't, it doesn't have a color to it.",
       "importance": "key",
-      "key_reason": "The character of nasal discharge (e.g., clear, purulent) helps differentiate viral rhinosinusitis from bacterial sinusitis and allergic rhinitis."
+      "key_reason": "The character of nasal discharge (e.g., clear, purulent) helps differentiate viral rhinosinusitis from bacterial sinusitis and allergic rhinitis.",
+      "key_label": "Nasal discharge: clear"
     },
     {
       "id": "breathing_difficulties",
@@ -57,7 +60,8 @@
       "lay": "I haven't had any pain on my face.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Lack of facial pain helps distinguish viral rhinosinusitis from bacterial sinusitis, which more commonly presents with facial pain or pressure."
+      "key_reason": "Lack of facial pain helps distinguish viral rhinosinusitis from bacterial sinusitis, which more commonly presents with facial pain or pressure.",
+      "key_label": "No facial pain"
     },
     {
       "id": "no_headaches",
@@ -164,7 +168,8 @@
       "lay": "I haven't had any fevers or chills.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of fever or chills supports a viral rather than bacterial etiology, as bacterial sinusitis is more likely to present with systemic symptoms."
+      "key_reason": "Absence of fever or chills supports a viral rather than bacterial etiology, as bacterial sinusitis is more likely to present with systemic symptoms.",
+      "key_label": "No fevers or chills"
     },
     {
       "id": "no_night_sweats",
@@ -467,7 +472,7 @@
   },
   "key_points": [
     {
-      "label": "Nasal symptoms: obstruction and discharge",
+      "label": "Nasal symptoms: obstruction, clear discharge",
       "fact_ids": [
         "nasal_obstruction_duration",
         "nasal_discharge_duration",
@@ -475,11 +480,12 @@
       ]
     },
     {
-      "label": "No facial pain or fever",
+      "label": "No pain or systemic symptoms",
       "fact_ids": [
         "no_facial_pain",
         "no_fever_chills"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

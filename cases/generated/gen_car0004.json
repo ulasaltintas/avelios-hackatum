@@ -19,7 +19,8 @@
         "chest pain",
         "sharp pain",
         "heart attack"
-      ]
+      ],
+      "key_label": "Sharp chest pain"
     },
     {
       "id": "pain_duration",
@@ -31,19 +32,21 @@
         "pain duration",
         "when started",
         "3 days ago"
-      ]
+      ],
+      "key_label": "Onset: 3 days ago"
     },
     {
       "id": "pain_characteristics",
       "category": "presenting complaint",
       "clinical": "sharp pain",
       "lay": "I would say it's a sharp pain.",
-      "importance": "key",
+      "importance": "supporting",
       "keywords": [
         "pain type",
         "sharp pain",
         "description"
-      ]
+      ],
+      "key_duplicate_of": "sharp_chest_pain"
     },
     {
       "id": "pain_location",
@@ -55,7 +58,8 @@
         "pain location",
         "over heart",
         "chest area"
-      ]
+      ],
+      "key_label": "Pain location: over heart"
     },
     {
       "id": "pain_triggers",
@@ -67,7 +71,8 @@
         "pain triggers",
         "coughing",
         "lying down"
-      ]
+      ],
+      "key_label": "Pain worse with coughing or lying down"
     },
     {
       "id": "pain_relief",
@@ -79,7 +84,8 @@
         "pain relief",
         "leaning forward",
         "improvement"
-      ]
+      ],
+      "key_label": "Pain improves with leaning forward"
     },
     {
       "id": "pain_radiation",
@@ -103,7 +109,8 @@
         "shortness of breath",
         "dizziness",
         "palpitations"
-      ]
+      ],
+      "key_label": "No shortness of breath, dizziness, palpitations"
     },
     {
       "id": "recent_illness",
@@ -127,7 +134,8 @@
         "past medical history",
         "healthy",
         "no conditions"
-      ]
+      ],
+      "key_label": "No significant past medical history"
     },
     {
       "id": "medication",
@@ -163,7 +171,8 @@
         "family history",
         "heart attack",
         "father"
-      ]
+      ],
+      "key_label": "Father had heart attack two weeks ago"
     },
     {
       "id": "social_history",
@@ -231,18 +240,17 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Chest pain features and triggers",
+      "label": "Chest pain features",
       "fact_ids": [
         "sharp_chest_pain",
         "pain_duration",
-        "pain_characteristics",
         "pain_location",
         "pain_triggers",
         "pain_relief"
       ]
     },
     {
-      "label": "No associated cardiac or respiratory symptoms",
+      "label": "No associated cardiac symptoms",
       "fact_ids": [
         "other_symptoms_negatives"
       ]
@@ -254,5 +262,6 @@
         "family_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

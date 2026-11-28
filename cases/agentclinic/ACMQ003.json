@@ -31,7 +31,8 @@
       "lay": "He's shown decreased interest in feeding.",
       "source_quote": "decreased interest in feeding",
       "importance": "key",
-      "key_reason": "Reduced feeding is a key symptom in infants with Hirschsprung disease due to abdominal discomfort and poor gut motility."
+      "key_reason": "Reduced feeding is a key symptom in infants with Hirschsprung disease due to abdominal discomfort and poor gut motility.",
+      "key_label": "Decreased feeding: decreased interest in feeding"
     },
     {
       "id": "weight_gain",
@@ -47,7 +48,8 @@
       "lay": "He cries, especially intensely with abdominal palpation.",
       "source_quote": "Crying, especially intense with abdominal palpation",
       "importance": "key",
-      "key_reason": "Crying with abdominal palpation suggests discomfort from bowel distension, supporting a diagnosis of Hirschsprung disease."
+      "key_reason": "Crying with abdominal palpation suggests discomfort from bowel distension, supporting a diagnosis of Hirschsprung disease.",
+      "key_label": "Crying with palpation: cries intensely with abdominal palpation"
     },
     {
       "id": "distended_abdomen",
@@ -56,7 +58,8 @@
       "lay": "His abdomen seems distended.",
       "source_quote": "Distended abdomen",
       "importance": "key",
-      "key_reason": "Abdominal distension is a classic presenting feature of Hirschsprung disease due to chronic constipation and bowel obstruction."
+      "key_reason": "Abdominal distension is a classic presenting feature of Hirschsprung disease due to chronic constipation and bowel obstruction.",
+      "key_label": "Distended abdomen: abdomen seems distended"
     },
     {
       "id": "no_fever",
@@ -194,11 +197,12 @@
       ]
     },
     {
-      "label": "Abdominal discomfort and distension",
+      "label": "Abdominal pain and distension",
       "fact_ids": [
         "crying_with_palpation",
         "distended_abdomen"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

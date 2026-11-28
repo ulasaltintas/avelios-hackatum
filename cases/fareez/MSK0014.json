@@ -23,7 +23,8 @@
       "lay": "Five days ago I started having this pain and swelling in my right knee.",
       "source_quote": "Five days ago I started having this pain and swelling in my right knee.",
       "importance": "key",
-      "key_reason": "Acute onset of monoarticular knee pain is the classic presenting complaint for gout or pseudogout and is essential to establish."
+      "key_reason": "Acute onset of monoarticular knee pain is the classic presenting complaint for gout or pseudogout and is essential to establish.",
+      "key_label": "Right knee pain onset: five days ago"
     },
     {
       "id": "right_knee_swelling",
@@ -32,7 +33,8 @@
       "lay": "It's been getting more swollen than usual.",
       "source_quote": "it's been getting more swollen and painful than usual.",
       "importance": "key",
-      "key_reason": "Swelling of the affected joint is a key feature of acute crystal arthropathies and helps distinguish from non-inflammatory causes."
+      "key_reason": "Swelling of the affected joint is a key feature of acute crystal arthropathies and helps distinguish from non-inflammatory causes.",
+      "key_label": "Right knee swelling: increasing"
     },
     {
       "id": "right_knee_pain_character",
@@ -62,7 +64,8 @@
       "lay": "It does feel a bit warmer than the surrounding areas.",
       "source_quote": "it does feel like if I touch the joint it does feel a bit warmer than the surrounding areas.",
       "importance": "key",
-      "key_reason": "A warm joint is a hallmark of inflammatory arthritis such as gout or pseudogout, helping to distinguish from osteoarthritis or non-inflammatory pain."
+      "key_reason": "A warm joint is a hallmark of inflammatory arthritis such as gout or pseudogout, helping to distinguish from osteoarthritis or non-inflammatory pain.",
+      "key_label": "Right knee warmth: warmer than surrounding areas"
     },
     {
       "id": "right_knee_redness",
@@ -71,7 +74,8 @@
       "lay": "It definitely looks more red than my other knee.",
       "source_quote": "It definitely looks more red than my other knee.",
       "importance": "key",
-      "key_reason": "Redness over the joint is a classic sign of acute gout or pseudogout and helps differentiate from chronic osteoarthritis."
+      "key_reason": "Redness over the joint is a classic sign of acute gout or pseudogout and helps differentiate from chronic osteoarthritis.",
+      "key_label": "Right knee redness: more red than other knee"
     },
     {
       "id": "pain_improves_with_rest",
@@ -94,7 +98,8 @@
       "lay": "No, I didn't.",
       "source_quote": "No, I didn't.",
       "importance": "key",
-      "key_reason": "Absence of trauma helps rule out traumatic causes of acute monoarthritis, supporting a diagnosis of crystal arthropathy."
+      "key_reason": "Absence of trauma helps rule out traumatic causes of acute monoarthritis, supporting a diagnosis of crystal arthropathy.",
+      "key_label": "No trauma to knee reported"
     },
     {
       "id": "no_fever_or_chills",
@@ -250,7 +255,8 @@
       "lay": "I am taking just um Furosemide then Ramipril for my blood pressure.",
       "source_quote": "Yeah, so I am taking just um Furosemide then Ramipril for my blood pressure.",
       "importance": "key",
-      "key_reason": "Use of Furosemide (a diuretic) is a strong risk factor for gout due to its effect on uric acid excretion."
+      "key_reason": "Use of Furosemide (a diuretic) is a strong risk factor for gout due to its effect on uric acid excretion.",
+      "key_label": "Current medications: Furosemide, Ramipril"
     },
     {
       "id": "penicillin_allergy",
@@ -386,16 +392,12 @@
       ]
     },
     {
-      "label": "No knee trauma",
+      "label": "No trauma and current medications",
       "fact_ids": [
-        "no_trauma_to_knee"
-      ]
-    },
-    {
-      "label": "Current medications listed",
-      "fact_ids": [
+        "no_trauma_to_knee",
         "current_medications"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

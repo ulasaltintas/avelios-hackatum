@@ -34,7 +34,8 @@
         "wakefulness",
         "evening",
         "fatigue"
-      ]
+      ],
+      "key_label": "Difficulty staying awake past 6 pm"
     },
     {
       "id": "feeling_rested_upon_waking",
@@ -48,7 +49,8 @@
         "sleep quality",
         "morning",
         "fatigue"
-      ]
+      ],
+      "key_label": "Feels rested upon waking"
     },
     {
       "id": "marital_strain_due_to_sleep_issues",
@@ -174,11 +176,17 @@
   },
   "key_points": [
     {
-      "label": "Evening sleepiness and early waking",
+      "label": "Evening sleepiness",
       "fact_ids": [
-        "difficulty_staying_awake_evening",
+        "difficulty_staying_awake_evening"
+      ]
+    },
+    {
+      "label": "Rested on waking",
+      "fact_ids": [
         "feeling_rested_upon_waking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

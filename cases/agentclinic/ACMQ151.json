@@ -32,7 +32,8 @@
         "onset",
         "size",
         "right breast"
-      ]
+      ],
+      "key_label": "Right breast mass: noticed 3 weeks ago"
     },
     {
       "id": "breast_mass_growth",
@@ -47,7 +48,8 @@
         "size",
         "increase",
         "rapid"
-      ]
+      ],
+      "key_label": "Mass growth: rapid increase in size"
     },
     {
       "id": "no_breast_pain",
@@ -269,11 +271,12 @@
   },
   "key_points": [
     {
-      "label": "Rapidly growing breast mass",
+      "label": "Breast mass: recent and rapidly growing",
       "fact_ids": [
         "breast_mass_onset",
         "breast_mass_growth"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

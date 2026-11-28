@@ -33,7 +33,8 @@
         "stool consistency",
         "diarrhea",
         "watery"
-      ]
+      ],
+      "key_label": "Watery stools"
     },
     {
       "id": "bowel_frequency",
@@ -46,7 +47,8 @@
         "bowel frequency",
         "diarrhea",
         "how often"
-      ]
+      ],
+      "key_label": "Bowel movements almost every hour when awake"
     },
     {
       "id": "abdominal_pain",
@@ -59,7 +61,8 @@
         "abdominal pain",
         "cramps",
         "location"
-      ]
+      ],
+      "key_label": "Intermittent central crampy abdominal pain"
     },
     {
       "id": "nausea",
@@ -98,7 +101,8 @@
         "blood",
         "stools",
         "diarrhea"
-      ]
+      ],
+      "key_label": "No blood in stools"
     },
     {
       "id": "no_urinary_symptoms",
@@ -207,14 +211,14 @@
   },
   "key_points": [
     {
-      "label": "Diarrhoea: watery, frequent stools",
+      "label": "Frequent watery stools",
       "fact_ids": [
         "watery_stools",
         "bowel_frequency"
       ]
     },
     {
-      "label": "Abdominal pain: intermittent, crampy, central",
+      "label": "Crampy central abdominal pain",
       "fact_ids": [
         "abdominal_pain"
       ]
@@ -225,5 +229,6 @@
         "no_blood_in_stools"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

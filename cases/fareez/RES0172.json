@@ -27,7 +27,8 @@
       "lay": "I started to have this cough two days ago.",
       "source_quote": "So two days ago I started to have this cough.",
       "importance": "key",
-      "key_reason": "The acute onset of cough is a key presenting symptom for a viral respiratory infection."
+      "key_reason": "The acute onset of cough is a key presenting symptom for a viral respiratory infection.",
+      "key_label": "Cough onset: two days ago"
     },
     {
       "id": "cough_duration",
@@ -64,7 +65,8 @@
       "lay": "I've noticed the fever as well today.",
       "source_quote": "just today I've noticed the fever as well.",
       "importance": "key",
-      "key_reason": "Fever starting today is a cardinal symptom of many viral infections and helps define the acute illness."
+      "key_reason": "Fever starting today is a cardinal symptom of many viral infections and helps define the acute illness.",
+      "key_label": "Fever onset: today"
     },
     {
       "id": "fever_temperature",
@@ -108,7 +110,8 @@
       "lay": "I have had a sore throat as well.",
       "source_quote": "I have had a sore throat as well.",
       "importance": "key",
-      "key_reason": "Sore throat is a common feature of viral upper respiratory tract infections and helps characterize the syndrome."
+      "key_reason": "Sore throat is a common feature of viral upper respiratory tract infections and helps characterize the syndrome.",
+      "key_label": "Sore throat"
     },
     {
       "id": "no_runny_nose",
@@ -124,7 +127,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of breathing difficulties is crucial to rule out more severe or complicated respiratory illnesses."
+      "key_reason": "Absence of breathing difficulties is crucial to rule out more severe or complicated respiratory illnesses.",
+      "key_label": "No breathing difficulties"
     },
     {
       "id": "no_dizziness",
@@ -266,7 +270,8 @@
       "lay": "There was a family party that we went to.",
       "source_quote": "there was a family party that we went to.",
       "importance": "key",
-      "key_reason": "Recent exposure to potentially sick individuals at a family party is a decisive risk factor for acquiring a viral infection."
+      "key_reason": "Recent exposure to potentially sick individuals at a family party is a decisive risk factor for acquiring a viral infection.",
+      "key_label": "Recent exposure: family party last weekend"
     },
     {
       "id": "no_travel_outside_province",
@@ -327,11 +332,16 @@
   },
   "key_points": [
     {
-      "label": "Respiratory symptoms and fever",
+      "label": "Respiratory symptoms: cough, sore throat",
       "fact_ids": [
         "cough_onset",
-        "fever_onset",
         "sore_throat"
+      ]
+    },
+    {
+      "label": "Fever onset today",
+      "fact_ids": [
+        "fever_onset"
       ]
     },
     {
@@ -346,5 +356,6 @@
         "recent_exposure_to_sick_people"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

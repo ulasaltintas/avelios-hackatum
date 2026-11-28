@@ -30,7 +30,8 @@
         "cough",
         "persistent",
         "non-productive"
-      ]
+      ],
+      "key_label": "Persistent non-productive cough"
     },
     {
       "id": "dyspnea",
@@ -43,7 +44,8 @@
         "dyspnea",
         "breathlessness",
         "shortness of breath"
-      ]
+      ],
+      "key_label": "Breathlessness"
     },
     {
       "id": "cough_onset",
@@ -56,7 +58,8 @@
         "onset",
         "cold",
         "month"
-      ]
+      ],
+      "key_label": "Cough onset: after a cold about a month ago"
     },
     {
       "id": "no_other_symptoms",
@@ -203,17 +206,13 @@
   },
   "key_points": [
     {
-      "label": "Cough: chronic, post-viral, non-productive",
+      "label": "Cough and breathing symptoms",
       "fact_ids": [
         "persistent_cough",
+        "dyspnea",
         "cough_onset"
       ]
-    },
-    {
-      "label": "Breathing: exertional or resting dyspnea",
-      "fact_ids": [
-        "dyspnea"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

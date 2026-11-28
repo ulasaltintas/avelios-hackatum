@@ -48,7 +48,8 @@
         "systolic",
         "palpable"
       ],
-      "key_reason": "Hypotension is a critical red flag in cardiac contusion, indicating possible cardiogenic shock or tamponade."
+      "key_reason": "Hypotension is a critical red flag in cardiac contusion, indicating possible cardiogenic shock or tamponade.",
+      "key_label": "Systolic blood pressure: 60 mm Hg"
     },
     {
       "id": "irregular_pulse",
@@ -63,7 +64,8 @@
         "heart rate",
         "beats"
       ],
-      "key_reason": "An irregularly irregular pulse suggests arrhythmia, which is a common complication of cardiac contusion and helps distinguish it from other trauma-related causes of shock."
+      "key_reason": "An irregularly irregular pulse suggests arrhythmia, which is a common complication of cardiac contusion and helps distinguish it from other trauma-related causes of shock.",
+      "key_label": "Pulse: irregularly irregular, 141 bpm"
     },
     {
       "id": "multiple_ecchymoses",
@@ -78,7 +80,8 @@
         "chest",
         "injuries"
       ],
-      "key_reason": "Chest wall ecchymoses indicate significant blunt chest trauma, a key risk factor for cardiac contusion."
+      "key_reason": "Chest wall ecchymoses indicate significant blunt chest trauma, a key risk factor for cardiac contusion.",
+      "key_label": "Chest ecchymoses: multiple"
     },
     {
       "id": "lacerations",
@@ -107,7 +110,8 @@
         "increased",
         "neck"
       ],
-      "key_reason": "Raised JVP suggests impaired cardiac function or tamponade, supporting the diagnosis of cardiac contusion over isolated respiratory or abdominal injuries."
+      "key_reason": "Raised JVP suggests impaired cardiac function or tamponade, supporting the diagnosis of cardiac contusion over isolated respiratory or abdominal injuries.",
+      "key_label": "Jugular venous pressure: increased"
     },
     {
       "id": "bilateral_crackles",
@@ -212,18 +216,24 @@
   },
   "key_points": [
     {
-      "label": "Circulatory instability",
+      "label": "Circulation: low BP, irregular pulse",
       "fact_ids": [
         "low_blood_pressure",
-        "irregular_pulse",
-        "increased_jugular_venous_pressure"
+        "irregular_pulse"
       ]
     },
     {
-      "label": "Chest bruising",
+      "label": "Chest: multiple ecchymoses",
       "fact_ids": [
         "multiple_ecchymoses"
       ]
+    },
+    {
+      "label": "Neck: increased JVP",
+      "fact_ids": [
+        "increased_jugular_venous_pressure"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -30,7 +30,8 @@
         "vomiting",
         "alcohol",
         "forceful"
-      ]
+      ],
+      "key_label": "Persistent vomiting after alcohol"
     },
     {
       "id": "choking_coughing",
@@ -43,7 +44,8 @@
         "choking",
         "coughing",
         "retching"
-      ]
+      ],
+      "key_label": "Choking and coughing after retching"
     },
     {
       "id": "chest_pain",
@@ -56,7 +58,8 @@
         "chest pain",
         "retching",
         "discomfort"
-      ]
+      ],
+      "key_label": "Chest pain after retching"
     },
     {
       "id": "inability_to_communicate",
@@ -69,7 +72,8 @@
         "communication",
         "distress",
         "confusion"
-      ]
+      ],
+      "key_label": "Inability to communicate due to distress"
     },
     {
       "id": "alcohol_use",
@@ -184,10 +188,11 @@
       ]
     },
     {
-      "label": "Distress affecting communication",
+      "label": "Distress and inability to communicate",
       "fact_ids": [
         "inability_to_communicate"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

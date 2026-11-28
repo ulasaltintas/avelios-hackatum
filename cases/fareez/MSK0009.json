@@ -86,7 +86,8 @@
       "lay": "I also think there's some swelling in my right calf as well. Since yesterday.",
       "source_quote": "Yes, I also think there's some swelling in my right calf as well. Since yesterday.",
       "importance": "key",
-      "key_reason": "Calf swelling is a cardinal feature of DVT and must be elicited to support the diagnosis."
+      "key_reason": "Calf swelling is a cardinal feature of DVT and must be elicited to support the diagnosis.",
+      "key_label": "Right calf swelling since yesterday"
     },
     {
       "id": "calf_pain_on_touch",
@@ -95,7 +96,8 @@
       "lay": "Yeah if I touch my right calf it's painful.",
       "source_quote": "Yeah if I touch my right calf it's painful and then if I press down on it's really painful.",
       "importance": "key",
-      "key_reason": "Calf tenderness is a key symptom of DVT and helps distinguish it from isolated knee injury."
+      "key_reason": "Calf tenderness is a key symptom of DVT and helps distinguish it from isolated knee injury.",
+      "key_label": "Right calf pain on touch"
     },
     {
       "id": "knee_pain_on_touch",
@@ -328,7 +330,8 @@
       "lay": "I've been trying to just like stay rested, just stay seated otherwise it hurts a lot.",
       "source_quote": "Yeah, I've been trying to just like stay rested, just stay seated otherwise it hurts a lot, especially after my fall so.",
       "importance": "key",
-      "key_reason": "Recent immobilization is a major risk factor for DVT and must be identified in the history."
+      "key_reason": "Recent immobilization is a major risk factor for DVT and must be identified in the history.",
+      "key_label": "Immobilized due to pain"
     },
     {
       "id": "no_known_allergies",
@@ -374,17 +377,18 @@
   },
   "key_points": [
     {
-      "label": "Calf swelling and pain",
+      "label": "Right calf swelling and pain",
       "fact_ids": [
         "calf_swelling",
         "calf_pain_on_touch"
       ]
     },
     {
-      "label": "Immobilization due to pain",
+      "label": "Immobilized by pain",
       "fact_ids": [
         "immobilization"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

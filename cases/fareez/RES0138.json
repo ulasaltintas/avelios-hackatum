@@ -23,7 +23,8 @@
       "lay": "I've just had difficulties with breathing for the past, I want to say eight, nine months.",
       "source_quote": "I've just had difficulties with breathing for the past, I want to say eight, nine months.",
       "importance": "key",
-      "key_reason": "Chronicity (8-9 months) is essential for diagnosing COPD, which is a long-term progressive disease."
+      "key_reason": "Chronicity (8-9 months) is essential for diagnosing COPD, which is a long-term progressive disease.",
+      "key_label": "Breathing difficulties: 8-9 months"
     },
     {
       "id": "breathing_difficulties_worsening",
@@ -32,7 +33,8 @@
       "lay": "Yeah, I would think so. I would say so, yeah.",
       "source_quote": "Yeah, I would think so. I would say so, yeah.",
       "importance": "key",
-      "key_reason": "Progressive worsening is characteristic of COPD and helps distinguish it from acute or self-limiting conditions."
+      "key_reason": "Progressive worsening is characteristic of COPD and helps distinguish it from acute or self-limiting conditions.",
+      "key_label": "Breathing difficulties worsening"
     },
     {
       "id": "shortness_of_breath_character",
@@ -48,7 +50,8 @@
       "lay": "So when I'm, when I'm, with activity.",
       "source_quote": "So when I'm, when I'm, with activity.",
       "importance": "key",
-      "key_reason": "Exertional dyspnea is a hallmark symptom of COPD and helps differentiate it from other causes of breathlessness."
+      "key_reason": "Exertional dyspnea is a hallmark symptom of COPD and helps differentiate it from other causes of breathlessness.",
+      "key_label": "Shortness of breath with activity"
     },
     {
       "id": "cough_character",
@@ -211,7 +214,8 @@
       "lay": "I used to work in a mine so.",
       "source_quote": "I used to work in a mine so.",
       "importance": "key",
-      "key_reason": "Occupational exposure to dust and fumes is a recognized risk factor for COPD, especially in non-current smokers."
+      "key_reason": "Occupational exposure to dust and fumes is a recognized risk factor for COPD, especially in non-current smokers.",
+      "key_label": "Mine dust/fume exposure"
     },
     {
       "id": "heart_attack_history",
@@ -360,7 +364,7 @@
   },
   "key_points": [
     {
-      "label": "Breathing difficulties and progression",
+      "label": "Chronic worsening breathing difficulties",
       "fact_ids": [
         "breathing_difficulties_duration",
         "breathing_difficulties_worsening",
@@ -368,11 +372,12 @@
       ]
     },
     {
-      "label": "Relevant exposures and smoking history",
+      "label": "Long-term inhaled irritant exposure",
       "fact_ids": [
         "exposure_to_fumes",
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

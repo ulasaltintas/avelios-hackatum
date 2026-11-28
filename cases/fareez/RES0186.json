@@ -25,7 +25,8 @@
       "lay": "I've been having this cough that's been ongoing for the past two days.",
       "source_quote": "I've been having this uhm, cough that's been ongoing for the past two days.",
       "importance": "key",
-      "key_reason": "A new cough is a cardinal symptom of COVID-19 and is required to establish the main complaint."
+      "key_reason": "A new cough is a cardinal symptom of COVID-19 and is required to establish the main complaint.",
+      "key_label": "Cough: 2 days"
     },
     {
       "id": "shortness_of_breath_onset",
@@ -34,7 +35,8 @@
       "lay": "The shortness of breath has been within the last day.",
       "source_quote": "The shortness of breath has been within the last day.",
       "importance": "key",
-      "key_reason": "Acute onset shortness of breath is a key symptom in COVID-19 and can indicate severity."
+      "key_reason": "Acute onset shortness of breath is a key symptom in COVID-19 and can indicate severity.",
+      "key_label": "Shortness of breath: started within last day"
     },
     {
       "id": "fever",
@@ -43,7 +45,8 @@
       "lay": "I've also been feeling feverish and I checked my temperature and it was 38 point 5.",
       "source_quote": "I've also been feeling feverish and I checked my temperature and it was 38 point, uh, point 5.",
       "importance": "key",
-      "key_reason": "Fever is a defining feature of COVID-19 and helps distinguish it from other causes of cough."
+      "key_reason": "Fever is a defining feature of COVID-19 and helps distinguish it from other causes of cough.",
+      "key_label": "Fever: 38.5°C"
     },
     {
       "id": "cough_character",
@@ -52,7 +55,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "It's a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is typical of COVID-19 and helps differentiate it from bacterial or other viral infections that often produce sputum."
+      "key_reason": "A dry cough is typical of COVID-19 and helps differentiate it from bacterial or other viral infections that often produce sputum.",
+      "key_label": "Dry cough"
     },
     {
       "id": "no_sputum",
@@ -145,7 +149,8 @@
       "lay": "I have diabetes, type 2 diabetes.",
       "source_quote": "I have diabetes, type 2 diabetes.",
       "importance": "key",
-      "key_reason": "Diabetes is a major risk factor for severe COVID-19 and must be identified to assess risk and management."
+      "key_reason": "Diabetes is a major risk factor for severe COVID-19 and must be identified to assess risk and management.",
+      "key_label": "Type 2 diabetes"
     },
     {
       "id": "high_blood_pressure",
@@ -286,14 +291,14 @@
   },
   "key_points": [
     {
-      "label": "Cough: dry, for two days",
+      "label": "Cough: dry, 2 days duration",
       "fact_ids": [
         "cough_duration",
         "cough_character"
       ]
     },
     {
-      "label": "Shortness of breath: recent onset",
+      "label": "Shortness of breath: onset within 1 day",
       "fact_ids": [
         "shortness_of_breath_onset"
       ]
@@ -310,5 +315,6 @@
         "type_2_diabetes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

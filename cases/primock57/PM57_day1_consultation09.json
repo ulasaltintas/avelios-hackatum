@@ -30,7 +30,8 @@
         "pain",
         "urination",
         "dysuria"
-      ]
+      ],
+      "key_label": "Dysuria: painful urination"
     },
     {
       "id": "dysuria_duration",
@@ -43,7 +44,8 @@
         "duration",
         "days",
         "symptoms"
-      ]
+      ],
+      "key_label": "Dysuria duration: a few days"
     },
     {
       "id": "dysuria_character",
@@ -56,7 +58,8 @@
         "stinging",
         "pain",
         "character"
-      ]
+      ],
+      "key_label": "Dysuria character: stinging pain"
     },
     {
       "id": "abdominal_pain",
@@ -235,12 +238,13 @@
   },
   "key_points": [
     {
-      "label": "Painful urination details",
+      "label": "Dysuria: stinging pain for days",
       "fact_ids": [
         "dysuria",
         "dysuria_duration",
         "dysuria_character"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

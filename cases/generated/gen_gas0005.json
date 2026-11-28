@@ -19,7 +19,8 @@
         "stomach ache",
         "abdominal pain",
         "belly pain"
-      ]
+      ],
+      "key_label": "Stomach ache"
     },
     {
       "id": "vomiting",
@@ -31,7 +32,8 @@
         "vomiting",
         "nausea",
         "puking"
-      ]
+      ],
+      "key_label": "Vomiting: six times over two days"
     },
     {
       "id": "fever",
@@ -43,7 +45,8 @@
         "fever",
         "temperature",
         "chills"
-      ]
+      ],
+      "key_label": "Fever: started yesterday"
     },
     {
       "id": "diarrhea",
@@ -55,7 +58,8 @@
         "diarrhea",
         "watery stools",
         "bowel movements"
-      ]
+      ],
+      "key_label": "Diarrhea: six or seven times in last day"
     },
     {
       "id": "irritability",
@@ -219,15 +223,11 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Abdominal pain",
+      "label": "Abdominal and GI symptoms",
       "fact_ids": [
-        "stomach_ache"
-      ]
-    },
-    {
-      "label": "Vomiting episodes",
-      "fact_ids": [
-        "vomiting"
+        "stomach_ache",
+        "vomiting",
+        "diarrhea"
       ]
     },
     {
@@ -235,12 +235,7 @@
       "fact_ids": [
         "fever"
       ]
-    },
-    {
-      "label": "Diarrhea",
-      "fact_ids": [
-        "diarrhea"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -31,7 +31,8 @@
         "duration",
         "chronic",
         "exacerbations"
-      ]
+      ],
+      "key_label": "Cough: over 11 years, with exacerbations"
     },
     {
       "id": "sputum_character",
@@ -45,7 +46,8 @@
         "color",
         "consistency",
         "production"
-      ]
+      ],
+      "key_label": "Sputum: thick, foamy, yellow-green"
     },
     {
       "id": "morning_cough",
@@ -73,7 +75,8 @@
         "recurrent",
         "antibiotics",
         "history"
-      ]
+      ],
+      "key_label": "Recurrent bronchitis needing antibiotics"
     },
     {
       "id": "no_fever",
@@ -228,7 +231,7 @@
   },
   "key_points": [
     {
-      "label": "Chronic productive cough",
+      "label": "Chronic cough and sputum",
       "fact_ids": [
         "cough_duration",
         "sputum_character"
@@ -240,5 +243,6 @@
         "recurrent_bronchitis"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

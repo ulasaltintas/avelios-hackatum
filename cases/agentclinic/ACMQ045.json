@@ -32,7 +32,8 @@
         "cough",
         "duration",
         "episodic"
-      ]
+      ],
+      "key_label": "Cough duration: one month"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -45,7 +46,8 @@
         "shortness of breath",
         "duration",
         "episodic"
-      ]
+      ],
+      "key_label": "Shortness of breath duration: one month"
     },
     {
       "id": "cough_character",
@@ -58,7 +60,8 @@
         "cough",
         "character",
         "nonproductive"
-      ]
+      ],
+      "key_label": "Cough character: nonproductive"
     },
     {
       "id": "recent_upper_respiratory_infection",
@@ -197,17 +200,18 @@
   },
   "key_points": [
     {
-      "label": "Respiratory symptoms for one month",
+      "label": "Cough: one month, nonproductive",
       "fact_ids": [
         "cough_duration",
-        "shortness_of_breath_duration"
+        "cough_character"
       ]
     },
     {
-      "label": "Cough is nonproductive",
+      "label": "Shortness of breath: one month",
       "fact_ids": [
-        "cough_character"
+        "shortness_of_breath_duration"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

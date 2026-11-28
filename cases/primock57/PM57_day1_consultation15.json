@@ -33,7 +33,8 @@
         "fingers",
         "hands",
         "cracked skin"
-      ]
+      ],
+      "key_label": "Hand soreness"
     },
     {
       "id": "hand_cracked_skin_duration",
@@ -46,7 +47,8 @@
         "duration",
         "cracked skin",
         "hands"
-      ]
+      ],
+      "key_label": "Cracked skin on hands: 3-4 months"
     },
     {
       "id": "hand_dryness",
@@ -59,7 +61,8 @@
         "dryness",
         "hands",
         "skin"
-      ]
+      ],
+      "key_label": "Hand dryness: very bad"
     },
     {
       "id": "hand_itchiness",
@@ -98,7 +101,8 @@
         "occupation",
         "housekeeper",
         "job"
-      ]
+      ],
+      "key_label": "Housekeeper"
     },
     {
       "id": "no_smoking",
@@ -194,7 +198,7 @@
   },
   "key_points": [
     {
-      "label": "Hand symptoms: soreness, cracked skin, dryness",
+      "label": "Hand symptoms: soreness, dryness, cracked skin",
       "fact_ids": [
         "hand_soreness_onset",
         "hand_cracked_skin_duration",
@@ -207,5 +211,6 @@
         "job_as_housekeeper"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

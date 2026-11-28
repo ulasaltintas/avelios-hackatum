@@ -30,7 +30,8 @@
         "knee pain",
         "onset",
         "acute"
-      ]
+      ],
+      "key_label": "Onset: started yesterday"
     },
     {
       "id": "knee_pain_duration",
@@ -43,7 +44,8 @@
         "knee pain",
         "duration",
         "worsening"
-      ]
+      ],
+      "key_label": "Course: steadily worsening"
     },
     {
       "id": "knee_pain_location",
@@ -56,7 +58,8 @@
         "knee pain",
         "location",
         "medial aspect"
-      ]
+      ],
+      "key_label": "Location: medial tibia below kneecap"
     },
     {
       "id": "recent_volleyball_activity",
@@ -228,12 +231,13 @@
   },
   "key_points": [
     {
-      "label": "Knee pain: acute, worsening, medial tibia",
+      "label": "Knee pain onset, duration, location",
       "fact_ids": [
         "knee_pain_onset",
         "knee_pain_duration",
         "knee_pain_location"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

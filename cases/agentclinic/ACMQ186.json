@@ -30,7 +30,8 @@
         "shortness of breath",
         "exertion",
         "dyspnea"
-      ]
+      ],
+      "key_label": "Shortness of breath with moderate exertion"
     },
     {
       "id": "productive_cough",
@@ -56,7 +57,8 @@
         "smoking",
         "history",
         "cigarettes"
-      ]
+      ],
+      "key_label": "Heavy smoker for 25 years"
     },
     {
       "id": "no_chest_pain",
@@ -184,16 +186,17 @@
   },
   "key_points": [
     {
-      "label": "Exertional dyspnea",
+      "label": "Breathing on exertion",
       "fact_ids": [
         "shortness_of_breath_exertion"
       ]
     },
     {
-      "label": "Heavy smoking history",
+      "label": "Long-term heavy smoking",
       "fact_ids": [
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

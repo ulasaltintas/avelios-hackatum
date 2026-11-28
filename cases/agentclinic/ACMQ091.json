@@ -30,7 +30,8 @@
         "headache",
         "duration",
         "history"
-      ]
+      ],
+      "key_label": "Headache: 3 weeks"
     },
     {
       "id": "vision_worsening",
@@ -43,7 +44,8 @@
         "vision",
         "worsening",
         "duration"
-      ]
+      ],
+      "key_label": "Vision worsening: progressive over 3 weeks"
     },
     {
       "id": "no_weight_changes",
@@ -211,11 +213,12 @@
   },
   "key_points": [
     {
-      "label": "Headache and vision changes, 3 weeks",
+      "label": "Headache and vision worsening, 3 weeks",
       "fact_ids": [
         "headache_duration",
         "vision_worsening"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

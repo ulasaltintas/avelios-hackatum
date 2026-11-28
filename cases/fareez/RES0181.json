@@ -25,7 +25,8 @@
       "lay": "My sore throat started three days ago.",
       "source_quote": "I've had a sore throat for the past three days.",
       "importance": "key",
-      "key_reason": "Onset of sore throat is essential to establish the presenting complaint and timeline for strep throat."
+      "key_reason": "Onset of sore throat is essential to establish the presenting complaint and timeline for strep throat.",
+      "key_label": "Onset: three days ago"
     },
     {
       "id": "sore_throat_duration",
@@ -57,7 +58,8 @@
       "lay": "It was 38.8.",
       "source_quote": "It was 38.8.",
       "importance": "key",
-      "key_reason": "Fever is a key feature of strep throat and helps differentiate it from milder viral pharyngitis."
+      "key_reason": "Fever is a key feature of strep throat and helps differentiate it from milder viral pharyngitis.",
+      "key_label": "Fever: 38.8"
     },
     {
       "id": "no_voice_changes",
@@ -115,7 +117,8 @@
       "lay": "No cough.",
       "source_quote": "No cough.",
       "importance": "key",
-      "key_reason": "Absence of cough is a classic Centor criterion that helps distinguish strep throat from viral pharyngitis."
+      "key_reason": "Absence of cough is a classic Centor criterion that helps distinguish strep throat from viral pharyngitis.",
+      "key_label": "No cough"
     },
     {
       "id": "no_shortness_of_breath",
@@ -348,7 +351,8 @@
       "lay": "I feel like inside the back of my throat, my tonsils feel a little bit swollen.",
       "source_quote": "I feel like inside the back of my throat, my tonsils feel a little bit swollen.",
       "importance": "key",
-      "key_reason": "Tonsillar swelling is a hallmark of strep pharyngitis and supports the diagnosis."
+      "key_reason": "Tonsillar swelling is a hallmark of strep pharyngitis and supports the diagnosis.",
+      "key_label": "Tonsils: feel a little bit swollen"
     },
     {
       "id": "tonsils_redness",
@@ -357,7 +361,8 @@
       "lay": "Yeah, it looks pretty red and angry.",
       "source_quote": "Yeah, it looks pretty red and angry.",
       "importance": "key",
-      "key_reason": "Tonsillar redness is a key sign of bacterial pharyngitis, including strep throat."
+      "key_reason": "Tonsillar redness is a key sign of bacterial pharyngitis, including strep throat.",
+      "key_label": "Throat: pretty red and angry"
     },
     {
       "id": "ice_concern",
@@ -411,23 +416,19 @@
       ]
     },
     {
-      "label": "Fever present",
+      "label": "Fever and no cough",
       "fact_ids": [
-        "fever_measurement"
-      ]
-    },
-    {
-      "label": "No cough",
-      "fact_ids": [
+        "fever_measurement",
         "no_cough"
       ]
     },
     {
-      "label": "Tonsil swelling and redness",
+      "label": "Tonsil swelling and throat redness",
       "fact_ids": [
         "tonsils_swelling",
         "tonsils_redness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

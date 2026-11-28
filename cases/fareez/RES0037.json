@@ -29,7 +29,8 @@
       "lay": "I've been coughing for a few months now.",
       "source_quote": "I've been coughing for a few months now.",
       "importance": "key",
-      "key_reason": "A cough lasting over two months is a key presenting feature and suggests a chronic or unresolved respiratory process, which is atypical for uncomplicated pneumonia and raises concern for complications or alternative diagnoses."
+      "key_reason": "A cough lasting over two months is a key presenting feature and suggests a chronic or unresolved respiratory process, which is atypical for uncomplicated pneumonia and raises concern for complications or alternative diagnoses.",
+      "key_label": "Cough duration: a few months"
     },
     {
       "id": "sputum_color",
@@ -38,7 +39,8 @@
       "lay": "I've been bringing up this yellow, greenish sputum.",
       "source_quote": "I've been bringing up this yellow, greenish sputum.",
       "importance": "key",
-      "key_reason": "Yellow-greenish sputum with a pink tinge suggests ongoing infection and possible blood, which is important for pneumonia and may indicate severity or complications."
+      "key_reason": "Yellow-greenish sputum with a pink tinge suggests ongoing infection and possible blood, which is important for pneumonia and may indicate severity or complications.",
+      "key_label": "Sputum: yellow-greenish"
     },
     {
       "id": "sputum_amount",
@@ -103,7 +105,8 @@
       "lay": "I've been waking up with night sweats.",
       "source_quote": "I've been waking up with night sweats.",
       "importance": "key",
-      "key_reason": "Night sweats are a red flag for serious infection (including pneumonia, TB, or malignancy) and must be elicited to assess for systemic involvement."
+      "key_reason": "Night sweats are a red flag for serious infection (including pneumonia, TB, or malignancy) and must be elicited to assess for systemic involvement.",
+      "key_label": "Night sweats"
     },
     {
       "id": "weight_loss",
@@ -112,7 +115,8 @@
       "lay": "Maybe a few pounds.",
       "source_quote": "maybe a few pounds.",
       "importance": "key",
-      "key_reason": "Unintentional weight loss is a red flag for chronic infection, malignancy, or other serious underlying disease and must be identified in a patient with chronic cough."
+      "key_reason": "Unintentional weight loss is a red flag for chronic infection, malignancy, or other serious underlying disease and must be identified in a patient with chronic cough.",
+      "key_label": "Weight loss: a few pounds, unintentional"
     },
     {
       "id": "appetite_change",
@@ -163,7 +167,8 @@
       "lay": "I smoke about a half a pack of cigarettes per day.",
       "source_quote": "I smoke about a half a pack of cigarettes per day.",
       "importance": "key",
-      "key_reason": "A significant smoking history is a major risk factor for pneumonia and other serious respiratory diseases, including malignancy, and must be elicited."
+      "key_reason": "A significant smoking history is a major risk factor for pneumonia and other serious respiratory diseases, including malignancy, and must be elicited.",
+      "key_label": "Smoking: half pack per day for 30 years"
     },
     {
       "id": "recreational_drugs",
@@ -288,14 +293,14 @@
   },
   "key_points": [
     {
-      "label": "Cough and sputum features",
+      "label": "Cough and sputum",
       "fact_ids": [
         "cough_duration",
         "sputum_color"
       ]
     },
     {
-      "label": "Constitutional symptoms",
+      "label": "Night sweats and weight loss",
       "fact_ids": [
         "night_sweats",
         "weight_loss"
@@ -307,5 +312,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

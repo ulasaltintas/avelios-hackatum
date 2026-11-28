@@ -26,7 +26,8 @@
       "lay": "I've had a sore throat that's been really bugging me the past four days.",
       "source_quote": "I've had a sore throat that's been really bugging me the past four days.",
       "importance": "key",
-      "key_reason": "The duration of sore throat (four days) is essential to characterize the main complaint and distinguish acute from chronic causes."
+      "key_reason": "The duration of sore throat (four days) is essential to characterize the main complaint and distinguish acute from chronic causes.",
+      "key_label": "Sore throat: four days"
     },
     {
       "id": "cough_onset",
@@ -56,7 +57,8 @@
       "lay": "It's gotten a little bit worse over the last few days.",
       "source_quote": "it's gotten a little, it's gotten a little bit worse over the last few days.",
       "importance": "key",
-      "key_reason": "Worsening sore throat over several days helps define the severity and progression of the main complaint."
+      "key_reason": "Worsening sore throat over several days helps define the severity and progression of the main complaint.",
+      "key_label": "Sore throat: worsening over last few days"
     },
     {
       "id": "difficulty_swallowing",
@@ -65,7 +67,8 @@
       "lay": "It's really sore.",
       "source_quote": "it's, it's, it's really sore.",
       "importance": "key",
-      "key_reason": "Difficulty swallowing is a key symptom of pharyngitis and helps assess severity and risk of complications."
+      "key_reason": "Difficulty swallowing is a key symptom of pharyngitis and helps assess severity and risk of complications.",
+      "key_label": "Difficulty swallowing: due to sore throat"
     },
     {
       "id": "fever_duration",
@@ -74,7 +77,8 @@
       "lay": "I've felt feverish these last two days.",
       "source_quote": "I've felt feverish these last two days.",
       "importance": "key",
-      "key_reason": "Fever for two days is a cardinal symptom that supports an infectious etiology such as pharyngitis."
+      "key_reason": "Fever for two days is a cardinal symptom that supports an infectious etiology such as pharyngitis.",
+      "key_label": "Feverish: last two days"
     },
     {
       "id": "runny_nose",
@@ -83,7 +87,8 @@
       "lay": "I have had like some itchy eyes, that and a runny nose.",
       "source_quote": "I have had like some itchy eyes, that and a runny nose.",
       "importance": "key",
-      "key_reason": "Presence of runny nose suggests a viral cause and helps distinguish viral pharyngitis from bacterial causes like streptococcal pharyngitis."
+      "key_reason": "Presence of runny nose suggests a viral cause and helps distinguish viral pharyngitis from bacterial causes like streptococcal pharyngitis.",
+      "key_label": "Runny nose"
     },
     {
       "id": "itchy_eyes",
@@ -316,5 +321,6 @@
         "runny_nose"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

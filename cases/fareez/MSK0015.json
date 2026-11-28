@@ -25,7 +25,8 @@
       "lay": "She was walking a little bit funny and kind of having a limp when she came back from school.",
       "source_quote": "I noticed just a few days ago that she was walking a little bit funny and kind of having a limp when she came back from school.",
       "importance": "key",
-      "key_reason": "The acute onset of limp is the key presenting complaint and is essential for diagnosing transient synovitis."
+      "key_reason": "The acute onset of limp is the key presenting complaint and is essential for diagnosing transient synovitis.",
+      "key_label": "Right leg limp after school"
     },
     {
       "id": "right_leg_pain_weight_bearing",
@@ -34,7 +35,8 @@
       "lay": "It hurts too much to put any weight on that leg.",
       "source_quote": "she's been saying that it just hurts too much to put any weight on on that leg, on the right leg.",
       "importance": "key",
-      "key_reason": "Pain on weight bearing is a defining feature of transient synovitis and helps distinguish it from painless causes of limp."
+      "key_reason": "Pain on weight bearing is a defining feature of transient synovitis and helps distinguish it from painless causes of limp.",
+      "key_label": "Right leg pain with weight bearing"
     },
     {
       "id": "pain_character",
@@ -71,7 +73,8 @@
       "lay": "I did notice a couple of days ago she felt a bit warm.",
       "source_quote": "I did notice a couple of days ago she felt a bit warm.",
       "importance": "key",
-      "key_reason": "A recent fever is important as it may suggest septic arthritis, a key differential, and its absence or mildness supports transient synovitis."
+      "key_reason": "A recent fever is important as it may suggest septic arthritis, a key differential, and its absence or mildness supports transient synovitis.",
+      "key_label": "Fever a couple of days ago"
     },
     {
       "id": "runny_nose_cough",
@@ -80,7 +83,8 @@
       "lay": "Over the last few weeks, though, she has had a kind of a runny nose and a cough.",
       "source_quote": "Over the last few weeks, though, she has had a. kind of a runny nose and a cough.",
       "importance": "key",
-      "key_reason": "A recent viral upper respiratory infection is a classic risk factor for transient synovitis and helps support the diagnosis."
+      "key_reason": "A recent viral upper respiratory infection is a classic risk factor for transient synovitis and helps support the diagnosis.",
+      "key_label": "Runny nose and cough for weeks"
     },
     {
       "id": "runny_nose_cough_resolution",
@@ -366,11 +370,17 @@
       ]
     },
     {
-      "label": "Recent fever and respiratory symptoms",
+      "label": "Recent fever",
       "fact_ids": [
-        "recent_fever",
+        "recent_fever"
+      ]
+    },
+    {
+      "label": "Prolonged respiratory symptoms",
+      "fact_ids": [
         "runny_nose_cough"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

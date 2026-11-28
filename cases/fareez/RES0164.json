@@ -23,7 +23,8 @@
       "lay": "He's had a cough for the past three days.",
       "source_quote": "he has had, he just had a cough and stuffy nose for the past three days.",
       "importance": "key",
-      "key_reason": "The acute onset of cough (three days) is a key presenting feature of a viral respiratory infection."
+      "key_reason": "The acute onset of cough (three days) is a key presenting feature of a viral respiratory infection.",
+      "key_label": "Cough: three days"
     },
     {
       "id": "stuffy_nose_duration",
@@ -32,7 +33,8 @@
       "lay": "He's had a stuffy nose for the past three days.",
       "source_quote": "he has had, he just had a cough and stuffy nose for the past three days.",
       "importance": "key",
-      "key_reason": "Concurrent onset of stuffy nose supports an upper respiratory viral etiology."
+      "key_reason": "Concurrent onset of stuffy nose supports an upper respiratory viral etiology.",
+      "key_label": "Stuffy nose: three days"
     },
     {
       "id": "cough_type",
@@ -69,7 +71,8 @@
       "lay": "It started this morning.",
       "source_quote": "It started this morning.",
       "importance": "key",
-      "key_reason": "The new rash starting this morning is a defining feature that could indicate a viral exanthem."
+      "key_reason": "The new rash starting this morning is a defining feature that could indicate a viral exanthem.",
+      "key_label": "Rash onset: this morning"
     },
     {
       "id": "rash_location",
@@ -78,7 +81,8 @@
       "lay": "It's on his face and it's kind of a little bit on his neck.",
       "source_quote": "It's on his face. It started this morning.",
       "importance": "key",
-      "key_reason": "The location of the rash (face and neck) is important for distinguishing between different viral exanthems."
+      "key_reason": "The location of the rash (face and neck) is important for distinguishing between different viral exanthems.",
+      "key_label": "Rash location: face and neck"
     },
     {
       "id": "rash_character",
@@ -115,7 +119,8 @@
       "lay": "He has been feeling a little bit warm.",
       "source_quote": "he has been feeling a little bit warm.",
       "importance": "key",
-      "key_reason": "Fever is a common feature of viral infections and helps distinguish from non-infectious causes."
+      "key_reason": "Fever is a common feature of viral infections and helps distinguish from non-infectious causes.",
+      "key_label": "Fever: feeling warm"
     },
     {
       "id": "no_shortness_of_breath",
@@ -257,7 +262,8 @@
       "lay": "He did get them a little bit later so we came from Syria as refugees.",
       "source_quote": "He did get them a little bit later so we came from Syria as refugees.",
       "importance": "key",
-      "key_reason": "Delayed immunizations increase risk for certain viral infections (e.g., measles) that present with cough, coryza, and rash."
+      "key_reason": "Delayed immunizations increase risk for certain viral infections (e.g., measles) that present with cough, coryza, and rash.",
+      "key_label": "Immunizations: completed late due to refugee status"
     },
     {
       "id": "fh_none_known",
@@ -348,7 +354,7 @@
   },
   "key_points": [
     {
-      "label": "Respiratory symptoms: cough and stuffy nose 3 days",
+      "label": "Respiratory symptoms: cough, stuffy nose",
       "fact_ids": [
         "cough_duration",
         "stuffy_nose_duration"
@@ -362,16 +368,17 @@
       ]
     },
     {
-      "label": "Fever: feeling warm, possible fever",
+      "label": "Fever: feeling warm",
       "fact_ids": [
         "fever"
       ]
     },
     {
-      "label": "Immunizations: delayed due to refugee status",
+      "label": "Immunizations: completed late",
       "fact_ids": [
         "immunization_status"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

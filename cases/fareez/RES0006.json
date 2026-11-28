@@ -23,7 +23,8 @@
       "lay": "My cough started around two months ago.",
       "source_quote": "So I would say it started around two months ago.",
       "importance": "key",
-      "key_reason": "Chronic productive cough is the hallmark of chronic bronchitis and its duration (over two months) is essential for diagnosis."
+      "key_reason": "Chronic productive cough is the hallmark of chronic bronchitis and its duration (over two months) is essential for diagnosis.",
+      "key_label": "Cough onset: two months ago"
     },
     {
       "id": "cough_character",
@@ -39,7 +40,8 @@
       "lay": "I probably have like 5 to 10 teaspoons a day.",
       "source_quote": "I don't know. Maybe 5 to 10 teaspoons a day.",
       "importance": "key",
-      "key_reason": "Daily production of significant sputum (5-10 teaspoons) is a defining feature of chronic bronchitis."
+      "key_reason": "Daily production of significant sputum (5-10 teaspoons) is a defining feature of chronic bronchitis.",
+      "key_label": "Sputum amount: 5 to 10 teaspoons daily"
     },
     {
       "id": "cough_worse_time",
@@ -307,7 +309,8 @@
       "lay": "I smoke a lot of cigarettes just like I would say 30 cigarettes a day.",
       "source_quote": "Yeah yeah, I smoke a lot of cigarettes just like I would say 30 cigarettes a day.",
       "importance": "key",
-      "key_reason": "Long-term heavy smoking is the most important risk factor for developing chronic bronchitis."
+      "key_reason": "Long-term heavy smoking is the most important risk factor for developing chronic bronchitis.",
+      "key_label": "Smoking: 30 cigarettes a day for 25 years"
     },
     {
       "id": "smoking_duration",
@@ -396,7 +399,7 @@
   },
   "key_points": [
     {
-      "label": "Cough and sputum production",
+      "label": "Cough and sputum history",
       "fact_ids": [
         "cough_onset",
         "sputum_amount"
@@ -408,5 +411,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

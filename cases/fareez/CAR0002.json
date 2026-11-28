@@ -26,7 +26,8 @@
       "lay": "It started just 30 minutes ago.",
       "source_quote": "It started just 30 minutes ago.",
       "importance": "key",
-      "key_reason": "The acute onset of chest pain (30 minutes ago) is crucial for assessing potentially life-threatening causes such as acute coronary syndrome."
+      "key_reason": "The acute onset of chest pain (30 minutes ago) is crucial for assessing potentially life-threatening causes such as acute coronary syndrome.",
+      "key_label": "Onset: 30 minutes ago"
     },
     {
       "id": "chest_pain_trigger",
@@ -35,7 +36,8 @@
       "lay": "I was just shovelling the driveway and it came on.",
       "source_quote": "I was just shovelling the driveway and it came on.",
       "importance": "key",
-      "key_reason": "Chest pain triggered by exertion (shoveling) is a classic feature of cardiac ischemia and helps distinguish it from other causes."
+      "key_reason": "Chest pain triggered by exertion (shoveling) is a classic feature of cardiac ischemia and helps distinguish it from other causes.",
+      "key_label": "Trigger: shoveling driveway"
     },
     {
       "id": "chest_pain_character",
@@ -44,7 +46,8 @@
       "lay": "It feels dull. I feel like there's a lot of pressure on my chest.",
       "source_quote": "It feels dull. I feel like there's a lot of pressure on my chest.",
       "importance": "key",
-      "key_reason": "A dull, pressure-like chest pain is typical of cardiac chest pain and helps differentiate it from pleuritic or musculoskeletal pain."
+      "key_reason": "A dull, pressure-like chest pain is typical of cardiac chest pain and helps differentiate it from pleuritic or musculoskeletal pain.",
+      "key_label": "Character: dull with pressure"
     },
     {
       "id": "chest_pain_severity",
@@ -102,7 +105,8 @@
       "lay": "Uh I did and it was 38 degrees.",
       "source_quote": "Uh I did and it was 38 degrees.",
       "importance": "key",
-      "key_reason": "Fever alongside chest pain raises suspicion for infectious or inflammatory causes (e.g., pericarditis, myocarditis) rather than pure ischemic events."
+      "key_reason": "Fever alongside chest pain raises suspicion for infectious or inflammatory causes (e.g., pericarditis, myocarditis) rather than pure ischemic events.",
+      "key_label": "Fever: 38°C"
     },
     {
       "id": "leg_swelling",
@@ -332,7 +336,7 @@
       ]
     },
     {
-      "label": "Fever present",
+      "label": "Fever",
       "fact_ids": [
         "fever"
       ]
@@ -343,5 +347,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

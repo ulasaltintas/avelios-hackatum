@@ -31,7 +31,8 @@
         "duration",
         "days",
         "persistent"
-      ]
+      ],
+      "key_label": "Headache duration: 3 days"
     },
     {
       "id": "headache_onset",
@@ -45,7 +46,8 @@
         "sudden",
         "waking",
         "morning"
-      ]
+      ],
+      "key_label": "Headache onset: sudden upon waking"
     },
     {
       "id": "headache_location",
@@ -59,7 +61,8 @@
         "pain",
         "right eye",
         "headache"
-      ]
+      ],
+      "key_label": "Headache location: right eye predominant"
     },
     {
       "id": "headache_severity",
@@ -73,7 +76,8 @@
         "pain scale",
         "headache",
         "intensity"
-      ]
+      ],
+      "key_label": "Headache severity: 5-8/10"
     },
     {
       "id": "light_sensitivity",
@@ -87,7 +91,8 @@
         "photophobia",
         "vision",
         "headache"
-      ]
+      ],
+      "key_label": "Light sensitivity: increased"
     },
     {
       "id": "visual_symptoms",
@@ -101,7 +106,8 @@
         "flashing lights",
         "headache",
         "vision"
-      ]
+      ],
+      "key_label": "Visual symptoms: shooting lights"
     },
     {
       "id": "nausea",
@@ -252,11 +258,12 @@
       ]
     },
     {
-      "label": "Visual and light sensitivity",
+      "label": "Light and visual symptoms",
       "fact_ids": [
         "light_sensitivity",
         "visual_symptoms"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

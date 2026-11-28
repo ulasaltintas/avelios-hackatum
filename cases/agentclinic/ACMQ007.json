@@ -30,7 +30,8 @@
         "loss of consciousness",
         "micturition",
         "syncopal episode"
-      ]
+      ],
+      "key_label": "Loss of consciousness after micturating"
     },
     {
       "id": "consciousness_regained",
@@ -43,7 +44,8 @@
         "regained consciousness",
         "confusion",
         "amnesia"
-      ]
+      ],
+      "key_label": "Regained consciousness quickly, no confusion"
     },
     {
       "id": "no_urinary_incontinence",
@@ -56,7 +58,8 @@
         "urinary incontinence",
         "event",
         "syncope"
-      ]
+      ],
+      "key_label": "No urinary incontinence during event"
     },
     {
       "id": "no_significant_medical_history",
@@ -243,14 +246,9 @@
   },
   "key_points": [
     {
-      "label": "Syncope after micturition",
+      "label": "Syncope after urination, quick recovery",
       "fact_ids": [
-        "loss_of_consciousness_onset"
-      ]
-    },
-    {
-      "label": "Rapid recovery, no confusion or amnesia",
-      "fact_ids": [
+        "loss_of_consciousness_onset",
         "consciousness_regained"
       ]
     },
@@ -260,5 +258,6 @@
         "no_urinary_incontinence"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

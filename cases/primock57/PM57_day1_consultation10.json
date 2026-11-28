@@ -34,7 +34,8 @@
         "dysuria",
         "pain",
         "urination"
-      ]
+      ],
+      "key_label": "Dysuria duration: just under a week"
     },
     {
       "id": "urinary_frequency",
@@ -48,7 +49,8 @@
         "urination",
         "toilet",
         "going more often"
-      ]
+      ],
+      "key_label": "Urinary frequency: increased"
     },
     {
       "id": "hematuria",
@@ -62,7 +64,8 @@
         "blood",
         "urine",
         "discoloration"
-      ]
+      ],
+      "key_label": "Hematuria: pink urine today, no frank blood"
     },
     {
       "id": "no_nausea",
@@ -206,22 +209,13 @@
   },
   "key_points": [
     {
-      "label": "Dysuria duration one week",
+      "label": "Urinary symptoms: dysuria, frequency, hematuria",
       "fact_ids": [
-        "dysuria_duration"
-      ]
-    },
-    {
-      "label": "Increased urinary frequency",
-      "fact_ids": [
-        "urinary_frequency"
-      ]
-    },
-    {
-      "label": "Pink urine (hematuria)",
-      "fact_ids": [
+        "dysuria_duration",
+        "urinary_frequency",
         "hematuria"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

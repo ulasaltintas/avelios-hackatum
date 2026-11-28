@@ -26,7 +26,8 @@
       "lay": "I've had this cough for the past four days.",
       "source_quote": "I've had this cough, um, for the past four days and it just can't, it won't go away.",
       "importance": "key",
-      "key_reason": "The duration of cough (four days) is essential to distinguish acute bronchitis from chronic causes and to assess the stage of illness."
+      "key_reason": "The duration of cough (four days) is essential to distinguish acute bronchitis from chronic causes and to assess the stage of illness.",
+      "key_label": "Cough duration: four days"
     },
     {
       "id": "cough_character",
@@ -35,7 +36,8 @@
       "lay": "It's dry.",
       "source_quote": "Uh, it's dry.",
       "importance": "key",
-      "key_reason": "A dry cough is characteristic of early bronchitis and helps differentiate from productive coughs seen in pneumonia or other infections."
+      "key_reason": "A dry cough is characteristic of early bronchitis and helps differentiate from productive coughs seen in pneumonia or other infections.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "no_hemoptysis",
@@ -44,7 +46,8 @@
       "lay": "No, no blood.",
       "source_quote": "No, no blood.",
       "importance": "key",
-      "key_reason": "No hemoptysis is a key negative finding, as coughing up blood would be a red flag for more serious pathology such as tuberculosis or malignancy."
+      "key_reason": "No hemoptysis is a key negative finding, as coughing up blood would be a red flag for more serious pathology such as tuberculosis or malignancy.",
+      "key_label": "No hemoptysis"
     },
     {
       "id": "no_other_symptoms",
@@ -60,7 +63,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of fever helps distinguish bronchitis from pneumonia or influenza, which typically present with fever."
+      "key_reason": "Absence of fever helps distinguish bronchitis from pneumonia or influenza, which typically present with fever.",
+      "key_label": "No fever"
     },
     {
       "id": "past_cough_history",
@@ -118,7 +122,8 @@
       "lay": "No, no shortness of breath.",
       "source_quote": "No, no shortness of breath.",
       "importance": "key",
-      "key_reason": "Lack of shortness of breath is important to rule out more serious lower respiratory tract involvement such as pneumonia or asthma exacerbation."
+      "key_reason": "Lack of shortness of breath is important to rule out more serious lower respiratory tract involvement such as pneumonia or asthma exacerbation.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_changes_bowel_movements",
@@ -277,7 +282,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: dry, four days, no blood",
+      "label": "Cough: dry, four days, no hemoptysis",
       "fact_ids": [
         "cough_duration",
         "cough_character",
@@ -291,5 +296,6 @@
         "no_shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

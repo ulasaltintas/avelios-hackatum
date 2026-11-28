@@ -25,7 +25,8 @@
       "lay": "I've had this cough for the past two weeks.",
       "source_quote": "I've had this cough for the past two weeks.",
       "importance": "key",
-      "key_reason": "A two-week duration of cough is essential to characterize the presenting complaint and helps distinguish between acute and chronic causes."
+      "key_reason": "A two-week duration of cough is essential to characterize the presenting complaint and helps distinguish between acute and chronic causes.",
+      "key_label": "Cough duration: two weeks"
     },
     {
       "id": "cough_character",
@@ -34,7 +35,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "It's a dry cough.",
       "importance": "key",
-      "key_reason": "A dry cough is a key feature that helps differentiate viral URTI from other causes such as bacterial infection or chronic lung disease."
+      "key_reason": "A dry cough is a key feature that helps differentiate viral URTI from other causes such as bacterial infection or chronic lung disease.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "cough_constant",
@@ -92,7 +94,8 @@
       "lay": "I haven't had any fevers.",
       "source_quote": "Nope.",
       "importance": "key",
-      "key_reason": "Absence of fever helps distinguish a mild viral URTI from more serious infections like pneumonia or influenza."
+      "key_reason": "Absence of fever helps distinguish a mild viral URTI from more serious infections like pneumonia or influenza.",
+      "key_label": "No fever"
     },
     {
       "id": "no_chills",
@@ -136,7 +139,8 @@
       "lay": "I haven't had any shortness of breath.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is important to rule out more severe lower respiratory tract involvement or cardiac causes."
+      "key_reason": "Absence of shortness of breath is important to rule out more severe lower respiratory tract involvement or cardiac causes.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_chest_pain",
@@ -208,7 +212,8 @@
       "lay": "I'm on a pill called ramipril.",
       "source_quote": "my doc started me on this pill called ramipril.",
       "importance": "key",
-      "key_reason": "Ramipril is an ACE inhibitor, which can cause a chronic dry cough and must be considered as an alternative diagnosis."
+      "key_reason": "Ramipril is an ACE inhibitor, which can cause a chronic dry cough and must be considered as an alternative diagnosis.",
+      "key_label": "Medication: ramipril for high blood pressure"
     },
     {
       "id": "medication_multivitamin",
@@ -359,7 +364,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: dry, two weeks duration",
+      "label": "Cough: dry, two weeks",
       "fact_ids": [
         "cough_duration",
         "cough_character"
@@ -373,10 +378,11 @@
       ]
     },
     {
-      "label": "Medication: ramipril for hypertension",
+      "label": "Medication: ramipril",
       "fact_ids": [
         "medication_ramipril"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

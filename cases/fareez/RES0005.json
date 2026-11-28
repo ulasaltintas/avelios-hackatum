@@ -28,7 +28,8 @@
       "lay": "I've been having this cough for around two years.",
       "source_quote": "I've been having this cough for around two years.",
       "importance": "key",
-      "key_reason": "A chronic cough lasting two years is a defining feature of COPD and is essential for diagnosis."
+      "key_reason": "A chronic cough lasting two years is a defining feature of COPD and is essential for diagnosis.",
+      "key_label": "Cough duration: two years"
     },
     {
       "id": "sputum_amount",
@@ -44,7 +45,8 @@
       "lay": "It's kind of mixed into the sputum, but it definitely is red.",
       "source_quote": "it's kind of mixed into the sputum. I would say like, but it definitely is red.",
       "importance": "key",
-      "key_reason": "Hemoptysis (blood mixed in sputum) is a red flag that may indicate malignancy or severe lung pathology and must be specifically elicited."
+      "key_reason": "Hemoptysis (blood mixed in sputum) is a red flag that may indicate malignancy or severe lung pathology and must be specifically elicited.",
+      "key_label": "Blood in sputum: red, mixed in"
     },
     {
       "id": "cough_triggers",
@@ -74,7 +76,8 @@
       "lay": "Sometimes I also feel more breathless when I'm exerting myself more.",
       "source_quote": "sometimes I also feel more breathless on when I'm exerting myself more.",
       "importance": "key",
-      "key_reason": "Progressive breathlessness on exertion is a cardinal symptom of COPD and helps distinguish it from other causes of cough."
+      "key_reason": "Progressive breathlessness on exertion is a cardinal symptom of COPD and helps distinguish it from other causes of cough.",
+      "key_label": "Breathlessness on exertion"
     },
     {
       "id": "weight_loss",
@@ -83,7 +86,8 @@
       "lay": "I've actually lost a significant amount of weight, probably lost like 8 to 10 pounds.",
       "source_quote": "I've actually lost a significant amount of weight. I would say within the last 1 and a 1/2 months probably lost like 8 to 10 pounds.",
       "importance": "key",
-      "key_reason": "Unintentional weight loss is a red flag for malignancy or severe systemic disease and must be asked about in this context."
+      "key_reason": "Unintentional weight loss is a red flag for malignancy or severe systemic disease and must be asked about in this context.",
+      "key_label": "Weight loss: 8-10 pounds in 1.5 months"
     },
     {
       "id": "no_fever",
@@ -309,7 +313,8 @@
       "lay": "I smoke around 20 cigarettes a day right now.",
       "source_quote": "Yeah, I smoke, I'd say around 20 cigarettes a day right now.",
       "importance": "key",
-      "key_reason": "A long history of heavy smoking is the most significant risk factor for COPD and lung cancer."
+      "key_reason": "A long history of heavy smoking is the most significant risk factor for COPD and lung cancer.",
+      "key_label": "Smoking: 20 cigarettes/day, 40-year history"
     },
     {
       "id": "previous_smoking_habits",
@@ -414,7 +419,7 @@
       ]
     },
     {
-      "label": "Breathlessness on exertion",
+      "label": "Exertional breathlessness",
       "fact_ids": [
         "shortness_of_breath"
       ]
@@ -431,5 +436,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

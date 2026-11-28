@@ -31,7 +31,8 @@
         "screening",
         "gastrointestinal",
         "tests"
-      ]
+      ],
+      "key_label": "Positive fecal occult blood tests"
     },
     {
       "id": "asymptomatic",
@@ -44,7 +45,8 @@
         "asymptomatic",
         "symptoms",
         "gastrointestinal"
-      ]
+      ],
+      "key_label": "Asymptomatic"
     },
     {
       "id": "father_large_intestinal_cancer",
@@ -57,7 +59,8 @@
         "family history",
         "cancer",
         "large intestine"
-      ]
+      ],
+      "key_label": "Father: large intestinal cancer"
     },
     {
       "id": "no_gastrointestinal_symptoms",
@@ -204,22 +207,23 @@
   },
   "key_points": [
     {
-      "label": "Screening: positive fecal occult blood",
+      "label": "Screening: positive fecal occult blood tests",
       "fact_ids": [
         "positive_fecal_occult_blood_tests"
       ]
     },
     {
-      "label": "Symptoms: no gastrointestinal complaints",
+      "label": "Symptoms: asymptomatic",
       "fact_ids": [
         "asymptomatic"
       ]
     },
     {
-      "label": "Family history: large intestinal cancer",
+      "label": "Family history: father with colon cancer",
       "fact_ids": [
         "father_large_intestinal_cancer"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

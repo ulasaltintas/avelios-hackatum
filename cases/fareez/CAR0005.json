@@ -23,7 +23,8 @@
       "lay": "This chest pain has just been coming on for the last couple of weeks now.",
       "source_quote": "Yeah, so this chest pain has just been coming on for the last couple of weeks now.",
       "importance": "key",
-      "key_reason": "The onset of chest pain over the last two weeks is essential to establish the acuity and timeline of the presenting complaint."
+      "key_reason": "The onset of chest pain over the last two weeks is essential to establish the acuity and timeline of the presenting complaint.",
+      "key_label": "Onset: last couple of weeks"
     },
     {
       "id": "chest_pain_location",
@@ -46,7 +47,8 @@
       "lay": "It feels pretty sharp.",
       "source_quote": "It feels pretty sharp.",
       "importance": "key",
-      "key_reason": "The sharp character of the pain helps differentiate between cardiac and non-cardiac causes."
+      "key_reason": "The sharp character of the pain helps differentiate between cardiac and non-cardiac causes.",
+      "key_label": "Character: sharp chest pain"
     },
     {
       "id": "chest_pain_duration",
@@ -55,7 +57,8 @@
       "lay": "It might last for 20-30 minutes at a time and then it goes away.",
       "source_quote": "I would say I it might last for um 20-30 minutes at a time and then it goes away.",
       "importance": "key",
-      "key_reason": "Episodes lasting 20-30 minutes are important for distinguishing between angina, musculoskeletal, and other causes."
+      "key_reason": "Episodes lasting 20-30 minutes are important for distinguishing between angina, musculoskeletal, and other causes.",
+      "key_label": "Duration: 20-30 minutes per episode"
     },
     {
       "id": "chest_pain_frequency",
@@ -113,7 +116,8 @@
       "lay": "No, I haven't.",
       "source_quote": "No, I haven't.",
       "importance": "key",
-      "key_reason": "Absence of dyspnea is a key negative red flag, helping to rule out more serious acute cardiopulmonary causes."
+      "key_reason": "Absence of dyspnea is a key negative red flag, helping to rule out more serious acute cardiopulmonary causes.",
+      "key_label": "No difficulty breathing during pain"
     },
     {
       "id": "no_fever",
@@ -157,7 +161,8 @@
       "lay": "My father had a heart attack when he was 60 just last year.",
       "source_quote": "Yeah, my father had a heart attack when he was 60 just last year.",
       "importance": "key",
-      "key_reason": "A family history of heart attack is a significant risk factor for cardiac causes of chest pain."
+      "key_reason": "A family history of heart attack is a significant risk factor for cardiac causes of chest pain.",
+      "key_label": "Father: heart attack at 60"
     },
     {
       "id": "smoking",
@@ -255,5 +260,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

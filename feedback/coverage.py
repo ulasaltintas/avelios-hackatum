@@ -46,6 +46,13 @@ _STOP = set("""the a an and or but you your have has had do does did are is was 
 which who why with about been this that there their them they from into some just like really also""".split())
 
 
+_QUANTITY = _CRITICAL - set("no not never nothing none nor without t n".split())  # numbers and time units
+
+
+def _has_quantity(text: str) -> bool:
+    return any(w.isdigit() or w in _QUANTITY for w in _norm(text).split())
+
+
 def _critical(words: list[str]) -> Counter:
     return Counter(w for w in words if w in _CRITICAL or w.isdigit())
 
@@ -54,12 +61,17 @@ def _close_match(q: list[str], line: list[str]) -> bool:
     """Nearly verbatim: at least 80% of the quote's words, in order, close together, with exactly the
     same negations, numbers and time units ("three weeks" never matches "three days")."""
     blocks = [b for b in difflib.SequenceMatcher(None, q, line, autojunk=False).get_matching_blocks() if b.size]
-    if not blocks:
-        return False
-    start, end = blocks[0].b, blocks[-1].b + blocks[-1].size
-    matched = sum(b.size for b in blocks)
-    return (matched >= 0.8 * len(q) and end - start <= len(q) + 3
-            and _critical(q) == _critical(line[start:end]))
+    # every run of neighbouring matches: a stray word matched far away ("she becomes pale ... and has episodes
+    # where she gets a bit blue" for "she has episodes where she gets a bit blue") must not spoil a close match
+    for i in range(len(blocks)):
+        for j in range(i, len(blocks)):
+            start, end = blocks[i].b, blocks[j].b + blocks[j].size
+            if end - start > len(q) + 3:
+                break
+            if (sum(b.size for b in blocks[i:j + 1]) >= 0.8 * len(q)
+                    and _critical(q) == _critical(line[start:end])):
+                return True
+    return False
 
 
 def quote_found(quote: str, patient_lines: list[str]) -> bool:
@@ -96,15 +108,34 @@ def evidence_ok(quote: str, detail: str, history: list[dict]) -> bool:
     return False
 
 
-def assess_coverage(client: OpenAIClient, model: str, case: dict, history: list[dict]) -> tuple[dict, float]:
+def key_facts(case: dict) -> list[dict]:
+    """The facts the student is evaluated on: the key facts, or every fact if a case has none marked."""
+    return [f for f in case["facts"] if f.get("importance") == "key"] or case["facts"]
+
+
+def _fact_line(f: dict) -> str:
+    """A fact for the check, with the patient's answer from the case: many labels are only a topic ("onset of
+    discomfort", "severity of discomfort"), and without the answer ("a couple of hours", "seven out of ten")
+    the model can't tell which details count."""
+    lay = (f.get("lay") or "").strip()
+    return f"- {f['id']}: {f['clinical']}" + (f' (meaning: "{lay}")' if lay else "")
+
+
+def assess_coverage(client: OpenAIClient, model: str, case: dict, history: list[dict],
+                    only_key: bool = False) -> tuple[dict, float]:
     """Decide, detail by detail, which facts really came out. Returns (assessment, cost).
+
+    only_key=True checks only the key facts (what the results screen shows): about 4 instead of about 28
+    facts, so the model writes far less and the check takes a few seconds instead of 20-45. The assessment
+    then only has the key facts; combine it with assessment_from_revealed() for the rest.
 
     The model splits each fact into its details and says for each whether the patient said it, with a
     quote. The code then checks every quote against what the patient actually said (a detail whose quote
     is not found counts as not said) and sets the status: all details said -> covered, some -> partial,
     none -> not covered. assessment = {fact_id: {status, evidence, missing, details, unverified}}.
     """
-    facts = "\n".join(f"- {f['id']}: {f['clinical']}" for f in case["facts"])
+    checked = key_facts(case) if only_key else case["facts"]
+    facts = "\n".join(_fact_line(f) for f in checked)
     messages = [
         {"role": "system", "content": (
             "You check which facts of a simulated-patient case a medical student actually uncovered. For EVERY "
@@ -115,11 +146,13 @@ def assess_coverage(client: OpenAIClient, model: str, case: dict, history: list[
             "does not state a specific detail ('lasting 4-6 hours'), and an answer on one topic does not cover "
             "another ('no major illnesses' says nothing about vision). 'evidence' = the patient's exact words "
             "for that detail, copied from the transcript; empty if not said. Every fact needs at least one "
-            "detail.")},
+            "detail. A fact may show its meaning (how the case words it): use it only to know which details "
+            "count. The patient may say it differently, and the evidence must be copied word for word from the "
+            "PATIENT's lines in the transcript, never from the meaning.")},
         {"role": "user", "content": f"FACTS:\n{facts}\n\nTRANSCRIPT:\n{transcript_text(history)}"},
     ]
     result, usage = client.chat_json(model, messages, "coverage_assessment", ASSESS_SCHEMA, temperature=0)
-    known = {f["id"] for f in case["facts"]}
+    known = {f["id"] for f in checked}
     assessment = {i: {"status": "not_covered", "evidence": "", "missing": "", "details": [], "unverified": False}
                   for i in known}
     for item in result["facts"]:
@@ -130,6 +163,8 @@ def assess_coverage(client: OpenAIClient, model: str, case: dict, history: list[
             said = bool(d["said"])
             if said and not evidence_ok(d["evidence"], d["detail"], history):
                 said, unverified = False, True  # the quoted words are not in the transcript (or off-topic)
+            elif said and _has_quantity(d["detail"]) and not _has_quantity(d["evidence"]):
+                said, unverified = False, True  # "started three days ago" is not shown by "I've had some cough"
             details.append({"detail": d["detail"].strip(), "said": said, "evidence": d["evidence"].strip() if said else ""})
         n_said = sum(d["said"] for d in details)
         if assessment[item["id"]]["details"] and n_said <= sum(x["said"] for x in assessment[item["id"]]["details"]):
@@ -165,10 +200,11 @@ def key_points(case: dict, status: dict, assessment: dict) -> list[dict]:
     A point is covered when all its facts are, partial when some are, not_covered when none are."""
     by_id = {f["id"]: f for f in case["facts"]}
     key_ids = [f["id"] for f in case["facts"] if f.get("importance") == "key"]
-    points = [{"label": p["label"], "fact_ids": [i for i in p["fact_ids"] if i in by_id]}
+    points = [{"label": p["label"], "fact_ids": [i for i in p["fact_ids"] if i in key_ids]}
               for p in case.get("key_points") or []]
     grouped = {i for p in points for i in p["fact_ids"]}
-    points += [{"label": by_id[i]["clinical"], "fact_ids": [i]} for i in key_ids if i not in grouped]
+    shown = lambda i: by_id[i].get("key_label") or by_id[i]["clinical"]  # noqa: E731 - the finding, from the answer
+    points += [{"label": shown(i), "fact_ids": [i]} for i in key_ids if i not in grouped]
     out = []
     for p in points:
         if not p["fact_ids"]:
@@ -180,10 +216,10 @@ def key_points(case: dict, status: dict, assessment: dict) -> list[dict]:
             "label": p["label"], "status": point_status, "fact_ids": p["fact_ids"],
             "found": sum(s == "covered" for s in states), "total": len(states),
             # each fact of the point with its own status, so a "partly" explains itself on the results screen
-            "facts": [{"clinical": by_id[i]["clinical"], "status": s, "evidence": assessment.get(i, {}).get("evidence", "")}
+            "facts": [{"clinical": shown(i), "status": s, "evidence": assessment.get(i, {}).get("evidence", "")}
                       for i, s in zip(p["fact_ids"], states)],
             "evidence": [e for i in p["fact_ids"] if (e := assessment.get(i, {}).get("evidence"))],
-            "missing": [by_id[i]["clinical"] for i, s in zip(p["fact_ids"], states) if s != "covered"],
+            "missing": [shown(i) for i, s in zip(p["fact_ids"], states) if s != "covered"],
         })
     return out
 

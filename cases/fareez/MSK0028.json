@@ -23,7 +23,8 @@
       "lay": "The pain started just yesterday after my workout.",
       "source_quote": "I've been having this just just yesterday it started this sudden just pain over the front of my kind of like a shoulder an also elbow.",
       "importance": "key",
-      "key_reason": "Acute onset of pain after physical activity is classic for a biceps tendon tear and distinguishes it from chronic or atraumatic causes."
+      "key_reason": "Acute onset of pain after physical activity is classic for a biceps tendon tear and distinguishes it from chronic or atraumatic causes.",
+      "key_label": "Onset: pain started yesterday after workout"
     },
     {
       "id": "shoulder_elbow_pain_character",
@@ -81,7 +82,8 @@
       "lay": "Yeah, it's painful there swelling there as well.",
       "source_quote": "Yeah, it's painful there swelling there as well.",
       "importance": "key",
-      "key_reason": "Swelling in the biceps area supports the diagnosis of a tendon tear and is less typical in other shoulder injuries."
+      "key_reason": "Swelling in the biceps area supports the diagnosis of a tendon tear and is less typical in other shoulder injuries.",
+      "key_label": "Biceps swelling"
     },
     {
       "id": "shoulder_elbow_mass",
@@ -90,7 +92,8 @@
       "lay": "I kind of also have like this mass right where my biceps is.",
       "source_quote": "I kind of also have like this. It it's weird, it's just like this mass right where my biceps is.",
       "importance": "key",
-      "key_reason": "A mass in the biceps area (Popeye sign) is highly specific for a biceps tendon rupture and helps differentiate it from other causes of shoulder pain."
+      "key_reason": "A mass in the biceps area (Popeye sign) is highly specific for a biceps tendon rupture and helps differentiate it from other causes of shoulder pain.",
+      "key_label": "Biceps mass"
     },
     {
       "id": "shoulder_elbow_range_of_motion",
@@ -99,7 +102,8 @@
       "lay": "I can't really flex and really move my upper arm in my elbow.",
       "source_quote": "I can't really flex an really move my upper upper arm in my elbow.",
       "importance": "key",
-      "key_reason": "Limited range of motion in elbow flexion and supination is characteristic of biceps tendon rupture and helps distinguish it from isolated shoulder pathology."
+      "key_reason": "Limited range of motion in elbow flexion and supination is characteristic of biceps tendon rupture and helps distinguish it from isolated shoulder pathology.",
+      "key_label": "Limited elbow flexion and supination"
     },
     {
       "id": "previous_shoulder_pain",
@@ -283,7 +287,8 @@
       "lay": "I just actually probably started this past year.",
       "source_quote": "I just actually probably started this past year.",
       "importance": "key",
-      "key_reason": "Engagement in weight training and bodybuilding is a significant risk factor for biceps tendon tears due to repetitive strain and heavy lifting."
+      "key_reason": "Engagement in weight training and bodybuilding is a significant risk factor for biceps tendon tears due to repetitive strain and heavy lifting.",
+      "key_label": "Weight training and bodybuilding"
     },
     {
       "id": "no_smoking",
@@ -337,24 +342,25 @@
   },
   "key_points": [
     {
-      "label": "Shoulder/elbow pain and swelling",
+      "label": "Acute biceps pain and swelling",
       "fact_ids": [
         "shoulder_elbow_pain_onset",
-        "shoulder_elbow_swelling"
+        "shoulder_elbow_swelling",
+        "shoulder_elbow_mass"
       ]
     },
     {
-      "label": "Biceps mass and limited movement",
+      "label": "Reduced elbow movement",
       "fact_ids": [
-        "shoulder_elbow_mass",
         "shoulder_elbow_range_of_motion"
       ]
     },
     {
-      "label": "Active lifestyle with weight training",
+      "label": "Active weight training lifestyle",
       "fact_ids": [
         "active_lifestyle"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

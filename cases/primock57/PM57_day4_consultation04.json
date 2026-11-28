@@ -32,7 +32,8 @@
         "cleaning",
         "dust",
         "allergy"
-      ]
+      ],
+      "key_label": "Wheezing onset: after cleaning, 2 days ago"
     },
     {
       "id": "wheezing_duration",
@@ -45,7 +46,8 @@
         "duration",
         "two days",
         "wheezing"
-      ]
+      ],
+      "key_label": "Wheezing duration: 2 days"
     },
     {
       "id": "wheezing_character",
@@ -58,7 +60,8 @@
         "wheezing",
         "worse at night",
         "symptoms"
-      ]
+      ],
+      "key_label": "Wheezing worse at night"
     },
     {
       "id": "shortness_of_breath",
@@ -71,7 +74,8 @@
         "shortness of breath",
         "breathing",
         "difficulty"
-      ]
+      ],
+      "key_label": "Shortness of breath"
     },
     {
       "id": "difficulty_speaking",
@@ -84,7 +88,8 @@
         "difficulty speaking",
         "sentences",
         "talking"
-      ]
+      ],
+      "key_label": "Difficulty completing sentences"
     },
     {
       "id": "no_chest_pain",
@@ -215,7 +220,7 @@
   },
   "key_points": [
     {
-      "label": "Wheezing onset, duration, and character",
+      "label": "Wheezing: onset, duration, worse at night",
       "fact_ids": [
         "wheezing_onset",
         "wheezing_duration",
@@ -223,11 +228,12 @@
       ]
     },
     {
-      "label": "Breathing difficulty and speech issues",
+      "label": "Breathing: shortness and difficulty speaking",
       "fact_ids": [
         "shortness_of_breath",
         "difficulty_speaking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

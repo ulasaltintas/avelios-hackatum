@@ -27,7 +27,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "It's a dry cough.",
       "importance": "key",
-      "key_reason": "The nature of the cough (dry) is essential to characterize the presenting complaint and helps narrow the differential diagnosis."
+      "key_reason": "The nature of the cough (dry) is essential to characterize the presenting complaint and helps narrow the differential diagnosis.",
+      "key_label": "Dry cough"
     },
     {
       "id": "cough_severity",
@@ -43,7 +44,8 @@
       "lay": "Um no, not, not, not recently. But yeah, in the first couple of days, the first two, three days.",
       "source_quote": "Um no, not, not, not recently. But yeah, in the first couple of days, the first two, three days.",
       "importance": "key",
-      "key_reason": "Absence of sputum production (except for initial watery sputum) helps distinguish this cough from productive coughs seen in infections or chronic bronchitis."
+      "key_reason": "Absence of sputum production (except for initial watery sputum) helps distinguish this cough from productive coughs seen in infections or chronic bronchitis.",
+      "key_label": "No recent sputum; watery sputum first 2-3 days"
     },
     {
       "id": "sputum_color",
@@ -59,7 +61,8 @@
       "lay": "Uh, no.",
       "source_quote": "Uh, no.",
       "importance": "key",
-      "key_reason": "Absence of hemoptysis is important to rule out serious causes such as malignancy or pulmonary embolism."
+      "key_reason": "Absence of hemoptysis is important to rule out serious causes such as malignancy or pulmonary embolism.",
+      "key_label": "No hemoptysis"
     },
     {
       "id": "cough_pattern",
@@ -82,7 +85,8 @@
       "lay": "Couple of seconds, maybe?",
       "source_quote": "Couple of seconds, maybe?",
       "importance": "key",
-      "key_reason": "The duration and episodic nature of the cough (lasting a couple of seconds, comes and goes) are key to understanding the pattern and chronicity."
+      "key_reason": "The duration and episodic nature of the cough (lasting a couple of seconds, comes and goes) are key to understanding the pattern and chronicity.",
+      "key_label": "Cough episodes last a couple of seconds"
     },
     {
       "id": "previous_cough",
@@ -308,7 +312,8 @@
       "lay": "I started smoking when I was 20, so it's been um, 30 years now.",
       "source_quote": "I started smoking when I was 20, so it's been um, 30 years now.",
       "importance": "key",
-      "key_reason": "A long history of smoking is a decisive risk factor for chronic cough and for serious respiratory conditions."
+      "key_reason": "A long history of smoking is a decisive risk factor for chronic cough and for serious respiratory conditions.",
+      "key_label": "Smoking for 30 years, started at 20"
     },
     {
       "id": "smoking_aid",
@@ -370,9 +375,14 @@
       "label": "Cough characteristics",
       "fact_ids": [
         "cough_type",
-        "sputum_production",
-        "hemoptysis",
         "cough_duration_episodes"
+      ]
+    },
+    {
+      "label": "Sputum and hemoptysis",
+      "fact_ids": [
+        "sputum_production",
+        "hemoptysis"
       ]
     },
     {
@@ -381,5 +391,6 @@
         "smoking_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

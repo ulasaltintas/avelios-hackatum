@@ -30,7 +30,8 @@
       "lay": "The shortness of breath started just yesterday.",
       "source_quote": "And then the shortness of breath started uh just yesterday.",
       "importance": "key",
-      "key_reason": "Recent onset of shortness of breath is a key symptom of pneumonia and helps assess severity."
+      "key_reason": "Recent onset of shortness of breath is a key symptom of pneumonia and helps assess severity.",
+      "key_label": "Shortness of breath: started yesterday"
     },
     {
       "id": "cough_character",
@@ -39,7 +40,8 @@
       "lay": "I've also been coughing up this greenish yellowish material.",
       "source_quote": "And then I've also been coughing up uh this greenish yellowish material.",
       "importance": "key",
-      "key_reason": "Productive cough with greenish-yellow sputum is a classic feature of pneumonia and helps distinguish it from non-infective causes of cough."
+      "key_reason": "Productive cough with greenish-yellow sputum is a classic feature of pneumonia and helps distinguish it from non-infective causes of cough.",
+      "key_label": "Cough: greenish-yellow sputum"
     },
     {
       "id": "shortness_of_breath_at_rest",
@@ -62,7 +64,8 @@
       "lay": "It's just like I just have to strain a lot to like take that deep breath.",
       "source_quote": "Uh yeah, it's just like I just have to strain a lot to like take that deep breath.",
       "importance": "key",
-      "key_reason": "Pleuritic chest discomfort (worse with deep breathing) is typical of pneumonia and helps distinguish it from cardiac or upper airway causes."
+      "key_reason": "Pleuritic chest discomfort (worse with deep breathing) is typical of pneumonia and helps distinguish it from cardiac or upper airway causes.",
+      "key_label": "Discomfort: worse with deep breathing"
     },
     {
       "id": "fever_present",
@@ -71,7 +74,8 @@
       "lay": "I had a fever like today, I had a fever I measured it was like 38.5.",
       "source_quote": "I have had a fever like today, I had a fever I measured it was like 38.5.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of pneumonia, indicating an infectious process in the lungs."
+      "key_reason": "Fever is a cardinal symptom of pneumonia, indicating an infectious process in the lungs.",
+      "key_label": "Fever: 38.5°C today"
     },
     {
       "id": "chills_present",
@@ -80,7 +84,8 @@
       "lay": "Yesterday, I felt like I had chills and a fever as well.",
       "source_quote": "Yesterday, I felt like I had chills and a fever as well.",
       "importance": "key",
-      "key_reason": "Chills are a systemic sign of infection and support the diagnosis of pneumonia."
+      "key_reason": "Chills are a systemic sign of infection and support the diagnosis of pneumonia.",
+      "key_label": "Chills: yesterday"
     },
     {
       "id": "night_sweats_present",
@@ -387,5 +392,6 @@
         "chills_present"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

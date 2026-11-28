@@ -26,7 +26,8 @@
       "lay": "I started having these muscle aches about 3 days ago.",
       "source_quote": "So yeah, about 3 days ago I woke up in the morning with, uh, and yeah, I started having these, like muscle aches and a cough started kind of that day.",
       "importance": "key",
-      "key_reason": "Onset of muscle aches is a key presenting symptom in viral upper respiratory infections and helps define the illness timeline."
+      "key_reason": "Onset of muscle aches is a key presenting symptom in viral upper respiratory infections and helps define the illness timeline.",
+      "key_label": "Muscle aches onset: about 3 days ago"
     },
     {
       "id": "muscle_aches_character",
@@ -42,7 +43,8 @@
       "lay": "I started having a cough about 3 days ago.",
       "source_quote": "I started having these, like muscle aches and a cough started kind of that day.",
       "importance": "key",
-      "key_reason": "Onset of cough is a core presenting complaint in upper respiratory infections and is necessary to establish the main symptom."
+      "key_reason": "Onset of cough is a core presenting complaint in upper respiratory infections and is necessary to establish the main symptom.",
+      "key_label": "Cough onset: about 3 days ago"
     },
     {
       "id": "cough_character",
@@ -51,7 +53,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "It's a dry cough, I haven't brought up any any sputum and no blood.",
       "importance": "key",
-      "key_reason": "The dry character of the cough helps distinguish viral URTI from other causes such as bacterial infections or lower respiratory tract involvement."
+      "key_reason": "The dry character of the cough helps distinguish viral URTI from other causes such as bacterial infections or lower respiratory tract involvement.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "cough_severity",
@@ -123,7 +126,8 @@
       "lay": "I can move my head around ok.",
       "source_quote": "No, that's OK, I mean a bit, like I don't know, like, kind of achy I guess with my upper back and shoulders feel a bit sore but, yeah I can move my head around ok.",
       "importance": "key",
-      "key_reason": "Absence of neck stiffness is important to rule out meningitis, a serious alternative diagnosis."
+      "key_reason": "Absence of neck stiffness is important to rule out meningitis, a serious alternative diagnosis.",
+      "key_label": "Neck stiffness: none"
     },
     {
       "id": "fever",
@@ -132,7 +136,8 @@
       "lay": "I don't think I've had any fevers.",
       "source_quote": "I don't think so.",
       "importance": "key",
-      "key_reason": "Absence of fever helps differentiate a mild upper respiratory infection from more severe infections like influenza or pneumonia."
+      "key_reason": "Absence of fever helps differentiate a mild upper respiratory infection from more severe infections like influenza or pneumonia.",
+      "key_label": "Fever: none"
     },
     {
       "id": "sore_throat",
@@ -162,7 +167,8 @@
       "lay": "I don't have any difficulties breathing.",
       "source_quote": "No, no.",
       "importance": "key",
-      "key_reason": "Absence of breathing difficulties is crucial to exclude more severe respiratory conditions such as pneumonia or asthma exacerbation."
+      "key_reason": "Absence of breathing difficulties is crucial to exclude more severe respiratory conditions such as pneumonia or asthma exacerbation.",
+      "key_label": "Breathing difficulties: none"
     },
     {
       "id": "chest_pain",
@@ -337,25 +343,26 @@
   },
   "key_points": [
     {
-      "label": "Muscle aches onset",
+      "label": "Muscle aches: 3 days onset",
       "fact_ids": [
         "muscle_aches_onset"
       ]
     },
     {
-      "label": "Cough onset and character",
+      "label": "Cough: dry, 3 days onset",
       "fact_ids": [
         "cough_onset",
         "cough_character"
       ]
     },
     {
-      "label": "No neck stiffness, fever, or breathing issues",
+      "label": "No fever, neck stiffness, or breathing issues",
       "fact_ids": [
         "neck_stiffness",
         "fever",
         "breathing_difficulties"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -22,8 +22,8 @@
       "clinical": "Onset of sore throat symptoms.",
       "lay": "I’ve had this sore throat for the past three days.",
       "source_quote": "Yeah, I've had this sore throat for the past three days and it doesn't seem to be getting any better at all.",
-      "importance": "key",
-      "key_reason": "Establishing the onset of sore throat is essential to characterize the presenting complaint and guide the differential diagnosis."
+      "importance": "supporting",
+      "key_duplicate_of": "sore_throat_duration"
     },
     {
       "id": "sore_throat_duration",
@@ -32,7 +32,8 @@
       "lay": "It's been three days since I started having this sore throat.",
       "source_quote": "Three days ago.",
       "importance": "key",
-      "key_reason": "Duration helps distinguish between acute and chronic causes of sore throat, which is key for diagnosis and management."
+      "key_reason": "Duration helps distinguish between acute and chronic causes of sore throat, which is key for diagnosis and management.",
+      "key_label": "Sore throat: three days duration"
     },
     {
       "id": "fever_onset",
@@ -78,7 +79,8 @@
       "lay": "I don't have a cough.",
       "source_quote": "No, no cough.",
       "importance": "key",
-      "key_reason": "Absence of cough helps differentiate viral pharyngitis from other causes such as viral upper respiratory tract infections or bacterial pharyngitis (e.g., Centor criteria for strep throat)."
+      "key_reason": "Absence of cough helps differentiate viral pharyngitis from other causes such as viral upper respiratory tract infections or bacterial pharyngitis (e.g., Centor criteria for strep throat).",
+      "key_label": "Cough: absent"
     },
     {
       "id": "lozenges_use",
@@ -115,7 +117,8 @@
       "lay": "I have felt some lumps in my neck.",
       "source_quote": "I have felt some lumps in my neck.",
       "importance": "key",
-      "key_reason": "Presence of neck lumps may indicate lymphadenopathy, which can be a sign of more severe infection or alternative diagnoses such as infectious mononucleosis or malignancy."
+      "key_reason": "Presence of neck lumps may indicate lymphadenopathy, which can be a sign of more severe infection or alternative diagnoses such as infectious mononucleosis or malignancy.",
+      "key_label": "Neck lumps: present"
     },
     {
       "id": "swelling_elsewhere",
@@ -381,22 +384,10 @@
   },
   "key_points": [
     {
-      "label": "Sore throat onset and duration",
+      "label": "Sore throat and fever",
       "fact_ids": [
-        "sore_throat_onset",
-        "sore_throat_duration"
-      ]
-    },
-    {
-      "label": "Fever onset",
-      "fact_ids": [
+        "sore_throat_duration",
         "fever_onset"
-      ]
-    },
-    {
-      "label": "No cough",
-      "fact_ids": [
-        "cough"
       ]
     },
     {
@@ -404,6 +395,13 @@
       "fact_ids": [
         "neck_lumps"
       ]
+    },
+    {
+      "label": "No cough",
+      "fact_ids": [
+        "cough"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

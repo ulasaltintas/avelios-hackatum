@@ -31,7 +31,8 @@
         "how long",
         "days",
         "cough"
-      ]
+      ],
+      "key_label": "Cough duration: 5 days"
     },
     {
       "id": "dry_cough",
@@ -45,7 +46,8 @@
         "dry",
         "sputum",
         "hacking"
-      ]
+      ],
+      "key_label": "Dry cough, no sputum"
     },
     {
       "id": "no_blood_in_cough",
@@ -59,7 +61,8 @@
         "hemoptysis",
         "cough",
         "sputum"
-      ]
+      ],
+      "key_label": "No blood in cough"
     },
     {
       "id": "no_shortness_of_breath",
@@ -73,7 +76,8 @@
         "breathing",
         "wheeze",
         "chest"
-      ]
+      ],
+      "key_label": "No shortness of breath"
     },
     {
       "id": "muscle_aches",
@@ -233,13 +237,19 @@
   },
   "key_points": [
     {
-      "label": "Cough features and duration",
+      "label": "Cough: dry, 5 days, no blood",
       "fact_ids": [
         "cough_duration",
         "dry_cough",
-        "no_blood_in_cough",
+        "no_blood_in_cough"
+      ]
+    },
+    {
+      "label": "Breathing: no shortness of breath",
+      "fact_ids": [
         "no_shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

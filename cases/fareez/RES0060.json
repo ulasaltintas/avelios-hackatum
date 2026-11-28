@@ -23,7 +23,8 @@
       "lay": "The fever started four days ago.",
       "source_quote": "I've had a cough these last several days. Yeah, today is Friday so it started Monday.",
       "importance": "key",
-      "key_reason": "Fever onset is a key presenting symptom that helps define the acute nature of a viral upper respiratory illness."
+      "key_reason": "Fever onset is a key presenting symptom that helps define the acute nature of a viral upper respiratory illness.",
+      "key_label": "Fever onset: four days ago"
     },
     {
       "id": "cough_onset",
@@ -32,7 +33,8 @@
       "lay": "The cough started four days ago.",
       "source_quote": "I've had a cough these last several days. Yeah, today is Friday so it started Monday.",
       "importance": "key",
-      "key_reason": "Onset of cough is a central feature of upper respiratory viral infections and helps establish the timeline and acuity."
+      "key_reason": "Onset of cough is a central feature of upper respiratory viral infections and helps establish the timeline and acuity.",
+      "key_label": "Cough onset: four days ago"
     },
     {
       "id": "fever_measurement",
@@ -62,7 +64,8 @@
       "lay": "Yeah, it is a dry cough.",
       "source_quote": "Yeah it is.",
       "importance": "key",
-      "key_reason": "A dry cough is typical of viral rather than bacterial or lower respiratory tract infections, helping distinguish the likely etiology."
+      "key_reason": "A dry cough is typical of viral rather than bacterial or lower respiratory tract infections, helping distinguish the likely etiology.",
+      "key_label": "Dry cough"
     },
     {
       "id": "sore_throat",
@@ -127,7 +130,8 @@
       "lay": "After some of my coughing fits, I can be a little bit shorter in breath.",
       "source_quote": "Usually well, after some of my coughing fits, I can be a little bit shorter in breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath, especially in an older patient, is a red flag that could indicate complications or a more serious underlying illness."
+      "key_reason": "Shortness of breath, especially in an older patient, is a red flag that could indicate complications or a more serious underlying illness.",
+      "key_label": "Shortness of breath after coughing fits"
     },
     {
       "id": "chest_pain",
@@ -370,11 +374,12 @@
       ]
     },
     {
-      "label": "Dry cough and breathlessness",
+      "label": "Cough character and breathing",
       "fact_ids": [
         "cough_character",
         "shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

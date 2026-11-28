@@ -25,7 +25,8 @@
       "lay": "This morning after I woke up, I had this sudden shortness of breath.",
       "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain.",
       "importance": "key",
-      "key_reason": "Acute onset of dyspnea is a classic presenting symptom of pulmonary embolism and is essential to establish the diagnosis."
+      "key_reason": "Acute onset of dyspnea is a classic presenting symptom of pulmonary embolism and is essential to establish the diagnosis.",
+      "key_label": "Onset of shortness of breath: this morning, sudden"
     },
     {
       "id": "chest_pain_onset",
@@ -34,7 +35,8 @@
       "lay": "Each time I take a deep breath I'm getting this chest pain.",
       "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain.",
       "importance": "key",
-      "key_reason": "Acute pleuritic chest pain is a key symptom of pulmonary embolism and helps distinguish it from other causes of chest pain."
+      "key_reason": "Acute pleuritic chest pain is a key symptom of pulmonary embolism and helps distinguish it from other causes of chest pain.",
+      "key_label": "Chest pain with deep breathing: acute onset"
     },
     {
       "id": "chest_pain_trigger",
@@ -99,7 +101,8 @@
       "lay": "I did notice last night and for the last few days that my right calf feels painful.",
       "source_quote": "Um, I did notice last, last night and for the last few days that my right calf like, just feels um, painful.",
       "importance": "key",
-      "key_reason": "Several days of calf pain suggests a preceding deep vein thrombosis, which is a major source of pulmonary emboli."
+      "key_reason": "Several days of calf pain suggests a preceding deep vein thrombosis, which is a major source of pulmonary emboli.",
+      "key_label": "Right calf pain: several days"
     },
     {
       "id": "calf_swelling",
@@ -108,7 +111,8 @@
       "lay": "It seems a bit more swollen.",
       "source_quote": "and it seems a bit more swollen.",
       "importance": "key",
-      "key_reason": "Calf swelling supports the presence of DVT, which is a critical risk factor and source for pulmonary embolism."
+      "key_reason": "Calf swelling supports the presence of DVT, which is a critical risk factor and source for pulmonary embolism.",
+      "key_label": "Right calf swelling"
     },
     {
       "id": "recent_hospitalization",
@@ -117,7 +121,8 @@
       "lay": "I was just discharged from the hospital last week after a hip surgery.",
       "source_quote": "I was, I was just discharged from the hospital um, last week after a hip surgery.",
       "importance": "key",
-      "key_reason": "Recent hospitalization and surgery are major risk factors for venous thromboembolism, including pulmonary embolism."
+      "key_reason": "Recent hospitalization and surgery are major risk factors for venous thromboembolism, including pulmonary embolism.",
+      "key_label": "Recent hospitalization after hip surgery"
     },
     {
       "id": "difficulty_moving_after_surgery",
@@ -126,7 +131,8 @@
       "lay": "It's been quite hard.",
       "source_quote": "but it's been quite hard.",
       "importance": "key",
-      "key_reason": "Immobility after surgery significantly increases the risk of DVT and subsequent pulmonary embolism."
+      "key_reason": "Immobility after surgery significantly increases the risk of DVT and subsequent pulmonary embolism.",
+      "key_label": "Difficulty moving after hip surgery"
     },
     {
       "id": "high_blood_pressure",
@@ -266,7 +272,7 @@
   },
   "key_points": [
     {
-      "label": "Acute chest pain and dyspnea",
+      "label": "Sudden shortness of breath and chest pain",
       "fact_ids": [
         "shortness_of_breath_onset",
         "chest_pain_onset"
@@ -286,5 +292,6 @@
         "difficulty_moving_after_surgery"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

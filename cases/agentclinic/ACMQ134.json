@@ -32,7 +32,8 @@
         "foot",
         "elevation",
         "duration"
-      ]
+      ],
+      "key_label": "Tingling pain in right sole for 6 weeks"
     },
     {
       "id": "pain_worsens_with_elevation",
@@ -47,7 +48,8 @@
         "elevation",
         "chest level",
         "exercises"
-      ]
+      ],
+      "key_label": "Pain worsens with foot elevation above chest"
     },
     {
       "id": "calf_cramps_with_exercise",
@@ -62,7 +64,8 @@
         "treadmill",
         "incline",
         "symptoms"
-      ]
+      ],
+      "key_label": "Right calf cramps with treadmill incline"
     },
     {
       "id": "pain_relief_with_rest",
@@ -77,7 +80,8 @@
         "rest",
         "duration",
         "symptoms"
-      ]
+      ],
+      "key_label": "Pain relieved after a few minutes rest"
     },
     {
       "id": "diabetes_history",
@@ -198,18 +202,24 @@
   },
   "key_points": [
     {
-      "label": "Right foot pain with elevation",
+      "label": "Right leg pain and tingling",
       "fact_ids": [
-        "tingling_pain_onset",
-        "pain_worsens_with_elevation"
+        "tingling_pain_onset"
       ]
     },
     {
-      "label": "Right calf cramps on exertion, relieved by rest",
+      "label": "Pain worsens with elevation and exercise",
       "fact_ids": [
-        "calf_cramps_with_exercise",
+        "pain_worsens_with_elevation",
+        "calf_cramps_with_exercise"
+      ]
+    },
+    {
+      "label": "Pain relieved by rest",
+      "fact_ids": [
         "pain_relief_with_rest"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

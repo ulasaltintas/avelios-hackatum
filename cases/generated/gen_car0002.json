@@ -19,7 +19,8 @@
         "chest pain",
         "pain location",
         "pain onset"
-      ]
+      ],
+      "key_label": "Chest pain"
     },
     {
       "id": "pain_location",
@@ -31,7 +32,8 @@
         "pain location",
         "left side",
         "chest"
-      ]
+      ],
+      "key_label": "Pain location: left side of chest"
     },
     {
       "id": "pain_onset",
@@ -43,7 +45,8 @@
         "pain onset",
         "time",
         "sudden"
-      ]
+      ],
+      "key_label": "Onset: 30 minutes ago, sudden"
     },
     {
       "id": "pain_exacerbation",
@@ -55,7 +58,8 @@
         "pain worsening",
         "movement",
         "exacerbation"
-      ]
+      ],
+      "key_label": "Exacerbation: worse with movement"
     },
     {
       "id": "pain_character",
@@ -67,7 +71,8 @@
         "pain description",
         "dull",
         "pressure"
-      ]
+      ],
+      "key_label": "Character: dull, pressure-like"
     },
     {
       "id": "shortness_of_breath",
@@ -79,7 +84,8 @@
         "shortness of breath",
         "difficulty breathing",
         "breathing"
-      ]
+      ],
+      "key_label": "Shortness of breath since yesterday"
     },
     {
       "id": "previous_chest_pain",
@@ -91,7 +97,8 @@
         "previous episodes",
         "chest pain",
         "history"
-      ]
+      ],
+      "key_label": "No previous chest pain"
     },
     {
       "id": "chest_injury",
@@ -199,10 +206,11 @@
       ]
     },
     {
-      "label": "No prior chest pain",
+      "label": "No previous chest pain",
       "fact_ids": [
         "previous_chest_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

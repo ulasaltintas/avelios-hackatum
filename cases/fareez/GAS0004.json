@@ -27,7 +27,8 @@
       "lay": "I've been having diarrhea for the past three to four days.",
       "source_quote": "I've been having diarrhea for the past three to four days.",
       "importance": "key",
-      "key_reason": "The duration of diarrhea is essential to characterize the illness and distinguish acute gastroenteritis from chronic causes."
+      "key_reason": "The duration of diarrhea is essential to characterize the illness and distinguish acute gastroenteritis from chronic causes.",
+      "key_label": "Diarrhea: past three to four days"
     },
     {
       "id": "diarrhea_severity",
@@ -43,7 +44,8 @@
       "lay": "They've mostly been loose.",
       "source_quote": "I think they've mostly been loose.",
       "importance": "key",
-      "key_reason": "The character of the stool (e.g., watery, presence of blood or mucus) helps differentiate gastroenteritis from other causes such as inflammatory bowel disease or dysentery."
+      "key_reason": "The character of the stool (e.g., watery, presence of blood or mucus) helps differentiate gastroenteritis from other causes such as inflammatory bowel disease or dysentery.",
+      "key_label": "Stool character: mostly loose"
     },
     {
       "id": "no_previous_diarrhea",
@@ -73,7 +75,8 @@
       "lay": "I did vomit, I think twice yesterday.",
       "source_quote": "I did vomit, I think twice yesterday.",
       "importance": "key",
-      "key_reason": "Frequency of vomiting is a key symptom in gastroenteritis and helps assess severity and risk of dehydration."
+      "key_reason": "Frequency of vomiting is a key symptom in gastroenteritis and helps assess severity and risk of dehydration.",
+      "key_label": "Vomiting: twice yesterday"
     },
     {
       "id": "nausea_character",
@@ -254,7 +257,7 @@
   },
   "key_points": [
     {
-      "label": "Diarrhea duration and stool character",
+      "label": "Diarrhea duration and character",
       "fact_ids": [
         "diarrhea_duration",
         "stool_character"
@@ -266,5 +269,6 @@
         "vomiting_frequency"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

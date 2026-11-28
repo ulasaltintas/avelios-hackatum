@@ -34,7 +34,8 @@
         "rash",
         "symptoms",
         "location"
-      ]
+      ],
+      "key_label": "Dry itchy skin"
     },
     {
       "id": "skin_symptoms_onset",
@@ -49,7 +50,8 @@
         "started",
         "duration",
         "time"
-      ]
+      ],
+      "key_label": "Onset: a few days ago"
     },
     {
       "id": "skin_symptoms_location",
@@ -64,7 +66,8 @@
         "hands",
         "skin",
         "rash"
-      ]
+      ],
+      "key_label": "Location: mainly arms and hands"
     },
     {
       "id": "no_previous_skin_problems",
@@ -79,7 +82,8 @@
         "skin problems",
         "eczema",
         "dermatitis"
-      ]
+      ],
+      "key_label": "No previous skin problems"
     },
     {
       "id": "no_fever",
@@ -297,16 +301,11 @@
   },
   "key_points": [
     {
-      "label": "Dry itchy skin on arms and hands",
+      "label": "Dry itchy skin, recent onset, arms/hands",
       "fact_ids": [
         "dry_itchy_skin",
+        "skin_symptoms_onset",
         "skin_symptoms_location"
-      ]
-    },
-    {
-      "label": "Symptoms started a few days ago",
-      "fact_ids": [
-        "skin_symptoms_onset"
       ]
     },
     {
@@ -315,5 +314,6 @@
         "no_previous_skin_problems"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

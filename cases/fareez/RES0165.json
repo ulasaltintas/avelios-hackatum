@@ -27,7 +27,8 @@
       "lay": "I've had a sore throat for the past two days.",
       "source_quote": "I've had a sore throat for the past two days.",
       "importance": "key",
-      "key_reason": "The duration of sore throat is essential to characterize the main complaint and distinguish between acute and chronic causes."
+      "key_reason": "The duration of sore throat is essential to characterize the main complaint and distinguish between acute and chronic causes.",
+      "key_label": "Sore throat: past two days"
     },
     {
       "id": "cough_duration",
@@ -36,7 +37,8 @@
       "lay": "I developed the cough about a day ago.",
       "source_quote": "I developed the cough, like about a day ago, a day and a half.",
       "importance": "key",
-      "key_reason": "The duration of cough helps define the timeline and supports a viral etiology if acute and self-limited."
+      "key_reason": "The duration of cough helps define the timeline and supports a viral etiology if acute and self-limited.",
+      "key_label": "Cough: started about a day ago"
     },
     {
       "id": "cough_character",
@@ -45,7 +47,8 @@
       "lay": "It's a dry cough.",
       "source_quote": "It's a dry cough.",
       "importance": "key",
-      "key_reason": "The character of the cough (dry vs productive) helps differentiate viral URTI from other causes such as bacterial infection or lower respiratory tract involvement."
+      "key_reason": "The character of the cough (dry vs productive) helps differentiate viral URTI from other causes such as bacterial infection or lower respiratory tract involvement.",
+      "key_label": "Cough character: dry"
     },
     {
       "id": "no_hemoptysis",
@@ -96,7 +99,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is a key red flag exclusion, as its presence would suggest a more serious or lower respiratory tract process."
+      "key_reason": "Absence of shortness of breath is a key red flag exclusion, as its presence would suggest a more serious or lower respiratory tract process.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_chest_pain",
@@ -105,7 +109,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of chest pain is important to rule out complications or alternative diagnoses such as pneumonia or cardiac causes."
+      "key_reason": "Absence of chest pain is important to rule out complications or alternative diagnoses such as pneumonia or cardiac causes.",
+      "key_label": "No chest pain"
     },
     {
       "id": "no_dizziness",
@@ -350,24 +355,25 @@
   },
   "key_points": [
     {
-      "label": "Sore throat and cough duration",
+      "label": "Sore throat and cough onset",
       "fact_ids": [
         "sore_throat_duration",
         "cough_duration"
       ]
     },
     {
-      "label": "Cough character",
+      "label": "Dry cough",
       "fact_ids": [
         "cough_character"
       ]
     },
     {
-      "label": "No shortness of breath or chest pain",
+      "label": "No chest pain or breathlessness",
       "fact_ids": [
         "no_shortness_of_breath",
         "no_chest_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

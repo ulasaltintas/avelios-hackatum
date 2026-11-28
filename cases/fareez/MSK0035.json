@@ -23,7 +23,8 @@
       "lay": "I fell while skiing yesterday.",
       "source_quote": "I was skiing yesterday and I fell on my arm.",
       "importance": "key",
-      "key_reason": "A clear traumatic mechanism (fall during skiing) is essential for diagnosing a distal radial fracture and distinguishes it from atraumatic causes of wrist pain."
+      "key_reason": "A clear traumatic mechanism (fall during skiing) is essential for diagnosing a distal radial fracture and distinguishes it from atraumatic causes of wrist pain.",
+      "key_label": "Injury during skiing yesterday"
     },
     {
       "id": "pain_onset",
@@ -32,7 +33,8 @@
       "lay": "I felt pain right away.",
       "source_quote": "Yes.",
       "importance": "key",
-      "key_reason": "Immediate onset of pain after trauma is characteristic of a fracture and helps differentiate it from overuse or inflammatory conditions."
+      "key_reason": "Immediate onset of pain after trauma is characteristic of a fracture and helps differentiate it from overuse or inflammatory conditions.",
+      "key_label": "Pain: immediate after injury"
     },
     {
       "id": "pain_location",
@@ -41,7 +43,8 @@
       "lay": "The pain is right below the thumb area and just kind of on my wrist.",
       "source_quote": "it's right below the thumb area and just kind of on my wrist.",
       "importance": "key",
-      "key_reason": "Pain localized to the wrist, specifically below the thumb, is typical for a distal radius injury and helps localize the site of pathology."
+      "key_reason": "Pain localized to the wrist, specifically below the thumb, is typical for a distal radius injury and helps localize the site of pathology.",
+      "key_label": "Pain: wrist below thumb"
     },
     {
       "id": "pain_character",
@@ -323,7 +326,8 @@
       "lay": "There's some pain at the distal radius for sure.",
       "source_quote": "Uhm there's some pain at the distal radius for sure.",
       "importance": "key",
-      "key_reason": "Pain specifically at the distal radius is a key discriminating feature for this fracture, as opposed to other wrist or hand injuries."
+      "key_reason": "Pain specifically at the distal radius is a key discriminating feature for this fracture, as opposed to other wrist or hand injuries.",
+      "key_label": "Pain: distal radius"
     },
     {
       "id": "pain_on_palm_side",
@@ -419,18 +423,19 @@
   },
   "key_points": [
     {
-      "label": "Injury and pain onset",
+      "label": "Injury onset and mechanism",
       "fact_ids": [
-        "fall_onset",
-        "pain_onset"
+        "fall_onset"
       ]
     },
     {
-      "label": "Wrist pain location",
+      "label": "Wrist pain: onset and location",
       "fact_ids": [
+        "pain_onset",
         "pain_location",
         "pain_at_distal_radius"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

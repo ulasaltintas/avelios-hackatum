@@ -23,7 +23,8 @@
       "lay": "I've had a really runny nose.",
       "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed.",
       "importance": "key",
-      "key_reason": "Onset of runny nose is a cardinal symptom of the common cold and helps define the main complaint."
+      "key_reason": "Onset of runny nose is a cardinal symptom of the common cold and helps define the main complaint.",
+      "key_label": "Runny nose"
     },
     {
       "id": "nasal_obstruction_onset",
@@ -32,7 +33,8 @@
       "lay": "My nose has been obstructed.",
       "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed.",
       "importance": "key",
-      "key_reason": "Onset of nasal obstruction is a key feature of the common cold and helps distinguish it from other causes of sore throat or cough."
+      "key_reason": "Onset of nasal obstruction is a key feature of the common cold and helps distinguish it from other causes of sore throat or cough.",
+      "key_label": "Nasal obstruction"
     },
     {
       "id": "sore_throat_onset",
@@ -41,7 +43,8 @@
       "lay": "I've kind of had this like sore throat as well over the last several days.",
       "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed. And I've kind of had this like sore throat as well over the last several days.",
       "importance": "key",
-      "key_reason": "Onset of sore throat is a typical presenting symptom in the common cold and helps define the main complaint."
+      "key_reason": "Onset of sore throat is a typical presenting symptom in the common cold and helps define the main complaint.",
+      "key_label": "Sore throat: several days"
     },
     {
       "id": "runny_nose_duration",
@@ -134,7 +137,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement such as pneumonia or asthma exacerbation."
+      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement such as pneumonia or asthma exacerbation.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_wheezing",
@@ -185,7 +189,8 @@
       "lay": "I don't think I've had a fever.",
       "source_quote": "No, I don't think I've had a fever.",
       "importance": "key",
-      "key_reason": "Absence of fever helps distinguish the common cold from influenza or bacterial pharyngitis, which more often present with fever."
+      "key_reason": "Absence of fever helps distinguish the common cold from influenza or bacterial pharyngitis, which more often present with fever.",
+      "key_label": "No fever"
     },
     {
       "id": "no_chills_or_night_sweats",
@@ -407,19 +412,25 @@
   },
   "key_points": [
     {
-      "label": "Nasal and throat symptoms",
+      "label": "Nasal symptoms: runny nose, obstruction",
       "fact_ids": [
         "runny_nose_onset",
-        "nasal_obstruction_onset",
+        "nasal_obstruction_onset"
+      ]
+    },
+    {
+      "label": "Sore throat for several days",
+      "fact_ids": [
         "sore_throat_onset"
       ]
     },
     {
-      "label": "No fever or shortness of breath",
+      "label": "No shortness of breath or fever",
       "fact_ids": [
         "no_shortness_of_breath",
         "no_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

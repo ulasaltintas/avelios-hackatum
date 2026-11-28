@@ -32,7 +32,8 @@
         "duration",
         "diarrhea",
         "three days"
-      ]
+      ],
+      "key_label": "Diarrhea duration: three days"
     },
     {
       "id": "diarrhea_frequency",
@@ -45,7 +46,8 @@
         "frequency",
         "diarrhea",
         "toilet visits"
-      ]
+      ],
+      "key_label": "Diarrhea frequency: four to five times a day"
     },
     {
       "id": "diarrhea_character",
@@ -84,7 +86,8 @@
         "blood",
         "stool",
         "hemorrhage"
-      ]
+      ],
+      "key_label": "No blood in stool"
     },
     {
       "id": "no_mucus_in_stool",
@@ -220,12 +223,13 @@
   },
   "key_points": [
     {
-      "label": "Diarrhea: 3 days, 4-5/day, no blood",
+      "label": "Diarrhea characteristics",
       "fact_ids": [
         "diarrhea_duration",
         "diarrhea_frequency",
         "no_blood_in_stool"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

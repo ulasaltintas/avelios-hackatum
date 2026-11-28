@@ -23,7 +23,8 @@
       "lay": "It started two weeks ago.",
       "source_quote": "Yeah, it started two weeks ago.",
       "importance": "key",
-      "key_reason": "The onset of shortness of breath is essential to characterize the acute change that defines an exacerbation."
+      "key_reason": "The onset of shortness of breath is essential to characterize the acute change that defines an exacerbation.",
+      "key_label": "Shortness of breath onset: two weeks ago"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -39,7 +40,8 @@
       "lay": "I started coughing more about three weeks ago.",
       "source_quote": "The same amount of time, it started about, maybe three weeks ago, I started coughing more.",
       "importance": "key",
-      "key_reason": "The onset of cough helps establish the timeline and acuity of respiratory symptoms, which is key in exacerbation."
+      "key_reason": "The onset of cough helps establish the timeline and acuity of respiratory symptoms, which is key in exacerbation.",
+      "key_label": "Cough onset: three weeks ago"
     },
     {
       "id": "cough_duration",
@@ -62,7 +64,8 @@
       "lay": "My phlegm looks green.",
       "source_quote": "My phlegm looks green.",
       "importance": "key",
-      "key_reason": "Change in sputum color (e.g., green) suggests infection, a common trigger for COPD exacerbation and helps distinguish from other causes."
+      "key_reason": "Change in sputum color (e.g., green) suggests infection, a common trigger for COPD exacerbation and helps distinguish from other causes.",
+      "key_label": "Sputum color: green"
     },
     {
       "id": "sputum_color_onset",
@@ -148,7 +151,8 @@
       "lay": "I got diagnosed with COPD about seven years ago.",
       "source_quote": "COPD I've been, I got diagnosed about seven years ago.",
       "importance": "key",
-      "key_reason": "A prior diagnosis of COPD is essential to confirm that this is an exacerbation of a chronic condition rather than a new diagnosis."
+      "key_reason": "A prior diagnosis of COPD is essential to confirm that this is an exacerbation of a chronic condition rather than a new diagnosis.",
+      "key_label": "COPD diagnosis: seven years ago"
     },
     {
       "id": "chf_diagnosis",
@@ -248,7 +252,8 @@
       "lay": "I stopped smoking two years ago.",
       "source_quote": "No, I stopped smoking two years ago.",
       "importance": "key",
-      "key_reason": "Smoking is the primary risk factor for COPD and its exacerbations, so current or past smoking status is crucial."
+      "key_reason": "Smoking is the primary risk factor for COPD and its exacerbations, so current or past smoking status is crucial.",
+      "key_label": "Stopped smoking two years ago"
     },
     {
       "id": "alcohol_use",
@@ -357,5 +362,6 @@
         "smoking_status"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

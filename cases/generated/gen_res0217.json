@@ -19,7 +19,8 @@
         "tick removal",
         "red",
         "tender"
-      ]
+      ],
+      "key_label": "Tick removed from behind left knee, red and tender"
     },
     {
       "id": "soreness_location",
@@ -31,7 +32,8 @@
         "soreness",
         "knee",
         "skin"
-      ]
+      ],
+      "key_label": "Soreness: skin behind knee, not joint"
     },
     {
       "id": "tick_container",
@@ -91,7 +93,8 @@
         "past tick bite",
         "target rash",
         "antibiotics"
-      ]
+      ],
+      "key_label": "Past tick bite: target rash, antibiotics"
     },
     {
       "id": "current_tick_size",
@@ -115,7 +118,8 @@
         "rash",
         "present",
         "tick bite"
-      ]
+      ],
+      "key_label": "No current rash at bite site"
     },
     {
       "id": "joint_pain",
@@ -243,14 +247,14 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Tick bite and local skin soreness",
+      "label": "Tick bite and local soreness",
       "fact_ids": [
         "tick_removal",
         "soreness_location"
       ]
     },
     {
-      "label": "Past tick bite with rash and treatment",
+      "label": "History of past tick bite and rash",
       "fact_ids": [
         "past_tick_bite"
       ]
@@ -261,5 +265,6 @@
         "rash_presence"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

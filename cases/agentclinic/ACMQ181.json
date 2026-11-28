@@ -30,7 +30,8 @@
         "shortness of breath",
         "dyspnea",
         "breathing difficulty"
-      ]
+      ],
+      "key_label": "Shortness of breath"
     },
     {
       "id": "worsening_on_left_side",
@@ -43,7 +44,8 @@
         "left side",
         "lying down",
         "position"
-      ]
+      ],
+      "key_label": "Dyspnea worse lying on left side"
     },
     {
       "id": "loss_of_consciousness",
@@ -56,7 +58,8 @@
         "loss of consciousness",
         "syncope",
         "fainting"
-      ]
+      ],
+      "key_label": "Syncope 10 days ago"
     },
     {
       "id": "no_significant_past_medical_history",
@@ -248,17 +251,18 @@
   },
   "key_points": [
     {
-      "label": "Breathing and positional symptoms",
+      "label": "Breathing symptoms",
       "fact_ids": [
         "shortness_of_breath",
         "worsening_on_left_side"
       ]
     },
     {
-      "label": "Episodes of syncope",
+      "label": "Recent syncope",
       "fact_ids": [
         "loss_of_consciousness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

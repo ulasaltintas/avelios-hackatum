@@ -56,10 +56,31 @@ How this is detected (`feedback/coverage.py`, written by the team):
 
 1. **Live, during the talk:** the patient model tags `revealed_fact_ids` in the same call that writes each
    reply (`vip/patient.py`). That gives the live estimate.
-2. **At the end:** `assess_coverage()` makes one LLM call that splits every fact into its details
+2. **At the end:** `assess_coverage()` makes one LLM call that splits each fact into its details
    ("non-smoker, 1-2 drinks a week" = 2 details) and says for each detail whether the patient said it,
    **with a quote**. Code then checks every quote against what the patient really said
-   (`evidence_ok`, `quote_found`): an invented or off-topic quote doesn't count.
+   (`evidence_ok`, `quote_found`): an invented or off-topic quote doesn't count. The app calls it with
+   `only_key=True`: only the **key facts** are checked (what the results screen and PDF show, ~4 per case
+   instead of ~28), and the other facts keep the live estimate. Without the flag (the default, used by
+   `scripts/replay_test.py`) every fact is checked.
+
+   Each fact is sent with its **meaning** (the case's `lay` answer). 347 of the 2,041 key facts have a label
+   that is only a topic ("onset of discomfort", "severity of discomfort"); without the answer ("a couple of
+   hours", "seven out of ten") the model guessed. Example (Joe, chest pain): the onset quote was given to
+   "acute onset chest discomfort", so "onset" showed ✗, and "it's just kind of there" counted as the 7/10
+   severity, in 3 of 3 runs; with the meaning, both are right in 3 of 3. Two more code checks:
+   - a detail with a number or time ("started three days ago", "7/10") needs a number or time in its quote
+     ("I've had some cough lately" does not show when it started);
+   - the quote matcher ignores a stray word matched far away (one extra "she" earlier in the line used to
+     reject an almost exact quote).
+
+   **What the screen shows for each key fact** is its `key_label`, written from the patient's answer by
+   `scripts/mark_key_facts.py --relabel` (gpt-4.1): "Onset: a couple of hours ago", "Severity: 7/10" instead
+   of "onset of discomfort", "severity of discomfort". Labels may not overlap ("Chest discomfort", not
+   "Chest discomfort: acute onset" next to an onset fact), and code rejects a label with a number or time
+   not in the case (26 of 2,032 kept their old text). Key facts that said the same thing ("duration of
+   fever" and "onset of fever") were removed as duplicates (9; marked `key_duplicate_of`) and the key points
+   regrouped.
 3. `coverage()` sets each fact to covered (all details), partial (some) or not covered (none), gives
    partial credit by details, and reports `key_percent` for facts marked `"importance": "key"`.
 
@@ -136,7 +157,7 @@ SEGUE framework does. Emotional cues are not scored separately; empathy (point 9
 | Gathering information | 4 | Open before closed questions | The main complaint starts open before specific questions | once |
 | | 5 | Established the timeline | Asks when it started or how it changed | once |
 | | 6 | Clarified vague answers | Follows up a vague patient answer; n/a if there was none | once |
-| | 7 | Used plain language | No unexplained jargon; **any hit on `vip/jargon.py` is a "no"** | throughout |
+| | 7 | Used plain language | No unexplained jargon in questions and explanations; **naming the diagnosis is fine** | throughout |
 | Patient's perspective | 8 | Asked about ideas, concerns or expectations | What they think it is, what worries them, what they hope for | once |
 | | 9 | Showed empathy | Names or validates a feeling at least once | once |
 | Building the relationship | 10 | Respectful and non-judgemental | No dismissive or judging remark | throughout |
@@ -144,13 +165,16 @@ SEGUE framework does. Emotional cues are not scored separately; empathy (point 9
 | | 12 | Closed the consultation | **Both**: asks "anything else?" **and** says what happens next | once |
 
 **Checks in code** (`_validate`, `score_checklist`):
-- a "yes" (once) with no student turn cited becomes "no", shown as "(Not counted: no example from your
-  questions.)"; a "no" (throughout) with no turn cited becomes "yes";
+- a "yes" (once) with no student turn cited becomes "no", with the comment "No clear example of this was
+  found in your questions." (the model's unsupported comment is dropped);
 - if the model quotes the student but forgets the turn number, the quote is looked up in the student's
   turns and counts as evidence only if it is really there;
 - n/a on point 6 (no vague answer came up) counts as a pass, shown green with "In this conversation, the
   patient never gave a vague answer."; n/a on any other point falls back to the rule's default;
-- the jargon list overrules the model for point 7.
+- point 7: any term from `vip/jargon.py` in a student turn is a "no", except terms that are part of a diagnosis
+  name (the case diagnosis, or what the student told the patient). If the model's "no" only quotes the
+  diagnosis's own name (e.g. "coarctation of the aorta"), it is overruled: naming the diagnosis is fine,
+  using medical terms to ask or explain ("any dyspnoea?") is not.
 
 **Score**: "yes" answers per section and in total, always out of 12 (e.g. **6 of 12**). No 1-5
 numbers and no overall grade beyond that count.
@@ -193,30 +217,58 @@ The three LLM calls are what makes the report slow; their time grows with how mu
 
 | Call | Output tokens | Time |
 | --- | --- | --- |
-| `assess_coverage` (fact check) | 1,250-1,650 | 18-46 s |
-| `llm_feedback` (written feedback, needs the fact check) | ~300 | ~7 s |
+| `assess_coverage` (fact check, key facts only) | ~150-300 | ~2-5 s (all facts: 1,250-1,650, 7-46 s) |
+| `llm_feedback` (written feedback, runs last) | ~300 | ~7 s |
 | `communication_checklist` (ours, needs only the transcript) | ~400 (12 points) | ~5-15 s |
+| `diagnosis_check` (ours, needs only the transcript) | ~60 | ~2 s |
 
-So the checklist call starts **in parallel** with the other two, and only its (instant) scoring waits for
-the coverage. The wait is about fact check + feedback (~25 s in a real run), not the sum (~35 s). With
+The checklist and the diagnosis check start **in parallel** with the fact check and normally finish before
+it. The written feedback runs **last**, because it reads all three verified results (see below). The wait is
+about the slowest parallel call (now usually the checklist, ~5-15 s) + feedback (~7 s), not the sum. With
 `"stream": true`, `/api/end` streams one event per finished step (`steps`, `step_done`, then `done` with the
 results), which drives the progress bar in the React app (`frontend/src/session/ReportProgress.tsx`).
-The biggest remaining cost is the fact check's long output (it writes every detail of every fact, said or
-not); shortening that is a change to the team's `assess_coverage`.
 
-1. `ask_checklist()` (ours) starts in a worker thread: **one** LLM call, `communication_checklist`,
-   temperature 0, on the numbered transcript only (no persona description, no emotion tags).
-2. Meanwhile: `coverage()` live estimate → `assess_coverage()` evidence check (team code).
-3. `llm_feedback()` written feedback (team code).
-4. `score_checklist()` (ours, code only): applies the rules and checks above and counts the "yes" answers.
-5. Everything is saved to `logs/results/`. If the checklist call fails, the rest of the results still
-   come back and `feedback_note` says so.
+Checking only the key facts used to be the biggest delay: the model wrote every detail of every fact, said
+or not. Compared on 6 saved conversations (26 key facts, gpt-4o-mini): every key fact got the **same**
+status with both versions (including a "partial"), and the check took 1.5-5 s instead of 2-20 s, at about
+a quarter of the cost.
+
+1. `ask_checklist()` and `judge_diagnosis()` (ours) start in worker threads, temperature 0, on the numbered
+   transcript only (no persona description, no emotion tags).
+2. Meanwhile: `coverage()` live estimate → `assess_coverage(only_key=True)` evidence check of the key
+   facts, merged over the live estimate for the other facts.
+3. `score_checklist()` (ours, code only): applies the rules and checks above and counts the "yes" answers.
+4. `llm_feedback()` written feedback, given the verified results so it **agrees with the checklist**:
+   - it sees the fact statuses, the PASSED / FAILED points with their comments, and the diagnosis verdict;
+   - strengths come only from PASSED points, uncovered facts or a correct diagnosis; a FAILED point is never
+     praised, not even partly;
+   - improvements come mainly from FAILED points and missed key facts, each with a sentence to try next time;
+   - "throughout" points (plain language, respectful) pass because nothing went wrong, so they are sent
+     without a quote (otherwise the model "proved" plain language by quoting the diagnosis name);
+     not-applicable points are not sent as strengths;
+   - the case diagnosis is not named unless the student got it right (the results page hides it).
+   Checked on a real case (Ali, empathy ✗): before, "You demonstrated empathy…"; after, in 3 of 3 runs,
+   every strength was a ✓ point and every improvement a ✗ point.
+5. Everything is saved to `logs/results/`. If a call fails, the rest of the results still come back and
+   `feedback_note` says so.
 
 `--fixed-feedback` replaces the LLM call with a placeholder (every point "yes", citing the first student
 turn), so the whole code path runs without a key. Cost: one extra small call per finished
 consultation, well under a cent on `gpt-4o-mini`.
 
 ---
+
+### 4.3 Diagnosis check and minimum length
+
+- **Did the student tell the patient the right diagnosis?** (`feedback/diagnosis.py`) One small LLM call, in
+  parallel with the checklist, reads the transcript and the case diagnosis and answers: what the student told
+  the patient (in their words), and a verdict: correct / partly / incorrect / not given. Questions ("Do you
+  have asthma?") don't count. Code checks the evidence: what the student "said" must be in one of their turns,
+  otherwise the verdict is "not given". Shown as the "Your diagnosis" card; the case diagnosis itself stays
+  behind the reveal button.
+- **Too little conversation:** with fewer than 3 student questions (`feedback.MIN_STUDENT_TURNS`) there is no
+  evaluation and no LLM call: the results screen says "Too little conversation to give feedback" instead of
+  showing scores, and the PDF has no feedback pages.
 
 ## 5. Showing the scoring is reliable
 

@@ -23,7 +23,8 @@
       "lay": "The runny nose started about five days ago.",
       "source_quote": "I would, so the runny nose started, uh, about five days ago.",
       "importance": "key",
-      "key_reason": "Onset of runny nose is a key presenting symptom for viral upper respiratory infections and helps define the timeline."
+      "key_reason": "Onset of runny nose is a key presenting symptom for viral upper respiratory infections and helps define the timeline.",
+      "key_label": "Runny nose onset: about five days ago"
     },
     {
       "id": "sore_throat_onset",
@@ -55,7 +56,8 @@
       "lay": "It is a bit sore to swallow but I've been able to still eat.",
       "source_quote": "No, it, it is a bit sore, uhm, to swallow so it takes me a little bit longer to eat, but I've been able to still, still eat.",
       "importance": "key",
-      "key_reason": "Absence of difficulty swallowing is important to rule out more severe causes such as peritonsillar abscess or epiglottitis."
+      "key_reason": "Absence of difficulty swallowing is important to rule out more severe causes such as peritonsillar abscess or epiglottitis.",
+      "key_label": "Difficulty swallowing: mild, able to eat"
     },
     {
       "id": "hoarseness",
@@ -71,7 +73,8 @@
       "lay": "Yes, my nose does feel stuffy.",
       "source_quote": "Yeah it does, yes.",
       "importance": "key",
-      "key_reason": "Nasal congestion is a typical symptom of viral infections and helps distinguish from other causes of sore throat or headache."
+      "key_reason": "Nasal congestion is a typical symptom of viral infections and helps distinguish from other causes of sore throat or headache.",
+      "key_label": "Nasal congestion: present"
     },
     {
       "id": "fever",
@@ -80,7 +83,8 @@
       "lay": "No, I don't think so.",
       "source_quote": "No, I don't think so.",
       "importance": "key",
-      "key_reason": "Absence of fever helps distinguish a mild viral infection from more serious bacterial or systemic infections."
+      "key_reason": "Absence of fever helps distinguish a mild viral infection from more serious bacterial or systemic infections.",
+      "key_label": "Fever: not reported"
     },
     {
       "id": "difficulty_breathing",
@@ -89,7 +93,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of breathing difficulty is crucial to exclude life-threatening complications or lower respiratory tract involvement."
+      "key_reason": "Absence of breathing difficulty is crucial to exclude life-threatening complications or lower respiratory tract involvement.",
+      "key_label": "Difficulty breathing: not reported"
     },
     {
       "id": "cough",
@@ -270,17 +275,13 @@
       ]
     },
     {
-      "label": "No fever or breathing issues",
+      "label": "No severe symptoms",
       "fact_ids": [
+        "difficulty_swallowing",
         "fever",
         "difficulty_breathing"
       ]
-    },
-    {
-      "label": "No difficulty swallowing",
-      "fact_ids": [
-        "difficulty_swallowing"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

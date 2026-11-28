@@ -32,7 +32,8 @@
         "started",
         "time",
         "began"
-      ]
+      ],
+      "key_label": "Onset: yesterday morning"
     },
     {
       "id": "headache_duration",
@@ -47,7 +48,8 @@
         "time",
         "length",
         "period"
-      ]
+      ],
+      "key_label": "Duration: about one day"
     },
     {
       "id": "headache_location",
@@ -62,7 +64,8 @@
         "pain",
         "head",
         "side"
-      ]
+      ],
+      "key_label": "Location: mainly left side of head"
     },
     {
       "id": "headache_character",
@@ -77,7 +80,8 @@
         "feel",
         "throbbing",
         "intensity"
-      ]
+      ],
+      "key_label": "Character: throbbing, intense"
     },
     {
       "id": "light_sensitivity",
@@ -92,7 +96,8 @@
         "photophobia",
         "bright",
         "pain"
-      ]
+      ],
+      "key_label": "Light sensitivity"
     },
     {
       "id": "no_previous_headaches",
@@ -107,7 +112,8 @@
         "headaches",
         "past",
         "never"
-      ]
+      ],
+      "key_label": "No previous headaches"
     },
     {
       "id": "no_nausea_vomiting",
@@ -261,7 +267,7 @@
   },
   "key_points": [
     {
-      "label": "Headache features",
+      "label": "Headache features and onset",
       "fact_ids": [
         "headache_onset",
         "headache_duration",
@@ -281,5 +287,6 @@
         "no_previous_headaches"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

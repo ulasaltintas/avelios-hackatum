@@ -23,7 +23,8 @@
       "lay": "It started about 3 days ago.",
       "source_quote": "So about 3 days ago.",
       "importance": "key",
-      "key_reason": "The onset of chest pain is essential to characterize the presenting complaint and helps distinguish between acute and chronic causes."
+      "key_reason": "The onset of chest pain is essential to characterize the presenting complaint and helps distinguish between acute and chronic causes.",
+      "key_label": "Onset: about 3 days ago"
     },
     {
       "id": "chest_pain_location",
@@ -39,7 +40,8 @@
       "lay": "I would say it's a sharp pain.",
       "source_quote": "I would say it's a sharp pain.",
       "importance": "key",
-      "key_reason": "The character of the chest pain (e.g., sharp, pressure, stabbing) is crucial for differentiating between cardiac, musculoskeletal, and pleuritic causes."
+      "key_reason": "The character of the chest pain (e.g., sharp, pressure, stabbing) is crucial for differentiating between cardiac, musculoskeletal, and pleuritic causes.",
+      "key_label": "Character: sharp pain"
     },
     {
       "id": "chest_pain_duration",
@@ -48,7 +50,8 @@
       "lay": "It just lasts for a few seconds and then it goes away.",
       "source_quote": "It just lasts for a few seconds and then it goes away.",
       "importance": "key",
-      "key_reason": "Duration of chest pain episodes helps distinguish between life-threatening and benign causes."
+      "key_reason": "Duration of chest pain episodes helps distinguish between life-threatening and benign causes.",
+      "key_label": "Duration: lasts a few seconds, then goes away"
     },
     {
       "id": "chest_pain_triggers",
@@ -64,7 +67,8 @@
       "lay": "When I lean forward, it actually does get better.",
       "source_quote": "When I when I lean forward, it actually does get better.",
       "importance": "key",
-      "key_reason": "Relief of chest pain with positional changes suggests a non-cardiac cause such as pericarditis or musculoskeletal pain."
+      "key_reason": "Relief of chest pain with positional changes suggests a non-cardiac cause such as pericarditis or musculoskeletal pain.",
+      "key_label": "Relief: better when leaning forward"
     },
     {
       "id": "chest_pain_severity",
@@ -80,7 +84,8 @@
       "lay": "I think it kind of goes to my neck sometimes.",
       "source_quote": "Yeah, I think it kind of goes to my neck sometimes.",
       "importance": "key",
-      "key_reason": "Radiation of chest pain (e.g., to arm, jaw, back) is a key feature of cardiac ischemia and must be elicited."
+      "key_reason": "Radiation of chest pain (e.g., to arm, jaw, back) is a key feature of cardiac ischemia and must be elicited.",
+      "key_label": "Radiation: to neck sometimes"
     },
     {
       "id": "no_shortness_of_breath",
@@ -250,7 +255,8 @@
       "lay": "My father had a heart attack two weeks ago and he passed away.",
       "source_quote": "Yeah, my father, he he had a heart attack two weeks ago and he and he passed away.",
       "importance": "key",
-      "key_reason": "A family history of heart attack is a decisive risk factor for acute coronary syndromes, even in young patients."
+      "key_reason": "A family history of heart attack is a decisive risk factor for acute coronary syndromes, even in young patients.",
+      "key_label": "Father: heart attack 2 weeks ago, passed away"
     },
     {
       "id": "worried_about_heart_attack",
@@ -325,7 +331,7 @@
   },
   "key_points": [
     {
-      "label": "Chest pain features",
+      "label": "Chest pain features and relief",
       "fact_ids": [
         "chest_pain_onset",
         "chest_pain_character",
@@ -335,10 +341,11 @@
       ]
     },
     {
-      "label": "Family history of heart attack",
+      "label": "Family history of heart disease",
       "fact_ids": [
         "father_heart_attack"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }
