@@ -48,6 +48,7 @@ export type Results = {
   feedback: null | {
     strengths: string[]
     improvements: string[]
+    try_saying?: string[] // one example sentence per improvement ("" if none); older results have none
   }
   conversation?: { role: 'doctor' | 'patient'; text: string; at?: number }[] // for the transcript download
   communication?: Communication | null // feedback/checklist.py; older results have another shape
@@ -110,7 +111,8 @@ export function linkedCase(): string | null {
   return pendingCase
 }
 
-export function createSession(prefs: Preferences, generate = false): Promise<SessionInfo> {
+export function createSession(prefs: Preferences, generate = false, retryOf?: string): Promise<SessionInfo> {
+  if (retryOf) return post('/api/session', { retry_of: retryOf }) // "Try again": the same patient once more
   if (pendingCase && !generate) {
     const case_id = pendingCase
     pendingCase = null

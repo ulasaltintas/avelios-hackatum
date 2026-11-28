@@ -297,20 +297,25 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
       y += 12
     }
 
-    const list = (title: string, items: string[], kind: MarkKind) => {
+    const list = (title: string, items: string[], kind: MarkKind, examples: string[] = []) => {
       if (!items.length) return
       sectionTitle(title)
-      for (const item of items) {
-        room(linesOf(item, width - 24, 10.5) * 13.65 + 6)
+      items.forEach((item, i) => {
+        const example = examples[i] ? `Try saying: “${examples[i]}”` : ''
+        room(linesOf(item, width - 24, 10.5) * 13.65 + (example ? linesOf(example, width - 24, 10, 'italic') * 13 + 4 : 0) + 6)
         drawMark(doc, kind, PAGE.margin + 5.5, y - 3.5)
         para(item, PAGE.margin + 18, width - 24, 10.5, 'normal')
+        if (example) {
+          y += 4
+          para(example, PAGE.margin + 18, width - 24, 10, 'italic', MUTED)
+        }
         y += 6
-      }
+      })
       y += 10
     }
     if (fb) {
       list('What went well', fb.strengths, 'yes')
-      list('What to improve', fb.improvements, 'no')
+      list('What to improve', fb.improvements, 'no', fb.try_saying)
     }
 
     if (comm) {

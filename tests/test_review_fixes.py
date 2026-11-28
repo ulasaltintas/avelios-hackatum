@@ -270,6 +270,15 @@ class ServerFixes(unittest.TestCase):
         self.assertIn("read timed out", end["feedback_note"])
         self.assertEqual(["Good opening"], end["feedback"]["strengths"])  # feedback still written
 
+    def test_try_again_gets_the_same_patient(self):  # "Try again": same case, personality and difficulty
+        _, first = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious",
+                                                     "speak": False})
+        _, again = post(self.base, "/api/session", {"retry_of": first["session_id"]})
+        self.assertNotEqual(first["session_id"], again["session_id"])
+        a, b = self.app.sessions[first["session_id"]], self.app.sessions[again["session_id"]]
+        self.assertIs(a.case, b.case)
+        self.assertEqual(("anxious", a.difficulty), (b.persona["persona_id"], b.difficulty))
+
     def test_feedback_sees_the_verified_checklist(self):  # finding: feedback contradicting the checklist
         _, s = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious",
                                                  "speak": False})

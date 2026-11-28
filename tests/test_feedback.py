@@ -427,3 +427,22 @@ class EvidenceCheckTests(unittest.TestCase):
         assessment, _ = assess_coverage(client, "m", case, talk, only_key=True)
         self.assertEqual("not_covered", assessment["onset"]["status"])
         self.assertIn('meaning: "It started three days ago."', client.calls[0]["messages"][1]["content"])
+
+
+class TrySayingTests(unittest.TestCase):
+    def test_one_example_per_improvement_without_quotes(self):
+        from feedback import llm_feedback
+        client = FakeClient()
+        client.answer = {"strengths": ["s"], "improvements": ["a", "b", "c"], "try_saying": ['"What worries you most?"']}
+        out = llm_feedback(client, "m", WrittenFeedbackTests.CASE, DiagnosisTests.TALK)["feedback"]
+        self.assertEqual(["What worries you most?", "", ""], out["try_saying"])
+        self.assertIn("try_saying", client.calls[0]["messages"][0]["content"])
+
+    def test_the_example_is_not_repeated_in_the_improvement(self):
+        from feedback.written import without_example
+        text = "You didn't ask what the patient thinks. Next time, try asking, 'What do you think might be causing this?'."
+        self.assertEqual("You didn't ask what the patient thinks.",
+                         without_example(text, "What do you think might be causing this?"))
+        self.assertEqual(text, without_example(text, ""))
+        only = "Try asking, 'What worries you most?'"
+        self.assertEqual(only, without_example(only, "What worries you most?"))  # never left empty

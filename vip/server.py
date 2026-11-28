@@ -257,7 +257,10 @@ class App:
         if persona_id == "random":
             persona_id = self.rng.choice(sorted(self.personas))
         persona = self.personas.get(persona_id)
-        if body.get("case_id"):  # a fixed case: bundled (tests, replay) or any dataset / teacher case (share links)
+        previous = self.sessions.get(str(body.get("retry_of") or ""))
+        if previous:  # "Try again": the same patient, personality and difficulty (also a generated patient)
+            case, persona, difficulty = previous.case, previous.persona, previous.difficulty
+        elif body.get("case_id"):  # a fixed case: bundled (tests, replay) or any dataset / teacher case (share links)
             case = self.cases.get(body["case_id"]) or self.dataset_cases.get(body["case_id"])
             if case and case.get("personality") in self.personas and not body.get("persona_id"):
                 persona = self.personas[case["personality"]]  # the teacher's choice for this patient

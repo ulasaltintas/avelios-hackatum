@@ -1,6 +1,8 @@
 """After the talk: written feedback from a clinical teacher (moved from vip/feedback.py)."""
 from __future__ import annotations
 
+import re
+
 from vip.config import chat_cost
 from vip.openai_api import OpenAIClient
 
@@ -12,10 +14,31 @@ _LIST = {"type": "array", "items": {"type": "string"}}
 # diagnoses and overall summary were dropped: unused, and they made this call slower.)
 FEEDBACK_SCHEMA = {
     "type": "object",
-    "properties": {"strengths": _LIST, "improvements": _LIST},
-    "required": ["strengths", "improvements"],
+    "properties": {"strengths": _LIST, "improvements": _LIST, "try_saying": _LIST},
+    "required": ["strengths", "improvements", "try_saying"],
     "additionalProperties": False,
 }
+
+
+def _words(text: str) -> set[str]:
+    return set(re.findall(r"[a-z']+", text.lower()))
+
+
+def without_example(improvement: str, example: str) -> str:
+    """Drop a sentence of the improvement that quotes the example ("Next time, try asking, 'What ...?'"): the
+    example is shown on its own right below it. Keeps at least one sentence."""
+    if not example:
+        return improvement
+    sentences = re.split(r"(?<=[.!?])\s+", improvement.strip())
+    def quotes_it(sentence: str) -> bool:
+        quoted = " ".join(re.findall(r"['\"“‘]([^'\"”’]{6,})['\"”’]", sentence))
+        return bool(quoted) and len(_words(quoted) & _words(example)) >= 0.6 * max(len(_words(example)), 1)
+    kept = [x for x in sentences if not quotes_it(x)]
+    return " ".join(kept) if kept else improvement
+
+
+# Points almost everyone passes with minimal effort: praised only when there is nothing better to praise.
+BASIC_POINTS = {"greets_introduces", "open_question", "plain_language", "respectful"}
 
 
 def checklist_text(checklist: dict | None) -> str:
@@ -23,9 +46,10 @@ def checklist_text(checklist: dict | None) -> str:
     if not checklist:
         return ""
     def ok(c: dict) -> str:  # a "throughout" point passes because nothing went wrong: there is no quote to show
+        basic = " [BASIC]" if c["id"] in BASIC_POINTS else ""
         if c.get("rule") == "throughout":
-            return f"- {c['label']} (across the whole talk; do not quote an example)"
-        return f"- {c['label']}" + (f": {c['comment']}" if c.get("comment") else "")
+            return f"- {c['label']}{basic} (across the whole talk; do not quote an example)"
+        return f"- {c['label']}{basic}" + (f": {c['comment']}" if c.get("comment") else "")
 
     passed = [ok(c) for c in checklist["checklist"] if c["rating"] == "yes"]  # n_a: nothing to praise
     failed = [f"- {c['label']}" + (f": {c['comment']}" if c.get("comment") else "")
@@ -70,9 +94,20 @@ def llm_feedback(client: OpenAIClient, model: str, case: dict, history: list[dic
             "- Strengths come ONLY from PASSED points or UNCOVERED facts. Never praise a FAILED point, not even "
             "partly (no 'you showed some empathy' if empathy FAILED). Fewer strengths is better than a wrong one. "
             "The quote must really show that point (a diagnosis name is not an example of plain language).",
+            "- Praise what really took skill, the most meaningful first: a correct diagnosis, KEY facts the student "
+            "uncovered (say which), and harder skills such as empathy, exploring ideas and concerns, clarifying, "
+            "summarising or closing well. Points marked [BASIC] (greeting, opening question, plain language, "
+            "respect) are minimal effort: mention them ONLY if there is nothing better to praise.",
             "- Improvements come mainly from FAILED points and missed KEY facts, the most important first. For each, "
-            "say what to do next time, ideally a short example sentence the student could say.",
+            "say what to do next time.",
         ]
+    rules.append("try_saying: for EACH improvement, in the same order, the exact words the student could say to THIS "
+                 "patient next time: one or two natural spoken sentences in plain language, warm and specific to the "
+                 "case, without quotation marks (e.g. 'That sounds really worrying for you. What concerns you most "
+                 "about it?'). The improvement text itself must NOT contain an example sentence or a quote of what to say "
+                 "(that goes only in try_saying). No placeholders like [Your Name]: use 'I'm Alex, one of the medical "
+                 "students'. Never put the case diagnosis in an example. Use an empty string only if the improvement "
+                 "is not about something to say.")
     if diagnosis_check:
         rules.append("Agree with the diagnosis verdict below. A CORRECT diagnosis is worth one of the strengths. Do "
                      "not name the case diagnosis unless the verdict is CORRECT (the student has not seen it yet).")
@@ -90,4 +125,10 @@ def llm_feedback(client: OpenAIClient, model: str, case: dict, history: list[dic
             f"Key facts:\n{facts}{results}\n\nTranscript:\n{transcript_text(history)}")},
     ]
     result, usage = client.chat_json(model, messages, "history_feedback", FEEDBACK_SCHEMA, temperature=0.3)
+    # one example per improvement, in order ("" where there is none), without wrapping quotes
+    examples = [str(x).strip().strip('"\'“”‘’').strip() for x in result.get("try_saying") or []]
+    improvements = (result.get("improvements") or [])[:3]  # at most 3, the most important first: less to read
+    result["improvements"], result["strengths"] = improvements, (result.get("strengths") or [])[:3]
+    result["try_saying"] = (examples + [""] * len(improvements))[: len(improvements)]
+    result["improvements"] = [without_example(i, e) for i, e in zip(improvements, result["try_saying"])]
     return {"feedback": result, "cost_usd": chat_cost(model, usage)}
