@@ -16,6 +16,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from vip.cases import claims_diagnosis, diagnosis_known  # noqa: E402
 from fill_missing import CASE_DIRS, NAMES, NOT_A_NAME, ROOT, _age_number  # noqa: E402
 
 FEMALE_ONLY = re.compile(r"\b(pregnan\w*|my periods?|menstrua\w*|hysterectomy|miscarriage|menopaus\w*|"
@@ -79,6 +81,14 @@ def problems(case: dict) -> list[str]:
                 and age > 25:
             found.append(f"a parent speaks for a patient aged {age}")
     gen = {f.get("id"): f for f in case["facts"] if f.get("generated")}
+    dx = case.get("diagnosis") or ""
+    if dx and not diagnosis_known(case):  # an AI-written fact must not talk as if the patient has a diagnosis
+        for f in case["facts"]:                # they were never told (real recordings are left alone)
+            ai = f.get("added_by_ai") or f.get("generated") or str(case.get("case_id", "")).startswith("gen_")
+            if ai and f["category"] not in ("family history", "negatives") and claims_diagnosis(f["lay"], dx):
+                found.append(f"'{f['id']}' says the patient has {dx}, but the case never tells them so "
+                             "(add it as a past illness if they know it)")
+                break
     ai_written = str(case.get("source") or "") in ("teacher", "generated") or str(case.get("case_id", "")).startswith("gen_")
     for f in case["facts"]:  # an AI-written fact that contradicts itself (real patients may say both, and mean it)
         if (f.get("added_by_ai") or (ai_written and not str(case.get("source")) == "teacher")) and re.search(r"comes and goes|on and off|intermittent", f["lay"], re.I) and \

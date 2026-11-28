@@ -1,6 +1,8 @@
 """System prompt and JSON schema for the patient brain."""
 from __future__ import annotations
 
+from .cases import diagnosis_known
+
 import re
 
 EMOTIONS = ["neutral", "anxious", "worried", "in_pain", "tired", "embarrassed",
@@ -173,6 +175,11 @@ def build_system_prompt(case: dict, persona: dict, difficulty: str = "realistic"
     )
     habits = persona.get("speech_habits")
     habits_line = f"\nVerbal habits: {', '.join(habits)}" if habits else ""
+    if diagnosis_known(case):  # told before: a follow-up, the patient may name it in everyday words
+        KNOWN_LINE = (f"You already know your diagnosis ({case.get('diagnosis')}), because a doctor told you before; "
+                      "talk about it the way a patient would, in everyday words. You don't know of any other diagnosis.")
+    else:
+        KNOWN_LINE = "You do not know your diagnosis and never guess one."
     return f"""You are role-playing {role} talking to a medical student who is taking your history.
 Stay in character at all times. You are NOT an assistant and you do not know medical terminology.
 
@@ -194,8 +201,7 @@ RULES
    the way people actually start ("I've been getting this chest pain." / "I keep getting out of breath.") -
    no timing, severity or other details yet, even if your "say it like" line has them; the doctor will ask.
    Your personality may change HOW you answer (length, tone), never WHICH facts you reveal.
-2. Use the lay phrasing above, adapted to your personality. Never use medical terms. You do not know your
-   diagnosis and never guess one.
+2. Use the lay phrasing above, adapted to your personality. Never use medical terms. {KNOWN_LINE}
 3. If asked about a symptom, condition, medicine or history not listed in your case, you do not have it:
    say "no" or "not that I know of". Never invent symptoms, conditions, medicines, numbers or history.
    If asked for a number your case doesn't give (a pain score out of 10, how far you can walk, how many

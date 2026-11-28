@@ -1,0 +1,175 @@
+{
+  "case_id": "T3C5B56",
+  "source": "teacher",
+  "teacher_prompt": "Michael Weber is a 48-year-old male diagnosed with type 2 diabetes. He has a medical history of hypertension and elevated cholesterol. Recently, he has experienced excessive thirst, fatigue, and frequent urination. He leads a sedentary lifestyle and is overweight. His father also had type 2 diabetes, while his mother has hypertension. He currently takes ramipril to manage his blood pressure.",
+  "speaker": "patient",
+  "diagnosis": "type 2 diabetes",
+  "specialty": "endocrine",
+  "patient": {
+    "name": "Michael Weber",
+    "age": 48,
+    "gender": "male",
+    "occupation": "office worker",
+    "height_cm": 164,
+    "weight_kg": 79,
+    "handedness": "right"
+  },
+  "facts": [
+    {
+      "id": "excessive_thirst",
+      "category": "presenting complaint",
+      "clinical": "excessive thirst",
+      "lay": "I've been feeling really thirsty all the time, like I can't get enough water.",
+      "importance": "key"
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "fatigue",
+      "lay": "I've been feeling really tired lately, even after a full night's sleep.",
+      "importance": "key"
+    },
+    {
+      "id": "frequent_urination",
+      "category": "presenting complaint",
+      "clinical": "frequent urination",
+      "lay": "I have to go to the bathroom a lot, especially at night.",
+      "importance": "key"
+    },
+    {
+      "id": "onset_symptoms",
+      "category": "presenting complaint",
+      "clinical": "symptoms started recently",
+      "lay": "These symptoms started a few weeks ago.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "sedentary_lifestyle",
+      "category": "social history",
+      "clinical": "sedentary lifestyle",
+      "lay": "I don't really exercise much, I mostly sit at my desk all day.",
+      "importance": "supporting"
+    },
+    {
+      "id": "overweight",
+      "category": "social history",
+      "clinical": "overweight",
+      "lay": "I know I could stand to lose some weight, I’ve been heavier than I should be for a while now.",
+      "importance": "supporting"
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Type 2 diabetes, diagnosed about three years ago, diet-controlled",
+      "lay": "I have type 2 diabetes, they found it about three years ago. I've been trying to manage it with diet.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "hypertension",
+      "lay": "I have high blood pressure, that's why I take medication.",
+      "importance": "supporting"
+    },
+    {
+      "id": "past_medical_history_cholesterol",
+      "category": "past medical history",
+      "clinical": "elevated cholesterol",
+      "lay": "I've also been told my cholesterol levels are high.",
+      "importance": "supporting"
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "ramipril",
+      "lay": "I take ramipril for my blood pressure.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history_father",
+      "category": "family history",
+      "clinical": "father had type 2 diabetes",
+      "lay": "My dad had type 2 diabetes, so I guess it's in the family.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history_mother",
+      "category": "family history",
+      "clinical": "mother has hypertension",
+      "lay": "My mom has high blood pressure too.",
+      "importance": "supporting"
+    },
+    {
+      "id": "ideas_about_condition",
+      "category": "ideas, concerns, expectations",
+      "clinical": "concern about diabetes",
+      "lay": "I'm worried that my symptoms mean my diabetes is getting worse.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "concern_about_weight",
+      "category": "ideas, concerns, expectations",
+      "clinical": "concern about weight",
+      "lay": "I think my weight is a big part of my health issues.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "expectation_for_help",
+      "category": "ideas, concerns, expectations",
+      "clinical": "expecting help with management",
+      "lay": "I hope to get some advice on how to manage my symptoms better.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, I don't smoke.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    }
+  ],
+  "opening_line": "Hello, doctor.",
+  "personality": "matter_of_fact",
+  "generated": {
+    "allergies": true,
+    "history": [
+      "smoking",
+      "alcohol",
+      "living"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "diagnosis_known": true
+}

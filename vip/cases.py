@@ -123,6 +123,43 @@ PREFIX_SPECIALTY = {"RES": "respiratory", "CAR": "cardiovascular", "GAS": "gastr
                     "MSK": "musculoskeletal"}
 
 
+_DX_GENERIC = set("""acute chronic syndrome disease disorder infection infections viral bacterial exacerbation type
+primary secondary mild moderate severe upper lower tract with without and the due possible suspected probable left
+right early late recurrent common simple benign stable unstable new onset related induced history
+pain ache aches headache chest knee back hip neck shoulder wrist ankle sore throat breath breathing shortness
+difficulty cough fever rash abdominal abdomen nausea vomiting""".split())  # symptom words: a symptom is no secret
+
+
+def diagnosis_terms(diagnosis: str) -> list[str]:
+    """The words that name a diagnosis ("type 2 diabetes" -> ["diabetes"], "acute coronary syndrome" ->
+    ["coronary"]), for checking whether a case mentions it."""
+    words = re.findall(r"[a-z]+", str(diagnosis or "").lower())
+    return [w for w in dict.fromkeys(words) if len(w) >= 4 and w not in _DX_GENERIC]
+
+
+def mentions_diagnosis(text: str, diagnosis: str) -> bool:
+    terms = diagnosis_terms(diagnosis)
+    return bool(terms) and all(re.search(rf"\b{re.escape(t[:6])}", text, re.I) for t in terms[:2])
+
+
+def diagnosis_known(case: dict) -> bool:
+    """Has the patient already been told their diagnosis? (a teacher's "diagnosed with ...", or a past-illness
+    fact naming it, e.g. "asthma" in an asthma exacerbation)"""
+    if case.get("diagnosis_known"):
+        return True
+    dx = case.get("diagnosis") or ""
+    return any(f["category"] == "past medical history" and not re.match(r"\s*(no|not|never|denies|nil|none)\b",
+               f["clinical"], re.I) and mentions_diagnosis(f"{f['clinical']} {f['lay']}", dx) for f in case["facts"])
+
+
+def claims_diagnosis(text: str, diagnosis: str) -> bool:
+    """The patient speaks as if they HAVE the diagnosis ("my diabetes", "I have diabetes", "diagnosed with...")."""
+    terms = diagnosis_terms(diagnosis)
+    claim = r"\b(my|i have|i've got|i've had|i was diagnosed with|i've been diagnosed with|i suffer from)\s+(\w+\s+){0,2}"
+    return bool(terms) and mentions_diagnosis(text, diagnosis) and any(
+        re.search(claim + re.escape(t[:6]), text, re.I) for t in terms)
+
+
 def age_years(age) -> int | None:
     """52 -> 52, "52 years" / "almost 75 years" -> 52 / 75, "3 months" -> 0, unknown -> None."""
     if isinstance(age, int) and not isinstance(age, bool):

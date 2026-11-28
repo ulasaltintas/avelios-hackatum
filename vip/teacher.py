@@ -15,7 +15,7 @@ import re
 import sys
 import uuid
 
-from .cases import CATEGORIES
+from .cases import CATEGORIES, diagnosis_known, mentions_diagnosis
 from .config import ROOT, chat_cost
 
 TEACHER_DIR = ROOT / "cases" / "teacher"
@@ -31,6 +31,9 @@ SCHEMA = {
             "age": {"type": "integer"}, "gender": {"type": "string", "enum": ["female", "male"]},
             "occupation": _S}, "required": ["name", "age", "gender", "occupation"], "additionalProperties": False},
         "diagnosis": {"type": "string", "description": "The teacher's diagnosis if given, else the most likely one."},
+        "diagnosis_known": {"type": "boolean", "description": "true if the teacher says the patient has ALREADY been "
+                            "diagnosed with it (\"diagnosed with\", \"known\", \"has\", \"history of\"); false if the "
+                            "student has to find it"},
         "specialty": {"type": "string", "enum": AREAS},
         "personality": {"type": "string", "enum": ["anxious", "chatty", "downplayer", "matter_of_fact", "reserved",
                                                    "frustrated", "sceptical", "none"],
@@ -59,8 +62,8 @@ SCHEMA = {
             "ok": {"type": "boolean"}, "note": {"type": "string", "description": "empty if ok, else why not"}},
             "required": ["ok", "note"], "additionalProperties": False},
     },
-    "required": ["patient", "diagnosis", "specialty", "personality", "facts", "teacher_details", "diagnosis_fit",
-                 "realism"],
+    "required": ["patient", "diagnosis", "diagnosis_known", "specialty", "personality", "facts", "teacher_details",
+                 "diagnosis_fit", "realism"],
     "additionalProperties": False,
 }
 
@@ -87,7 +90,11 @@ practising history-taking with a virtual patient.
   jargon, containing every detail of the clinical wording.
 - importance: 'key' for the 6-10 facts most useful for reaching the diagnosis, else 'supporting'.
 - hidden: true only for things the teacher says the patient hides, denies, downplays or is embarrassed about.
-- The patient doesn't know their diagnosis unless the teacher says so: no fact names it.
+- KNOWN or HIDDEN diagnosis. If the teacher says the patient is already diagnosed with it ("diagnosed with",
+  "known", "has", "history of"), set diagnosis_known true and add it as a past medical history fact ("I have type 2
+  diabetes, diagnosed three years ago"), plus its usual treatment as a medication fact unless the teacher gives
+  the treatment or says diet-controlled. Otherwise diagnosis_known is false and NO fact may name the diagnosis or
+  speak as if the patient has it (no "my diabetes"): the student must find it.
 - If the patient is under 16, still write the facts in the first person; a parent will speak for them.
 - teacher_details: split the teacher's description into its separate details, each copied word for word,
   with the ids of the facts that contain it.
@@ -106,6 +113,37 @@ def _fill_and_check(case: dict) -> list[str]:
     from fill_missing import fill_case  # noqa: PLC0415
     fill_case(case, {})
     return problems(case)
+
+
+_STOP = set("""a an the and or of to in on at for with without is are was were be been has have had i my me it its
+this that these those he she his her him they their patient patients about very really just also some any no not""".split())
+_NUMBER_WORDS = re.compile(r"\b(\d+(?:\.\d+)?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
+                           r"twenty|thirty|forty|fifty|hundred|half|pack|packs)\b", re.I)
+
+
+def _stems(text: str) -> set[str]:
+    return {w[:5] for w in re.findall(r"[a-z0-9]+", text.lower()) if w not in _STOP and len(w) > 1}
+
+
+def from_teacher(fact: dict, prompt: str) -> bool:
+    """Is this fact what the teacher wrote? Most of its clinical words must be in the teacher's text, and its
+    lay wording must add no numbers or amounts the teacher didn't give ("about a pack a day")."""
+    words = _stems(fact["clinical"])
+    said = _stems(prompt)
+    if not words or len(words & said) / len(words) < 0.75:
+        return False
+    return _numbers(fact["lay"]) <= _numbers(prompt)
+
+
+_WORD_NUMBERS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7",
+                 "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12", "twenty": "20",
+                 "thirty": "30", "forty": "40", "fifty": "50", "hundred": "100", "pack": "pack", "packs": "pack",
+                 "half": "half"}
+
+
+def _numbers(text: str) -> set[str]:
+    """Numbers and amounts in a text, written either way ("twenty" = "20")."""
+    return {_WORD_NUMBERS.get(m.lower(), m.lower()) for m in _NUMBER_WORDS.findall(text)}
 
 
 def _norm(text: str) -> str:
@@ -129,6 +167,14 @@ def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list
                 f"May not be realistic: {realism.get('note') or 'please check the timeline and severity'}"})
     out.append({"ok": not issues, "text": "No contradictions found." if not issues else
                 "Possible contradictions: " + "; ".join(issues)})
+    said_known = re.search(r"\b(diagnosed with|known|history of|has had|suffers from|lives with)\b", prompt, re.I) \
+        and mentions_diagnosis(prompt, case.get("diagnosis") or "")
+    if said_known and not diagnosis_known(case):
+        out.append({"ok": False, "text": f"You said the patient already has {case.get('diagnosis')}, but the case "
+                                          "doesn't tell them so. Regenerate, or add it as a past illness."})
+    elif diagnosis_known(case):
+        out.append({"ok": True, "text": f"The patient knows their diagnosis ({case.get('diagnosis')}): they can talk "
+                                         "about it, and the student practises a follow-up rather than a diagnosis."})
     hidden = [f["clinical"] for f in case["facts"] if f.get("hidden")]
     if hidden:
         out.append({"ok": True, "text": "Hidden until asked well: " + "; ".join(hidden)})
@@ -164,17 +210,22 @@ def draft(client, model: str, prompt: str, form: dict | None = None, previous: d
         while fid in seen:
             fid, n = f"{fid.rsplit('_', 1)[0] if n > 2 else fid}_{n}", n + 1
         seen.add(fid)
-        fact = {"id": fid, "category": f["category"], "clinical": f["clinical"], "lay": f["lay"],
+        category = f["category"]
+        if category != "social history" and re.search(r"\b(smok|cigar|tobacco|alcohol|drinks?\b|beer|wine)", f["clinical"], re.I) \
+                and category != "family history":
+            category = "social history"  # habits are social history, whatever the teacher's wording ("medical background")
+        fact = {"id": fid, "category": category, "clinical": f["clinical"], "lay": f["lay"],
                 "importance": f["importance"]}
         if f["hidden"]:
             fact["hidden"] = True
-        if not f["from_teacher"]:
+        if not from_teacher(f, prompt):  # decided in code against the teacher's words, not the AI's opinion
             fact["added_by_ai"] = True
         facts.append(fact)
     case = {
         "case_id": (previous or {}).get("case_id") or f"T{uuid.uuid4().hex[:6].upper()}",
         "source": "teacher", "teacher_prompt": prompt.strip(), "speaker": "patient",
         "diagnosis": result["diagnosis"], "specialty": result["specialty"] if result["specialty"] != "other" else None,
+        "diagnosis_known": bool(result.get("diagnosis_known")),
         "patient": p, "facts": facts, "opening_line": "Hello, doctor.",
     }
     persona = form.get("personality") or (result["personality"] if result["personality"] != "none" else None)
