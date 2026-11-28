@@ -127,7 +127,10 @@ NEGATED = re.compile(r"^\W*(no|not|denies|denied|absence|absent|without|never|ni
 
 
 def _current_symptoms(case: dict) -> list[dict]:
-    """Presenting-complaint facts that are not negations ("No cough reported.")."""
+    """Presenting-complaint facts that are not negations ("No cough reported."). None when a parent speaks
+    for a child: the symptoms are the child's, so the parent must not cough or groan them."""
+    if str(case.get("speaker", "patient")).strip().lower() != "patient":
+        return []
     return [f for f in case["facts"]
             if f.get("category") == "presenting complaint" and not NEGATED.search(f.get("clinical", ""))]
 

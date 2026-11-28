@@ -50,11 +50,15 @@ def _speaker_is_carer(case: dict) -> bool:
 def _gender(case: dict) -> str:
     """Gender of whoever speaks: the patient, or the carer answering for them (a baby's mother)."""
     if _speaker_is_carer(case):
+        carer = str((case.get("carer") or {}).get("gender", "")).lower()  # set by scripts/fill_missing.py
+        if carer in ("female", "male"):
+            return carer
         speaker = str(case.get("speaker", "")).lower()
         if re.search(r"\b(mother|mum|mom|daughter|wife|grandmother|aunt|sister)\b", speaker):
             return "female"
         if re.search(r"\b(father|dad|son|husband|grandfather|uncle|brother)\b", speaker):
             return "male"
+        return "other"  # never the child's gender: the child is not the one speaking
     g = str(case["patient"].get("gender", "")).lower()
     return "female" if g.startswith("f") else "male" if g.startswith("m") else "other"
 
@@ -140,8 +144,8 @@ ELEVENLABS_TAGS = {"groans": "groans in pain", "panting": "breathing heavily"}
 
 
 def age_group(case: dict) -> str:
-    """young (<30), adult, older (60+); a carer counts as an adult."""
-    age = None if _speaker_is_carer(case) else case["patient"].get("age")
+    """young (<30), adult, older (60+) of whoever speaks; a carer by their own age (unknown: adult)."""
+    age = (case.get("carer") or {}).get("age") if _speaker_is_carer(case) else case["patient"].get("age")
     if not isinstance(age, (int, float)):
         return "adult"
     return "young" if age < 30 else "older" if age >= 60 else "adult"

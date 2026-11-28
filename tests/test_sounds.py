@@ -11,7 +11,7 @@ from vip.config import get_settings
 from vip.elevenlabs_api import ElevenLabsClient
 from vip.patient import PatientSession
 from vip.prompts import allowed_sounds, build_system_prompt
-from vip.voice import ElevenLabsVoice
+from vip.voice import ELEVENLABS_VOICES, ElevenLabsVoice
 
 ANXIOUS = {"persona_id": "anxious", "description": "Worried.", "speaking_style": "Fast."}
 CALM = {"persona_id": "matter_of_fact", "description": "Plain.", "speaking_style": "Plain."}
@@ -131,6 +131,30 @@ class ElevenLabsSoundTest(unittest.TestCase):
             server.server_close()
         texts = [json.loads(c["body"])["text"] for c in FakeElevenLabs.calls]
         self.assertEqual(["[coughs] It's mostly at night.", "No, nothing else.", "[groans in pain] It hurts."], texts)
+
+
+class ParentSpeakingTest(unittest.TestCase):
+    """A parent answering for a child: no child's symptom sounds, and the parent's own voice."""
+
+    def setUp(self):
+        self.case = {**COUGH_CASE, "speaker": "parents of the patient",
+                     "patient": {"name": "Leo", "age": 4, "gender": "male"},
+                     "carer": {"name": "Leah", "relation": "mother", "gender": "female", "age": 24,
+                               "occupation": "nurse"}}
+
+    def test_parent_does_not_cough_for_the_child(self):
+        from vip.prompts import main_sound
+        self.assertEqual(["sighs"], allowed_sounds(self.case, CALM))
+        self.assertEqual("", main_sound(self.case))
+        session = PatientSession(self.case, CALM, FixedBrain())
+        self.assertEqual("", session.ask("Does he cough at night?")["sound"])
+
+    def test_parent_voice_follows_the_parent(self):
+        from vip.voice import _gender, age_group, pick_elevenlabs_voice
+        self.assertEqual(("female", "young"), (_gender(self.case), age_group(self.case)))
+        self.assertIn(pick_elevenlabs_voice(self.case), ELEVENLABS_VOICES[("female", "young")])
+        unknown = {**self.case, "carer": {}}  # no record and "parents": never the child's gender
+        self.assertEqual("other", _gender(unknown))
 
 
 class OtherSoundsTest(unittest.TestCase):
