@@ -29,7 +29,7 @@ export default function ResultsView({
   const comm = r.communication?.total ? r.communication : null // older results used another format
   // History: only the key points (the key facts that matter for the diagnosis, summarised and grouped)
   const keyPoints = c.key_points ?? []
-  const keyFound = keyPoints.filter((k) => k.status === 'covered').length
+  const keyFound = keyScore(keyPoints) // partly found counts half
   const keyPartly = keyPoints.filter((k) => k.status === 'partial').length
   const tooShort = r.too_short === true
   const check = r.diagnosis_check ?? null
@@ -98,9 +98,9 @@ export default function ResultsView({
           <div className="grid gap-3 sm:grid-cols-3">
             <Stat
               label="Key points found"
-              value={keyPoints.length ? `${keyFound}/${keyPoints.length}` : '–'}
+              value={keyPoints.length ? `${formatScore(keyFound)}/${keyPoints.length}` : '–'}
               hint={!keyPoints.length ? 'Not defined for this case yet'
-                : keyPartly ? `+ ${keyPartly} partly found` : 'what matters for the diagnosis'}
+                : keyPartly ? `incl. ${keyPartly} partly found (½ each)` : 'what matters for the diagnosis'}
             />
             {comm && (
               <Stat
@@ -348,10 +348,21 @@ function TrySaying({ text }: { text: string }) {
   )
 }
 
+/** Key-point score: a point found in full counts 1, partly found ½, missed 0. */
+function keyScore(points: { status: FactStatus }[]): number {
+  return points.reduce((sum, k) => sum + (k.status === 'covered' ? 1 : k.status === 'partial' ? 0.5 : 0), 0)
+}
+
+/** 2.5 -> "2½", 3 -> "3" */
+function formatScore(n: number): string {
+  const whole = Math.floor(n)
+  return n - whole >= 0.5 ? (whole ? `${whole}½` : '½') : `${whole}`
+}
+
 // "Try again": what changed since the last attempt with this patient.
 function Progress({ before, now, attempt }: { before: Results; now: Results; attempt: number }) {
   const kp = (r: Results) => r.coverage.key_points ?? []
-  const found = (r: Results) => kp(r).filter((k) => k.status === 'covered').length
+  const found = (r: Results) => keyScore(kp(r))
   const comm = (r: Results) => (r.communication?.total ? r.communication : null)
   const verdict: Record<string, string> = { correct: 'Correct', partly: 'Partly right', incorrect: 'Incorrect', not_stated: 'Not given' }
   const dx = (r: Results) => (r.diagnosis_check ? verdict[r.diagnosis_check.verdict] : null)
@@ -363,7 +374,7 @@ function Progress({ before, now, attempt }: { before: Results; now: Results; att
   const rows: { label: string; from: string; to: string; delta: number }[] = []
   const cb = comm(before), cn = comm(now)
   if (cb && cn) rows.push({ label: 'Communication', from: `${cb.total.yes}/${cb.total.applicable}`, to: `${cn.total.yes}/${cn.total.applicable}`, delta: cn.total.yes - cb.total.yes })
-  if (kp(now).length) rows.push({ label: 'Key points', from: `${found(before)}/${kp(before).length}`, to: `${found(now)}/${kp(now).length}`, delta: found(now) - found(before) })
+  if (kp(now).length) rows.push({ label: 'Key points', from: `${formatScore(found(before))}/${kp(before).length}`, to: `${formatScore(found(now))}/${kp(now).length}`, delta: found(now) - found(before) })
   const db = dx(before), dn = dx(now)
   const rank = (v: string | null) => ['Not given', 'Incorrect', 'Partly right', 'Correct'].indexOf(v ?? '')
   if (db && dn) rows.push({ label: 'Diagnosis', from: db, to: dn, delta: rank(dn) - rank(db) })
@@ -383,7 +394,7 @@ function Progress({ before, now, attempt }: { before: Results; now: Results; att
               <span className="mx-2 text-white/35">→</span>
               <span className={tone(row.delta)}>{row.to}</span>
               {row.delta !== 0 && row.label !== 'Diagnosis' && (
-                <span className={`ml-2 text-sm ${tone(row.delta)}`}>{row.delta > 0 ? `+${row.delta}` : row.delta}</span>
+                <span className={`ml-2 text-sm ${tone(row.delta)}`}>{row.delta > 0 ? `+${formatScore(row.delta)}` : `−${formatScore(-row.delta)}`}</span>
               )}
             </p>
           </div>
