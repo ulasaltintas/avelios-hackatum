@@ -162,12 +162,36 @@ NAMES = {
     "female": ["Olivia", "Sophie", "Hannah", "Chloe", "Grace", "Megan", "Laura", "Rachel", "Amira", "Priya",
                "Fatima", "Zeynep", "Elif", "Anna", "Maria", "Sofia", "Lucy", "Charlotte", "Emma", "Jasmine",
                "Aisha", "Mei", "Yuki", "Ines", "Leah", "Natalie", "Rebecca", "Claire", "Helen", "Margaret",
-               "Susan", "Linda", "Patricia", "Joanne", "Nicole", "Kate", "Ruth", "Ayesha", "Chiara", "Freya"],
+               "Susan", "Linda", "Patricia", "Joanne", "Nicole", "Kate", "Ruth", "Ayesha", "Chiara", "Freya",
+               "Amelia", "Isla", "Ava", "Mia", "Poppy", "Ella", "Evie", "Ruby", "Daisy", "Lily", "Holly", "Abigail",
+               "Bethany", "Caitlin", "Danielle", "Eleanor", "Fiona", "Georgia", "Harriet", "Imogen", "Jade", "Kirsty",
+               "Lauren", "Molly", "Naomi", "Orla", "Phoebe", "Rosie", "Siobhan", "Tara", "Victoria", "Zoe",
+               "Alicia", "Bianca", "Camila", "Dana", "Esra", "Hana", "Ingrid", "Jana", "Keisha", "Leila", "Maya",
+               "Nadia", "Oksana", "Paula", "Rania", "Samira", "Teresa", "Ursula", "Valentina", "Wendy", "Yasmin",
+               "Agnieszka", "Beatriz", "Carmen", "Deborah", "Eileen", "Gillian", "Janet", "Maureen", "Pauline",
+               "Sandra", "Barbara", "Carol", "Dorothy", "Irene", "Jean", "Sheila", "Valerie"],
     "male": ["Oliver", "Thomas", "Daniel", "Michael", "James", "Ryan", "Adam", "Samuel", "Omar", "Arjun",
              "Mehmet", "Emre", "Lukas", "Mateo", "Ahmed", "Kwame", "David", "Robert", "Peter", "George",
              "Hassan", "Wei", "Kenji", "Marco", "Noah", "Ethan", "Ben", "Chris", "Paul", "Richard",
-             "Steven", "Andrew", "Mark", "Gareth", "Patrick", "Ravi", "Tariq", "Ivan", "Nikos", "Callum"],
+             "Steven", "Andrew", "Mark", "Gareth", "Patrick", "Ravi", "Tariq", "Ivan", "Nikos", "Callum",
+             "Harry", "Jack", "Charlie", "Leo", "Alfie", "Freddie", "Archie", "Joshua", "Liam", "Mason", "Dylan",
+             "Aaron", "Bradley", "Connor", "Declan", "Elliot", "Finn", "Grant", "Hugo", "Isaac", "Jamie", "Kieran",
+             "Lewis", "Matthew", "Nathan", "Owen", "Rhys", "Sean", "Toby", "Victor", "William", "Zach",
+             "Ali", "Bilal", "Carlos", "Dmitri", "Emeka", "Farid", "Giorgos", "Hamza", "Ibrahim", "Javier", "Karim",
+             "Luca", "Mustafa", "Nikolai", "Pavel", "Rashid", "Sanjay", "Tomasz", "Yusuf", "Anthony", "Brian",
+             "Colin", "Dennis", "Edward", "Frank", "Gordon", "Henry", "Keith", "Malcolm", "Neil", "Raymond",
+             "Stuart", "Trevor", "Walter", "Arthur", "Derek", "Kenneth"],
 }
+SURNAMES = ["Smith", "Jones", "Taylor", "Brown", "Williams", "Wilson", "Johnson", "Davies", "Patel", "Robinson",
+            "Wright", "Thompson", "Evans", "Walker", "White", "Roberts", "Green", "Hall", "Wood", "Jackson",
+            "Clarke", "Hughes", "Edwards", "Turner", "Hill", "Moore", "Cooper", "Ward", "Morris", "King",
+            "Watson", "Harrison", "Morgan", "Baker", "Young", "Allen", "Bennett", "Carter", "Mitchell", "Kelly",
+            "Murphy", "O'Brien", "Walsh", "Byrne", "Campbell", "Stewart", "Macdonald", "Reid", "Fraser", "Grant",
+            "Khan", "Ahmed", "Ali", "Hussain", "Shah", "Singh", "Kaur", "Gupta", "Sharma", "Begum",
+            "Okafor", "Mensah", "Adeyemi", "Nwosu", "Boateng", "Chen", "Wang", "Li", "Nguyen", "Kim",
+            "Tanaka", "Sato", "Fischer", "Schmidt", "Weber", "Becker", "Novak", "Kowalski", "Nowak", "Horvat",
+            "Rossi", "Russo", "Bianchi", "Garcia", "Martinez", "Lopez", "Silva", "Santos", "Pereira", "Costa",
+            "Yilmaz", "Kaya", "Demir", "Celik", "Papadopoulos", "Ivanova", "Petrov", "Haddad", "Mansour", "Cohen"]
 
 _MISSING = {"", "null", "none", "unknown", "n/a", "not stated", "not mentioned"}
 FEMALE_CLUES = re.compile(r"\b(pregnan\w*|period|periods|menstrua\w*|hysterectomy|miscarriage|my husband|"
@@ -215,9 +239,9 @@ def pick_name(case, rng):
         return None  # can't check without the source: keep a real-looking name
     gender = "female" if str(case["patient"].get("gender", "")).lower().startswith("f") else "male"
     other = NAMES["male" if gender == "female" else "female"]
-    if real and name not in other and re.search(rf"\b{re.escape(name)}\b", text, re.IGNORECASE):
+    if real and name.split(" ")[0] not in other and re.search(rf"\b{re.escape(name)}\b", text, re.IGNORECASE):
         return None  # said in the source and fits: a real name (a name of the other gender is someone else's)
-    return rng.choice([n for n in NAMES[gender] if n != name])
+    return f"{rng.choice([n for n in NAMES[gender] if n != name])} {rng.choice(SURNAMES)}"
 
 
 def _replace_name(case, old, new):
@@ -698,7 +722,7 @@ def fill_case(case, ages_by_dx=None):
         p["gender"] = pick_gender(case, rng)
         generated["gender"] = True
         filled.append("gender")
-    wrong_gender = str(p.get("name") or "") in NAMES["male" if str(p.get("gender", "")).lower().startswith("f") else "female"]
+    wrong_gender = str(p.get("name") or "").split(" ")[0] in NAMES["male" if str(p.get("gender", "")).lower().startswith("f") else "female"]
     if not generated.get("name") or wrong_gender:  # once picked, a name stays (idempotent) unless it can't fit
         new = pick_name(case, random.Random(f"name:{case['case_id']}"))
         if new:

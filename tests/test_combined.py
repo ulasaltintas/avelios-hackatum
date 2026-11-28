@@ -213,8 +213,17 @@ class ReactOnboardingTests(unittest.TestCase):
             groups["child" if age < 16 else "older" if age >= 65 else "adult"] += 1
             ids.append(s["session_id"])
         self.assertEqual({"child": 30, "adult": 45, "older": 25}, dict(groups))  # adults (16+) 70%, children 30%
-        app = make_server.__globals__["Handler"].app
-        self.assertEqual(len(app.recent), len(set(app.recent)))  # no repeats among the recent ones
+        fresh = start(make_server(replace(get_settings(), api_key="", port=0)))
+        base = f"http://127.0.0.1:{fresh.server_address[1]}"
+        try:
+            n = sum(1 for c in DATASET.values() if c.get("specialty") == "cardiovascular")
+            cardio = []
+            for _ in range(n):  # every cardiology case once before any comes back
+                _, s = post(base, "/api/session", {"specialties": ["cardiology"], "personalities": []})
+                cardio.append((s["patient"]["name"], s["patient"]["age"]))
+            self.assertEqual(n, len(set(cardio)))
+        finally:
+            fresh.shutdown(); fresh.server_close()
         _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
         self.assertLess(kid["patient"]["age"], 16)  # a chosen area still decides
 
@@ -338,7 +347,8 @@ class PipelineTests(unittest.TestCase):
                        "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "Emily has no allergies."}]}
             self.assertIn("name", fill_missing.fill_case(made_up))
             new = made_up["patient"]["name"]
-            self.assertIn(new, fill_missing.NAMES["male"])
+            self.assertIn(new.split()[0], fill_missing.NAMES["male"])
+            self.assertIn(new.split()[1], fill_missing.SURNAMES)
             self.assertEqual(f"{new} has no allergies.", made_up["facts"][0]["lay"])
             self.assertEqual([], fill_missing.fill_case(made_up))  # idempotent
         gone = {"case_id": "X8", "source_transcript": "data/missing.txt",
@@ -348,7 +358,7 @@ class PipelineTests(unittest.TestCase):
                 "patient": {"name": "daughter", "age": "40", "gender": "female", "occupation": "x"},
                 "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "My daughter has none."}]}
         fill_missing.fill_case(role)
-        self.assertIn(role["patient"]["name"], fill_missing.NAMES["female"])  # a role word is not a name
+        self.assertIn(role["patient"]["name"].split()[0], fill_missing.NAMES["female"])  # a role word is not a name
         self.assertEqual("My daughter has none.", role["facts"][0]["lay"])     # and the facts keep the word
 
     def test_committed_cases_are_consistent(self):  # scripts/check_cases.py over every case the app uses

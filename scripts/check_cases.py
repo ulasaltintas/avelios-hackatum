@@ -46,7 +46,7 @@ def problems(case: dict) -> list[str]:
     if not name or NOT_A_NAME.match(name):
         found.append(f"name is {name!r}")
     for g, other in (("female", "male"), ("male", "female")):
-        if gender == g and name in NAMES[other]:
+        if gender == g and name.split(" ")[0] in NAMES[other]:
             found.append(f"{g} patient with the {other} name {name}")
 
     if not carer:  # these clues are about the speaker, so only check them when the patient speaks
