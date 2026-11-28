@@ -489,7 +489,8 @@ class ServerTests(unittest.TestCase):
             self.assertTrue(all(c["auth"] == "Bearer test-key" for c in FakeOpenAI.calls))
             speech = [json.loads(c["body"]) for c in FakeOpenAI.calls if c["path"].endswith("/audio/speech")]
             self.assertIn("Marcus Hale", speech[0]["instructions"])
-            self.assertIn("For this line: winces, short breaths, quiet.", speech[0]["instructions"])
+            # asked about the pain, the patient groans first (vip/patient.py usable_sound)
+            self.assertIn("For this line: groans first, then: winces, short breaths, quiet.", speech[0]["instructions"])
             patient_call = next(c for c in chat if c["response_format"]["json_schema"]["name"] == "patient_turn")
             self.assertIn("SPOKEN aloud", patient_call["messages"][0]["content"])
             stt = next(c["body"] for c in FakeOpenAI.calls if c["path"].endswith("/audio/transcriptions"))
