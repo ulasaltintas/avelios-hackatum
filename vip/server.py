@@ -31,6 +31,7 @@ from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pic
 from .openai_api import OpenAIClient, OpenAIError, trace_context
 from .patient import DOCTOR_QUESTIONS, PatientSession, make_brain
 from .prompts import EMOTIONS
+from .hints import HINT_LIMIT, limit_message, next_hint
 from .streaming import first_sentence, partial_field
 from .voice import Voice
 
@@ -481,6 +482,23 @@ class App:
         {"id": "diagnosis", "label": "Checking your diagnosis"},
     ]
 
+    def hint(self, body: dict) -> dict:
+        """A nudge for a stuck student (vip/hints.py, free). After HINT_LIMIT, a warning with what they missed,
+        how to approach the history, and the condition to study."""
+        session = self._open(self._session(body))
+        given = getattr(session, "hints", None)
+        if given is None:
+            given = session.hints = []
+        _, revealed = session.snapshot()
+        if len(given) >= HINT_LIMIT:
+            return {"limit_reached": True, "used": len(given), "left": 0, **limit_message(session.case, revealed)}
+        text = next_hint(session.case, revealed, given)
+        if text is None:  # nothing left to point at: not counted
+            return {"hint": "You've covered the whole history. Summarise it back to the patient and close the "
+                            "consultation.", "used": len(given), "left": HINT_LIMIT - len(given)}
+        given.append(text)
+        return {"hint": text, "used": len(given), "left": HINT_LIMIT - len(given)}
+
     def end(self, body: dict) -> dict:
         session = self._session(body)
         with _traced(session):
@@ -512,7 +530,8 @@ class App:
         result = {"coverage": coverage(case, revealed), "coverage_method": "live",
                   "diagnosis": case.get("diagnosis"), "turns": sum(t["role"] == "doctor" for t in history),
                   "avg_turn_ms": round(sum(session.turn_ms) / len(session.turn_ms)) if session.turn_ms else None,
-                  "feedback": None, "communication": None, "diagnosis_check": None, "feedback_note": None}
+                  "feedback": None, "communication": None, "diagnosis_check": None, "feedback_note": None,
+                  "hints_used": len(getattr(session, "hints", None) or [])}
         result["too_short"] = result["turns"] < MIN_STUDENT_TURNS
         notes = []
         if self.client is None:
@@ -593,7 +612,7 @@ class App:
 
 class Handler(BaseHTTPRequestHandler):
     app: App = None  # set in serve()
-    routes_post = {"/api/session": "create_session", "/api/turn": "turn", "/api/end": "end"}
+    routes_post = {"/api/session": "create_session", "/api/turn": "turn", "/api/end": "end", "/api/hint": "hint"}
 
     def log_message(self, fmt, *args):  # quieter console
         if "/api/" in (args[0] if args else ""):
