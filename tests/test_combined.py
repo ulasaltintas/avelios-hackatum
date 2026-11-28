@@ -186,6 +186,36 @@ class ReactOnboardingTests(unittest.TestCase):
             fake.shutdown(); fake.server_close()
 
 
+class TracingTests(unittest.TestCase):
+    def test_every_openai_call_is_traced_with_its_session(self):
+        import os
+        fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
+        settings = replace(get_settings(), api_key="test-key", port=0,
+                           base_url=f"http://127.0.0.1:{fake.server_address[1]}/v1")
+        server = start(make_server(settings))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        old = os.environ.get("VIP_TRACE_PATH")
+        with tempfile.TemporaryDirectory() as tmp:
+            os.environ["VIP_TRACE_PATH"] = str(Path(tmp) / "traces.jsonl")
+            try:
+                _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious"})
+                post_stream(base, {"session_id": s["session_id"], "text": "Where is the pain?"})  # chat + 2 voice
+                rows = [json.loads(line) for line in Path(os.environ["VIP_TRACE_PATH"]).read_text().splitlines()]
+            finally:
+                os.environ["VIP_TRACE_PATH"] = old or ""
+                server.shutdown(); server.server_close()
+                fake.shutdown(); fake.server_close()
+        self.assertEqual(["chat", "speech", "speech"], sorted(r["kind"] for r in rows))
+        for r in rows:
+            self.assertEqual(s["session_id"], r["session_id"])
+            self.assertEqual(("chest_pain_marcus", "anxious"), (r["tags"]["case"], r["tags"]["persona"]))
+            self.assertEqual("vip", r["via"])
+            self.assertIsNotNone(r["cost_usd"])
+        chat = next(r for r in rows if r["kind"] == "chat")
+        self.assertEqual("system", chat["messages"][0]["role"])  # the full prompt, as before
+        self.assertIn("left side", chat["reply"])
+
+
 class PipelineTests(unittest.TestCase):
     def test_extraction_quote_check_dedupe_and_fill(self):
         transcript = "D: What brings you in?\nP: I've had this cough for about 3 days.\nD: Any fever?\nP: No.\n"

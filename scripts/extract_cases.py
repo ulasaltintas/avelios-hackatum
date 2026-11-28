@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from fill_missing import fill_case, known_ages_by_diagnosis  # noqa: E402  (same folder)
 from vip.config import CHAT_PRICES_PER_1M, ROOT, chat_cost, get_settings  # noqa: E402
+from vip.openai_api import trace_context  # noqa: E402
 from vip.generator import sanitize_fact_ids  # noqa: E402
 from vip.openai_api import OpenAIClient  # noqa: E402
 
@@ -220,7 +221,8 @@ def extract(client, model, item):
     """One API call -> a checked case file (dict) and its cost in USD."""
     messages = [{"role": "system", "content": system_prompt(item["kind"])},
                 {"role": "user", "content": item["input"]}]
-    case, usage = client.chat_json(model, messages, "case", SCHEMA, temperature=0)
+    with trace_context(None, app="extract_cases", case=item["case_id"]):  # logs/traces.jsonl
+        case, usage = client.chat_json(model, messages, "case", SCHEMA, temperature=0)
     cost = chat_cost(model, usage)
     if not case.pop("carer_speaking"):
         case["speaker"] = "patient"

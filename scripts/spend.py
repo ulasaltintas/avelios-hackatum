@@ -8,7 +8,8 @@ Counts, without double-counting:
   - turns of consultations that were never ended: logs/turns.jsonl
   - case extraction: logs/extract.jsonl (scripts/extract_cases.py)
   - evaluation runs: reports/eval_*.json (note: reports committed by teammates are included too)
-  - the main branch's text/web app and old extraction: logs/traces.jsonl (tracing.py), if present
+  - the old text/web app and old extraction: logs/traces.jsonl entries without "via": "vip" (tracing.py);
+    entries the VIP server writes there are the same calls as above, so they are not added again
 Costs are estimates from list prices in vip/config.py; the OpenAI dashboard is the real bill.
 """
 from __future__ import annotations
@@ -65,7 +66,7 @@ def main() -> None:
             continue
     eval_cost = sum(c for _, c in reports)
 
-    traces = _jsonl(ROOT / "logs" / "traces.jsonl")
+    traces = [t for t in _jsonl(ROOT / "logs" / "traces.jsonl") if t.get("via") != "vip"]
     traces_cost = sum(t.get("cost_usd") or 0 for t in traces)
 
     total = consultations + open_cost + extract_cost + eval_cost + traces_cost
@@ -73,7 +74,7 @@ def main() -> None:
     print(f"Turns, not ended:        {len(open_turns):4}   ${open_cost:.4f}")
     print(f"Case extraction calls:   {len(extract):4}   ${extract_cost:.4f}")
     print(f"Evaluation reports:      {len(reports):4}   ${eval_cost:.4f}")
-    print(f"main branch traces:      {len(traces):4}   ${traces_cost:.4f}")
+    print(f"Old app traces:          {len(traces):4}   ${traces_cost:.4f}")
     print(f"Total:                          ${total:.4f} of ${args.budget:.0f}  ({100 * total / args.budget:.2f}%)")
 
     waits = [t["timings_ms"].get("first_audio") or t["timings_ms"].get("total") for t in turns
