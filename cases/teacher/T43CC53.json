@@ -1,0 +1,176 @@
+{
+  "case_id": "T43CC53",
+  "source": "teacher",
+  "teacher_prompt": "Daniel Hoffmann is a 54-year-old male presenting with persistent fatigue, joint pain, unexplained weight loss, intermittent fever, and swelling in his lower legs. He has a medical history of hypertension, chronic kidney disease, and recurrent anemia. Recent blood tests revealed elevated inflammatory markers, reduced kidney function, and positive antinuclear antibodies (ANA). A urine examination also detected proteinuria and microscopic hematuria. His mother had rheumatoid arthritis, and his older sister was diagnosed with systemic lupus erythematosus. He currently takes amlodipine for hypertension. His symptoms and laboratory findings suggest a possible systemic autoimmune disorder with renal involvement, requiring further investigation to distinguish between lupus nephritis, ANCA-associated vasculitis, and other forms of glomerulonephritis.",
+  "speaker": "patient",
+  "diagnosis": "systemic autoimmune disorder",
+  "specialty": null,
+  "diagnosis_known": false,
+  "patient": {
+    "name": "Daniel Hoffmann",
+    "age": 54,
+    "gender": "male",
+    "occupation": "office worker",
+    "height_cm": 172,
+    "weight_kg": 60,
+    "handedness": "right"
+  },
+  "facts": [
+    {
+      "id": "persistent_fatigue",
+      "category": "presenting complaint",
+      "clinical": "persistent fatigue",
+      "lay": "I've been feeling really tired all the time, no matter how much I sleep.",
+      "importance": "key"
+    },
+    {
+      "id": "joint_pain",
+      "category": "presenting complaint",
+      "clinical": "joint pain",
+      "lay": "My joints hurt, especially in my knees and hands, and it's been going on for weeks now.",
+      "importance": "key"
+    },
+    {
+      "id": "unexplained_weight_loss",
+      "category": "presenting complaint",
+      "clinical": "unexplained weight loss",
+      "lay": "I've lost about 10 pounds recently without trying. I don't know why.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "intermittent_fever",
+      "category": "presenting complaint",
+      "clinical": "intermittent fever",
+      "lay": "Sometimes I feel feverish, like I'm coming down with something, but it goes away after a while.",
+      "importance": "key"
+    },
+    {
+      "id": "swelling_lower_legs",
+      "category": "presenting complaint",
+      "clinical": "swelling in lower legs",
+      "lay": "My legs have been swelling up, especially by the end of the day.",
+      "importance": "key"
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "hypertension",
+      "lay": "I have high blood pressure, and I've been taking medication for it for a while now.",
+      "importance": "supporting"
+    },
+    {
+      "id": "chronic_kidney_disease",
+      "category": "past medical history",
+      "clinical": "chronic kidney disease",
+      "lay": "I was told I have chronic kidney disease a few years back, and it's been monitored since then.",
+      "importance": "supporting"
+    },
+    {
+      "id": "recurrent_anemia",
+      "category": "past medical history",
+      "clinical": "recurrent anemia",
+      "lay": "I have had anemia a few times, and my doctor keeps checking my blood for it.",
+      "importance": "supporting"
+    },
+    {
+      "id": "medication_amlodipine",
+      "category": "medication",
+      "clinical": "amlodipine",
+      "lay": "I take amlodipine for my blood pressure.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history_rheumatoid_arthritis",
+      "category": "family history",
+      "clinical": "mother had rheumatoid arthritis",
+      "lay": "My mother had rheumatoid arthritis, and it was tough for her.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history_systemic_lupus",
+      "category": "family history",
+      "clinical": "older sister diagnosed with systemic lupus erythematosus",
+      "lay": "My older sister was diagnosed with lupus, and I've seen how it affected her.",
+      "importance": "supporting"
+    },
+    {
+      "id": "recent_blood_tests",
+      "category": "negatives",
+      "clinical": "recent blood tests revealed elevated inflammatory markers",
+      "lay": "I had some blood tests recently, and they said my inflammation markers were high.",
+      "importance": "supporting"
+    },
+    {
+      "id": "urine_examination",
+      "category": "negatives",
+      "clinical": "urine examination detected proteinuria and microscopic hematuria",
+      "lay": "They checked my urine too, and there was protein and blood in it.",
+      "importance": "supporting"
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "no known drug allergies",
+      "lay": "I don't have any known allergies to medications or anything like that.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "non-smoker",
+      "lay": "I don't smoke or use tobacco at all.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "occasional alcohol use",
+      "lay": "I drink alcohol occasionally, maybe a couple of drinks on the weekends.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "work_office",
+      "category": "social history",
+      "clinical": "works in an office",
+      "lay": "I work in an office, mostly sitting at a desk all day.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "home_living_alone",
+      "category": "social history",
+      "clinical": "lives alone",
+      "lay": "I live alone in a small apartment.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "ideas_concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "concerned about health issues",
+      "lay": "I'm really worried about what these symptoms mean and what might be wrong with me.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "expectation_follow_up",
+      "category": "ideas, concerns, expectations",
+      "clinical": "expecting further tests and answers",
+      "lay": "I hope to get more tests done so we can find out what's going on and how to treat it.",
+      "importance": "key",
+      "added_by_ai": true
+    }
+  ],
+  "opening_line": "Hello, doctor.",
+  "personality": "matter_of_fact",
+  "generated": {
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  }
+}

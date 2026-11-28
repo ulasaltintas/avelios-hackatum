@@ -1,0 +1,156 @@
+{
+  "case_id": "T1A42E3",
+  "source": "teacher",
+  "teacher_prompt": "29-year-old female graphic designer, diagnosed with hyperthyroidism. For two months she has felt her heart racing, lost weight without trying, feels hot and sweaty when others are cold, and her hands shake. Sleeps badly, feels on edge. Anxious personality.",
+  "speaker": "patient",
+  "diagnosis": "hyperthyroidism",
+  "specialty": "endocrine",
+  "diagnosis_known": false,
+  "patient": {
+    "name": "Jane Doe",
+    "age": 29,
+    "gender": "female",
+    "occupation": "graphic designer",
+    "height_cm": 163,
+    "weight_kg": 56,
+    "handedness": "right"
+  },
+  "facts": [
+    {
+      "id": "heart_racing",
+      "category": "presenting complaint",
+      "clinical": "palpitations",
+      "lay": "I've been feeling my heart racing a lot lately, especially over the last two months.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "unintentional weight loss",
+      "lay": "I've lost weight without trying, and it's been noticeable.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "heat_intolerance",
+      "category": "presenting complaint",
+      "clinical": "heat intolerance",
+      "lay": "I feel really hot and sweaty even when others are cold, it's uncomfortable.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "tremors",
+      "category": "presenting complaint",
+      "clinical": "tremors of the hands",
+      "lay": "My hands shake sometimes, and it's becoming a bit embarrassing.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "sleep_disturbance",
+      "category": "presenting complaint",
+      "clinical": "poor sleep quality",
+      "lay": "I've been sleeping badly, waking up a lot during the night.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "anxiety",
+      "category": "presenting complaint",
+      "clinical": "anxiety",
+      "lay": "I feel on edge a lot of the time, like I can't relax.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "no significant past medical history",
+      "lay": "I don't have any major health issues that I know of, just the usual things.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "no current medications",
+      "lay": "I'm not taking any medications right now.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "no known drug allergies",
+      "lay": "I don't have any known allergies to medications or anything else.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "no family history of thyroid disease",
+      "lay": "There's no history of thyroid issues in my family that I know of.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "non-smoker",
+      "lay": "I don't smoke at all.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "alcohol",
+      "category": "social history",
+      "clinical": "social drinker",
+      "lay": "I drink alcohol occasionally, maybe once or twice a week.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "work",
+      "category": "social history",
+      "clinical": "works as a graphic designer",
+      "lay": "I work as a graphic designer, mostly at my computer.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "home_life",
+      "category": "social history",
+      "clinical": "lives alone",
+      "lay": "I live alone in a small apartment.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "ideas_concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "concerned about symptoms",
+      "lay": "I'm really worried about these symptoms, I just want to feel normal again.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "expectations",
+      "category": "ideas, concerns, expectations",
+      "clinical": "hopes for a diagnosis",
+      "lay": "I hope to find out what's wrong with me and how to fix it.",
+      "importance": "key",
+      "added_by_ai": true
+    }
+  ],
+  "opening_line": "Hello, doctor.",
+  "personality": "anxious",
+  "generated": {
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  }
+}
