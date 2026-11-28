@@ -130,10 +130,11 @@ class PatientSession:
         if sound not in self.sounds:
             sound = ""
         replies = [t for t in self.history if t["role"] == "patient"]
-        if not DENIAL.search(reply):
-            order = [self.main_sound] + [s for s in _TRIGGERS if s != self.main_sound] if self.main_sound else _TRIGGERS
-            for candidate in order:
-                if candidate in self.sounds and _TRIGGERS[candidate].search(question):
+        denies = bool(DENIAL.search(reply))  # "No, no chest pain." - but "No, it's a dry cough." is not a denial
+        order = [self.main_sound] + [s for s in _TRIGGERS if s != self.main_sound] if self.main_sound else _TRIGGERS
+        for candidate in order:
+            if candidate in self.sounds and _TRIGGERS[candidate].search(question):
+                if candidate == self.main_sound or not denies:  # the main complaint can't be denied
                     return candidate  # even right after another sound: the doctor asked about it
         if self.main_sound and not sound and len(replies) >= SOUND_EVERY - 1:
             if self.main_sound not in [t.get("sound") for t in replies[-(SOUND_EVERY - 1):]]:

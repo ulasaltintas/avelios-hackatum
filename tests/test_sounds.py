@@ -164,6 +164,11 @@ class OtherSoundsTest(unittest.TestCase):
     def test_no_sound_when_the_answer_is_no(self):
         self.assertEqual([""], self.ask_all(KNEE_CASE, ["Any chest pain?"], reply="No, no chest pain."))
 
+    def test_main_complaint_sound_even_if_the_reply_starts_with_no(self):
+        # "Tell me about the cough." -> "No, it's completely dry." still coughs
+        self.assertEqual(["coughs"], self.ask_all(COUGH_CASE, ["Tell me about the cough."],
+                                                  reply="No, it's completely dry."))
+
     def test_main_sound_wins_when_several_fit(self):
         self.assertEqual(["burps"], self.ask_all(REFLUX_CASE, ["Does the heartburn hurt, is it painful?"]))
 
