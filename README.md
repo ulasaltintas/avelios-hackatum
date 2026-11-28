@@ -181,4 +181,4 @@ To write a case by hand, copy `cases/chest_pain_marcus.json`: each fact needs an
 - Ulaş Altıntaş
 - Barış Altıntaş
 - Aral Akus
-- Pengxuan Huang
+- Peter Huang
