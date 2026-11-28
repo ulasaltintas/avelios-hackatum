@@ -122,10 +122,11 @@ class App:
             raise ApiError("Unknown or expired session. Start a new conversation.", 404)
         return session
 
-    def _speak(self, session: PatientSession, text: str, emotion: str, want: bool, delivery: str = "") -> dict:
+    def _speak(self, session: PatientSession, text: str, emotion: str, want: bool, delivery: str = "",
+               sound: str = "") -> dict:
         if not (self.voice and want):
             return {}
-        spoken = self.voice.speak(text, session.case, session.persona, emotion, delivery)
+        spoken = self.voice.speak(text, session.case, session.persona, emotion, delivery, sound)
         session.cost_usd += spoken["cost_usd"]
         return {"audio_b64": base64.b64encode(spoken["audio"]).decode(), "audio_mime": spoken["mime"],
                 "tts_ms": spoken["ms"], "tts_cost": spoken["cost_usd"]}
@@ -261,10 +262,10 @@ class App:
         session.turn_ms.append(timings.get("first_audio", timings["total"]))  # what the student waited
         self._log({"time": time.time(), "session": session.id, "case": session.case["case_id"],
                    "persona": session.persona["persona_id"], "question": text, "reply": answer["reply"],
-                   "emotion": answer["emotion"], "delivery": answer["delivery"],
+                   "emotion": answer["emotion"], "delivery": answer["delivery"], "sound": answer.get("sound", ""),
                    "revealed": answer["revealed_fact_ids"], "jargon": answer["jargon"],
                    "timings_ms": timings, "cost_usd": round(cost, 6), "usage": answer["usage"]})
-        return {"transcript": text, "reply": answer["reply"], "emotion": answer["emotion"],
+        return {"transcript": text, "reply": answer["reply"], "emotion": answer["emotion"], "sound": answer.get("sound", ""),
                 "ending": answer["ending"], "facts_found": len(session.revealed),
                 "newly_revealed": len(answer["newly_revealed"]), "jargon": answer["jargon"],
                 "timings_ms": timings, "turn_cost_usd": cost, "session_cost_usd": session.cost_usd}
@@ -288,7 +289,8 @@ class App:
         answer = session.ask(text)
         timings["llm"] = answer["llm_ms"]
         cost += answer["cost_usd"]
-        spoken = self._speak(session, answer["reply"], answer["emotion"], body.get("speak", True), answer["delivery"])
+        spoken = self._speak(session, answer["reply"], answer["emotion"], body.get("speak", True), answer["delivery"],
+                             answer.get("sound", ""))
         if spoken:
             timings["tts"], cost = spoken.pop("tts_ms"), cost + spoken.pop("tts_cost")
         return {**self._finish(session, text, answer, timings, cost, started), **spoken}
@@ -313,12 +315,12 @@ class App:
         cancelled = threading.Event()  # set if the turn fails or the browser goes away
         gate = threading.Lock()        # makes "deliver the answer" vs "cancel the turn" one-or-the-other
 
-        def speak(seq: int, words: str, emotion: str, delivery: str) -> None:
+        def speak(seq: int, words: str, emotion: str, delivery: str, sound: str = "") -> None:
             if cancelled.is_set():
                 return  # nobody will hear it: don't spend on it
             try:
                 with _traced(session):
-                    spoken = self.voice.speak(words, session.case, session.persona, emotion, delivery)
+                    spoken = self.voice.speak(words, session.case, session.persona, emotion, delivery, sound)
                 events.put(("audio", seq, words, emotion, spoken))
             except Exception as err:  # noqa: BLE001 - reported to the browser below
                 events.put(("error", err))
@@ -333,11 +335,14 @@ class App:
                 return
             emotion, emotion_done = partial_field(so_far, "emotion")
             delivery, delivery_done = partial_field(so_far, "delivery")
+            sound, _ = partial_field(so_far, "sound")  # written before the reply, so it is complete by now
             reply, _ = partial_field(so_far, "reply")
             sentence = first_sentence(reply) if (reply and emotion_done and delivery_done) else None
             if sentence and not DOCTOR_QUESTIONS.search(sentence):  # never speak a doctor's question early
-                first.update(text=sentence, emotion=emotion if emotion in EMOTIONS else "neutral", delivery=delivery)
-                self.turn_pool.submit(speak, 0, sentence, first["emotion"], delivery)
+                sound = "" if session.closing else session.usable_sound(sound, text, sentence)  # same check as the final answer
+                first.update(text=sentence, emotion=emotion if emotion in EMOTIONS else "neutral", delivery=delivery,
+                             sound=sound)
+                self.turn_pool.submit(speak, 0, sentence, first["emotion"], delivery, sound)
 
         def think() -> None:
             try:
@@ -385,7 +390,8 @@ class App:
                             self.turn_pool.submit(speak, 1, rest, answer["emotion"], answer["delivery"])
                     else:  # one-sentence reply: speak it all
                         expected = 1
-                        self.turn_pool.submit(speak, 0, reply, answer["emotion"], answer["delivery"])
+                        self.turn_pool.submit(speak, 0, reply, answer["emotion"], answer["delivery"],
+                                              answer.get("sound", ""))
                 elif event[0] == "audio":
                     ready[event[1]] = event
                 while emitted in ready:  # send audio strictly in order
