@@ -325,19 +325,20 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     <div className="bg-aurora flex h-screen flex-col">
       {scoring && <ReportProgress progress={reportProgress} />}
       <header className="border-b border-white/10">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
-          <div className="min-w-0">
-            <h1 className="truncate text-lg font-semibold">
+        {/* Wraps instead of cutting off: on narrow screens the buttons move below the patient's details. */}
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8">
+          <div className="min-w-0 flex-1 basis-64">
+            <h1 className="text-lg font-semibold">
               {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : 'Finding your patient…'}
             </h1>
             {session && (
-              <p className="truncate text-sm text-white/50">
+              <p className="text-sm text-white/50">
                 {carer ? `You are talking to the ${session.speaker}` : 'You are talking to the patient'} ·{' '}
                 {session.persona.label} · <span className={speaking ? 'text-mint' : ''}>{EMOJI[emotion] ?? '😐'}</span>
               </p>
             )}
           </div>
-          <div className="flex shrink-0 gap-2">
+          <div className="flex shrink-0 flex-wrap gap-2">
             <div role="group" aria-label="View" className="flex rounded-full border border-white/15 p-0.5">
               {(['chat', 'orb'] as const).map((v) => (
                 <button
