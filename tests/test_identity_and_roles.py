@@ -89,7 +89,7 @@ class PatientStaysThePatient(unittest.TestCase):
     def test_prompt_forbids_the_doctors_role(self):
         prompt = build_system_prompt(CASES["chest_pain_marcus"], PERSONAS["chatty"])
         self.assertIn("never ask what\n   brings them in", prompt)
-        self.assertIn("Not great, to be honest", prompt)
+        self.assertIn('small talk ("How are you?"), answer briefly and honestly', prompt)  # in fresh words, no stock line
 
     def test_streamed_reply_never_speaks_the_doctors_question(self):
         FakeOpenAI.calls = []

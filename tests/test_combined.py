@@ -120,6 +120,29 @@ class EndingTests(unittest.TestCase):
         self.assertEqual(GOODBYE_NOTE, msgs[-2]["content"])
 
 
+class VarietyTests(unittest.TestCase):
+    def test_same_patient_differs_between_sessions(self):
+        case, persona = DATASET["RES0001"], PERSONAS["anxious"]
+        prompts = {PatientSession(case, persona, MockBrain()).system_prompt for _ in range(12)}
+        self.assertGreater(len(prompts), 6)  # each consultation gets its own "today"
+        self.assertTrue(all("TODAY" in p and case["facts"][0]["lay"] in p for p in prompts))  # facts unchanged
+        self.assertNotIn("Not great, to be honest", next(iter(prompts)))  # no stock answer to copy
+
+    def test_patient_replies_at_temperature_0_9(self):
+        from vip.patient import OpenAIBrain
+        sent = {}
+
+        class Client:
+            def chat_json(self, model, messages, name, schema, temperature, max_tokens=None):
+                sent["t"] = temperature
+                return {"reply": "Hi.", "emotion": "neutral", "revealed_fact_ids": [], "new_details": [],
+                        "ending": False, "delivery": ""}, {}
+
+        session = PatientSession(DATASET["RES0001"], PERSONAS["anxious"], OpenAIBrain(Client(), "gpt-4o-mini"))
+        session.ask("How are you doing?")
+        self.assertEqual(0.9, sent["t"])
+
+
 class ServerTests(unittest.TestCase):
     def test_real_cases_difficulty_and_lock(self):
         server = start(make_server(replace(get_settings(), api_key="", port=0)))

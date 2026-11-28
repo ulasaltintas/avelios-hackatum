@@ -7,6 +7,7 @@ MockBrain    - offline stand-in used when no API key is set, so the app, the
 """
 from __future__ import annotations
 
+import random
 import re
 import threading
 import time
@@ -15,7 +16,7 @@ import uuid
 from .config import Settings, chat_cost
 from .jargon import find_jargon
 from .openai_api import OpenAIClient
-from .prompts import EMOTIONS, GOODBYE_NOTE, TURN_SCHEMA, build_system_prompt, memory_note
+from .prompts import EMOTIONS, GOODBYE_NOTE, TURN_SCHEMA, build_system_prompt, memory_note, today_note
 
 
 # Questions only the doctor asks. If the model slips into the doctor's role, these sentences are removed.
@@ -96,7 +97,8 @@ class PatientSession:
         self.persona = persona
         self.brain = brain
         self.difficulty = difficulty
-        self.system_prompt = build_system_prompt(case, persona, difficulty)
+        # Each consultation gets its own small circumstances, so the same patient never sounds the same twice.
+        self.system_prompt = f"{build_system_prompt(case, persona, difficulty)}\n\n{today_note(random.Random())}"
         self.closing = False            # this turn answers the doctor's goodbye
         self.ended = False              # the consultation is over: no more questions
         self.history: list[dict] = []   # {"role": "doctor"|"patient", "text", "emotion"?}
@@ -204,7 +206,7 @@ class PatientSession:
 
 
 class OpenAIBrain:
-    def __init__(self, client: OpenAIClient, model: str, temperature: float = 0.7):
+    def __init__(self, client: OpenAIClient, model: str, temperature: float = 0.9):
         self.client = client
         self.model = model
         self.temperature = temperature
