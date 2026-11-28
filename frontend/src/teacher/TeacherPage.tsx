@@ -18,7 +18,6 @@ type Case = {
   case_id: string
   diagnosis: string
   personality?: string
-  difficulty?: string
   patient: { name: string; age: number; gender: string; occupation?: string }
   speaker?: string
   carer?: { name: string; relation: string }
@@ -46,7 +45,7 @@ async function post<T>(path: string, body: unknown): Promise<T> {
 
 export default function TeacherPage() {
   const [prompt, setPrompt] = useState('')
-  const [form, setForm] = useState({ name: '', age: '', gender: '', personality: '', difficulty: '' })
+  const [form, setForm] = useState({ name: '', age: '', gender: '', personality: '' })
   const [draftId, setDraftId] = useState<string | null>(null)
   const [draft, setDraft] = useState<Case | null>(null)
   const [checks, setChecks] = useState<Check[]>([])
@@ -143,12 +142,6 @@ export default function TeacherPage() {
                   <option key={x} value={x}>{x ? `Personality: ${x.replace('_', ' ')}` : 'Personality: from text'}</option>
                 ))}
               </select>
-              <select className={field} value={form.difficulty} onChange={(e) => setForm({ ...form, difficulty: e.target.value })}>
-                <option value="">Difficulty: realistic</option>
-                <option value="gentle">Gentle</option>
-                <option value="realistic">Realistic</option>
-                <option value="challenging">Challenging</option>
-              </select>
               <button
                 onClick={() => (prompt.trim() ? write(false) : setPrompt(EXAMPLE))}
                 disabled={!!busy}
@@ -170,7 +163,7 @@ export default function TeacherPage() {
                       {p.name} · {p.age} · {p.gender}
                     </h2>
                     <p className="text-sm text-white/60">
-                      {[p.occupation, draft.personality?.replace('_', ' '), draft.difficulty,
+                      {[p.occupation, draft.personality?.replace('_', ' '),
                         draft.carer ? `${draft.carer.name} (${draft.carer.relation}) answers for them` : null]
                         .filter(Boolean).join(' · ')}
                     </p>
