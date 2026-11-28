@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VIP - Virtual Interview Patient</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-cyan-50 text-slate-800 antialiased">
+<div class="blob blob-a" aria-hidden="true"></div>
+<div class="blob blob-b" aria-hidden="true"></div>
+
+<header class="relative z-10 mx-auto flex max-w-6xl items-center justify-between px-4 py-5">
+  <div class="flex items-center gap-3">
+    <div class="logo">🩺</div>
+    <div>
+      <h1 class="text-lg font-extrabold tracking-tight">VIP</h1>
+      <p class="-mt-1 text-xs text-slate-500">Virtual Interview Patient</p>
+    </div>
+  </div>
+  <span id="mode" class="mode-badge">connecting...</span>
+</header>
+
+<main class="relative z-10 mx-auto max-w-6xl px-4 pb-16">
+
+  <!-- ============================== SETUP ============================== -->
+  <section id="setup" class="fade-up mx-auto max-w-3xl">
+    <div class="mb-8 text-center">
+      <h2 class="headline">Meet a new patient</h2>
+      <p class="mt-3 text-slate-500">Every consultation is a new person with their own story. Take their history,
+        then see what you found and what you missed.</p>
+    </div>
+    <div class="glass space-y-7 p-6 sm:p-8">
+      <div>
+        <h3 class="section-label">Area of medicine</h3>
+        <div id="specialties" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div>
+        <h3 class="section-label">Personality</h3>
+        <div id="personas" class="grid grid-cols-2 gap-3 sm:grid-cols-5"></div>
+        <p id="persona-desc" class="mt-3 min-h-10 text-sm text-slate-500"></p>
+      </div>
+      <label class="flex cursor-pointer items-center gap-3 text-sm font-medium text-slate-600">
+        <input type="checkbox" id="speak" class="toggle-input" checked>
+        <span class="toggle" aria-hidden="true"></span>
+        Patient speaks out loud
+      </label>
+      <div id="next-patient" class="next-patient" hidden>
+        <div id="np-avatar" class="np-avatar">?</div>
+        <div class="min-w-0 flex-1">
+          <p class="text-xs font-bold uppercase tracking-wide text-slate-500">Your next patient</p>
+          <p id="np-text" class="font-semibold text-slate-800"></p>
+          <p class="text-xs text-slate-500">Their condition, story and mood are created only when you click Generate.</p>
+        </div>
+        <button id="np-reroll" type="button" class="btn-ghost shrink-0">🎲 Someone else</button>
+      </div>
+      <button id="start" class="btn-primary w-full" disabled>✨ Generate this patient and start</button>
+      <p id="mock-note" class="note" hidden>
+        <b>Mock mode:</b> no API key is set, so the patient is a simple offline stand-in (one of two built-in cases
+        under a new name) and your browser's own speech is used. Chrome or Edge work best. Add your key to
+        <code>.env</code> and restart for real, freshly generated patients.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================ GENERATING =========================== -->
+  <div id="generating" class="overlay" hidden>
+    <div class="text-center">
+      <div class="gen-orb mx-auto"><span>🧑‍⚕️</span></div>
+      <p id="gen-text" class="mt-8 text-lg font-semibold text-indigo-700">Choosing a condition...</p>
+      <p class="mt-1 text-sm text-slate-500">A new patient takes a few seconds to write.</p>
+    </div>
+  </div>
+
+  <!-- =============================== TALK ============================== -->
+  <section id="talk" class="fade-up grid gap-6 lg:grid-cols-[300px_1fr]" hidden>
+    <aside class="glass h-fit p-6 text-center lg:sticky lg:top-6">
+      <div id="avatar-wrap" class="avatar-wrap mx-auto">
+        <div id="avatar" class="avatar">?</div>
+      </div>
+      <div id="emotion" class="emotion-badge mt-5">😐 neutral</div>
+      <h2 id="patient-name" class="mt-4 text-xl font-bold"></h2>
+      <p id="patient-meta" class="text-sm text-slate-500"></p>
+      <div id="patient-tags" class="mt-4 flex flex-wrap justify-center gap-2"></div>
+      <div class="mt-6 grid grid-cols-3 gap-2">
+        <div class="mini-stat"><b id="stat-q">0</b><span>questions</span></div>
+        <div class="mini-stat"><b id="stat-f">0</b><span>facts found</span></div>
+        <div class="mini-stat"><b id="stat-t">-</b><span>avg reply</span></div>
+      </div>
+      <p id="cost" class="mt-3 text-xs text-slate-400"></p>
+    </aside>
+
+    <div class="glass flex h-[78vh] min-h-[520px] flex-col overflow-hidden">
+      <div id="log" class="flex-1 space-y-4 overflow-y-auto p-5 sm:p-6" aria-live="polite"></div>
+      <div id="timings" class="flex flex-wrap gap-2 px-6 pb-2 text-xs"></div>
+      <div id="leaving" class="leaving" hidden>👋 The patient is leaving. Preparing your results...</div>
+      <div class="space-y-3 border-t border-slate-100 bg-white/60 p-4 sm:p-5">
+        <div class="flex items-center gap-3">
+          <button id="talk-btn" class="mic-btn" aria-label="Hold to talk">🎙️</button>
+          <form id="text-form" class="flex flex-1 gap-2">
+            <input id="text-input" class="input" autocomplete="off"
+                   placeholder="Hold the mic (or Space) to talk, or type here...">
+            <button type="submit" class="btn-send">Send</button>
+          </form>
+        </div>
+        <div class="flex items-center justify-between gap-4 text-xs text-slate-400">
+          <span>Hold 🎙️ or Space to talk · talking interrupts the patient · say goodbye to finish</span>
+          <button id="end" class="shrink-0 font-semibold text-rose-500 transition hover:text-rose-700">End consultation</button>
+        </div>
+        <p id="error" class="text-sm font-medium text-rose-600" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= RESULTS ============================= -->
+  <section id="results" class="fade-up mx-auto max-w-4xl space-y-6" hidden>
+    <div class="text-center">
+      <p class="text-5xl">🎉</p>
+      <h2 class="headline mt-2">Consultation complete</h2>
+      <p id="res-patient" class="mt-2 text-slate-500"></p>
+    </div>
+    <div class="glass grid grid-cols-2 gap-4 p-6 sm:grid-cols-4">
+      <div id="ring-key" class="ring-stat"></div>
+      <div id="ring-all" class="ring-stat"></div>
+      <div class="big-stat"><b id="res-q">0</b><span>questions asked</span></div>
+      <div class="big-stat"><b id="res-t">-</b><span>avg reply time</span></div>
+    </div>
+    <div id="missed"></div>
+    <div class="glass p-6">
+      <div class="flex items-center justify-between gap-4">
+        <h3 class="text-lg font-bold">🔍 The diagnosis</h3>
+        <button id="reveal" class="btn-ghost">Reveal</button>
+      </div>
+      <p id="diagnosis" class="diagnosis mt-3 text-slate-700">Think about what you'd suspect first, then reveal it.</p>
+    </div>
+    <div id="feedback" class="space-y-6"></div>
+    <div class="glass p-6">
+      <h3 class="mb-4 text-lg font-bold">📋 Facts by section</h3>
+      <div id="categories" class="space-y-5"></div>
+    </div>
+    <button id="again" class="btn-primary w-full">✨ Meet another patient</button>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

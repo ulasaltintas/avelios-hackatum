@@ -43,20 +43,116 @@ It knows the whole case but **reveals facts only when asked**, in lay language (
 
 ## Our Idea
 
-_TODO: What we're building and why._
+We don't train a model. An LLM plays the patient, grounded every turn in three inputs:
+
+1. **A case file**: every medical fact about the patient, each with clinical wording and the everyday words
+   the patient would use. **Every consultation gets a newly generated patient**: the setup screen shows the
+   next patient's name, age and sex (picked in code, free, with a 🎲 button for someone else). Nothing is
+   generated in the background: only when you click Generate does the code pick one of ~45 common conditions
+   that fits that person (and the chosen area of medicine), and the
+   LLM writes the history by filling in a fixed form (`vip/generator.py`): one slot per piece of history
+   (onset, severity, duration, smoking, alcohol, ...), so facts can't be bundled and the number of facts is
+   right by design. Each draft is checked in code (required slots filled, 6-10 key facts, numbers kept in
+   the patient's wording, no diagnosis give-aways) and reviewed by the LLM for contradictions and misleading
+   features; a failing draft is rewritten with the problems listed, up to 3 attempts, and the draft that is
+   kept is always reviewed. This takes roughly 10-30 seconds after clicking Generate. Generated
+   cases are saved to `logs/patients/` (with any remaining issues under `quality`). The diagnosis is kept for
+   feedback but never shown to the patient LLM.
+2. **A personality** (`personas/*.json`): anxious, chatty, downplayer or matter-of-fact. Any personality works
+   with any case, so the same disease can be played by different patients.
+3. **A memory of what it has already said**: the facts revealed so far (tracked by fact id) and any small
+   details it made up, so it stays consistent 15 minutes in.
+
+Each reply comes back as JSON (`reply`, `emotion`, `revealed_fact_ids`). The emotion drives the voice
+("anxious: slightly fast, a bit shaky"), and the revealed ids let us score the student's history-taking
+afterwards without guessing.
+
+```
+Student speaks -> speech-to-text -> patient brain (LLM) -> emotional text-to-speech -> student hears
+                                       ^ case file + personality + what it already said
+```
+
+The datasets (Fareez OSCE, PriMock57, ...) are used offline: to build case files (`scripts/extract_cases.py`)
+and to test the patient against real interviews (`scripts/replay_test.py`).
 
 ## Tech Stack
 
-_TODO_
+- **Python 3.10+, standard library only.** No `pip install`: the server, the OpenAI calls and the tests all
+  use the standard library.
+- **OpenAI API:** a chat model with JSON-schema output for the patient (default `gpt-4o-mini`),
+  `gpt-4o-mini-transcribe` for speech-to-text, `gpt-4o-mini-tts` for the emotional voice.
+- **Browser UI:** HTML + vanilla JS, styled with Tailwind (loaded from a CDN, so the page needs internet for
+  full styling) plus custom CSS animations. Push-to-talk (hold the mic or Space), with a text fallback.
+- **Mock mode:** with no API key the app still runs: a simple offline keyword-matching patient (one of the two
+  bundled cases under a new name), plus the browser's own speech recognition and voice (Chrome or Edge).
+  Useful for testing the flow for free.
 
 ## Getting Started
 
 ```bash
 git clone https://github.com/ulasaltintas/avelios-hackatum.git
 cd avelios-hackatum
+python run.py            # then open http://127.0.0.1:8000
 ```
 
-_TODO: Setup / run instructions._
+Without an API key this starts in **mock mode**. For the real patient:
+
+1. Copy `.env.example` to `.env` (git ignores `.env`, so your key is never committed).
+2. Put your key after `OPENAI_API_KEY=`.
+3. Restart `python run.py`. The badge in the top-right corner switches from "mock mode" to "OpenAI".
+
+`python run.py --mock` forces mock mode even when a key is set, so nothing is spent.
+
+### Using it
+
+Pick an area of medicine (or "Surprise me") and a personality (or a random one), press **Generate a patient
+and start**, then hold the mic (or Space) while you speak, or type. Talking while the patient speaks
+interrupts them. To cut the wait, the reply is streamed: the first sentence is sent to the voice as soon as
+it is written, while the rest is still being generated, and the pieces play one after another in the same
+bubble. The avatar's colour and badge follow the patient's emotion. Under the chat you see the
+latency of each step (hearing, thinking, voice). When you close the consultation ("take care, goodbye"),
+the patient says goodbye and the results open by themselves; **End consultation** does the same at any time.
+Results show which facts you uncovered, the key ones you missed, the diagnosis (hidden until you reveal it),
+with each fact checked against the transcript when the talk ends: ✓ fully said (with the patient's quote),
+◐ partly said (half credit, with what is missing), ✗ never came up. Quotes are verified in code, so the
+checker cannot invent evidence. In mock mode the patient's own live tracking is used instead.
+With an API key you also get written feedback with the structured history you took. Every turn is logged to
+`logs/turns.jsonl`, and every results screen (scores, feedback and the full conversation) is saved to
+`logs/results/`.
+
+### Tools
+
+| Command | What it does | Cost |
+|---|---|---|
+| `python -m unittest discover -s tests -v` | Offline tests, including the full OpenAI path against a fake API | free |
+| `python scripts/extract_cases.py --dry-run` | Estimates the cost of turning all Fareez transcripts into cases | free |
+| `python scripts/extract_cases.py --ids CAR0002 RES0005` | Creates case files in `cases/generated/` (marked unreviewed) | ~$0.002 each |
+| `python scripts/replay_test.py --case chest_pain_marcus` | Asks the patient the real doctor's questions from CAR0001 and reports contradictions, invented facts, over-sharing, jargon and latency to `reports/` | ~$0.05 |
+| `python scripts/replay_test.py --all-generated --limit 5` | Same for several generated cases | ~$0.1-0.3 |
+
+Costs are approximate list prices for `gpt-4o-mini`; check https://openai.com/api/pricing and edit
+`vip/config.py` if they change. The scripts expect the datasets in `D:\Avelios Dataset` (set
+`VIP_DATASET_DIR` in `.env` otherwise).
+
+### Project layout
+
+```
+run.py              start the server
+vip/                patient session, patient generator, prompts, OpenAI client, voice, feedback, web server
+web/                browser UI
+cases/              case files (asthma_daniel from the text-prototype branch, chest_pain_marcus from Fareez CAR0001)
+cases/generated/    cases created by scripts/extract_cases.py
+personas/           personalities
+scripts/            case extraction and replay testing
+tests/              offline tests
+```
+
+### Writing a new case
+
+Copy `cases/chest_pain_marcus.json`. Each fact needs a unique `id`, a `category` (presenting complaint,
+negatives, past medical history, medication, allergies, family history, social history, or ideas, concerns,
+expectations), the `clinical` truth and the `lay` wording. Mark the 5-10 facts that matter most for the
+diagnosis as `"importance": "key"`. `keywords` are optional and only help mock mode.
 
 ## Team
 
