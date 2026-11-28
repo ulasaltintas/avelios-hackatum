@@ -1,0 +1,112 @@
+{
+  "case_id": "ACMQ043",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#43",
+  "reviewed": false,
+  "source": "ACMQ043 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "mild_fever_duration",
+    "dark_urine"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Active chronic hepatitis B infection",
+  "diagnosis_source": "stated",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Fatima",
+    "age": "47 years",
+    "gender": "female",
+    "occupation": "nursing assistant"
+  },
+  "opening_line": "I've been feeling really tired and unwell lately.",
+  "facts": [
+    {
+      "id": "generalized_fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Generalized fatigue lasting for 3 weeks.",
+      "lay": "I've been feeling generalized fatigue for 3 weeks.",
+      "source_quote": "a 3-week history of generalized fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain present.",
+      "lay": "I've been having abdominal pain.",
+      "source_quote": "abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "location",
+        "severity"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea present.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes mellitus.",
+      "lay": "I have a history of type 2 diabetes.",
+      "source_quote": "history of type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "chronic condition"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Consumes 1–2 beers daily.",
+      "lay": "I drink 1 to 2 beers daily.",
+      "source_quote": "Consumes 1–2 beers daily",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travels abroad.",
+      "lay": "I haven't traveled abroad recently.",
+      "source_quote": "No recent travels abroad",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "ACMQ006",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#6",
+  "reviewed": false,
+  "source": "ACMQ006 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Pes anserine bursitis",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Rebecca",
+    "age": "23 years",
+    "gender": "female",
+    "occupation": "warehouse worker"
+  },
+  "opening_line": "I've been having knee pain since yesterday.",
+  "facts": [
+    {
+      "id": "knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute knee pain onset.",
+      "lay": "My knee pain started yesterday.",
+      "source_quote": "started yesterday",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "onset",
+        "acute"
+      ]
+    },
+    {
+      "id": "knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Knee pain has been worsening since onset.",
+      "lay": "The pain has been steadily worsening.",
+      "source_quote": "has been steadily worsening",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "duration",
+        "worsening"
+      ]
+    },
+    {
+      "id": "knee_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the medial aspect of the tibia just inferior to the patella.",
+      "lay": "The pain is over the medial aspect of my tibia just below the kneecap.",
+      "source_quote": "over the medial aspect of the tibia just inferior to the patella",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "location",
+        "medial aspect"
+      ]
+    },
+    {
+      "id": "recent_volleyball_activity",
+      "category": "presenting complaint",
+      "clinical": "Recent participation in volleyball with repetitive pivoting and twisting movements.",
+      "lay": "I recently joined a volleyball team and played a lot.",
+      "source_quote": "recent participation in volleyball involving repetitive pivoting and twisting movements",
+      "importance": "supporting",
+      "keywords": [
+        "volleyball",
+        "activity",
+        "pivoting"
+      ]
+    },
+    {
+      "id": "weight_loss_attempt",
+      "category": "presenting complaint",
+      "clinical": "Recent attempt at weight loss.",
+      "lay": "I've been trying to lose weight recently.",
+      "source_quote": "Recent weight loss attempt",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "attempt",
+        "health"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies any fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_recent_injuries",
+      "category": "negatives",
+      "clinical": "No recent injuries reported.",
+      "lay": "I haven't had any recent injuries.",
+      "source_quote": "Denies any recent injuries",
+      "importance": "supporting",
+      "keywords": [
+        "injuries",
+        "recent",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling of the knee reported.",
+      "lay": "There's no swelling in my knee.",
+      "source_quote": "Denies swelling or discoloration of the knee",
+      "importance": "supporting",
+      "keywords": [
+        "swelling",
+        "knee",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_previous_complaints",
+      "category": "negatives",
+      "clinical": "No previous similar complaints reported.",
+      "lay": "I've never had similar complaints before.",
+      "source_quote": "Denies previous similar complaints",
+      "importance": "supporting",
+      "keywords": [
+        "previous complaints",
+        "history",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

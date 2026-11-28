@@ -1,0 +1,156 @@
+{
+  "case_id": "ACMQ037",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#37",
+  "reviewed": false,
+  "source": "ACMQ037 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Osteoclastoma",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Callum",
+    "age": "24 years",
+    "gender": "male",
+    "occupation": "Engineer"
+  },
+  "opening_line": "I've been having a lot of pain in my left knee.",
+  "facts": [
+    {
+      "id": "left_knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing pain and swelling of the left knee over 2 months.",
+      "lay": "I've had increasing pain and swelling of my left knee for 2 months.",
+      "source_quote": "increasing pain and swelling of the left knee over 2 months.",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "swelling",
+        "duration",
+        "onset",
+        "severity"
+      ]
+    },
+    {
+      "id": "left_knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Describes the pain as severe enough to awaken him from sleep.",
+      "lay": "The pain is severe enough to wake me up at night.",
+      "source_quote": "Describes the pain as severe enough to awaken him from sleep on several occasions.",
+      "importance": "key",
+      "keywords": [
+        "pain severity",
+        "awaken from sleep",
+        "night pain"
+      ]
+    },
+    {
+      "id": "no_ibuprofen_relief",
+      "category": "presenting complaint",
+      "clinical": "Tried taking ibuprofen with no relief.",
+      "lay": "I tried taking ibuprofen, but it didn't help.",
+      "source_quote": "States he tried taking ibuprofen with no relief.",
+      "importance": "key",
+      "keywords": [
+        "medication",
+        "ibuprofen",
+        "pain relief"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "significant illnesses"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fevers.",
+      "lay": "I haven't had any recent fevers.",
+      "source_quote": "Denies recent fevers.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "recent illness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_knee_trauma",
+      "category": "negatives",
+      "clinical": "Denies trauma to the knee.",
+      "lay": "I haven't had any trauma to my knee.",
+      "source_quote": "Denies trauma to the knee.",
+      "importance": "supporting",
+      "keywords": [
+        "knee trauma",
+        "injury"
+      ]
+    },
+    {
+      "id": "no_previous_episodes",
+      "category": "negatives",
+      "clinical": "Denies previous similar episodes.",
+      "lay": "I've never had similar episodes before.",
+      "source_quote": "Denies previous similar episodes.",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

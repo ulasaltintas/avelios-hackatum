@@ -1,0 +1,106 @@
+{
+  "case_id": "ACMQ130",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#130",
+  "reviewed": false,
+  "source": "ACMQ130 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Biliary atresia",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Patricia",
+    "age": "4 weeks",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "She's been getting more yellow in her eyes and skin.",
+  "facts": [
+    {
+      "id": "yellowing_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing jaundice over 2 weeks.",
+      "lay": "I've noticed she's been getting more yellow for 2 weeks.",
+      "source_quote": "increasing yellowing of her eyes and skin for 2 weeks",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "yellowing",
+        "eyes",
+        "skin",
+        "duration"
+      ]
+    },
+    {
+      "id": "pale_stools",
+      "category": "presenting complaint",
+      "clinical": "Pale stools indicative of possible liver dysfunction.",
+      "lay": "I've seen her stools becoming pale.",
+      "source_quote": "the baby's stools becoming pale",
+      "importance": "key",
+      "keywords": [
+        "pale stools",
+        "color",
+        "stool",
+        "liver",
+        "function"
+      ]
+    },
+    {
+      "id": "breastfeeding_history",
+      "category": "presenting complaint",
+      "clinical": "Switch from breastfeeding to formula due to jaundice concerns.",
+      "lay": "She was breastfed since birth but we switched to formula recently.",
+      "source_quote": "Initially breastfed since birth, the baby was switched to formula feeds recently due to parental concerns about breastfeeding causing jaundice",
+      "importance": "supporting",
+      "keywords": [
+        "breastfeeding",
+        "formula",
+        "switch",
+        "jaundice",
+        "feeding"
+      ]
+    },
+    {
+      "id": "normal_birth_history",
+      "category": "past medical history",
+      "clinical": "Uncomplicated vaginal delivery at term.",
+      "lay": "She was delivered vaginally at 38 weeks without complications.",
+      "source_quote": "delivered vaginally at 38 weeks' gestation without complications",
+      "importance": "supporting",
+      "keywords": [
+        "vaginal delivery",
+        "birth",
+        "complications",
+        "gestation",
+        "term"
+      ]
+    },
+    {
+      "id": "no_significant_postnatal_issues",
+      "category": "past medical history",
+      "clinical": "No significant postnatal issues reported.",
+      "lay": "She hasn't had any significant issues after birth.",
+      "source_quote": "No significant postnatal issues",
+      "importance": "supporting",
+      "keywords": [
+        "postnatal",
+        "issues",
+        "health",
+        "newborn",
+        "care"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

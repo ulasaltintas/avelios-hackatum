@@ -1,0 +1,101 @@
+{
+  "case_id": "ACMQ199",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#199",
+  "reviewed": false,
+  "source": "ACMQ199 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "fever_duration",
+    "chills",
+    "headache"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Pneumonia",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Margaret",
+    "age": "57 years",
+    "gender": "female",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "I've been feeling really unwell since my surgery.",
+  "facts": [
+    {
+      "id": "productive_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Productive cough lasting for the last 12 hours.",
+      "lay": "I've had a productive cough for the last 12 hours.",
+      "source_quote": "has had a productive cough for the last 12 hours.",
+      "importance": "key",
+      "keywords": [
+        "productive cough",
+        "duration",
+        "symptom"
+      ]
+    },
+    {
+      "id": "right_chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Right-sided chest pain that increases on inspiration.",
+      "lay": "I've got right-sided chest pain that gets worse when I breathe in.",
+      "source_quote": "She mentions right-sided chest pain that increases on inspiration.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "right side",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "hypotension_post_op",
+      "category": "past medical history",
+      "clinical": "Episode of hypotension post-operation resolved with IV fluids.",
+      "lay": "I had an episode of low blood pressure after the operation.",
+      "source_quote": "She also had an episode of hypotension post-operation that was resolved with IV fluids.",
+      "importance": "supporting",
+      "keywords": [
+        "hypotension",
+        "post-operation",
+        "IV fluids"
+      ]
+    },
+    {
+      "id": "abdominal_hysterectomy",
+      "category": "past medical history",
+      "clinical": "History of abdominal hysterectomy 16 years ago.",
+      "lay": "I had an abdominal hysterectomy 16 years ago.",
+      "source_quote": "she had an abdominal hysterectomy 16 years ago.",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal hysterectomy",
+        "history",
+        "surgery"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "17-year history of smoking one pack of cigarettes daily.",
+      "lay": "I've been smoking one pack of cigarettes daily for 17 years.",
+      "source_quote": "History of smoking one pack of cigarettes daily for 17 years.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

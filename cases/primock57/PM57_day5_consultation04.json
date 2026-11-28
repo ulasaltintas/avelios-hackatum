@@ -1,0 +1,142 @@
+{
+  "case_id": "PM57_day5_consultation04",
+  "source_transcript": "data/primock57/transcripts/day5_consultation04.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation04 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "contraceptive_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "abdominal pain",
+  "diagnosis_source": "inferred",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Ines",
+    "age": "23 years",
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I'm having really bad tummy ache.",
+  "facts": [
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal pain.",
+      "lay": "I started having tummy ache a few days ago.",
+      "source_quote": "Few days ago, I was all well, was being well.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "onset",
+        "when did it start"
+      ]
+    },
+    {
+      "id": "abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of abdominal pain.",
+      "lay": "It's in my lower abdomen.",
+      "source_quote": "It's like, lower. In my lower abdomen.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "abdomen",
+        "where is the pain"
+      ]
+    },
+    {
+      "id": "abdominal_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of abdominal pain.",
+      "lay": "The pain is constant and getting worse.",
+      "source_quote": "It is getting worse.",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "constant",
+        "worsening"
+      ]
+    },
+    {
+      "id": "abdominal_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of abdominal pain.",
+      "lay": "I would rate the pain as an eight.",
+      "source_quote": "It may be a eight.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "pain scale",
+        "how bad is the pain"
+      ]
+    },
+    {
+      "id": "vaginal_bleeding",
+      "category": "presenting complaint",
+      "clinical": "Presence of vaginal bleeding.",
+      "lay": "I have light vaginal bleeding.",
+      "source_quote": "I have, like, vaginal sometime bleeding.",
+      "importance": "key",
+      "keywords": [
+        "vaginal bleeding",
+        "light bleeding",
+        "menstrual history"
+      ]
+    },
+    {
+      "id": "constipation_history",
+      "category": "presenting complaint",
+      "clinical": "History of constipation.",
+      "lay": "I was constipated for a week last week.",
+      "source_quote": "Like, I was constipated for a week.",
+      "importance": "supporting",
+      "keywords": [
+        "constipation",
+        "bowel habits",
+        "last week"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Presence of nausea.",
+      "lay": "I feel nauseated but I don't vomit.",
+      "source_quote": "I get nauseated, but I don't vomit.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "last_period",
+      "category": "presenting complaint",
+      "clinical": "Timing of last menstrual period.",
+      "lay": "My last period was about two weeks ago.",
+      "source_quote": "My um, last month , two weeks ago.",
+      "importance": "supporting",
+      "keywords": [
+        "last period",
+        "menstrual cycle",
+        "LMP"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies except amoxicillin.",
+      "lay": "I have an allergy to amoxicillin.",
+      "source_quote": "Yeah, I have allergy, I have amoxicillin.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medications",
+        "amoxicillin"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true
+  }
+}

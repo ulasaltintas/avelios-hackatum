@@ -1,0 +1,97 @@
+{
+  "case_id": "ACMQ192",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#192",
+  "reviewed": false,
+  "source": "ACMQ192 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Acalculous cholecystitis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Elif",
+    "age": "67 years",
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling really confused lately.",
+  "facts": [
+    {
+      "id": "change_in_mental_status",
+      "category": "presenting complaint",
+      "clinical": "Altered mental status with confusion.",
+      "lay": "I've been feeling really confused lately.",
+      "source_quote": "recent change in mental status, characterized by increased confusion",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "mental status",
+        "cognition"
+      ]
+    },
+    {
+      "id": "inability_to_verbalize_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Difficulty in verbal communication of symptoms.",
+      "lay": "I can't seem to express what I'm feeling.",
+      "source_quote": "inability to verbalize her symptoms effectively",
+      "importance": "key",
+      "keywords": [
+        "verbalize",
+        "communication",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever indicating possible infection or inflammation.",
+      "lay": "I've had a fever of 102°F.",
+      "source_quote": "Fever of 102°F",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "infection"
+      ]
+    },
+    {
+      "id": "discomfort_right_upper_quadrant",
+      "category": "presenting complaint",
+      "clinical": "Tenderness in the right upper quadrant of the abdomen.",
+      "lay": "It hurts when they touch my right side.",
+      "source_quote": "Discomfort upon palpation in the right upper quadrant of the abdomen",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "right upper quadrant",
+        "palpation"
+      ]
+    },
+    {
+      "id": "chronic_illness_history",
+      "category": "past medical history",
+      "clinical": "History of chronic illness indicated by hospice care.",
+      "lay": "I've been in hospice care for a while now.",
+      "source_quote": "The patient is under hospice care",
+      "importance": "supporting",
+      "keywords": [
+        "hospice",
+        "chronic illness",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

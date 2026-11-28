@@ -1,0 +1,161 @@
+{
+  "case_id": "ACMQ145",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#145",
+  "reviewed": false,
+  "source": "ACMQ145 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "exertional heat stroke",
+  "diagnosis_source": "stated",
+  "specialty": "emergency",
+  "patient": {
+    "name": "Omar",
+    "age": "33 years",
+    "gender": "male",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been feeling really confused and hot lately.",
+  "facts": [
+    {
+      "id": "altered_mental_status",
+      "category": "presenting complaint",
+      "clinical": "Altered mental status due to heat exposure.",
+      "lay": "I've been feeling confused.",
+      "source_quote": "Altered mental status",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "mental status",
+        "cognition"
+      ]
+    },
+    {
+      "id": "high_fever",
+      "category": "presenting complaint",
+      "clinical": "High fever indicative of heat-related illness.",
+      "lay": "I've had a high fever.",
+      "source_quote": "High fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "heat"
+      ]
+    },
+    {
+      "id": "sweating",
+      "category": "presenting complaint",
+      "clinical": "Profuse sweating as a response to heat stress.",
+      "lay": "I've been sweating a lot.",
+      "source_quote": "Sweating",
+      "importance": "key",
+      "keywords": [
+        "sweating",
+        "perspiration",
+        "heat"
+      ]
+    },
+    {
+      "id": "minimal_muscle_tone",
+      "category": "presenting complaint",
+      "clinical": "Minimal muscle tone observed in heat stroke.",
+      "lay": "I feel really weak and my muscles are not responding well.",
+      "source_quote": "Minimal muscle tone",
+      "importance": "supporting",
+      "keywords": [
+        "muscle tone",
+        "weakness",
+        "exertion"
+      ]
+    },
+    {
+      "id": "incoherence",
+      "category": "presenting complaint",
+      "clinical": "Incoherence as a symptom of altered mental status.",
+      "lay": "I've been incoherent at times.",
+      "source_quote": "Incoherence",
+      "importance": "supporting",
+      "keywords": [
+        "incoherence",
+        "speech",
+        "communication"
+      ]
+    },
+    {
+      "id": "appendectomy_history",
+      "category": "past medical history",
+      "clinical": "Recent appendectomy may contribute to overall health status.",
+      "lay": "I recently had an appendectomy.",
+      "source_quote": "Recently underwent appendectomy",
+      "importance": "supporting",
+      "keywords": [
+        "surgery",
+        "appendectomy",
+        "medical history"
+      ]
+    },
+    {
+      "id": "schizophrenia_controlled",
+      "category": "past medical history",
+      "clinical": "Schizophrenia well controlled with haloperidol.",
+      "lay": "I have schizophrenia, but it's controlled with medication.",
+      "source_quote": "Well controlled with haloperidol",
+      "importance": "supporting",
+      "keywords": [
+        "schizophrenia",
+        "medication",
+        "mental health"
+      ]
+    },
+    {
+      "id": "epilepsy_medication",
+      "category": "past medical history",
+      "clinical": "Epilepsy managed with phenytoin.",
+      "lay": "I take phenytoin for my epilepsy.",
+      "source_quote": "Taking phenytoin",
+      "importance": "supporting",
+      "keywords": [
+        "epilepsy",
+        "medication",
+        "seizures"
+      ]
+    },
+    {
+      "id": "anxiety_hyperthyroidism_medication",
+      "category": "past medical history",
+      "clinical": "Anxiety and hyperthyroidism managed with propranolol.",
+      "lay": "I'm on propranolol for anxiety and hyperthyroidism.",
+      "source_quote": "On propranolol",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "hyperthyroidism",
+        "medication"
+      ]
+    },
+    {
+      "id": "no_substance_use",
+      "category": "social history",
+      "clinical": "No reported substance use which may complicate the clinical picture.",
+      "lay": "I don't use drugs or alcohol.",
+      "source_quote": "No mention of illicit drug use or alcohol consumption",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "alcohol",
+        "drugs"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

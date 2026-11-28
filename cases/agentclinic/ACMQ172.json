@@ -1,0 +1,186 @@
+{
+  "case_id": "ACMQ172",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#172",
+  "reviewed": false,
+  "source": "ACMQ172 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Pseudocyesis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Nicole",
+    "age": "34 years",
+    "gender": "female",
+    "occupation": "nurse"
+  },
+  "opening_line": "I've been feeling different lately and think I might be pregnant.",
+  "facts": [
+    {
+      "id": "breast_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Increasing breast tenderness is a common symptom in early pregnancy.",
+      "lay": "I've had increasing breast tenderness for 2 months.",
+      "source_quote": "2 months of increasing breast tenderness",
+      "importance": "key",
+      "keywords": [
+        "breast tenderness",
+        "symptoms",
+        "pregnancy",
+        "hormones"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea is often associated with early pregnancy or hormonal changes.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "nausea",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "symptoms",
+        "pregnancy",
+        "hormones"
+      ]
+    },
+    {
+      "id": "weight_gain",
+      "category": "presenting complaint",
+      "clinical": "Weight gain can occur in early pregnancy due to hormonal changes.",
+      "lay": "I've gained 6.6 lbs recently.",
+      "source_quote": "a 6.6 lb weight gain",
+      "importance": "key",
+      "keywords": [
+        "weight gain",
+        "symptoms",
+        "pregnancy",
+        "hormones"
+      ]
+    },
+    {
+      "id": "urinary_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased urinary frequency is a common symptom in early pregnancy.",
+      "lay": "I've been going to the bathroom more often.",
+      "source_quote": "increased urinary frequency",
+      "importance": "key",
+      "keywords": [
+        "urinary frequency",
+        "symptoms",
+        "pregnancy",
+        "hormones"
+      ]
+    },
+    {
+      "id": "stopped_oc",
+      "category": "past medical history",
+      "clinical": "Discontinuation of oral contraceptives can lead to attempts to conceive.",
+      "lay": "I stopped taking oral contraceptives 6 months ago.",
+      "source_quote": "stopped taking oral contraceptives 6 months ago",
+      "importance": "supporting",
+      "keywords": [
+        "oral contraceptives",
+        "fertility",
+        "pregnancy",
+        "history"
+      ]
+    },
+    {
+      "id": "stable_relationship",
+      "category": "social history",
+      "clinical": "A stable relationship can support attempts to conceive.",
+      "lay": "I'm in a stable relationship and trying to conceive with my husband.",
+      "source_quote": "being in a stable relationship and actively trying to conceive with her husband",
+      "importance": "supporting",
+      "keywords": [
+        "relationship",
+        "trying to conceive",
+        "support",
+        "family"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denial of fever helps rule out infections or other acute illnesses.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "health",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denial of vomiting helps rule out gastrointestinal issues.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "symptoms",
+        "health",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denial of diarrhea helps rule out gastrointestinal issues.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms",
+        "health",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_dysuria",
+      "category": "negatives",
+      "clinical": "Denial of dysuria helps rule out urinary tract infections.",
+      "lay": "I don't have any pain while urinating.",
+      "source_quote": "denies dysuria",
+      "importance": "supporting",
+      "keywords": [
+        "dysuria",
+        "symptoms",
+        "health",
+        "urinary tract"
+      ]
+    },
+    {
+      "id": "no_flank_pain",
+      "category": "negatives",
+      "clinical": "Denial of flank pain helps rule out renal issues.",
+      "lay": "I don't have any flank pain.",
+      "source_quote": "denies flank pain",
+      "importance": "supporting",
+      "keywords": [
+        "flank pain",
+        "symptoms",
+        "health",
+        "renal"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

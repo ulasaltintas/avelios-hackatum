@@ -1,0 +1,153 @@
+{
+  "case_id": "PM57_day4_consultation09",
+  "source_transcript": "data/primock57/transcripts/day4_consultation09.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation09 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Daniel",
+    "age": "26",
+    "gender": "male",
+    "occupation": "office administrator"
+  },
+  "opening_line": "My chest has been feeling really tight.",
+  "facts": [
+    {
+      "id": "tight_chest_duration",
+      "category": "presenting complaint",
+      "clinical": "Tight chest for 3 hours.",
+      "lay": "My chest has been feeling really tight for about three hours now.",
+      "source_quote": "for about. Three hours now.",
+      "importance": "key",
+      "keywords": [
+        "tightness",
+        "duration",
+        "chest"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Slight shortness of breath.",
+      "lay": "Yeah, like a little bit short of breath, not too bad.",
+      "source_quote": "Yeah, like a little bit, um. Yeah, a little bit short of breath, not too bad.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "SOB",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "wheeze",
+      "category": "presenting complaint",
+      "clinical": "Slight wheeze present.",
+      "lay": "Yeah, I'm feeling a bit wheezy, as well.",
+      "source_quote": "Yeah, I'm feeling a bit wheezy, as well.",
+      "importance": "key",
+      "keywords": [
+        "wheeze",
+        "breathing",
+        "asthma"
+      ]
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Slight cough present.",
+      "lay": "I have a cough, yeah.",
+      "source_quote": "Kind of cough , coughing, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptom",
+        "asthma"
+      ]
+    },
+    {
+      "id": "cold_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms of a cold present.",
+      "lay": "I had a cold last week, and it's not as bad as it was, but yeah, I had a sore throat, I had a runny nose.",
+      "source_quote": "I had a cold last week, and, it's not as bad as it was, but yeah, I had a sore throat, I had a runny nose.",
+      "importance": "supporting",
+      "keywords": [
+        "cold",
+        "sore throat",
+        "runny nose"
+      ]
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma since childhood.",
+      "lay": "Yeah, yeah, I have asthma, I've had it for a while now.",
+      "source_quote": "Yeah, yeah, I have asthma, I've had it for a while now, um.",
+      "importance": "key",
+      "keywords": [
+        "asthma",
+        "history",
+        "medical"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Uses Ventolin (Salbutamol) and Clenil inhaler.",
+      "lay": "I got that one, and then I have a steroid, a Clenil, Clenil inhaler.",
+      "source_quote": "I got that one, and then I have a steroid, a Clenil, Clenil inhaler.",
+      "importance": "key",
+      "keywords": [
+        "medications",
+        "inhalers",
+        "asthma"
+      ]
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "family history",
+      "clinical": "Father has asthma.",
+      "lay": "My dad has asthma.",
+      "source_quote": "my dad has asthma.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "asthma",
+        "father"
+      ]
+    },
+    {
+      "id": "no_drug_allergies",
+      "category": "negatives",
+      "clinical": "No known drug allergies.",
+      "lay": "No, no, not allergic to anything.",
+      "source_quote": "No, no, not allergic to anything.",
+      "importance": "supporting",
+      "keywords": [
+        "drug allergies",
+        "NKDA",
+        "allergies"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, not really pain, it's more like, tight.",
+      "source_quote": "No, not really pain, it's more like, tight.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "tightness"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

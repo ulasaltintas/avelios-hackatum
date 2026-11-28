@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ189",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#189",
+  "reviewed": false,
+  "source": "ACMQ189 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Hair tourniquet syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Priya",
+    "age": "4 months",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "She's been crying non-stop for the last five hours.",
+  "facts": [
+    {
+      "id": "persistent_crying_duration",
+      "category": "presenting complaint",
+      "clinical": "Crying for an extended period without intervals of calm.",
+      "lay": "I've been crying persistently for the past 5 hours.",
+      "source_quote": "crying persistently for the past 5 hours",
+      "importance": "key",
+      "keywords": [
+        "crying",
+        "duration",
+        "intervals",
+        "calm",
+        "persistent"
+      ]
+    },
+    {
+      "id": "refusal_to_eat",
+      "category": "presenting complaint",
+      "clinical": "Refusal to eat during the crying episode.",
+      "lay": "I haven't eaten anything during this time.",
+      "source_quote": "refused to eat anything during this period",
+      "importance": "key",
+      "keywords": [
+        "refusal",
+        "eating",
+        "appetite",
+        "feeding",
+        "crying"
+      ]
+    },
+    {
+      "id": "no_prior_similar_episodes",
+      "category": "negatives",
+      "clinical": "No history of similar episodes in the past.",
+      "lay": "I haven't had any similar episodes before.",
+      "source_quote": "no prior similar episodes",
+      "importance": "supporting",
+      "keywords": [
+        "history",
+        "episodes",
+        "similar",
+        "crying",
+        "past"
+      ]
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "No recent illnesses reported.",
+      "lay": "I haven't been sick recently.",
+      "source_quote": "no recent illness",
+      "importance": "supporting",
+      "keywords": [
+        "illness",
+        "recent",
+        "health",
+        "sick",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever as a symptom.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "illness",
+        "crying"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting as a symptom.",
+      "lay": "I haven't vomited.",
+      "source_quote": "Denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms",
+        "crying",
+        "health"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea as a symptom.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "Denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms",
+        "health",
+        "crying",
+        "stomach"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

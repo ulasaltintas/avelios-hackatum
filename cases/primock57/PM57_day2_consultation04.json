@@ -1,0 +1,139 @@
+{
+  "case_id": "PM57_day2_consultation04",
+  "source_transcript": "data/primock57/transcripts/day2_consultation04.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation04 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "fatigue_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "probable LRTI",
+  "diagnosis_source": "inferred",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Tracy",
+    "age": "45",
+    "gender": "female",
+    "occupation": "office worker"
+  },
+  "opening_line": "I've been feeling very breathless recently.",
+  "facts": [
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "dyspnea",
+      "lay": "I've been feeling very sort of breathless recently.",
+      "source_quote": "feeling very sort of breathless recently",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathless",
+        "dyspnea"
+      ]
+    },
+    {
+      "id": "pleuritic_pain",
+      "category": "presenting complaint",
+      "clinical": "pleuritic chest pain",
+      "lay": "It sort of catches in the right-hand side of my back.",
+      "source_quote": "it sort of catches in, in the, right-hand side of my back",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "pleuritic pain",
+        "pain on breathing"
+      ]
+    },
+    {
+      "id": "cough_blood",
+      "category": "presenting complaint",
+      "clinical": "hemoptysis",
+      "lay": "I coughed up a bit of blood on two occasions.",
+      "source_quote": "I coughed up a bit of blood on, on two occasions",
+      "importance": "key",
+      "keywords": [
+        "coughing up blood",
+        "hemoptysis",
+        "blood in sputum"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "fever",
+      "lay": "I've got a bit of slight fever.",
+      "source_quote": "I've got a bit of slight fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "feeling warm"
+      ]
+    },
+    {
+      "id": "duration_symptoms",
+      "category": "presenting complaint",
+      "clinical": "acute onset of symptoms",
+      "lay": "Just today really.",
+      "source_quote": "Just, just today really",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "onset",
+        "symptom timeline"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "non-smoker",
+      "lay": "I don't smoke at all.",
+      "source_quote": "No",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco use",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "no known drug allergies",
+      "lay": "No.",
+      "source_quote": "No",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medication allergies",
+        "drug allergies"
+      ]
+    },
+    {
+      "id": "no_recent_flights",
+      "category": "negatives",
+      "clinical": "no recent long-haul flights",
+      "lay": "No.",
+      "source_quote": "No, no",
+      "importance": "supporting",
+      "keywords": [
+        "travel history",
+        "long-haul flights",
+        "recent travel"
+      ]
+    },
+    {
+      "id": "no_family_history_clots",
+      "category": "negatives",
+      "clinical": "no family history of clots",
+      "lay": "No.",
+      "source_quote": "No",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "clots",
+        "DVT"
+      ]
+    }
+  ]
+}

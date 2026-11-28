@@ -1,0 +1,132 @@
+{
+  "case_id": "ACMQ153",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#153",
+  "reviewed": false,
+  "source": "ACMQ153 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "unconsciousness"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Cardiac Contusion",
+  "diagnosis_source": "stated",
+  "specialty": "emergency",
+  "patient": {
+    "name": "Hassan",
+    "age": "46 years",
+    "gender": "male",
+    "occupation": "warehouse worker"
+  },
+  "opening_line": "I can't remember what happened, but I feel really bad.",
+  "facts": [
+    {
+      "id": "increased_respirations",
+      "category": "presenting complaint",
+      "clinical": "Respiratory rate is elevated at 24 breaths per minute.",
+      "lay": "My breathing is fast.",
+      "source_quote": "Increased respirations at 24/min",
+      "importance": "supporting",
+      "keywords": [
+        "respirations",
+        "breathing",
+        "rate",
+        "elevated"
+      ]
+    },
+    {
+      "id": "low_blood_pressure",
+      "category": "presenting complaint",
+      "clinical": "Systolic blood pressure is low at 60 mm Hg.",
+      "lay": "I have low blood pressure.",
+      "source_quote": "Low palpable systolic blood pressure at 60 mm Hg",
+      "importance": "supporting",
+      "keywords": [
+        "blood pressure",
+        "low",
+        "systolic",
+        "palpable"
+      ]
+    },
+    {
+      "id": "irregular_pulse",
+      "category": "presenting complaint",
+      "clinical": "Pulse is irregularly irregular at 141 beats per minute.",
+      "lay": "My pulse is irregular.",
+      "source_quote": "Irregularly irregular pulse at 141/min",
+      "importance": "supporting",
+      "keywords": [
+        "pulse",
+        "irregular",
+        "heart rate",
+        "beats"
+      ]
+    },
+    {
+      "id": "multiple_ecchymoses",
+      "category": "presenting complaint",
+      "clinical": "Multiple ecchymoses noted over the chest.",
+      "lay": "I have bruises on my chest.",
+      "source_quote": "Multiple ecchymoses over the chest",
+      "importance": "supporting",
+      "keywords": [
+        "ecchymoses",
+        "bruises",
+        "chest",
+        "injuries"
+      ]
+    },
+    {
+      "id": "lacerations",
+      "category": "presenting complaint",
+      "clinical": "Lacerations present on the abdomen and scalp.",
+      "lay": "I have cuts on my abdomen and head.",
+      "source_quote": "Lacerations on the abdomen and scalp",
+      "importance": "supporting",
+      "keywords": [
+        "lacerations",
+        "cuts",
+        "abdomen",
+        "scalp"
+      ]
+    },
+    {
+      "id": "increased_jugular_venous_pressure",
+      "category": "presenting complaint",
+      "clinical": "Jugular venous pressure is increased.",
+      "lay": "I feel pressure in my neck.",
+      "source_quote": "Increased jugular venous pressure",
+      "importance": "supporting",
+      "keywords": [
+        "jugular",
+        "venous pressure",
+        "increased",
+        "neck"
+      ]
+    },
+    {
+      "id": "bilateral_crackles",
+      "category": "presenting complaint",
+      "clinical": "Bilateral crackles are heard at lung bases.",
+      "lay": "I have crackling sounds in my lungs.",
+      "source_quote": "Bilateral crackles at lung bases",
+      "importance": "supporting",
+      "keywords": [
+        "crackles",
+        "lungs",
+        "bilateral",
+        "sounds"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

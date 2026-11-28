@@ -1,0 +1,151 @@
+{
+  "case_id": "ACMQ095",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#95",
+  "reviewed": false,
+  "source": "ACMQ095 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic Venous Insufficiency",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mehmet",
+    "age": "57 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've got a large wound on my right leg that won't heal.",
+  "facts": [
+    {
+      "id": "large_wound_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic wound on the right lower leg.",
+      "lay": "I've had a large wound on my right lower leg that has been present for 6 months.",
+      "source_quote": "a large wound on his right lower leg that has been present for 6 months.",
+      "importance": "key",
+      "keywords": [
+        "wound",
+        "leg",
+        "duration",
+        "healing",
+        "chronic"
+      ]
+    },
+    {
+      "id": "chronic_leg_swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic leg swelling for over 10 years.",
+      "lay": "My legs have been chronically swollen for over 10 years.",
+      "source_quote": "his legs have been chronically swollen for over 10 years",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "legs",
+        "duration",
+        "chronic",
+        "venous"
+      ]
+    },
+    {
+      "id": "deep_vein_thrombosis_history",
+      "category": "past medical history",
+      "clinical": "History of deep vein thrombosis in the right leg 5 years ago.",
+      "lay": "I had a documented deep vein thrombosis in the affected leg 5 years ago.",
+      "source_quote": "documented deep vein thrombosis (DVT) in the affected leg 5 years ago",
+      "importance": "key",
+      "keywords": [
+        "DVT",
+        "history",
+        "leg",
+        "thrombosis",
+        "venous"
+      ]
+    },
+    {
+      "id": "family_history_leg_problems",
+      "category": "family history",
+      "clinical": "Family history of similar leg problems.",
+      "lay": "My mother and brother had similar leg problems.",
+      "source_quote": "his mother and brother had similar leg problems",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "leg problems",
+        "hereditary",
+        "venous",
+        "swelling"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial",
+        "infection",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_recent_injuries",
+      "category": "negatives",
+      "clinical": "Denies recent injuries.",
+      "lay": "I haven't had any recent injuries.",
+      "source_quote": "Denies recent injuries",
+      "importance": "supporting",
+      "keywords": [
+        "injuries",
+        "recent",
+        "denial",
+        "trauma",
+        "accident"
+      ]
+    },
+    {
+      "id": "no_heart_disease",
+      "category": "negatives",
+      "clinical": "Denies heart disease.",
+      "lay": "I don't have heart disease.",
+      "source_quote": "Denies heart disease",
+      "importance": "supporting",
+      "keywords": [
+        "heart disease",
+        "denial",
+        "cardiac",
+        "history",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_diabetes",
+      "category": "negatives",
+      "clinical": "Denies diabetes.",
+      "lay": "I don't have diabetes.",
+      "source_quote": "Denies diabetes",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "denial",
+        "blood sugar",
+        "history",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

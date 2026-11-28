@@ -1,0 +1,131 @@
+{
+  "case_id": "ACMQ115",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#115",
+  "reviewed": false,
+  "source": "ACMQ115 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "caregiver",
+  "diagnosis": "Chronic Granulomatous Disease",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "James",
+    "age": "3 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been having skin problems for a while now.",
+  "facts": [
+    {
+      "id": "skin_lesions_onset",
+      "category": "presenting complaint",
+      "clinical": "Recurrent skin lesions since infancy.",
+      "lay": "He's been experiencing recurrent skin lesions since he was 2 months old.",
+      "source_quote": "recurrent skin lesions since he was 2 months old",
+      "importance": "key",
+      "keywords": [
+        "skin lesions",
+        "onset",
+        "infancy"
+      ]
+    },
+    {
+      "id": "skin_lesions_character",
+      "category": "presenting complaint",
+      "clinical": "Skin lesions of different sizes, some with pus.",
+      "lay": "Some of the skin lesions are secreting pus.",
+      "source_quote": "some secreting pus",
+      "importance": "key",
+      "keywords": [
+        "skin lesions",
+        "pus",
+        "character"
+      ]
+    },
+    {
+      "id": "respiratory_infections",
+      "category": "presenting complaint",
+      "clinical": "Frequent respiratory tract infections.",
+      "lay": "He has been having frequent respiratory tract infections.",
+      "source_quote": "Frequent respiratory tract infections",
+      "importance": "key",
+      "keywords": [
+        "respiratory infections",
+        "frequency"
+      ]
+    },
+    {
+      "id": "enlarged_lymph_nodes",
+      "category": "presenting complaint",
+      "clinical": "Enlarged lymph nodes noted.",
+      "lay": "He has enlarged lymph nodes.",
+      "source_quote": "Enlarged lymph nodes",
+      "importance": "supporting",
+      "keywords": [
+        "enlarged lymph nodes",
+        "swelling"
+      ]
+    },
+    {
+      "id": "recurrent_fever",
+      "category": "presenting complaint",
+      "clinical": "Recurrent fevers experienced.",
+      "lay": "He has been having recurrent fevers.",
+      "source_quote": "Recurrent fevers",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "recurrent"
+      ]
+    },
+    {
+      "id": "failure_to_thrive",
+      "category": "presenting complaint",
+      "clinical": "Failure to thrive with low percentiles for length and weight.",
+      "lay": "He's not growing well; he's in the 5th percentile for length and 10th percentile for weight.",
+      "source_quote": "Failure to thrive (5th percentile for length and 10th percentile for weight)",
+      "importance": "key",
+      "keywords": [
+        "failure to thrive",
+        "growth",
+        "percentiles"
+      ]
+    },
+    {
+      "id": "daycare_attendance",
+      "category": "social history",
+      "clinical": "Patient attends daycare.",
+      "lay": "He attends daycare.",
+      "source_quote": "attends daycare",
+      "importance": "supporting",
+      "keywords": [
+        "daycare",
+        "attendance"
+      ]
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "family history",
+      "clinical": "Family history of asthma in older sibling.",
+      "lay": "His older brother has a history of asthma.",
+      "source_quote": "his older brother has a history of asthma",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "asthma",
+        "sibling"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

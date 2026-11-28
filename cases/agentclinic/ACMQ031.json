@@ -1,0 +1,90 @@
+{
+  "case_id": "ACMQ031",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#31",
+  "reviewed": false,
+  "source": "ACMQ031 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "grunting"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "Respiratory Distress Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Newborn",
+    "age": "2 weeks",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My baby is having trouble breathing.",
+  "facts": [
+    {
+      "id": "respiratory_distress_onset",
+      "category": "presenting complaint",
+      "clinical": "Respiratory distress occurring shortly after birth.",
+      "lay": "He's been having trouble breathing since he was born.",
+      "source_quote": "The newborn is presenting with respiratory distress 2 hours after birth.",
+      "importance": "key",
+      "keywords": [
+        "breathing",
+        "distress",
+        "onset",
+        "newborn",
+        "respiratory rate"
+      ]
+    },
+    {
+      "id": "retractions",
+      "category": "presenting complaint",
+      "clinical": "Intercostal and subcostal retractions observed.",
+      "lay": "I see his chest pulling in when he breathes.",
+      "source_quote": "Intercoastal and subcostal retractions.",
+      "importance": "key",
+      "keywords": [
+        "retractions",
+        "chest",
+        "breathing",
+        "distress"
+      ]
+    },
+    {
+      "id": "peripheral_cyanosis",
+      "category": "presenting complaint",
+      "clinical": "Peripheral cyanosis indicating inadequate oxygenation.",
+      "lay": "His hands and feet look a bit blue.",
+      "source_quote": "Peripheral cyanosis.",
+      "importance": "key",
+      "keywords": [
+        "cyanosis",
+        "blue",
+        "oxygenation",
+        "newborn"
+      ]
+    },
+    {
+      "id": "premature_birth",
+      "category": "past medical history",
+      "clinical": "Born at 33 weeks of gestation, indicating prematurity.",
+      "lay": "He was born a bit early at 33 weeks.",
+      "source_quote": "Premature birth at 33 weeks of gestation.",
+      "importance": "supporting",
+      "keywords": [
+        "premature",
+        "birth",
+        "gestation",
+        "weeks"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "gender": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "case_id": "ACMQ125",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#125",
+  "reviewed": false,
+  "source": "ACMQ125 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Psoriatic arthritis",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Ravi",
+    "age": "67 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having swelling and pain in my right knee.",
+  "facts": [
+    {
+      "id": "right_knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling of the right knee.",
+      "lay": "My right knee is swollen.",
+      "source_quote": "right knee swelling and pain that has recently exacerbated.",
+      "importance": "key",
+      "keywords": [
+        "knee",
+        "swelling",
+        "pain",
+        "exacerbation"
+      ]
+    },
+    {
+      "id": "left_knee_swelling_improvement",
+      "category": "presenting complaint",
+      "clinical": "Previous swelling of the left knee that has improved.",
+      "lay": "A few weeks ago, my left knee was swollen, but it's better now.",
+      "source_quote": "his left knee was similarly swollen a few weeks ago, but has since improved.",
+      "importance": "supporting",
+      "keywords": [
+        "left knee",
+        "swelling",
+        "improvement"
+      ]
+    },
+    {
+      "id": "difficulty_walking",
+      "category": "presenting complaint",
+      "clinical": "Difficulty walking due to knee pain.",
+      "lay": "I've been having difficulty walking because of the pain.",
+      "source_quote": "difficulties walking and performing daily activities due to the pain",
+      "importance": "key",
+      "keywords": [
+        "difficulty",
+        "walking",
+        "pain"
+      ]
+    },
+    {
+      "id": "pain_improvement_with_rest",
+      "category": "presenting complaint",
+      "clinical": "Pain improves with rest.",
+      "lay": "The pain gets significantly better when I rest.",
+      "source_quote": "which he describes as significantly improving with rest.",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "improvement",
+        "rest"
+      ]
+    },
+    {
+      "id": "back_pain",
+      "category": "presenting complaint",
+      "clinical": "Persistent back pain contributing to restricted mobility.",
+      "lay": "I also have persistent back pain.",
+      "source_quote": "persistent back pain that contributes to his restricted mobility.",
+      "importance": "supporting",
+      "keywords": [
+        "back pain",
+        "mobility",
+        "restriction"
+      ]
+    },
+    {
+      "id": "dandruff",
+      "category": "presenting complaint",
+      "clinical": "Suffering from dandruff managed with special shampoos.",
+      "lay": "I have dandruff and use special shampoos for it.",
+      "source_quote": "The patient also suffers from dandruff and has been using special shampoos to manage it.",
+      "importance": "supporting",
+      "keywords": [
+        "dandruff",
+        "shampoo",
+        "management"
+      ]
+    },
+    {
+      "id": "arthritis_history",
+      "category": "past medical history",
+      "clinical": "Diagnosed with arthritis 16 years ago.",
+      "lay": "I was diagnosed with arthritis 16 years ago.",
+      "source_quote": "Diagnosed with arthritis 16 years ago.",
+      "importance": "supporting",
+      "keywords": [
+        "arthritis",
+        "diagnosis",
+        "history"
+      ]
+    },
+    {
+      "id": "no_other_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No other significant medical history provided.",
+      "lay": "I don't have any other significant medical history.",
+      "source_quote": "No other significant medical history provided.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "significant",
+        "none"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

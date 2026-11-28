@@ -1,0 +1,170 @@
+{
+  "case_id": "ACMQ152",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#152",
+  "reviewed": false,
+  "source": "ACMQ152 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Valley fever",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Patrick",
+    "age": "50 years",
+    "gender": "male",
+    "occupation": "office administrator"
+  },
+  "opening_line": "I've had this cough for a while now.",
+  "facts": [
+    {
+      "id": "chronic_cough",
+      "category": "presenting complaint",
+      "clinical": "Persistent cough lasting over 8 weeks.",
+      "lay": "I've had a chronic cough for the past 2 months.",
+      "source_quote": "chronic cough",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "chronic",
+        "persistent"
+      ]
+    },
+    {
+      "id": "aching_joints",
+      "category": "presenting complaint",
+      "clinical": "Joint pain in hips and lower back.",
+      "lay": "I've been having aching joints, especially in my hips and lower back.",
+      "source_quote": "aching joints particularly in the hips and lower back",
+      "importance": "key",
+      "keywords": [
+        "joint pain",
+        "hips",
+        "lower back",
+        "ache"
+      ]
+    },
+    {
+      "id": "generalized_malaise",
+      "category": "presenting complaint",
+      "clinical": "Generalized feeling of discomfort or illness.",
+      "lay": "I've been feeling generally unwell and fatigued.",
+      "source_quote": "generalized malaise",
+      "importance": "key",
+      "keywords": [
+        "malaise",
+        "fatigue",
+        "discomfort",
+        "illness"
+      ]
+    },
+    {
+      "id": "hypertension_history",
+      "category": "past medical history",
+      "clinical": "History of hypertension managed with medication.",
+      "lay": "I have a history of hypertension.",
+      "source_quote": "known history of hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "medical history",
+        "treatment"
+      ]
+    },
+    {
+      "id": "clopamide_medication",
+      "category": "medication",
+      "clinical": "Patient takes clopamide for hypertension.",
+      "lay": "I take clopamide daily for my blood pressure.",
+      "source_quote": "takes clopamide daily",
+      "importance": "supporting",
+      "keywords": [
+        "clopamide",
+        "medication",
+        "hypertension",
+        "daily"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient does not smoke tobacco.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits",
+        "social history"
+      ]
+    },
+    {
+      "id": "occasional_alcohol",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "occasional alcohol consumer",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "habits",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss reported.",
+      "lay": "I haven't lost any weight recently.",
+      "source_quote": "no significant weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "negatives",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "no night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "negatives",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent international travel reported.",
+      "lay": "I haven't traveled internationally recently.",
+      "source_quote": "no recent international travel",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "international",
+        "negatives",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "case_id": "ACMQ051",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#51",
+  "reviewed": false,
+  "source": "ACMQ051 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "fractures_minor_trauma",
+    "oral_contraceptive"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Aromatase deficiency",
+  "diagnosis_source": "stated",
+  "specialty": "endocrine",
+  "patient": {
+    "name": "Zeynep",
+    "age": "16 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having some issues with my periods.",
+  "facts": [
+    {
+      "id": "delayed_menarche",
+      "category": "presenting complaint",
+      "clinical": "Absence of menarche in a 16-year-old female.",
+      "lay": "I have not experienced menarche.",
+      "source_quote": "The patient has not experienced menarche.",
+      "importance": "key",
+      "keywords": [
+        "menarche",
+        "puberty",
+        "menstrual cycle"
+      ]
+    },
+    {
+      "id": "severe_acne",
+      "category": "presenting complaint",
+      "clinical": "Severe acne requiring treatment with isotretinoin.",
+      "lay": "I have a history of severe acne.",
+      "source_quote": "The patient has a history of severe acne.",
+      "importance": "supporting",
+      "keywords": [
+        "acne",
+        "skin condition",
+        "isotretinoin"
+      ]
+    },
+    {
+      "id": "partial_labial_fusion",
+      "category": "presenting complaint",
+      "clinical": "Partial labial fusion noted at birth, indicating possible congenital adrenal hyperplasia or other disorders.",
+      "lay": "I had partial labial fusion noted at birth.",
+      "source_quote": "Partial labial fusion and clitoromegaly noted at birth.",
+      "importance": "supporting",
+      "keywords": [
+        "labial fusion",
+        "birth defects",
+        "congenital"
+      ]
+    },
+    {
+      "id": "clitoromegaly",
+      "category": "presenting complaint",
+      "clinical": "Clitoromegaly noted at birth, which may indicate hormonal imbalances.",
+      "lay": "I had clitoromegaly noted at birth.",
+      "source_quote": "Partial labial fusion and clitoromegaly noted at birth.",
+      "importance": "supporting",
+      "keywords": [
+        "clitoromegaly",
+        "hormonal imbalance",
+        "birth defects"
+      ]
+    },
+    {
+      "id": "oral_isotretinoin",
+      "category": "medication",
+      "clinical": "Currently prescribed oral isotretinoin for severe acne.",
+      "lay": "I'm currently on oral isotretinoin for acne.",
+      "source_quote": "Currently taking oral isotretinoin for acne.",
+      "importance": "supporting",
+      "keywords": [
+        "isotretinoin",
+        "acne treatment",
+        "medication"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies recent illnesses, indicating stable health otherwise.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "Denies any recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health status",
+        "wellness"
+      ]
+    },
+    {
+      "id": "no_appetite_change",
+      "category": "negatives",
+      "clinical": "Denies changes in appetite, suggesting stable eating habits.",
+      "lay": "I haven't noticed any change in my appetite.",
+      "source_quote": "Denies any recent illnesses, appetite change, or weight change.",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating habits",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "Denies changes in weight, indicating stable weight.",
+      "lay": "I haven't noticed any change in my weight.",
+      "source_quote": "Denies any recent illnesses, appetite change, or weight change.",
+      "importance": "supporting",
+      "keywords": [
+        "weight",
+        "body weight",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

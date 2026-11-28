@@ -27,8 +27,6 @@ export const SPECIALTIES: Option[] = [
   { id: 'infectious', label: 'Infectious disease', hint: '"I came back from holiday with a fever."' },
   { id: 'msk', label: 'Musculoskeletal', hint: '"My back went when I lifted a box."' },
   { id: 'geriatrics', label: 'Geriatrics', hint: '"I keep forgetting my tablets."' },
-  { id: 'womens-health', label: "Women's health", hint: '"My periods have changed."' },
-  { id: 'emergency', label: 'Emergency', hint: 'Acute, time-pressured cases' },
 ]
 
 export const PERSONALITIES: Option[] = [

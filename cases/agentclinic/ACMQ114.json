@@ -1,0 +1,166 @@
+{
+  "case_id": "ACMQ114",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#114",
+  "reviewed": false,
+  "source": "ACMQ114 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Bacillus cereus infection",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Kwame",
+    "age": "20 years",
+    "gender": "male",
+    "occupation": "college student"
+  },
+  "opening_line": "I've been having some stomach issues.",
+  "facts": [
+    {
+      "id": "abdominal_cramps_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal cramps.",
+      "lay": "The abdominal cramps started 2 hours ago.",
+      "source_quote": "abdominal cramps, nausea, vomiting, and diarrhea which started 2 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "abdominal cramps",
+        "onset",
+        "duration",
+        "pain"
+      ]
+    },
+    {
+      "id": "nausea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nausea.",
+      "lay": "I started feeling nauseous 2 hours ago.",
+      "source_quote": "abdominal cramps, nausea, vomiting, and diarrhea which started 2 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "onset",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "vomiting_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of vomiting.",
+      "lay": "I've been vomiting for the last 2 hours.",
+      "source_quote": "abdominal cramps, nausea, vomiting, and diarrhea which started 2 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "onset",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of diarrhea.",
+      "lay": "I've had diarrhea for the last 2 hours.",
+      "source_quote": "abdominal cramps, nausea, vomiting, and diarrhea which started 2 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "onset",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "food_intake",
+      "category": "presenting complaint",
+      "clinical": "Recent food intake prior to symptom onset.",
+      "lay": "I ate reheated food about an hour before the symptoms started.",
+      "source_quote": "Reports eating reheated food from the afternoon about an hour before symptoms started.",
+      "importance": "key",
+      "keywords": [
+        "food intake",
+        "reheated food",
+        "symptom onset",
+        "diet"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent travel history.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies any recent travel.",
+      "importance": "supporting",
+      "keywords": [
+        "travel history",
+        "recent travel",
+        "exposure"
+      ]
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "Denies sick contacts.",
+      "lay": "I haven't been around anyone who's sick.",
+      "source_quote": "Denies any recent travel, sick contacts, or similar symptoms in people around him.",
+      "importance": "supporting",
+      "keywords": [
+        "sick contacts",
+        "exposure",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_similar_symptoms_around",
+      "category": "negatives",
+      "clinical": "Denies similar symptoms in people around him.",
+      "lay": "No one around me has had similar symptoms.",
+      "source_quote": "Denies any recent travel, sick contacts, or similar symptoms in people around him.",
+      "importance": "supporting",
+      "keywords": [
+        "similar symptoms",
+        "exposure",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or surgical history.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No significant medical or surgical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "surgical history",
+        "past conditions"
+      ]
+    },
+    {
+      "id": "no_recent_alcohol_or_drug_abuse",
+      "category": "social history",
+      "clinical": "No history of alcohol or drug abuse.",
+      "lay": "I haven't abused alcohol or drugs recently.",
+      "source_quote": "No history of alcohol or drug abuse.",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "alcohol",
+        "drugs"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

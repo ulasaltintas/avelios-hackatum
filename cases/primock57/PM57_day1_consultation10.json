@@ -1,0 +1,145 @@
+{
+  "case_id": "PM57_day1_consultation10",
+  "source_transcript": "data/primock57/transcripts/day1_consultation10.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation10 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "dysuria_character",
+    "suprapubic_pain"
+  ],
+  "speaker": "patient",
+  "diagnosis": "urinary tract infection",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Amanda",
+    "age": "19 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having some pain when I pee.",
+  "facts": [
+    {
+      "id": "dysuria_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of dysuria is approximately one week.",
+      "lay": "It's been going on for about just under a week.",
+      "source_quote": "it's been going on for about just under a week.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "dysuria",
+        "pain",
+        "urination"
+      ]
+    },
+    {
+      "id": "urinary_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased urinary frequency noted by the patient.",
+      "lay": "I'm going to the toilet a lot more.",
+      "source_quote": "I'm going to the toilet a lot more.",
+      "importance": "key",
+      "keywords": [
+        "frequency",
+        "urination",
+        "toilet",
+        "going more often"
+      ]
+    },
+    {
+      "id": "hematuria",
+      "category": "presenting complaint",
+      "clinical": "Patient reports pink discoloration of urine, no frank blood.",
+      "lay": "Today I noticed that it was like a bit pink.",
+      "source_quote": "that it was like a bit pink.",
+      "importance": "key",
+      "keywords": [
+        "hematuria",
+        "blood",
+        "urine",
+        "discoloration"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, no nausea vomiting.",
+      "source_quote": "No, no nausea vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms",
+        "none"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or temperature noted.",
+      "lay": "Um no, no not that I've noticed.",
+      "source_quote": "Um no, no not that I've noticed.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "none"
+      ]
+    },
+    {
+      "id": "ibs_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of Irritable Bowel Syndrome (IBS).",
+      "lay": "I think I have IBS.",
+      "source_quote": "I think I have, um, IBS.",
+      "importance": "supporting",
+      "keywords": [
+        "IBS",
+        "bowel",
+        "history",
+        "condition"
+      ]
+    },
+    {
+      "id": "contraception",
+      "category": "social history",
+      "clinical": "Patient is on combined oral contraceptive pill.",
+      "lay": "I'm on the pill.",
+      "source_quote": "I'm um on the pill.",
+      "importance": "supporting",
+      "keywords": [
+        "contraception",
+        "pill",
+        "combined",
+        "birth control"
+      ]
+    },
+    {
+      "id": "no_family_history",
+      "category": "family history",
+      "clinical": "No family history of bladder or kidney problems.",
+      "lay": "No, no.",
+      "source_quote": "No, no.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "bladder",
+        "kidney",
+        "problems"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

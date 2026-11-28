@@ -1,0 +1,186 @@
+{
+  "case_id": "PM57_day4_consultation01",
+  "source_transcript": "data/primock57/transcripts/day4_consultation01.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation01 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "myocardial infarction",
+  "diagnosis_source": "inferred",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Joe",
+    "age": "54",
+    "gender": "male",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "I'm experiencing discomfort in my chest.",
+  "facts": [
+    {
+      "id": "chest_discomfort",
+      "category": "presenting complaint",
+      "clinical": "acute onset chest discomfort",
+      "lay": "I'm experiencing discomfort in my chest.",
+      "source_quote": "I'm experiencing discomfort in my chest.",
+      "importance": "key",
+      "keywords": [
+        "chest discomfort",
+        "pressure",
+        "pain",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "chest_discomfort_onset",
+      "category": "presenting complaint",
+      "clinical": "onset of discomfort",
+      "lay": "It's been ongoing for a couple of hours now.",
+      "source_quote": "it's been ongoing for, a couple of hours now.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "duration",
+        "time",
+        "hours"
+      ]
+    },
+    {
+      "id": "chest_discomfort_character",
+      "category": "presenting complaint",
+      "clinical": "character of discomfort",
+      "lay": "It feels like pressure, discomfort, than more, than a pain.",
+      "source_quote": "it feels like it's pressure, discomfort, than more, than a pain.",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "pressure",
+        "pain",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "chest_discomfort_severity",
+      "category": "presenting complaint",
+      "clinical": "severity of discomfort",
+      "lay": "I'd say about seven out of ten.",
+      "source_quote": "Say about, say, seven out of ten.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "rating",
+        "scale",
+        "pain"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "shortness of breath",
+      "lay": "I've got shortness of breath.",
+      "source_quote": "I've got shortness of breath.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "difficulty",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "nausea without vomiting",
+      "lay": "I've noticed nausea, but no vomiting, yet.",
+      "source_quote": "I've noticed nausea, but no vomiting, yet.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms",
+        "gastro"
+      ]
+    },
+    {
+      "id": "left_arm_pain",
+      "category": "presenting complaint",
+      "clinical": "pain radiating to left arm",
+      "lay": "There is some pain in my left shoulder and arm.",
+      "source_quote": "there is some pain in my left shoulder and arm.",
+      "importance": "supporting",
+      "keywords": [
+        "radiation",
+        "pain",
+        "left arm",
+        "shoulder"
+      ]
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "history of high cholesterol",
+      "lay": "I have high cholesterol.",
+      "source_quote": "Um, high cholesterol.",
+      "importance": "supporting",
+      "keywords": [
+        "cholesterol",
+        "medical history",
+        "conditions",
+        "health"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "history of hypertension",
+      "lay": "I've had hypertension.",
+      "source_quote": "I've had hypertension, hypertension.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "medical history",
+        "conditions"
+      ]
+    },
+    {
+      "id": "no_medication",
+      "category": "medication",
+      "clinical": "not taking any medications",
+      "lay": "I don't take any medicine.",
+      "source_quote": "No, I don't take any medicine.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "treatment",
+        "drugs",
+        "prescription"
+      ]
+    },
+    {
+      "id": "living_with_wife",
+      "category": "social history",
+      "clinical": "lives with spouse",
+      "lay": "I live at home with my wife.",
+      "source_quote": "Uh, yes.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "home",
+        "wife"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

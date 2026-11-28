@@ -1,0 +1,161 @@
+{
+  "case_id": "PM57_day1_consultation12",
+  "source_transcript": "data/primock57/transcripts/day1_consultation12.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation12 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Robert",
+    "age": "48",
+    "gender": "male",
+    "occupation": "software engineer"
+  },
+  "opening_line": "Hi.",
+  "facts": [
+    {
+      "id": "diarrhoea_duration",
+      "category": "presenting complaint",
+      "clinical": "Diarrhoea lasting for three days.",
+      "lay": "I've been having diarrhoea for like, let's say past three days.",
+      "source_quote": "for like, let's say past three days",
+      "importance": "key",
+      "keywords": [
+        "diarrhoea",
+        "duration",
+        "three days"
+      ]
+    },
+    {
+      "id": "diarrhoea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Diarrhoea occurring five to six times a day.",
+      "lay": "I'm going to the toilet around five to six times a day.",
+      "source_quote": "around, five to six times a day",
+      "importance": "key",
+      "keywords": [
+        "diarrhoea",
+        "frequency",
+        "toilet visits"
+      ]
+    },
+    {
+      "id": "diarrhoea_character",
+      "category": "presenting complaint",
+      "clinical": "Watery and loose stools.",
+      "lay": "It's definitely watery, loose stools.",
+      "source_quote": "definitely watery, uh, loose stools",
+      "importance": "key",
+      "keywords": [
+        "diarrhoea",
+        "character",
+        "watery",
+        "loose"
+      ]
+    },
+    {
+      "id": "vomiting_onset",
+      "category": "presenting complaint",
+      "clinical": "Vomiting started before diarrhoea.",
+      "lay": "It started with vomiting, so I vomited a couple of times.",
+      "source_quote": "it started with vomiting, so I vomited a couple of times",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "onset",
+        "before diarrhoea"
+      ]
+    },
+    {
+      "id": "no_blood_in_stools",
+      "category": "negatives",
+      "clinical": "No blood present in stools.",
+      "lay": "No, not that I could see.",
+      "source_quote": "No, not that I could see",
+      "importance": "supporting",
+      "keywords": [
+        "blood",
+        "stools",
+        "hemorrhage"
+      ]
+    },
+    {
+      "id": "dehydration_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Patient feels dehydrated and has reduced oral intake.",
+      "lay": "I feel very dehydrated.",
+      "source_quote": "I feel very dehydrated",
+      "importance": "key",
+      "keywords": [
+        "dehydration",
+        "fluid intake",
+        "thirst"
+      ]
+    },
+    {
+      "id": "appetite_reduction",
+      "category": "presenting complaint",
+      "clinical": "Reduced appetite noted.",
+      "lay": "I don't really feel like I have appetite.",
+      "source_quote": "I don't really feel like, uh, I have appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "reduction",
+        "eating"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or elevated temperature reported.",
+      "lay": "Not really, I feel a little bit warm.",
+      "source_quote": "not, really, I , I feel a little bit warm",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma requiring occasional inhaler use.",
+      "lay": "I do suffer of asthma.",
+      "source_quote": "I do suffer of asthma",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "medical history",
+        "inhaler"
+      ]
+    },
+    {
+      "id": "family_history_bowel_cancer",
+      "category": "family history",
+      "clinical": "Father had a history of bowel cancer.",
+      "lay": "My father has, high uh, well used to have high blood pressure. He actually died, of bowel cancer.",
+      "source_quote": "He actually died, of bowel cancer",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "bowel cancer",
+        "father"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

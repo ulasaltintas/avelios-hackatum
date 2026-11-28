@@ -1,0 +1,169 @@
+{
+  "case_id": "ACMQ066",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#66",
+  "reviewed": false,
+  "source": "ACMQ066 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Membranous nephropathy",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "James",
+    "age": "66 years",
+    "gender": "male",
+    "occupation": "shop assistant"
+  },
+  "opening_line": "I've been feeling really tired lately.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "10-day history of fatigue.",
+      "lay": "I've been feeling fatigued for 10 days.",
+      "source_quote": "10-day history of fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "leg_swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Bilateral lower leg swelling.",
+      "lay": "My legs have been swelling up.",
+      "source_quote": "bilateral lower leg swelling",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "legs",
+        "bilateral"
+      ]
+    },
+    {
+      "id": "weight_loss_duration",
+      "category": "presenting complaint",
+      "clinical": "Unintentional weight loss of 3.6 kg over 6 months.",
+      "lay": "I've lost 8 pounds over the last 6 months without trying.",
+      "source_quote": "weight loss of 3.6 kg (8 lbs) over the past 6 months without trying",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "unintentional",
+        "duration"
+      ]
+    },
+    {
+      "id": "chronic_bronchitis",
+      "category": "past medical history",
+      "clinical": "History of chronic bronchitis.",
+      "lay": "I have chronic bronchitis.",
+      "source_quote": "history of chronic bronchitis",
+      "importance": "supporting",
+      "keywords": [
+        "chronic bronchitis",
+        "medical history"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "History of smoking one pack of cigarettes daily for 44 years.",
+      "lay": "I've smoked a pack of cigarettes every day for 44 years.",
+      "source_quote": "History of smoking one pack of cigarettes daily for 44 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks one alcoholic beverage daily.",
+      "lay": "I drink one alcoholic beverage every day.",
+      "source_quote": "drinks one alcoholic beverage daily",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "daily"
+      ]
+    },
+    {
+      "id": "no_recent_cough",
+      "category": "negatives",
+      "clinical": "Denies any recent cough.",
+      "lay": "I haven't had a cough recently.",
+      "source_quote": "denies any recent cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_change_in_urinary_habits",
+      "category": "negatives",
+      "clinical": "Denies any change in urinary habits.",
+      "lay": "I haven't noticed any changes in my urinary habits.",
+      "source_quote": "denies any change in urinary habits",
+      "importance": "supporting",
+      "keywords": [
+        "urinary habits",
+        "change"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_dyspnea",
+      "category": "negatives",
+      "clinical": "Denies dyspnea.",
+      "lay": "I haven't had any trouble breathing.",
+      "source_quote": "denies dyspnea",
+      "importance": "supporting",
+      "keywords": [
+        "dyspnea",
+        "breathing"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies any fevers.",
+      "lay": "I haven't had any fevers.",
+      "source_quote": "denies any fevers",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

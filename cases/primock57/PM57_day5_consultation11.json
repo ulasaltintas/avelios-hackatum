@@ -1,0 +1,161 @@
+{
+  "case_id": "PM57_day5_consultation11",
+  "source_transcript": "data/primock57/transcripts/day5_consultation11.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation11 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "right knee pain",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Mary Jo",
+    "age": "43 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "Hi Doctor Smith. I'm worried because my knees are hurting and clicking a lot.",
+  "facts": [
+    {
+      "id": "knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of knee pain after increased exercise.",
+      "lay": "It's been about two weeks since my knees started hurting.",
+      "source_quote": "it's been about two weeks.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "duration",
+        "knee pain"
+      ]
+    },
+    {
+      "id": "knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain described as hurting and clicking.",
+      "lay": "My knees are hurting and they're clicking a lot.",
+      "source_quote": "my knees are hurting, and they're clicking a lot.",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "clicking",
+        "pain"
+      ]
+    },
+    {
+      "id": "knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain increases after approximately 20 minutes of running.",
+      "lay": "The pain starts after maybe twenty minutes of running.",
+      "source_quote": "probably starts off like after, uh, maybe, twenty minutes or so.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "pain",
+        "running"
+      ]
+    },
+    {
+      "id": "knee_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain primarily in the right knee, with some movement to the right side.",
+      "lay": "I feel it in the middle, but it kind of moves to the right of my knee a little bit.",
+      "source_quote": "I feel it, it's kind of weird, I feel it in the middle, but I almost feel like maybe it kind of uh, um, moves to the right, to the right of my knee a little bit.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "right knee",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_left_knee_pain",
+      "category": "negatives",
+      "clinical": "No pain reported in the left knee.",
+      "lay": "I don't have any problems with my left knee.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "left knee",
+        "pain",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_joint_problems",
+      "category": "negatives",
+      "clinical": "No other joint problems reported.",
+      "lay": "I don't have any other joint problems.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "joint problems",
+        "negatives",
+        "other joints"
+      ]
+    },
+    {
+      "id": "no_swelling_now",
+      "category": "negatives",
+      "clinical": "No current swelling of the knee.",
+      "lay": "Right now it's not swollen.",
+      "source_quote": "right now it's not swollen.",
+      "importance": "supporting",
+      "keywords": [
+        "swelling",
+        "knee",
+        "negatives"
+      ]
+    },
+    {
+      "id": "knee_pain_exacerbation",
+      "category": "presenting complaint",
+      "clinical": "Pain exacerbated by flexing and extending the knee during exercises.",
+      "lay": "When I flex and extend my leg, it starts hurting.",
+      "source_quote": "when I flex and extend my leg, it, there's no clicking but, I'll notice it in the gym and then, you know, when I run it'll start hurting.",
+      "importance": "supporting",
+      "keywords": [
+        "exacerbation",
+        "flexing",
+        "extending"
+      ]
+    },
+    {
+      "id": "tingling_toes",
+      "category": "presenting complaint",
+      "clinical": "Experiences tingling in the right toes after running.",
+      "lay": "Sometimes I get this weird tingling in my toes.",
+      "source_quote": "there was this tingling in my toes, like uh, um, after the run.",
+      "importance": "supporting",
+      "keywords": [
+        "tingling",
+        "toes",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "medication_ibuprofen",
+      "category": "medication",
+      "clinical": "Takes ibuprofen for knee pain.",
+      "lay": "I take Ibuprofen for my knee pain.",
+      "source_quote": "I take Ibuprofen, um, and I'll just kinda, use it sometime.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "ibuprofen",
+        "knee pain"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

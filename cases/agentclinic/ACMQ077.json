@@ -1,0 +1,164 @@
+{
+  "case_id": "ACMQ077",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#77",
+  "reviewed": false,
+  "source": "ACMQ077 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Syringomyelia",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Emre",
+    "age": "58 years",
+    "gender": "male",
+    "occupation": "warehouse worker"
+  },
+  "opening_line": "I've been having burning pain in my neck and arms.",
+  "facts": [
+    {
+      "id": "burning_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic burning pain in the neck and arms.",
+      "lay": "I've had burning pain in my neck and arms for a year.",
+      "source_quote": "a year-long history of burning pain in his neck and arms",
+      "importance": "key",
+      "keywords": [
+        "burning pain",
+        "neck",
+        "arms",
+        "duration"
+      ]
+    },
+    {
+      "id": "paresthesias",
+      "category": "presenting complaint",
+      "clinical": "Paresthesias in the hands.",
+      "lay": "I have paresthesias in my hands.",
+      "source_quote": "paresthesias in his hands",
+      "importance": "key",
+      "keywords": [
+        "paresthesias",
+        "hands",
+        "numbness"
+      ]
+    },
+    {
+      "id": "weakness_onset",
+      "category": "presenting complaint",
+      "clinical": "Progressive weakness in both hands.",
+      "lay": "I've been experiencing increasing weakness in both hands for the past 3 months.",
+      "source_quote": "Over the past 3 months, he has experienced increasing weakness in both hands.",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "hands",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "absent_reflexes",
+      "category": "presenting complaint",
+      "clinical": "Absent reflexes in the upper extremities.",
+      "lay": "I have absent reflexes.",
+      "source_quote": "Absent reflexes",
+      "importance": "supporting",
+      "keywords": [
+        "reflexes",
+        "absent",
+        "neurological"
+      ]
+    },
+    {
+      "id": "decreased_hand_grip",
+      "category": "presenting complaint",
+      "clinical": "Decreased hand grip strength with fasciculations.",
+      "lay": "I have decreased grip strength and fasciculations in my hands.",
+      "source_quote": "Decreased hand grip with fasciculations",
+      "importance": "supporting",
+      "keywords": [
+        "grip strength",
+        "fasciculations",
+        "hands"
+      ]
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes mellitus.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "history of type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type 2",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hypercholesterolemia",
+      "category": "past medical history",
+      "clinical": "History of hypercholesterolemia.",
+      "lay": "I have hypercholesterolemia.",
+      "source_quote": "hypercholesterolemia",
+      "importance": "supporting",
+      "keywords": [
+        "hypercholesterolemia",
+        "cholesterol",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have hypertension.",
+      "source_quote": "hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "medical history"
+      ]
+    },
+    {
+      "id": "motor_vehicle_accident",
+      "category": "past medical history",
+      "clinical": "History of a motor vehicle accident.",
+      "lay": "I was in a motor vehicle accident 3 years ago.",
+      "source_quote": "history of a motor vehicle accident 3 years prior",
+      "importance": "supporting",
+      "keywords": [
+        "motor vehicle accident",
+        "trauma",
+        "history"
+      ]
+    },
+    {
+      "id": "sexual_partners",
+      "category": "social history",
+      "clinical": "Multiple sexual partners with inconsistent condom use.",
+      "lay": "I've had 7 sexual partners and I use condoms inconsistently.",
+      "source_quote": "7 sexual partners, uses condoms inconsistently",
+      "importance": "supporting",
+      "keywords": [
+        "sexual partners",
+        "condom use",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

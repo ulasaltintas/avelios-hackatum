@@ -1,0 +1,108 @@
+{
+  "case_id": "ACMQ008",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#8",
+  "reviewed": false,
+  "source": "ACMQ008 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Congenital Rubella Infection",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Newborn",
+    "age": "2 weeks",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been having some health issues since I was born.",
+  "facts": [
+    {
+      "id": "continuous_heart_murmur",
+      "category": "presenting complaint",
+      "clinical": "Continuous heart murmur detected on examination.",
+      "lay": "I've got a heart murmur.",
+      "source_quote": "Continuous heart murmur",
+      "importance": "key",
+      "keywords": [
+        "heart murmur",
+        "continuous",
+        "examination"
+      ]
+    },
+    {
+      "id": "bluish_macules",
+      "category": "presenting complaint",
+      "clinical": "Bluish macules on the skin that do not blanch with pressure.",
+      "lay": "I have some bluish spots on my skin.",
+      "source_quote": "Bluish macules on the skin that do not blanch with pressure",
+      "importance": "key",
+      "keywords": [
+        "bluish macules",
+        "skin",
+        "pressure"
+      ]
+    },
+    {
+      "id": "cloudy_lenses",
+      "category": "presenting complaint",
+      "clinical": "Cloudy lenses in both eyes observed upon examination.",
+      "lay": "My lenses are cloudy.",
+      "source_quote": "Cloudy lenses in both eyes noticed upon examination",
+      "importance": "key",
+      "keywords": [
+        "cloudy lenses",
+        "eyes",
+        "examination"
+      ]
+    },
+    {
+      "id": "failed_auditory_screening",
+      "category": "presenting complaint",
+      "clinical": "Failure to pass auditory screening tests.",
+      "lay": "I didn't pass the hearing test.",
+      "source_quote": "Failure to pass auditory screening tests",
+      "importance": "key",
+      "keywords": [
+        "auditory screening",
+        "hearing test",
+        "failure"
+      ]
+    },
+    {
+      "id": "no_prenatal_care",
+      "category": "social history",
+      "clinical": "Mother received no prenatal care during pregnancy.",
+      "lay": "My mom didn't have any prenatal care.",
+      "source_quote": "no prenatal care received",
+      "importance": "supporting",
+      "keywords": [
+        "prenatal care",
+        "mother",
+        "pregnancy"
+      ]
+    },
+    {
+      "id": "no_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No past medical history available for the newborn.",
+      "lay": "I don't have any past medical history.",
+      "source_quote": "no past medical history available",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "newborn",
+        "none"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

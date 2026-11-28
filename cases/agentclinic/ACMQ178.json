@@ -1,0 +1,160 @@
+{
+  "case_id": "ACMQ178",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#178",
+  "reviewed": false,
+  "source": "ACMQ178 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Frontotemporal Dementia",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Samuel",
+    "age": "65 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having some changes in my behavior lately.",
+  "facts": [
+    {
+      "id": "behavior_change_onset",
+      "category": "presenting complaint",
+      "clinical": "Gradual change in behavior over months.",
+      "lay": "I've had a gradual change in my behavior starting a few months ago.",
+      "source_quote": "a gradual change in behavior starting a few months ago",
+      "importance": "key",
+      "keywords": [
+        "behavior change",
+        "onset",
+        "gradual",
+        "months"
+      ]
+    },
+    {
+      "id": "inappropriate_laughing",
+      "category": "presenting complaint",
+      "clinical": "Inappropriate laughing observed.",
+      "lay": "I've been laughing inappropriately at times.",
+      "source_quote": "inappropriate laughing",
+      "importance": "key",
+      "keywords": [
+        "inappropriate",
+        "laughing",
+        "behavior"
+      ]
+    },
+    {
+      "id": "memory_deterioration",
+      "category": "presenting complaint",
+      "clinical": "Notable deterioration in memory.",
+      "lay": "My memory has been getting worse recently.",
+      "source_quote": "the patient's memory has also notably deteriorated",
+      "importance": "key",
+      "keywords": [
+        "memory",
+        "deterioration",
+        "worsening"
+      ]
+    },
+    {
+      "id": "difficulty_caring_for_self",
+      "category": "presenting complaint",
+      "clinical": "Difficulty in self-care due to cognitive decline.",
+      "lay": "I've been having trouble taking care of myself.",
+      "source_quote": "difficulty in caring for himself",
+      "importance": "key",
+      "keywords": [
+        "self-care",
+        "difficulty",
+        "cognitive decline"
+      ]
+    },
+    {
+      "id": "word_finding_difficulty",
+      "category": "presenting complaint",
+      "clinical": "Difficulty with word retrieval.",
+      "lay": "I have trouble finding the right words sometimes.",
+      "source_quote": "Word finding difficulty",
+      "importance": "supporting",
+      "keywords": [
+        "word finding",
+        "difficulty",
+        "speech"
+      ]
+    },
+    {
+      "id": "social_inappropriateness",
+      "category": "presenting complaint",
+      "clinical": "Inappropriate behavior in social situations.",
+      "lay": "I've been acting inappropriately in social situations.",
+      "source_quote": "Inappropriateness in social situations",
+      "importance": "supporting",
+      "keywords": [
+        "social",
+        "inappropriate",
+        "behavior"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "I don't have any headaches.",
+      "source_quote": "Denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_visual_changes",
+      "category": "negatives",
+      "clinical": "No visual changes reported.",
+      "lay": "I haven't noticed any visual changes.",
+      "source_quote": "visual changes",
+      "importance": "supporting",
+      "keywords": [
+        "visual",
+        "changes",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "No seizures reported.",
+      "lay": "I haven't had any seizures.",
+      "source_quote": "Denies seizures",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "I don't have any muscle weakness.",
+      "source_quote": "muscle weakness",
+      "importance": "supporting",
+      "keywords": [
+        "muscle",
+        "weakness",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

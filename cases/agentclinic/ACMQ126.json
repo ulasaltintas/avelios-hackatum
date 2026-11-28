@@ -1,0 +1,171 @@
+{
+  "case_id": "ACMQ126",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#126",
+  "reviewed": false,
+  "source": "ACMQ126 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Ichthyosis Vulgaris",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Patrick",
+    "age": "8 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "He's had dry skin for a long time.",
+  "facts": [
+    {
+      "id": "dry_skin_onset",
+      "category": "presenting complaint",
+      "clinical": "Chronic dry skin condition starting in infancy.",
+      "lay": "He's had dry, scaly skin since he was 6 months old.",
+      "source_quote": "The patient has had dry, scaly skin since he was 6 months old, according to his mother.",
+      "importance": "key",
+      "keywords": [
+        "dry skin",
+        "onset",
+        "infancy",
+        "scaly skin"
+      ]
+    },
+    {
+      "id": "dry_skin_worsening_winter",
+      "category": "presenting complaint",
+      "clinical": "Seasonal exacerbation of skin condition.",
+      "lay": "The condition worsens in the winter.",
+      "source_quote": "The condition worsens in the winter and mildly improves during the summer months.",
+      "importance": "key",
+      "keywords": [
+        "seasonal",
+        "worsening",
+        "winter",
+        "improvement"
+      ]
+    },
+    {
+      "id": "no_itching",
+      "category": "negatives",
+      "clinical": "Absence of pruritus associated with dry skin.",
+      "lay": "He doesn't report itching.",
+      "source_quote": "The patient does not report itching, redness, or any discharge associated with the dryness.",
+      "importance": "supporting",
+      "keywords": [
+        "itching",
+        "dry skin",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_redness",
+      "category": "negatives",
+      "clinical": "Absence of erythema associated with dry skin.",
+      "lay": "He doesn't have any redness.",
+      "source_quote": "The patient does not report itching, redness, or any discharge associated with the dryness.",
+      "importance": "supporting",
+      "keywords": [
+        "redness",
+        "dry skin",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_discharge",
+      "category": "negatives",
+      "clinical": "Absence of discharge from affected areas.",
+      "lay": "He doesn't have any discharge.",
+      "source_quote": "The patient does not report itching, redness, or any discharge associated with the dryness.",
+      "importance": "supporting",
+      "keywords": [
+        "discharge",
+        "dry skin",
+        "symptoms",
+        "condition"
+      ]
+    },
+    {
+      "id": "lack_skin_crease_involvement",
+      "category": "presenting complaint",
+      "clinical": "Skin condition does not affect skin folds.",
+      "lay": "There is a lack of involvement in skin creases.",
+      "source_quote": "Lack of involvement in skin creases.",
+      "importance": "supporting",
+      "keywords": [
+        "skin creases",
+        "involvement",
+        "dry skin",
+        "condition"
+      ]
+    },
+    {
+      "id": "papular_elevations",
+      "category": "presenting complaint",
+      "clinical": "Presence of papular lesions at hair follicle bases.",
+      "lay": "He has multiple papular elevations at the base of hair follicles.",
+      "source_quote": "Multiple papular elevations at the base of hair follicles.",
+      "importance": "supporting",
+      "keywords": [
+        "papules",
+        "hair follicles",
+        "skin condition",
+        "elevations"
+      ]
+    },
+    {
+      "id": "darkening_palmar_plantar_creases",
+      "category": "presenting complaint",
+      "clinical": "Hyperpigmentation of palmar and plantar skin creases.",
+      "lay": "There is darkening of palmar and plantar creases.",
+      "source_quote": "Darkening of palmar and plantar creases.",
+      "importance": "supporting",
+      "keywords": [
+        "darkening",
+        "palmar creases",
+        "plantar creases",
+        "skin condition"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No notable previous medical issues.",
+      "lay": "He has no significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "health",
+        "conditions",
+        "issues"
+      ]
+    },
+    {
+      "id": "no_family_skin_conditions",
+      "category": "family history",
+      "clinical": "Absence of hereditary skin conditions in family.",
+      "lay": "No similar skin conditions noted in the family.",
+      "source_quote": "No similar skin conditions noted in the family.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "skin conditions",
+        "hereditary",
+        "similar conditions"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

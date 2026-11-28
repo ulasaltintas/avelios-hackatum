@@ -1,0 +1,206 @@
+{
+  "case_id": "ACMQ090",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#90",
+  "reviewed": false,
+  "source": "ACMQ090 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "wife of the patient",
+  "diagnosis": "Parkinson disease",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Michael",
+    "age": "70 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "He's been having some trouble with his hand and memory lately.",
+  "facts": [
+    {
+      "id": "tremor_onset",
+      "category": "presenting complaint",
+      "clinical": "Resting tremor in the left hand, progressively worsening over one year.",
+      "lay": "He first noticed the tremor in his left hand 1 year ago.",
+      "source_quote": "The patient first noticed the tremor in his left hand 1 year ago, which has been progressively worsening.",
+      "importance": "key",
+      "keywords": [
+        "tremor",
+        "onset",
+        "left hand",
+        "progressive",
+        "worsening"
+      ]
+    },
+    {
+      "id": "difficulty_with_tasks",
+      "category": "presenting complaint",
+      "clinical": "Difficulty performing tasks requiring steadiness, such as reading.",
+      "lay": "Recently, he has faced difficulty in performing tasks that require steadiness, such as reading.",
+      "source_quote": "Recently, he has faced difficulty in performing tasks that require steadiness, such as reading.",
+      "importance": "key",
+      "keywords": [
+        "difficulty",
+        "tasks",
+        "steadiness",
+        "reading"
+      ]
+    },
+    {
+      "id": "memory_decline",
+      "category": "presenting complaint",
+      "clinical": "Decline in memory, noted by spouse.",
+      "lay": "My husband has had a decline in his memory.",
+      "source_quote": "His wife has observed a decline in his memory.",
+      "importance": "key",
+      "keywords": [
+        "memory",
+        "decline",
+        "forgetfulness"
+      ]
+    },
+    {
+      "id": "soft_speech",
+      "category": "presenting complaint",
+      "clinical": "Soft speech noted as a symptom.",
+      "lay": "He has soft speech.",
+      "source_quote": "Soft speech",
+      "importance": "supporting",
+      "keywords": [
+        "soft speech",
+        "speech",
+        "volume"
+      ]
+    },
+    {
+      "id": "reduced_facial_expressions",
+      "category": "presenting complaint",
+      "clinical": "Reduced facial expressions observed.",
+      "lay": "He has reduced facial expressions.",
+      "source_quote": "Reduced facial expressions",
+      "importance": "supporting",
+      "keywords": [
+        "facial expressions",
+        "reduced",
+        "emotion"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension, treated with aspirin and amlodipine.",
+      "lay": "He has hypertension.",
+      "source_quote": "Hypertension, medicated with aspirin and amlodipine.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medication",
+        "aspirin",
+        "amlodipine"
+      ]
+    },
+    {
+      "id": "family_history_schizophrenia",
+      "category": "family history",
+      "clinical": "Family history of schizophrenia in mother.",
+      "lay": "His mother had schizophrenia.",
+      "source_quote": "Family history of schizophrenia in his mother.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "schizophrenia",
+        "mother"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks 1-2 beers nightly.",
+      "lay": "He drinks 1-2 beers nightly.",
+      "source_quote": "Drinks 1-2 beers nightly",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinks",
+        "beer"
+      ]
+    },
+    {
+      "id": "former_smoker",
+      "category": "social history",
+      "clinical": "Former cigar smoker.",
+      "lay": "He is a former cigar smoker.",
+      "source_quote": "is a former cigar smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "former",
+        "cigar"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any other systemic complaints.",
+      "lay": "He doesn't have any other systemic complaints.",
+      "source_quote": "Denies any other systemic complaints.",
+      "importance": "supporting",
+      "keywords": [
+        "no",
+        "systemic complaints",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary symptoms.",
+      "lay": "He doesn't have any urinary symptoms.",
+      "source_quote": "no urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "no",
+        "urinary symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "Denies significant changes in bowel habits.",
+      "lay": "He hasn't had any significant changes in bowel habits.",
+      "source_quote": "no significant changes in bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "no",
+        "bowel habits",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_falls_or_dizziness",
+      "category": "negatives",
+      "clinical": "Denies reported falls or dizziness.",
+      "lay": "He hasn't had any falls or dizziness.",
+      "source_quote": "no reported falls or dizziness",
+      "importance": "supporting",
+      "keywords": [
+        "no",
+        "falls",
+        "dizziness",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

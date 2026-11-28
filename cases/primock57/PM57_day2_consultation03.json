@@ -1,0 +1,233 @@
+{
+  "case_id": "PM57_day2_consultation03",
+  "source_transcript": "data/primock57/transcripts/day2_consultation03.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation03 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "hearing_problems_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Bell's Palsy",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Mary",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "jockey"
+  },
+  "opening_line": "I've been having some problems with my hearing and my face feels a bit numb.",
+  "facts": [
+    {
+      "id": "hearing_problems_side",
+      "category": "presenting complaint",
+      "clinical": "Hearing loss is unilateral, on the left side.",
+      "lay": "I can't really hear very well on my left side.",
+      "source_quote": "Just one side, just on my left side, I've noticed that the hearing's kind of gone down a bit.",
+      "importance": "key",
+      "keywords": [
+        "hearing",
+        "side",
+        "left"
+      ]
+    },
+    {
+      "id": "facial_numbness_location",
+      "category": "presenting complaint",
+      "clinical": "Numbness is localized to the left side of the face, around the ear and jawline.",
+      "lay": "My face feels a bit numb around my left ear and jawline.",
+      "source_quote": "it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "importance": "key",
+      "keywords": [
+        "facial numbness",
+        "location",
+        "left side"
+      ]
+    },
+    {
+      "id": "facial_numbness_duration",
+      "category": "presenting complaint",
+      "clinical": "Numbness is present continuously.",
+      "lay": "The numbness is there quite often, so all the time.",
+      "source_quote": "It kind of, kind of, there quite often, so, all the time.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "duration",
+        "constant"
+      ]
+    },
+    {
+      "id": "tinnitus",
+      "category": "presenting complaint",
+      "clinical": "Occasional ringing in the ear (tinnitus).",
+      "lay": "I've occasionally noticed a ringing in my ear.",
+      "source_quote": "occasionally noticed a, ringing in my ear.",
+      "importance": "supporting",
+      "keywords": [
+        "ringing",
+        "ear",
+        "tinnitus"
+      ]
+    },
+    {
+      "id": "no_weakness",
+      "category": "negatives",
+      "clinical": "No weakness or numbness in the rest of the body.",
+      "lay": "No, no, no, nothing like that.",
+      "source_quote": "No, no, no, nothing like that.",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "numbness",
+        "body"
+      ]
+    },
+    {
+      "id": "no_difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "No difficulty swallowing.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty swallowing",
+        "dysphagia"
+      ]
+    },
+    {
+      "id": "no_difficulty_speaking",
+      "category": "negatives",
+      "clinical": "No difficulty speaking.",
+      "lay": "No, no.",
+      "source_quote": "No, no.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty speaking",
+        "dysarthria"
+      ]
+    },
+    {
+      "id": "no_vision_problems",
+      "category": "negatives",
+      "clinical": "No problems with vision.",
+      "lay": "No, that's all good.",
+      "source_quote": "No, that's all good.",
+      "importance": "supporting",
+      "keywords": [
+        "vision problems",
+        "visual disturbances"
+      ]
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain.",
+      "lay": "Uh, no, don't think so.",
+      "source_quote": "Uh, no, don't think so.",
+      "importance": "supporting",
+      "keywords": [
+        "ear pain",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature"
+      ]
+    },
+    {
+      "id": "latex_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to latex.",
+      "lay": "Uh, no just Latex.",
+      "source_quote": "Uh, no just Latex.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "latex"
+      ]
+    },
+    {
+      "id": "past_medical_history_polyps",
+      "category": "past medical history",
+      "clinical": "History of nasal polyps.",
+      "lay": "I've been told I have polyps in my nose in the past.",
+      "source_quote": "I've got kind of, been told I have polyps in my nose in the past.",
+      "importance": "supporting",
+      "keywords": [
+        "nasal polyps",
+        "history"
+      ]
+    },
+    {
+      "id": "past_medical_history_labyrinthitis",
+      "category": "past medical history",
+      "clinical": "History of labyrinthitis.",
+      "lay": "I think they said, ages ago, I had something called, labyrinthitis.",
+      "source_quote": "I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis.",
+      "importance": "supporting",
+      "keywords": [
+        "labyrinthitis",
+        "history"
+      ]
+    },
+    {
+      "id": "medication_nasal_spray",
+      "category": "medication",
+      "clinical": "Uses nasal spray as needed.",
+      "lay": "I take a spray for my nose when I need it.",
+      "source_quote": "I've got a spray.",
+      "importance": "supporting",
+      "keywords": [
+        "nasal spray",
+        "medication"
+      ]
+    },
+    {
+      "id": "medication_rennie",
+      "category": "medication",
+      "clinical": "Uses Rennies as needed for heartburn.",
+      "lay": "I sometimes take like Rennies.",
+      "source_quote": "sometimes take like Rennies, but I just get that from the chemist.",
+      "importance": "supporting",
+      "keywords": [
+        "Rennies",
+        "medication",
+        "heartburn"
+      ]
+    },
+    {
+      "id": "family_history_neurofibromatosis",
+      "category": "family history",
+      "clinical": "Brother has a history of Neurofibromatosis.",
+      "lay": "My brother had, Neurofibromatosis, I think it is.",
+      "source_quote": "My brother had, Neurofibromatosis, I think it is.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "neurofibromatosis"
+      ]
+    },
+    {
+      "id": "impact_on_work",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Symptoms are impacting work as a jockey.",
+      "lay": "I've had to do far less training because of these symptoms.",
+      "source_quote": "I've just had to do far less training.",
+      "importance": "key",
+      "keywords": [
+        "impact on work",
+        "jockey",
+        "training"
+      ]
+    }
+  ]
+}

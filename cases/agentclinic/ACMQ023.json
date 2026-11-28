@@ -1,0 +1,154 @@
+{
+  "case_id": "ACMQ023",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#23",
+  "reviewed": false,
+  "source": "ACMQ023 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_itching",
+    "no_fever"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Malignant melanoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mehmet",
+    "age": "63 years",
+    "gender": "male",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've noticed a skin lesion on my chest.",
+  "facts": [
+    {
+      "id": "skin_lesion_onset",
+      "category": "presenting complaint",
+      "clinical": "Skin lesion on the chest noted 2 months ago.",
+      "lay": "I've noticed a skin lesion on my chest 2 months ago.",
+      "source_quote": "noticing a skin lesion on his chest 2 months ago",
+      "importance": "key",
+      "keywords": [
+        "skin lesion",
+        "chest",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "lesion_increased_size",
+      "category": "presenting complaint",
+      "clinical": "The lesion has increased in size.",
+      "lay": "I believe it has increased in size.",
+      "source_quote": "which he believes has increased in size",
+      "importance": "key",
+      "keywords": [
+        "lesion",
+        "size",
+        "increase"
+      ]
+    },
+    {
+      "id": "no_pain",
+      "category": "negatives",
+      "clinical": "The lesion is not painful.",
+      "lay": "It's not painful.",
+      "source_quote": "denies any associated pain",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "lesion",
+        "symptom"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Medical history includes type 2 diabetes mellitus, hypercholesterolemia, and glaucoma.",
+      "lay": "I have a history of type 2 diabetes, high cholesterol, and glaucoma.",
+      "source_quote": "medical history significant for type 2 diabetes mellitus, hypercholesterolemia, and glaucoma",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "diabetes",
+        "hypercholesterolemia",
+        "glaucoma"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes 1 pack of cigarettes daily for the last 40 years.",
+      "lay": "I smoke 1 pack of cigarettes daily for the last 40 years.",
+      "source_quote": "Smokes 1 pack of cigarettes daily for the last 40 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks two to three beers on weekends.",
+      "lay": "I drink two to three beers on weekends.",
+      "source_quote": "drinks two to three beers on weekends",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "weekends"
+      ]
+    },
+    {
+      "id": "no_recent_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies recent weight loss.",
+      "lay": "I haven't had any recent weight loss.",
+      "source_quote": "Denies recent weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "recent",
+        "symptom"
+      ]
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "Denies fatigue.",
+      "lay": "I haven't felt fatigued.",
+      "source_quote": "Denies... fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "recent",
+        "symptom"
+      ]
+    },
+    {
+      "id": "no_changes_in_appetite",
+      "category": "negatives",
+      "clinical": "Denies changes in appetite.",
+      "lay": "I haven't had any changes in my appetite.",
+      "source_quote": "Denies... changes in appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "changes",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

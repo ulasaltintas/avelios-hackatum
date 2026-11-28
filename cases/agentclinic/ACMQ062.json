@@ -1,0 +1,124 @@
+{
+  "case_id": "ACMQ062",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#62",
+  "reviewed": false,
+  "source": "ACMQ062 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "exacerbation_feeding",
+    "exacerbation_neck_flexion"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "double aortic arch",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Samuel",
+    "age": "10 months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "stridor_wheezing",
+      "category": "presenting complaint",
+      "clinical": "Recurrent episodes of stridor and wheezing.",
+      "lay": "He's been experiencing recurrent episodes of stridor and wheezing.",
+      "source_quote": "The patient has been experiencing recurrent episodes of stridor and wheezing.",
+      "importance": "key",
+      "keywords": [
+        "stridor",
+        "wheezing",
+        "breathing",
+        "episodes",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "exacerbation_crying",
+      "category": "presenting complaint",
+      "clinical": "Wheezing exacerbates during crying.",
+      "lay": "The wheezing gets worse when I cry.",
+      "source_quote": "the wheezing exacerbates when the child is crying.",
+      "importance": "key",
+      "keywords": [
+        "wheezing",
+        "crying",
+        "exacerbation",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "vomiting_post_feeding",
+      "category": "presenting complaint",
+      "clinical": "Occasional vomiting after feeding.",
+      "lay": "He sometimes vomits after feeding.",
+      "source_quote": "there are instances where the child vomits after feeding.",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "feeding",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "He hasn't had a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "He hasn't had diarrhea.",
+      "source_quote": "Denies diarrhea.",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_rash",
+      "category": "negatives",
+      "clinical": "Denies rash.",
+      "lay": "He hasn't had a rash.",
+      "source_quote": "Denies rash.",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "He hasn't had a cough.",
+      "source_quote": "Denies... other respiratory symptoms such as cough.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

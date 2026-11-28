@@ -1,0 +1,200 @@
+{
+  "case_id": "ACMQ092",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#92",
+  "reviewed": false,
+  "source": "ACMQ092 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Apical lung tumor",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Tariq",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "bodybuilder"
+  },
+  "opening_line": "I've been having some weakness in my right arm.",
+  "facts": [
+    {
+      "id": "right_arm_weakness_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressive weakness in the right arm over weeks.",
+      "lay": "I've been experiencing weakness in my right arm for a few weeks.",
+      "source_quote": "The patient has been experiencing weakness in his right arm for a few weeks.",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "right arm",
+        "duration",
+        "progressive"
+      ]
+    },
+    {
+      "id": "right_arm_weakness_progression",
+      "category": "presenting complaint",
+      "clinical": "Weakness has worsened to the point of dropping objects.",
+      "lay": "It's gotten worse to the point where I drop things.",
+      "source_quote": "which has progressively worsened to the point of dropping objects.",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "progression",
+        "dropping objects"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Unexplained weight loss of 17 pounds.",
+      "lay": "I've lost 17 pounds recently without trying.",
+      "source_quote": "He also reports a recent unexplained weight loss of 17 pounds.",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "unexplained",
+        "17 pounds"
+      ]
+    },
+    {
+      "id": "decreased_sensation_right_arm",
+      "category": "presenting complaint",
+      "clinical": "Decreased sensation in the right arm.",
+      "lay": "I've noticed decreased sensation in my right arm.",
+      "source_quote": "Decreased sensation in the right arm.",
+      "importance": "supporting",
+      "keywords": [
+        "decreased sensation",
+        "right arm",
+        "numbness"
+      ]
+    },
+    {
+      "id": "dull_aching_burning_pain_right_arm",
+      "category": "presenting complaint",
+      "clinical": "Dull aching and burning pain in the right arm.",
+      "lay": "I have a dull aching and burning pain in my right arm.",
+      "source_quote": "Dull aching and burning pain in the right arm.",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "right arm",
+        "burning",
+        "aching"
+      ]
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes.",
+      "lay": "I have a history of diabetes.",
+      "source_quote": "The patient admits to chronic alcohol use, heavy smoking, and anabolic steroid use.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Chronic alcohol use of 2-7 drinks per day.",
+      "lay": "I drink 2 to 7 alcoholic beverages a day.",
+      "source_quote": "Drinks 2-7 alcoholic beverages per day.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "use",
+        "daily"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Heavy smoking of 2 packs per day since age 25.",
+      "lay": "I've been smoking 2 packs of cigarettes a day since I was 25.",
+      "source_quote": "Has smoked 2 packs of cigarettes per day since he was 25.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "heavy"
+      ]
+    },
+    {
+      "id": "anabolic_steroid_use",
+      "category": "social history",
+      "clinical": "Use of anabolic steroids.",
+      "lay": "I use anabolic steroids.",
+      "source_quote": "Uses anabolic steroids.",
+      "importance": "supporting",
+      "keywords": [
+        "anabolic steroids",
+        "use"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fevers.",
+      "lay": "I haven't had any recent fevers.",
+      "source_quote": "Denies recent fevers.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denies",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_changes_in_vision",
+      "category": "negatives",
+      "clinical": "Denies changes in vision.",
+      "lay": "I haven't noticed any changes in my vision.",
+      "source_quote": "denies changes in vision.",
+      "importance": "supporting",
+      "keywords": [
+        "vision",
+        "changes",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_difficulty_speaking",
+      "category": "negatives",
+      "clinical": "Denies difficulty speaking.",
+      "lay": "I don't have any difficulty speaking.",
+      "source_quote": "denies difficulty speaking.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty",
+        "speaking",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_changes_in_balance",
+      "category": "negatives",
+      "clinical": "Denies changes in balance.",
+      "lay": "I haven't had any changes in my balance.",
+      "source_quote": "denies changes in balance.",
+      "importance": "supporting",
+      "keywords": [
+        "balance",
+        "changes",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

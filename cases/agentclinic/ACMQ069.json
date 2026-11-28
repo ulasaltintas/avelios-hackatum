@@ -1,0 +1,126 @@
+{
+  "case_id": "ACMQ069",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#69",
+  "reviewed": false,
+  "source": "ACMQ069 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_alcohol"
+  ],
+  "speaker": "patient",
+  "diagnosis": "De Quervain tenosynovitis",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Kate",
+    "age": "34 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having pain in my right thumb and wrist.",
+  "facts": [
+    {
+      "id": "right_thumb_wrist_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right thumb and wrist radiating to the elbow for three months.",
+      "lay": "I've been experiencing pain in my right thumb and wrist for the past three months.",
+      "source_quote": "pain in her right thumb and wrist, which radiates to her elbow for the past three months.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "thumb",
+        "wrist",
+        "elbow",
+        "duration"
+      ]
+    },
+    {
+      "id": "pain_worsens_holding_objects",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens when holding objects.",
+      "lay": "The pain gets worse when I hold my infant son.",
+      "source_quote": "The pain worsens when she holds her infant son.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "worsens",
+        "holding",
+        "objects"
+      ]
+    },
+    {
+      "id": "pain_improves_ice_pack",
+      "category": "presenting complaint",
+      "clinical": "Pain alleviated somewhat with ice pack application.",
+      "lay": "The pain gets better when I use an ice pack.",
+      "source_quote": "is alleviated somewhat with an ice pack.",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "improves",
+        "ice pack"
+      ]
+    },
+    {
+      "id": "previous_fall",
+      "category": "past medical history",
+      "clinical": "History of falling on right outstretched hand six months ago.",
+      "lay": "I fell on my right outstretched hand about six months ago.",
+      "source_quote": "a history of falling on her right outstretched hand about six months ago.",
+      "importance": "supporting",
+      "keywords": [
+        "fall",
+        "right hand",
+        "history"
+      ]
+    },
+    {
+      "id": "no_other_joint_problems",
+      "category": "negatives",
+      "clinical": "Denies any other joint problems.",
+      "lay": "I don't have any other joint problems.",
+      "source_quote": "Denies any other joint problems.",
+      "importance": "supporting",
+      "keywords": [
+        "joint problems",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_fever_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies any fever or weight loss.",
+      "lay": "I haven't had any fever or weight loss.",
+      "source_quote": "Denies any fever, weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "weight loss",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke.",
+      "lay": "I don't smoke.",
+      "source_quote": "Does not smoke.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

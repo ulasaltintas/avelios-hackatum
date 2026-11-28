@@ -1,0 +1,147 @@
+{
+  "case_id": "ACMQ205",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#205",
+  "reviewed": false,
+  "source": "ACMQ205 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Gastric peptic ulcer",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Chloe",
+    "age": "38 years",
+    "gender": "female",
+    "occupation": "office administrator"
+  },
+  "opening_line": "I've been having some stomach pain.",
+  "facts": [
+    {
+      "id": "epigastric_discomfort_duration",
+      "category": "presenting complaint",
+      "clinical": "Acute epigastric discomfort lasting 2 hours.",
+      "lay": "I've been having epigastric discomfort and cramping pain for the past 2 hours.",
+      "source_quote": "cramping pain for the past 2 hours",
+      "importance": "key",
+      "keywords": [
+        "epigastric",
+        "discomfort",
+        "pain",
+        "duration"
+      ]
+    },
+    {
+      "id": "pain_post_meals",
+      "category": "presenting complaint",
+      "clinical": "Pain episodes occur mostly after meals.",
+      "lay": "I've had similar pain episodes in the past, mostly post-meals.",
+      "source_quote": "mostly post-meals",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "post-meal",
+        "episodes"
+      ]
+    },
+    {
+      "id": "pain_subsides_after_eating",
+      "category": "presenting complaint",
+      "clinical": "Pain subsides several hours after eating.",
+      "lay": "The pain often subsides several hours after eating.",
+      "source_quote": "often subside several hours after eating",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "subsides",
+        "eating"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Recent weight loss due to avoidance of eating.",
+      "lay": "I've lost weight over the past couple of months because I've been avoiding eating.",
+      "source_quote": "resulting in weight loss over the past couple of months",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "avoidance",
+        "eating"
+      ]
+    },
+    {
+      "id": "no_changes_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits reported.",
+      "lay": "I haven't had any changes in my bowel habits.",
+      "source_quote": "denies any changes in bowel or urinary habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "changes"
+      ]
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "no nausea or vomiting reported",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "id": "chronic_knee_pain",
+      "category": "past medical history",
+      "clinical": "Chronic knee pain treated with over-the-counter painkillers.",
+      "lay": "I have chronic knee pain that I treat with over-the-counter painkillers.",
+      "source_quote": "chronic knee pain, for which she takes over-the-counter painkillers",
+      "importance": "supporting",
+      "keywords": [
+        "knee pain",
+        "chronic",
+        "painkillers"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient is a smoker.",
+      "lay": "I smoke.",
+      "source_quote": "She has a habit of smoking",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "habit"
+      ]
+    },
+    {
+      "id": "occasional_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "drinks alcohol occasionally",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "occasional"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

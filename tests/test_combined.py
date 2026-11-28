@@ -19,6 +19,7 @@ from vip.voice import _gender, voice_instructions
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import extract_cases  # noqa: E402
+import check_cases  # noqa: E402
 import fill_missing  # noqa: E402
 
 from test_vip import FakeOpenAI, get, post, post_stream, start  # noqa: E402
@@ -265,6 +266,27 @@ class PipelineTests(unittest.TestCase):
         gone = {"case_id": "X8", "source_transcript": "data/missing.txt",
                 "patient": {"name": "Alex", "gender": "male"}, "facts": []}
         self.assertIsNone(fill_missing.pick_name(gone, random.Random(1)))  # no source: can't tell, keep it
+        role = {"case_id": "X7", "source_transcript": "data/missing.txt", "opening_line": "Hi.",
+                "patient": {"name": "daughter", "age": "40", "gender": "female", "occupation": "x"},
+                "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "My daughter has none."}]}
+        fill_missing.fill_case(role)
+        self.assertIn(role["patient"]["name"], fill_missing.NAMES["female"])  # a role word is not a name
+        self.assertEqual("My daughter has none.", role["facts"][0]["lay"])     # and the facts keep the word
+
+    def test_committed_cases_are_consistent(self):  # scripts/check_cases.py over every case the app uses
+        bad = {cid: check_cases.problems(c) for cid, c in DATASET.items() if check_cases.problems(c)}
+        self.assertEqual({}, bad)
+        self.assertTrue(check_cases.problems({"case_id": "Z", "speaker": "patient", "facts": [
+            {"category": "social history", "clinical": "x", "lay": "I'm pregnant again."}],
+            "patient": {"name": "Oliver", "age": "30", "gender": "male", "occupation": "retired"}}))
+
+    def test_tidy_fixes_extraction_slips(self):
+        case = {"case_id": "Z2", "speaker": "parent or carer of the patient", "source_transcript": "data/none.txt",
+                "patient": {"name": "Vincent", "age": "newborn", "gender": "M", "occupation": "null"},
+                "facts": [{"category": "presenting complaint", "clinical": "x", "lay": l} for l in
+                          ("I was stung by a wasp.", "My lips feel odd.", "I'm short of breath.")]}
+        fill_missing.tidy(case)
+        self.assertEqual(("male", "2 weeks", "patient"), (case["patient"]["gender"], case["patient"]["age"], case["speaker"]))
 
     def test_carer_gender_from_pronouns(self):
         case = {"case_id": "Y", "speaker": "mother of the patient", "patient": {"gender": "null"},

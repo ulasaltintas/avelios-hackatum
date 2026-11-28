@@ -1,0 +1,138 @@
+{
+  "case_id": "ACMQ142",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#142",
+  "reviewed": false,
+  "source": "ACMQ142 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "lack_of_friendships",
+    "no_delusions"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Schizoid Personality Disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Rachel",
+    "age": "16 years",
+    "gender": "female",
+    "occupation": "high school student"
+  },
+  "opening_line": "I've been feeling really withdrawn lately.",
+  "facts": [
+    {
+      "id": "preference_for_solitude",
+      "category": "presenting complaint",
+      "clinical": "Increased preference for solitude over social interactions.",
+      "lay": "I've been increasingly withdrawing into myself over the past 2 years.",
+      "source_quote": "The patient has been increasingly withdrawing into herself over the past 2 years.",
+      "importance": "key",
+      "keywords": [
+        "solitude",
+        "withdrawal",
+        "social interactions"
+      ]
+    },
+    {
+      "id": "avoidance_of_social_events",
+      "category": "presenting complaint",
+      "clinical": "Avoidance of social gatherings and events.",
+      "lay": "I often make excuses to avoid social gatherings.",
+      "source_quote": "Her father reports that she often makes excuses to avoid social gatherings.",
+      "importance": "key",
+      "keywords": [
+        "avoidance",
+        "social gatherings",
+        "excuses"
+      ]
+    },
+    {
+      "id": "disinterest_in_family_interactions",
+      "category": "presenting complaint",
+      "clinical": "Disinterest in interactions with family members.",
+      "lay": "I show a marked disinterest in social interactions, including with family members.",
+      "source_quote": "shows a marked disinterest in social interactions, including with family members.",
+      "importance": "supporting",
+      "keywords": [
+        "family interactions",
+        "disinterest",
+        "social withdrawal"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or psychiatric history.",
+      "lay": "I don't have any significant past medical or psychiatric history.",
+      "source_quote": "No significant past medical or psychiatric history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "psychiatric history",
+        "no past issues"
+      ]
+    },
+    {
+      "id": "no_substance_use",
+      "category": "social history",
+      "clinical": "No history of alcohol or substance use.",
+      "lay": "I have no history of alcohol or substance use.",
+      "source_quote": "no history of alcohol or substance use.",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "alcohol",
+        "drug history"
+      ]
+    },
+    {
+      "id": "average_academic_performance",
+      "category": "social history",
+      "clinical": "Average academic performance with no disciplinary incidents.",
+      "lay": "My academic performance is average, with no previous incidents of disciplinary action.",
+      "source_quote": "Academic performance is average, with no previous incidents of disciplinary action.",
+      "importance": "supporting",
+      "keywords": [
+        "academic performance",
+        "school",
+        "disciplinary action"
+      ]
+    },
+    {
+      "id": "no_hallucinations",
+      "category": "negatives",
+      "clinical": "Denies any history of hallucinations.",
+      "lay": "I don't have any history of hallucinations.",
+      "source_quote": "Denies any history of hallucinations.",
+      "importance": "supporting",
+      "keywords": [
+        "hallucinations",
+        "mental health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_mood_swings",
+      "category": "negatives",
+      "clinical": "Denies significant mood swings.",
+      "lay": "I don't have significant mood swings.",
+      "source_quote": "Denies significant mood swings.",
+      "importance": "supporting",
+      "keywords": [
+        "mood swings",
+        "emotional health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

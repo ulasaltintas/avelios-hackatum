@@ -1,0 +1,129 @@
+{
+  "case_id": "ACMQ044",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#44",
+  "reviewed": false,
+  "source": "ACMQ044 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Acute Mesenteric Ischemia",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Michael",
+    "age": "74 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having severe abdominal pain.",
+  "facts": [
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset of abdominal pain.",
+      "lay": "I had sudden abdominal pain around my belly button 16 hours ago.",
+      "source_quote": "sudden onset of abdominal pain around the umbilicus 16 hours ago",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "sudden onset",
+        "umbilicus",
+        "duration",
+        "severity"
+      ]
+    },
+    {
+      "id": "bloody_bowel_movements",
+      "category": "presenting complaint",
+      "clinical": "Several episodes of bloody loose bowel movements.",
+      "lay": "I've had several episodes of bloody loose bowel movements.",
+      "source_quote": "several episodes of bloody loose bowel movements",
+      "importance": "key",
+      "keywords": [
+        "bloody",
+        "loose bowel movements",
+        "episodes",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "Denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "past_myocardial_infarction",
+      "category": "past medical history",
+      "clinical": "History of acute myocardial infarction.",
+      "lay": "I had a heart attack a week ago.",
+      "source_quote": "recent history of hospitalization for an acute myocardial infarction a week ago",
+      "importance": "key",
+      "keywords": [
+        "myocardial infarction",
+        "heart attack",
+        "hospitalization",
+        "recent history"
+      ]
+    },
+    {
+      "id": "diabetes_mellitus",
+      "category": "past medical history",
+      "clinical": "Known diabetes mellitus for 35 years.",
+      "lay": "I've had diabetes for 35 years.",
+      "source_quote": "Known diabetes mellitus for 35 years",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "duration",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Hypertension for 20 years.",
+      "lay": "I've had high blood pressure for 20 years.",
+      "source_quote": "hypertension for 20 years",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "duration",
+        "medical history"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes 15–20 cigarettes per day for the past 40 years.",
+      "lay": "I smoke 15 to 20 cigarettes a day for the past 40 years.",
+      "source_quote": "Smokes 15–20 cigarettes per day for the past 40 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "duration",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

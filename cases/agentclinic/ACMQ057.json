@@ -1,0 +1,142 @@
+{
+  "case_id": "ACMQ057",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#57",
+  "reviewed": false,
+  "source": "ACMQ057 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Oppositional Defiant Disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "James",
+    "age": "9 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been having some trouble at school.",
+  "facts": [
+    {
+      "id": "behavioral_issues_school",
+      "category": "presenting complaint",
+      "clinical": "Behavioral issues at school.",
+      "lay": "I've been increasingly disruptive in class according to my teacher.",
+      "source_quote": "The patient has been increasingly disruptive in class according to his teacher.",
+      "importance": "key",
+      "keywords": [
+        "disruptive behavior",
+        "school",
+        "teacher",
+        "classroom",
+        "participation"
+      ]
+    },
+    {
+      "id": "refusal_follow_instructions",
+      "category": "presenting complaint",
+      "clinical": "Refusal to follow instructions.",
+      "lay": "I often refuse to participate in directed activities.",
+      "source_quote": "He often refuses to participate in directed activities with responses such as 'You're not the boss of me' or 'You can't make me.'",
+      "importance": "key",
+      "keywords": [
+        "refusal",
+        "instructions",
+        "activities",
+        "defiance"
+      ]
+    },
+    {
+      "id": "reluctance_participate_gym",
+      "category": "presenting complaint",
+      "clinical": "Reluctance to participate in certain school activities.",
+      "lay": "I'm reluctant to participate in gym class.",
+      "source_quote": "He is reluctant to participate in gym class, though he engages actively in similar physical activities during recess.",
+      "importance": "supporting",
+      "keywords": [
+        "reluctance",
+        "gym class",
+        "participation",
+        "physical activities"
+      ]
+    },
+    {
+      "id": "positive_peer_relationships",
+      "category": "presenting complaint",
+      "clinical": "Positive peer relationships.",
+      "lay": "I have positive interactions with my classmates.",
+      "source_quote": "His social interactions with peers are positive, and he is described as well-liked by his classmates.",
+      "importance": "supporting",
+      "keywords": [
+        "peer relationships",
+        "social interactions",
+        "classmates"
+      ]
+    },
+    {
+      "id": "helpful_behavior_home",
+      "category": "presenting complaint",
+      "clinical": "Helpful and cooperative behavior at home.",
+      "lay": "I'm helpful at home and play well with my younger sister.",
+      "source_quote": "the patient's mother describes him as occasionally difficult but notes that he is helpful at home and plays well with his younger sister.",
+      "importance": "supporting",
+      "keywords": [
+        "helpful",
+        "cooperative",
+        "home",
+        "family"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or psychiatric history.",
+      "lay": "I don't have any significant past medical or psychiatric history.",
+      "source_quote": "No significant past medical or psychiatric history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "psychiatric history",
+        "none"
+      ]
+    },
+    {
+      "id": "no_depression_anxiety",
+      "category": "negatives",
+      "clinical": "Denies any symptoms of depression or anxiety.",
+      "lay": "I don't have any symptoms of depression or anxiety.",
+      "source_quote": "Denies any symptoms of depression or anxiety.",
+      "importance": "supporting",
+      "keywords": [
+        "depression",
+        "anxiety",
+        "symptoms",
+        "mental health"
+      ]
+    },
+    {
+      "id": "no_bullying_history",
+      "category": "negatives",
+      "clinical": "No history of bullying or feeling unsafe at school or home.",
+      "lay": "I haven't been bullied or felt unsafe at school or home.",
+      "source_quote": "No history of bullying or feeling unsafe at school or home.",
+      "importance": "supporting",
+      "keywords": [
+        "bullying",
+        "safety",
+        "school",
+        "home"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

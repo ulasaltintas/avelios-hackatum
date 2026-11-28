@@ -1,0 +1,121 @@
+{
+  "case_id": "ACMQ117",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#117",
+  "reviewed": false,
+  "source": "ACMQ117 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic obstructive pulmonary disease",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Daniel",
+    "age": "56 years",
+    "gender": "male",
+    "occupation": "former construction worker"
+  },
+  "opening_line": "I've been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressive shortness of breath over one year.",
+      "lay": "I've had worsening shortness of breath for a year.",
+      "source_quote": "1-year history of progressive shortness of breath.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "duration",
+        "progressive",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss associated with respiratory symptoms.",
+      "lay": "I've also lost weight recently.",
+      "source_quote": "Weight loss.",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "symptoms",
+        "progressive",
+        "health change"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Active smoker with a 36-pack-year history.",
+      "lay": "I'm an active smoker.",
+      "source_quote": "He is an active smoker with a 36-pack-year history.",
+      "importance": "key",
+      "keywords": [
+        "smoking",
+        "pack-year",
+        "tobacco",
+        "history"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fevers.",
+      "lay": "I haven't had any fevers recently.",
+      "source_quote": "Denies recent fevers.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "recent",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "I don't have a cough.",
+      "source_quote": "Denies... cough.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "respiratory",
+        "health"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "Denies... chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "discomfort",
+        "health"
+      ]
+    },
+    {
+      "id": "no_asthma_history",
+      "category": "negatives",
+      "clinical": "No history of asthma or allergic diseases.",
+      "lay": "I don't have a history of asthma.",
+      "source_quote": "No history of asthma or allergic diseases mentioned.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "history",
+        "allergies",
+        "respiratory"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true
+  }
+}

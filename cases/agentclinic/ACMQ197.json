@@ -1,0 +1,154 @@
+{
+  "case_id": "ACMQ197",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#197",
+  "reviewed": false,
+  "source": "ACMQ197 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Hypertrophic cardiomyopathy",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Ravi",
+    "age": "23 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I suddenly lost consciousness while pitching in a game.",
+  "facts": [
+    {
+      "id": "sudden_loss_of_consciousness",
+      "category": "presenting complaint",
+      "clinical": "Loss of consciousness during physical activity.",
+      "lay": "I experienced sudden loss of consciousness while pitching in a baseball game.",
+      "source_quote": "The patient experienced sudden loss of consciousness while pitching in a baseball game.",
+      "importance": "key",
+      "keywords": [
+        "loss of consciousness",
+        "fainting",
+        "syncope",
+        "sports",
+        "baseball"
+      ]
+    },
+    {
+      "id": "no_history_of_trauma",
+      "category": "negatives",
+      "clinical": "No associated trauma with loss of consciousness.",
+      "lay": "There was no history of trauma associated with the event.",
+      "source_quote": "No history of trauma associated with the event.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "accident"
+      ]
+    },
+    {
+      "id": "regained_consciousness_after_cpr",
+      "category": "presenting complaint",
+      "clinical": "Regained consciousness following resuscitation efforts.",
+      "lay": "I regained consciousness after receiving cardiopulmonary resuscitation.",
+      "source_quote": "The patient regained consciousness after receiving cardiopulmonary resuscitation.",
+      "importance": "key",
+      "keywords": [
+        "resuscitation",
+        "CPR",
+        "consciousness",
+        "emergency"
+      ]
+    },
+    {
+      "id": "no_neurological_problems",
+      "category": "negatives",
+      "clinical": "No prior neurological issues reported.",
+      "lay": "I have no history of neurological problems.",
+      "source_quote": "No history of neurological problems.",
+      "importance": "supporting",
+      "keywords": [
+        "neurological",
+        "seizures",
+        "headaches"
+      ]
+    },
+    {
+      "id": "no_cardiovascular_problems",
+      "category": "negatives",
+      "clinical": "No prior cardiovascular issues reported.",
+      "lay": "I have no history of cardiovascular problems.",
+      "source_quote": "No history of cardiovascular problems.",
+      "importance": "supporting",
+      "keywords": [
+        "cardiovascular",
+        "heart problems",
+        "palpitations"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history noted.",
+      "lay": "I have no significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "previous conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "active_lifestyle",
+      "category": "social history",
+      "clinical": "Regular participation in sports activities.",
+      "lay": "I'm active, with regular participation in sports.",
+      "source_quote": "Active, with regular participation in sports.",
+      "importance": "supporting",
+      "keywords": [
+        "active lifestyle",
+        "sports",
+        "exercise"
+      ]
+    },
+    {
+      "id": "no_tobacco_alcohol_drugs",
+      "category": "social history",
+      "clinical": "No use of tobacco, alcohol, or recreational drugs.",
+      "lay": "I don't use tobacco, alcohol, or recreational drugs.",
+      "source_quote": "No use of tobacco, alcohol, or recreational drugs reported.",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "tobacco",
+        "alcohol",
+        "drugs"
+      ]
+    },
+    {
+      "id": "negative_review_of_systems",
+      "category": "negatives",
+      "clinical": "Negative review for common cardiovascular and neurological symptoms.",
+      "lay": "I didn't have headaches, seizures, chest pain, palpitations, shortness of breath, or dizziness prior to the event.",
+      "source_quote": "Negative for headaches, seizures, chest pain, palpitations, shortness of breath, or dizziness prior to the event.",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "chest pain",
+        "palpitations",
+        "dizziness"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

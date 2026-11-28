@@ -1,0 +1,214 @@
+{
+  "case_id": "ACMQ029",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#29",
+  "reviewed": false,
+  "source": "ACMQ029 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Lung cancer",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Jasmine",
+    "age": "48 years",
+    "gender": "female",
+    "occupation": "chef"
+  },
+  "opening_line": "I've been feeling really confused lately.",
+  "facts": [
+    {
+      "id": "mental_status_changes",
+      "category": "presenting complaint",
+      "clinical": "Altered mental status with confusion and lethargy.",
+      "lay": "I've been increasingly confused over the past few days.",
+      "source_quote": "increasingly confused over the past few days.",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "mental status",
+        "altered consciousness"
+      ]
+    },
+    {
+      "id": "no_recent_head_trauma",
+      "category": "negatives",
+      "clinical": "No recent head trauma reported.",
+      "lay": "I haven't had any recent head trauma.",
+      "source_quote": "No recent head trauma",
+      "importance": "supporting",
+      "keywords": [
+        "head trauma",
+        "injury",
+        "accident"
+      ]
+    },
+    {
+      "id": "no_drug_use",
+      "category": "negatives",
+      "clinical": "No known drug use reported.",
+      "lay": "I don't use drugs.",
+      "source_quote": "No known drug use",
+      "importance": "supporting",
+      "keywords": [
+        "drug use",
+        "substance abuse",
+        "illicit drugs"
+      ]
+    },
+    {
+      "id": "hypertension_history",
+      "category": "past medical history",
+      "clinical": "History of hypertension managed with medication.",
+      "lay": "I have a history of hypertension.",
+      "source_quote": "history of hypertension, managed with medication.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "medication"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "30 pack-year smoking history.",
+      "lay": "I've been smoking for a long time, about 30 years.",
+      "source_quote": "smoking history of 30 pack-years.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "pack-years"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "Drinks alcohol socially.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "Denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "cephalalgia"
+      ]
+    },
+    {
+      "id": "no_seizure",
+      "category": "negatives",
+      "clinical": "Denies seizure activity.",
+      "lay": "I haven't had any seizures.",
+      "source_quote": "Denies seizure",
+      "importance": "supporting",
+      "keywords": [
+        "seizure",
+        "convulsion",
+        "epilepsy"
+      ]
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "Denies vision changes.",
+      "lay": "I haven't noticed any vision changes.",
+      "source_quote": "Denies vision changes",
+      "importance": "supporting",
+      "keywords": [
+        "vision changes",
+        "sight",
+        "visual disturbances"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "Denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "angina",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_dyspnea",
+      "category": "negatives",
+      "clinical": "Denies dyspnea.",
+      "lay": "I haven't had any trouble breathing.",
+      "source_quote": "Denies dyspnea",
+      "importance": "supporting",
+      "keywords": [
+        "dyspnea",
+        "shortness of breath",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Denies nausea.",
+      "lay": "I don't feel nauseous.",
+      "source_quote": "Denies nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "stomach upset"
+      ]
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "Denies recent illness.",
+      "lay": "I haven't been sick recently.",
+      "source_quote": "Denies recent illness",
+      "importance": "supporting",
+      "keywords": [
+        "recent illness",
+        "infection",
+        "sickness"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

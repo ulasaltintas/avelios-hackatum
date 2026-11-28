@@ -1,0 +1,105 @@
+{
+  "case_id": "ACMQ082",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#82",
+  "reviewed": false,
+  "source": "ACMQ082 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "irritability_duration",
+    "auditory_hallucinations_duration",
+    "depression_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Huntington disease",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Olivia",
+    "age": "42 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been hearing voices and feeling really restless lately.",
+  "facts": [
+    {
+      "id": "difficulty_swallowing_duration",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing lasting for one month.",
+      "lay": "I've had difficulty swallowing for the past month.",
+      "source_quote": "Over the past month, the patient has also developed difficulty swallowing.",
+      "importance": "key",
+      "keywords": [
+        "difficulty swallowing",
+        "dysphagia",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "memory_issues_duration",
+      "category": "presenting complaint",
+      "clinical": "Memory issues linked to job performance for six months.",
+      "lay": "I've been having memory issues for the past six months.",
+      "source_quote": "...terminated from her job 6 months ago due to performance issues linked to forgetfulness.",
+      "importance": "supporting",
+      "keywords": [
+        "memory issues",
+        "forgetfulness",
+        "cognitive function",
+        "job performance"
+      ]
+    },
+    {
+      "id": "family_history_suicide",
+      "category": "family history",
+      "clinical": "Family history of suicide in father at age 50.",
+      "lay": "My father committed suicide at the age of 50.",
+      "source_quote": "Family history includes the patient's father committing suicide at the age of 50.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "suicide",
+        "father",
+        "mental health"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Current smoker, one pack daily for 20 years.",
+      "lay": "I've been smoking one pack of cigarettes daily for the past 20 years.",
+      "source_quote": "The patient has smoked one pack of cigarettes daily for the past 20 years.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "duration",
+        "social history"
+      ]
+    },
+    {
+      "id": "cocaine_use_history",
+      "category": "social history",
+      "clinical": "History of cocaine use for 8 years, ceased 1 year ago.",
+      "lay": "I used to use cocaine for 8 years but quit a year ago.",
+      "source_quote": "...has a history of cocaine use for 8 years but quit 1 year ago.",
+      "importance": "supporting",
+      "keywords": [
+        "cocaine use",
+        "substance use",
+        "history",
+        "quit"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

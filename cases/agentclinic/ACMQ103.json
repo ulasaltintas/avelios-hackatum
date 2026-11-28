@@ -1,0 +1,152 @@
+{
+  "case_id": "ACMQ103",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#103",
+  "reviewed": false,
+  "source": "ACMQ103 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Serum sickness-like reaction",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Natalie",
+    "age": "8 years",
+    "gender": "female",
+    "occupation": "school pupil"
+  },
+  "opening_line": "I've been feeling unwell with a fever and a rash.",
+  "facts": [
+    {
+      "id": "low_grade_fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Low-grade fever lasting for 2 days.",
+      "lay": "I've had a low-grade fever for 2 days.",
+      "source_quote": "2-day history of low-grade fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "duration",
+        "temperature",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "itchy_rash",
+      "category": "presenting complaint",
+      "clinical": "Itchy rash present.",
+      "lay": "I have an itchy rash.",
+      "source_quote": "itchy rash",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "itching",
+        "skin",
+        "symptoms",
+        "allergy"
+      ]
+    },
+    {
+      "id": "generalized_joint_pain",
+      "category": "presenting complaint",
+      "clinical": "Generalized joint pain present.",
+      "lay": "My joints hurt all over.",
+      "source_quote": "generalized joint pain",
+      "importance": "key",
+      "keywords": [
+        "joint pain",
+        "symptoms",
+        "discomfort",
+        "movement",
+        "pain"
+      ]
+    },
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Rash started in the antecubital and popliteal fossae.",
+      "lay": "The rash started in the inside of my elbows and behind my knees.",
+      "source_quote": "rash initially started in the antecubital and popliteal fossae",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "location",
+        "symptoms",
+        "skin",
+        "onset"
+      ]
+    },
+    {
+      "id": "rash_spread",
+      "category": "presenting complaint",
+      "clinical": "Rash spread to trunk and distal extremities.",
+      "lay": "Then the rash spread to my trunk and arms and legs.",
+      "source_quote": "Rash spread to trunk and distal extremities",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "spread",
+        "body",
+        "symptoms",
+        "skin"
+      ]
+    },
+    {
+      "id": "acute_sinusitis_history",
+      "category": "past medical history",
+      "clinical": "Diagnosed with acute sinusitis one week ago.",
+      "lay": "I was diagnosed with acute sinusitis a week ago.",
+      "source_quote": "diagnosed with acute sinusitis one week ago",
+      "importance": "supporting",
+      "keywords": [
+        "sinusitis",
+        "history",
+        "diagnosis",
+        "illness",
+        "treatment"
+      ]
+    },
+    {
+      "id": "no_adverse_drug_reactions",
+      "category": "negatives",
+      "clinical": "No history of adverse drug reactions.",
+      "lay": "I haven't had any bad reactions to medicine.",
+      "source_quote": "no known history of adverse drug reactions",
+      "importance": "supporting",
+      "keywords": [
+        "adverse reactions",
+        "medications",
+        "history",
+        "allergy",
+        "safety"
+      ]
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Immunizations are up to date.",
+      "lay": "My immunizations are all up to date.",
+      "source_quote": "immunizations are up to date",
+      "importance": "supporting",
+      "keywords": [
+        "immunizations",
+        "vaccinations",
+        "health",
+        "prevention",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

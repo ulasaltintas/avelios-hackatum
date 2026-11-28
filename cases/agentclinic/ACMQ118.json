@@ -1,0 +1,144 @@
+{
+  "case_id": "ACMQ118",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#118",
+  "reviewed": false,
+  "source": "ACMQ118 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Schizophrenia",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Chris",
+    "age": "23 years",
+    "gender": "male",
+    "occupation": "shop assistant"
+  },
+  "opening_line": "He's been acting really different lately.",
+  "facts": [
+    {
+      "id": "social_isolation_duration",
+      "category": "presenting complaint",
+      "clinical": "Significant social withdrawal over 7 months.",
+      "lay": "He's become increasingly isolated over the past 7 months.",
+      "source_quote": "significant change in his personality over the past 7 months",
+      "importance": "key",
+      "keywords": [
+        "social withdrawal",
+        "isolation",
+        "duration",
+        "change in personality"
+      ]
+    },
+    {
+      "id": "belief_in_aliens",
+      "category": "presenting complaint",
+      "clinical": "Delusional belief regarding aliens.",
+      "lay": "He thinks aliens are watching him and stealing his thoughts.",
+      "source_quote": "belief that aliens are watching him and stealing his thoughts",
+      "importance": "key",
+      "keywords": [
+        "delusion",
+        "paranoia",
+        "thoughts",
+        "aliens"
+      ]
+    },
+    {
+      "id": "inability_to_leave_house",
+      "category": "presenting complaint",
+      "clinical": "Agoraphobia or severe anxiety preventing leaving home.",
+      "lay": "He can't leave the house.",
+      "source_quote": "Inability to leave the house",
+      "importance": "key",
+      "keywords": [
+        "agoraphobia",
+        "anxiety",
+        "inability to leave",
+        "home"
+      ]
+    },
+    {
+      "id": "change_in_personality",
+      "category": "presenting complaint",
+      "clinical": "Notable alteration in personality traits.",
+      "lay": "There's been a change in his personality.",
+      "source_quote": "change in personality",
+      "importance": "supporting",
+      "keywords": [
+        "personality change",
+        "behavior",
+        "traits",
+        "alteration"
+      ]
+    },
+    {
+      "id": "anxiety_flat_affect",
+      "category": "presenting complaint",
+      "clinical": "Exhibits anxiety and flat affect.",
+      "lay": "He seems anxious and has a flat affect.",
+      "source_quote": "Anxious and flat affect",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "flat affect",
+        "mood",
+        "emotion"
+      ]
+    },
+    {
+      "id": "past_marijuana_use",
+      "category": "past medical history",
+      "clinical": "History of occasional marijuana use, quit 1 year ago.",
+      "lay": "He used to smoke marijuana occasionally but quit a year ago.",
+      "source_quote": "used to smoke marijuana occasionally but quit 1 year ago",
+      "importance": "supporting",
+      "keywords": [
+        "marijuana",
+        "substance use",
+        "quit",
+        "history"
+      ]
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "social history",
+      "clinical": "Denies alcohol consumption.",
+      "lay": "He doesn't drink alcohol.",
+      "source_quote": "Does not drink alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "substance use",
+        "drinking",
+        "history"
+      ]
+    },
+    {
+      "id": "previously_socially_active",
+      "category": "social history",
+      "clinical": "Previously engaged in social activities, now reclusive.",
+      "lay": "He was previously socially active but has become reclusive.",
+      "source_quote": "Previously socially active but has become reclusive over the past several months",
+      "importance": "supporting",
+      "keywords": [
+        "social activity",
+        "reclusive",
+        "history",
+        "change"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

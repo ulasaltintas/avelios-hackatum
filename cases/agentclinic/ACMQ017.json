@@ -1,0 +1,164 @@
+{
+  "case_id": "ACMQ017",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#17",
+  "reviewed": false,
+  "source": "ACMQ017 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "C. difficile colitis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Ines",
+    "age": "58 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been having watery diarrhea for the last couple of days.",
+  "facts": [
+    {
+      "id": "watery_diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Watery diarrhea lasting for two days.",
+      "lay": "I've been having watery diarrhea for the last couple of days.",
+      "source_quote": "watery diarrhea with at least 9 episodes within the last two days",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "duration",
+        "episodes",
+        "watery",
+        "abdominal discomfort"
+      ]
+    },
+    {
+      "id": "lower_abdominal_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Lower abdominal discomfort accompanying diarrhea.",
+      "lay": "I've had some lower abdominal discomfort.",
+      "source_quote": "lower abdominal discomfort",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "discomfort",
+        "cramping"
+      ]
+    },
+    {
+      "id": "abdominal_cramping",
+      "category": "presenting complaint",
+      "clinical": "Abdominal cramping associated with diarrhea.",
+      "lay": "I've been experiencing abdominal cramping.",
+      "source_quote": "abdominal cramping",
+      "importance": "supporting",
+      "keywords": [
+        "cramping",
+        "abdominal pain",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_recent_antibiotics",
+      "category": "negatives",
+      "clinical": "No recent antibiotics usage apart from levofloxacin.",
+      "lay": "I haven't taken any antibiotics recently.",
+      "source_quote": "no recent antibiotics usage apart from levofloxacin for pneumonia",
+      "importance": "supporting",
+      "keywords": [
+        "antibiotics",
+        "recent",
+        "medications"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "no vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported.",
+      "lay": "I haven't seen any blood in my stool.",
+      "source_quote": "no blood in stool",
+      "importance": "supporting",
+      "keywords": [
+        "blood",
+        "stool",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Does not consume alcohol.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "does not consume alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "No recent travel",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

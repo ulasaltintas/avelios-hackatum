@@ -1,0 +1,137 @@
+{
+  "case_id": "PM57_day1_consultation11",
+  "source_transcript": "data/primock57/transcripts/day1_consultation11.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation11 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "diarrhea_duration",
+    "pain_severity"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Dan Choudhry",
+    "age": "27",
+    "gender": "male",
+    "occupation": "office worker"
+  },
+  "opening_line": "I've just been having some troubles, basically in the uh, I guess it's been a little while now.",
+  "facts": [
+    {
+      "id": "watery_stools",
+      "category": "presenting complaint",
+      "clinical": "Stools are watery.",
+      "lay": "It's just super watery and it doesn't feel very solid.",
+      "source_quote": "it's like basically I think it's diarrhoea. And it's like just coming out, like loads of it. Like I go to the toilet and it's just super watery and it Yeah it doesn't feel very solid.",
+      "importance": "key",
+      "keywords": [
+        "stool consistency",
+        "diarrhea",
+        "watery"
+      ]
+    },
+    {
+      "id": "bowel_frequency",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements occur almost every hour when awake.",
+      "lay": "I feel like it's like almost every hour, when I'm awake.",
+      "source_quote": "it's like almost every hour, when I'm awake.",
+      "importance": "key",
+      "keywords": [
+        "bowel frequency",
+        "diarrhea",
+        "how often"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Intermittent crampy abdominal pain located centrally.",
+      "lay": "I feel a cramp, and then I know it's time to go.",
+      "source_quote": "I feel, I feel a cramp. and then, and then I know it's time to go right?",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "cramps",
+        "location"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Patient feels nauseous and has vomited occasionally.",
+      "lay": "I definitely feel kind of nauseous. Um Like I and, like I've have vomited.",
+      "source_quote": "I definitely feel kind of nauseous. Um Like I and, like I've have vomited.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "feverish",
+      "category": "presenting complaint",
+      "clinical": "Patient feels feverish and hot.",
+      "lay": "I feel kind of really hot all the time.",
+      "source_quote": "I think I am pretty, I feel kind of really hot all the time.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "hot"
+      ]
+    },
+    {
+      "id": "no_blood_in_stools",
+      "category": "negatives",
+      "clinical": "No blood in stools reported.",
+      "lay": "No, I don't remember anything, like, no I, I think it's just I, nothing like that.",
+      "source_quote": "no I don't, I don't remember anything, like, no I , I think it's just I, nothing like that.",
+      "importance": "key",
+      "keywords": [
+        "blood",
+        "stools",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported, passing urine okay.",
+      "lay": "Yeah a bit, I guess less frequently maybe. Um but yeah, it seems to be OK.",
+      "source_quote": "Um yeah a bit, I guess less frequently maybe. Um but yeah, it seems to be OK.",
+      "importance": "supporting",
+      "keywords": [
+        "urination",
+        "urinary symptoms",
+        "passing urine"
+      ]
+    },
+    {
+      "id": "family_history_colon_cancer",
+      "category": "family history",
+      "clinical": "Father has colon cancer.",
+      "lay": "My dad actually has um colon cancer at the moment.",
+      "source_quote": "my dad actually has um colon cancer at the moment.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "colon cancer",
+        "father"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

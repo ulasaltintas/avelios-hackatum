@@ -1,0 +1,135 @@
+{
+  "case_id": "ACMQ036",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#36",
+  "reviewed": false,
+  "source": "ACMQ036 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "parent of the patient",
+  "diagnosis": "Glanzmann’s Thrombasthenia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Samuel",
+    "age": "4 years",
+    "gender": "male",
+    "occupation": "preschooler"
+  },
+  "opening_line": "He's been having a lot of nosebleeds lately.",
+  "facts": [
+    {
+      "id": "frequent_epistaxis",
+      "category": "presenting complaint",
+      "clinical": "Frequent episodes of nosebleeds.",
+      "lay": "He's been experiencing frequent episodes of nosebleeds.",
+      "source_quote": "frequent episodes of nosebleeds",
+      "importance": "key",
+      "keywords": [
+        "nosebleeds",
+        "epistaxis",
+        "bleeding"
+      ]
+    },
+    {
+      "id": "gum_bleeding",
+      "category": "presenting complaint",
+      "clinical": "Bleeding from the gums.",
+      "lay": "He has had several instances of bleeding from the gums.",
+      "source_quote": "bleeding from the gums",
+      "importance": "key",
+      "keywords": [
+        "gum bleeding",
+        "oral bleeding",
+        "mucous membrane"
+      ]
+    },
+    {
+      "id": "unexplained_bruising",
+      "category": "presenting complaint",
+      "clinical": "Occurrences of unexplained bruising.",
+      "lay": "There have been occurrences of unexplained bruising.",
+      "source_quote": "unexplained bruising",
+      "importance": "key",
+      "keywords": [
+        "bruising",
+        "petechiae",
+        "distal extremities"
+      ]
+    },
+    {
+      "id": "petechiae",
+      "category": "presenting complaint",
+      "clinical": "Diffuse petechiae on distal extremities.",
+      "lay": "He has had petechiae on his arms and legs.",
+      "source_quote": "petechiae, primarily on the distal extremities",
+      "importance": "key",
+      "keywords": [
+        "petechiae",
+        "skin bleeding",
+        "distal extremities"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "He hasn't had any fever.",
+      "source_quote": "Denies any fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "infection",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies significant weight loss.",
+      "lay": "He hasn't lost any weight.",
+      "source_quote": "significant weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "nutrition",
+        "growth"
+      ]
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "Denies joint pains.",
+      "lay": "He doesn't have any joint pains.",
+      "source_quote": "joint pains",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "arthritis",
+        "mobility"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections.",
+      "lay": "He hasn't had any recent infections.",
+      "source_quote": "recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "health",
+        "illness history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

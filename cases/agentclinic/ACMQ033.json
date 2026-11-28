@@ -1,0 +1,149 @@
+{
+  "case_id": "ACMQ033",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#33",
+  "reviewed": false,
+  "source": "ACMQ033 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Fulminant hepatic failure",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "James",
+    "age": "20 years",
+    "gender": "male",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "I've been feeling really agitated lately.",
+  "facts": [
+    {
+      "id": "agitation_duration",
+      "category": "presenting complaint",
+      "clinical": "Agitation lasting for 24 hours.",
+      "lay": "I've been agitated for the past 24 hours.",
+      "source_quote": "agitation over the past 24 hours",
+      "importance": "key",
+      "keywords": [
+        "agitation",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "jaundice_duration",
+      "category": "presenting complaint",
+      "clinical": "Jaundice observed for one week.",
+      "lay": "My skin and eyes have been yellow for a week.",
+      "source_quote": "yellowish coloring of his skin and eyes over the past week",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "skin",
+        "eyes",
+        "duration"
+      ]
+    },
+    {
+      "id": "psychomotor_agitation",
+      "category": "presenting complaint",
+      "clinical": "Psychomotor agitation present.",
+      "lay": "I've been feeling really restless and unable to sit still.",
+      "source_quote": "psychomotor agitation",
+      "importance": "supporting",
+      "keywords": [
+        "psychomotor agitation",
+        "restlessness"
+      ]
+    },
+    {
+      "id": "confusion",
+      "category": "presenting complaint",
+      "clinical": "Not oriented to time and space.",
+      "lay": "I'm not really sure where I am or what time it is.",
+      "source_quote": "Not oriented to time and space",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "orientation",
+        "time",
+        "space"
+      ]
+    },
+    {
+      "id": "epistaxis",
+      "category": "presenting complaint",
+      "clinical": "Epistaxis present.",
+      "lay": "I've had some nosebleeds recently.",
+      "source_quote": "Epistaxis",
+      "importance": "supporting",
+      "keywords": [
+        "nosebleeds",
+        "epistaxis"
+      ]
+    },
+    {
+      "id": "cocaine_use",
+      "category": "social history",
+      "clinical": "Occasional use of cocaine.",
+      "lay": "I use cocaine occasionally.",
+      "source_quote": "occasional cocaine and ecstasy use",
+      "importance": "supporting",
+      "keywords": [
+        "cocaine",
+        "drug use",
+        "recreational"
+      ]
+    },
+    {
+      "id": "ecstasy_use",
+      "category": "social history",
+      "clinical": "Occasional use of ecstasy.",
+      "lay": "I also use ecstasy sometimes.",
+      "source_quote": "occasional cocaine and ecstasy use",
+      "importance": "supporting",
+      "keywords": [
+        "ecstasy",
+        "drug use",
+        "recreational"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Social alcohol consumption of about 20 g on weekends.",
+      "lay": "I drink alcohol socially on weekends.",
+      "source_quote": "drinks alcohol socially on weekends",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "weekends"
+      ]
+    },
+    {
+      "id": "high_risk_sexual_behaviors",
+      "category": "social history",
+      "clinical": "Engages in high-risk sexual behaviors without protection.",
+      "lay": "I have sex without using protection sometimes.",
+      "source_quote": "high-risk sexual behaviors without using appropriate protection",
+      "importance": "supporting",
+      "keywords": [
+        "high-risk",
+        "sexual behavior",
+        "protection"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "case_id": "ACMQ215",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#215",
+  "reviewed": false,
+  "source": "ACMQ215 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "palpitations",
+    "sweating",
+    "bone_pain_duration",
+    "medication"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Multiple endocrine neoplasia (MEN) 2A",
+  "diagnosis_source": "stated",
+  "specialty": "endocrine",
+  "patient": {
+    "name": "Mei",
+    "age": "45 years",
+    "gender": "female",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've been having some troubling symptoms lately.",
+  "facts": [
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Headaches are a common symptom associated with endocrine disorders.",
+      "lay": "I've been having headaches.",
+      "source_quote": "The patient complains of headaches.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptom",
+        "duration",
+        "frequency"
+      ]
+    },
+    {
+      "id": "thyroid_swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Diffuse thyroid swelling can indicate thyroid disease or neoplasia.",
+      "lay": "I've had a diffuse swelling of my thyroid gland for the past 4 months.",
+      "source_quote": "She has had a diffuse swelling of her thyroid gland for the past 4 months.",
+      "importance": "key",
+      "keywords": [
+        "thyroid",
+        "swelling",
+        "duration",
+        "symptom",
+        "history"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Hypertension is a common comorbidity in endocrine disorders.",
+      "lay": "I was diagnosed with hypertension in the past.",
+      "source_quote": "She was diagnosed with hypertension in the past.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medical history",
+        "treatment",
+        "medication",
+        "comorbidity"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "category": "presenting complaint",
+      "clinical": "Anxiety can be a symptom of endocrine disorders or a separate condition.",
+      "lay": "I've been having episodes of anxiety.",
+      "source_quote": "She has episodes of anxiety.",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "episodes",
+        "symptom",
+        "duration",
+        "triggers"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

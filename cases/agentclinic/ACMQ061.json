@@ -1,0 +1,171 @@
+{
+  "case_id": "ACMQ061",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#61",
+  "reviewed": false,
+  "source": "ACMQ061 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Glossopharyngeal Neuralgia",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Aisha",
+    "age": "25 years",
+    "gender": "female",
+    "occupation": "cashier"
+  },
+  "opening_line": "I've been having some shooting pain in my ear when I eat.",
+  "facts": [
+    {
+      "id": "shooting_pain_with_eating",
+      "category": "presenting complaint",
+      "clinical": "Occasional shooting pain in the ear associated with eating.",
+      "lay": "I've been having occasional shooting pain in my ear when I eat.",
+      "source_quote": "Occasional shooting pain in the ear with eating",
+      "importance": "key",
+      "keywords": [
+        "ear pain",
+        "eating",
+        "shooting pain",
+        "glossopharyngeal neuralgia"
+      ]
+    },
+    {
+      "id": "discomfort_wearing_earrings",
+      "category": "presenting complaint",
+      "clinical": "Discomfort in the ear when wearing earrings.",
+      "lay": "I feel discomfort when wearing earrings.",
+      "source_quote": "Discomfort when wearing earrings",
+      "importance": "supporting",
+      "keywords": [
+        "ear discomfort",
+        "earrings",
+        "pain",
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "stress_from_job",
+      "category": "presenting complaint",
+      "clinical": "Stress related to occupational demands.",
+      "lay": "My job is really stressful.",
+      "source_quote": "Stress from job",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "job",
+        "work",
+        "mental health"
+      ]
+    },
+    {
+      "id": "poor_sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Poor quality of sleep affecting overall health.",
+      "lay": "I have poor sleep quality.",
+      "source_quote": "Poor sleep quality",
+      "importance": "supporting",
+      "keywords": [
+        "sleep quality",
+        "insomnia",
+        "fatigue",
+        "rest"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever or weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "infection",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies fever or weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "health",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain reported.",
+      "lay": "I don't have any neck pain.",
+      "source_quote": "Denies neck pain or facial tenderness.",
+      "importance": "supporting",
+      "keywords": [
+        "neck pain",
+        "tenderness",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_facial_tenderness",
+      "category": "negatives",
+      "clinical": "No facial tenderness reported.",
+      "lay": "I don't have any facial tenderness.",
+      "source_quote": "Denies neck pain or facial tenderness.",
+      "importance": "supporting",
+      "keywords": [
+        "facial tenderness",
+        "pain",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "I haven't felt dizzy.",
+      "source_quote": "Denies dizziness, loss of consciousness.",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "balance",
+        "symptoms",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_loss_of_consciousness",
+      "category": "negatives",
+      "clinical": "No loss of consciousness reported.",
+      "lay": "I haven't lost consciousness.",
+      "source_quote": "Denies dizziness, loss of consciousness.",
+      "importance": "supporting",
+      "keywords": [
+        "loss of consciousness",
+        "fainting",
+        "symptoms",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

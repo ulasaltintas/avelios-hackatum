@@ -1,0 +1,187 @@
+{
+  "case_id": "ACMQ181",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#181",
+  "reviewed": false,
+  "source": "ACMQ181 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Atrial Myxoma",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Linda",
+    "age": "41 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Dyspnea",
+      "lay": "I've been experiencing shortness of breath.",
+      "source_quote": "The patient reports experiencing shortness of breath",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "dyspnea",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "worsening_on_left_side",
+      "category": "presenting complaint",
+      "clinical": "Dyspnea worsens in left lateral decubitus position",
+      "lay": "It gets worse when I lie on my left side.",
+      "source_quote": "worsens when lying on her left side",
+      "importance": "key",
+      "keywords": [
+        "left side",
+        "lying down",
+        "position"
+      ]
+    },
+    {
+      "id": "loss_of_consciousness",
+      "category": "presenting complaint",
+      "clinical": "Unexplained syncope",
+      "lay": "About 10 days ago, I had an episode where I lost consciousness.",
+      "source_quote": "she had an episode of unexplained loss of consciousness",
+      "importance": "key",
+      "keywords": [
+        "loss of consciousness",
+        "syncope",
+        "fainting"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "negatives",
+      "clinical": "No notable past medical history",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "She denies any significant past medical or family history",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "medical conditions",
+        "family history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "social history"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Social alcohol consumption",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "social"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "Denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "angina",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations",
+      "lay": "I don't have palpitations.",
+      "source_quote": "denies palpitations",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "heart racing",
+        "arrhythmia"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough",
+      "lay": "I don't have a cough.",
+      "source_quote": "denies cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_edema",
+      "category": "negatives",
+      "clinical": "No edema",
+      "lay": "I don't have any swelling.",
+      "source_quote": "denies edema",
+      "importance": "supporting",
+      "keywords": [
+        "edema",
+        "swelling",
+        "fluid retention"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "denies recent travel",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent travel",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

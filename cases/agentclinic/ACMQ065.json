@@ -1,0 +1,169 @@
+{
+  "case_id": "ACMQ065",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#65",
+  "reviewed": false,
+  "source": "ACMQ065 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_drinking"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Bed bug bite",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ivan",
+    "age": "47 years",
+    "gender": "male",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been having intense itching on my right thigh.",
+  "facts": [
+    {
+      "id": "itching_onset",
+      "category": "presenting complaint",
+      "clinical": "Intense itching localized to the right thigh region.",
+      "lay": "I've been having intense itching on my right thigh.",
+      "source_quote": "intense itching of his right thigh region for the past few days.",
+      "importance": "key",
+      "keywords": [
+        "itching",
+        "thigh",
+        "duration",
+        "intensity"
+      ]
+    },
+    {
+      "id": "red_bumps",
+      "category": "presenting complaint",
+      "clinical": "Recent formation of erythematous papules in the affected area.",
+      "lay": "I've noticed some red bumps in the same area.",
+      "source_quote": "recent formation of ‘red bumps’ in the same area.",
+      "importance": "key",
+      "keywords": [
+        "red bumps",
+        "appearance",
+        "skin",
+        "area"
+      ]
+    },
+    {
+      "id": "itching_left_leg",
+      "category": "presenting complaint",
+      "clinical": "Itching also present on the left leg.",
+      "lay": "I'm also itching on my left leg.",
+      "source_quote": "Itching also present on the left leg and right forearm.",
+      "importance": "supporting",
+      "keywords": [
+        "itching",
+        "left leg",
+        "symptoms",
+        "skin"
+      ]
+    },
+    {
+      "id": "itching_right_forearm",
+      "category": "presenting complaint",
+      "clinical": "Itching also present on the right forearm.",
+      "lay": "I've got itching on my right forearm too.",
+      "source_quote": "Itching also present on the left leg and right forearm.",
+      "importance": "supporting",
+      "keywords": [
+        "itching",
+        "right forearm",
+        "symptoms",
+        "skin"
+      ]
+    },
+    {
+      "id": "excoriations",
+      "category": "presenting complaint",
+      "clinical": "Excoriations noted over the affected regions due to scratching.",
+      "lay": "I've scratched the affected areas a lot.",
+      "source_quote": "Excoriations over the affected regions",
+      "importance": "supporting",
+      "keywords": [
+        "excoriations",
+        "scratching",
+        "skin",
+        "damage"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No history of smoking.",
+      "lay": "I don't smoke.",
+      "source_quote": "denies any history of smoking",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "No recent illnesses reported.",
+      "lay": "I haven't been sick recently.",
+      "source_quote": "denies recent illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_other_skin_conditions",
+      "category": "negatives",
+      "clinical": "No other skin conditions reported.",
+      "lay": "I don't have any other skin conditions.",
+      "source_quote": "denies other skin conditions",
+      "importance": "supporting",
+      "keywords": [
+        "skin conditions",
+        "history",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

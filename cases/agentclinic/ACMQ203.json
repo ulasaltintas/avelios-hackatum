@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ203",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#203",
+  "reviewed": false,
+  "source": "ACMQ203 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Tinea cruris",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ryan",
+    "age": "19 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having a really itchy rash in my groin area.",
+  "facts": [
+    {
+      "id": "inguinal_pruritus",
+      "category": "presenting complaint",
+      "clinical": "Increased itching in the inguinal region.",
+      "lay": "I've been having increased inguinal pruritus.",
+      "source_quote": "increased inguinal pruritus",
+      "importance": "key",
+      "keywords": [
+        "itching",
+        "groin",
+        "pruritus",
+        "rash"
+      ]
+    },
+    {
+      "id": "erythematous_rash_left_thigh",
+      "category": "presenting complaint",
+      "clinical": "Erythematous rash on the left thigh.",
+      "lay": "I have an erythematous rash on my left thigh.",
+      "source_quote": "Erythematous rash on left thigh",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "thigh",
+        "erythematous"
+      ]
+    },
+    {
+      "id": "rash_pubis_perineum",
+      "category": "presenting complaint",
+      "clinical": "Rash over the pubic region and throughout the perineum.",
+      "lay": "There's a rash over my pubic region and throughout the perineum.",
+      "source_quote": "Rash over pubic region and throughout the perineum",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "pubic",
+        "perineum"
+      ]
+    },
+    {
+      "id": "scrotum_spared",
+      "category": "presenting complaint",
+      "clinical": "Scrotum is not affected by the rash.",
+      "lay": "My scrotum is spared from the rash.",
+      "source_quote": "Scrotum spared",
+      "importance": "supporting",
+      "keywords": [
+        "scrotum",
+        "not affected",
+        "rash"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "negatives",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No significant medical or family history",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "family history",
+        "no issues"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Negative review of systems for systemic symptoms.",
+      "lay": "I haven't had any fever, weight loss, or joint pains.",
+      "source_quote": "Negative for fever, weight loss, joint pains, or other systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "weight loss",
+        "joint pains"
+      ]
+    },
+    {
+      "id": "past_medical_history_acne",
+      "category": "past medical history",
+      "clinical": "History of facial acne.",
+      "lay": "I had facial acne in the past.",
+      "source_quote": "Facial acne",
+      "importance": "supporting",
+      "keywords": [
+        "acne",
+        "facial",
+        "history"
+      ]
+    },
+    {
+      "id": "active_in_school_wrestling",
+      "category": "social history",
+      "clinical": "Active participation in school wrestling.",
+      "lay": "I'm active in school wrestling.",
+      "source_quote": "Active in school wrestling",
+      "importance": "supporting",
+      "keywords": [
+        "wrestling",
+        "school",
+        "active"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

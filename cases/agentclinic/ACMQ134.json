@@ -1,0 +1,137 @@
+{
+  "case_id": "ACMQ134",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#134",
+  "reviewed": false,
+  "source": "ACMQ134 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Femoropopliteal artery stenosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ben",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've been having some pain in my foot.",
+  "facts": [
+    {
+      "id": "tingling_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Tingling pain in the sole of the right foot upon elevation.",
+      "lay": "I've had tingling pain in the sole of my right foot for 6 weeks.",
+      "source_quote": "a 6-week history of tingling pain in the sole of his right foot",
+      "importance": "key",
+      "keywords": [
+        "tingling",
+        "pain",
+        "foot",
+        "elevation",
+        "duration"
+      ]
+    },
+    {
+      "id": "pain_worsens_with_elevation",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens when the foot is elevated above chest level.",
+      "lay": "The pain gets worse when I raise my foot above my chest during exercises.",
+      "source_quote": "which worsens when he raises it above chest level during exercises",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "worsens",
+        "elevation",
+        "chest level",
+        "exercises"
+      ]
+    },
+    {
+      "id": "calf_cramps_with_exercise",
+      "category": "presenting complaint",
+      "clinical": "Right calf cramps occur with exercise, especially on incline.",
+      "lay": "I get cramps in my right calf when I use the treadmill's incline feature.",
+      "source_quote": "right calf cramps with the use of the treadmill's incline feature",
+      "importance": "key",
+      "keywords": [
+        "calf cramps",
+        "exercise",
+        "treadmill",
+        "incline",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "pain_relief_with_rest",
+      "category": "presenting complaint",
+      "clinical": "Pain subsides completely after a few minutes of resting.",
+      "lay": "The pain goes away completely after a few minutes of resting.",
+      "source_quote": "The pain subsides completely after a few minutes of resting",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "relief",
+        "rest",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "diabetes_history",
+      "category": "past medical history",
+      "clinical": "8-year history of type 2 diabetes mellitus.",
+      "lay": "I've had type 2 diabetes for 8 years.",
+      "source_quote": "an 8-year history of type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type 2",
+        "history",
+        "duration",
+        "medical history"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes two packs of cigarettes daily for 34 years.",
+      "lay": "I smoke two packs of cigarettes every day.",
+      "source_quote": "Smokes two packs of cigarettes daily for 34 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "daily",
+        "duration",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other significant symptoms reported.",
+      "lay": "I don't have any other significant symptoms.",
+      "source_quote": "No other significant symptoms reported",
+      "importance": "supporting",
+      "keywords": [
+        "no",
+        "other",
+        "symptoms",
+        "significant",
+        "review"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

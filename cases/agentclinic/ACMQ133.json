@@ -1,0 +1,151 @@
+{
+  "case_id": "ACMQ133",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#133",
+  "reviewed": false,
+  "source": "ACMQ133 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Polyostotic Fibrous Dysplasia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Linda",
+    "age": "18 months",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've noticed some unusual discharge in her diaper.",
+  "facts": [
+    {
+      "id": "brown_discharge",
+      "category": "presenting complaint",
+      "clinical": "Vaginal bleeding presenting as brown discharge with clots.",
+      "lay": "I've noticed brown discharge with clots in her diaper.",
+      "source_quote": "noticing brown discharge with clots in the patient's diaper.",
+      "importance": "key",
+      "keywords": [
+        "vaginal bleeding",
+        "discharge",
+        "clots",
+        "diaper"
+      ]
+    },
+    {
+      "id": "limping",
+      "category": "presenting complaint",
+      "clinical": "Patient is limping, indicating possible musculoskeletal issue.",
+      "lay": "She's been limping lately.",
+      "source_quote": "The patient has been limping",
+      "importance": "key",
+      "keywords": [
+        "limping",
+        "gait",
+        "pain",
+        "mobility"
+      ]
+    },
+    {
+      "id": "left_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "Complaining of left leg pain, likely related to previous trauma.",
+      "lay": "She complains of pain in her left leg.",
+      "source_quote": "complaining of left leg pain",
+      "importance": "key",
+      "keywords": [
+        "leg pain",
+        "complaint",
+        "injury",
+        "fall"
+      ]
+    },
+    {
+      "id": "no_known_trauma",
+      "category": "negatives",
+      "clinical": "No known trauma reported that could explain the symptoms.",
+      "lay": "She hasn't had any known trauma.",
+      "source_quote": "Denies any known trauma.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "accident"
+      ]
+    },
+    {
+      "id": "no_frequent_nosebleeds",
+      "category": "negatives",
+      "clinical": "No frequent nosebleeds reported, ruling out certain hematological issues.",
+      "lay": "She doesn't have frequent nosebleeds.",
+      "source_quote": "No frequent nosebleeds.",
+      "importance": "supporting",
+      "keywords": [
+        "nosebleeds",
+        "bleeding",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_easy_bruising",
+      "category": "negatives",
+      "clinical": "No easy bruising reported, suggesting normal coagulation.",
+      "lay": "She doesn't bruise easily.",
+      "source_quote": "No easy bruising.",
+      "importance": "supporting",
+      "keywords": [
+        "bruising",
+        "bleeding",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No significant past medical history noted.",
+      "lay": "She has no significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health"
+      ]
+    },
+    {
+      "id": "lives_with_parents",
+      "category": "social history",
+      "clinical": "Lives at home with both parents, indicating a stable environment.",
+      "lay": "She lives at home with both her parents.",
+      "source_quote": "Lives at home with both parents.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "home"
+      ]
+    },
+    {
+      "id": "no_siblings",
+      "category": "social history",
+      "clinical": "No siblings reported, indicating a single-child household.",
+      "lay": "She doesn't have any siblings.",
+      "source_quote": "No siblings.",
+      "importance": "supporting",
+      "keywords": [
+        "siblings",
+        "family",
+        "children"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

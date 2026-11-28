@@ -1,0 +1,180 @@
+{
+  "case_id": "ACMQ196",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#196",
+  "reviewed": false,
+  "source": "ACMQ196 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "attempting_to_conceive_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Pseudocyesis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Priya",
+    "age": "34 years",
+    "gender": "female",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've been feeling like I'm pregnant.",
+  "facts": [
+    {
+      "id": "pregnancy_symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Patient reports symptoms suggestive of pregnancy for 2 months.",
+      "lay": "I've had symptoms that I think mean I'm pregnant for 2 months.",
+      "source_quote": "a 2-month history of symptoms that she believes are indicative of pregnancy",
+      "importance": "key",
+      "keywords": [
+        "pregnancy",
+        "symptoms",
+        "duration"
+      ]
+    },
+    {
+      "id": "breast_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports breast tenderness as a symptom.",
+      "lay": "I've been experiencing breast tenderness.",
+      "source_quote": "Breast tenderness",
+      "importance": "key",
+      "keywords": [
+        "breast",
+        "tenderness",
+        "symptom"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Patient reports nausea as a symptom.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "Nausea",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "symptom"
+      ]
+    },
+    {
+      "id": "weight_gain",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a weight gain of 6.6 lbs.",
+      "lay": "I've gained 6.6 pounds.",
+      "source_quote": "6.6-lb weight gain",
+      "importance": "key",
+      "keywords": [
+        "weight gain",
+        "6.6 lbs"
+      ]
+    },
+    {
+      "id": "urinary_frequency",
+      "category": "presenting complaint",
+      "clinical": "Patient reports increased urinary frequency.",
+      "lay": "I've been going to the bathroom more often.",
+      "source_quote": "Urinary frequency",
+      "importance": "key",
+      "keywords": [
+        "urinary frequency",
+        "symptom"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "Patient has no significant medical history aside from contraceptive use.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No other significant medical history",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "significant"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient denies having fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Patient denies having vomiting.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Patient denies having diarrhea.",
+      "lay": "I haven't had diarrhea.",
+      "source_quote": "denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_dysuria",
+      "category": "negatives",
+      "clinical": "Patient denies having dysuria.",
+      "lay": "I don't have any pain while urinating.",
+      "source_quote": "denies dysuria",
+      "importance": "supporting",
+      "keywords": [
+        "dysuria",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_flank_pain",
+      "category": "negatives",
+      "clinical": "Patient denies having flank pain.",
+      "lay": "I haven't felt any flank pain.",
+      "source_quote": "denies flank pain",
+      "importance": "supporting",
+      "keywords": [
+        "flank pain",
+        "denial"
+      ]
+    },
+    {
+      "id": "increased_fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports increased fatigue.",
+      "lay": "I've been feeling more tired than usual.",
+      "source_quote": "Reports increased fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "increased"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

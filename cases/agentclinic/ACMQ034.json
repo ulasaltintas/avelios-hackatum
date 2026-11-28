@@ -1,0 +1,137 @@
+{
+  "case_id": "ACMQ034",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#34",
+  "reviewed": false,
+  "source": "ACMQ034 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Coarctation of the aorta",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Nikos",
+    "age": "5 years",
+    "gender": "male",
+    "occupation": "kindergarten student"
+  },
+  "opening_line": "He's here for his well-child visit.",
+  "facts": [
+    {
+      "id": "high_blood_pressure",
+      "category": "presenting complaint",
+      "clinical": "Elevated blood pressure in the right upper extremity.",
+      "lay": "He has high blood pressure in his right arm.",
+      "source_quote": "High blood pressure on the right upper extremity",
+      "importance": "key",
+      "keywords": [
+        "blood pressure",
+        "upper extremity",
+        "hypertension",
+        "coarctation",
+        "aorta"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "He doesn't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "neonatal period",
+        "health history"
+      ]
+    },
+    {
+      "id": "up_to_date_on_vaccines",
+      "category": "past medical history",
+      "clinical": "Patient is current with vaccinations.",
+      "lay": "He's up to date on all his vaccines.",
+      "source_quote": "is currently up to date on all vaccines",
+      "importance": "supporting",
+      "keywords": [
+        "vaccination",
+        "immunization",
+        "health maintenance"
+      ]
+    },
+    {
+      "id": "meeting_developmental_milestones",
+      "category": "past medical history",
+      "clinical": "Patient is meeting all developmental milestones.",
+      "lay": "He's meeting all his developmental milestones.",
+      "source_quote": "is meeting all developmental milestones",
+      "importance": "supporting",
+      "keywords": [
+        "developmental milestones",
+        "growth",
+        "child development"
+      ]
+    },
+    {
+      "id": "no_family_history_of_cardiovascular_disease",
+      "category": "family history",
+      "clinical": "No family history of cardiovascular disease reported.",
+      "lay": "There's no family history of heart disease.",
+      "source_quote": "No family history of cardiovascular disease.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "cardiovascular disease",
+        "genetic risk"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Patient does not take any medications.",
+      "lay": "He doesn't take any medications.",
+      "source_quote": "The boy does not take any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "pharmacology"
+      ]
+    },
+    {
+      "id": "no_exposure_to_tobacco_smoke",
+      "category": "social history",
+      "clinical": "No exposure to tobacco smoke reported.",
+      "lay": "He has no exposure to tobacco smoke.",
+      "source_quote": "No exposure to tobacco smoke.",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco exposure",
+        "smoking",
+        "environmental factors"
+      ]
+    },
+    {
+      "id": "lives_with_parents_and_sibling",
+      "category": "social history",
+      "clinical": "Patient lives with parents and one younger sibling.",
+      "lay": "He lives with his parents and one younger sibling.",
+      "source_quote": "Lives with parents and one younger sibling.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "household"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

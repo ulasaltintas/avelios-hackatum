@@ -1,0 +1,146 @@
+{
+  "case_id": "ACMQ212",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#212",
+  "reviewed": false,
+  "source": "ACMQ212 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "knee_osteoarthritis"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Chronic lymphocytic leukemia (CLL)",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Daniel",
+    "age": "75 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I'm here for my annual blood pressure check-up.",
+  "facts": [
+    {
+      "id": "knee_pain",
+      "category": "presenting complaint",
+      "clinical": "Occasional knee pain reported by the patient.",
+      "lay": "I have occasional knee pain.",
+      "source_quote": "The patient mentions occasional knee pain",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "joint pain",
+        "osteoarthritis",
+        "symptoms",
+        "complaints"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have a history of hypertension.",
+      "source_quote": "He has a history of hypertension",
+      "importance": "key",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medical history",
+        "chronic condition"
+      ]
+    },
+    {
+      "id": "acetaminophen_use",
+      "category": "medication",
+      "clinical": "Occasionally takes acetaminophen for knee pain.",
+      "lay": "I occasionally take acetaminophen for my knee pain.",
+      "source_quote": "For his osteoarthritis, he occasionally takes acetaminophen",
+      "importance": "supporting",
+      "keywords": [
+        "acetaminophen",
+        "pain relief",
+        "medication",
+        "osteoarthritis"
+      ]
+    },
+    {
+      "id": "no_other_complaints",
+      "category": "negatives",
+      "clinical": "No additional complaints or symptoms noted.",
+      "lay": "I have no other complaints.",
+      "source_quote": "No additional complaints or symptoms noted",
+      "importance": "supporting",
+      "keywords": [
+        "no complaints",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Follows a diet rich in vegetables.",
+      "lay": "I follow a diet rich in vegetables.",
+      "source_quote": "He follows a diet rich in vegetables",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "nutrition",
+        "vegetables",
+        "healthy eating"
+      ]
+    },
+    {
+      "id": "exercise",
+      "category": "social history",
+      "clinical": "Exercises daily.",
+      "lay": "I exercise daily.",
+      "source_quote": "exercises daily",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "physical activity",
+        "fitness",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of hematologic malignancy in a brother.",
+      "lay": "My brother had a family history of hematologic malignancy.",
+      "source_quote": "family history of hematologic malignancy in a brother who died at the age of 84",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "hematologic malignancy",
+        "brother",
+        "cancer"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "non-smoker",
+        "smoking status",
+        "lifestyle",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

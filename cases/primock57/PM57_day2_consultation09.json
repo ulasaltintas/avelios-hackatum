@@ -1,0 +1,217 @@
+{
+  "case_id": "PM57_day2_consultation09",
+  "source_transcript": "data/primock57/transcripts/day2_consultation09.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation09 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "left_arm_movement_loss_onset",
+    "speech_difficulty",
+    "medical_history_hypertension",
+    "medication_losartan",
+    "medication_amlodipine"
+  ],
+  "speaker": "patient",
+  "diagnosis": "CVA",
+  "diagnosis_source": "inferred",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Jack",
+    "age": "65",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I'm a bit worried 'cause I woke up this morning, and I couldn't move my left arm any more.",
+  "facts": [
+    {
+      "id": "no_pain_left_arm",
+      "category": "presenting complaint",
+      "clinical": "No pain in left arm despite loss of movement.",
+      "lay": "I feel no pain but just can't move it.",
+      "source_quote": "I feel no pain but just, uh, can't move it.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "left arm",
+        "movement",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "tingling_face_onset",
+      "category": "presenting complaint",
+      "clinical": "Tingling sensation on left side of face since onset of arm symptoms.",
+      "lay": "I feel a bit of tingling on the left side of my face.",
+      "source_quote": "I feel a bit of tingling on the left side of my face.",
+      "importance": "key",
+      "keywords": [
+        "tingling",
+        "face",
+        "left side",
+        "symptoms",
+        "stroke"
+      ]
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing noted.",
+      "lay": "I was trying to drink earlier and I'd be bold a bit.",
+      "source_quote": "I was trying to drink earlier and I'd be bold a bit.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty",
+        "swallowing",
+        "drinking",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_previous_episodes",
+      "category": "negatives",
+      "clinical": "No previous episodes of similar symptoms.",
+      "lay": "It's really the first time.",
+      "source_quote": "No, uh, it's really the first time.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "episodes",
+        "symptoms",
+        "history"
+      ]
+    },
+    {
+      "id": "no_discoloration_hand",
+      "category": "negatives",
+      "clinical": "No discoloration in the hand.",
+      "lay": "No.",
+      "source_quote": "Um, no.",
+      "importance": "supporting",
+      "keywords": [
+        "discoloration",
+        "hand",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_cold_hand",
+      "category": "negatives",
+      "clinical": "Arm does not feel cold.",
+      "lay": "The arm feels fine, apart from me not being able to move it.",
+      "source_quote": "the arm feels fine, apart from me not being able to move it.",
+      "importance": "supporting",
+      "keywords": [
+        "cold",
+        "hand",
+        "arm",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_symptoms_left_leg",
+      "category": "negatives",
+      "clinical": "No symptoms in the left leg.",
+      "lay": "No.",
+      "source_quote": "No, but um, I feel a bit of tingling on the left side of my face.",
+      "importance": "supporting",
+      "keywords": [
+        "left leg",
+        "symptoms",
+        "tingling"
+      ]
+    },
+    {
+      "id": "medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I have type two diabetes.",
+      "source_quote": "I have, uh, type two diabetes.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "past conditions"
+      ]
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient is taking Metformin.",
+      "lay": "I'm taking Metformin.",
+      "source_quote": "I'm taking Metformin.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "Metformin",
+        "treatment"
+      ]
+    },
+    {
+      "id": "allergy_penicillin",
+      "category": "allergies",
+      "clinical": "Patient is allergic to penicillin.",
+      "lay": "Only penicillin, I believe.",
+      "source_quote": "Um, only penicillin, I believe.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "penicillin",
+        "medication"
+      ]
+    },
+    {
+      "id": "family_history_heart_disease",
+      "category": "family history",
+      "clinical": "Father has heart disease.",
+      "lay": "My dad has got, um, heart disease.",
+      "source_quote": "My dad has got, um, heart disease.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "heart disease",
+        "father"
+      ]
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "I live alone.",
+      "source_quote": "Uh, yes.",
+      "importance": "supporting",
+      "keywords": [
+        "living alone",
+        "social history",
+        "arrangement"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Patient is an ex-smoker.",
+      "lay": "I used to.",
+      "source_quote": "Uh, I used to.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "ex-smoker"
+      ]
+    },
+    {
+      "id": "alcohol_intake",
+      "category": "social history",
+      "clinical": "Patient consumes mild to moderate alcohol.",
+      "lay": "I will have a few drinks over the weekend.",
+      "source_quote": "I will have a few drinks over the weekend.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "intake",
+        "drinks"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

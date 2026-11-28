@@ -1,0 +1,102 @@
+{
+  "case_id": "ACMQ208",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#208",
+  "reviewed": false,
+  "source": "ACMQ208 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "diabetes_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Femoropopliteal artery stenosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Robert",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "electrician"
+  },
+  "opening_line": "I've been having some pain in my foot when I exercise.",
+  "facts": [
+    {
+      "id": "tingling_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Tingling pain in the sole of the right foot during exercise for 6 weeks.",
+      "lay": "I've been experiencing tingling pain in the sole of my right foot for the last 6 weeks.",
+      "source_quote": "for the last 6 weeks",
+      "importance": "key",
+      "keywords": [
+        "tingling",
+        "pain",
+        "sole",
+        "right foot",
+        "exercise"
+      ]
+    },
+    {
+      "id": "calf_cramps_exercise",
+      "category": "presenting complaint",
+      "clinical": "Right calf cramps occur during incline exercise.",
+      "lay": "My right calf cramps when I use the incline feature on my treadmill.",
+      "source_quote": "right calf cramps when using the incline feature on his treadmill",
+      "importance": "key",
+      "keywords": [
+        "calf cramps",
+        "incline",
+        "exercise",
+        "treadmill"
+      ]
+    },
+    {
+      "id": "pain_resolution_rest",
+      "category": "presenting complaint",
+      "clinical": "Pain subsides after a few minutes of rest.",
+      "lay": "The pain goes away after a few minutes of rest.",
+      "source_quote": "The pain subsides after a few minutes of rest.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "resolution",
+        "rest"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "34-year history of smoking two packs per day.",
+      "lay": "I've been smoking two packs a day for 34 years.",
+      "source_quote": "34-year history of smoking two packs per day",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "packs per day"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other systemic symptoms reported.",
+      "lay": "I haven't had any other symptoms.",
+      "source_quote": "No other systemic symptoms reported.",
+      "importance": "supporting",
+      "keywords": [
+        "no",
+        "other",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

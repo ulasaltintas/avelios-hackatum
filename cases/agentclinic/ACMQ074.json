@@ -1,0 +1,132 @@
+{
+  "case_id": "ACMQ074",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#74",
+  "reviewed": false,
+  "source": "ACMQ074 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "craving_specific_foods"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Frontotemporal Dementia",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Lukas",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've been acting a bit strange lately.",
+  "facts": [
+    {
+      "id": "inappropriate_behavior_duration",
+      "category": "presenting complaint",
+      "clinical": "Inappropriate behavior over the past 6 months.",
+      "lay": "I've been demonstrating inappropriate behavior for the past 6 months.",
+      "source_quote": "The patient has demonstrated inappropriate behavior, including making unfitting comments and attempts to kiss strangers, over the past 6 months.",
+      "importance": "key",
+      "keywords": [
+        "inappropriate behavior",
+        "social interactions",
+        "comments",
+        "physical contact",
+        "strangers"
+      ]
+    },
+    {
+      "id": "disinterest_family_interactions",
+      "category": "presenting complaint",
+      "clinical": "Disinterest in family interactions.",
+      "lay": "I don't really care about family interactions anymore.",
+      "source_quote": "He shows disinterest in family interactions.",
+      "importance": "key",
+      "keywords": [
+        "family",
+        "interactions",
+        "disinterest",
+        "apathy"
+      ]
+    },
+    {
+      "id": "weight_gain",
+      "category": "presenting complaint",
+      "clinical": "Significant weight gain of 10 kg.",
+      "lay": "I've gained about 10 kg recently.",
+      "source_quote": "resulting in a 10 kg weight gain.",
+      "importance": "supporting",
+      "keywords": [
+        "weight gain",
+        "10 kg",
+        "change",
+        "appetite"
+      ]
+    },
+    {
+      "id": "unkempt_appearance",
+      "category": "presenting complaint",
+      "clinical": "Patient presents as unkempt.",
+      "lay": "I don't really care about how I look anymore; I look unkempt.",
+      "source_quote": "The patient also presents as unkempt.",
+      "importance": "supporting",
+      "keywords": [
+        "unkempt",
+        "appearance",
+        "grooming",
+        "hygiene"
+      ]
+    },
+    {
+      "id": "apathy",
+      "category": "presenting complaint",
+      "clinical": "Shows apathy towards surroundings and interactions.",
+      "lay": "I've been feeling apathetic about everything around me.",
+      "source_quote": "Shows apathy towards surroundings and interactions.",
+      "importance": "supporting",
+      "keywords": [
+        "apathy",
+        "disinterest",
+        "surroundings",
+        "emotions"
+      ]
+    },
+    {
+      "id": "blunted_affect",
+      "category": "presenting complaint",
+      "clinical": "Blunted affect observed.",
+      "lay": "I feel like my emotions are flat and blunted.",
+      "source_quote": "blunted affect",
+      "importance": "supporting",
+      "keywords": [
+        "blunted affect",
+        "emotions",
+        "mood",
+        "flat"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant medical history provided.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No significant medical history provided.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

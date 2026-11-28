@@ -1,0 +1,190 @@
+{
+  "case_id": "ACMQ025",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#25",
+  "reviewed": false,
+  "source": "ACMQ025 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "shortness_of_breath_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Meigs syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Claire",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "high school teacher"
+  },
+  "opening_line": "I've been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "increased_abdominal_girth_duration",
+      "category": "presenting complaint",
+      "clinical": "Noticeable increase in abdominal size over the past month.",
+      "lay": "I've noticed an increase in my abdominal size over the past month.",
+      "source_quote": "noticeable increase in abdominal size over the past month.",
+      "importance": "key",
+      "keywords": [
+        "abdominal girth",
+        "increase",
+        "duration",
+        "size change"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue reported.",
+      "lay": "I've been feeling fatigued.",
+      "source_quote": "Fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "no_significant_weight_change",
+      "category": "negatives",
+      "clinical": "No significant weight loss or gain reported.",
+      "lay": "I haven't noticed any significant weight loss or gain.",
+      "source_quote": "No significant weight loss or gain",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "weight gain",
+        "body weight"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant medical history reported.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "denies any significant medical history",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "previous conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "no_regular_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Does not consume alcohol regularly.",
+      "lay": "I don't drink alcohol regularly.",
+      "source_quote": "does not consume alcohol regularly",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I haven't had night sweats.",
+      "source_quote": "Denies night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "sweating",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "Denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "discomfort",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_leg_swelling",
+      "category": "negatives",
+      "clinical": "Denies swelling in the legs.",
+      "lay": "I haven't noticed any swelling in my legs.",
+      "source_quote": "Denies swelling in the legs",
+      "importance": "supporting",
+      "keywords": [
+        "leg swelling",
+        "edema",
+        "swelling"
+      ]
+    },
+    {
+      "id": "no_changes_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "Has not noticed any changes in bowel habits.",
+      "lay": "I haven't noticed any changes in my bowel habits.",
+      "source_quote": "has not noticed any changes in bowel or urinary habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "digestion",
+        "stool changes"
+      ]
+    },
+    {
+      "id": "no_changes_in_urinary_habits",
+      "category": "negatives",
+      "clinical": "Has not noticed any changes in urinary habits.",
+      "lay": "I haven't noticed any changes in my urinary habits.",
+      "source_quote": "has not noticed any changes in bowel or urinary habits",
+      "importance": "supporting",
+      "keywords": [
+        "urinary habits",
+        "urination",
+        "bladder changes"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

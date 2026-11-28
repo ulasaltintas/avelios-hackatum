@@ -1,0 +1,137 @@
+{
+  "case_id": "ACMQ122",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#122",
+  "reviewed": false,
+  "source": "ACMQ122 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Vitiligo",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ryan",
+    "age": "19 years",
+    "gender": "male",
+    "occupation": "full-time college student"
+  },
+  "opening_line": "I've noticed some lighter patches on my skin.",
+  "facts": [
+    {
+      "id": "hypopigmented_skin_lesions",
+      "category": "presenting complaint",
+      "clinical": "Hypopigmented skin lesions observed on the body.",
+      "lay": "I've been noticing several areas of skin that have become lighter over the past several months.",
+      "source_quote": "noticing several areas of skin that have become lighter over the past several months.",
+      "importance": "key",
+      "keywords": [
+        "skin lesions",
+        "hypopigmentation",
+        "appearance",
+        "cosmetic concern"
+      ]
+    },
+    {
+      "id": "lesion_size_increase",
+      "category": "presenting complaint",
+      "clinical": "Gradual increase in the size of skin lesions.",
+      "lay": "These patches have slowly increased in size.",
+      "source_quote": "These patches have slowly increased in size.",
+      "importance": "key",
+      "keywords": [
+        "size",
+        "increase",
+        "skin patches",
+        "lesions"
+      ]
+    },
+    {
+      "id": "no_itchiness",
+      "category": "negatives",
+      "clinical": "Absence of associated itchiness or discomfort with skin lesions.",
+      "lay": "I don't have any itchiness or discomfort.",
+      "source_quote": "No associated itchiness or discomfort.",
+      "importance": "supporting",
+      "keywords": [
+        "itchiness",
+        "discomfort",
+        "skin lesions"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "No recent illnesses reported by the patient.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "Denies recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of similar skin condition.",
+      "lay": "My father has a similar condition.",
+      "source_quote": "his father has a similar condition.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "father",
+        "skin condition"
+      ]
+    },
+    {
+      "id": "no_previous_episodes",
+      "category": "negatives",
+      "clinical": "No previous similar episodes reported.",
+      "lay": "I've never had similar episodes before.",
+      "source_quote": "previous similar episodes.",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "history",
+        "skin condition"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "past medical history",
+      "clinical": "Patient is not on any medications.",
+      "lay": "I'm not on any medications.",
+      "source_quote": "Not on any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "health history"
+      ]
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "Full-time college student, non-smoker, occasional alcohol use.",
+      "lay": "I'm a full-time college student and I occasionally drink alcohol.",
+      "source_quote": "Full-time college student. Non-smoker. Occasional alcohol use.",
+      "importance": "supporting",
+      "keywords": [
+        "college student",
+        "social habits",
+        "alcohol use"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

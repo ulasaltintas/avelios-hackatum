@@ -1,0 +1,157 @@
+{
+  "case_id": "ACMQ111",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#111",
+  "reviewed": false,
+  "source": "ACMQ111 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Central retinal artery occlusion",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Claire",
+    "age": "60 years",
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've suddenly lost vision in my right eye.",
+  "facts": [
+    {
+      "id": "sudden_loss_of_vision",
+      "category": "presenting complaint",
+      "clinical": "Acute vision loss in one eye.",
+      "lay": "I've had a sudden, painless loss of vision in my right eye.",
+      "source_quote": "sudden, painless loss of vision in her right eye that occurred about 30 minutes ago.",
+      "importance": "key",
+      "keywords": [
+        "vision loss",
+        "right eye",
+        "sudden",
+        "painless"
+      ]
+    },
+    {
+      "id": "vision_left_eye",
+      "category": "negatives",
+      "clinical": "No changes in vision in the left eye.",
+      "lay": "I haven't had any changes in vision in my left eye.",
+      "source_quote": "No changes in vision in the left eye",
+      "importance": "supporting",
+      "keywords": [
+        "vision",
+        "left eye",
+        "changes"
+      ]
+    },
+    {
+      "id": "eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain reported.",
+      "lay": "I don't have any eye pain.",
+      "source_quote": "No eye pain",
+      "importance": "supporting",
+      "keywords": [
+        "eye pain",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "eye_trauma",
+      "category": "negatives",
+      "clinical": "No recent history of eye trauma.",
+      "lay": "I haven't had any recent eye trauma.",
+      "source_quote": "No recent history of eye trauma",
+      "importance": "supporting",
+      "keywords": [
+        "eye trauma",
+        "injury"
+      ]
+    },
+    {
+      "id": "coronary_artery_disease",
+      "category": "past medical history",
+      "clinical": "History of coronary artery disease.",
+      "lay": "I have a history of coronary artery disease.",
+      "source_quote": "history of coronary artery disease",
+      "importance": "supporting",
+      "keywords": [
+        "coronary artery disease",
+        "heart condition"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have hypertension.",
+      "source_quote": "hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure"
+      ]
+    },
+    {
+      "id": "diabetes_mellitus",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes mellitus.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type 2"
+      ]
+    },
+    {
+      "id": "medication_adherence",
+      "category": "negatives",
+      "clinical": "Patient admits to not always adhering to prescribed medication regimen.",
+      "lay": "I don't always stick to my medication regimen.",
+      "source_quote": "not always adhering to her prescribed medication regimen",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "adherence",
+        "regimen"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes 10 cigarettes a day.",
+      "lay": "I smoke about 10 cigarettes a day.",
+      "source_quote": "smokes 10 cigarettes a day",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "tobacco"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "drinks alcohol occasionally",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

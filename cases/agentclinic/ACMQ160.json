@@ -1,0 +1,112 @@
+{
+  "case_id": "ACMQ160",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#160",
+  "reviewed": false,
+  "source": "ACMQ160 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_diabetes",
+    "no_cardiovascular_diseases"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Hypertrophic Cardiomyopathy",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Marco",
+    "age": "23 years",
+    "gender": "male",
+    "occupation": "baseball player"
+  },
+  "opening_line": "I collapsed suddenly while pitching in a game.",
+  "facts": [
+    {
+      "id": "loss_of_consciousness",
+      "category": "presenting complaint",
+      "clinical": "Sudden loss of consciousness during physical activity.",
+      "lay": "I've had a sudden loss of consciousness while pitching in a game.",
+      "source_quote": "The patient collapsed suddenly while pitching in a baseball game.",
+      "importance": "key",
+      "keywords": [
+        "collapse",
+        "loss of consciousness",
+        "baseball",
+        "pitching"
+      ]
+    },
+    {
+      "id": "recovery_after_cpr",
+      "category": "presenting complaint",
+      "clinical": "Regained consciousness after cardiopulmonary resuscitation.",
+      "lay": "I regained consciousness after receiving CPR.",
+      "source_quote": "He regained consciousness after receiving cardiopulmonary resuscitation.",
+      "importance": "key",
+      "keywords": [
+        "CPR",
+        "recovery",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "no_history_of_injury",
+      "category": "negatives",
+      "clinical": "No notable history of trauma associated with the event.",
+      "lay": "There was no history of injury when I collapsed.",
+      "source_quote": "There is no notable history of trauma associated with the event.",
+      "importance": "supporting",
+      "keywords": [
+        "injury",
+        "trauma",
+        "collapse"
+      ]
+    },
+    {
+      "id": "no_previous_similar_episodes",
+      "category": "negatives",
+      "clinical": "No previous similar episodes reported.",
+      "lay": "I've never had similar episodes before.",
+      "source_quote": "No previous similar episodes",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "collapse",
+        "syncope"
+      ]
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "Denies any history of seizures.",
+      "lay": "I don't have a history of seizures.",
+      "source_quote": "He denies any history of seizures.",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "neurological history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker, occasional alcohol drinker.",
+      "lay": "I don't smoke and drink alcohol occasionally.",
+      "source_quote": "Non-smoker, occasional alcohol drinker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "alcohol",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "case_id": "ACMQ007",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#7",
+  "reviewed": false,
+  "source": "ACMQ007 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "situational syncope",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Gareth",
+    "age": "53 years",
+    "gender": "male",
+    "occupation": "high school teacher"
+  },
+  "opening_line": "I lost consciousness after going to the bathroom.",
+  "facts": [
+    {
+      "id": "loss_of_consciousness_onset",
+      "category": "presenting complaint",
+      "clinical": "Episode of loss of consciousness after micturating.",
+      "lay": "I lost consciousness after going to the bathroom.",
+      "source_quote": "an episode of loss of consciousness that occurred 1 hour ago, immediately after micturating.",
+      "importance": "key",
+      "keywords": [
+        "loss of consciousness",
+        "micturition",
+        "syncopal episode"
+      ]
+    },
+    {
+      "id": "consciousness_regained",
+      "category": "presenting complaint",
+      "clinical": "Regained consciousness quickly without confusion or amnesia.",
+      "lay": "I regained consciousness after about 30 seconds without any confusion.",
+      "source_quote": "He regained consciousness after about 30 seconds without any confusion or amnesia for the event.",
+      "importance": "key",
+      "keywords": [
+        "regained consciousness",
+        "confusion",
+        "amnesia"
+      ]
+    },
+    {
+      "id": "no_urinary_incontinence",
+      "category": "presenting complaint",
+      "clinical": "No urinary incontinence during the event.",
+      "lay": "I didn't have any urinary incontinence during the event.",
+      "source_quote": "No history of urinary incontinence during the event.",
+      "importance": "key",
+      "keywords": [
+        "urinary incontinence",
+        "event",
+        "syncope"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or surgical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical or surgical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "surgical history",
+        "past conditions"
+      ]
+    },
+    {
+      "id": "not_on_medications",
+      "category": "medication",
+      "clinical": "Not on any regular medications.",
+      "lay": "I'm not on any regular medications.",
+      "source_quote": "Not on any regular medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "regular medications",
+        "treatment"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "health"
+      ]
+    },
+    {
+      "id": "social_drinker",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "Drinks alcohol socially.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel or sick contacts.",
+      "lay": "I haven't traveled recently or been around anyone sick.",
+      "source_quote": "No recent travel or sick contacts.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "sick contacts",
+        "exposure"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "Denies chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Denies palpitations.",
+      "lay": "I don't have any palpitations.",
+      "source_quote": "Denies palpitations.",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "heart",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Denies headaches.",
+      "lay": "I don't have any headaches.",
+      "source_quote": "Denies headaches.",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "Denies seizures.",
+      "lay": "I don't have any seizures.",
+      "source_quote": "Denies seizures.",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "neurological",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies recent illnesses.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "Denies recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

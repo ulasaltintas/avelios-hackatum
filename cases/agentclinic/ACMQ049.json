@@ -1,0 +1,120 @@
+{
+  "case_id": "ACMQ049",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#49",
+  "reviewed": false,
+  "source": "ACMQ049 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Hemophilia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Michael",
+    "age": "17 years",
+    "gender": "male",
+    "occupation": "high school student"
+  },
+  "opening_line": "He's been bleeding a lot since his wisdom teeth were taken out.",
+  "facts": [
+    {
+      "id": "persistent_bleeding",
+      "category": "presenting complaint",
+      "clinical": "Post-operative bleeding from the gums.",
+      "lay": "I've been bleeding from my gums since my wisdom teeth were taken out.",
+      "source_quote": "Persistent bleeding following elective removal of wisdom teeth.",
+      "importance": "key",
+      "keywords": [
+        "bleeding",
+        "gums",
+        "tooth extraction",
+        "wisdom teeth"
+      ]
+    },
+    {
+      "id": "easy_bruising_history",
+      "category": "presenting complaint",
+      "clinical": "History of easy bruising.",
+      "lay": "I have a history of easy bruising.",
+      "source_quote": "The patient also has a history of easy bruising.",
+      "importance": "key",
+      "keywords": [
+        "bruising",
+        "easy bruising",
+        "bleeding disorders"
+      ]
+    },
+    {
+      "id": "family_bleeding_history",
+      "category": "family history",
+      "clinical": "Family history of bleeding disorders and joint swelling.",
+      "lay": "My uncle had similar issues with bleeding.",
+      "source_quote": "Family history includes the patient's uncle who had similar issues with bleeding and a history of easy bruising and joint swelling.",
+      "importance": "key",
+      "keywords": [
+        "family history",
+        "bleeding",
+        "joint swelling"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "past medical history",
+      "clinical": "No current medications.",
+      "lay": "I don't take any medications.",
+      "source_quote": "Previously healthy, takes no medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "health history"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "No history of smoking, alcohol, or drug use.",
+      "lay": "I don't smoke or use drugs.",
+      "source_quote": "The patient is a high school student with no history of smoking, alcohol, or drug use.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "alcohol",
+        "drug use"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "Denies joint pains.",
+      "lay": "I don't have any joint pain.",
+      "source_quote": "Denies joint pains (except noted in family history).",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

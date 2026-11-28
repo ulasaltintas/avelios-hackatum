@@ -1,0 +1,161 @@
+{
+  "case_id": "ACMQ005",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#5",
+  "reviewed": false,
+  "source": "ACMQ005 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Acute interstitial nephritis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Fatima",
+    "age": "62 years",
+    "gender": "female",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "I've been feeling really tired and have some flank pain.",
+  "facts": [
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports persistent fatigue.",
+      "lay": "I've been feeling really tired.",
+      "source_quote": "complaints of fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "flank_pain",
+      "category": "presenting complaint",
+      "clinical": "Patient reports flank pain.",
+      "lay": "I've been having flank pain.",
+      "source_quote": "flank pain",
+      "importance": "key",
+      "keywords": [
+        "flank pain",
+        "side pain",
+        "abdominal pain"
+      ]
+    },
+    {
+      "id": "persistent_fever",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a persistent fever.",
+      "lay": "I've had a persistent fever.",
+      "source_quote": "persistent fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "resolved_rash",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a resolved rash after antibiotic treatment.",
+      "lay": "I had a rash during my antibiotic treatment, but it has resolved.",
+      "source_quote": "the rash resolved",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "skin reaction",
+        "allergy"
+      ]
+    },
+    {
+      "id": "sinusitis_resolution",
+      "category": "presenting complaint",
+      "clinical": "Patient's symptoms persisted despite resolution of sinusitis.",
+      "lay": "My symptoms have continued despite the resolution of my sinusitis.",
+      "source_quote": "persistent symptoms despite resolution of initial sinusitis",
+      "importance": "supporting",
+      "keywords": [
+        "sinusitis",
+        "infection",
+        "symptom persistence"
+      ]
+    },
+    {
+      "id": "essential_hypertension",
+      "category": "past medical history",
+      "clinical": "Patient has a history of essential hypertension.",
+      "lay": "I have a history of essential hypertension.",
+      "source_quote": "essential hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "cardiovascular"
+      ]
+    },
+    {
+      "id": "hyperlipidemia",
+      "category": "past medical history",
+      "clinical": "Patient has a history of hyperlipidemia.",
+      "lay": "I have a history of hyperlipidemia.",
+      "source_quote": "hyperlipidemia",
+      "importance": "supporting",
+      "keywords": [
+        "cholesterol",
+        "lipids",
+        "cardiovascular"
+      ]
+    },
+    {
+      "id": "gastric_reflux",
+      "category": "past medical history",
+      "clinical": "Patient has a history of gastric reflux.",
+      "lay": "I have a history of gastric reflux.",
+      "source_quote": "gastric reflux",
+      "importance": "supporting",
+      "keywords": [
+        "reflux",
+        "GERD",
+        "digestive issues"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient is a non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "health"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

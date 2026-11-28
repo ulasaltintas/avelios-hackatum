@@ -1,0 +1,122 @@
+{
+  "case_id": "ACMQ186",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#186",
+  "reviewed": false,
+  "source": "ACMQ186 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic obstructive pulmonary disease (COPD)",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Thomas",
+    "age": "79 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Dyspnea on exertion",
+      "lay": "I've been experiencing shortness of breath with moderate exertion.",
+      "source_quote": "experiencing shortness of breath with moderate exertion",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "exertion",
+        "dyspnea"
+      ]
+    },
+    {
+      "id": "productive_cough",
+      "category": "presenting complaint",
+      "clinical": "Slightly productive cough",
+      "lay": "I have a slightly productive cough.",
+      "source_quote": "slightly productive cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "productive",
+        "sputum"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "past medical history",
+      "clinical": "History of heavy smoking",
+      "lay": "I've been a heavy smoker for 25 years.",
+      "source_quote": "a long history of heavy smoking, approximately 25 years",
+      "importance": "key",
+      "keywords": [
+        "smoking",
+        "history",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported",
+      "lay": "I don't have chest pain.",
+      "source_quote": "Denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "angina",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported",
+      "lay": "I don't have night sweats.",
+      "source_quote": "denies night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "sweating",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

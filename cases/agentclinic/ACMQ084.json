@@ -1,0 +1,154 @@
+{
+  "case_id": "ACMQ084",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#84",
+  "reviewed": false,
+  "source": "ACMQ084 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Neuroleptic malignant syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Oliver",
+    "age": "22 years",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've been feeling really confused and have a fever.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever lasting for 2 days.",
+      "lay": "I've had a fever for 2 days.",
+      "source_quote": "a 2-day history of fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "duration",
+        "history"
+      ]
+    },
+    {
+      "id": "altered_mentation",
+      "category": "presenting complaint",
+      "clinical": "Altered mentation with confusion and disorientation.",
+      "lay": "I've been feeling confused and disoriented.",
+      "source_quote": "altered mentation",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "disorientation",
+        "mentation"
+      ]
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Denies sore throat.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "denies sore throat",
+      "importance": "supporting",
+      "keywords": [
+        "sore throat",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Denies abdominal pain.",
+      "lay": "I don't have any abdominal pain.",
+      "source_quote": "denies abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_loose_stool",
+      "category": "negatives",
+      "clinical": "Denies loose stools.",
+      "lay": "I don't have loose stools.",
+      "source_quote": "denies loose stool",
+      "importance": "supporting",
+      "keywords": [
+        "loose stools",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_burning_micturition",
+      "category": "negatives",
+      "clinical": "Denies burning micturition.",
+      "lay": "I don't have burning when I urinate.",
+      "source_quote": "denies burning micturition",
+      "importance": "supporting",
+      "keywords": [
+        "burning micturition",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "Denies seizures.",
+      "lay": "I haven't had any seizures.",
+      "source_quote": "denies seizures",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "denial"
+      ]
+    },
+    {
+      "id": "history_of_tics",
+      "category": "past medical history",
+      "clinical": "History of tics.",
+      "lay": "I have a history of tics.",
+      "source_quote": "history of tics",
+      "importance": "supporting",
+      "keywords": [
+        "tics",
+        "medical history"
+      ]
+    },
+    {
+      "id": "haloperidol_use",
+      "category": "medication",
+      "clinical": "Currently taking haloperidol.",
+      "lay": "I'm currently taking haloperidol.",
+      "source_quote": "currently taking haloperidol",
+      "importance": "supporting",
+      "keywords": [
+        "haloperidol",
+        "medication"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

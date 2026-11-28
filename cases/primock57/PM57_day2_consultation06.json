@@ -1,0 +1,140 @@
+{
+  "case_id": "PM57_day2_consultation06",
+  "source_transcript": "data/primock57/transcripts/day2_consultation06.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation06 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "rash_on_arm"
+  ],
+  "speaker": "patient",
+  "diagnosis": "localized inflammatory reaction to insect bite",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "John",
+    "age": "27 years",
+    "gender": "male",
+    "occupation": "computer scientist"
+  },
+  "opening_line": "I've been having some difficulty breathing.",
+  "facts": [
+    {
+      "id": "difficulty_breathing",
+      "category": "presenting complaint",
+      "clinical": "Patient reports difficulty breathing after insect sting.",
+      "lay": "I've been kind of struggling to breathe at the moment.",
+      "source_quote": "I've, I'm , kind of struggling to breathe at the moment.",
+      "importance": "key",
+      "keywords": [
+        "difficulty breathing",
+        "shortness of breath",
+        "respiratory distress"
+      ]
+    },
+    {
+      "id": "bee_sting_onset",
+      "category": "presenting complaint",
+      "clinical": "Insect sting occurred a few minutes prior to consultation.",
+      "lay": "It was just a few minutes ago.",
+      "source_quote": "Um, it was, just a few minutes ago.",
+      "importance": "key",
+      "keywords": [
+        "insect sting",
+        "bee sting",
+        "wasp sting",
+        "onset"
+      ]
+    },
+    {
+      "id": "lip_swelling",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling swelling in the lips after the sting.",
+      "lay": "There's a bit of swelling in my lips.",
+      "source_quote": "potentially, um, there's a bit of swelling in my lips.",
+      "importance": "key",
+      "keywords": [
+        "lip swelling",
+        "angioedema",
+        "allergic reaction"
+      ]
+    },
+    {
+      "id": "no_anaphylaxis_history",
+      "category": "negatives",
+      "clinical": "Patient denies history of anaphylaxis.",
+      "lay": "Not that I know of.",
+      "source_quote": "Uh, not that I know of.",
+      "importance": "supporting",
+      "keywords": [
+        "anaphylaxis",
+        "allergic reaction history",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_epipen_use",
+      "category": "negatives",
+      "clinical": "Patient has never been given an EpiPen.",
+      "lay": "I haven't no.",
+      "source_quote": "Uh, I haven't no.",
+      "importance": "supporting",
+      "keywords": [
+        "EpiPen",
+        "anaphylaxis treatment",
+        "allergy medication"
+      ]
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of eczema.",
+      "lay": "I've had eczema before.",
+      "source_quote": "Um, I've, I've had eczema before.",
+      "importance": "supporting",
+      "keywords": [
+        "eczema",
+        "skin condition",
+        "dermatological history"
+      ]
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Patient is allergic to penicillin.",
+      "lay": "I'm allergic to penicillin.",
+      "source_quote": "Uh, I'm allergic to penicillin.",
+      "importance": "supporting",
+      "keywords": [
+        "penicillin",
+        "drug allergy",
+        "medication allergy"
+      ]
+    },
+    {
+      "id": "anxiety_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of anxiety.",
+      "lay": "Sometimes, occasionally, I suffer from anxiety.",
+      "source_quote": "Uh, yeah, uh, sometimes, occasionally.",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "panic attacks",
+        "mental health history"
+      ]
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "Yes, I live alone.",
+      "source_quote": "Yes.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "social history",
+        "housing"
+      ]
+    }
+  ]
+}

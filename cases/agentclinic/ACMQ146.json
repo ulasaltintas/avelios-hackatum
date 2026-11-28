@@ -1,0 +1,151 @@
+{
+  "case_id": "ACMQ146",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#146",
+  "reviewed": false,
+  "source": "ACMQ146 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Psoriatic arthritis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Ines",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "graphic designer"
+  },
+  "opening_line": "I've been having a lot of pain and swelling in my fingers.",
+  "facts": [
+    {
+      "id": "finger_swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Swelling of fingers for several weeks.",
+      "lay": "I've had significant swelling and redness of my fingers for the past few weeks.",
+      "source_quote": "significant swelling and redness of the fingers causing her significant pain for the past few weeks.",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "redness",
+        "fingers",
+        "pain",
+        "duration"
+      ]
+    },
+    {
+      "id": "knee_stiffness_duration",
+      "category": "presenting complaint",
+      "clinical": "Stiffness and slight swelling in the right knee for 6 weeks.",
+      "lay": "I've had stiffness and slight swelling in my right knee for the past 6 weeks.",
+      "source_quote": "stiffness and slight swelling in her right knee for the past 6 weeks.",
+      "importance": "key",
+      "keywords": [
+        "knee",
+        "stiffness",
+        "swelling",
+        "duration"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Overall fatigue reported.",
+      "lay": "I've been feeling really fatigued.",
+      "source_quote": "reports overall fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "energy",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "difficulty_moving",
+      "category": "presenting complaint",
+      "clinical": "Difficulty moving around reported.",
+      "lay": "I've had difficulty moving around.",
+      "source_quote": "difficulty moving around",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty",
+        "movement",
+        "mobility"
+      ]
+    },
+    {
+      "id": "nail_pitting",
+      "category": "presenting complaint",
+      "clinical": "Nail pitting and cracking observed.",
+      "lay": "I've noticed nail pitting and cracking.",
+      "source_quote": "Nail pitting and cracking",
+      "importance": "supporting",
+      "keywords": [
+        "nails",
+        "pitting",
+        "cracking"
+      ]
+    },
+    {
+      "id": "skin_patches",
+      "category": "presenting complaint",
+      "clinical": "Rough, erythematous skin patches over elbows noted.",
+      "lay": "I've got rough, red patches on my elbows.",
+      "source_quote": "Rough, erythematous skin patches over elbows",
+      "importance": "supporting",
+      "keywords": [
+        "skin",
+        "patches",
+        "elbows"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "denies recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "illness",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

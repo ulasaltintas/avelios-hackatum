@@ -1,0 +1,160 @@
+{
+  "case_id": "PM57_day5_consultation12",
+  "source_transcript": "data/primock57/transcripts/day5_consultation12.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation12 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "new onset headache",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mary",
+    "age": "28",
+    "gender": "female",
+    "occupation": "designer"
+  },
+  "opening_line": "I keep having a headache.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started mid-morning yesterday.",
+      "lay": "It started yesterday, it's unusual for me, to have a headache.",
+      "source_quote": "It started yesterday, um. Uh, it's unusual for me, to have a headache.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "onset",
+        "yesterday"
+      ]
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache located on the left side at the back of the head.",
+      "lay": "It's on the left side at the back, sort of here.",
+      "source_quote": "It's on the left side at the back, sort of here.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "location",
+        "left side"
+      ]
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity rated 8 out of 10.",
+      "lay": "I'd say about eight.",
+      "source_quote": "I'd say about eight.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "severity",
+        "pain scale"
+      ]
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache described as intense and throbbing.",
+      "lay": "Just quite, intense, and kinda quite throbbing.",
+      "source_quote": "Just quite, intense, and kinda quite throbbing.",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "character",
+        "throbbing"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, nothing.",
+      "source_quote": "No, nothing.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "symptoms",
+        "associated"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that, .",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "symptoms",
+        "associated"
+      ]
+    },
+    {
+      "id": "no_visual_disturbance",
+      "category": "negatives",
+      "clinical": "No visual disturbances reported.",
+      "lay": "No, . No.",
+      "source_quote": "No, . No.",
+      "importance": "supporting",
+      "keywords": [
+        "visual disturbance",
+        "symptoms",
+        "associated"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, no fever, no .",
+      "source_quote": "No, no fever, no .",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "associated"
+      ]
+    },
+    {
+      "id": "no_previous_headaches",
+      "category": "past medical history",
+      "clinical": "No history of headaches reported.",
+      "lay": "Not really.",
+      "source_quote": "Not really.",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "history",
+        "past"
+      ]
+    },
+    {
+      "id": "family_history_hypertension",
+      "category": "family history",
+      "clinical": "Family history of hypertension and migraines in mother.",
+      "lay": "My mother's had hypertension, and she does get migraines.",
+      "source_quote": "Uh, my mother's had hypertension, and she does get migraines.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "hypertension",
+        "migraines"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

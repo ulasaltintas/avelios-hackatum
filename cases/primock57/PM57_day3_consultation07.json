@@ -1,0 +1,160 @@
+{
+  "case_id": "PM57_day3_consultation07",
+  "source_transcript": "data/primock57/transcripts/day3_consultation07.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation07 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "eczema",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Samuel",
+    "age": "36 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "Hello? I'm not feeling well.",
+  "facts": [
+    {
+      "id": "skin_problem_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent onset of skin rash.",
+      "lay": "I've noticed my skin is sore and red over the past few days.",
+      "source_quote": "over the past few days I had uh, I've noticed my skin is uh, sore and red.",
+      "importance": "key",
+      "keywords": [
+        "skin problem",
+        "rash",
+        "sore",
+        "red"
+      ]
+    },
+    {
+      "id": "rash_location",
+      "category": "presenting complaint",
+      "clinical": "Rash located on chest, hands, arms, and inside of elbows.",
+      "lay": "It's all over my chest, my hands and arms, and especially inside of the elbows.",
+      "source_quote": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows.",
+      "importance": "key",
+      "keywords": [
+        "rash location",
+        "chest",
+        "arms",
+        "elbows"
+      ]
+    },
+    {
+      "id": "itchiness",
+      "category": "presenting complaint",
+      "clinical": "Rash is itchy.",
+      "lay": "It's very itchy and dry, all over my body.",
+      "source_quote": "It's very itchy and, uh, dry, all over my body",
+      "importance": "key",
+      "keywords": [
+        "itchy",
+        "dry",
+        "rash",
+        "skin"
+      ]
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "Yes, I have a history of eczema.",
+      "source_quote": "Yes, uh, if I haven't had",
+      "importance": "key",
+      "keywords": [
+        "eczema",
+        "history",
+        "skin condition"
+      ]
+    },
+    {
+      "id": "worsening_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have worsened recently.",
+      "lay": "I think it's getting worse, like, the past few days. Way worse.",
+      "source_quote": "Uh, I think it's, yeah, it's getting worse, like, the past few days. Way worse.",
+      "importance": "key",
+      "keywords": [
+        "worsening",
+        "symptoms",
+        "eczema",
+        "rash"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No, no allergies.",
+      "source_quote": "No, no allergies.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medication",
+        "history"
+      ]
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma.",
+      "lay": "I have asthma.",
+      "source_quote": "I, I have asthma.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "history",
+        "breathing"
+      ]
+    },
+    {
+      "id": "medication_use",
+      "category": "medication",
+      "clinical": "Uses diprobase and dermol for eczema management.",
+      "lay": "I usually use a cream called diprobase and in the shower I use something called dermal.",
+      "source_quote": "Yeah, usually I use a a a cream called diprobase. Uh, and in the shower I use something called dermal.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "diprobase",
+        "dermal",
+        "eczema"
+      ]
+    },
+    {
+      "id": "steroid_use",
+      "category": "medication",
+      "clinical": "Uses hydrocortisone for eczema.",
+      "lay": "Yes, I'm using the Hydrocortisone.",
+      "source_quote": "Yes, yes, yes, I remember now, I",
+      "importance": "supporting",
+      "keywords": [
+        "steroids",
+        "hydrocortisone",
+        "eczema",
+        "treatment"
+      ]
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "No joint pains, yeah?",
+      "source_quote": "No joint pains, yeah?",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "symptoms",
+        "health"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true
+  }
+}

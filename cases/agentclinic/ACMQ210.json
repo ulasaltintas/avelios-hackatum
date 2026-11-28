@@ -1,0 +1,148 @@
+{
+  "case_id": "ACMQ210",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#210",
+  "reviewed": false,
+  "source": "ACMQ210 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Vitiligo",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "David",
+    "age": "19 years",
+    "gender": "male",
+    "occupation": "full-time university student"
+  },
+  "opening_line": "I've noticed some lighter patches on my skin.",
+  "facts": [
+    {
+      "id": "hypopigmented_skin_patches_onset",
+      "category": "presenting complaint",
+      "clinical": "Gradually developing hypopigmented skin patches.",
+      "lay": "I've been noticing gradually developing patches of lighter skin on my hands and face over the past few months.",
+      "source_quote": "noticing gradually developing patches of lighter skin on his hands and face over the past few months.",
+      "importance": "key",
+      "keywords": [
+        "skin patches",
+        "hypopigmentation",
+        "gradual development"
+      ]
+    },
+    {
+      "id": "patches_expanding",
+      "category": "presenting complaint",
+      "clinical": "Patches of lighter skin are expanding in size.",
+      "lay": "These patches seem to be expanding in size.",
+      "source_quote": "These patches seem to be expanding in size.",
+      "importance": "key",
+      "keywords": [
+        "expanding patches",
+        "size increase",
+        "skin changes"
+      ]
+    },
+    {
+      "id": "no_discomfort",
+      "category": "negatives",
+      "clinical": "No discomfort in the affected areas.",
+      "lay": "I don't feel any pain or itching in the areas.",
+      "source_quote": "denies any pain, itching, or other discomfort in the areas.",
+      "importance": "supporting",
+      "keywords": [
+        "discomfort",
+        "pain",
+        "itching"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "No recent illnesses reported.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "No recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health status",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_medication_changes",
+      "category": "negatives",
+      "clinical": "No changes in medication reported.",
+      "lay": "I haven't changed any medications recently.",
+      "source_quote": "No medication changes.",
+      "importance": "supporting",
+      "keywords": [
+        "medication changes",
+        "treatment",
+        "health management"
+      ]
+    },
+    {
+      "id": "no_significant_sunburns",
+      "category": "negatives",
+      "clinical": "No significant sunburns reported.",
+      "lay": "I haven't had any significant sunburns.",
+      "source_quote": "No significant sunburns.",
+      "importance": "supporting",
+      "keywords": [
+        "sunburn",
+        "skin exposure",
+        "UV damage"
+      ]
+    },
+    {
+      "id": "no_chronic_conditions",
+      "category": "past medical history",
+      "clinical": "No significant past medical history or chronic conditions.",
+      "lay": "I'm otherwise healthy with no chronic conditions.",
+      "source_quote": "The patient is otherwise healthy with no chronic conditions.",
+      "importance": "supporting",
+      "keywords": [
+        "health status",
+        "medical history",
+        "chronic conditions"
+      ]
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "Full-time university student, non-smoker, occasional alcohol use.",
+      "lay": "I'm a full-time university student and I don't smoke, but I drink occasionally.",
+      "source_quote": "Full-time university student, non-smoker, and occasional alcohol use.",
+      "importance": "supporting",
+      "keywords": [
+        "student",
+        "lifestyle",
+        "alcohol use"
+      ]
+    },
+    {
+      "id": "no_family_history_skin_cancer",
+      "category": "negatives",
+      "clinical": "No family history of skin cancer reported.",
+      "lay": "There's no history of skin cancer in my family.",
+      "source_quote": "denies...history of skin cancer in the family.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "skin cancer",
+        "genetic risk"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}
