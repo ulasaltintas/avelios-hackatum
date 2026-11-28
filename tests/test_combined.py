@@ -200,6 +200,20 @@ class ReactOnboardingTests(unittest.TestCase):
         self.assertTrue(none["real"])
         self.assertIn("No real interviews", none["note"])
 
+    def test_patients_spread_evenly_over_age_groups(self):
+        from collections import Counter
+        groups, ids = Counter(), []
+        for _ in range(60):
+            _, s = post(self.base, "/api/session", {"specialties": [], "personalities": []})
+            age = s["patient"]["age"]
+            groups["child" if age < 16 else "older" if age >= 65 else "adult"] += 1
+            ids.append(s["session_id"])
+        self.assertEqual({"child": 20, "adult": 20, "older": 20}, dict(groups))  # one third each
+        app = make_server.__globals__["Handler"].app
+        self.assertEqual(len(app.recent), len(set(app.recent)))  # no repeats among the recent ones
+        _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
+        self.assertLess(kid["patient"]["age"], 16)  # a chosen area still decides
+
     def test_reply_text_streams_when_asked(self):
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
         settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
