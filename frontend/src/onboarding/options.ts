@@ -8,12 +8,9 @@ export type Option = {
   hint: string
 }
 
-export type Difficulty = 'gentle' | 'realistic' | 'challenging'
-
 export type Preferences = {
   specialties: string[]
   personalities: string[]
-  difficulty: Difficulty
 }
 
 // Hints are written as the patient would say it — lay language, not diagnoses.
@@ -36,16 +33,9 @@ export const PERSONALITIES: Option[] = [
   { id: 'sceptical', label: 'Sceptical', hint: '"I read online that…"' },
 ]
 
-export const DIFFICULTIES: { id: Difficulty; label: string; hint: string }[] = [
-  { id: 'gentle', label: 'Gentle', hint: 'Patient is open and forthcoming' },
-  { id: 'realistic', label: 'Realistic', hint: 'Facts come out when you ask well' },
-  { id: 'challenging', label: 'Challenging', hint: 'Vague, emotional, holds things back' },
-]
-
 export const DEFAULT_PREFERENCES: Preferences = {
   specialties: [],
   personalities: [],
-  difficulty: 'realistic',
 }
 
 const STORAGE_KEY = 'vip.preferences'
@@ -53,7 +43,14 @@ const STORAGE_KEY = 'vip.preferences'
 export function loadPreferences(): Preferences | null {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
-    return raw ? { ...DEFAULT_PREFERENCES, ...JSON.parse(raw) } : null
+    if (!raw) return null
+    // Only the choices onboarding still asks for: an old saved "difficulty" must not reach the server
+    // (it always uses the realistic patient now).
+    const saved = JSON.parse(raw)
+    return {
+      specialties: Array.isArray(saved.specialties) ? saved.specialties : DEFAULT_PREFERENCES.specialties,
+      personalities: Array.isArray(saved.personalities) ? saved.personalities : DEFAULT_PREFERENCES.personalities,
+    }
   } catch {
     return null
   }

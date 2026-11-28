@@ -294,9 +294,14 @@ function CommunicationCard({ comm }: { comm: Communication }) {
   return (
     <section className="rounded-2xl border border-white/10 bg-navy-800/50 p-2 backdrop-blur sm:p-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2 px-3 pt-2 pb-1">
-        <h2 className="text-lg font-semibold">Communication</h2>
+        <h2 className="flex flex-wrap items-center gap-2 text-lg font-semibold">
+          Communication
+          <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-xs font-medium text-white/70">
+            Scored 1–5 · 1 = lowest · 5 = best
+          </span>
+        </h2>
         <span className="text-xs text-white/40">
-          {comm.fixed ? 'Placeholder scores (no LLM)' : 'Scored 1–5 per area · open a row to see why'}
+          {comm.fixed ? 'Placeholder scores (no LLM)' : 'Open a row to see why'}
         </span>
       </div>
       <div className="mt-1 divide-y divide-white/5">
@@ -309,7 +314,8 @@ function CommunicationCard({ comm }: { comm: Communication }) {
                 {score === null ? (
                   <span className="flex-1 text-xs text-white/30">didn't come up</span>
                 ) : (
-                  <Bar fraction={score / 5} tone={scoreTone(score)} />
+                  // 1 (the minimum) is an almost empty bar, 5 a full one
+                  <Bar fraction={Math.max(0.03, (score - 1) / 4)} tone={scoreTone(score)} />
                 )}
                 <span className="w-12 shrink-0 text-right text-sm font-semibold tabular-nums">
                   {score === null ? '–' : score.toFixed(1)}
