@@ -7,6 +7,7 @@ Run: python patient.py                          # random real case, starts insta
 import json
 import os
 import random
+import re
 import sys
 from pathlib import Path
 
@@ -99,6 +100,28 @@ def case_paths():
     return sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
 
 
+# Phrases that close a consultation. A message ending in "?" is never treated as a goodbye
+# ("Before you go, any questions?"), so the doctor can still wrap up with questions.
+_GOODBYE = re.compile(
+    r"\b(good ?bye|bye(-bye)?|see you|take care|get well soon|feel better soon|"
+    r"have a (good|nice|great|lovely) (day|one|evening|weekend)|you('re| are) free to go|you can go( home| now)?|"
+    r"that'?s (all|everything) for today|we'?re (all )?done( for today| here)?)\b",
+    re.IGNORECASE)
+GOODBYE_NOTE = ("The doctor is ending the consultation now. Reply with a short, natural goodbye in character "
+                "(one sentence, e.g. thanking them). Do not ask anything or bring up new symptoms.")
+
+
+def is_goodbye(text):
+    """Is the doctor ending the consultation? Decided in code, so the chat always really ends."""
+    text = text.strip()
+    return bool(_GOODBYE.search(text)) and not text.endswith("?")
+
+
+def with_goodbye_note(messages):
+    """The messages for the patient's final turn: the same conversation plus the instruction to say goodbye."""
+    return [*messages, {"role": "system", "content": GOODBYE_NOTE}]
+
+
 def random_real_case():
     """A random dataset-based case (every fact quote-checked); falls back to the hand-written case."""
     paths = case_paths()
@@ -171,16 +194,20 @@ def main():
             continue
         if question.lower() in {"quit", "exit"}:
             break
+        ending = is_goodbye(question)
         messages.append({"role": "user", "content": question})
 
         print("Patient: ", end="", flush=True)
         reply = traced_chat(
-            client, model=model, messages=messages, temperature=0.9, max_completion_tokens=MAX_REPLY_TOKENS,
-            session_id=session_id, tags=tags,
+            client, model=model, messages=with_goodbye_note(messages) if ending else messages,
+            temperature=0.9, max_completion_tokens=MAX_REPLY_TOKENS, session_id=session_id, tags=tags,
             on_token=lambda piece: print(piece, end="", flush=True),
         )
         print("\n")
         messages.append({"role": "assistant", "content": reply})
+        if ending:
+            print("--- Consultation ended ---")
+            break
 
 
 if __name__ == "__main__":

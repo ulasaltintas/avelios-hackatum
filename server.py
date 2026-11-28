@@ -16,7 +16,8 @@ from fastapi.responses import StreamingResponse
 from openai import OpenAI
 from pydantic import BaseModel
 
-from patient import MAX_REPLY_TOKENS, ROOT, build_system_prompt, case_paths, load_env
+from patient import (MAX_REPLY_TOKENS, ROOT, build_system_prompt, case_paths, is_goodbye, load_env,
+                     with_goodbye_note)
 from tracing import new_session_id, traced_chat
 
 load_env()
@@ -106,6 +107,13 @@ def chat(body: ChatIn):
     session = sessions.get(body.session_id)
     if session is None:
         raise HTTPException(404, "Unknown session; start a new patient.")
+    if session.get("ended"):
+        raise HTTPException(409, "This consultation has ended; start a new patient.")
+    # A goodbye from the doctor ends the session in code (not left to the model): the patient gets one
+    # last turn to say goodbye, and every later message is refused.
+    ending = is_goodbye(body.message)
+    if ending:
+        session["ended"] = True
     messages = session["messages"]
     messages.append({"role": "user", "content": body.message})
 
@@ -113,7 +121,8 @@ def chat(body: ChatIn):
 
     def run():
         try:
-            reply = traced_chat(client, model=MODEL, messages=list(messages), temperature=0.9,
+            send = with_goodbye_note(messages) if ending else list(messages)
+            reply = traced_chat(client, model=MODEL, messages=send, temperature=0.9,
                                 max_completion_tokens=MAX_REPLY_TOKENS,
                                 session_id=body.session_id, tags=session["tags"], on_token=tokens.put)
             messages.append({"role": "assistant", "content": reply})
@@ -129,4 +138,5 @@ def chat(body: ChatIn):
         while (piece := tokens.get()) is not None:
             yield piece
 
-    return StreamingResponse(stream(), media_type="text/plain; charset=utf-8")
+    return StreamingResponse(stream(), media_type="text/plain; charset=utf-8",
+                             headers={"X-Consultation-Ended": "true" if ending else "false"})

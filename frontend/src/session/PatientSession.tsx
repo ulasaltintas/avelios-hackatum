@@ -10,6 +10,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [input, setInput] = useState('')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [ended, setEnded] = useState(false)
   const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
   const bottom = useRef<HTMLDivElement>(null)
 
@@ -17,6 +18,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     setError(null)
     setSession(null)
     setMessages([])
+    setEnded(false)
     try {
       const s = await createSession(prefs)
       setSession(s) // the doctor speaks first, so the chat starts empty
@@ -39,18 +41,19 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   async function onSubmit(e: FormEvent) {
     e.preventDefault()
     const text = input.trim()
-    if (!text || !session || busy) return
+    if (!text || !session || busy || ended) return
     setInput('')
     setBusy(true)
     setError(null)
     setMessages((m) => [...m, { role: 'doctor', text }, { role: 'patient', text: '' }])
     try {
-      await sendMessage(session.session_id, text, (piece) =>
+      const finished = await sendMessage(session.session_id, text, (piece) =>
         setMessages((m) => {
           const last = m[m.length - 1]
           return [...m.slice(0, -1), { ...last, text: last.text + piece }]
         }),
       )
+      if (finished) setEnded(true)
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err))
       setMessages((m) => (m[m.length - 1]?.text === '' ? m.slice(0, -1) : m))
@@ -116,6 +119,17 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
               {m.text || <span className="text-white/40">…</span>}
             </div>
           ))}
+          {ended && (
+            <div className="mt-4 self-center text-center">
+              <p className="text-sm font-medium text-white/70">Consultation ended</p>
+              <button
+                onClick={start}
+                className="mt-3 rounded-full bg-mint px-5 py-2 text-sm font-semibold text-navy-950 transition hover:bg-mint-soft"
+              >
+                Next patient
+              </button>
+            </div>
+          )}
           {error && (
             <p className="self-center rounded-xl bg-rose/15 px-4 py-2 text-sm text-rose">
               {error} — is the API running? (`npm run dev` starts it)
@@ -130,14 +144,22 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
           <input
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder={!session ? 'Waiting for patient…' : messages.length === 0 ? 'Say hello to the patient…' : 'Ask the patient a question…'}
-            disabled={!session}
+            placeholder={
+              !session
+                ? 'Waiting for patient…'
+                : ended
+                  ? 'Consultation ended'
+                  : messages.length === 0
+                    ? 'Say hello to the patient…'
+                    : 'Ask the patient a question…'
+            }
+            disabled={!session || ended}
             autoFocus
             className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
           />
           <button
             type="submit"
-            disabled={!session || busy || !input.trim()}
+            disabled={!session || busy || ended || !input.trim()}
             className="rounded-full bg-mint px-6 py-3 font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
           >
             Send
