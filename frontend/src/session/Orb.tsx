@@ -1,19 +1,23 @@
 import { useEffect, useRef } from 'react'
+import Face from './Face'
 
 export type OrbState = 'idle' | 'listening' | 'thinking' | 'speaking' | 'ended'
 
 /**
  * The voice-mode orb: breathes when idle, glows with the doctor's microphone while recording, swirls
  * while the patient thinks, and swells with the patient's voice while they speak.
+ * The patient's face sits inside it (Face.tsx).
  * level() is read every frame (0..1); without real levels the CSS animation for the state still runs.
  */
 export default function Orb({
   state,
+  emotion,
   level,
   onClick,
   disabled,
 }: {
   state: OrbState
+  emotion: string // the patient's current emotion, shown on the face
   level: () => number
   onClick: () => void
   disabled: boolean
@@ -60,6 +64,7 @@ export default function Orb({
         <span className="orb-cloud orb-cloud-a" />
         <span className="orb-cloud orb-cloud-b" />
         <span className="orb-cloud orb-cloud-c" />
+        <Face emotion={emotion} state={state} level={level} />
       </span>
     </button>
   )
