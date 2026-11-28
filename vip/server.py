@@ -233,7 +233,6 @@ class App:
         def fits(case: dict) -> bool:
             age = age_years(case["patient"].get("age_text") or case["patient"].get("age"))
             return (case.get("specialty") in areas
-                    or ("teacher" in areas and case.get("_dataset") == "teacher")
                     or ("paediatrics" in areas and age is not None and age < 16)
                     or ("geriatrics" in areas and age is not None and age >= 65))
 

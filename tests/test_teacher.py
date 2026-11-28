@@ -114,8 +114,9 @@ class ConstructorTests(unittest.TestCase):
                 self.assertEqual("downplayer", s["persona"]["persona_id"])   # the teacher's personality
                 self.assertEqual("challenging", s["difficulty"])
                 self.assertNotIn("diagnosis", json.dumps(s).lower().replace("specialty", ""))  # hidden from students
-                _, t = post(base, "/api/session", {"specialties": ["teacher"], "personalities": []})
-                self.assertEqual("Frank Miller", t["patient"]["name"])  # "Teacher's patients" in onboarding
+                names = {post(base, "/api/session", {"specialties": ["cardiology"], "personalities": []})[1]
+                         ["patient"]["name"] for _ in range(40)}
+                self.assertIn("Frank Miller", names)  # part of the normal pool, in its own area
             finally:
                 teacher.TEACHER_DIR = old_dir
                 server.shutdown(); server.server_close()

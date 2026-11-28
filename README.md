@@ -136,8 +136,8 @@ same rules as the real cases (`scripts/fill_missing.py`). You see an overview: w
 and which the AI added, what the patient hides (they dodge it until asked well), the hidden diagnosis, and
 automatic checks (every detail you wrote is in the case, the history fits the diagnosis, no contradictions).
 **Regenerate with changes** ("make him 65, and he doesn't drink") or **Approve and publish**: the case is saved
-to `cases/teacher/` and gets a link (`/?case=T1A2B3C`) that starts it for a student; it also appears under
-"Teacher's patients" in the practice setup.
+to `cases/teacher/` and joins the patient pool (its area, e.g. Cardiology, like any other case); it also
+gets a link (`/?case=T1A2B3C`) that starts it for a student directly.
 
 ### Using the one-page UI (`python run.py`)
 

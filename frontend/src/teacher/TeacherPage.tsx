@@ -243,8 +243,7 @@ export default function TeacherPage() {
                     <a className="underline" href={published.link}>
                       {window.location.origin}
                       {published.link}
-                    </a>{' '}
-                    · it is also under "Teacher's patients" in the practice setup.
+                    </a>{' '} · It is now part of the patient pool.
                   </p>
                 )}
               </div>
