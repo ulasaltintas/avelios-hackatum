@@ -250,9 +250,8 @@ class ReactOnboardingTests(unittest.TestCase):
         code, warn = post(self.base, "/api/hint", {"session_id": sid})
         self.assertEqual(200, code)
         self.assertTrue(warn["limit_reached"])
-        self.assertIn("used all 3 hints", warn["message"])
-        self.assertIn("structured history", warn["fix"])
-        self.assertTrue(warn["study"]["condition"])
+        self.assertIn("used all your hints", warn["message"])
+        self.assertNotIn("study", {k for k in warn if k != "message"})  # nothing that gives the answer away
         self.assertEqual(3, post(self.base, "/api/end", {"session_id": sid})[1]["hints_used"])
 
     def test_hints_point_at_what_is_missing_without_answers(self):

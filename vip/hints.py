@@ -2,7 +2,7 @@
 
 A hint points at the most important part of the history the student hasn't uncovered yet (key facts first,
 in the usual order of a history). After HINT_LIMIT hints the student gets a warning instead: which areas
-they still missed, how to approach a history in a structured way, and which condition to read up on.
+they need to study more (nothing more is given away).
 """
 from __future__ import annotations
 
@@ -92,10 +92,6 @@ def study_link(case: dict) -> dict | None:
 
 
 def limit_message(case: dict, revealed: list[str]) -> dict:
-    """After the last hint: what the student missed, how to fix it, and what to study."""
-    missing = list(dict.fromkeys(f["category"] for f in _uncovered(case, revealed)))
-    areas = [AREA_NAMES.get(c, c) for c in ORDER if c in missing]
-    struggled = ("You still haven't covered: " + ", ".join(areas) + ".") if areas else \
-        "You've uncovered most of the history; try summarising it back to the patient and closing."
-    return {"message": f"You've used all {HINT_LIMIT} hints for this consultation. {struggled}",
-            "fix": STRUCTURE, "study": study_link(case)}
+    """After the last hint: a short warning. No missed areas, no condition: that would give the answer away."""
+    return {"message": "You've used all your hints. You need to study more: revise how to take a structured "
+                       "history, then try again on your own."}

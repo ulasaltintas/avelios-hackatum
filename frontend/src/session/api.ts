@@ -113,8 +113,6 @@ export type Hint = {
   left: number
   limit_reached?: boolean
   message?: string
-  fix?: string
-  study?: { condition: string; url: string | null } | null
 }
 
 /** A nudge for a stuck student (at most 3 per consultation), or the warning once they are used up. */

@@ -542,26 +542,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
                 <div className="flex items-start justify-between gap-3">
                   <div className="space-y-1.5">
                     {hint.limit_reached ? (
-                      <>
-                        <p className="font-semibold text-rose">{hint.message}</p>
-                        <p className="text-white/75">{hint.fix}</p>
-                        {hint.study && (
-                          <p className="text-white/75">
-                            Study the condition this patient has: <span className="font-semibold">{hint.study.condition}</span>
-                            {hint.study.url && (
-                              <>
-                                {' '}
-                                (
-                                <a href={hint.study.url} target="_blank" rel="noreferrer" className="text-mint underline">
-                                  MedlinePlus
-                                </a>
-                                )
-                              </>
-                            )}
-                            .
-                          </p>
-                        )}
-                      </>
+                      <p className="font-semibold text-rose">{hint.message}</p>
                     ) : (
                       <p>
                         <span className="font-semibold">Hint {hint.used} of 3: </span>
