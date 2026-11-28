@@ -72,7 +72,7 @@ class App:
         self.lock = threading.Lock()
         self.rng = random.Random()
         self.served: dict[str, int] = {}   # age groups and areas handed out so far (balanced picking)
-        self.recent: list[str] = []        # the last patients, not repeated soon
+        self.seen: set[str] = set()        # patients already shown: every case comes once before any repeats
         self.turn_pool = ThreadPoolExecutor(max_workers=8)   # streamed turns: thinking + voice pieces
 
     # -- patient generation ----------------------------------------------
@@ -172,10 +172,13 @@ class App:
     def pick_balanced(self, pool: list[dict]) -> dict:
         """Not plain random (the data is mostly respiratory): the age group furthest below its share in AGE_SHARE
         (children 30%, adults 16-64 45%, 65+ 25%), then the area served least within it, then a case not among
-        the last few. Chosen areas still
+        the ones already shown (all cases in the chosen areas come once before any repeats). Chosen areas still
         decide what is in the pool; this only spreads the picks evenly across it."""
         with self.lock:
-            fresh = [c for c in pool if c["case_id"] not in self.recent] or pool
+            fresh = [c for c in pool if c["case_id"] not in self.seen]
+            if not fresh:  # every case in these areas has been shown: start the round again
+                self.seen -= {c["case_id"] for c in pool}
+                fresh = pool
             groups = {self.age_group(c) for c in fresh}
             total = sum(self.served.get(g, 0) for g in self.AGE_SHARE) + 1
             share = {g: self.AGE_SHARE[g] for g in groups}
@@ -187,7 +190,7 @@ class App:
             case = self.rng.choice([c for c in in_group if (c.get("specialty") or "other") == area])
             self.served[group] = self.served.get(group, 0) + 1
             self.served["area:" + area] = self.served.get("area:" + area, 0) + 1
-            self.recent = (self.recent + [case["case_id"]])[-min(30, max(1, len(pool) // 2)):]
+            self.seen.add(case["case_id"])
             return case
 
     def real_case(self, specialty: str) -> tuple[dict | None, str | None]:

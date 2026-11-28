@@ -164,11 +164,26 @@ def normalize_dataset_case(case: dict, dataset: str) -> dict:
 # Under this age a parent answers for the patient (case["carer"], scripts/fill_missing.py); generated
 # patients start here.
 MIN_PATIENT_AGE = 16
+MIN_CHILD_MONTHS = 18  # babies and toddlers under 1.5 years are left out
+
+
+def age_months(patient: dict) -> float | None:
+    """Age in months, from the age text when there is one ("4 months", "2 weeks", "1 and a half years")."""
+    text = str(patient.get("age_text") or patient.get("age") or "")
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(day|week|month)", text, re.I)
+    if m:
+        n = float(m.group(1))
+        return n / 30 if m.group(2).lower() == "day" else n / 4.3 if m.group(2).lower() == "week" else n
+    years = age_years(patient.get("age_text") or patient.get("age"))
+    if years is None:
+        return None
+    return years * 12 + (6 if re.search(r"and a half|\.5", text) else 0)
 
 
 def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = 0) -> dict[str, dict]:
-    """The real-interview cases, ready to use: adults who speak for themselves, and children (under
-    MIN_PATIENT_AGE) whose parent answers for them. Adults with someone else answering are left out.
+    """The real-interview cases, ready to use: adults who speak for themselves, and children (from 1.5 years,
+    MIN_CHILD_MONTHS, to MIN_PATIENT_AGE) whose parent answers for them. Adults with someone else answering
+    are left out.
     A broken file is skipped, never fatal."""
     cases = {}
     for directory in dirs:
@@ -182,7 +197,8 @@ def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = 0) -> dic
                 print(f"Skipping case file {path.name}: {err}")
                 continue
             child = case["patient"]["age"] < MIN_PATIENT_AGE
-            if case["patient"]["age"] < min_age or child != is_carer(case):
+            months = age_months(case["patient"])
+            if case["patient"]["age"] < min_age or child != is_carer(case) or (months is not None and months < MIN_CHILD_MONTHS):
                 continue
             cases[case["case_id"]] = case
     return cases

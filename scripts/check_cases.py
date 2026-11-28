@@ -46,7 +46,7 @@ def problems(case: dict) -> list[str]:
     if not name or NOT_A_NAME.match(name):
         found.append(f"name is {name!r}")
     for g, other in (("female", "male"), ("male", "female")):
-        if gender == g and name in NAMES[other]:
+        if gender == g and name.split(" ")[0] in NAMES[other]:
             found.append(f"{g} patient with the {other} name {name}")
 
     if not carer:  # these clues are about the speaker, so only check them when the patient speaks
@@ -78,6 +78,19 @@ def problems(case: dict) -> list[str]:
         if carer and re.search(r"\b(mother|father|mum|mom|dad|parent)\b", str(case.get("speaker")), re.IGNORECASE) \
                 and age > 25:
             found.append(f"a parent speaks for a patient aged {age}")
+    gen = {f.get("id"): f for f in case["facts"] if f.get("generated")}
+    positive = " ".join(f["clinical"] for f in case["facts"] if not f.get("generated")
+                        and f["category"] not in ("family history", "negatives")
+                        and not re.match(r"\s*(no|not|never|denies|nil|none|without)\b", f["clinical"], re.I))
+    ill = re.search(r"\b(diabet\w*|hypertension|high blood pressure|asthma|copd|epilep\w*|heart failure|"
+                    r"atrial fibrillation|hypothyroid\w*|arthritis|kidney disease)\b", positive, re.I)
+    if ill and gen.get("pmh_none_known", {}).get("lay", "").startswith("No, I've always"):
+        found.append(f"'always healthy' added, but the case mentions {ill.group(0)}")
+    if ill and gen.get("regular_medication", {}).get("clinical", "").startswith("No regular"):
+        found.append(f"'no regular medication' added, but the case mentions {ill.group(0)}")
+    if not carer and gender == "female" and re.search(r"\bmy wife\b", _own_words(case), re.I) \
+            and not re.search(r"\bmy husband\b", _own_words(case), re.I) and "gender" in (case.get("generated") or {}):
+        found.append("a female patient with a guessed gender talks about 'my wife'")
     if age is not None and age < 16:
         if not carer:
             found.append(f"a {age}-year-old speaks for themselves")
