@@ -134,6 +134,9 @@ ELEVENLABS_VOICES = {
     ("female", "older"): ["jVMsZEw3hfmEAe9OUUtS", "mdpRX5ndZ28fmYwb5P0J"],                  # Nan, Gramma Sherry
 }
 ELEVENLABS_NEUTRAL_VOICE = "SAz9YHcvj6GT2YYXdXww"  # River: gender unknown
+# Audio tags are free text; for some sounds a fuller wording is performed more reliably (tested: plain
+# "groans" often comes out as a sigh, "groans in pain" as a groan).
+ELEVENLABS_TAGS = {"groans": "groans in pain", "panting": "breathing heavily"}
 
 
 def age_group(case: dict) -> str:
@@ -168,7 +171,8 @@ class ElevenLabsVoice:
         """sound (e.g. "coughs") is performed before the words, as an ElevenLabs audio tag."""
         started = time.perf_counter()
         model = self.settings.elevenlabs_tts_model
-        audio = self.client.speech(f"[{sound}] {text}" if sound else text, model, pick_elevenlabs_voice(case))
+        tagged = f"[{ELEVENLABS_TAGS.get(sound, sound)}] {text}" if sound else text
+        audio = self.client.speech(tagged, model, pick_elevenlabs_voice(case))
         return {"audio": audio, "mime": "audio/mpeg", "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": elevenlabs_tts_cost(model, text)}
 

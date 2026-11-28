@@ -35,10 +35,17 @@ class FixedBrain:
 
     def __init__(self):
         self.sound = ""
+        self.reply = "It's mostly at night."
 
     def respond(self, session, question):
-        return ({"emotion": "neutral", "delivery": "", "sound": self.sound, "reply": "It's mostly at night.",
+        return ({"emotion": "neutral", "delivery": "", "sound": self.sound, "reply": self.reply,
                  "revealed_fact_ids": [], "new_details": [], "ending": False}, {}, "mock")
+
+
+REFLUX_CASE = case(fact("r1", "presenting complaint", "Heartburn and burping after meals.", "I keep burping."),
+                   fact("r2", "presenting complaint", "Upper abdominal pain.", "My stomach hurts."))
+KNEE_CASE = case(fact("k1", "presenting complaint", "Knee pain when walking.", "My knee hurts."))
+BREATH_CASE = case(fact("b1", "presenting complaint", "Shortness of breath on exertion.", "I get out of breath."))
 
 
 class AllowedSoundsTest(unittest.TestCase):
@@ -118,11 +125,50 @@ class ElevenLabsSoundTest(unittest.TestCase):
             voice.client = ElevenLabsClient("el-test", base_url=f"http://127.0.0.1:{server.server_port}/v1")
             voice.speak("It's mostly at night.", COUGH_CASE, CALM, "neutral", sound="coughs")
             voice.speak("No, nothing else.", COUGH_CASE, CALM, "neutral")
+            voice.speak("It hurts.", COUGH_CASE, CALM, "neutral", sound="groans")
         finally:
             server.shutdown()
             server.server_close()
         texts = [json.loads(c["body"])["text"] for c in FakeElevenLabs.calls]
-        self.assertEqual(["[coughs] It's mostly at night.", "No, nothing else."], texts)
+        self.assertEqual(["[coughs] It's mostly at night.", "No, nothing else.", "[groans in pain] It hurts."], texts)
+
+
+class OtherSoundsTest(unittest.TestCase):
+    """Beyond the cough: burps, panting and groans follow the same rules."""
+
+    def ask_all(self, the_case, questions, reply="It's mostly at night."):
+        brain = FixedBrain()
+        brain.reply = reply
+        session = PatientSession(the_case, CALM, brain)
+        return [session.ask(q)["sound"] for q in questions]
+
+    def test_main_sound_is_the_first_symptom_with_one(self):
+        from vip.prompts import main_sound
+        self.assertEqual("burps", main_sound(REFLUX_CASE))
+        self.assertEqual("panting", main_sound(BREATH_CASE))
+        self.assertEqual("coughs", main_sound(COUGH_CASE))
+        self.assertEqual("", main_sound(KNEE_CASE))  # pain has a sound, but it does not repeat
+
+    def test_reflux_patient_burps_when_asked_and_every_few_replies(self):
+        sounds = self.ask_all(REFLUX_CASE, ["Any heartburn?", "Fever?", "Weight loss?", "Smoking?", "Alcohol?"])
+        self.assertEqual(["burps", "", "", "", "burps"], sounds)
+
+    def test_pain_groans_only_when_asked_about_it(self):
+        sounds = self.ask_all(KNEE_CASE, ["Hi.", "Any fever?", "Does it hurt to walk?", "Smoking?", "Alcohol?",
+                                          "Sleep?", "Diet?", "Work?"])
+        self.assertEqual(["", "", "groans", "", "", "", "", ""], sounds)
+
+    def test_breathless_patient_pants(self):
+        self.assertEqual("panting", self.ask_all(BREATH_CASE, ["Do you get breathless on the stairs?"])[0])
+
+    def test_no_sound_when_the_answer_is_no(self):
+        self.assertEqual([""], self.ask_all(KNEE_CASE, ["Any chest pain?"], reply="No, no chest pain."))
+
+    def test_main_sound_wins_when_several_fit(self):
+        self.assertEqual(["burps"], self.ask_all(REFLUX_CASE, ["Does the heartburn hurt, is it painful?"]))
+
+    def test_no_trigger_for_a_symptom_the_patient_does_not_have(self):
+        self.assertEqual(["", ""], self.ask_all(KNEE_CASE, ["Do you have a cough?", "Any heartburn?"]))
 
 
 if __name__ == "__main__":

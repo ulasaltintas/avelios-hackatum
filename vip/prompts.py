@@ -23,6 +23,24 @@ SOUND_CUES = {  # sound: words in the case's facts that justify it
 PERSONA_SOUNDS = {"anxious": ["laughs"], "chatty": ["laughs"], "downplayer": ["laughs"]}  # nervous/easy laugh
 SOUNDS = list(SOUND_CUES) + ["sighs", "laughs"]
 
+# The model rarely picks a sound on its own, so code adds them (vip/patient.py PatientSession.usable_sound):
+# 1. When the doctor's question is about a symptom the patient has, they make its sound first
+#    ("Do you have a cough?" -> [coughs] Yeah...), unless they answer no. Checked in this order.
+SOUND_TRIGGERS = {
+    "coughs": r"\bcough",
+    "burps": r"\bburp|\bbelch|\bwind\b|\breflux|\bheartburn|\bindigestion",
+    "panting": r"\bbreath|\bwheez|\bstairs\b",
+    "groans": r"\bpain|\bhurt|\bache|\baching|\bsore\b",
+    "sniffs": r"\bnose\b|\bcold\b|\bflu\b|\bsneez",
+    "clears throat": r"\bthroat|\bvoice\b|\bhoarse",
+    "gasps": r"\bsudden|\bsharp\b",
+}
+# 2. The sound of the patient's MAIN complaint (their first current symptom that has one) also comes back
+#    every few replies on its own. Only these sounds repeat; a groan or a sniff only comes when asked about.
+REPEATING_SOUNDS = ["coughs", "burps", "panting"]
+SOUND_EVERY = 4  # the main sound at least once in every 4 replies
+DENIAL = re.compile(r"^\W*(no|nope|nah|not|never|none)\b", re.IGNORECASE)  # "No, no chest pain."
+
 # Field order matters: the model writes emotion and delivery first, so the voice can start on the
 # reply's first sentence while the rest is still being written (see vip/streaming.py).
 TURN_SCHEMA = {
@@ -95,24 +113,39 @@ def who_you_are(case: dict) -> tuple[str, str]:
 NEGATED = re.compile(r"^\W*(no|not|denies|denied|absence|absent|without|never|nil|negative)\b", re.IGNORECASE)
 
 
+def _current_symptoms(case: dict) -> list[dict]:
+    """Presenting-complaint facts that are not negations ("No cough reported.")."""
+    return [f for f in case["facts"]
+            if f.get("category") == "presenting complaint" and not NEGATED.search(f.get("clinical", ""))]
+
+
 def allowed_sounds(case: dict, persona: dict) -> list[str]:
     """Sounds this patient may make: those their CURRENT symptoms support (presenting-complaint facts, not
     "no cough" negatives or past illnesses), plus a sigh and their personality's sound."""
-    current = [f for f in case["facts"]
-               if f.get("category") == "presenting complaint" and not NEGATED.search(f.get("clinical", ""))]
-    text = " ".join(f"{f.get('clinical', '')} {f.get('lay', '')}" for f in current).lower()
+    text = " ".join(f"{f.get('clinical', '')} {f.get('lay', '')}" for f in _current_symptoms(case)).lower()
     found = [sound for sound, cue in SOUND_CUES.items() if re.search(cue, text)]
     return found + ["sighs"] + PERSONA_SOUNDS.get(persona.get("persona_id", ""), [])
 
 
+def main_sound(case: dict) -> str:
+    """The repeating sound of the patient's main complaint: the first current symptom that has one, or ""."""
+    for fact in _current_symptoms(case):
+        text = f"{fact.get('clinical', '')} {fact.get('lay', '')}".lower()
+        for sound in REPEATING_SOUNDS:
+            if re.search(SOUND_CUES[sound], text):
+                return sound
+    return ""
+
+
 def sounds_block(case: dict, persona: dict) -> str:
     sounds = allowed_sounds(case, persona)
-    cough = ("You really have a cough, so let it show: cough (sound: coughs) every few replies, and always when "
-             "you talk about your cough.\n") if "coughs" in sounds else ""
+    main = main_sound(case)
+    repeat = (f"Your main symptom shows: make the sound \"{main}\" every few replies, and always when you talk "
+              "about it.\n") if main else ""
     return (f"SOUNDS\nYou can make ONE of these sounds just before a reply: {', '.join(sounds)}.\n"
             "Use one only when it really fits the moment (a cough when talking about your cough, a groan when the pain "
             "comes up, a sigh when tired or worried) - most replies have no sound, and never two replies in a row. "
-            f"Put it in the sound field, never in the reply text.\n{cough}")
+            f"Put it in the sound field, never in the reply text.\n{repeat}")
 
 
 def build_system_prompt(case: dict, persona: dict, difficulty: str = "realistic") -> str:

@@ -15,7 +15,8 @@ import uuid
 from .config import Settings, chat_cost
 from .jargon import find_jargon
 from .openai_api import OpenAIClient
-from .prompts import EMOTIONS, GOODBYE_NOTE, TURN_SCHEMA, allowed_sounds, build_system_prompt, memory_note
+from .prompts import (DENIAL, EMOTIONS, GOODBYE_NOTE, SOUND_EVERY, SOUND_TRIGGERS, TURN_SCHEMA, allowed_sounds,
+                      build_system_prompt, main_sound, memory_note)
 
 
 # Questions only the doctor asks. If the model slips into the doctor's role, these sentences are removed.
@@ -79,10 +80,9 @@ _CLOSING = re.compile(
 # tokens; this only stops a runaway reply from making the student wait.
 MAX_TURN_TOKENS = 400
 
-# A patient with a cough coughs before a reply at least once every COUGH_EVERY replies, and whenever the
-# doctor asks about the cough ("cough", "corp" and other near-misses from speech-to-text are not caught).
-COUGH_EVERY = 4
-COUGH_WORDS = re.compile(r"\bcough", re.IGNORECASE)
+# Sounds before a reply (coughs, groans...): which ones a case may make, when the doctor's question triggers
+# one, and which one repeats are set in vip/prompts.py (SOUND_TRIGGERS, REPEATING_SOUNDS, SOUND_EVERY).
+_TRIGGERS = {sound: re.compile(pattern, re.IGNORECASE) for sound, pattern in SOUND_TRIGGERS.items()}
 
 
 def is_goodbye(text: str) -> bool:
@@ -103,6 +103,7 @@ class PatientSession:
         self.difficulty = difficulty
         self.system_prompt = build_system_prompt(case, persona, difficulty)
         self.sounds = allowed_sounds(case, persona)  # e.g. a cough only if this case has a cough
+        self.main_sound = main_sound(case)           # repeats every few replies, e.g. "coughs"; or ""
         self.closing = False            # this turn answers the doctor's goodbye
         self.ended = False              # the consultation is over: no more questions
         self.history: list[dict] = []   # {"role": "doctor"|"patient", "text", "emotion"?}
@@ -116,20 +117,25 @@ class PatientSession:
     def fact_ids(self) -> set[str]:
         return {f["id"] for f in self.case["facts"]}
 
-    def usable_sound(self, sound, question: str = "") -> str:
-        """The sound to make before this reply, or "": only from this case's list, never two replies in a row.
-
-        The model rarely picks one on its own, so a patient with a cough coughs whenever the doctor asks about
-        it, and otherwise at least once every few replies (COUGH_EVERY)."""
+    def usable_sound(self, sound, question: str = "", reply: str = "") -> str:
+        """The sound to make before this reply, or "". sound is the model's pick; reply is (the start of) the
+        answer. The model rarely picks one, so code adds them:
+        1. the doctor asks about a symptom the patient has: its sound ("Do you have a cough?" -> coughs),
+           unless the patient answers no;
+        2. the main complaint's sound (main_sound) comes back at least once every SOUND_EVERY replies;
+        3. otherwise the model's pick, if this case allows it and the last reply had no sound."""
         sound = str(sound or "").strip().lower()
-        replies = [t for t in self.history if t["role"] == "patient"]
         if sound not in self.sounds:
             sound = ""
-        if "coughs" in self.sounds:
-            asked = bool(COUGH_WORDS.search(question))
-            recent = [t.get("sound") for t in replies[-(COUGH_EVERY - 1):]]
-            if asked or (len(replies) >= COUGH_EVERY - 1 and "coughs" not in recent and not sound):
-                return "coughs"  # also right after another sound: the doctor asked about the cough
+        replies = [t for t in self.history if t["role"] == "patient"]
+        if not DENIAL.search(reply):
+            order = [self.main_sound] + [s for s in _TRIGGERS if s != self.main_sound] if self.main_sound else _TRIGGERS
+            for candidate in order:
+                if candidate in self.sounds and _TRIGGERS[candidate].search(question):
+                    return candidate  # even right after another sound: the doctor asked about it
+        if self.main_sound and not sound and len(replies) >= SOUND_EVERY - 1:
+            if self.main_sound not in [t.get("sound") for t in replies[-(SOUND_EVERY - 1):]]:
+                return self.main_sound
         if sound and replies and replies[-1].get("sound"):
             return ""
         return sound
@@ -164,7 +170,7 @@ class PatientSession:
             "Sorry... what would you like to know?" if raw_reply else "Sorry, could you say that again?")
         reply = mark_repeat(reply, [t["text"] for t in self.history if t["role"] == "patient"])
         emotion = result.get("emotion") if result.get("emotion") in EMOTIONS else "neutral"
-        sound = "" if self.closing else self.usable_sound(result.get("sound"), question)
+        sound = "" if self.closing else self.usable_sound(result.get("sound"), question, reply)
         tagged = [i for i in result.get("revealed_fact_ids", []) if i in self.fact_ids]
         ids = list(dict.fromkeys(tagged + facts_restated(reply, self.case["facts"])))
         newly = [i for i in dict.fromkeys(ids) if i not in self.revealed]
