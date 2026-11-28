@@ -446,3 +446,14 @@ class TrySayingTests(unittest.TestCase):
         self.assertEqual(text, without_example(text, ""))
         only = "Try asking, 'What worries you most?'"
         self.assertEqual(only, without_example(only, "What worries you most?"))  # never left empty
+
+    def test_quotes_with_apostrophes_or_several_sentences_are_removed(self):
+        from feedback.written import without_example
+        hi = "Hi, I'm Alex, one of the medical students. How can I help you today?"
+        text = f"You didn't greet the patient. Next time, start with something like, '{hi}'. It builds rapport."
+        self.assertEqual("You didn't greet the patient. It builds rapport.", without_example(text, hi))
+        cough = "Can you describe the cough? Is it dry, or are you bringing up any mucus?"
+        text = f"You missed the cough's features. Next time, you could ask, “{cough}”"
+        self.assertEqual("You missed the cough's features.", without_example(text, cough))
+        other = "You didn't ask about the patient's worries. Next time, ask: 'What worries you?'"
+        self.assertEqual(other, without_example(other, "Have you noticed any changes in your breathing?"))
