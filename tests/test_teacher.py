@@ -110,7 +110,7 @@ class ConstructorTests(unittest.TestCase):
         self.assertTrue(all(c["ok"] for c in checks if "diagnosis" in c["text"]), checks)
         self.assertIn("Hidden diagnosis: the patient never names type 2 diabetes", " ".join(c["text"] for c in checks))
         system = build_system_prompt(clean, list_personas()["anxious"])
-        self.assertIn("You do not know your\n   diagnosis and never guess one.", system)
+        self.assertIn("You do not know your diagnosis and never guess one.", system)
         # a draft that gives it away is flagged, either as a past illness or as "my diabetes" (Michael Weber's bug)
         _, checks, _ = teacher.draft(Writer([fact("t2dm", "past medical history", "Type 2 diabetes",
                                                   "I have type 2 diabetes.")]), "gpt-4o-mini", prompt)
