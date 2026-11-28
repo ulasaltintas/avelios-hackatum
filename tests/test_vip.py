@@ -19,6 +19,10 @@ from dataclasses import replace
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+import os  # noqa: E402
+# Traces from tests go to a throwaway file, never into logs/traces.jsonl (set before any call is made).
+os.environ["VIP_TRACE_PATH"] = str(Path(tempfile.gettempdir()) / "vip-test-traces.jsonl")
+
 from vip.cases import list_cases, list_personas, validate_case
 from vip.config import ROOT, get_settings
 from vip.feedback import coverage

@@ -6,13 +6,40 @@ and speech.
 """
 from __future__ import annotations
 
+import contextlib
 import http.client
 import json
 import re
+import sys
 import threading
 import time
 import uuid
+from pathlib import Path
 from urllib.parse import urlsplit
+
+from .config import stt_cost, tts_cost
+
+try:  # tracing.py lives in the project root: every call below is logged to logs/traces.jsonl
+    import tracing
+except ImportError:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    try:
+        import tracing
+    except ImportError:  # never let a missing trace file stop the patient
+        tracing = None
+
+
+def trace_context(session_id=None, **tags):
+    """Tag the calls made inside this block (in this thread) with a session and labels, e.g. the case."""
+    return tracing.trace_context(session_id, **tags) if tracing is not None else contextlib.nullcontext()
+
+
+def _trace(**fields) -> None:
+    if tracing is not None:
+        try:
+            tracing.record(**fields)
+        except Exception as err:  # noqa: BLE001 - logging must never break a call
+            print(f"[tracing] could not record a call: {err}", file=sys.stderr)
 
 # Timeouts, resets and cut-off answers; turned into OpenAIError so callers' fallbacks run.
 NETWORK_ERRORS = (TimeoutError, ConnectionError, http.client.HTTPException, OSError)
@@ -184,18 +211,27 @@ class OpenAIClient:
                 "json_schema": {"name": schema_name, "strict": True, "schema": schema},
             },
         }
+        start, reply, usage, error = time.perf_counter(), "", {}, None
         try:
-            data = json.loads(self._post_json("chat/completions", payload))
-            message = data["choices"][0]["message"]
-        except (ValueError, KeyError, IndexError, TypeError) as err:
-            raise OpenAIError(f"OpenAI sent an unexpected answer: {err}") from None
-        if message.get("refusal"):
-            raise OpenAIError(f"Model refused: {message['refusal']}")
-        try:
-            parsed = json.loads(message["content"])
-        except (TypeError, ValueError) as err:
-            raise OpenAIError(f"Model did not return valid JSON: {message.get('content')!r}") from err
-        return parsed, data.get("usage", {})
+            try:
+                data = json.loads(self._post_json("chat/completions", payload))
+                message = data["choices"][0]["message"]
+            except (ValueError, KeyError, IndexError, TypeError) as err:
+                raise OpenAIError(f"OpenAI sent an unexpected answer: {err}") from None
+            reply, usage = message.get("content") or "", data.get("usage") or {}
+            if message.get("refusal"):
+                raise OpenAIError(f"Model refused: {message['refusal']}")
+            try:
+                parsed = json.loads(message["content"])
+            except (TypeError, ValueError) as err:
+                raise OpenAIError(f"Model did not return valid JSON: {message.get('content')!r}") from err
+            return parsed, usage
+        except Exception as err:
+            error = f"{type(err).__name__}: {err}"
+            raise
+        finally:
+            _trace(kind="chat", model=model, start=start, messages=messages, reply=reply, usage=usage,
+                   error=error, tags={"call": schema_name})
 
     def chat_json_stream(self, model: str, messages: list[dict], schema_name: str, schema: dict,
                          temperature: float = 0.7, on_text=None, max_tokens: int | None = None) -> tuple[dict, dict]:
@@ -207,34 +243,44 @@ class OpenAIClient:
             "response_format": {"type": "json_schema",
                                 "json_schema": {"name": schema_name, "strict": True, "schema": schema}},
         }
-        text, usage = "", {}
+        text, usage, error, first = "", {}, None, None
+        start = time.perf_counter()
         try:
-            with self._open("chat/completions", json.dumps(payload).encode("utf-8"), "application/json") as response:
-                for raw in response:
-                    line = raw.decode("utf-8", "replace").strip()
-                    if not line.startswith("data:"):
-                        continue
-                    data = line[5:].strip()
-                    if data == "[DONE]":
-                        break
-                    chunk = json.loads(data)
-                    usage = chunk.get("usage") or usage
-                    for choice in chunk.get("choices", []):
-                        delta = choice.get("delta") or {}
-                        if delta.get("refusal"):
-                            raise OpenAIError(f"Model refused: {delta['refusal']}")
-                        if delta.get("content"):
-                            text += delta["content"]
-                            if on_text:
-                                on_text(text)
-        except NETWORK_ERRORS as err:
-            raise OpenAIError(f"The connection to OpenAI broke off mid-answer: {err or type(err).__name__}") from None
-        except (ValueError, AttributeError) as err:
-            raise OpenAIError(f"OpenAI sent a garbled stream: {err}") from None
-        try:
-            return json.loads(text), usage
-        except ValueError as err:
-            raise OpenAIError(f"Model did not return valid JSON: {text[:200]!r}") from err
+            try:
+                with self._open("chat/completions", json.dumps(payload).encode("utf-8"), "application/json") as response:
+                    for raw in response:
+                        line = raw.decode("utf-8", "replace").strip()
+                        if not line.startswith("data:"):
+                            continue
+                        data = line[5:].strip()
+                        if data == "[DONE]":
+                            break
+                        chunk = json.loads(data)
+                        usage = chunk.get("usage") or usage
+                        for choice in chunk.get("choices", []):
+                            delta = choice.get("delta") or {}
+                            if delta.get("refusal"):
+                                raise OpenAIError(f"Model refused: {delta['refusal']}")
+                            if delta.get("content"):
+                                if first is None:
+                                    first = time.perf_counter() - start
+                                text += delta["content"]
+                                if on_text:
+                                    on_text(text)
+            except NETWORK_ERRORS as err:
+                raise OpenAIError(f"The connection to OpenAI broke off mid-answer: {err or type(err).__name__}") from None
+            except (ValueError, AttributeError) as err:
+                raise OpenAIError(f"OpenAI sent a garbled stream: {err}") from None
+            try:
+                return json.loads(text), usage
+            except ValueError as err:
+                raise OpenAIError(f"Model did not return valid JSON: {text[:200]!r}") from err
+        except Exception as err:
+            error = f"{type(err).__name__}: {err}"
+            raise
+        finally:
+            _trace(kind="chat", model=model, start=start, messages=messages, reply=text, usage=usage,
+                   first_token_s=first, error=error, tags={"call": schema_name, "stream": True})
 
     def transcribe(self, audio: bytes, filename: str, model: str, prompt: str | None = None,
                    language: str = "en") -> str:
@@ -252,15 +298,32 @@ class OpenAIClient:
             f"Content-Type: application/octet-stream\r\n\r\n".encode() + audio + b"\r\n"
         )
         parts.append(f"--{boundary}--\r\n".encode())
-        raw = self._post("audio/transcriptions", b"".join(parts), f"multipart/form-data; boundary={boundary}")
+        start, text, error = time.perf_counter(), "", None
         try:
-            return str(json.loads(raw).get("text", "")).strip()
-        except (ValueError, AttributeError) as err:
-            raise OpenAIError(f"OpenAI sent an unexpected transcription: {err}") from None
+            raw = self._post("audio/transcriptions", b"".join(parts), f"multipart/form-data; boundary={boundary}")
+            try:
+                text = str(json.loads(raw).get("text", "")).strip()
+            except (ValueError, AttributeError) as err:
+                raise OpenAIError(f"OpenAI sent an unexpected transcription: {err}") from None
+            return text
+        except Exception as err:
+            error = f"{type(err).__name__}: {err}"
+            raise
+        finally:
+            _trace(kind="transcription", model=model, start=start, reply=text, error=error,
+                   cost_usd=stt_cost(model, text) if text else None, tags={"audio_bytes": len(audio)})
 
     def speech(self, text: str, model: str, voice: str, instructions: str | None = None,
                response_format: str = "mp3") -> bytes:
         payload = {"model": model, "voice": voice, "input": text, "response_format": response_format}
         if instructions:
             payload["instructions"] = instructions
-        return self._post_json("audio/speech", payload)
+        start, error = time.perf_counter(), None
+        try:
+            return self._post_json("audio/speech", payload)
+        except Exception as err:
+            error = f"{type(err).__name__}: {err}"
+            raise
+        finally:  # the spoken text and how it was asked to sound; the audio itself is not logged
+            _trace(kind="speech", model=model, start=start, messages=[{"role": "instructions", "content": instructions}],
+                   reply=text, error=error, cost_usd=None if error else tts_cost(model, text), tags={"voice": voice})

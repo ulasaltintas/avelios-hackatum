@@ -26,7 +26,7 @@ from .config import ROOT, Settings, get_settings
 from .feedback import assess_coverage, coverage, llm_feedback
 from .prompts import DIFFICULTY
 from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pick_identity
-from .openai_api import OpenAIClient, OpenAIError
+from .openai_api import OpenAIClient, OpenAIError, trace_context
 from .patient import DOCTOR_QUESTIONS, PatientSession, make_brain
 from .prompts import EMOTIONS
 from .streaming import first_sentence, partial_field
@@ -41,6 +41,12 @@ SESSION_TTL = 3 * 3600
 # The React onboarding's personality ids that differ from the persona files.
 PERSONA_ALIASES = {"downplaying": "downplayer"}
 TURN_TIMEOUT = 200  # seconds; longer than one voice/chat call including its retries
+
+
+def _traced(session: PatientSession):
+    """Calls for this consultation are logged to logs/traces.jsonl with its session, case and personality."""
+    return trace_context(session.id, app="vip", case=session.case["case_id"], persona=session.persona["persona_id"],
+                         difficulty=session.difficulty)
 
 
 def _msg(err: BaseException) -> str:
@@ -76,6 +82,10 @@ class App:
         return pick_identity(specialty, self.rng)
 
     def new_patient(self, specialty: str, identity: dict | None) -> dict:
+        with trace_context(None, app="vip", step="generate_patient", specialty=specialty):
+            return self._new_patient(specialty, identity)
+
+    def _new_patient(self, specialty: str, identity: dict | None) -> dict:
         try:
             if self.client is None:
                 case = mock_case(list(self.cases.values()), self.rng, identity)
@@ -269,6 +279,10 @@ class App:
     def turn(self, body: dict) -> dict:
         """One turn, answered in one piece (used by the tests and simple clients)."""
         session = self._open(self._session(body))
+        with _traced(session):
+            return self._turn(session, body)
+
+    def _turn(self, session: PatientSession, body: dict) -> dict:
         started, timings = time.perf_counter(), {}
         text, cost = self._hear(session, body, timings)
         answer = session.ask(text)
@@ -288,7 +302,8 @@ class App:
         """
         session = self._open(self._session(body))
         started, timings = time.perf_counter(), {}
-        text, cost = self._hear(session, body, timings)
+        with _traced(session):
+            text, cost = self._hear(session, body, timings)
         start()
         write({"type": "transcript", "text": text})
         want_voice = bool(self.voice and body.get("speak", True))
@@ -302,7 +317,8 @@ class App:
             if cancelled.is_set():
                 return  # nobody will hear it: don't spend on it
             try:
-                spoken = self.voice.speak(words, session.case, session.persona, emotion, delivery)
+                with _traced(session):
+                    spoken = self.voice.speak(words, session.case, session.persona, emotion, delivery)
                 events.put(("audio", seq, words, emotion, spoken))
             except Exception as err:  # noqa: BLE001 - reported to the browser below
                 events.put(("error", err))
@@ -325,7 +341,8 @@ class App:
 
         def think() -> None:
             try:
-                answer = session.ask(text, on_text if (want_voice or want_text) else None)
+                with _traced(session):
+                    answer = session.ask(text, on_text if (want_voice or want_text) else None)
             except Exception as err:  # noqa: BLE001
                 events.put(("error", err))
                 return
@@ -395,6 +412,10 @@ class App:
 
     def end(self, body: dict) -> dict:
         session = self._session(body)
+        with _traced(session):
+            return self._end(session)
+
+    def _end(self, session: PatientSession) -> dict:
         case = session.case
         history, revealed = session.snapshot()
         result = {"coverage": coverage(case, revealed), "coverage_method": "live",
