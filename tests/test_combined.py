@@ -20,6 +20,7 @@ from vip.voice import _gender, voice_instructions
 sys.path.insert(0, str(ROOT / "scripts"))
 import extract_cases  # noqa: E402
 import check_cases  # noqa: E402
+import symptom_probes  # noqa: E402
 import fill_missing  # noqa: E402
 
 from test_vip import FakeOpenAI, get, post, post_stream, start  # noqa: E402
@@ -238,6 +239,33 @@ class TracingTests(unittest.TestCase):
         chat = next(r for r in rows if r["kind"] == "chat")
         self.assertEqual("system", chat["messages"][0]["role"])  # the full prompt, as before
         self.assertIn("left side", chat["reply"])
+
+
+class SymptomReferenceTests(unittest.TestCase):
+    """reference/textbook_symptoms.json: MedlinePlus symptom lists (scripts/fetch_symptoms.py)."""
+
+    def test_reference_is_sourced_and_points_at_real_cases(self):
+        ref = json.loads((ROOT / "reference" / "textbook_symptoms.json").read_text())
+        self.assertGreaterEqual(len(ref["conditions"]), 25)
+        for name, c in ref["conditions"].items():
+            self.assertTrue(c["url"].startswith("https://medlineplus.gov/"), name)
+            self.assertTrue(c["symptoms"], name)
+            for s in c["symptoms"]:
+                self.assertTrue(s["source_text"] and s["ask"].endswith("?"), (name, s))
+            for cid in c["case_ids"]:
+                self.assertIn(cid, DATASET)
+
+    def test_symptom_status_and_answer_reading(self):
+        case = {"facts": [
+            {"category": "presenting complaint", "clinical": "Shortness of breath on exertion", "lay": "I get out of breath."},
+            {"category": "negatives", "clinical": "No hemoptysis", "lay": "No blood."}]}
+        breath = r"short(ness)? of breath|out of breath"
+        self.assertEqual("present", symptom_probes.fact_status(case, breath))
+        self.assertEqual("denied", symptom_probes.fact_status(case, r"ha?emoptysis"))
+        self.assertEqual("absent", symptom_probes.fact_status(case, r"wheez"))
+        for reply, want in [("No, not that I've noticed.", "no"), ("Yeah, a bit when I walk.", "yes"),
+                            ("Um... I'm not sure, maybe?", "unclear"), ("Nope.", "no"), ("I have, yes.", "yes")]:
+            self.assertEqual(want, symptom_probes.classify(reply), reply)
 
 
 class PipelineTests(unittest.TestCase):

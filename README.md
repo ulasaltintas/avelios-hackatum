@@ -160,6 +160,8 @@ With an API key you also get written feedback with the structured history you to
 | `python scripts/extract_cases.py --source primock57` | Creates quote-checked case files in `cases/<dataset>/` (only the ones not done yet; `--overwrite` redoes them) | ~$0.0015 each |
 | `python scripts/fill_missing.py` | Fills a missing age, sex, occupation or allergy default (marked as generated, never medical facts) | free |
 | `python scripts/spend.py` | How much of the API budget the logs show as spent, and the student's wait per turn | free |
+| `python scripts/fetch_symptoms.py` | Textbook symptom lists for 30 conditions (175 cases) from MedlinePlus, each phrase checked word for word against the page -> `reference/textbook_symptoms.json` | free |
+| `python scripts/symptom_probes.py` (`--run --limit 20`) | Asks the patient about each textbook symptom: does it invent symptoms its case doesn't have, contradict its case, or hide real ones? | free plan; `--run` ~$0.002 per case |
 | `python tracing.py` | Every OpenAI call (patient turns, voice, transcription, feedback, generation, extraction) is traced to `logs/traces.jsonl` with its session, case, personality, full prompt, reply, tokens, cost and time; this prints spend and latency by kind and model | free |
 | `python scripts/replay_test.py --case chest_pain_marcus` | Asks the patient the real doctor's questions from CAR0001 and reports contradictions, invented facts, over-sharing, jargon and latency to `reports/` | ~$0.05 |
 | `python scripts/replay_test.py --all-generated --limit 5` | Same for several generated cases | ~$0.1-0.3 |

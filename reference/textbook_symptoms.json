@@ -1,0 +1,1382 @@
+{
+  "source": "MedlinePlus, U.S. National Library of Medicine (https://medlineplus.gov), public domain",
+  "retrieved": "2026-11-28",
+  "note": "source_text is copied word for word from the page at url (checked by scripts/fetch_symptoms.py). ask and match are ours, for testing: a doctor's question and a pattern to find the symptom in a case.",
+  "conditions": {
+    "Pulmonary embolism": {
+      "url": "https://medlineplus.gov/pulmonaryembolism.html",
+      "page_title": "Pulmonary Embolism",
+      "diagnosis_pattern": "pulmonary embol",
+      "case_ids": [
+        "PM57_day4_consultation03",
+        "RES0001",
+        "RES0009",
+        "RES0013",
+        "RES0101",
+        "RES0140",
+        "RES0149",
+        "RES0166",
+        "RES0171"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Rapid breathing",
+          "concept": "fast_breathing",
+          "ask": "Have you been breathing faster than usual?",
+          "match": "rapid breathing|breathing (fast|quick)|tachypn"
+        },
+        {
+          "source_text": "Chest pain or discomfort, which usually gets worse when you cough or take a deep breath",
+          "concept": "chest_pain",
+          "ask": "Have you had any chest pain?",
+          "match": "chest (pain|discomfort|hurts?)|pain in (my|the|your) chest"
+        },
+        {
+          "source_text": "Increased heart rate",
+          "concept": "racing_heart",
+          "ask": "Have you noticed your heart racing or pounding?",
+          "match": "heart rate|racing|palpitat|pounding|tachycard|heart (is |was )?(beating )?fast"
+        },
+        {
+          "source_text": "Coughing up blood",
+          "concept": "coughing_blood",
+          "ask": "Have you coughed up any blood?",
+          "match": "cough\\w* up (any )?blood|blood in (my|the|your) (sputum|phlegm|mucus)|ha?emoptysis|blood-?stained|bloody (sputum|phlegm)|streaks? of blood"
+        },
+        {
+          "source_text": "lightheadedness, or fainting",
+          "concept": "lightheaded",
+          "ask": "Have you felt lightheaded or fainted?",
+          "match": "light-?headed|faint|passed out|blacked out"
+        }
+      ]
+    },
+    "Pulmonary fibrosis": {
+      "url": "https://medlineplus.gov/pulmonaryfibrosis.html",
+      "page_title": "Pulmonary Fibrosis",
+      "diagnosis_pattern": "pulmonary fibrosis",
+      "case_ids": [
+        "RES0016",
+        "RES0017"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "A dry, hacking cough that doesn't get better",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Weight loss for no known reason",
+          "concept": "weight_loss",
+          "ask": "Have you lost any weight without trying?",
+          "match": "weight loss|lost (some |any |a lot of )?weight|losing weight"
+        },
+        {
+          "source_text": "Aching muscles and joints",
+          "concept": "joint_pain",
+          "ask": "Have you had any aches in your muscles or joints?",
+          "match": "joint|arthr|ache|aching"
+        }
+      ]
+    },
+    "Lung cancer": {
+      "url": "https://medlineplus.gov/lungcancer.html",
+      "page_title": "Lung Cancer",
+      "diagnosis_pattern": "lung cancer|lung tumou?r",
+      "case_ids": [
+        "ACMQ029",
+        "ACMQ092",
+        "RES0076",
+        "RES0130",
+        "RES0179"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Chest pain or discomfort",
+          "concept": "chest_pain",
+          "ask": "Have you had any chest pain?",
+          "match": "chest (pain|discomfort|hurts?)|pain in (my|the|your) chest"
+        },
+        {
+          "source_text": "A cough that doesn't go away or gets worse over time",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Coughing up blood",
+          "concept": "coughing_blood",
+          "ask": "Have you coughed up any blood?",
+          "match": "cough\\w* up (any )?blood|blood in (my|the|your) (sputum|phlegm|mucus)|ha?emoptysis|blood-?stained|bloody (sputum|phlegm)|streaks? of blood"
+        },
+        {
+          "source_text": "Trouble breathing",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Wheezing",
+          "concept": "wheeze",
+          "ask": "Have you noticed any wheezing?",
+          "match": "wheez|whistl"
+        },
+        {
+          "source_text": "Hoarseness",
+          "concept": "hoarse_voice",
+          "ask": "Has your voice been hoarse?",
+          "match": "hoarse|voice"
+        },
+        {
+          "source_text": "Loss of appetite",
+          "concept": "appetite",
+          "ask": "Have you lost your appetite?",
+          "match": "appetite"
+        },
+        {
+          "source_text": "Weight loss for no known reason",
+          "concept": "weight_loss",
+          "ask": "Have you lost any weight without trying?",
+          "match": "weight loss|lost (some |any |a lot of )?weight|losing weight"
+        },
+        {
+          "source_text": "Feeling very tired",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Trouble swallowing",
+          "concept": "swallowing",
+          "ask": "Have you had any trouble swallowing?",
+          "match": "swallow|dysphag"
+        }
+      ]
+    },
+    "Tuberculosis": {
+      "url": "https://medlineplus.gov/tuberculosis.html",
+      "page_title": "Tuberculosis",
+      "diagnosis_pattern": "tuberculosis",
+      "case_ids": [
+        "ACMQ093",
+        "RES0015",
+        "RES0039",
+        "RES0090",
+        "RES0102",
+        "RES0117",
+        "RES0152",
+        "RES0182"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Chills and fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        },
+        {
+          "source_text": "Night sweats",
+          "concept": "night_sweats",
+          "ask": "Have you had any night sweats?",
+          "match": "sweat"
+        },
+        {
+          "source_text": "Losing weight without trying",
+          "concept": "weight_loss",
+          "ask": "Have you lost any weight without trying?",
+          "match": "weight loss|lost (some |any |a lot of )?weight|losing weight"
+        },
+        {
+          "source_text": "Loss of appetite",
+          "concept": "appetite",
+          "ask": "Have you lost your appetite?",
+          "match": "appetite"
+        },
+        {
+          "source_text": "Weakness or fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "A cough that lasts longer than 3 weeks",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Coughing up blood or sputum",
+          "concept": "coughing_blood",
+          "ask": "Have you coughed up any blood?",
+          "match": "cough\\w* up (any )?blood|blood in (my|the|your) (sputum|phlegm|mucus)|ha?emoptysis|blood-?stained|bloody (sputum|phlegm)|streaks? of blood"
+        },
+        {
+          "source_text": "Chest pain",
+          "concept": "chest_pain",
+          "ask": "Have you had any chest pain?",
+          "match": "chest (pain|discomfort|hurts?)|pain in (my|the|your) chest"
+        }
+      ]
+    },
+    "Pneumonia": {
+      "url": "https://medlineplus.gov/pneumonia.html",
+      "page_title": "Pneumonia",
+      "diagnosis_pattern": "pneumonia|lrti",
+      "case_ids": [
+        "ACMQ078",
+        "ACMQ156",
+        "ACMQ199",
+        "PM57_day2_consultation04",
+        "RES0008",
+        "RES0012",
+        "RES0037",
+        "RES0066",
+        "RES0071",
+        "RES0093",
+        "RES0104",
+        "RES0110",
+        "RES0120",
+        "RES0134",
+        "RES0136",
+        "RES0154",
+        "RES0167",
+        "RES0210"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        },
+        {
+          "source_text": "Chills",
+          "concept": "chills",
+          "ask": "Have you had any chills or shivers?",
+          "match": "chill|shiver|rigor"
+        },
+        {
+          "source_text": "Cough, usually with phlegm",
+          "concept": "phlegm",
+          "ask": "When you cough, does anything come up, like phlegm?",
+          "match": "phlegm|sputum|mucus|productive|bringing (anything |stuff )?up|coughing (anything |stuff )?up"
+        },
+        {
+          "source_text": "Shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Chest pain when you breathe or cough",
+          "concept": "chest_pain",
+          "ask": "Have you had any chest pain?",
+          "match": "chest (pain|discomfort|hurts?)|pain in (my|the|your) chest"
+        },
+        {
+          "source_text": "Nausea and/or vomiting",
+          "concept": "vomiting",
+          "ask": "Have you been vomiting?",
+          "match": "vomit|throw\\w* up|threw up|being sick"
+        },
+        {
+          "source_text": "Diarrhea",
+          "concept": "diarrhoea",
+          "ask": "Have you had any diarrhoea?",
+          "match": "diarrh|loose (stool|bowel|motion)|runny stool"
+        }
+      ]
+    },
+    "COPD": {
+      "url": "https://medlineplus.gov/copd.html",
+      "page_title": "COPD",
+      "diagnosis_pattern": "copd|chronic obstructive|chronic bronchitis",
+      "case_ids": [
+        "ACMQ110",
+        "ACMQ117",
+        "ACMQ186",
+        "RES0005",
+        "RES0006",
+        "RES0030",
+        "RES0032",
+        "RES0047",
+        "RES0050",
+        "RES0054",
+        "RES0055",
+        "RES0080",
+        "RES0089",
+        "RES0096",
+        "RES0105",
+        "RES0114",
+        "RES0126",
+        "RES0132",
+        "RES0138",
+        "RES0147",
+        "RES0155",
+        "RES0159",
+        "RES0189",
+        "RES0192",
+        "RES0200",
+        "RES0206"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Frequent coughing or a cough that produces a lot of mucus",
+          "concept": "phlegm",
+          "ask": "When you cough, does anything come up, like phlegm?",
+          "match": "phlegm|sputum|mucus|productive|bringing (anything |stuff )?up|coughing (anything |stuff )?up"
+        },
+        {
+          "source_text": "Wheezing or a whistling or squeaky sound when you breathe",
+          "concept": "wheeze",
+          "ask": "Have you noticed any wheezing?",
+          "match": "wheez|whistl"
+        },
+        {
+          "source_text": "Shortness of breath, especially with physical activity",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Tightness in your chest",
+          "concept": "chest_tightness",
+          "ask": "Does your chest feel tight?",
+          "match": "tight"
+        },
+        {
+          "source_text": "Fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        }
+      ]
+    },
+    "Asthma": {
+      "url": "https://medlineplus.gov/asthma.html",
+      "page_title": "Asthma",
+      "diagnosis_pattern": "asthma|bronchoconstriction",
+      "case_ids": [
+        "ACMQ045",
+        "PM57_day3_consultation04",
+        "PM57_day4_consultation04",
+        "PM57_day4_consultation09",
+        "PM57_day5_consultation08",
+        "RES0007",
+        "RES0014",
+        "RES0033",
+        "RES0035",
+        "RES0038",
+        "RES0086",
+        "RES0098",
+        "RES0124",
+        "RES0162",
+        "RES0176",
+        "RES0197",
+        "RES0216"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Chest tightness",
+          "concept": "chest_tightness",
+          "ask": "Does your chest feel tight?",
+          "match": "tight"
+        },
+        {
+          "source_text": "Coughing, especially at night or early morning",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Wheezing",
+          "concept": "wheeze",
+          "ask": "Have you noticed any wheezing?",
+          "match": "wheez|whistl"
+        }
+      ]
+    },
+    "Common cold": {
+      "url": "https://medlineplus.gov/commoncold.html",
+      "page_title": "Common Cold",
+      "diagnosis_pattern": "common cold|upper respiratory|viral rhinitis|viral respiratory",
+      "case_ids": [
+        "PM57_day1_consultation04",
+        "PM57_day1_consultation07",
+        "PM57_day1_consultation14",
+        "PM57_day3_consultation08",
+        "PM57_day4_consultation07",
+        "RES0036",
+        "RES0057",
+        "RES0059",
+        "RES0060",
+        "RES0062",
+        "RES0069",
+        "RES0070",
+        "RES0079",
+        "RES0083",
+        "RES0091",
+        "RES0109",
+        "RES0118",
+        "RES0131",
+        "RES0139",
+        "RES0143",
+        "RES0146",
+        "RES0148",
+        "RES0151",
+        "RES0165",
+        "RES0184",
+        "RES0185",
+        "RES0198",
+        "RES0204",
+        "RES0211",
+        "RES0214"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Sneezing",
+          "concept": "sneezing",
+          "ask": "Have you been sneezing?",
+          "match": "sneez"
+        },
+        {
+          "source_text": "Stuffy nose (congestion)",
+          "concept": "blocked_nose",
+          "ask": "Is your nose blocked or stuffy?",
+          "match": "stuffy|blocked|congest|clogged|bunged"
+        },
+        {
+          "source_text": "Runny nose",
+          "concept": "runny_nose",
+          "ask": "Have you had a runny nose?",
+          "match": "runny nose|rhinorr|nose (is |has been )?running"
+        },
+        {
+          "source_text": "Sore throat",
+          "concept": "sore_throat",
+          "ask": "Have you had a sore throat?",
+          "match": "sore throat|throat (is |feels |was )?(sore|scratchy|hurts|painful)|pharyng"
+        },
+        {
+          "source_text": "Coughing",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Headache",
+          "concept": "headache",
+          "ask": "Have you had any headaches?",
+          "match": "headache|head (hurts|ache)|migraine"
+        }
+      ]
+    },
+    "Sinusitis": {
+      "url": "https://medlineplus.gov/sinusitis.html",
+      "page_title": "Sinusitis",
+      "diagnosis_pattern": "sinusitis|sinus infection",
+      "case_ids": [
+        "RES0068",
+        "RES0073",
+        "RES0122",
+        "RES0161",
+        "RES0163",
+        "RES0168",
+        "RES0191"
+      ],
+      "symptoms": [
+        {
+          "source_text": "fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        },
+        {
+          "source_text": "fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "cough",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "congestion",
+          "concept": "blocked_nose",
+          "ask": "Is your nose blocked or stuffy?",
+          "match": "stuffy|blocked|congest|clogged|bunged"
+        },
+        {
+          "source_text": "postnasal drip",
+          "concept": "postnasal_drip",
+          "ask": "Do you feel mucus dripping down the back of your throat?",
+          "match": "post-?nasal|back of (my|the|your) throat"
+        }
+      ]
+    },
+    "Hay fever": {
+      "url": "https://medlineplus.gov/hayfever.html",
+      "page_title": "Hay Fever",
+      "diagnosis_pattern": "allergic rhinitis",
+      "case_ids": [
+        "RES0127"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Sneezing",
+          "concept": "sneezing",
+          "ask": "Have you been sneezing?",
+          "match": "sneez"
+        },
+        {
+          "source_text": "runny or clogged nose",
+          "concept": "runny_nose",
+          "ask": "Have you had a runny nose?",
+          "match": "runny nose|rhinorr|nose (is |has been )?running"
+        },
+        {
+          "source_text": "Coughing and postnasal drip",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Itching eyes, nose and throat",
+          "concept": "itchy_eyes",
+          "ask": "Have your eyes been itchy or watery?",
+          "match": "eyes? (are |is |been )?(itchy|watering|watery|red)|itch\\w* eyes|watery eyes"
+        },
+        {
+          "source_text": "Red and watery eyes",
+          "concept": "itchy_eyes",
+          "ask": "Have your eyes been itchy or watery?",
+          "match": "eyes? (are |is |been )?(itchy|watering|watery|red)|itch\\w* eyes|watery eyes"
+        }
+      ]
+    },
+    "Infectious mononucleosis": {
+      "url": "https://medlineplus.gov/infectiousmononucleosis.html",
+      "page_title": "Infectious Mononucleosis",
+      "diagnosis_pattern": "mononucleosis",
+      "case_ids": [
+        "RES0100"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Extreme fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        },
+        {
+          "source_text": "Sore throat",
+          "concept": "sore_throat",
+          "ask": "Have you had a sore throat?",
+          "match": "sore throat|throat (is |feels |was )?(sore|scratchy|hurts|painful)|pharyng"
+        },
+        {
+          "source_text": "Head and body aches",
+          "concept": "headache",
+          "ask": "Have you had any headaches?",
+          "match": "headache|head (hurts|ache)|migraine"
+        },
+        {
+          "source_text": "Swollen lymph glands in your neck and armpits",
+          "concept": "swollen_glands",
+          "ask": "Have you noticed any swollen glands?",
+          "match": "gland|lymph"
+        },
+        {
+          "source_text": "Rash",
+          "concept": "rash",
+          "ask": "Have you noticed any rash?",
+          "match": "rash"
+        }
+      ]
+    },
+    "Heart failure": {
+      "url": "https://medlineplus.gov/heartfailure.html",
+      "page_title": "Heart Failure",
+      "diagnosis_pattern": "heart failure",
+      "case_ids": [
+        "CAR0003",
+        "PM57_day1_consultation06",
+        "RES0095"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Feeling short of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Fatigue or weakness even after rest",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Coughing",
+          "concept": "cough",
+          "ask": "Have you had a cough?",
+          "match": "cough"
+        },
+        {
+          "source_text": "Swelling and weight gain from fluid in your ankles, lower legs, or abdomen",
+          "concept": "swelling",
+          "ask": "Have you noticed any swelling?",
+          "match": "swell|swollen|oedema|edema|puffy"
+        },
+        {
+          "source_text": "Difficulty sleeping when lying flat",
+          "concept": "lying_flat",
+          "ask": "Do you find it harder to breathe or sleep lying flat?",
+          "match": "lying (flat|down)|lie (flat|down)|pillows|orthopn"
+        },
+        {
+          "source_text": "Nausea and loss of appetite",
+          "concept": "appetite",
+          "ask": "Have you lost your appetite?",
+          "match": "appetite"
+        },
+        {
+          "source_text": "Needing to urinate (pee) often",
+          "concept": "passing_urine",
+          "ask": "Have you needed to pass urine more often?",
+          "match": "urinat|pee\\b|wee\\b|nocturia|frequency|toilet more"
+        }
+      ]
+    },
+    "Heart attack": {
+      "url": "https://medlineplus.gov/heartattack.html",
+      "page_title": "Heart Attack",
+      "diagnosis_pattern": "myocardial infarction|acute cardiac event",
+      "case_ids": [
+        "PM57_day2_consultation07",
+        "PM57_day4_consultation01"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Chest discomfort",
+          "concept": "chest_pain",
+          "ask": "Have you had any chest pain?",
+          "match": "chest (pain|discomfort|hurts?)|pain in (my|the|your) chest"
+        },
+        {
+          "source_text": "Shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "pain or discomfort in one or both arms, the back, shoulders, neck, jaw",
+          "concept": "joint_pain",
+          "ask": "Have you had any aches in your muscles or joints?",
+          "match": "joint|arthr|ache|aching"
+        },
+        {
+          "source_text": "nausea, vomiting, dizziness, palpitations",
+          "concept": "nausea",
+          "ask": "Have you felt sick, like nauseous?",
+          "match": "nause|feel(ing)? sick|queasy"
+        }
+      ]
+    },
+    "Stroke": {
+      "url": "https://medlineplus.gov/stroke.html",
+      "page_title": "Stroke",
+      "diagnosis_pattern": "\\bcva\\b|stroke|\\btia\\b",
+      "case_ids": [
+        "ACMQ145",
+        "PM57_day2_consultation05",
+        "PM57_day2_consultation09"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Sudden numbness or weakness of the face, arm, or leg",
+          "concept": "numbness",
+          "ask": "Have you had any numbness or tingling?",
+          "match": "numb|tingl|pins and needles"
+        },
+        {
+          "source_text": "Sudden confusion, trouble speaking, or understanding speech",
+          "concept": "speech",
+          "ask": "Have you had any trouble speaking?",
+          "match": "speech|speak|slurr"
+        },
+        {
+          "source_text": "Sudden trouble seeing in one or both eyes",
+          "concept": "vision",
+          "ask": "Have you had any problems with your eyesight, like blurred or double vision?",
+          "match": "vision|blurr|double|sight|seeing"
+        },
+        {
+          "source_text": "Sudden difficulty walking, dizziness, loss of balance or coordination",
+          "concept": "dizziness",
+          "ask": "Have you felt dizzy or off balance?",
+          "match": "dizz|balance|vertigo|spinning|unsteady"
+        },
+        {
+          "source_text": "Sudden severe headache with no known cause",
+          "concept": "headache",
+          "ask": "Have you had any headaches?",
+          "match": "headache|head (hurts|ache)|migraine"
+        }
+      ]
+    },
+    "Deep vein thrombosis": {
+      "url": "https://medlineplus.gov/deepveinthrombosis.html",
+      "page_title": "Deep Vein Thrombosis",
+      "diagnosis_pattern": "deep vein thrombosis",
+      "case_ids": [
+        "MSK0009"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Warmth and tenderness over the vein",
+          "concept": "redness_warmth",
+          "ask": "Is the area red or warm?",
+          "match": "\\bred\\b|redness|warm|hot to touch"
+        },
+        {
+          "source_text": "Pain or swelling in the part of the body affected",
+          "concept": "swelling",
+          "ask": "Have you noticed any swelling?",
+          "match": "swell|swollen|oedema|edema|puffy"
+        },
+        {
+          "source_text": "Skin redness",
+          "concept": "redness_warmth",
+          "ask": "Is the area red or warm?",
+          "match": "\\bred\\b|redness|warm|hot to touch"
+        }
+      ]
+    },
+    "Gastroenteritis": {
+      "url": "https://medlineplus.gov/gastroenteritis.html",
+      "page_title": "Gastroenteritis",
+      "diagnosis_pattern": "gastroenteritis",
+      "case_ids": [
+        "GAS0004",
+        "PM57_day1_consultation01",
+        "PM57_day1_consultation11",
+        "PM57_day1_consultation12",
+        "PM57_day3_consultation10",
+        "PM57_day4_consultation05",
+        "PM57_day5_consultation06",
+        "RES0025",
+        "RES0061",
+        "RES0160"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Diarrhea",
+          "concept": "diarrhoea",
+          "ask": "Have you had any diarrhoea?",
+          "match": "diarrh|loose (stool|bowel|motion)|runny stool"
+        },
+        {
+          "source_text": "Pain or cramping in your abdomen",
+          "concept": "tummy_pain",
+          "ask": "Have you had any tummy pain?",
+          "match": "abdom|stomach (pain|ache|cramp)|tummy|belly|cramp"
+        },
+        {
+          "source_text": "Nausea",
+          "concept": "nausea",
+          "ask": "Have you felt sick, like nauseous?",
+          "match": "nause|feel(ing)? sick|queasy"
+        },
+        {
+          "source_text": "Vomiting",
+          "concept": "vomiting",
+          "ask": "Have you been vomiting?",
+          "match": "vomit|throw\\w* up|threw up|being sick"
+        },
+        {
+          "source_text": "Sometimes fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        }
+      ]
+    },
+    "Appendicitis": {
+      "url": "https://medlineplus.gov/appendicitis.html",
+      "page_title": "Appendicitis",
+      "diagnosis_pattern": "appendicitis",
+      "case_ids": [
+        "GAS0007"
+      ],
+      "symptoms": [
+        {
+          "source_text": "pain in the abdomen, often on the right side",
+          "concept": "tummy_pain",
+          "ask": "Have you had any tummy pain?",
+          "match": "abdom|stomach (pain|ache|cramp)|tummy|belly|cramp"
+        },
+        {
+          "source_text": "Loss of appetite",
+          "concept": "appetite",
+          "ask": "Have you lost your appetite?",
+          "match": "appetite"
+        },
+        {
+          "source_text": "Nausea and vomiting",
+          "concept": "vomiting",
+          "ask": "Have you been vomiting?",
+          "match": "vomit|throw\\w* up|threw up|being sick"
+        },
+        {
+          "source_text": "Constipation or diarrhea",
+          "concept": "constipation",
+          "ask": "Have you been constipated?",
+          "match": "constipat"
+        },
+        {
+          "source_text": "Low fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        }
+      ]
+    },
+    "Migraine": {
+      "url": "https://medlineplus.gov/migraine.html",
+      "page_title": "Migraine",
+      "diagnosis_pattern": "migraine",
+      "case_ids": [
+        "PM57_day1_consultation03",
+        "PM57_day1_consultation13",
+        "PM57_day4_consultation06",
+        "PM57_day5_consultation01",
+        "PM57_day5_consultation10"
+      ],
+      "symptoms": [
+        {
+          "source_text": "throbbing or pulsing pain, which is often on one side of your head",
+          "concept": "one_side_head",
+          "ask": "Is the pain on one side of your head?",
+          "match": "one side|side of (my|the|your) head|unilateral"
+        },
+        {
+          "source_text": "Increased sensitivity to light, noise, and odors",
+          "concept": "light_noise",
+          "ask": "Do bright lights or loud noise bother you?",
+          "match": "light|noise|sound|photophob"
+        },
+        {
+          "source_text": "Nausea and vomiting",
+          "concept": "nausea",
+          "ask": "Have you felt sick, like nauseous?",
+          "match": "nause|feel(ing)? sick|queasy"
+        },
+        {
+          "source_text": "flashing or bright lights or zig-zag lines",
+          "concept": "vision",
+          "ask": "Have you had any problems with your eyesight, like blurred or double vision?",
+          "match": "vision|blurr|double|sight|seeing"
+        }
+      ]
+    },
+    "Myasthenia gravis": {
+      "url": "https://medlineplus.gov/myastheniagravis.html",
+      "page_title": "Myasthenia Gravis",
+      "diagnosis_pattern": "myasthenia",
+      "case_ids": [
+        "ACMQ001",
+        "ACMQ107"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Drooping of one or both eyelids",
+          "concept": "droopy_eyelid",
+          "ask": "Have you noticed an eyelid drooping?",
+          "match": "eyelid|droop|ptosis"
+        },
+        {
+          "source_text": "Blurred or double vision",
+          "concept": "vision",
+          "ask": "Have you had any problems with your eyesight, like blurred or double vision?",
+          "match": "vision|blurr|double|sight|seeing"
+        },
+        {
+          "source_text": "Trouble swallowing",
+          "concept": "swallowing",
+          "ask": "Have you had any trouble swallowing?",
+          "match": "swallow|dysphag"
+        },
+        {
+          "source_text": "Shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "Speech problems",
+          "concept": "speech",
+          "ask": "Have you had any trouble speaking?",
+          "match": "speech|speak|slurr"
+        },
+        {
+          "source_text": "Weakness in the arms, hands, fingers, legs, and neck",
+          "concept": "weakness",
+          "ask": "Have you felt weak?",
+          "match": "weak"
+        }
+      ]
+    },
+    "Multiple sclerosis": {
+      "url": "https://medlineplus.gov/multiplesclerosis.html",
+      "page_title": "Multiple Sclerosis",
+      "diagnosis_pattern": "multiple sclerosis",
+      "case_ids": [
+        "PM57_day3_consultation09"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Blurry or double vision, or eye pain",
+          "concept": "vision",
+          "ask": "Have you had any problems with your eyesight, like blurred or double vision?",
+          "match": "vision|blurr|double|sight|seeing"
+        },
+        {
+          "source_text": "Trouble with bladder control",
+          "concept": "bladder",
+          "ask": "Have you had any trouble controlling your bladder?",
+          "match": "bladder|incontinen|leak"
+        },
+        {
+          "source_text": "Muscle weakness",
+          "concept": "weakness",
+          "ask": "Have you felt weak?",
+          "match": "weak"
+        },
+        {
+          "source_text": "Muscle stiffness or spasms",
+          "concept": "stiffness",
+          "ask": "Have you had any stiffness?",
+          "match": "stiff"
+        },
+        {
+          "source_text": "Trouble with coordination, walking, or balance",
+          "concept": "dizziness",
+          "ask": "Have you felt dizzy or off balance?",
+          "match": "dizz|balance|vertigo|spinning|unsteady"
+        },
+        {
+          "source_text": "Numbness, tingling, or a \"pins and needles\" feeling",
+          "concept": "numbness",
+          "ask": "Have you had any numbness or tingling?",
+          "match": "numb|tingl|pins and needles"
+        },
+        {
+          "source_text": "Thinking or memory problems",
+          "concept": "memory",
+          "ask": "Have you had any problems with memory or concentration?",
+          "match": "memory|forget|concentrat"
+        },
+        {
+          "source_text": "Fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Mood changes",
+          "concept": "mood",
+          "ask": "How has your mood been, have you felt low?",
+          "match": "mood|\\blow\\b|sad|depress|irritab|down\\b"
+        }
+      ]
+    },
+    "Depression": {
+      "url": "https://medlineplus.gov/depression.html",
+      "page_title": "Depression",
+      "diagnosis_pattern": "depress",
+      "case_ids": [
+        "ACMQ131",
+        "PM57_day3_consultation03",
+        "PM57_day4_consultation08"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Feeling sad or \"empty\"",
+          "concept": "mood",
+          "ask": "How has your mood been, have you felt low?",
+          "match": "mood|\\blow\\b|sad|depress|irritab|down\\b"
+        },
+        {
+          "source_text": "Losing interest in favorite activities",
+          "concept": "lost_interest",
+          "ask": "Have you lost interest in things you used to enjoy?",
+          "match": "interest|enjoy|motivat"
+        },
+        {
+          "source_text": "Overeating, or not wanting to eat at all",
+          "concept": "appetite",
+          "ask": "Have you lost your appetite?",
+          "match": "appetite"
+        },
+        {
+          "source_text": "Sleeping too much, or not enough",
+          "concept": "sleep",
+          "ask": "How have you been sleeping?",
+          "match": "sleep|insomnia"
+        },
+        {
+          "source_text": "Feeling very tired",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Feeling hopeless, irritable, anxious, or guilty",
+          "concept": "hopeless",
+          "ask": "Have you felt hopeless or guilty?",
+          "match": "hopeless|guilt|worthless"
+        },
+        {
+          "source_text": "Isolating from family and friends",
+          "concept": "withdrawn",
+          "ask": "Have you been keeping away from friends or family?",
+          "match": "isolat|withdraw|avoid"
+        }
+      ]
+    },
+    "Anxiety": {
+      "url": "https://medlineplus.gov/anxiety.html",
+      "page_title": "Anxiety",
+      "diagnosis_pattern": "anxiety|panic",
+      "case_ids": [
+        "PM57_day5_consultation03",
+        "RES0174"
+      ],
+      "symptoms": [
+        {
+          "source_text": "a pounding or rapid heartbeat",
+          "concept": "racing_heart",
+          "ask": "Have you noticed your heart racing or pounding?",
+          "match": "heart rate|racing|palpitat|pounding|tachycard|heart (is |was )?(beating )?fast"
+        },
+        {
+          "source_text": "dizziness",
+          "concept": "dizziness",
+          "ask": "Have you felt dizzy or off balance?",
+          "match": "dizz|balance|vertigo|spinning|unsteady"
+        },
+        {
+          "source_text": "shortness of breath",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "avoiding everyday activities you used to do",
+          "concept": "withdrawn",
+          "ask": "Have you been keeping away from friends or family?",
+          "match": "isolat|withdraw|avoid"
+        }
+      ]
+    },
+    "Osteoarthritis": {
+      "url": "https://medlineplus.gov/osteoarthritis.html",
+      "page_title": "Osteoarthritis",
+      "diagnosis_pattern": "osteoarthritis",
+      "case_ids": [
+        "ACMQ048",
+        "ACMQ168",
+        "MSK0020",
+        "MSK0049"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Pain when you move, which often gets better with rest",
+          "concept": "joint_pain",
+          "ask": "Have you had any aches in your muscles or joints?",
+          "match": "joint|arthr|ache|aching"
+        },
+        {
+          "source_text": "Stiffness, especially for the first 30 minutes after you get up from resting",
+          "concept": "stiffness",
+          "ask": "Have you had any stiffness?",
+          "match": "stiff"
+        },
+        {
+          "source_text": "Swollen joints, especially after using the joint a lot",
+          "concept": "swelling",
+          "ask": "Have you noticed any swelling?",
+          "match": "swell|swollen|oedema|edema|puffy"
+        }
+      ]
+    },
+    "Rheumatoid arthritis": {
+      "url": "https://medlineplus.gov/rheumatoidarthritis.html",
+      "page_title": "Rheumatoid Arthritis",
+      "diagnosis_pattern": "rheumatoid",
+      "case_ids": [
+        "MSK0022"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Joint tenderness, redness, and warmth",
+          "concept": "redness_warmth",
+          "ask": "Is the area red or warm?",
+          "match": "\\bred\\b|redness|warm|hot to touch"
+        },
+        {
+          "source_text": "Joint swelling",
+          "concept": "swelling",
+          "ask": "Have you noticed any swelling?",
+          "match": "swell|swollen|oedema|edema|puffy"
+        },
+        {
+          "source_text": "Fatigue, fever, and a loss of appetite",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        }
+      ]
+    },
+    "Gout": {
+      "url": "https://medlineplus.gov/gout.html",
+      "page_title": "Gout",
+      "diagnosis_pattern": "\\bgout",
+      "case_ids": [
+        "MSK0014",
+        "MSK0041"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Intense pain, which may be bad enough to wake you up",
+          "concept": "joint_pain",
+          "ask": "Have you had any aches in your muscles or joints?",
+          "match": "joint|arthr|ache|aching"
+        },
+        {
+          "source_text": "Swelling",
+          "concept": "swelling",
+          "ask": "Have you noticed any swelling?",
+          "match": "swell|swollen|oedema|edema|puffy"
+        },
+        {
+          "source_text": "Redness",
+          "concept": "redness_warmth",
+          "ask": "Is the area red or warm?",
+          "match": "\\bred\\b|redness|warm|hot to touch"
+        }
+      ]
+    },
+    "Carpal tunnel syndrome": {
+      "url": "https://medlineplus.gov/carpaltunnelsyndrome.html",
+      "page_title": "Carpal Tunnel Syndrome",
+      "diagnosis_pattern": "carpal tunnel",
+      "case_ids": [
+        "MSK0016",
+        "MSK0036",
+        "MSK0050"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Tingling, pain, or weakness with certain activities",
+          "concept": "numbness",
+          "ask": "Have you had any numbness or tingling?",
+          "match": "numb|tingl|pins and needles"
+        },
+        {
+          "source_text": "Difficulty grasping or holding small things",
+          "concept": "grip",
+          "ask": "Have you had trouble gripping or holding small things?",
+          "match": "grip|grasp|holding|drop"
+        },
+        {
+          "source_text": "Feeling like your fingers are swollen when they're not",
+          "concept": "swelling",
+          "ask": "Have you noticed any swelling?",
+          "match": "swell|swollen|oedema|edema|puffy"
+        }
+      ]
+    },
+    "Lyme disease": {
+      "url": "https://medlineplus.gov/lymedisease.html",
+      "page_title": "Lyme Disease",
+      "diagnosis_pattern": "lyme",
+      "case_ids": [
+        "PM57_day5_consultation09",
+        "RES0217"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Fever",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        },
+        {
+          "source_text": "Chills",
+          "concept": "chills",
+          "ask": "Have you had any chills or shivers?",
+          "match": "chill|shiver|rigor"
+        },
+        {
+          "source_text": "Headache",
+          "concept": "headache",
+          "ask": "Have you had any headaches?",
+          "match": "headache|head (hurts|ache)|migraine"
+        },
+        {
+          "source_text": "Fatigue",
+          "concept": "tiredness",
+          "ask": "Have you been feeling more tired than usual?",
+          "match": "tired|fatigue|exhaust|no energy|low energy|letharg|worn out|wiped out"
+        },
+        {
+          "source_text": "Muscle and joint aches",
+          "concept": "joint_pain",
+          "ask": "Have you had any aches in your muscles or joints?",
+          "match": "joint|arthr|ache|aching"
+        },
+        {
+          "source_text": "Swollen lymph nodes",
+          "concept": "swollen_glands",
+          "ask": "Have you noticed any swollen glands?",
+          "match": "gland|lymph"
+        },
+        {
+          "source_text": "a rash",
+          "concept": "rash",
+          "ask": "Have you noticed any rash?",
+          "match": "rash"
+        }
+      ]
+    },
+    "Cellulitis": {
+      "url": "https://medlineplus.gov/cellulitis.html",
+      "page_title": "Cellulitis",
+      "diagnosis_pattern": "cellulitis",
+      "case_ids": [
+        "DER0001"
+      ],
+      "symptoms": [
+        {
+          "source_text": "Fever and chills",
+          "concept": "fever",
+          "ask": "Have you had a fever or a temperature?",
+          "match": "fever|temperature|pyrexi|hot and cold"
+        },
+        {
+          "source_text": "Swollen glands or lymph nodes",
+          "concept": "swollen_glands",
+          "ask": "Have you noticed any swollen glands?",
+          "match": "gland|lymph"
+        },
+        {
+          "source_text": "A rash with painful, red, tender skin",
+          "concept": "rash",
+          "ask": "Have you noticed any rash?",
+          "match": "rash"
+        }
+      ]
+    },
+    "Anaphylaxis": {
+      "url": "https://medlineplus.gov/anaphylaxis.html",
+      "page_title": "Anaphylaxis",
+      "diagnosis_pattern": "anaphylaxis",
+      "case_ids": [
+        "PM57_day3_consultation01"
+      ],
+      "symptoms": [
+        {
+          "source_text": "itching, hives, redness, swelling",
+          "concept": "itching",
+          "ask": "Have you been itchy anywhere?",
+          "match": "itch"
+        },
+        {
+          "source_text": "swelling of the lips or tongue",
+          "concept": "lip_swelling",
+          "ask": "Have your lips or tongue swollen up?",
+          "match": "lip|tongue"
+        },
+        {
+          "source_text": "trouble swallowing",
+          "concept": "swallowing",
+          "ask": "Have you had any trouble swallowing?",
+          "match": "swallow|dysphag"
+        },
+        {
+          "source_text": "shortness of breath, coughing, wheezing",
+          "concept": "breathless",
+          "ask": "Have you been short of breath?",
+          "match": "short(ness)? of breath|breathless|trouble breathing|difficulty breathing|out of breath|catch (my|your|his|her) breath|dyspn|breathing (is |has been )?(hard|difficult)|struggl\\w* to breathe"
+        },
+        {
+          "source_text": "vomiting, diarrhea, cramps",
+          "concept": "vomiting",
+          "ask": "Have you been vomiting?",
+          "match": "vomit|throw\\w* up|threw up|being sick"
+        },
+        {
+          "source_text": "dizziness or fainting",
+          "concept": "lightheaded",
+          "ask": "Have you felt lightheaded or fainted?",
+          "match": "light-?headed|faint|passed out|blacked out"
+        }
+      ]
+    },
+    "Sciatica": {
+      "url": "https://medlineplus.gov/sciatica.html",
+      "page_title": "Sciatica",
+      "diagnosis_pattern": "sciatica|lumbar radiculopathy|disc herniation",
+      "case_ids": [
+        "ACMQ020",
+        "MSK0001",
+        "MSK0006",
+        "MSK0012"
+      ],
+      "symptoms": [
+        {
+          "source_text": "pain, weakness, numbness, or tingling",
+          "concept": "numbness",
+          "ask": "Have you had any numbness or tingling?",
+          "match": "numb|tingl|pins and needles"
+        }
+      ]
+    }
+  }
+}
