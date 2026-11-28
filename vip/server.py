@@ -698,7 +698,7 @@ def make_server(settings: Settings, port: int | None = None) -> ThreadingHTTPSer
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="VIP virtual patient server")
+    parser = argparse.ArgumentParser(description="Anamnesis virtual patient server")
     parser.add_argument("--port", type=int)
     parser.add_argument("--mock", action="store_true", help="ignore the API key and run offline")
     args = parser.parse_args()
@@ -708,7 +708,7 @@ def main() -> None:
     server = make_server(settings, args.port)
     host, port = server.server_address[:2]
     mode = "MOCK (offline, no API key used)" if settings.mock else f"OpenAI ({settings.chat_model})"
-    print(f"VIP virtual patient running at http://{host}:{port}  [{mode}]  Ctrl+C to stop")
+    print(f"Anamnesis virtual patient running at http://{host}:{port}  [{mode}]  Ctrl+C to stop")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

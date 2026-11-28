@@ -1,4 +1,4 @@
-// VIP browser client: patient generation, press-to-talk, playback, auto-ending, results.
+// Anamnesis browser client: patient generation, press-to-talk, playback, auto-ending, results.
 "use strict";
 
 const $ = (id) => document.getElementById(id);
@@ -731,7 +731,7 @@ async function init() {
     $("start").disabled = false;
   } catch (err) {
     $("mode").textContent = "server not reachable";
-    alert(`Could not reach the VIP server: ${err.message}`);
+    alert(`Could not reach the Anamnesis server: ${err.message}`);
   }
 }
 
