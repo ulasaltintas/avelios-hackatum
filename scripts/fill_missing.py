@@ -512,6 +512,28 @@ def _age_months(p):
     return (n or 0) * 12
 
 
+def body_from_text(text):
+    """A weight or height the case states ("I weigh about 130 pounds", "5 foot 6"), in kg / cm."""
+    out = {}
+    m = re.search(r"\bweigh(?:s|ing)?\s+(?:about |around |approximately |roughly )?(\d+(?:\.\d+)?)\s*(kg|kilo\w*|pounds|lbs?|stone)", text, re.I) \
+        or re.search(r"\bweight (?:is|of) (?:about |around |approximately )?(\d+(?:\.\d+)?)\s*(kg|kilo\w*|pounds|lbs?|stone)", text, re.I)
+    if m:
+        n, unit = float(m.group(1)), m.group(2).lower()
+        kg = n if unit.startswith("k") else n * 0.4536 if unit.startswith(("p", "l")) else n * 6.35
+        if 30 <= kg <= 250:
+            out["weight_kg"] = round(kg)
+    for sentence in re.split(r"[.!?]", text):
+        if not re.search(r"\btall\b|\bheight\b", sentence, re.I):
+            continue  # a height only counts when the sentence is about height ("my right foot" is not)
+        ft = re.search(r"(\d)\s*(?:foot|feet|ft|')\s*(\d{1,2})?", sentence, re.I)
+        cm = re.search(r"(\d{3})\s*(?:cm|centimet)", sentence, re.I)
+        value = int(cm.group(1)) if cm else round(int(ft.group(1)) * 30.48 + int(ft.group(2) or 0) * 2.54) if ft else None
+        if value and 140 <= value <= 210:
+            out["height_cm"] = value
+            break
+    return out
+
+
 def pick_body(case, rng):
     """Height (cm), weight (kg) and handedness that fit gender, age and the condition."""
     p = case["patient"]
@@ -532,11 +554,32 @@ def pick_body(case, rng):
             height -= rng.randint(2, 4)
         height = max(145 if female else 155, min(185 if female else 200, height))
         dx = str(case.get("diagnosis") or "")
-        lay = " ".join(f"{f['clinical']}" for f in case["facts"] if not f.get("generated"))
-        losing = re.search(r"weight loss|lost (some |a lot of )?weight|losing weight", lay, re.I) and \
-            not re.search(r"no (unintentional )?weight loss|denies weight loss", lay, re.I)
-        if UNDERWEIGHT_DX.search(dx) or losing:
-            bmi = rng.uniform(18.0, 21.5)
+        own = " ".join(f"{f['clinical']} {f['lay']}" for f in case["facts"]  # what the case says about THIS person
+                       if not f.get("generated") and f["category"] != "family history"
+                       and not re.search(r"birth weight|born|at birth", f["clinical"], re.I))
+        stated = body_from_text(own)
+        if stated.get("height_cm"):
+            height = stated["height_cm"]
+        losing = re.search(r"weight loss|lost (about |around |some |a lot of |\d+ ?\w+ (of )?)?weight|losing weight|"
+                           r"\blost \d", own, re.I) and not re.search(r"no (recent |unintentional )?weight loss|denies weight loss", own, re.I)
+        gaining = re.search(r"weight gain|gained (about |some )?(weight|\d)|put on (some |probably )?weight", own, re.I) \
+            and not re.search(r"no (recent )?weight gain", own, re.I)
+        if stated.get("weight_kg"):
+            bmi = stated["weight_kg"] / (height / 100) ** 2
+        elif re.search(r"morbid(ly)? obes|class (3|iii) obes|severe obes", own, re.I):
+            bmi = rng.uniform(40.0, 45.0)
+        elif re.search(r"class (2|ii) obes", own, re.I):
+            bmi = rng.uniform(35.0, 39.5)
+        elif re.search(r"\bobes(e|ity)\b", own, re.I) and not re.search(r"\b(not|no) obes", own, re.I):
+            bmi = rng.uniform(30.5, 36.0)
+        elif re.search(r"overweight|high bmi|heavy\b|carrying (a bit of |some )?(extra )?weight", own, re.I):
+            bmi = rng.uniform(26.5, 29.8)
+        elif re.search(r"underweight|\bthin\b|skinny|malnourish|cachex", own, re.I):
+            bmi = rng.uniform(16.5, 18.4)
+        elif gaining:
+            bmi = rng.uniform(25.0, 30.0)
+        elif UNDERWEIGHT_DX.search(dx) or losing:
+            bmi = rng.uniform(18.5, 21.5)
         elif OVERWEIGHT_DX.search(dx):
             bmi = rng.uniform(27.5, 34.0)
         else:
@@ -544,6 +587,10 @@ def pick_body(case, rng):
     weight = round(bmi * (height / 100) ** 2, 1 if age < 16 else None)
     weight = int(weight) if age >= 16 else weight
     hand = "not yet clear" if age < 4 else "left" if rng.random() < 0.1 else "right"
+    if age >= 4 and re.search(r"left[- ]handed", " ".join(f["lay"] + " " + f["clinical"] for f in case["facts"]), re.I):
+        hand = "left"
+    elif age >= 4 and re.search(r"right[- ]handed", " ".join(f["lay"] + " " + f["clinical"] for f in case["facts"]), re.I):
+        hand = "right"
     return {"height_cm": int(height), "weight_kg": weight, "handedness": hand}
 
 

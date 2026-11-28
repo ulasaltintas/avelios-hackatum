@@ -10,11 +10,32 @@ import {
   type SessionInfo,
   type Status,
 } from './api'
+import { AudioMeter } from './meter'
+import Orb, { type OrbState } from './Orb'
 import ReportProgress from './ReportProgress'
 import ResultsView from './Results'
 import { Player, Recorder, type Heard } from './voice'
 
 type Message = { role: 'doctor' | 'patient'; text: string }
+
+type View = 'chat' | 'orb'
+
+// Per-browser conveniences (view, subtitles): remembered if storage works, harmless if it doesn't.
+function remembered<T extends string>(key: string, allowed: readonly T[], fallback: T): T {
+  try {
+    const v = localStorage.getItem(key)
+    return allowed.includes(v as T) ? (v as T) : fallback
+  } catch {
+    return fallback
+  }
+}
+function remember(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value)
+  } catch {
+    // private window or blocked storage: the choice just isn't remembered
+  }
+}
 
 const EMOJI: Record<string, string> = {
   neutral: '😐', anxious: '😰', worried: '😟', in_pain: '😣', tired: '😴', embarrassed: '😳',
@@ -36,6 +57,10 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [results, setResults] = useState<Results | null>(null)
   const [scoring, setScoring] = useState(false)
   const [reportProgress, setReportProgress] = useState<Progress | null>(null) // steps of the report being written
+  const [view, setView] = useState<View>(() => remembered('vip.view', ['chat', 'orb'] as const, 'chat'))
+  const [subtitles, setSubtitles] = useState(() => remembered('vip.subtitles', ['on', 'off'] as const, 'on') === 'on')
+  const meter = useRef(new AudioMeter())
+  const [generating, setGenerating] = useState(false) // writing a brand-new patient (10-30 s)
   const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
   const bottom = useRef<HTMLDivElement>(null)
   const player = useRef(new Player())
@@ -44,7 +69,8 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const current = useRef<{ heard: string[]; full: string; finished: boolean } | null>(null)
   const sendRef = useRef<(input: Heard) => void>(() => {})
 
-  async function start() {
+  async function start(generate = false) {
+    setGenerating(generate)
     player.current.stop()
     current.current = null
     setError(null)
@@ -59,14 +85,22 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
       if (!recorder.current)
         recorder.current = new Recorder(
           st.voice !== 'browser', // the server hears and speaks (ElevenLabs or OpenAI)
-          (heard) => sendRef.current(heard),
-          (message) => setError(message),
+          (heard) => {
+            setListening(false)
+            sendRef.current(heard)
+          },
+          (message) => {
+            setListening(false)
+            setError(message)
+          },
           (interim) => setInput(interim),
         )
-      const s = await createSession(prefs)
+      const s = await createSession(prefs, generate)
       setSession(s) // the doctor speaks first, so the chat starts empty
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e))
+    } finally {
+      setGenerating(false)
     }
   }
 
@@ -81,6 +115,13 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   useEffect(() => {
     bottom.current?.scrollIntoView({ behavior: 'smooth' })
   }, [messages, ended])
+
+  // Orb view measures the microphone and the patient's voice so the orb can move with them.
+  useEffect(() => {
+    const m = view === 'orb' ? meter.current : null
+    player.current.meter = m
+    if (recorder.current) recorder.current.meter = m
+  }, [view, session])
 
   const setLast = (text: string) =>
     setMessages((m) => {
@@ -157,8 +198,9 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
 
   function onSubmit(e: FormEvent) {
     e.preventDefault()
+    if (view === 'orb') meter.current.unlock()
     const text = input.trim()
-    if (!text || !session || busy || ended) return
+    if (!text || !session || busy || ended || listening) return
     setInput('')
     send({ text })
   }
@@ -167,6 +209,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     if (!session) return
     player.current.stop()
     recorder.current?.release()
+    setListening(false)
     setScoring(true)
     setReportProgress(null)
     setError(null)
@@ -181,43 +224,134 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     }
   }
 
-  const talk = {
-    down: () => {
-      if (!session || ended || busy) return
-      setListening(true)
-      recorder.current?.start()
-    },
-    up: () => {
+  function toggleTalk() {
+    if (listening) {
       setListening(false)
       recorder.current?.stop()
-    },
+      return
+    }
+    if (!session || ended || busy || !recorder.current) return
+    if (view === 'orb') meter.current.unlock()
+    setError(null)
+    setListening(true)
+    recorder.current.start()
   }
+
+  const talkRef = useRef(toggleTalk)
+  useEffect(() => {
+    talkRef.current = toggleTalk
+  })
+  useEffect(() => {
+    if (view !== 'orb') return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.code !== 'Space' || e.defaultPrevented) return
+      if (e.target instanceof Element && e.target.closest('button, input, textarea, select, a[href], [contenteditable]')) return
+      e.preventDefault()
+      if (!e.repeat) talkRef.current()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [view])
+
+  function switchView(next: View) {
+    setView(next)
+    remember('vip.view', next)
+  }
+  function toggleSubtitles() {
+    setSubtitles(!subtitles)
+    remember('vip.subtitles', subtitles ? 'off' : 'on')
+  }
+
+  const orbState: OrbState = ended ? 'ended' : listening ? 'listening' : speaking ? 'speaking' : busy ? 'thinking' : 'idle'
+  const orbLevel = () =>
+    orbState === 'listening' ? meter.current.level('input') : orbState === 'speaking' ? meter.current.level('output') : 0
+  const lastDoctor = [...messages].reverse().find((m) => m.role === 'doctor')?.text
+  const lastPatient = [...messages].reverse().find((m) => m.role === 'patient')?.text
+  const orbHint = !session
+    ? generating ? 'Writing a new patient…' : 'Finding your patient…'
+    : ended
+      ? 'Consultation ended'
+      : listening
+        ? 'Listening… press again to send'
+        : speaking
+          ? 'Speaking… press to interrupt'
+          : busy
+            ? 'Thinking…'
+            : messages.length === 0
+              ? 'Press the orb (or Space) and say hello'
+              : 'Press the orb (or Space) to talk'
 
   const p = session?.patient
   const carer = session && session.speaker.toLowerCase() !== 'patient'
   const age = p ? (p.age_text ?? `${p.age} years`) : null
 
+  const endedAndError = (
+    <>
+            {ended && (
+              <div className="mt-4 self-center text-center">
+                <p className="text-sm font-medium text-white/70">Consultation ended</p>
+                <div className="mt-3 flex justify-center gap-2">
+                  <button
+                    onClick={finish}
+                    disabled={scoring}
+                    className="rounded-full bg-mint px-5 py-2 text-sm font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
+                  >
+                    {scoring ? 'Writing feedback…' : 'See your feedback'}
+                  </button>
+                  <button
+                    onClick={() => start()}
+                    disabled={scoring}
+                    className="rounded-full border border-mint/40 px-5 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
+                  >
+                    Next patient
+                  </button>
+                </div>
+              </div>
+            )}
+            {error && (
+              <p className="self-center rounded-xl bg-rose/15 px-4 py-2 text-sm text-rose">
+                {error} — is the API running? (`npm run dev` starts it)
+              </p>
+            )}
+    </>
+  )
+
   if (results && session) {
-    return <ResultsView results={results} session={session} onNext={start} onEditPreferences={onEditPreferences} />
+    return <ResultsView results={results} session={session} onNext={() => start()} onEditPreferences={onEditPreferences} />
   }
 
   return (
     <div className="bg-aurora flex h-screen flex-col">
       {scoring && <ReportProgress progress={reportProgress} />}
       <header className="border-b border-white/10">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
-          <div className="min-w-0">
-            <h1 className="truncate text-lg font-semibold">
-              {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : 'Finding your patient…'}
+        {/* Wraps instead of cutting off: on narrow screens the buttons move below the patient's details. */}
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8">
+          <div className="min-w-0 flex-1 basis-64">
+            <h1 className="text-lg font-semibold">
+              {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : generating ? 'Writing a new patient… (10-30 s)' : 'Finding your patient…'}
             </h1>
             {session && (
-              <p className="truncate text-sm text-white/50">
+              <p className="text-sm text-white/50">
                 {carer ? `You are talking to the ${session.speaker}` : 'You are talking to the patient'} ·{' '}
                 {session.persona.label} · <span className={speaking ? 'text-mint' : ''}>{EMOJI[emotion] ?? '😐'}</span>
               </p>
             )}
           </div>
-          <div className="flex shrink-0 gap-2">
+          <div className="flex shrink-0 flex-wrap gap-2">
+            <div role="group" aria-label="View" className="flex rounded-full border border-white/15 p-0.5">
+              {(['chat', 'orb'] as const).map((v) => (
+                <button
+                  key={v}
+                  onClick={() => switchView(v)}
+                  aria-pressed={view === v}
+                  className={`rounded-full px-3 py-1.5 text-sm font-medium capitalize transition ${
+                    view === v ? 'bg-white/15 text-white' : 'text-white/60 hover:text-white'
+                  }`}
+                >
+                  {v}
+                </button>
+              ))}
+            </div>
             {status && (
               <button
                 onClick={() => {
@@ -234,11 +368,19 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
               </button>
             )}
             <button
-              onClick={start}
-              disabled={busy || scoring}
+              onClick={() => start()}
+              disabled={busy || scoring || generating}
               className="rounded-full border border-mint/40 px-4 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
             >
               New patient
+            </button>
+            <button
+              onClick={() => start(true)}
+              disabled={busy || scoring || generating}
+              title="A brand-new patient written for you in your chosen areas (10-30 s; a small OpenAI cost)"
+              className="rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white/80 transition hover:border-mint/40 hover:text-mint disabled:opacity-40"
+            >
+              {generating ? 'Writing…' : 'Generate patient'}
             </button>
             <button
               onClick={onEditPreferences}
@@ -250,6 +392,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
         </div>
       </header>
 
+      {view === 'chat' ? (
       <main className="flex-1 overflow-y-auto">
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-6 sm:px-8">
           {status?.mode === 'mock' && (
@@ -276,88 +419,100 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
               {m.text || <span className="text-white/40">…</span>}
             </div>
           ))}
-          {ended && (
-            <div className="mt-4 self-center text-center">
-              <p className="text-sm font-medium text-white/70">Consultation ended</p>
-              <div className="mt-3 flex justify-center gap-2">
-                <button
-                  onClick={finish}
-                  disabled={scoring}
-                  className="rounded-full bg-mint px-5 py-2 text-sm font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
-                >
-                  {scoring ? 'Writing feedback…' : 'See your feedback'}
-                </button>
-                <button
-                  onClick={start}
-                  disabled={scoring}
-                  className="rounded-full border border-mint/40 px-5 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
-                >
-                  Next patient
-                </button>
-              </div>
-            </div>
-          )}
-          {error && (
-            <p className="self-center rounded-xl bg-rose/15 px-4 py-2 text-sm text-rose">
-              {error} — is the API running? (`npm run dev` starts it)
-            </p>
-          )}
+          {endedAndError}
           <div ref={bottom} />
         </div>
       </main>
+      ) : (
+      <main className="flex flex-1 flex-col items-center justify-center gap-6 overflow-y-auto px-4 py-6">
+        {status?.mode === 'mock' && <p className="text-center text-sm text-white/50">Mock mode (no API key)</p>}
+        {session?.note && <p className="text-center text-sm text-white/50">{session.note}</p>}
+        <Orb
+          state={orbState}
+          level={orbLevel}
+          onClick={toggleTalk}
+          disabled={!session || ended || (busy && !speaking && !listening)}
+        />
+        <p className="text-sm font-medium text-white/60" aria-live="polite">
+          {orbHint}
+        </p>
+        {!voiceOn && <p className="text-xs text-white/40">Voice is off: the patient only answers in text.</p>}
+        {subtitles && (
+          <div className="flex min-h-24 w-full max-w-xl flex-col items-center gap-2 text-center">
+            {lastDoctor && <p className="text-sm text-white/45">You: {lastDoctor}</p>}
+            {lastPatient && <p className="text-lg leading-snug text-white">{lastPatient}</p>}
+          </div>
+        )}
+        <button
+          type="button"
+          onClick={toggleSubtitles}
+          aria-pressed={subtitles}
+          className={`rounded-full border px-3 py-1 text-xs font-medium transition ${
+            subtitles ? 'border-mint/40 text-mint' : 'border-white/15 text-white/50 hover:text-white'
+          }`}
+        >
+          CC · Subtitles {subtitles ? 'on' : 'off'}
+        </button>
+        <div className="flex w-full max-w-3xl flex-col">{endedAndError}</div>
+      </main>
+      )}
 
-      <form onSubmit={onSubmit} className="border-t border-white/10">
-        <div className="mx-auto flex max-w-3xl gap-2 px-4 py-4 sm:px-8">
-          <button
-            type="button"
-            onPointerDown={(e) => {
-              e.preventDefault()
-              talk.down()
-            }}
-            onPointerUp={talk.up}
-            onPointerLeave={() => listening && talk.up()}
-            disabled={!session || ended || busy}
-            aria-label="Hold to talk"
-            title="Hold to talk"
-            className={`grid h-12 w-12 shrink-0 place-items-center rounded-full border transition disabled:opacity-40 ${
-              listening
-                ? 'border-mint bg-mint text-navy-950 shadow-[0_0_0_6px_rgb(29_233_182/0.2)]'
-                : 'border-white/15 bg-navy-900/80 text-white/80 hover:border-mint/60'
-            }`}
-          >
-            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
-              <rect x="9" y="3" width="6" height="11" rx="3" />
-              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" strokeLinecap="round" />
-            </svg>
-          </button>
-          <input
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            placeholder={
-              !session
-                ? 'Waiting for patient…'
-                : ended
-                  ? 'Consultation ended'
-                  : listening
-                    ? 'Listening… let go to send'
-                    : messages.length === 0
-                      ? 'Say hello to the patient…'
-                      : 'Ask the patient a question…'
-            }
-            disabled={!session || ended}
-            autoFocus
-            className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
-          />
-          <button
-            type="submit"
-            disabled={!session || busy || ended || !input.trim()}
-            className="rounded-full bg-mint px-6 py-3 font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
-          >
-            Send
-          </button>
-        </div>
+      {/* Orb view is voice only: the orb (or Space) replaces the mic button and the text box. */}
+      <form onSubmit={onSubmit} className={view === 'chat' ? 'border-t border-white/10' : ''}>
+        {view === 'chat' && (
+          <div className="mx-auto flex max-w-3xl gap-2 px-4 py-4 sm:px-8">
+            <button
+              type="button"
+              onClick={toggleTalk}
+              disabled={!session || ended || (busy && !listening)}
+              aria-label={listening ? 'Stop recording' : 'Press to talk'}
+              title={listening ? 'Stop recording' : 'Press to talk'}
+              className={`grid h-12 w-12 shrink-0 place-items-center rounded-full border transition disabled:opacity-40 ${
+                listening
+                  ? 'border-mint bg-mint text-navy-950 shadow-[0_0_0_6px_rgb(29_233_182/0.2)]'
+                  : 'border-white/15 bg-navy-900/80 text-white/80 hover:border-mint/60'
+              }`}
+            >
+              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
+                <rect x="9" y="3" width="6" height="11" rx="3" />
+                <path d="M5 11a7 7 0 0 0 14 0M12 18v3" strokeLinecap="round" />
+              </svg>
+            </button>
+            <input
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              placeholder={
+                !session
+                  ? 'Waiting for patient…'
+                  : ended
+                    ? 'Consultation ended'
+                    : listening
+                      ? 'Listening… press again to send'
+                      : messages.length === 0
+                        ? 'Say hello to the patient…'
+                        : 'Ask the patient a question…'
+              }
+              disabled={!session || ended}
+              autoFocus
+              className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
+            />
+            <button
+              type="submit"
+              disabled={!session || busy || ended || !input.trim()}
+              className="rounded-full bg-mint px-6 py-3 font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
+            >
+              Send
+            </button>
+          </div>
+        )}
         {session && !ended && messages.length > 1 && (
-          <div className="mx-auto -mt-2 max-w-3xl px-4 pb-3 text-right sm:px-8">
+          <div
+            className={
+              view === 'chat'
+                ? 'mx-auto -mt-2 max-w-3xl px-4 pb-3 text-right sm:px-8'
+                : 'mx-auto max-w-3xl px-4 pt-2 pb-6 text-center sm:px-8'
+            }
+          >
             <button
               type="button"
               onClick={finish}

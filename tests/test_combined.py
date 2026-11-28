@@ -227,6 +227,19 @@ class ReactOnboardingTests(unittest.TestCase):
         _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
         self.assertLess(kid["patient"]["age"], 16)  # a chosen area still decides
 
+    def test_generate_button_makes_a_complete_new_patient(self):
+        code, s = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": [], "source": "generate"})
+        self.assertEqual(200, code, s)
+        self.assertFalse(s["real"])  # written for the student, not a recorded interview
+        app = make_server.__globals__["Handler"].app
+        case = app.sessions[s["session_id"]].case
+        for key in ("height_cm", "weight_kg", "handedness", "occupation"):
+            self.assertTrue(case["patient"].get(key), key)  # same fields as the real cases
+        for area in ("medication", "allergies", "family history", "social history"):
+            self.assertTrue(any(f["category"] == area for f in case["facts"]), area)
+        _, real = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": []})
+        self.assertTrue(real["real"])  # the plain "New patient" stays a real interview
+
     def test_reply_text_streams_when_asked(self):
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
         settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
@@ -376,10 +389,24 @@ class PipelineTests(unittest.TestCase):
             for key in ("name", "age", "gender", "occupation", "height_cm", "weight_kg", "handedness"):
                 self.assertTrue(p.get(key) is not None and p.get(key) != "", (cid, key))
             bmi = p["weight_kg"] / (p["height_cm"] / 100) ** 2
-            self.assertTrue((16 <= bmi <= 36) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
+            self.assertTrue((16 <= bmi <= 46) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
             for area in areas:
                 self.assertTrue(any(f["category"] == area for f in c["facts"]), (cid, area))
         self.assertIn("kg (give it roughly", build_system_prompt(DATASET["RES0001"], PERSONAS["anxious"]))
+
+    def test_body_follows_what_the_case_says(self):
+        def body(*lines):
+            case = {"case_id": "B1", "diagnosis": "neuropathy", "facts": [
+                {"category": "past medical history", "clinical": l, "lay": l} for l in lines],
+                "patient": {"name": "Omar", "age": 58, "gender": "male"}}
+            b = fill_missing.pick_body(case, random.Random(1))
+            return b["weight_kg"] / (b["height_cm"] / 100) ** 2, b
+        self.assertGreaterEqual(body("Diagnosed with obesity.")[0], 30)        # the 63 kg at 173 cm "obese" patient
+        self.assertGreaterEqual(body("History of morbid obesity.")[0], 40)
+        self.assertTrue(25 <= body("Patient is overweight.")[0] < 30)
+        self.assertEqual(59, body("I weigh about 130 pounds.")[1]["weight_kg"])
+        self.assertEqual(142, body("I'm about 4'8\" tall.")[1]["height_cm"])
+        self.assertEqual({}, fill_missing.body_from_text("Pain in my right foot for 2 days."))
 
     def test_tidy_fixes_extraction_slips(self):
         baby = {"case_id": "Z3", "speaker": "parent or carer of the patient", "facts": [],
