@@ -1,0 +1,304 @@
+{
+  "case_id": "RES0113",
+  "source_transcript": "data/fareez/transcripts/RES0113.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had this fever, this cough, and now my head hurts.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever is four days.",
+      "lay": "I've had a fever for about the past four days.",
+      "source_quote": "that's been going on for about the past four days"
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is four days.",
+      "lay": "I've had a cough for the past four days.",
+      "source_quote": "you said that you've had a cough for the past four days"
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's been pretty dry.",
+      "source_quote": "it's been pretty dry"
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over the past four days.",
+      "lay": "It's actually getting worse.",
+      "source_quote": "it's actually getting worse"
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of headache is four days.",
+      "lay": "My head hurts and that started four days ago as well.",
+      "source_quote": "that started four days ago as well?"
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is located in the frontal region.",
+      "lay": "It's like just on the front part of my head.",
+      "source_quote": "just on the front part of my head"
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is throbbing.",
+      "lay": "It feels pretty throbbing right now.",
+      "source_quote": "it feels pretty throbbing right now"
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity is 7 out of 10.",
+      "lay": "I would give it about like a seven.",
+      "source_quote": "I would give it about like a seven"
+    },
+    {
+      "id": "headache_worsening",
+      "category": "presenting complaint",
+      "clinical": "Headache has worsened over the past four days.",
+      "lay": "It's just gotten a little bit worse.",
+      "source_quote": "it's just gotten a little bit worse"
+    },
+    {
+      "id": "headache_constancy",
+      "category": "presenting complaint",
+      "clinical": "Headache is constant.",
+      "lay": "It seems pretty constant.",
+      "source_quote": "It seems pretty constant"
+    },
+    {
+      "id": "headache_medication",
+      "category": "medication",
+      "clinical": "Patient has taken Tylenol for headache.",
+      "lay": "I tried like some Tylenol for it and it seems to help a little bit.",
+      "source_quote": "I tried like some Tylenol for it and it seems to help a little bit"
+    },
+    {
+      "id": "no_blood_in_cough",
+      "category": "negatives",
+      "clinical": "No blood or sputum in cough.",
+      "lay": "No.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion reported.",
+      "lay": "No confusion.",
+      "source_quote": "No, no confusion."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_redness_in_eyes",
+      "category": "negatives",
+      "clinical": "No redness in eyes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose.",
+      "lay": "Nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or difficulty breathing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain.",
+      "lay": "No belly pain.",
+      "source_quote": "No belly pain."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_body_aches",
+      "category": "negatives",
+      "clinical": "No aches or pains in the body.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes observed.",
+      "lay": "No, no rashes.",
+      "source_quote": "No, no rashes."
+    },
+    {
+      "id": "no_discoloration_of_fingers_toes",
+      "category": "negatives",
+      "clinical": "No discoloration of fingers or toes.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No known medical conditions.",
+      "lay": "I think I'm healthy otherwise.",
+      "source_quote": "I think I'm healthy otherwise."
+    },
+    {
+      "id": "no_hospitalizations_surgeries",
+      "category": "negatives",
+      "clinical": "No hospitalizations or surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "multivitamins",
+      "category": "medication",
+      "clinical": "Patient takes multivitamins.",
+      "lay": "I take some multivitamins, that's it though.",
+      "source_quote": "I take some multivitamins, that's it though."
+    },
+    {
+      "id": "no_family_history",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart problems or cancers.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with husband and daughter.",
+      "lay": "I live with my husband and our daughter.",
+      "source_quote": "I live with um my husband and our our daughter."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, not recently.",
+      "source_quote": "No, not recently."
+    },
+    {
+      "id": "past_travel",
+      "category": "social history",
+      "clinical": "Patient has traveled in the past two years.",
+      "lay": "I have traveled in the past two years.",
+      "source_quote": "like I have traveled in the past two years."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with anyone who might be sick.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "essential_outings",
+      "category": "social history",
+      "clinical": "Patient goes out for essential activities.",
+      "lay": "Just to do like essential things like groceries and the bank.",
+      "source_quote": "just to do like essential things like groceries and the bank."
+    },
+    {
+      "id": "mask_use",
+      "category": "social history",
+      "clinical": "Patient wears a mask and maintains social distancing.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I drink like once in a while, have a glass of wine.",
+      "source_quote": "I drink like once once in a while, have a glass of wine."
+    },
+    {
+      "id": "alcohol_frequency",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol once a week.",
+      "lay": "Once a week.",
+      "source_quote": "Uh once a week."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke currently.",
+      "lay": "No, not anymore.",
+      "source_quote": "No, not anymore."
+    },
+    {
+      "id": "past_smoking",
+      "category": "social history",
+      "clinical": "Patient smoked half a pack from ages 20 to 25.",
+      "lay": "I'd have like half a pack, but I only smoked between like the age of 20 to like 25.",
+      "source_quote": "I'd have like half a pack, um but I only smoked between like the age of 20 to like 25."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "Patient does not use marijuana or edibles.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drugs used.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

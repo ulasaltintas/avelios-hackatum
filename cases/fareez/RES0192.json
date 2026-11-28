@@ -1,0 +1,381 @@
+{
+  "case_id": "RES0192",
+  "source_transcript": "data/fareez/transcripts/RES0192.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "construction worker"
+  },
+  "opening_line": "Hi, I've had a lot of shortness of breath and a cough that won't seem to go away.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath began four months ago.",
+      "lay": "I’ve had shortness of breath for about four months.",
+      "source_quote": "It started about, four months ago."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath has worsened over the past month.",
+      "lay": "Over the past month, it's been worse.",
+      "source_quote": "but over the past month or so, it's been it's been worse."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs mostly on exertion.",
+      "lay": "I mostly have shortness of breath on exertion.",
+      "source_quote": "Mostly on exertion."
+    },
+    {
+      "id": "shortness_of_breath_exertion_limit",
+      "category": "presenting complaint",
+      "clinical": "Patient can walk up to 2 flights of stairs before experiencing shortness of breath.",
+      "lay": "I can walk maybe like 2 flights of stairs before I get short of breath.",
+      "source_quote": "maybe like 2 flights of stairs?"
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough began around the same time as shortness of breath, four months ago.",
+      "lay": "The cough started around the same time, about four months ago.",
+      "source_quote": "the cough also around the same time it started off pretty mild."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has become persistent over time.",
+      "lay": "Now I have it all the time.",
+      "source_quote": "but now I like I have it all the time."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's pretty dry.",
+      "source_quote": "it's pretty dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production noted.",
+      "lay": "I'm not coughing up any sputum.",
+      "source_quote": "Uh no it's it's pretty dry."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in cough.",
+      "lay": "I'm not coughing up any blood.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "I have no wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I have no chest pain.",
+      "source_quote": "Uh no chest pain."
+    },
+    {
+      "id": "cough_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Coughing causes a tugging feeling.",
+      "lay": "It feels like a tugging feeling when I cough.",
+      "source_quote": "It's kind of like a tugging feeling."
+    },
+    {
+      "id": "cough_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough-related pain resolves after coughing.",
+      "lay": "It goes away after I'm done coughing.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "I have no headaches.",
+      "source_quote": "No, no headaches."
+    },
+    {
+      "id": "no_eye_symptoms",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge.",
+      "lay": "I have no eye redness or discharge.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_ear_symptoms",
+      "category": "negatives",
+      "clinical": "No ear pain or discharge.",
+      "lay": "I have no ear pain or discharge.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vision_hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing.",
+      "lay": "I have no changes to my vision or hearing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose_sore_throat",
+      "category": "negatives",
+      "clinical": "No runny nose or sore throat.",
+      "lay": "I have no runny nose or sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss of smell or taste.",
+      "lay": "I have no loss of smell or taste.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_appetite",
+      "category": "negatives",
+      "clinical": "No loss of appetite reported.",
+      "lay": "I have no loss of appetite.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient has lost 15 pounds over the past six months.",
+      "lay": "I've lost about 15 pounds over the past six months.",
+      "source_quote": "Um I have had some weight loss actually. About 15 pounds over the past six months."
+    },
+    {
+      "id": "no_weight_loss_attempt",
+      "category": "negatives",
+      "clinical": "Patient has not been trying to lose weight.",
+      "lay": "I haven't been trying to lose weight.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "I have no fevers.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "I have no chills.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I have no night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "I have no heart palpitations.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "I have no dizziness.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "I have no abdominal pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I have no nausea or vomiting.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "I have no diarrhea or constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "I have no skin rashes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_joint_pain",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains reported.",
+      "lay": "I have no muscle aches or joint pains.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "I have no confusion or memory loss.",
+      "source_quote": "Uh No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue or malaise reported.",
+      "lay": "I have no fatigue.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "diagnosed_with_copd",
+      "category": "past medical history",
+      "clinical": "Patient has been diagnosed with COPD.",
+      "lay": "I have COPD.",
+      "source_quote": "Ah I have uhm a COPD."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Patient is not currently on any medications for COPD.",
+      "lay": "I haven't been started on any medications just yet.",
+      "source_quote": "I haven't really. I was just recently diagnosed so uhm I haven't been started on any medications just yet."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies reported.",
+      "lay": "I have no allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No previous hospitalizations reported.",
+      "lay": "I have not had any hospitalizations.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "past medical history",
+      "clinical": "No previous surgeries reported.",
+      "lay": "I have not had any surgeries.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_with_husband",
+      "category": "social history",
+      "clinical": "Patient lives with her husband.",
+      "lay": "I live in a house with my husband.",
+      "source_quote": "I live in a house with my husband."
+    },
+    {
+      "id": "no_recent_illnesses_in_family",
+      "category": "family history",
+      "clinical": "No recent illnesses reported in family.",
+      "lay": "My husband has not been sick.",
+      "source_quote": "No."
+    },
+    {
+      "id": "working_in_construction",
+      "category": "social history",
+      "clinical": "Patient works in construction, not full-time.",
+      "lay": "I'm working in construction, nothing heavy.",
+      "source_quote": "I'm working in construction. Um I used to work in shipyards before, but recently I've I've been doing some construction."
+    },
+    {
+      "id": "exposure_concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient has concerns about past exposure to inhalants and fumes.",
+      "lay": "I've been exposed to some things at work.",
+      "source_quote": "I know there was some concern for not being ah properly equipped with the right equipment for protection and safety at that point."
+    },
+    {
+      "id": "asbestos_exposure",
+      "category": "social history",
+      "clinical": "Patient has a history of potential asbestos exposure.",
+      "lay": "Yeah, asbestos or mold. Yeah, you name it. Probably everything.",
+      "source_quote": "Yeah, asbestos or mold. Yeah, you name it. Probably everything."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Patient quit smoking recently after COPD diagnosis.",
+      "lay": "I quit recently since I found out that I might have COPD.",
+      "source_quote": "Um I quit recently since I found out that I might have COPD."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I’ll have a glass of wine once a week.",
+      "source_quote": "Uh once in a while? I’ll have a glass of wine once a week."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "I don't use recreational drugs.",
+      "source_quote": "Um no I don't."
+    },
+    {
+      "id": "no_family_history_of_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "There are no heart or lung conditions that run in the family.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_family_history_of_cancer",
+      "category": "family history",
+      "clinical": "No family history of cancer reported.",
+      "lay": "No, not that I can think of.",
+      "source_quote": "Um. No, not that I can think of."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "I have not traveled anywhere recently.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Patient is currently sexually active with her husband.",
+      "lay": "I am sexually active with my husband.",
+      "source_quote": "I am."
+    },
+    {
+      "id": "no_sti_concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "No concerns for sexually transmitted infections reported.",
+      "lay": "I have no concerns for sexually transmitted infections.",
+      "source_quote": "No."
+    }
+  ]
+}

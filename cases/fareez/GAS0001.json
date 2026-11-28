@@ -1,0 +1,227 @@
+{
+  "case_id": "GAS0001",
+  "source_transcript": "data/fareez/transcripts/GAS0001.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "nausea and vomiting",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've just been feeling like very nauseated for, it feels like all the time right now.",
+  "facts": [
+    {
+      "id": "nausea_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nausea for approximately 9 days.",
+      "lay": "It's been over a week. Maybe not quite two weeks, but like around then. Yeah, maybe like 9 days.",
+      "source_quote": "It's been over a week. Maybe not quite two weeks, but like around then. Yeah, maybe like 9 days."
+    },
+    {
+      "id": "nausea_character",
+      "category": "presenting complaint",
+      "clinical": "Nausea is persistent but worsens with certain smells and in the morning.",
+      "lay": "I think it's like worse when I am smelling something really bad, and it's worse in the morning. But I feel like it's always kind of there.",
+      "source_quote": "Oh, I think it's like worse when I am smelling something really bad, and it's worse in the morning. But I feel like it's always kind of there."
+    },
+    {
+      "id": "vomiting_frequency",
+      "category": "presenting complaint",
+      "clinical": "Vomiting occurs once or twice on many days.",
+      "lay": "Yeah, like a lot of days I'll throw up like once or twice.",
+      "source_quote": "Uh, yeah, like um, yeah, like a lot of days I'll throw up like once or twice."
+    },
+    {
+      "id": "urinary_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased urinary frequency, approximately every 1 to 2 hours.",
+      "lay": "Oh, like, I feel like every couple hours right now.",
+      "source_quote": "Oh, like, I feel like every couple hours right now."
+    },
+    {
+      "id": "urinary_control",
+      "category": "presenting complaint",
+      "clinical": "Patient has control over urination and does not experience urgency.",
+      "lay": "Oh I I I can control it. It's just like uncomfortable right?",
+      "source_quote": "Oh I I I can control it. It's just like uncomfortable right?"
+    },
+    {
+      "id": "urinary_pain",
+      "category": "negatives",
+      "clinical": "No pain during urination.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "thirst",
+      "category": "presenting complaint",
+      "clinical": "Increased thirst due to vomiting and potential dehydration.",
+      "lay": "I think just 'cause like I was getting I was like throwing up like so like I feel like I was a little dehydrated.",
+      "source_quote": "I think, I think just 'cause like I was getting I was like throwing up like so like I feel like I was a little dehydrated."
+    },
+    {
+      "id": "abdominal_cramps",
+      "category": "presenting complaint",
+      "clinical": "Mild abdominal cramps present, possibly related to menstrual cycle.",
+      "lay": "my stomach has been like it feels like a little crampy. I thought that maybe it could be my period but like I'm not on my period.",
+      "source_quote": "Ah no, I don't think so, well my stomach has been like it feels like a little crampy. I thought that maybe it could be my period but like I'm not on my period."
+    },
+    {
+      "id": "last_period",
+      "category": "past medical history",
+      "clinical": "Last menstrual period was approximately six weeks ago.",
+      "lay": "Oh well, let me think. Um, like six weeks ago.",
+      "source_quote": "Oh well, let me think. Um, like six weeks ago."
+    },
+    {
+      "id": "period_irregularity",
+      "category": "negatives",
+      "clinical": "Patient does not have a history of irregular periods.",
+      "lay": "I think they're usually pretty regular, but I don't I don't like I don't calculate it like to the day.",
+      "source_quote": "I think they're I think they're usually pretty regular, but I don't I don't like I don't calculate it like to the day."
+    },
+    {
+      "id": "flu_like_symptoms",
+      "category": "negatives",
+      "clinical": "No flu-like symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "fevers",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "Oh no.",
+      "source_quote": "Oh no."
+    },
+    {
+      "id": "blood_in_stools",
+      "category": "negatives",
+      "clinical": "No blood in stools reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "Uh, nothing, nothing really.",
+      "source_quote": "Uh, nothing, nothing really."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient has been using ginger for nausea but finds it ineffective.",
+      "lay": "I've been taking like like I've been chewing like those ginger things that are supposed to help with nausea, but they weren't really helpful.",
+      "source_quote": "I mean, I've been taking like like I've been chewing like those ginger things that are supposed to help with nausea, but they weren't really helpful."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergic to nickel, no food or medication allergies reported.",
+      "lay": "So just like nickel, like in jewelry, if I wear not real jewellery, it'll give me a rash, but it's not food or like or medications or anything.",
+      "source_quote": "So just like nickel, like in jewelry, if I wear not real jewellery, it'll give me a rash, but it's not food or like or medications or anything."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with one roommate.",
+      "lay": "I just I live with one roommate.",
+      "source_quote": "Um, like I I just I live with one roommate."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol very rarely due to headaches.",
+      "lay": "Uh, no, very rarely because I always get a headache.",
+      "source_quote": "Uh, no, very rarely because I always get a headache."
+    },
+    {
+      "id": "last_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Last alcohol consumption was approximately one month ago.",
+      "lay": "Oh gosh, like like a month ago probably.",
+      "source_quote": "Oh gosh, like like a month ago probably."
+    },
+    {
+      "id": "illicit_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use illicit drugs.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "sexual_activity",
+      "category": "social history",
+      "clinical": "Patient is currently sexually active with a boyfriend.",
+      "lay": "Yeah just like with my boyfriend.",
+      "source_quote": "Yeah just like with my boyfriend."
+    },
+    {
+      "id": "protection_use",
+      "category": "social history",
+      "clinical": "Patient uses condoms for protection during sex.",
+      "lay": "Yeah, we we just use condoms.",
+      "source_quote": "Yeah, we we just use condoms."
+    },
+    {
+      "id": "birth_control",
+      "category": "negatives",
+      "clinical": "Patient does not use birth control due to side effects.",
+      "lay": "I used to be on birth control but it always made me feel like like kind of sick so I don't use that anymore.",
+      "source_quote": "I used to be on birth control but it always made me feel like like kind of sick so I don't use that anymore."
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Father has high blood pressure, no other significant family medical history reported.",
+      "lay": "I guess my dad my dad has like high blood pressure, yeah, I don't think there's anything else.",
+      "source_quote": "I guess my dad my dad has like high blood pressure, yeah, I don't think there's anything else."
+    }
+  ]
+}

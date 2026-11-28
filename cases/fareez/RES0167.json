@@ -1,0 +1,215 @@
+{
+  "case_id": "RES0167",
+  "source_transcript": "data/fareez/transcripts/RES0167.txt",
+  "dropped_facts": [
+    "reflux_medication"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've just had a real bad cough.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 4-5 days.",
+      "lay": "It's been going on for 4 or 5 days now.",
+      "source_quote": "I've just had a real like a real bad cough. Umm, it's been going on for 4 or 5 days now umm, and I'm just, I'm having some trouble breathing."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences shortness of breath.",
+      "lay": "I just overall I just feel like yeah, I'm I'm short of breath.",
+      "source_quote": "Yeah, yeah, I just overall I just feel like yeah, I'm I'm short of breath."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is productive with green sputum.",
+      "lay": "I'm coughing up like gunky green stuff.",
+      "source_quote": "I'm coughing up like gunky green stuff."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling feverish for the last couple of nights.",
+      "lay": "I feel like I've probably had a fever the last couple nights.",
+      "source_quote": "I feel like I've I've probably had a fever the last couple nights."
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Patient reports mild chest pain when breathing in.",
+      "lay": "Feels a little like it hurts a little bit, like when I breathe in.",
+      "source_quote": "Feels a little like it hurts a little bit, like when I when I breathe in."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling weak and tired.",
+      "lay": "I just have felt like very rundown.",
+      "source_quote": "I just have felt like very rundown."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing wheezing.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Patient denies having a sore throat.",
+      "lay": "No, not a sore throat.",
+      "source_quote": "No, not a sore throat."
+    },
+    {
+      "id": "no_changes_in_taste_or_smell",
+      "category": "negatives",
+      "clinical": "Patient denies changes in taste or smell.",
+      "lay": "No, none of those.",
+      "source_quote": "No, none of those."
+    },
+    {
+      "id": "no_changes_in_vision_or_hearing",
+      "category": "negatives",
+      "clinical": "Patient denies changes in vision or hearing.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Patient denies significant weight loss.",
+      "lay": "But nothing like major.",
+      "source_quote": "But nothing like major."
+    },
+    {
+      "id": "no_heart_racing",
+      "category": "negatives",
+      "clinical": "Patient denies feeling heart racing.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_changes_in_bowel_movements",
+      "category": "negatives",
+      "clinical": "Patient denies changes in bowel movements.",
+      "lay": "No, no, that's all the same.",
+      "source_quote": "No, no, that's all the same."
+    },
+    {
+      "id": "no_bellyaches",
+      "category": "negatives",
+      "clinical": "Patient denies having bellyaches.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "Patient denies changes in urine.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_dizziness_or_confusion",
+      "category": "negatives",
+      "clinical": "Patient denies dizziness or confusion.",
+      "lay": "No, uh no, not dizziness or confusion.",
+      "source_quote": "No, uh no, not dizziness or confusion."
+    },
+    {
+      "id": "no_motor_loss",
+      "category": "negatives",
+      "clinical": "Patient denies loss of motor movements.",
+      "lay": "No, no, not like that kind of weak.",
+      "source_quote": "No, no, not like that kind of weak."
+    },
+    {
+      "id": "knee_replacement",
+      "category": "past medical history",
+      "clinical": "Patient had a knee replacement 5 years ago.",
+      "lay": "I did have a knee replacement, five years ago.",
+      "source_quote": "I did, I did have a knee replacement, five years ago."
+    },
+    {
+      "id": "no_copd",
+      "category": "negatives",
+      "clinical": "Patient denies having COPD.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "allergies",
+      "clinical": "Patient has seasonal allergies.",
+      "lay": "Oh, like uh, just seasonal.",
+      "source_quote": "Oh, like uh, just seasonal."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "Patient denies recent contact with sick individuals.",
+      "lay": "No, like the only person I see is my husband.",
+      "source_quote": "No, like the only person I see is my husband."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Patient denies recent travel.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "healthy_diet",
+      "category": "social history",
+      "clinical": "Patient tries to eat a healthy diet.",
+      "lay": "I try to, you know, cook, you know, whole foods for us like lots of veggies and you know fish and good meat.",
+      "source_quote": "I try to, you know, cook, you know, whole foods for us like lots of veggies and you know fish and good meat."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient denies using recreational drugs.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I'll have the occasional glass of wine on a special occasion, but not frequently and not, not heavily.",
+      "source_quote": "I'll have the occasional glass of wine on a special occasion, but not frequently and not, not heavily."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with husband in the country.",
+      "lay": "Just me and my husband. We live outside of town.",
+      "source_quote": "Uh, just me and my husband. We live outside of town."
+    },
+    {
+      "id": "no_old_carpets_or_asbestos",
+      "category": "negatives",
+      "clinical": "Patient denies presence of old carpets or asbestos in the home.",
+      "lay": "No, no we renovated probably 15 years ago, and there's no no more carpet, and there were never any asbestos problems or anything.",
+      "source_quote": "No, no we renovated probably 15 years ago, and there's no no more carpet, and there were never any asbestos problems or anything."
+    }
+  ]
+}

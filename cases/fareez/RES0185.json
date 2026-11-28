@@ -1,0 +1,325 @@
+{
+  "case_id": "RES0185",
+  "source_transcript": "data/fareez/transcripts/RES0185.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had a really runny nose and a sore throat.",
+  "facts": [
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose.",
+      "lay": "I've had a really runny nose.",
+      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed."
+    },
+    {
+      "id": "nasal_obstruction_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nasal obstruction.",
+      "lay": "My nose has been obstructed.",
+      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat.",
+      "lay": "I've kind of had this like sore throat as well over the last several days.",
+      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed. And I've kind of had this like sore throat as well over the last several days."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose.",
+      "lay": "It's been about four days.",
+      "source_quote": "About four days ago."
+    },
+    {
+      "id": "nasal_obstruction_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal obstruction.",
+      "lay": "It's been about four days.",
+      "source_quote": "About four days ago."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat.",
+      "lay": "That started about two days ago.",
+      "source_quote": "Uh, yeah, that started about two days ago."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge.",
+      "lay": "It's pretty clear and watery.",
+      "source_quote": "It's pretty clear and watery."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "I started to have a bit of a cough just this past day.",
+      "source_quote": "Yeah, actually I started to have a bit of a cough. Uh, just this past day it's it's just started."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "headache_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of headache.",
+      "lay": "Yeah, I have had a bit of a headache.",
+      "source_quote": "Yeah, I have had a bit of a headache."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache.",
+      "lay": "I felt kind of like a pressure in my face and a headache.",
+      "source_quote": "OK. Uhm pressure in your face and a headache, OK."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of headache.",
+      "lay": "It's pretty mild, it's just kind of annoying.",
+      "source_quote": "No, there, it's pretty mild, it's just kind of annoying 'cause it's still there."
+    },
+    {
+      "id": "fatigue_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I have been feeling pretty fatigued the last few days.",
+      "source_quote": "And I mean I, I have been feeling pretty fatigued the last few days."
+    },
+    {
+      "id": "no_pain_with_swallowing",
+      "category": "negatives",
+      "clinical": "Absence of pain with swallowing.",
+      "lay": "No pain with swallowing, just can kind of feel it there.",
+      "source_quote": "No pain with swallowing, just can kind of feel it there."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "Absence of sputum production.",
+      "lay": "I'm not bringing up any sputum or blood.",
+      "source_quote": "No sputum or or blood."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Absence of wheezing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting_or_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of fainting spells or dizziness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_vision_or_hearing",
+      "category": "negatives",
+      "clinical": "Absence of changes in vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_taste",
+      "category": "negatives",
+      "clinical": "Absence of changes in taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss.",
+      "lay": "It's been stable.",
+      "source_quote": "No, it's been stable."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "I don't think I've had a fever.",
+      "source_quote": "No, I don't think I've had a fever."
+    },
+    {
+      "id": "no_chills_or_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of chills or night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "Absence of rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_bowel_movements",
+      "category": "negatives",
+      "clinical": "Absence of changes in bowel movements.",
+      "lay": "I haven't had any diarrhea or constipation. Nothing like that.",
+      "source_quote": "No, I haven't had any diarrhea or, or constipation. Nothing like that."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Absence of abdominal pain.",
+      "lay": "No abdominal pain.",
+      "source_quote": "No abdominal pain."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "Absence of changes in urine.",
+      "lay": "No, no pain with urination.",
+      "source_quote": "No, no pain with urination."
+    },
+    {
+      "id": "no_gassiness_or_bloating",
+      "category": "negatives",
+      "clinical": "Absence of gassiness or bloating.",
+      "lay": "I haven't felt anything like that.",
+      "source_quote": "No, I haven't felt anything like that."
+    },
+    {
+      "id": "no_muscle_aches_or_joint_pains",
+      "category": "negatives",
+      "clinical": "Absence of muscle aches or joint pains.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_longstanding_medical_conditions",
+      "category": "negatives",
+      "clinical": "Absence of longstanding medical conditions.",
+      "lay": "I'm healthy, I haven't had any conditions.",
+      "source_quote": "I'm healthy, I haven't had any any conditions."
+    },
+    {
+      "id": "no_hospitalizations_or_surgeries",
+      "category": "negatives",
+      "clinical": "Absence of hospitalizations or surgeries.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "Absence of medications.",
+      "lay": "No medications.",
+      "source_quote": "No medications."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "They are, yes.",
+      "source_quote": "They are, yes."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of allergies.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "no_family_history_of_conditions",
+      "category": "negatives",
+      "clinical": "Absence of family history of lung or heart conditions.",
+      "lay": "Everyone in the family is healthy.",
+      "source_quote": "No. No. Everyone in the family is healthy."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Absence of smoking.",
+      "lay": "Nope, I don't.",
+      "source_quote": "Nope, I don't."
+    },
+    {
+      "id": "occasional_recreational_drug_use",
+      "category": "social history",
+      "clinical": "Occasional recreational drug use.",
+      "lay": "I'll have a joint every once in awhile, like socially with friends.",
+      "source_quote": "No. Well, I I use like I'll have a joint every once in awhile, like socially with friends, but uh, that's I mean, maybe a couple of times per month."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Alcohol consumption frequency.",
+      "lay": "I'll have a few beers on the weekend maybe, so maybe like four or five drinks per week.",
+      "source_quote": "Yeah, I'll have uhm, like I don't know, a few beers on the weekend maybe so I don't know, maybe like four or five drinks per week."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "Absence of recent contact with sick individuals.",
+      "lay": "I don't think so.",
+      "source_quote": "No, I am. I don't, I don't think so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Absence of recent travel.",
+      "lay": "No, been just at home.",
+      "source_quote": "No, been been just at home."
+    },
+    {
+      "id": "living_in_student_house",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "I just live in a student house.",
+      "source_quote": "So I, I just live in a student house with a."
+    },
+    {
+      "id": "no_mold_or_asbestos_concerns",
+      "category": "negatives",
+      "clinical": "Absence of mold or asbestos concerns in living environment.",
+      "lay": "There aren't many carpets and things like that, so I guess no.",
+      "source_quote": "It's mostly like hardwood or like kind of ceramic flooring so there aren't many carpets and things like that, so I guess no."
+    }
+  ]
+}

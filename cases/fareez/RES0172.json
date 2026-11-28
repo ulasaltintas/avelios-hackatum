@@ -1,0 +1,273 @@
+{
+  "case_id": "RES0172",
+  "source_transcript": "data/fareez/transcripts/RES0172.txt",
+  "dropped_facts": [
+    "headache_character",
+    "difficulty_swallowing",
+    "altered_sense_of_smell"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "tech worker"
+  },
+  "opening_line": "I've had a cough for two days and now I have a fever.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough two days ago.",
+      "lay": "I started to have this cough two days ago.",
+      "source_quote": "So two days ago I started to have this cough."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough duration of two days.",
+      "lay": "It's been about two days.",
+      "source_quote": "So two days ago I started to have this cough."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "cough_worse",
+      "category": "presenting complaint",
+      "clinical": "Cough worsened initially, then remained the same.",
+      "lay": "It got worse at first and then it's been about the same since then.",
+      "source_quote": "it got worse at first and then it's been about the same since then."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs spontaneously throughout the day.",
+      "lay": "It just kinda comes on like throughout the day spontaneously.",
+      "source_quote": "It just kinda comes on like throughout the day on it spontaneously."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever today.",
+      "lay": "I've noticed the fever as well today.",
+      "source_quote": "just today I've noticed the fever as well."
+    },
+    {
+      "id": "fever_temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever temperature recorded at 38.1 or 38.2 degrees Celsius.",
+      "lay": "I checked it and it was just over 38, like 38.1 or two.",
+      "source_quote": "I checked it and it was, like just over 38 I think like 38.1 or two."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headache over the last few days.",
+      "lay": "I've had a headache the last few days.",
+      "source_quote": "I've had a headache the last few days."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity rated at 5 out of 10.",
+      "lay": "I would say maybe a 5.",
+      "source_quote": "I would say maybe a 5."
+    },
+    {
+      "id": "headache_relief",
+      "category": "presenting complaint",
+      "clinical": "Tylenol reduced headache severity to 2 or 3.",
+      "lay": "It probably took it down to a two or three.",
+      "source_quote": "It was sort of still there, but did help."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling tired over the last couple of days.",
+      "lay": "I have felt just tired over these last couple of days.",
+      "source_quote": "I have felt just tired and, over these last couple of days."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient reports sore throat.",
+      "lay": "I have had a sore throat as well.",
+      "source_quote": "I have had a sore throat as well."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose reported.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "no_breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties breathing reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, haven't had any chest pain.",
+      "source_quote": "No, haven't had any chest pain."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "I haven't had any diarrhea.",
+      "source_quote": "No, no, I haven't had ah, any diarrhea."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported.",
+      "lay": "I haven't had any of those symptoms.",
+      "source_quote": "I haven't had any of those symptoms."
+    },
+    {
+      "id": "no_past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported except for a knee surgery.",
+      "lay": "No, I haven't had any.",
+      "source_quote": "Uhm? No, I haven't."
+    },
+    {
+      "id": "knee_surgery",
+      "category": "past medical history",
+      "clinical": "Past surgery on knee due to torn ACL.",
+      "lay": "I had surgery on my knee when I was a teenager.",
+      "source_quote": "I uh tore my ACL but it's been good since then."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "birth_control_medication",
+      "category": "medication",
+      "clinical": "Currently taking birth control for five years.",
+      "lay": "I'm on birth control right now.",
+      "source_quote": "I'm on birth control right now."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Oh no, I don't think so.",
+      "source_quote": "Oh no, I don't think so."
+    },
+    {
+      "id": "family_history_breast_cancer",
+      "category": "family history",
+      "clinical": "Aunt had breast cancer.",
+      "lay": "My aunt had breast cancer.",
+      "source_quote": "my aunt had had breast cancer."
+    },
+    {
+      "id": "family_history_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Father has high blood pressure.",
+      "lay": "My dad has high blood pressure.",
+      "source_quote": "my dad has high blood pressure."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_past_smoking",
+      "category": "negatives",
+      "clinical": "Patient has never smoked in the past.",
+      "lay": "I've stayed away from that.",
+      "source_quote": "I I've stayed away from that."
+    },
+    {
+      "id": "occasional_recreational_drug_use",
+      "category": "social history",
+      "clinical": "Occasional use of marijuana at parties.",
+      "lay": "Sometimes, we'll smoke with friends at a party.",
+      "source_quote": "Yeah, sometimes, well, we'll smoke with like friends at a party."
+    },
+    {
+      "id": "no_recent_recreational_drug_use",
+      "category": "negatives",
+      "clinical": "No recent recreational drug use reported.",
+      "lay": "I haven't done that in awhile.",
+      "source_quote": "I haven't done that in awhile."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use at parties.",
+      "lay": "Sometimes at a party.",
+      "source_quote": "Similar like sometimes at a party."
+    },
+    {
+      "id": "no_recent_alcohol_use",
+      "category": "negatives",
+      "clinical": "No alcohol use in recent months.",
+      "lay": "I haven't really had any alcohol in months.",
+      "source_quote": "I haven't really had any alcohol on in months."
+    },
+    {
+      "id": "currently_working",
+      "category": "social history",
+      "clinical": "Patient is currently working from home.",
+      "lay": "I work for this tech company and I've been able to do a lot of my stuff at home.",
+      "source_quote": "I work for this tech company so I've been able to do a lot of my stuff at at home."
+    },
+    {
+      "id": "recent_exposure_to_sick_people",
+      "category": "social history",
+      "clinical": "Attended a family party last weekend with potential exposure.",
+      "lay": "There was a family party that we went to.",
+      "source_quote": "there was a family party that we went to."
+    },
+    {
+      "id": "no_travel_outside_province",
+      "category": "negatives",
+      "clinical": "No travel outside the province reported.",
+      "lay": "I haven't traveled anywhere outside the province.",
+      "source_quote": "I mean that was just here in town so."
+    },
+    {
+      "id": "no_change_in_taste",
+      "category": "negatives",
+      "clinical": "No change in taste reported.",
+      "lay": "My taste has been okay.",
+      "source_quote": "my taste has been OK."
+    }
+  ]
+}

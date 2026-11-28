@@ -1,0 +1,199 @@
+{
+  "case_id": "RES0007",
+  "source_transcript": "data/fareez/transcripts/RES0007.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "16 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having some trouble breathing when I run.",
+  "facts": [
+    {
+      "id": "asthma_diagnosis",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma diagnosed in childhood.",
+      "lay": "I was told that I have asthma like I had it when I was a little kid.",
+      "source_quote": "they told me that I have asthma like I had it when I was a little kid"
+    },
+    {
+      "id": "breathing_difficulty_exercise",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences difficulty breathing during exercise.",
+      "lay": "I can't really breathe when I'm running that fast.",
+      "source_quote": "I can't really breathe when I'm running that fast."
+    },
+    {
+      "id": "breathing_difficulty_duration",
+      "category": "presenting complaint",
+      "clinical": "Breathing difficulty resolves within a few minutes after stopping the activity.",
+      "lay": "If I stop doing like the thing I'm doing it doesn't take very long, like a couple of minutes.",
+      "source_quote": "If I stop doing like the thing I'm doing it, I I don't know not very long like couple of minutes."
+    },
+    {
+      "id": "breathing_difficulty_cold_weather",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences chest tightness and difficulty breathing in cold weather.",
+      "lay": "Sometimes when it's really cold outside, my chest feels tight and I can't breathe.",
+      "source_quote": "sometimes when it's really cold outside, I'll go out and like it. My chest feels tight and just feel like I can't breathe."
+    },
+    {
+      "id": "breathing_difficulty_cats",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences wheezing and difficulty breathing around cats.",
+      "lay": "When I was around the cats, I felt like I got wheezy and it took longer for my breathing to get easier.",
+      "source_quote": "When I was around the cats, yeah."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Patient denies having a cough.",
+      "lay": "I don't think so.",
+      "source_quote": "Uh, no, I don't think so."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Patient denies having nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "Patient denies having urinary problems.",
+      "lay": "No, no.",
+      "source_quote": "Uh, like. No, no."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "Patient denies having bowel problems.",
+      "lay": "No, that's all good.",
+      "source_quote": "uh no, no. No, that's all good."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "Patient denies having fever or chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Patient denies having night sweats.",
+      "lay": "Oh no.",
+      "source_quote": "Oh no."
+    },
+    {
+      "id": "no_recent_hospitalizations",
+      "category": "negatives",
+      "clinical": "Patient denies recent hospitalizations.",
+      "lay": "No, no that's it.",
+      "source_quote": "No, no that's it."
+    },
+    {
+      "id": "no_other_medical_conditions",
+      "category": "negatives",
+      "clinical": "Patient denies having other medical conditions.",
+      "lay": "No, no that's it.",
+      "source_quote": "No, no that's it."
+    },
+    {
+      "id": "no_previous_sti",
+      "category": "negatives",
+      "clinical": "Patient denies having a sexually transmitted infection.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_self_harm_thoughts",
+      "category": "negatives",
+      "clinical": "Patient denies having thoughts of self-harm.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_asthma_history",
+      "category": "family history",
+      "clinical": "Patient's father had asthma in childhood but does not have it now.",
+      "lay": "My dad maybe had asthma when he was younger, but he doesn't really have it now.",
+      "source_quote": "like may my dad, I think he maybe had asthma when he was younger, but like he doesn't really have it now."
+    },
+    {
+      "id": "family_allergy_history",
+      "category": "family history",
+      "clinical": "Patient's father experiences seasonal allergies.",
+      "lay": "My dad also really gets like a runny nose in the spring.",
+      "source_quote": "my dad also really. Dad gets like a runny nose in the spring."
+    },
+    {
+      "id": "using_inhaler",
+      "category": "medication",
+      "clinical": "Patient uses an inhaler as prescribed by the doctor.",
+      "lay": "I have the inhaler that the doctor gave me last time.",
+      "source_quote": "Like I have the, uh um inhaler that the doctor gave me last time."
+    },
+    {
+      "id": "using_inhaler_frequency",
+      "category": "medication",
+      "clinical": "Patient uses inhaler daily, sometimes forgetting the second dose.",
+      "lay": "I always use the one supposed to be like 2 times a day, but sometimes I just do it once a day if I forget the second one.",
+      "source_quote": "I always use the 1 supposed to be like 2 times a day, the one that starts with an 's', um but sometimes I just do it once a day if I forget the second one."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "negatives",
+      "clinical": "Patient experiences symptoms consistent with seasonal allergies in spring.",
+      "lay": "I usually feel like that in the springtime.",
+      "source_quote": "I usually feel like that in the springtime."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Patient lives with both parents and a younger sibling.",
+      "lay": "I live with my mom and dad and my little brother.",
+      "source_quote": "You know, like I live with my mom and Dad and I like my little brother."
+    },
+    {
+      "id": "school_grade",
+      "category": "social history",
+      "clinical": "Patient is in Grade 11 at high school.",
+      "lay": "I'm in Grade 11.",
+      "source_quote": "And, I'm in Grade 11."
+    },
+    {
+      "id": "hobbies",
+      "category": "social history",
+      "clinical": "Patient enjoys playing video games and is interested in joining the Marines.",
+      "lay": "I like playing video games and I was really wanting to join the Marines.",
+      "source_quote": "I like I like playing video games, I was really wanting to join the Marines."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient occasionally drinks alcohol at parties.",
+      "lay": "Sometimes we'll drink beer like at parties on the weekend.",
+      "source_quote": "I mean, sometimes we'll drink beer like at parties on the weekend."
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Patient has a normal diet consisting of sandwiches, cereal, and home-cooked meals.",
+      "lay": "My mom always makes me a lunch like I'll have like a sandwich for lunch.",
+      "source_quote": "Oh, well my mom always like makes me a lunch like I'll have like a sandwich for lunch with like you know ham and cheese or something."
+    },
+    {
+      "id": "sexual_activity",
+      "category": "social history",
+      "clinical": "Patient is sexually active with one girlfriend and uses condoms.",
+      "lay": "I have a girlfriend. Just with her, like just recently.",
+      "source_quote": "Like I have a girlfriend. Just with her. Uh, like just recently."
+    }
+  ]
+}

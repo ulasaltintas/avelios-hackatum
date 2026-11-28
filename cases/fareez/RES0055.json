@@ -1,0 +1,339 @@
+{
+  "case_id": "RES0055",
+  "source_transcript": "data/fareez/transcripts/RES0055.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "chronic obstructive pulmonary disease (COPD) exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been a bit concerned about some breathing difficulties over the last few days.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough symptoms.",
+      "lay": "The cough started about a week ago.",
+      "source_quote": "the cough at least a week back"
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath symptoms.",
+      "lay": "The trouble breathing started about two to three days ago.",
+      "source_quote": "it started I would say two to three days ago"
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough is wet with sputum production.",
+      "lay": "I usually have a cough, but this past week the coughing has been much worse with a lot of more sputum.",
+      "source_quote": "the coughing has been much worse with a lot of more sputum"
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum is clear white.",
+      "lay": "It's mainly like clear white.",
+      "source_quote": "It's mainly like clear white."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Presence of wheezing.",
+      "lay": "I do find myself wheezing a little over the last few days as well.",
+      "source_quote": "I do find myself wheezing a little over the last few days as well."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain associated with shortness of breath.",
+      "lay": "I don't really have any pains.",
+      "source_quote": "Oh no, I don't really have any pains."
+    },
+    {
+      "id": "past_medical_history_copd",
+      "category": "past medical history",
+      "clinical": "History of chronic obstructive pulmonary disease (COPD).",
+      "lay": "I've had COPD for a long time.",
+      "source_quote": "I've had COPD for a long time"
+    },
+    {
+      "id": "copd_duration",
+      "category": "past medical history",
+      "clinical": "Duration of COPD is more than 10 years.",
+      "lay": "I've had COPD for more than 10 years now.",
+      "source_quote": "I've had COPD for more than... I guess more than 10 years now"
+    },
+    {
+      "id": "hospitalization_history",
+      "category": "past medical history",
+      "clinical": "History of hospitalization due to lung infection.",
+      "lay": "I had to be admitted because I had some shortness of breath.",
+      "source_quote": "I did a couple of years ago, I had to be admitted because I had some shortness of breath."
+    },
+    {
+      "id": "lung_infection_history",
+      "category": "past medical history",
+      "clinical": "History of lung infection treated with antibiotics.",
+      "lay": "They said I had some kind of lung infection at that time, so they gave me some antibiotics while I was in the hospital.",
+      "source_quote": "Yeah, they said I had some kind of lung infection at that time, so they gave me some antibiotics while I was in the hospital."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "I didn't really think it was a fever.",
+      "source_quote": "I didn't really think it was a fever."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "Absence of skin changes or rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vision_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in vision or hearing.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "smell_taste_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in smell or taste.",
+      "lay": "I think they're the same.",
+      "source_quote": "I think they're the same."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of nasal congestion.",
+      "lay": "I do feel a bit stuffy, but it's not too bad.",
+      "source_quote": "I do feel a bit stuffy, but it's not too bad."
+    },
+    {
+      "id": "no_leg_swelling",
+      "category": "negatives",
+      "clinical": "Absence of swelling in legs or upper limbs.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_calf_pain",
+      "category": "negatives",
+      "clinical": "Absence of calf pain.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness or fainting spells.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_memory_loss",
+      "category": "negatives",
+      "clinical": "Absence of memory loss or confusion.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in bowel movement or abdominal pain.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_urination_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes to urinating.",
+      "lay": "No, that's all fine.",
+      "source_quote": "No, that's all fine."
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I do have some high blood pressure.",
+      "source_quote": "I do have some high blood pressure which I take, I think I take one of these medications called metoprolol."
+    },
+    {
+      "id": "metoprolol",
+      "category": "medication",
+      "clinical": "Current medication for hypertension is metoprolol.",
+      "lay": "I think I take one of these medications called metoprolol.",
+      "source_quote": "I think I take one of these medications called metoprolol."
+    },
+    {
+      "id": "blood_pressure_check",
+      "category": "past medical history",
+      "clinical": "Last blood pressure check was a month ago.",
+      "lay": "Probably like a month ago and it was pretty good.",
+      "source_quote": "Probably like a month ago and it was pretty good."
+    },
+    {
+      "id": "blood_pressure_reading",
+      "category": "past medical history",
+      "clinical": "Recent blood pressure reading was 135/80.",
+      "lay": "I think the last one I took was probably like 135 / 80.",
+      "source_quote": "I think the last one I took was probably like 135 / 80."
+    },
+    {
+      "id": "tonsillectomy",
+      "category": "past medical history",
+      "clinical": "History of tonsillectomy in childhood.",
+      "lay": "Back when I was a kid I had my tonsils removed.",
+      "source_quote": "back when I was a kid I had my tonsils removed."
+    },
+    {
+      "id": "multivitamins",
+      "category": "medication",
+      "clinical": "Current use of multivitamins.",
+      "lay": "I do take multivitamins.",
+      "source_quote": "I do take multivitamins."
+    },
+    {
+      "id": "puffers_usage",
+      "category": "medication",
+      "clinical": "Use of inhalers for COPD management.",
+      "lay": "I do have three like different puffers I take.",
+      "source_quote": "I do have three like different puffers I take."
+    },
+    {
+      "id": "ventolin",
+      "category": "medication",
+      "clinical": "Use of Ventolin as a short-acting beta agonist.",
+      "lay": "I think one of them is called ventolin.",
+      "source_quote": "I think one of them is called ventolin."
+    },
+    {
+      "id": "spiriva",
+      "category": "medication",
+      "clinical": "Use of Spiriva as a long-acting anticholinergic.",
+      "lay": "I think the second one is called the Spiriva.",
+      "source_quote": "I think the second one is called the Spiriva."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient believes immunizations are up to date.",
+      "lay": "Yeah, I think so.",
+      "source_quote": "Yeah, I think so."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of known allergies.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "negatives",
+      "clinical": "Absence of family history of lung conditions.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Umm, no I don't think so."
+    },
+    {
+      "id": "family_heart_condition",
+      "category": "family history",
+      "clinical": "Family history of heart disease (father died of heart attack).",
+      "lay": "My father died of a heart attack in his 60s.",
+      "source_quote": "Yeah, my father died of a heart attack in his 60s."
+    },
+    {
+      "id": "family_cancer_history",
+      "category": "family history",
+      "clinical": "Family history of skin cancer (uncle had skin cancer).",
+      "lay": "My uncle had skin cancer.",
+      "source_quote": "My uncle had skin cancer."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Current smoking status is one pack per day for 20 years.",
+      "lay": "I've been smoking for around, I would say the last 20 years.",
+      "source_quote": "Yeah, I've been smoking for around, I would say the last 20 years."
+    },
+    {
+      "id": "smoking_amount",
+      "category": "social history",
+      "clinical": "Smoking amount is one pack per day.",
+      "lay": "Probably I would say pack a day for the last 20 years.",
+      "source_quote": "Probably I would say pack a day for the last 20 years."
+    },
+    {
+      "id": "thought_about_quitting",
+      "category": "social history",
+      "clinical": "Patient has considered quitting smoking but is not ready.",
+      "lay": "I definitely do smoke less than before though. OK, but yeah, I don't think I'm ready to quit yet.",
+      "source_quote": "I definitely do smoke less than before though. OK, but yeah, I don't think I'm ready to quit yet."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol use is once a week.",
+      "lay": "Maybe once a week I would have a small Cup of whiskey.",
+      "source_quote": "Umm, yeah, maybe once a week I would have a small Cup of whiskey."
+    },
+    {
+      "id": "no_other_drugs",
+      "category": "social history",
+      "clinical": "Absence of use of other drugs.",
+      "lay": "No, no marijuana, no other drugs.",
+      "source_quote": "No, no marijuana, no other drugs."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in a small bungalow in London.",
+      "lay": "Right now I live in a small bungalow in London.",
+      "source_quote": "Right now I live in a small bungalow in London."
+    },
+    {
+      "id": "no_environmental_triggers",
+      "category": "negatives",
+      "clinical": "Absence of known environmental triggers for COPD.",
+      "lay": "I don't think so. Everything is pretty up to date.",
+      "source_quote": "I don't think so. Everything is pretty up to date."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "Absence of recent contact with sick individuals.",
+      "lay": "No, I've been mostly trying to isolate and like just be in my own home.",
+      "source_quote": "No, I've been mostly trying to isolate and like just be in my own home."
+    },
+    {
+      "id": "no_travel_recently",
+      "category": "negatives",
+      "clinical": "Absence of recent travel.",
+      "lay": "Nope, I've been in Ontario since the beginning of the pandemic.",
+      "source_quote": "Nope, I've been in Ontario since the beginning of the pandemic."
+    }
+  ]
+}

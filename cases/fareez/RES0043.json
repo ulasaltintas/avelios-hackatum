@@ -1,0 +1,237 @@
+{
+  "case_id": "RES0043",
+  "source_transcript": "data/fareez/transcripts/RES0043.txt",
+  "dropped_facts": [
+    "shortness_of_breath",
+    "fever_max"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "James",
+    "age": "7 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been coughing and has a fever.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started after returning home from school.",
+      "lay": "He started to have a bit of a cough when he got home from school on Wednesday.",
+      "source_quote": "when he got home from school on Wednesday, he seemed fine, but he, I don't know that night he started to have a bit of like a cough."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for 3 days.",
+      "lay": "It's been more like 3 days since he started coughing.",
+      "source_quote": "it's been more like 3 three days like Wednesday is when he came home and then, and then today's Friday."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "I think it's a dry cough.",
+      "source_quote": "I think it's dry."
+    },
+    {
+      "id": "cough_productive",
+      "category": "negatives",
+      "clinical": "Cough is not productive.",
+      "lay": "He hasn't been spitting up anything.",
+      "source_quote": "I haven't noticed him like spitting up anything."
+    },
+    {
+      "id": "cough_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing noted.",
+      "lay": "He's not wheezy at all.",
+      "source_quote": "No, no, not that I've noticed."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough is worsening over time.",
+      "lay": "I think his cough is getting worse.",
+      "source_quote": "I think so. Because yeah, he first day he just seemed like little dry and then yesterday is coughing and today he actually has a fever."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started 3 days ago.",
+      "lay": "He has had a fever for the past few days.",
+      "source_quote": "he actually has a fever."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite noted.",
+      "lay": "He doesn't seem to have a big appetite right now.",
+      "source_quote": "he doesn't seem to have a big appetite right now."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Mild runny nose reported.",
+      "lay": "Maybe a bit of like a runny nose.",
+      "source_quote": "Maybe a bit of like a runny nose."
+    },
+    {
+      "id": "taste_changes",
+      "category": "presenting complaint",
+      "clinical": "Possible loss of taste.",
+      "lay": "I wonder if he's losing his sense of taste a little bit.",
+      "source_quote": "I wonder if he's losing his sense of taste a little bit."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No, he hasn't complained of chills.",
+      "source_quote": "No."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No, he hasn't had night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes noted.",
+      "lay": "I haven't noticed anything like that.",
+      "source_quote": "No, I haven't noticed anything like that."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No changes in his bowel movements.",
+      "source_quote": "I'm sorry, no changes."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, he hasn't had any nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, he hasn't vomited.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urine_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine noted.",
+      "lay": "I don't think so, I haven't noticed anything.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No, just like fatigue.",
+      "source_quote": "No, just like fatigue."
+    },
+    {
+      "id": "confusion",
+      "category": "negatives",
+      "clinical": "No confusion reported.",
+      "lay": "No, he hasn't had any confusion.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history except for a broken arm.",
+      "lay": "He hasn't had to go to the doctor like ever except for when he broke his arm once.",
+      "source_quote": "he hasn't like decide to like vaccines, he hasn't had to go to the doctor like ever. I mean, he broke his arm once but that was it."
+    },
+    {
+      "id": "pregnancy_history",
+      "category": "past medical history",
+      "clinical": "Normal pregnancy reported.",
+      "lay": "Yeah totally, everything was normal with my pregnancy with him.",
+      "source_quote": "Yeah totally."
+    },
+    {
+      "id": "newborn_complications",
+      "category": "past medical history",
+      "clinical": "No complications after birth.",
+      "lay": "No, everything was really good after he was born.",
+      "source_quote": "No, no, like everything was things really good."
+    },
+    {
+      "id": "milestones",
+      "category": "past medical history",
+      "clinical": "All developmental milestones met.",
+      "lay": "Yeah totally, he hit all his milestones.",
+      "source_quote": "Yeah totally."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No, I don't think so.",
+      "source_quote": "no, no, I don't think so."
+    },
+    {
+      "id": "immunizations",
+      "category": "past medical history",
+      "clinical": "Up to date with immunizations.",
+      "lay": "Yep, he's up to date with all his immunizations.",
+      "source_quote": "Yep."
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "No, everyone is really healthy.",
+      "source_quote": "Uh, no, everyone is really healthy."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with parents and a sibling.",
+      "lay": "He lives with me and my husband, and he has a little sister.",
+      "source_quote": "He lives with me and my husband, and he has a little sister."
+    },
+    {
+      "id": "sibling_health",
+      "category": "social history",
+      "clinical": "Sister is healthy.",
+      "lay": "Yeah, she's healthy.",
+      "source_quote": "Yeah I like she, yeah she's healthy."
+    },
+    {
+      "id": "environmental_exposures",
+      "category": "negatives",
+      "clinical": "No environmental concerns reported.",
+      "lay": "No, there are no concerns like that in our home.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts outside of school.",
+      "lay": "Not outside of school, we haven't been contacted about anything.",
+      "source_quote": "Not not like outside of school."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, he hasn't traveled anywhere recently.",
+      "source_quote": "No."
+    }
+  ]
+}

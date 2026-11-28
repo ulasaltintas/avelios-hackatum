@@ -1,0 +1,230 @@
+{
+  "case_id": "RES0121",
+  "source_transcript": "data/fareez/transcripts/RES0121.txt",
+  "dropped_facts": [
+    "no_sputum",
+    "no_alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this cough for the past four days and it just won't go away.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is four days.",
+      "lay": "I've had this cough for the past four days.",
+      "source_quote": "I've had this cough, um, for the past four days and it just can't, it won't go away."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "Uh, it's dry."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No coughing up blood.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other symptoms besides cough.",
+      "lay": "No, nothing else.",
+      "source_quote": "No, nothing else."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_cough_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of cough lasting more than four days.",
+      "lay": "Yeah, it's happened to me in the past.",
+      "source_quote": "Yeah, it's happened to me in the past."
+    },
+    {
+      "id": "cough_bothersome",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Cough is more bothersome this time.",
+      "lay": "It's just more bothersome this time cause I'm coughing a lot more.",
+      "source_quote": "but it's just more bothersome this time cause I'm coughing a lot more."
+    },
+    {
+      "id": "tried_cough_suppressants",
+      "category": "medication",
+      "clinical": "Patient has tried over-the-counter cough suppressants.",
+      "lay": "I tried some over-the-counter cough suppressants.",
+      "source_quote": "I tried some over-the-counter cough suppressants."
+    },
+    {
+      "id": "no_cough_worsening_triggers",
+      "category": "negatives",
+      "clinical": "No triggers making cough worse.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough_constant",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant throughout the day.",
+      "lay": "It's pretty, it's pretty constant.",
+      "source_quote": "Uh, it's pretty, it's pretty constant."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No increased tiredness or fatigue.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Um no, nothing like that.",
+      "source_quote": "Um no, nothing like that."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, no shortness of breath.",
+      "source_quote": "No, no shortness of breath."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Um nope, nothing like that.",
+      "source_quote": "Um nope, nothing like that."
+    },
+    {
+      "id": "no_sleep_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in sleep or appetite.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_significant_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "otherwise_healthy",
+      "category": "past medical history",
+      "clinical": "Patient reports being otherwise healthy.",
+      "lay": "Uh, no I don't, I'm otherwise healthy.",
+      "source_quote": "Uh, no I don't, I'm otherwise healthy."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_environmental_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to environmental factors.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_history_conditions",
+      "category": "family history",
+      "clinical": "No family history of medical conditions related to heart, lungs, or cancers.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Patient lives alone in an apartment.",
+      "lay": "I live in um, an apartment by myself.",
+      "source_quote": "I live in um, an apartment by myself."
+    },
+    {
+      "id": "occupation_student",
+      "category": "social history",
+      "clinical": "Patient is a student.",
+      "lay": "I'm a student.",
+      "source_quote": "I'm a student."
+    },
+    {
+      "id": "part_time_work",
+      "category": "social history",
+      "clinical": "Patient works part-time as a barista.",
+      "lay": "I work part time. I work as a barista.",
+      "source_quote": "I work part time. I work as a barista."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts recently.",
+      "lay": "Not that I've heard of, no.",
+      "source_quote": "Not that I've heard of, no."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside the province.",
+      "lay": "Nope, not outside the province.",
+      "source_quote": "Nope, not outside the province."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not currently smoke.",
+      "lay": "Um, no I, well, I used to smoke before. I stopped last year.",
+      "source_quote": "Um, no I, well, I used to smoke before. I stopped last year."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "past medical history",
+      "clinical": "Patient smoked for two years.",
+      "lay": "I smoked just a couple, like two years.",
+      "source_quote": "I smoked just a couple, like two years."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    }
+  ]
+}

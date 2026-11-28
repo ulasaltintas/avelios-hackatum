@@ -1,0 +1,187 @@
+{
+  "case_id": "RES0092",
+  "source_transcript": "data/fareez/transcripts/RES0092.txt",
+  "dropped_facts": [
+    "past_medical_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "post-viral cough",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "undergraduate student"
+  },
+  "opening_line": "I've had this cough for about two weeks.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough lasting for two weeks.",
+      "lay": "I've had this cough now, it's been going on for about two weeks.",
+      "source_quote": "Yeah, so I've had this cough now, it's been going on for about two weeks, just, just hasn't gone away."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mixed, with dry and sputum production.",
+      "lay": "It's been a mix, it's been dry sometimes and I have had a little bit of sputum production recently.",
+      "source_quote": "Uh, yeah it's been, uhm, mix, it's been dry sometimes and I have had a little bit of sputum production recently, uh, it's been mostly clear though."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "negatives",
+      "clinical": "Cough has not worsened over the past two weeks.",
+      "lay": "No, it's been about the same.",
+      "source_quote": "No, it's been about the same."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, I haven't noticed any blood.",
+      "source_quote": "No, I haven't noticed any blood."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "Not, no.",
+      "source_quote": "Not, no."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Runny nose reported last week, now improved.",
+      "lay": "Yeah, my nose was a bit runny last week, but it's, that's better now.",
+      "source_quote": "Yeah, my nose was a bit runny last week, but it's, that's better now."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Sore throat experienced last week for three days.",
+      "lay": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue.",
+      "source_quote": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue."
+    },
+    {
+      "id": "symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Other symptoms lasted for three days.",
+      "lay": "Those were uh, yeah, that was last week for about three days, and then I started to feel better.",
+      "source_quote": "Those were uh, yeah, that was last week for about three days, and then I started to feel better."
+    },
+    {
+      "id": "fatigue",
+      "category": "negatives",
+      "clinical": "Fatigue and headache resolved.",
+      "lay": "Those are both, yeah, they're gone.",
+      "source_quote": "Those are both, yeah, they're gone."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough triggered by cold air and exertion.",
+      "lay": "Maybe when I went out into the cold or, uhm, like, when I went for a run where I really kind of exerted myself, it brought it on.",
+      "source_quote": "Uhm, maybe like, maybe when I went out into the cold or, uhm, like, when I went for a run where I really kind of exerted myself, it brought it on."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "Uhm, no. Nothing like that.",
+      "source_quote": "Uhm, no. Nothing like that."
+    },
+    {
+      "id": "abdominal_symptoms",
+      "category": "negatives",
+      "clinical": "No abdominal or urinary symptoms reported.",
+      "lay": "No, I haven't had anything like, like that.",
+      "source_quote": "No, I haven't had anything like, like that."
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "Taking birth control.",
+      "lay": "Yeah, I'm taking a birth control.",
+      "source_quote": "Yeah, I'm taking a birth control."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "lung_conditions",
+      "category": "negatives",
+      "clinical": "No lung-related diseases reported.",
+      "lay": "Uhm, no, nothing like that.",
+      "source_quote": "Uhm, no, nothing like that."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Lives with roommates.",
+      "lay": "I live with a few roommates.",
+      "source_quote": "Alright, so I live with a few roommates."
+    },
+    {
+      "id": "contact_with_sick",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals reported.",
+      "lay": "No, not that I could think of.",
+      "source_quote": "No, not that I could think of."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside the city or country.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional social alcohol use.",
+      "lay": "Sometimes yeah, I will with friends, kind of socially.",
+      "source_quote": "Sometimes yeah, I, I will with friends, kind of socially."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional social marijuana use.",
+      "lay": "Uh, sometimes with, like socially with friends, but that might be once a month or probably even less.",
+      "source_quote": "Uh, sometimes with, like socially with friends, but that might be once a month or probably even less."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drugs reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

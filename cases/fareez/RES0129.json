@@ -1,0 +1,239 @@
+{
+  "case_id": "RES0129",
+  "source_transcript": "data/fareez/transcripts/RES0129.txt",
+  "dropped_facts": [
+    "fever_onset",
+    "fever_temperature",
+    "immunizations",
+    "pets"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral upper respiratory infection with possible ear infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Liam",
+    "age": "2 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My son has had a cough for a few days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 2-3 days.",
+      "lay": "He's had this cough that's been going on for a few days now.",
+      "source_quote": "he's had this cough that's been going on for a few days now"
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose is 2-3 days.",
+      "lay": "The runny nose started about 2-3 days ago.",
+      "source_quote": "runny nose started about yeah 2-3 days ago"
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Clear and watery nasal discharge.",
+      "lay": "Pretty clear and watery.",
+      "source_quote": "Pretty clear and watery"
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's been dry.",
+      "source_quote": "It's been dry"
+    },
+    {
+      "id": "cough_sound",
+      "category": "presenting complaint",
+      "clinical": "Cough does not sound harsh.",
+      "lay": "It sounds kinda like a typical cough.",
+      "source_quote": "It sounds kinda like a typical cough."
+    },
+    {
+      "id": "ear_tugging_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of ear tugging is 2 days.",
+      "lay": "I've noticed that he's been just tugging at his ear more as well.",
+      "source_quote": "I've noticed that he's been just tugging at his ear more as well."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability noted.",
+      "lay": "He's been a bit more irritable and not eating as much.",
+      "source_quote": "he's been a bit more irritable and not eating as much"
+    },
+    {
+      "id": "ear_discharge",
+      "category": "negatives",
+      "clinical": "No ear discharge noted.",
+      "lay": "No discharge from the ear.",
+      "source_quote": "no discharge from the ear."
+    },
+    {
+      "id": "ear_swelling",
+      "category": "negatives",
+      "clinical": "No swelling of the ear noted.",
+      "lay": "The outside of the ear looks normal.",
+      "source_quote": "the outside of the ear looks normal."
+    },
+    {
+      "id": "bowel_movements",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements are normal.",
+      "lay": "That's been normal.",
+      "source_quote": "That's been normal."
+    },
+    {
+      "id": "urine_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine noted.",
+      "lay": "No, it's been normal.",
+      "source_quote": "it's been normal."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Had croup six months ago, recovered quickly.",
+      "lay": "About six months ago he had croup but he recovered quickly from that.",
+      "source_quote": "about six months ago he had uhm croup I think but he recovered quickly from that"
+    },
+    {
+      "id": "pregnancy_complications",
+      "category": "family history",
+      "clinical": "Mother had gestational diabetes, diet controlled.",
+      "lay": "She had gestational diabetes, but it was diet controlled and she's healthy now from that perspective.",
+      "source_quote": "She had gestational diabetes, but it was diet controlled and she's healthy now from that perspective."
+    },
+    {
+      "id": "birth_term",
+      "category": "past medical history",
+      "clinical": "Born at term, over 38 weeks.",
+      "lay": "He was born over like 38 weeks I think.",
+      "source_quote": "he was born over like 38 weeks I think"
+    },
+    {
+      "id": "delivery_type",
+      "category": "past medical history",
+      "clinical": "Vaginal delivery.",
+      "lay": "Uhh vaginal.",
+      "source_quote": "Uhh vaginal."
+    },
+    {
+      "id": "delivery_complications",
+      "category": "negatives",
+      "clinical": "No complications during delivery.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hospitalization_after_birth",
+      "category": "negatives",
+      "clinical": "No hospitalization after birth.",
+      "lay": "No, he wasn't. He was able to go home.",
+      "source_quote": "No, he wasn't. He was able to go home."
+    },
+    {
+      "id": "developmental_milestones",
+      "category": "presenting complaint",
+      "clinical": "Developing normally and growing well.",
+      "lay": "Yeah, everything's been normal that way and he's been growing well too.",
+      "source_quote": "everything's been normal that way and he's been growing well too."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Not on any medications.",
+      "lay": "No, he's not.",
+      "source_quote": "No, he's not."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Father smokes but not in the house.",
+      "lay": "I do but not like in the house or anything like that.",
+      "source_quote": "I do but not like in the house or anything like that."
+    },
+    {
+      "id": "home_environment",
+      "category": "negatives",
+      "clinical": "No old carpet, dust, mold, or asbestos in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "household_members",
+      "category": "social history",
+      "clinical": "Lives with mother and father.",
+      "lay": "He lives with me. It's just me and my wife.",
+      "source_quote": "He lives with me. It's just me and my wife."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "Not that I can think of.",
+      "source_quote": "Not that I can think of."
+    },
+    {
+      "id": "daycare",
+      "category": "negatives",
+      "clinical": "Not in daycare, cared for at home.",
+      "lay": "No, my wife's been looking after him at home.",
+      "source_quote": "No, no my wife's been, been looking looking after him at home."
+    },
+    {
+      "id": "recent_troubles",
+      "category": "negatives",
+      "clinical": "No recent troubles reported.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    }
+  ]
+}

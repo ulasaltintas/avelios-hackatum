@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0130",
+  "source_transcript": "data/fareez/transcripts/RES0130.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "lung cancer",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had a cough that's been bugging me for the last several months.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting several months.",
+      "lay": "I've had a cough that's been bugging me for the last several months now.",
+      "source_quote": "I've had uh, a cough that's been um, bugging me for the last several months now."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started approximately five to six months ago.",
+      "lay": "The cough started about five or six months ago.",
+      "source_quote": "I would say, yeah, maybe like, like five or six."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over time.",
+      "lay": "It was really infrequent and it didn't really bother me at first, but it's been getting worse.",
+      "source_quote": "it was really infrequent and so it didn't really, well I thought it was just the usual smoking, but it's been getting worse over these last, over these past six months."
+    },
+    {
+      "id": "hemoptysis_onset",
+      "category": "presenting complaint",
+      "clinical": "Hemoptysis started approximately two weeks ago.",
+      "lay": "The blood in my cough started about two weeks ago.",
+      "source_quote": "So that started about, uh, about two weeks ago."
+    },
+    {
+      "id": "hemoptysis_amount",
+      "category": "presenting complaint",
+      "clinical": "Coughing up blood approximately the size of a loonie.",
+      "lay": "Each time there's maybe to about the size of I don't know, uh, like a looney.",
+      "source_quote": "like each time there's maybe to about the size of I don't know, uh, like a looney."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiencing shortness of breath with exertion.",
+      "lay": "I've been getting short of breath when I walk to the end of the driveway.",
+      "source_quote": "I'll get short of breath. Before I used to be able to walk a lot further than that."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of 5 to 10 pounds over the last month.",
+      "lay": "I've lost maybe a little bit, like 5 to 10 pounds over the last month.",
+      "source_quote": "maybe, maybe a little bit, like 5 to 10 pounds over the last, the last month."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever recently.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "I haven't really had any, noticed any wheezing.",
+      "source_quote": "No, okay."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No um, no, I haven't had anything like that."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No um, no, I haven't had anything like that."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "I haven't had any rashes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing reported.",
+      "lay": "I haven't had any changes in my vision or hearing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_stuffy_runny_nose",
+      "category": "negatives",
+      "clinical": "No stuffy or runny nose reported.",
+      "lay": "I haven't had any symptoms like that.",
+      "source_quote": "No, I haven't had any symptoms like that."
+    },
+    {
+      "id": "no_change_in_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste reported.",
+      "lay": "That's been normal.",
+      "source_quote": "No, that's been normal."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "No, I haven't had any chest pain."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_calf_pain",
+      "category": "negatives",
+      "clinical": "No calf pain reported.",
+      "lay": "I haven't had any symptoms like that.",
+      "source_quote": "No, I haven't had any symptoms like that."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Things have been normal there.",
+      "source_quote": "No things have been normal there."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_urine",
+      "category": "negatives",
+      "clinical": "No changes in urine reported.",
+      "lay": "I haven't had any changes to my urine.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "presenting complaint",
+      "clinical": "Occasional mild headaches, relieved by Tylenol.",
+      "lay": "Every once in a while, I'll get a headache, but they're pretty mild.",
+      "source_quote": "Every once in a while, I'll get a headache, but it's, they're pretty mild."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "memory_loss",
+      "category": "presenting complaint",
+      "clinical": "Mild memory loss attributed to aging.",
+      "lay": "I guess I forget things a little more easily now, but that's just part of getting older.",
+      "source_quote": "I guess I um, forget things a little more easily now, but, that's just part of getting older."
+    },
+    {
+      "id": "arthritis",
+      "category": "past medical history",
+      "clinical": "History of arthritis in knees and hands.",
+      "lay": "I have arthritis in my knees and hands.",
+      "source_quote": "I have arthritis um, in my knees and uh, hands."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I also have high blood pressure.",
+      "source_quote": "I also have high blood pressure."
+    },
+    {
+      "id": "gerd",
+      "category": "past medical history",
+      "clinical": "History of GERD (acid reflux).",
+      "lay": "I have GERD, or acid reflux.",
+      "source_quote": "I also have high blood pressure and um, GERD."
+    },
+    {
+      "id": "medication_tylenol",
+      "category": "medication",
+      "clinical": "Uses Tylenol for arthritis pain.",
+      "lay": "I take Tylenol for the arthritis.",
+      "source_quote": "I'll take Tylenol um, for the arthritis."
+    },
+    {
+      "id": "medication_topical_creams",
+      "category": "medication",
+      "clinical": "Uses topical creams for knee pain.",
+      "lay": "I sometimes use some topical creams for my knees.",
+      "source_quote": "sometimes use some like, topical creams for my knees."
+    },
+    {
+      "id": "medication_amlodipine",
+      "category": "medication",
+      "clinical": "Takes amlodipine for high blood pressure.",
+      "lay": "I take amlodipine for the blood pressure.",
+      "source_quote": "I take amlodipine as well, I think, for the blood pressure."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Not up to date with immunizations.",
+      "lay": "I didn't realize that we had to get anymore.",
+      "source_quote": "I didn't realize, that we uh, had to get anymore."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't think so.",
+      "source_quote": "Uh, I don't think so."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in grandfather.",
+      "lay": "My grandfather had lung cancer.",
+      "source_quote": "My uh, grandfather had, had lung cancer."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Currently smokes half a pack of cigarettes per day.",
+      "lay": "I smoke maybe half a pack a day now.",
+      "source_quote": "I do, yes. Yeah, I, I smoke um, I don't know, maybe half a pack a day now."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Formerly smoked two packs of cigarettes per day.",
+      "lay": "It's a lot less than I used to. I was smoking two packs a day at one point.",
+      "source_quote": "it's a lot less than I used to. I was smoking two packs a day at one point."
+    },
+    {
+      "id": "cbd_use",
+      "category": "social history",
+      "clinical": "Uses CBD drops for sleep and knee pain.",
+      "lay": "I use CBD drops at night to help with sleep and pain in my knees.",
+      "source_quote": "I, at night I find that helps with uh, sleep and, and the pain in my knees."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives in an apartment with husband.",
+      "lay": "I live in an apartment with my husband.",
+      "source_quote": "I live in uh, in an apartment with my, with my husband."
+    },
+    {
+      "id": "no_old_carpets_dust_mold",
+      "category": "negatives",
+      "clinical": "No old carpets, dust, mold, or asbestos in the apartment.",
+      "lay": "I don't believe so. It's relatively new.",
+      "source_quote": "No, I don't believe so. It's relatively new."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I don't think so. I've been spending a lot of time at home with my husband, and he's been okay.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel due to COVID concerns.",
+      "lay": "We've been pretty scared with COVID and all that, so we've been staying home for the most part.",
+      "source_quote": "No, we've been pretty scared with uh, COVID and all that, so we've been staying, staying home for the most part."
+    }
+  ]
+}

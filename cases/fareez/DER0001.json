@@ -1,0 +1,222 @@
+{
+  "case_id": "DER0001",
+  "source_transcript": "data/fareez/transcripts/DER0001.txt",
+  "dropped_facts": [
+    "scabs_present"
+  ],
+  "speaker": "patient",
+  "diagnosis": "cellulitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "45 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I'm worried there's a little old rash on my leg that I'm getting nervous about.",
+  "facts": [
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of rash.",
+      "lay": "It's been looking weird for about a week.",
+      "source_quote": "it's been it's been looking weird for about a week, but only yes, it started hurting yesterday and started looking strange and I just wanted to come in to get it checked out."
+    },
+    {
+      "id": "rash_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of pain associated with rash.",
+      "lay": "It started hurting yesterday.",
+      "source_quote": "it started hurting yesterday"
+    },
+    {
+      "id": "rash_character",
+      "category": "presenting complaint",
+      "clinical": "Character of rash.",
+      "lay": "Swollen, it looks bigger than it did before.",
+      "source_quote": "Swollen, it looks bigger than it did before, and meaner, if that makes sense."
+    },
+    {
+      "id": "rash_color",
+      "category": "presenting complaint",
+      "clinical": "Color of rash.",
+      "lay": "Yeah, it's red, it's turning more red.",
+      "source_quote": "Yeah, it's red, it's turning more red, kind of in the area around it."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has diabetes.",
+      "lay": "I've got diabetes and I'm not exactly the best with it.",
+      "source_quote": "I've got diabetes and I'm not exactly the best with it."
+    },
+    {
+      "id": "ulcers_present",
+      "category": "past medical history",
+      "clinical": "Presence of ulcers.",
+      "lay": "I think I've got an ulcer on my left heel.",
+      "source_quote": "I think I've got an ulcer on my left heel, but I think it's doing alright."
+    },
+    {
+      "id": "ulcers_history",
+      "category": "past medical history",
+      "clinical": "History of ulcers.",
+      "lay": "I've had occasional ulcers.",
+      "source_quote": "Well I've had, I have occasional ulcers."
+    },
+    {
+      "id": "leg_problem_location",
+      "category": "presenting complaint",
+      "clinical": "Location of leg problem.",
+      "lay": "Right now it's on my right, so my ankle.",
+      "source_quote": "Right now it's on my right, so my ankle."
+    },
+    {
+      "id": "sugar_control",
+      "category": "negatives",
+      "clinical": "Patient stopped measuring blood sugar.",
+      "lay": "I stopped measuring them.",
+      "source_quote": "I stopped measuring them."
+    },
+    {
+      "id": "sugar_control_poor",
+      "category": "negatives",
+      "clinical": "Poor control of blood sugar.",
+      "lay": "Last time I measured it was pretty bad.",
+      "source_quote": "Yeah, last time I measured it was pretty bad."
+    },
+    {
+      "id": "a1c_high",
+      "category": "negatives",
+      "clinical": "High A1C level.",
+      "lay": "I think my A1C last time was like 9 something.",
+      "source_quote": "I think my A1C last time was like 9 something."
+    },
+    {
+      "id": "feeling_hot_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of feeling hot.",
+      "lay": "Honestly, last 12 hours.",
+      "source_quote": "Honestly, last 12 hours."
+    },
+    {
+      "id": "leaking_wound",
+      "category": "presenting complaint",
+      "clinical": "Presence of leaking from wound.",
+      "lay": "It also started leaking this like white stuff from one of the one of what used to be a scab.",
+      "source_quote": "it also started leaking this like white stuff from one of the one of what used to be a scab so now like kind of an open wound now."
+    },
+    {
+      "id": "leg_hotter_than_other",
+      "category": "presenting complaint",
+      "clinical": "Right leg feels hotter than left leg.",
+      "lay": "Yeah, yeah it does.",
+      "source_quote": "Yeah, yeah it does. Actually changing socks the other day, yeah."
+    },
+    {
+      "id": "chronic_back_pain",
+      "category": "past medical history",
+      "clinical": "Chronic back pain for 10 years.",
+      "lay": "I've had back pain for the last 10 years.",
+      "source_quote": "I've had back pain for the last 10 years."
+    },
+    {
+      "id": "medication_for_cholesterol",
+      "category": "medication",
+      "clinical": "Patient is on medication for cholesterol.",
+      "lay": "I'm on a pill for that.",
+      "source_quote": "I'm on a pill for that."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma.",
+      "lay": "I had asthma as a kid, not too much of an issue now.",
+      "source_quote": "I had asthma as a kid, not too much of an issue now."
+    },
+    {
+      "id": "medication_list",
+      "category": "medication",
+      "clinical": "Patient takes multiple medications for diabetes and cholesterol.",
+      "lay": "I'm taking 4 pills right now.",
+      "source_quote": "I'm taking 4 pills right now."
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to penicillin.",
+      "lay": "Yeah, I do actually. Penicillin, can't take that.",
+      "source_quote": "Um, yeah, I do actually. Penicillin, can't take that."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "History of sinus surgery.",
+      "lay": "I had my sinuses, had some pretty bad sinusitis when I was in my teens.",
+      "source_quote": "I had my sinuses, had some pretty bad sinusitis when I was in my teens and they went in and kind of carved a little space out."
+    },
+    {
+      "id": "family_diabetes_history",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "Mom's side of the family, very much everyone has diabetes.",
+      "source_quote": "Yep, mom's side of the family, very much everyone has diabetes, high blood pressure, cholesterol."
+    },
+    {
+      "id": "children",
+      "category": "social history",
+      "clinical": "Patient has children.",
+      "lay": "Yeah, I do.",
+      "source_quote": "Yeah, I do."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in town and sees children every two weeks.",
+      "lay": "I live in town. I see my kids every two weeks.",
+      "source_quote": "I live in town. I see my kids every two weeks."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Patient is currently unemployed but partially employed.",
+      "lay": "I'm currently unemployed and looking for work, partially employed, I suppose we should say I have my own business.",
+      "source_quote": "I'm currently unemployed and looking for work, partially employed, I suppose we should say I have my own business."
+    },
+    {
+      "id": "occupation_accountant",
+      "category": "social history",
+      "clinical": "Patient's occupation is accountant.",
+      "lay": "When I am working, I'm an accountant.",
+      "source_quote": "When I am working, I'm an accountant."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes occasionally, more when stressed.",
+      "lay": "Yeah once in a while, yeah, when I'm stressed.",
+      "source_quote": "Yeah once in a while, yeah, when I'm stressed."
+    },
+    {
+      "id": "smoking_amount",
+      "category": "social history",
+      "clinical": "Patient smokes approximately 2 packs a week.",
+      "lay": "Last couple of weeks, I've been smoking more, maybe like 2 packs a week.",
+      "source_quote": "Last couple of weeks, I've been smoking more, maybe like 2 packs a week."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol, averaging a 2-4 per week.",
+      "lay": "Yeah yeah.",
+      "source_quote": "Yeah yeah."
+    },
+    {
+      "id": "alcohol_weekend_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes more alcohol on weekends.",
+      "lay": "I mainly go through the two four in a weekend to be honest.",
+      "source_quote": "I mainly go through the two four in a weekend to be honest."
+    }
+  ]
+}

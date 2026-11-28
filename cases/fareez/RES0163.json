@@ -1,0 +1,250 @@
+{
+  "case_id": "RES0163",
+  "source_transcript": "data/fareez/transcripts/RES0163.txt",
+  "dropped_facts": [
+    "family_history_heart_disease"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chronic sinusitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I just kind of came in to talk about my stuffy nose.",
+  "facts": [
+    {
+      "id": "stuffy_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic nasal congestion.",
+      "lay": "It's been a problem for a couple of years.",
+      "source_quote": "it's been a problem for, I don't even know how many years it's always been there."
+    },
+    {
+      "id": "stuffy_nose_frequency",
+      "category": "presenting complaint",
+      "clinical": "Constant nasal congestion.",
+      "lay": "It's kind of all the time.",
+      "source_quote": "It's kind of all the time, to the point that I've somewhat gotten used to it."
+    },
+    {
+      "id": "stuffy_nose_side",
+      "category": "presenting complaint",
+      "clinical": "Unilateral nasal congestion, primarily on the left side.",
+      "lay": "It's just my, it's only on the left side and it's just always kind of stuffy.",
+      "source_quote": "it's only on the left side and it's just always kind of stuffy."
+    },
+    {
+      "id": "stuffy_nose_exacerbation",
+      "category": "presenting complaint",
+      "clinical": "Nasal congestion worsens with illness.",
+      "lay": "Sometimes when I get ill it's on both sides.",
+      "source_quote": "Well, like sometimes when I get ill its on both sides."
+    },
+    {
+      "id": "nosebleeds_frequency",
+      "category": "presenting complaint",
+      "clinical": "Occasional nosebleeds, possibly related to exercise.",
+      "lay": "I get nosebleeds maybe once a month or once in two months.",
+      "source_quote": "I get nosebleeds like maybe yeah. Like maybe when I'm exercising or something."
+    },
+    {
+      "id": "nosebleeds_triggers",
+      "category": "presenting complaint",
+      "clinical": "Nosebleeds triggered by physical activity.",
+      "lay": "I get nosebleeds when playing with my friends.",
+      "source_quote": "I'm like at the gym. Uhm, fom doing the gym class. Yeah, yeah when playing with my friends."
+    },
+    {
+      "id": "no_additional_symptoms",
+      "category": "negatives",
+      "clinical": "No facial pressure or other nasal symptoms.",
+      "lay": "No, I don't have any pressure or sensation in my face.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_morning_congestion",
+      "category": "negatives",
+      "clinical": "No increased congestion upon waking.",
+      "lay": "Not really, maybe a little bit.",
+      "source_quote": "Not really, maybe a little bit."
+    },
+    {
+      "id": "no_throat_clear",
+      "category": "negatives",
+      "clinical": "No need to clear throat frequently.",
+      "lay": "No, I don't find myself having to constantly clear my throat.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_post_nasal_drip",
+      "category": "negatives",
+      "clinical": "No sensation of drainage into the throat.",
+      "lay": "I don't think so, no.",
+      "source_quote": "I don't think so, no."
+    },
+    {
+      "id": "no_seasonal_change",
+      "category": "negatives",
+      "clinical": "Symptoms do not change with seasons.",
+      "lay": "No, it's just there all the time.",
+      "source_quote": "No, it's just there all the time."
+    },
+    {
+      "id": "no_fever_chills_cough",
+      "category": "negatives",
+      "clinical": "No systemic symptoms such as fever or cough.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss of sense of taste or smell.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel or exposure to illness.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical diagnoses.",
+      "lay": "No, I'm pretty healthy.",
+      "source_quote": "No, I'm pretty healthy."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No allergies to medications.",
+      "source_quote": "Uhm, no, no allergies to medications."
+    },
+    {
+      "id": "cat_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to cats.",
+      "lay": "I'm allergic to cats.",
+      "source_quote": "I'm allergic to cats."
+    },
+    {
+      "id": "no_other_allergies",
+      "category": "negatives",
+      "clinical": "No other environmental allergies reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "snoring",
+      "category": "presenting complaint",
+      "clinical": "Occasional snoring at night.",
+      "lay": "I snore at night sometimes.",
+      "source_quote": "I snore at night sometimes, but that's, that's about it."
+    },
+    {
+      "id": "snoring_duration",
+      "category": "presenting complaint",
+      "clinical": "Snoring has been occurring for months or years.",
+      "lay": "It's been like months or years.",
+      "source_quote": "Uhm, again, it's been like months or years."
+    },
+    {
+      "id": "no_gasping_for_air",
+      "category": "negatives",
+      "clinical": "No episodes of waking up gasping for air.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries or hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dad_heart_attack_age",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 50.",
+      "lay": "He was 50 years old.",
+      "source_quote": "He was 50 years old."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Currently living with parents.",
+      "lay": "I live with my parents.",
+      "source_quote": "I live with my parents."
+    },
+    {
+      "id": "student",
+      "category": "social history",
+      "clinical": "Currently a student.",
+      "lay": "I'm a student.",
+      "source_quote": "I'm a student."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Non-smoker, no history of smoking.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No use of recreational drugs.",
+      "lay": "Oh God no, never.",
+      "source_quote": "Oh God no, never."
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "social history",
+      "clinical": "No alcohol consumption.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "safe_home_environment",
+      "category": "social history",
+      "clinical": "Feels safe in home environment.",
+      "lay": "Oh yeah, it's great.",
+      "source_quote": "Oh yeah, it's great."
+    }
+  ]
+}

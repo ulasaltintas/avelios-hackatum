@@ -1,0 +1,353 @@
+{
+  "case_id": "MSK0017",
+  "source_transcript": "data/fareez/transcripts/MSK0017.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "mechanical back pain",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "butcher"
+  },
+  "opening_line": "I've had this back pain that's been going on for the last two weeks.",
+  "facts": [
+    {
+      "id": "back_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of back pain.",
+      "lay": "I've had this back pain that's been going on for the last two weeks.",
+      "source_quote": "I've had this uh back pain that's been going on now for the last uh two weeks."
+    },
+    {
+      "id": "back_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of back pain is two weeks.",
+      "lay": "It's been going on for the last two weeks.",
+      "source_quote": "I've had this uh back pain that's been going on now for the last uh two weeks."
+    },
+    {
+      "id": "back_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of back pain is lower back.",
+      "lay": "It's just kind of right in the lower back.",
+      "source_quote": "it's just kind of right in the lower back."
+    },
+    {
+      "id": "back_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of back pain is sharp.",
+      "lay": "I'd say I get kind of uh, it's a sharp pain.",
+      "source_quote": "I'd say I get kind of uh, it's a sharp pain."
+    },
+    {
+      "id": "back_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of back pain rated 7 out of 10.",
+      "lay": "I would say 7.",
+      "source_quote": "I would say 7."
+    },
+    {
+      "id": "back_pain_persistent",
+      "category": "presenting complaint",
+      "clinical": "Back pain is persistent.",
+      "lay": "I can kind of always feel it.",
+      "source_quote": "It's um, I can kind of always feel it."
+    },
+    {
+      "id": "back_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for back pain include movement.",
+      "lay": "It certainly gets worse if I am moving.",
+      "source_quote": "it certainly gets worse if I am moving."
+    },
+    {
+      "id": "back_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Rest alleviates back pain.",
+      "lay": "Better would just be uh resting.",
+      "source_quote": "Um better would just be uh resting."
+    },
+    {
+      "id": "work_limitation",
+      "category": "presenting complaint",
+      "clinical": "Back pain limits abilities at work.",
+      "lay": "It's just been uh limiting my abilities at work.",
+      "source_quote": "it's just been uh limiting my abilities at work."
+    },
+    {
+      "id": "no_injury_trigger",
+      "category": "negatives",
+      "clinical": "No specific injury or trauma triggered back pain.",
+      "lay": "I can't think of anything uh like specific that happened.",
+      "source_quote": "No, I can't think of anything uh like specific that happened."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "Uh no muscle weakness.",
+      "source_quote": "Uh no muscle weakness."
+    },
+    {
+      "id": "able_to_walk",
+      "category": "presenting complaint",
+      "clinical": "Patient is able to walk.",
+      "lay": "Uh yeah, I'm able to walk still.",
+      "source_quote": "Uh yeah, I'm able to walk still."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "Nope, nothing like that.",
+      "source_quote": "Nope, nothing like that."
+    },
+    {
+      "id": "no_other_pain",
+      "category": "negatives",
+      "clinical": "No pain elsewhere on the body.",
+      "lay": "No, just just the lower back, yeah.",
+      "source_quote": "No, just just the lower back, yeah."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uh nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No, I haven't had any weight loss.",
+      "source_quote": "No, I haven't had any weight loss."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "Nope, no fevers or chills.",
+      "source_quote": "Nope, no fevers or chills."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "Uh no rashes.",
+      "source_quote": "Uh no rashes."
+    },
+    {
+      "id": "no_changes_in_vision_hearing_taste_smell",
+      "category": "negatives",
+      "clinical": "No changes in vision, hearing, taste, or smell reported.",
+      "lay": "No changes like that.",
+      "source_quote": "No changes like that."
+    },
+    {
+      "id": "no_coughing_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No coughing or shortness of breath reported.",
+      "lay": "Um nope, nothing like that.",
+      "source_quote": "Um nope, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations reported.",
+      "lay": "Nope, nothing like that.",
+      "source_quote": "Nope, nothing like that."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Uh no changes to bowel movements, no diarrhea and no incontinence or anything like that.",
+      "source_quote": "Uh no changes to bowel movements, no diarrhea and no incontinence or anything like that."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope, nothing like that.",
+      "source_quote": "Nope, nothing like that."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes to appetite reported.",
+      "lay": "Um nope, I've been eating uh, I've been eating well.",
+      "source_quote": "Um nope, I've been eating uh, I've been eating well."
+    },
+    {
+      "id": "no_voiding_changes",
+      "category": "negatives",
+      "clinical": "No changes to urination reported.",
+      "lay": "Uh nope, I haven't had any changes to urination.",
+      "source_quote": "Uh nope, I haven't had any changes to urination."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of sports injuries.",
+      "lay": "I've had a few sports injuries when I was younger.",
+      "source_quote": "Uh I I've had a few sports injuries when I was younger."
+    },
+    {
+      "id": "past_knee_injury",
+      "category": "past medical history",
+      "clinical": "Past knee injury reported.",
+      "lay": "I've hurt my lower back before like many years ago.",
+      "source_quote": "Uh yeah, I've I've hurt my lower back before like many years ago."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Patient is not on any medications.",
+      "lay": "No, I I don't uh take any medications.",
+      "source_quote": "No, I I don't uh take any medications."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I am, yep.",
+      "source_quote": "I am, yep."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Uh, no allergies.",
+      "source_quote": "Uh, no allergies."
+    },
+    {
+      "id": "no_family_history_musculoskeletal_issues",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal issues.",
+      "lay": "Um no, nothing like that.",
+      "source_quote": "Um no, nothing like that."
+    },
+    {
+      "id": "no_family_history_heart_lung_diseases",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung diseases.",
+      "lay": "Uh, no, no heart or lung diseases.",
+      "source_quote": "Uh, no, no heart or lung diseases."
+    },
+    {
+      "id": "no_family_history_autoimmune_conditions",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune conditions.",
+      "lay": "Um nope, nothing like that.",
+      "source_quote": "Um nope, nothing like that."
+    },
+    {
+      "id": "no_family_history_cancers",
+      "category": "negatives",
+      "clinical": "No family history of cancers.",
+      "lay": "Uh no cancers.",
+      "source_quote": "Uh no cancers."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "Um no, I don't smoke.",
+      "source_quote": "Um no, I don't smoke."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Patient consumes marijuana occasionally.",
+      "lay": "Sometimes, I'll have like uh edibles, little candy, sometimes at nighttime they help me uh relax and sleep.",
+      "source_quote": "Uh sometimes, I'll have like uh edibles, little candy, sometimes at nighttime they they help me uh relax and sleep, but I don't use that very often."
+    },
+    {
+      "id": "marijuana_frequency",
+      "category": "social history",
+      "clinical": "Frequency of marijuana use is once a week.",
+      "lay": "I would say maybe uh once a week.",
+      "source_quote": "I would say maybe uh once a week."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol on weekends.",
+      "lay": "Yeah I'll have a couple of beers on the weekend, so maybe like two or three.",
+      "source_quote": "Yeah I'll have a couple of beers on the weekend, so maybe like two or three."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife and son.",
+      "lay": "I live with my wife and our son who's in high school.",
+      "source_quote": "Yeah, I live with my wife and our um and our son who's in high school."
+    },
+    {
+      "id": "no_sti_concerns",
+      "category": "negatives",
+      "clinical": "No concerns for STIs reported.",
+      "lay": "Oh no, I've been with my wife now for a long time and we've been monogamous so no concerns for uh sexually transmitted infection right now.",
+      "source_quote": "Oh no, I've been with my wife now for a long time and we've been monogamous so no concerns for uh sexually transmitted infection right now."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Uh no, I haven't traveled anywhere.",
+      "source_quote": "Uh no, I haven't traveled anywhere."
+    },
+    {
+      "id": "pain_on_standing",
+      "category": "presenting complaint",
+      "clinical": "Pain is felt when standing from a sitting position.",
+      "lay": "Um yeah it does. I do feel a little bit of a twinge there.",
+      "source_quote": "Um yeah it does. I I do feel a little bit of a a twinge there."
+    },
+    {
+      "id": "pain_on_bending",
+      "category": "presenting complaint",
+      "clinical": "Pain is felt when bending laterally.",
+      "lay": "Yeah, that hurts.",
+      "source_quote": "Yeah, that hurts."
+    },
+    {
+      "id": "pain_on_bending_left",
+      "category": "presenting complaint",
+      "clinical": "Pain is felt when bending to the left side.",
+      "lay": "Yeah that hurts too.",
+      "source_quote": "Yeah that hurts too."
+    },
+    {
+      "id": "no_groin_numbness",
+      "category": "negatives",
+      "clinical": "No numbness in the groin area reported.",
+      "lay": "No, no numbness in the groin area.",
+      "source_quote": "No, no numbness in the groin area."
+    },
+    {
+      "id": "no_red_flags",
+      "category": "negatives",
+      "clinical": "No red flags reported.",
+      "lay": "Yeah, nothing like that.",
+      "source_quote": "Yeah, nothing like that."
+    }
+  ]
+}

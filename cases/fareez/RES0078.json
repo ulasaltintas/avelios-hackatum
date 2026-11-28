@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0078",
+  "source_transcript": "data/fareez/transcripts/RES0078.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been having difficulties breathing over these last few days.",
+  "facts": [
+    {
+      "id": "breathing_difficulties_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of breathing difficulties.",
+      "lay": "It started about three or four days ago.",
+      "source_quote": "It started about, like, three or four days ago."
+    },
+    {
+      "id": "breathing_difficulties_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of breathing difficulties.",
+      "lay": "I've been having difficulties breathing over these last few days.",
+      "source_quote": "I've been having difficulties breathing over these last few days."
+    },
+    {
+      "id": "breathing_difficulties_worsening",
+      "category": "presenting complaint",
+      "clinical": "Breathing difficulties have worsened.",
+      "lay": "It has, maybe gotten a little bit worse.",
+      "source_quote": "It has, maybe gotten a little bit worse, but not, maybe, a little worse."
+    },
+    {
+      "id": "cough_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of cough.",
+      "lay": "I've had a cough as well, over these last few days.",
+      "source_quote": "I did have a, uh, yeah, I've had a cough as well, over these last few days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough with sputum production.",
+      "lay": "I've been bringing up some whitish sputum.",
+      "source_quote": "I've been bringing up, some, like, uh, whitish sputum."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum is whitish or clear.",
+      "lay": "It's like, yeah, whitish or clear.",
+      "source_quote": "It's like, yeah, whitish or clear."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of chest pain.",
+      "lay": "I've been having some chest pain.",
+      "source_quote": "I've been having some chest pain."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "That pain started, I guess like two days ago.",
+      "source_quote": "That pain started, I guess like two days ago."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of chest pain rated at 6.",
+      "lay": "I would say, maybe six.",
+      "source_quote": "I would say, maybe six."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain is sharp.",
+      "lay": "It feels pretty sharp when it happens.",
+      "source_quote": "It feels pretty sharp when it happens."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain is over the right side of the sternum.",
+      "lay": "I kind of feel it, yeah, just over on the right side of the sternum.",
+      "source_quote": "I kind of feel it, yeah, just over on the right side of the sternum."
+    },
+    {
+      "id": "chest_pain_radiation",
+      "category": "negatives",
+      "clinical": "Chest pain does not radiate.",
+      "lay": "No, I feel it just in the one spot.",
+      "source_quote": "No, I feel it just in the one spot."
+    },
+    {
+      "id": "chest_pain_worsening",
+      "category": "negatives",
+      "clinical": "Chest pain has not worsened over time.",
+      "lay": "No, that pain started, I guess like two days ago.",
+      "source_quote": "No, that pain started, I guess like two days ago."
+    },
+    {
+      "id": "chest_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Chest pain worsens with deep breathing.",
+      "lay": "Deep breathing hurts.",
+      "source_quote": "Deep breathing hurts?"
+    },
+    {
+      "id": "sore_throat_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of sore throat.",
+      "lay": "It's felt a little itchy I guess but no pain with swallowing.",
+      "source_quote": "Uh, it's felt a little itchy I guess but no pain with swallowing."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of feverish feeling.",
+      "lay": "I have felt hot but no chills.",
+      "source_quote": "I have felt hot but no chills."
+    },
+    {
+      "id": "fatigue_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I've been fatigued.",
+      "source_quote": "I've been fatigued."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No muscle aches.",
+      "source_quote": "No muscle aches."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_urination",
+      "category": "negatives",
+      "clinical": "No changes in urination reported.",
+      "lay": "Nothing there.",
+      "source_quote": "Uh, nothing there."
+    },
+    {
+      "id": "no_skin_rash",
+      "category": "negatives",
+      "clinical": "No skin rash reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_taste",
+      "category": "negatives",
+      "clinical": "No changes in taste reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_smell",
+      "category": "negatives",
+      "clinical": "No changes in smell reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_lung_problems",
+      "category": "negatives",
+      "clinical": "No history of lung problems.",
+      "lay": "No, I don't, I've been healthy.",
+      "source_quote": "No, I don't, I've been healthy."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "I have high blood pressure."
+    },
+    {
+      "id": "medication_amlodipine",
+      "category": "medication",
+      "clinical": "Taking Amlodipine for high blood pressure.",
+      "lay": "I take Amlodipine, for that.",
+      "source_quote": "I take Amlodipine, for that."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife and daughter.",
+      "lay": "I live with my wife and daughter.",
+      "source_quote": "I live with my wife and daughter."
+    },
+    {
+      "id": "daughter_recently_sick",
+      "category": "social history",
+      "clinical": "Daughter has had a runny nose and sore throat recently.",
+      "lay": "My daughter has recently started going back to high school and she's had a runny nose recently and a sore throat, but that's about it.",
+      "source_quote": "My daughter has recently started going back to high school and she's had a runny nose recently and a sore throat, but that's about it."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've been just, uh, working from home.",
+      "source_quote": "No, I've been just, uh, working from home."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No history of smoking.",
+      "lay": "No, I've never smoked before.",
+      "source_quote": "No, I've never smoked before."
+    },
+    {
+      "id": "occasional_marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional marijuana use reported.",
+      "lay": "I'll have a joint sometimes with friends at a party or something, but that's maybe once a month?",
+      "source_quote": "I mean, I'll have a joint sometimes with friends at a party or something, but that's maybe once a month?"
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol a couple of times per week.",
+      "lay": "I have a beer a couple of times per week.",
+      "source_quote": "I have a beer a couple of times per week."
+    },
+    {
+      "id": "hernia_repair_history",
+      "category": "past medical history",
+      "clinical": "History of hernia repair surgery.",
+      "lay": "I've had a hernia repair, about seven years ago.",
+      "source_quote": "I've had a hernia repair, about seven years ago."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Family history of heart attack in grandfather.",
+      "lay": "My grand-father had a heart attack, in his seventies.",
+      "source_quote": "Uhm, my grand-father had a heart attack, in his seventies."
+    },
+    {
+      "id": "family_history_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure in father.",
+      "lay": "I think my dad has high blood pressure as well, but, I think that's it.",
+      "source_quote": "And, I think my dad has high blood pressure as well, but, I think that's it."
+    }
+  ]
+}

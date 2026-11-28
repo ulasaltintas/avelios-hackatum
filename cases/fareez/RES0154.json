@@ -1,0 +1,304 @@
+{
+  "case_id": "RES0154",
+  "source_transcript": "data/fareez/transcripts/RES0154.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've just been feeling like I can't really take a deep breath.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 4 days ago.",
+      "lay": "The cough started like 4 days ago.",
+      "source_quote": "So I think the cough started like 4 days ago."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started yesterday.",
+      "lay": "The shortness of breath started just yesterday.",
+      "source_quote": "And then the shortness of breath started uh just yesterday."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces greenish-yellow sputum.",
+      "lay": "I've also been coughing up this greenish yellowish material.",
+      "source_quote": "And then I've also been coughing up uh this greenish yellowish material."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs at rest.",
+      "lay": "Even right now I'm like having trouble taking deep breaths.",
+      "source_quote": "No, like at rest, even right now I'm like having trouble taking deep breaths."
+    },
+    {
+      "id": "chest_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Experiencing discomfort when taking a deep breath.",
+      "lay": "There's definitely some straining and discomfort when I take a deep breath.",
+      "source_quote": "Um not pain, but there's definitely some straining and discomfort when I take a deep breath."
+    },
+    {
+      "id": "discomfort_worse_with_breathing",
+      "category": "presenting complaint",
+      "clinical": "Discomfort worsens with deep breathing.",
+      "lay": "It's just like I just have to strain a lot to like take that deep breath.",
+      "source_quote": "Uh yeah, it's just like I just have to strain a lot to like take that deep breath."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Patient has a fever.",
+      "lay": "I had a fever like today, I had a fever I measured it was like 38.5.",
+      "source_quote": "I have had a fever like today, I had a fever I measured it was like 38.5."
+    },
+    {
+      "id": "chills_present",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced chills.",
+      "lay": "Yesterday, I felt like I had chills and a fever as well.",
+      "source_quote": "Yesterday, I felt like I had chills and a fever as well."
+    },
+    {
+      "id": "night_sweats_present",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced night sweats.",
+      "lay": "Last night, I would say I had night sweats. My sheets were a bit drenched.",
+      "source_quote": "Last night, I would say I had night sweats. My sheets were a bit drenched."
+    },
+    {
+      "id": "fatigue_present",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling fatigued.",
+      "lay": "I just feel like I've just been needing more rest.",
+      "source_quote": "I just feel like I don't know if it's to do with the short, of being short of breath, but yeah, I just feel like I've just been needing more rest."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_shortness_of_breath_when_flat",
+      "category": "negatives",
+      "clinical": "No shortness of breath when lying flat.",
+      "lay": "Not that I've noticed.",
+      "source_quote": "Uh, no, not really. Not that I've noticed."
+    },
+    {
+      "id": "no_nocturnal_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No nocturnal shortness of breath.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No recent fevers or chills prior to current illness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss of smell or taste.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_runny_nose_congestion",
+      "category": "negatives",
+      "clinical": "No runny nose or congestion.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_eye_symptoms",
+      "category": "negatives",
+      "clinical": "No eye symptoms reported.",
+      "lay": "Uh, no, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "no_fainting_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting or dizziness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No rashes.",
+      "source_quote": "No rashes."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches or body pains reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I take medications for high blood pressure.",
+      "source_quote": "I do have, uh I take medications for high blood pressure."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I take medications for high cholesterol as well.",
+      "source_quote": "Um then I take medications for high cholesterol as well."
+    },
+    {
+      "id": "vitamin_d_calcium_multivitamins",
+      "category": "medication",
+      "clinical": "Patient takes vitamin D, calcium, and multivitamins.",
+      "lay": "Just uh vitamin D calcium multi vitamins.",
+      "source_quote": "Um just uh vitamin D calcium multi vitamins."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known drug allergies.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    },
+    {
+      "id": "c_section_history",
+      "category": "past medical history",
+      "clinical": "Patient had a C-section in her twenties.",
+      "lay": "I had a C-section in my twenties.",
+      "source_quote": "Uh so I had a C-section in my twenties."
+    },
+    {
+      "id": "gallbladder_removal_history",
+      "category": "past medical history",
+      "clinical": "Patient had gallbladder removed five years ago.",
+      "lay": "I had just uh five years ago, I had a um my gallbladder removed.",
+      "source_quote": "Um then I had just uh five years ago, I had a um my gallbladder removed."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone in an apartment.",
+      "lay": "I'm living alone right now. Just in an apartment.",
+      "source_quote": "Yeah, so I'm living alone right now. Um, just in an apartment."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "Patient has not traveled recently.",
+      "lay": "No, I've been at home.",
+      "source_quote": "No, I've been at home."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not currently smoke cigarettes.",
+      "lay": "No, I probably smoked for a very short time for like probably five years of my life in my 20s.",
+      "source_quote": "No, I probably smoked for a very short time for like probably five years of my life in my 20s."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "social history",
+      "clinical": "Patient does not smoke marijuana.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "father_heart_attack",
+      "category": "family history",
+      "clinical": "Patient's father died from a heart attack in his 50s.",
+      "lay": "My father passed away from a heart attack in his 50s.",
+      "source_quote": "Uh, I do have uh, my father passed away from a heart attack in his 50s."
+    },
+    {
+      "id": "brother_conditions",
+      "category": "family history",
+      "clinical": "Patient's brother has high blood pressure and diabetes.",
+      "lay": "My brother has um high blood pressure, diabetes.",
+      "source_quote": "My brother has um high blood pressure, diabetes."
+    },
+    {
+      "id": "mother_osteoarthritis",
+      "category": "family history",
+      "clinical": "Patient's mother had osteoarthritis.",
+      "lay": "On my mom's side, she had like osteoarthritis.",
+      "source_quote": "Um and on my mom's side, she had like osteoarthritis."
+    },
+    {
+      "id": "father_skin_cancer",
+      "category": "family history",
+      "clinical": "Patient's father had skin cancer.",
+      "lay": "Um skin cancer, on my um father's side.",
+      "source_quote": "Um skin cancer, on my um father's side."
+    },
+    {
+      "id": "no_recent_antibiotics",
+      "category": "negatives",
+      "clinical": "Patient has not taken antibiotics recently.",
+      "lay": "No, no antibiotics.",
+      "source_quote": "No, no antibiotics."
+    }
+  ]
+}

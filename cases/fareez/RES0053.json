@@ -1,0 +1,230 @@
+{
+  "case_id": "RES0053",
+  "source_transcript": "data/fareez/transcripts/RES0053.txt",
+  "dropped_facts": [
+    "cough_duration",
+    "cough_severity"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Liam",
+    "age": "2 and a half years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's just had a cough for the last couple of days.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started about two days ago.",
+      "lay": "The cough started about two days ago.",
+      "source_quote": "the cough started but it only really started getting noticeably different about the night of the first day, about two days ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough described as barky and harsh.",
+      "lay": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh.",
+      "source_quote": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough worse at night, no specific triggers identified.",
+      "lay": "It seems to be a little bit worse at night.",
+      "source_quote": "I'd say it's a little bit worse at night."
+    },
+    {
+      "id": "cough_sputum",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry, no sputum production.",
+      "lay": "No, he doesn't bring anything up really, so dry.",
+      "source_quote": "No, he doesn't bring anything up really, so dry."
+    },
+    {
+      "id": "cough_blood",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No significant shortness of breath at rest.",
+      "lay": "Just resting normally, he doesn't seem that out of breath, no.",
+      "source_quote": "just resting normally, he doesn't seem that out of breath, no."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing noted.",
+      "lay": "No, not really. He's able to breathe.",
+      "source_quote": "No, not really. He's able to breathe."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "He hasn't any sort of chest pain.",
+      "source_quote": "He hasn't any sort of chest pain."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes noted.",
+      "lay": "No, no rashes.",
+      "source_quote": "No, no rashes."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No weight loss, he's a fairly healthy kid.",
+      "source_quote": "No weight loss, he's a fairly healthy kid."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Initial runny nose noted, now less frequent.",
+      "lay": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose.",
+      "source_quote": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Sore throat reported.",
+      "lay": "Yeah, he has a little bit of a sore throat as well.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No fainting or dizzy spells.",
+      "source_quote": "No fainting or dizzy spells."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability noted after coughing fits.",
+      "lay": "Yeah after he has a bad coughing fit, he wants to be soothed and he'll be crying.",
+      "source_quote": "Yeah after he has a bad coughing fit, he wants to be soothed and he'll be crying."
+    },
+    {
+      "id": "bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements normal, no diarrhea or constipation.",
+      "lay": "Oh yeah, process of potty training him, but no, no real changes.",
+      "source_quote": "Oh yeah, process of potty training him, but no, no real changes."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite noted.",
+      "lay": "Yeah, he's not eating as much but still, we're trying to force food into him to keep his energy up.",
+      "source_quote": "Yeah, he's not eating as much but still, we're trying to force food into him to keep his energy up."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "negatives",
+      "clinical": "No significant past medical history reported.",
+      "lay": "No longstanding medical conditions.",
+      "source_quote": "No longstanding medical conditions."
+    },
+    {
+      "id": "birth_history",
+      "category": "past medical history",
+      "clinical": "Born preterm at 34 weeks, underweight at birth.",
+      "lay": "Yeah he's a little pre term. 34 weeks I think.",
+      "source_quote": "Yeah he's a little pre term. 34 weeks I think."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations aside from birth.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "immunizations",
+      "category": "negatives",
+      "clinical": "Immunizations up to date.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "family_history_lung_conditions",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in grandfather, no other lung conditions.",
+      "lay": "So my grandfather, so his greatgrandfather I suppose passed away from lung cancer.",
+      "source_quote": "So my grandfather, so his greatgrandfather I suppose passed away from lung cancer."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions reported.",
+      "lay": "No, not that we know of.",
+      "source_quote": "No, not that we know of."
+    },
+    {
+      "id": "family_history_other_cancers",
+      "category": "negatives",
+      "clinical": "No family history of other cancers reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "negatives",
+      "clinical": "No family history of asthma reported.",
+      "lay": "I don't think there are any allergies in the family.",
+      "source_quote": "I don't think there are any allergies in the family."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "social history",
+      "clinical": "Contact with cousin who was sick five days ago.",
+      "lay": "You know, like 5 days ago we had a playdate with his cousin.",
+      "source_quote": "You know, like 5 days ago we had a playdate with his cousin."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, with covid and everything, we have just been keeping to ourselves.",
+      "source_quote": "No, with covid and everything, we have just been keeping to ourselves."
+    },
+    {
+      "id": "living_conditions",
+      "category": "social history",
+      "clinical": "Lives with parents in a house, no smoking at home.",
+      "lay": "He lives with me and his mother in a house.",
+      "source_quote": "He lives with me and his mother in a house."
+    },
+    {
+      "id": "home_environment",
+      "category": "negatives",
+      "clinical": "No concerns for mold or asbestos in the home.",
+      "lay": "I don't think there's any asbestos in it and it's all hardwood.",
+      "source_quote": "I don't think there's any asbestos in it and it's all hardwood."
+    },
+    {
+      "id": "smoking_in_home",
+      "category": "negatives",
+      "clinical": "No one at home smokes.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    }
+  ]
+}

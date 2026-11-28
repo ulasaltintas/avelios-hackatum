@@ -1,0 +1,271 @@
+{
+  "case_id": "RES0146",
+  "source_transcript": "data/fareez/transcripts/RES0146.txt",
+  "dropped_facts": [
+    "high_bmi"
+  ],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really sore all over and have a bad headache.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever after leaving work.",
+      "lay": "I started to not feel well yesterday and woke up with a fever this morning.",
+      "source_quote": "yesterday, right after leaving work I started to not feel well and this morning I woke up with fever"
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measured temperature at 38.5 degrees Celsius.",
+      "lay": "I checked it this morning and it was 38.5.",
+      "source_quote": "Yeah, I checked it this morning and it was 38.5."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started last night.",
+      "lay": "I started to get a little bit of a headache last night.",
+      "source_quote": "Yeah, so I I started to get a little bit of a headache last night"
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache described as a squeezing sensation around the head.",
+      "lay": "It feels like there's a band around squeezing my head.",
+      "source_quote": "it feels like a there's a band around squeezing my head."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity rated at 5 out of 10.",
+      "lay": "About a five.",
+      "source_quote": "About a five."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache came on an hour after waking up.",
+      "lay": "This morning I woke up but I didn't have a headache at first, but it came on maybe an hour after waking up.",
+      "source_quote": "this morning I woke up but I uh, didn't have a headache at first, but it came on maybe an hour after waking up"
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Generalized muscle soreness reported.",
+      "lay": "I'm feeling really really sore all over.",
+      "source_quote": "just feeling really really sore all over."
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Runny nose started yesterday.",
+      "lay": "My nose has been runny. I started noticing that a little bit yesterday too.",
+      "source_quote": "Yeah, my nose has been, been runny. I started noticing, noticing that a little bit yesterday too actually."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Runny nose described as clear discharge.",
+      "lay": "It's pretty runny and clear.",
+      "source_quote": "It's pretty runny in in. Yeah, it's pretty running clear."
+    },
+    {
+      "id": "itchy_nose",
+      "category": "presenting complaint",
+      "clinical": "Itchy nose reported.",
+      "lay": "My nose has been itchy.",
+      "source_quote": "well my nose has been itchy"
+    },
+    {
+      "id": "sneezing",
+      "category": "presenting complaint",
+      "clinical": "Sneezing reported.",
+      "lay": "I have been sneezing.",
+      "source_quote": "I have been I have been sneezing."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I don't have a cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties with breathing reported.",
+      "lay": "I don't have any difficulties with breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "I don't have constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "I don't have nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I don't have vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "I don't have belly pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "possible_exposure",
+      "category": "social history",
+      "clinical": "Possible exposure to a sick colleague.",
+      "lay": "One of my colleagues at work was off last week. I think he was sick.",
+      "source_quote": "there was a, one of my colleagues at work was off last week. I think he was sick, with something."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I've been told I have high cholesterol.",
+      "source_quote": "I've been told I have high high high cholesterol."
+    },
+    {
+      "id": "pre_diabetes",
+      "category": "past medical history",
+      "clinical": "History of pre-diabetes.",
+      "lay": "I've been told I have pre-diabetes as well.",
+      "source_quote": "I've been told I have pre-diabetes as well."
+    },
+    {
+      "id": "statin_medication",
+      "category": "medication",
+      "clinical": "Taking statin medication for high cholesterol.",
+      "lay": "I take a statin medication for that.",
+      "source_quote": "I take a statin medication for for that."
+    },
+    {
+      "id": "vitamin_d",
+      "category": "medication",
+      "clinical": "Taking vitamin D supplement.",
+      "lay": "I take vitamin D.",
+      "source_quote": "I take vitamin D."
+    },
+    {
+      "id": "multivitamin",
+      "category": "medication",
+      "clinical": "Taking a multivitamin supplement.",
+      "lay": "I take a multivitamin.",
+      "source_quote": "and a multivitamin."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies reported.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife.",
+      "lay": "I live with my wife.",
+      "source_quote": "Yeah, I I live with my, with my wife."
+    },
+    {
+      "id": "social_distancing",
+      "category": "social history",
+      "clinical": "Maintaining social distance from wife since feeling sick.",
+      "lay": "We've been able to distance for the last few days.",
+      "source_quote": "we we have separate, ah rooms that we've been able to distance for the last few days."
+    },
+    {
+      "id": "no_travel",
+      "category": "social history",
+      "clinical": "No recent travel outside the province.",
+      "lay": "I haven't traveled anywhere recently.",
+      "source_quote": "No travel."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke or has never smoked.",
+      "lay": "I don't smoke.",
+      "source_quote": "No. I I don't."
+    },
+    {
+      "id": "no_marijuana",
+      "category": "social history",
+      "clinical": "Does not use marijuana.",
+      "lay": "I don't use marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Does not use recreational drugs.",
+      "lay": "I don't use recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Consumes alcohol occasionally, trying to cut down.",
+      "lay": "I have a few beers on the weekend, but I've been trying to cut down.",
+      "source_quote": "Yeah, have a few beers on the weekend, but I've been trying to cut down after I was told I have, uh, pre diabetes."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Grandfather had lung cancer.",
+      "lay": "My grandfather had lung cancer.",
+      "source_quote": "My grandfather had lung cancer."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack in his 70s.",
+      "lay": "My dad had a heart attack when he was in his 70s.",
+      "source_quote": "I know my dad had you had a heart attack when he was in his 70s."
+    }
+  ]
+}

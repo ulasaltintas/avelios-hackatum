@@ -1,0 +1,320 @@
+{
+  "case_id": "MSK0001",
+  "source_transcript": "data/fareez/transcripts/MSK0001.txt",
+  "dropped_facts": [
+    "low_back_pain_worsening_factors"
+  ],
+  "speaker": "patient",
+  "diagnosis": "lumbar radiculopathy",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "I've got low back pain.",
+  "facts": [
+    {
+      "id": "low_back_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the lower back.",
+      "lay": "The pain's just right in the lower back.",
+      "source_quote": "So the pain's just right in the in the lower back."
+    },
+    {
+      "id": "low_back_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain started yesterday.",
+      "lay": "It started yesterday.",
+      "source_quote": "It started yesterday, I was unloading groceries from my pickup truck when it suddenly started."
+    },
+    {
+      "id": "low_back_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as stabbing.",
+      "lay": "It feels like it's stabbing just right in my lower back.",
+      "source_quote": "It feels like it's stabbing just right in my lower back."
+    },
+    {
+      "id": "low_back_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated 2 out of 10 when sitting still.",
+      "lay": "If I'm sitting completely still like I am right now, it's a 2 out of 10.",
+      "source_quote": "If I'm sitting, uh completely still like like I am right now, it's a 2 out of 10."
+    },
+    {
+      "id": "low_back_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has not changed since onset.",
+      "lay": "It's been this same awful pain this whole time.",
+      "source_quote": "No, it's been this same awful pain this whole time."
+    },
+    {
+      "id": "low_back_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain radiates into the right leg.",
+      "lay": "I also feel the pain into my right leg.",
+      "source_quote": "I also feel the pain uh into my right leg."
+    },
+    {
+      "id": "right_leg_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right leg described as aching.",
+      "lay": "It's an aching pain.",
+      "source_quote": "Uh it's it's a, uh, an aching pain."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other symptoms reported.",
+      "lay": "It's just the low back pain.",
+      "source_quote": "Uh no it's just the uh the low back pain."
+    },
+    {
+      "id": "no_previous_trauma",
+      "category": "negatives",
+      "clinical": "No history of trauma to the back.",
+      "lay": "I can't remember any injuries like that in the past.",
+      "source_quote": "No, I can't remember any injuries like that in the past."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "Um no fever.",
+      "source_quote": "Um no fever, uh no chills, no night sweats."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No chills.",
+      "source_quote": "Um no fever, uh no chills, no night sweats."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No night sweats.",
+      "source_quote": "Um no fever, uh no chills, no night sweats."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "I've been OK recently.",
+      "source_quote": "Uh no, I've been OK recently."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "Just the back pain.",
+      "source_quote": "Uh just the back pain."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Been regular.",
+      "source_quote": "Nothing like that, been regular."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Nothing to report there.",
+      "source_quote": "Uh no, nothing to report there."
+    },
+    {
+      "id": "normal_appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite is normal.",
+      "lay": "Appetite's been normal.",
+      "source_quote": "Uh appetite's been normal."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "No significant weight change reported.",
+      "lay": "The weight's been about the same.",
+      "source_quote": "No, the weight's been about the same."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections reported.",
+      "lay": "I've been feeling well otherwise.",
+      "source_quote": "No, I've been feeling well otherwise."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "No numbness or tingling.",
+      "source_quote": "Uh no numbness or tingling."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No muscle weakness.",
+      "source_quote": "Uh no muscle weakness."
+    },
+    {
+      "id": "no_erectile_dysfunction",
+      "category": "negatives",
+      "clinical": "No concerns with erectile dysfunction.",
+      "lay": "No concerns with uh erectile dysfunction.",
+      "source_quote": "Uh no concerns with uh erectile dysfunction."
+    },
+    {
+      "id": "no_incontinence",
+      "category": "negatives",
+      "clinical": "No bowel or bladder incontinence reported.",
+      "lay": "I haven't had any problems with bowel or bladder incontinence.",
+      "source_quote": "Uh no, I haven't had any problems with bowel or bladder incontinence."
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of type 2 diabetes.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "Uh type 2 diabetes."
+    },
+    {
+      "id": "insulin_medication",
+      "category": "medication",
+      "clinical": "Patient takes insulin for diabetes.",
+      "lay": "I take insulin for diabetes.",
+      "source_quote": "Uh I, um insulin for diabetes."
+    },
+    {
+      "id": "tylenol_medication",
+      "category": "medication",
+      "clinical": "Patient takes Tylenol for back pain.",
+      "lay": "I've been taking Tylenol for the back pain.",
+      "source_quote": "Uh just been taking Tylenol for the the back pain."
+    },
+    {
+      "id": "tylenol_effectiveness",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Tylenol has minimal effect on pain.",
+      "lay": "Maybe it's taking the edge off a little bit, but it hasn't done too much to help the pain.",
+      "source_quote": "Uh maybe it's taking the edge off a little bit, but it hasn't done too much uh to help the pain."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "Nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "hemorrhoids_surgery",
+      "category": "past medical history",
+      "clinical": "Patient had hemorrhoids removed three years ago.",
+      "lay": "I had hemorrhoids removed three years ago.",
+      "source_quote": "Uh I had hemorrhoids removed three years ago."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No previous hospitalizations reported.",
+      "lay": "It was just day surgery.",
+      "source_quote": "Uh no, it was just day surgery."
+    },
+    {
+      "id": "father_prostate_cancer",
+      "category": "family history",
+      "clinical": "Family history of prostate cancer.",
+      "lay": "My father had prostate cancer.",
+      "source_quote": "Uh my father had prostate cancer."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "I live alone in a house not too far from here.",
+      "source_quote": "I live alone um in a in a house uh not too far from here, actually."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "Occasionally maybe I'll have a glass of red wine on the weekend.",
+      "source_quote": "Um occasionally uh maybe I'll have a glass of red wine on the weekend or something like that, but uh not too often."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes a pack of cigarettes per day for 40 years.",
+      "lay": "I smoke a pack of cigarettes per day.",
+      "source_quote": "Uh, I've smoked um yeah, I smoke a pack of cigarettes uh per day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Patient has smoked for about 40 years.",
+      "lay": "I've smoked for about 40 years.",
+      "source_quote": "Uh about 40 years."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "Never.",
+      "source_quote": "Uh never."
+    },
+    {
+      "id": "normal_diet",
+      "category": "social history",
+      "clinical": "Patient reports a balanced diet.",
+      "lay": "I feel like it's pretty normal, mostly home cooked meals with some variety.",
+      "source_quote": "I feel like it's uh pretty normal, mostly home cooked meals with some variety, vegetable, vegetables, other meats, and fish. I would say it's pretty balanced."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Patient is currently sexually active.",
+      "lay": "Yes, I am.",
+      "source_quote": "Yes, I am."
+    },
+    {
+      "id": "no_new_partners",
+      "category": "social history",
+      "clinical": "No new sexual partners reported.",
+      "lay": "No new partners, just my girlfriend.",
+      "source_quote": "Uh no new partners, um just my girlfriend."
+    },
+    {
+      "id": "multiple_partners_last_year",
+      "category": "social history",
+      "clinical": "Patient had two sexual partners in the past year.",
+      "lay": "Yes, I have, um um two women over the past year.",
+      "source_quote": "Uh yes, I have, um um two women over the past year."
+    },
+    {
+      "id": "uses_condoms",
+      "category": "social history",
+      "clinical": "Patient uses condoms for protection.",
+      "lay": "I always use condoms.",
+      "source_quote": "Yes, always use uh condoms."
+    }
+  ]
+}

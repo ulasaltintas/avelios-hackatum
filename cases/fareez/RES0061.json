@@ -1,0 +1,390 @@
+{
+  "case_id": "RES0061",
+  "source_transcript": "data/fareez/transcripts/RES0061.txt",
+  "dropped_facts": [
+    "vomit_character"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral gastroenteritis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I'm not so good, these last few days I haven't been able to really keep anything down.",
+  "facts": [
+    {
+      "id": "nausea_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nausea is five days.",
+      "lay": "I've been feeling nauseous for the last five days.",
+      "source_quote": "Well, I feel like maybe the last five days I just haven't been feeling so good and I haven't really felt like eating."
+    },
+    {
+      "id": "vomiting_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of vomiting is two days.",
+      "lay": "I've thrown up a few times in the last two days.",
+      "source_quote": "But these last two days I've been really nauseous and I've thrown up a few times."
+    },
+    {
+      "id": "vomiting_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of vomiting is three to four times yesterday and two to three times today.",
+      "lay": "Yesterday I threw up like three or four times and then again today I threw up like two or three times.",
+      "source_quote": "Mostly nauseous, but yeah, yesterday I threw up like three or four times and then again today I threw up like two or three times."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in vomit.",
+      "lay": "No, I didn't see any red.",
+      "source_quote": "No, I didn't see any red."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain occurs after vomiting and feels like squeezing.",
+      "lay": "Maybe like after I vomit it kind of feels like squeezing a little bit.",
+      "source_quote": "Maybe like after I vomit it kind of feels like squeezing a little bit."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No, I haven't noticed anything there.",
+      "source_quote": "Umm, no, I haven't noticed anything there."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "OK. And so no diarrhea, no constipation?"
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool.",
+      "lay": "No blood, I haven't seen any red.",
+      "source_quote": "No blood, I haven't seen any red."
+    },
+    {
+      "id": "no_swallowing_issues",
+      "category": "negatives",
+      "clinical": "No issues swallowing food.",
+      "lay": "Oh yeah, no problem swallowing.",
+      "source_quote": "Oh yeah, no problem swallowing."
+    },
+    {
+      "id": "no_appetite",
+      "category": "presenting complaint",
+      "clinical": "Loss of appetite confirmed.",
+      "lay": "No, not really.",
+      "source_quote": "OK, so you don't have much of an appetite then."
+    },
+    {
+      "id": "taste_changes",
+      "category": "presenting complaint",
+      "clinical": "Changes in taste reported.",
+      "lay": "I think I might not be really tasting things the same.",
+      "source_quote": "Um, maybe I mean, yeah, I think I might not be really tasting things the same."
+    },
+    {
+      "id": "smell_changes",
+      "category": "presenting complaint",
+      "clinical": "Changes in smell reported.",
+      "lay": "I think my smell has been impacted as well.",
+      "source_quote": "Now that you say it, I might, uh, yeah I think my smell has been impacted as well."
+    },
+    {
+      "id": "no_changes_in_vision",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "No changes to vision or hearing.",
+      "source_quote": "No changes to vision or hearing."
+    },
+    {
+      "id": "no_discharge",
+      "category": "negatives",
+      "clinical": "No discharge reported.",
+      "lay": "Uh, nothing like that.",
+      "source_quote": "Uh, nothing like that that, but I mean my eyes were a bit, they've been a bit red these last two days."
+    },
+    {
+      "id": "eye_redness",
+      "category": "presenting complaint",
+      "clinical": "Eyes have been red for two days.",
+      "lay": "My eyes were a bit, they've been a bit red these last two days.",
+      "source_quote": "Uh, nothing like that that, but I mean my eyes were a bit, they've been a bit red these last two days."
+    },
+    {
+      "id": "no_cough_change",
+      "category": "negatives",
+      "clinical": "No change in cough reported.",
+      "lay": "I haven't had a cough but I've had a cough for a few years now, so yeah, that's not really a change for me.",
+      "source_quote": "Uhh, yeah I haven't had a cough but um, I've had a cough for a few years now, so yeah, that's not really a change for me."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough usually.",
+      "source_quote": "It's uh, oh, a dry cough usually."
+    },
+    {
+      "id": "no_blood_in_sputum",
+      "category": "negatives",
+      "clinical": "No blood in sputum reported.",
+      "lay": "No blood, no blood.",
+      "source_quote": "No blood, no blood."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "I'm not really able to exercise and stuff like that.",
+      "source_quote": "I'm not really able to exercise and stuff like that."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "Um, no, I haven't had a wheeze.",
+      "source_quote": "Um, no, I haven't had a a wheeze."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue reported.",
+      "lay": "I've definitely felt a little bit more kind of groggy and tired this last week.",
+      "source_quote": "Yeah, I've definitely felt a little bit more kind of groggy and tired this last week, really."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches reported in upper arms and legs.",
+      "lay": "Yeah, bit in my like kind of upper arms and legs a little bit.",
+      "source_quote": "Yeah, bit in my like kind of upper arms and legs a little bit."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "Not dizzy, just maybe that I'm like moving in slow motion.",
+      "source_quote": "Not dizzy, just maybe that I'm like moving in slow motion."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No, I think I've been OK.",
+      "source_quote": "No, I think I've been OK."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No, I haven't noticed any rashes.",
+      "source_quote": "No, I haven't noticed any rashes."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headaches have been present for the last few days.",
+      "lay": "Yeah, these last few days I've had a bit of a headache as well.",
+      "source_quote": "Yeah, these last few days I've had a bit of a headache as well."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headaches are not intense.",
+      "lay": "It hasn't been very intense, so I'm not worried about it too much.",
+      "source_quote": "It hasn't been very intense, so, um, I'm not worried about it too much."
+    },
+    {
+      "id": "past_headaches",
+      "category": "past medical history",
+      "clinical": "Patient has a history of similar headaches.",
+      "lay": "Yeah, I had similar headaches before I think.",
+      "source_quote": "Yeah, I had similar headaches before I think."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "Yeah, well I have high blood pressure and also, high cholesterol.",
+      "source_quote": "Yeah, well I have high blood pressure and also, high cholesterol, so I do take medications for both of those."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "Yeah, well I have high blood pressure and also, high cholesterol.",
+      "source_quote": "Yeah, well I have high blood pressure and also, high cholesterol, so I do take medications for both of those."
+    },
+    {
+      "id": "medication_statin",
+      "category": "medication",
+      "clinical": "Patient takes a statin for high cholesterol.",
+      "lay": "So yeah, I take a statin and Amlodipine I think.",
+      "source_quote": "So yeah, I take a statin and Amlodipine I think."
+    },
+    {
+      "id": "medication_amlodipine",
+      "category": "medication",
+      "clinical": "Patient takes Amlodipine for high blood pressure.",
+      "lay": "So yeah, I take a statin and Amlodipine I think.",
+      "source_quote": "So yeah, I take a statin and Amlodipine I think."
+    },
+    {
+      "id": "vitamin_d_supplement",
+      "category": "medication",
+      "clinical": "Patient takes vitamin D supplements.",
+      "lay": "Yeah, I've been taking vitamin D and also a multivitamin.",
+      "source_quote": "Yeah, I've been taking vitamin D and also a multivitamin."
+    },
+    {
+      "id": "multivitamin",
+      "category": "medication",
+      "clinical": "Patient takes a multivitamin.",
+      "lay": "Yeah, I've been taking vitamin D and also a multivitamin.",
+      "source_quote": "Yeah, I've been taking vitamin D and also a multivitamin."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No, my weight's been about the same unfortunately.",
+      "source_quote": "No, my weight's been, uh, about the same unfortunately."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "I haven't had any night sweats."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I did and the last time I checked it was a few days ago and at that time I didn't have a fever.",
+      "source_quote": "Uh, I did and the last time I checked it was a few days ago and at that time I didn't have a fever."
+    },
+    {
+      "id": "hospitalization_history",
+      "category": "past medical history",
+      "clinical": "Patient has had a colonoscopy in the past.",
+      "lay": "Um, no. Like the last time I was in the hospital with, it was for a colonoscopy a few years ago which came back normal.",
+      "source_quote": "Um, no. Like the last time I was in the hospital with, it was for a colonoscopy a few years ago which came back normal."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Patient is up to date with immunizations, including shingles vaccine.",
+      "lay": "Uh, yeah, actually got the shingles vaccine a few months ago.",
+      "source_quote": "Uh, yeah, actually got the shingles vaccine a few months ago."
+    },
+    {
+      "id": "peanut_allergy",
+      "category": "allergies",
+      "clinical": "Patient is allergic to peanuts.",
+      "lay": "Just peanuts.",
+      "source_quote": "Just peanuts."
+    },
+    {
+      "id": "family_asthma",
+      "category": "family history",
+      "clinical": "Patient's son has asthma.",
+      "lay": "Yeah, my son has asthma.",
+      "source_quote": "Yeah, my son has asthma."
+    },
+    {
+      "id": "family_heart_conditions",
+      "category": "family history",
+      "clinical": "No family history of heart problems reported.",
+      "lay": "But nobody in my family's had a heart problem, though.",
+      "source_quote": "But nobody in my family's had a heart problem, though."
+    },
+    {
+      "id": "family_colon_cancer",
+      "category": "family history",
+      "clinical": "Patient's father had colon cancer.",
+      "lay": "Yeah, my dad actually had colon cancer.",
+      "source_quote": "Yeah, my dad actually had colon cancer."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "social history",
+      "clinical": "Patient does not smoke marijuana.",
+      "lay": "Um, no, I don't smoke marijuana.",
+      "source_quote": "Um, no, I don't smoke marijuana."
+    },
+    {
+      "id": "past_recreational_drug_use",
+      "category": "social history",
+      "clinical": "Patient has a history of recreational drug use in the past.",
+      "lay": "I mean, I briefly like dabbled in the past at parties and stuff like that but that was when I was way younger, like in in my college years.",
+      "source_quote": "I mean, I briefly like dabbled in the past at parties and stuff like that but that was when I was way younger, like in in my college years."
+    },
+    {
+      "id": "no_iv_drug_use",
+      "category": "negatives",
+      "clinical": "Patient has never used intravenous drugs.",
+      "lay": "No, no, I've never done that.",
+      "source_quote": "No, no, I've never done that."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol, approximately two drinks per week.",
+      "lay": "I have like maybe I don't know a couple of drinks a week.",
+      "source_quote": "I have like maybe I don't know a couple of drinks a week."
+    },
+    {
+      "id": "alcohol_type",
+      "category": "social history",
+      "clinical": "Patient usually drinks red wine.",
+      "lay": "And I usually stick with red wine.",
+      "source_quote": "And I usually stick with red wine."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with her son in an apartment.",
+      "lay": "So um, it's just me and my son.",
+      "source_quote": "So um, it's just me and my son."
+    },
+    {
+      "id": "son_age",
+      "category": "social history",
+      "clinical": "Patient's son is 18 years old.",
+      "lay": "Uh, he's 18.",
+      "source_quote": "Uh, he's 18."
+    },
+    {
+      "id": "apartment_floor",
+      "category": "social history",
+      "clinical": "Patient lives on the 8th floor of an apartment.",
+      "lay": "Um, yeah, we live in an apartment. Yeah, on the 8th floor.",
+      "source_quote": "Um, yeah, we live in an apartment. Yeah, on the 8th floor."
+    },
+    {
+      "id": "no_mold_asbestos",
+      "category": "negatives",
+      "clinical": "No issues with mold or asbestos in the apartment.",
+      "lay": "It's a newish building so there isn't really any carpet actually in the unit, so yeah, it's pretty clean that way.",
+      "source_quote": "It's a newish building so there isn't really any carpet actually in the unit, so yeah, it's pretty clean that way."
+    }
+  ]
+}

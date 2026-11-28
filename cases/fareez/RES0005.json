@@ -1,0 +1,372 @@
+{
+  "case_id": "RES0005",
+  "source_transcript": "data/fareez/transcripts/RES0005.txt",
+  "dropped_facts": [
+    "cough_worsening",
+    "blood_in_sputum_duration",
+    "medication_rosuvastatin",
+    "retired"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chronic obstructive pulmonary disease (COPD) with hemoptysis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having this cough for around two years.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting for two years.",
+      "lay": "I've been having this cough for around two years.",
+      "source_quote": "I've been having this cough for around two years."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Sputum production of a couple teaspoons per day.",
+      "lay": "I'm bringing up probably like a couple teaspoons of sputum.",
+      "source_quote": "Probably like a, a couple teaspoons."
+    },
+    {
+      "id": "blood_character",
+      "category": "presenting complaint",
+      "clinical": "Blood is mixed into sputum, appears red.",
+      "lay": "It's kind of mixed into the sputum, but it definitely is red.",
+      "source_quote": "it's kind of mixed into the sputum. I would say like, but it definitely is red."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens with activity and viral infections.",
+      "lay": "It definitely gets worse when I'm doing more activities and then also when I get like some viral infections.",
+      "source_quote": "It definitely gets worse when I'm doing more activities and then also when I get like some viral infections."
+    },
+    {
+      "id": "viral_infections_history",
+      "category": "presenting complaint",
+      "clinical": "History of two to three viral infections in the last two years.",
+      "lay": "I've probably had two or three viral infections in the last two years.",
+      "source_quote": "I've probably had two or three viral infections, just just just cold cold symptoms."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue noted.",
+      "lay": "I do feel sometimes I get like more tired than I used to throughout the day.",
+      "source_quote": "I do feel sometimes I get like more tired than I used to throughout the day."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Increased breathlessness on exertion.",
+      "lay": "Sometimes I also feel more breathless when I'm exerting myself more.",
+      "source_quote": "sometimes I also feel more breathless on when I'm exerting myself more."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Significant weight loss of 8 to 10 pounds in the last 1.5 months.",
+      "lay": "I've actually lost a significant amount of weight, probably lost like 8 to 10 pounds.",
+      "source_quote": "I've actually lost a significant amount of weight. I would say within the last 1 and a 1/2 months probably lost like 8 to 10 pounds."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had any fevers.",
+      "source_quote": "No, no I haven't."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell",
+      "category": "negatives",
+      "clinical": "No loss of smell reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_loss_of_taste",
+      "category": "negatives",
+      "clinical": "No loss of taste reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "wheezing_on_exertion",
+      "category": "presenting complaint",
+      "clinical": "Wheezing occurs on exertion.",
+      "lay": "Sometimes I can get some wheezing when it gets worse when I'm exerting myself more.",
+      "source_quote": "I would say like when when, it gets worse when I'm exerting myself more, I I can get some wheezing."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in feet or ankles reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_shortness_of_breath_at_night",
+      "category": "negatives",
+      "clinical": "No shortness of breath at night reported.",
+      "lay": "I'm pretty fine during the night.",
+      "source_quote": "I'm pretty fine during the night."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_joint_or_muscle_pains",
+      "category": "negatives",
+      "clinical": "No joint or muscle pains reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weakness",
+      "category": "negatives",
+      "clinical": "No weakness reported, but increased fatigue noted.",
+      "lay": "Not weakness, I'll just say more fatigue.",
+      "source_quote": "Not weakness, I'll just say more fatigue."
+    },
+    {
+      "id": "medical_history_copd",
+      "category": "past medical history",
+      "clinical": "History of COPD diagnosed.",
+      "lay": "I have COPD.",
+      "source_quote": "I have COPD."
+    },
+    {
+      "id": "medical_history_high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have high blood pressure as well.",
+      "source_quote": "I have high blood pressure as well."
+    },
+    {
+      "id": "medical_history_high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I think I have high cholesterol too.",
+      "source_quote": "I think I have high cholesterol too."
+    },
+    {
+      "id": "medication_blood_pressure",
+      "category": "medication",
+      "clinical": "Taking medication for blood pressure.",
+      "lay": "I forget what I'm taking for the blood pressure, but it's pretty well under control.",
+      "source_quote": "I forget what I'm taking for the blood pressure, but it's pretty well under control."
+    },
+    {
+      "id": "no_recent_hospitalizations",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to medications reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No surgeries.",
+      "source_quote": "No surgeries."
+    },
+    {
+      "id": "vaccinations_up_to_date",
+      "category": "negatives",
+      "clinical": "Vaccinations are up to date.",
+      "lay": "Yup.",
+      "source_quote": "Yup."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Living alone in an apartment for over 10 years.",
+      "lay": "I'm just living by myself in an apartment.",
+      "source_quote": "I'm just living by myself in an apartment."
+    },
+    {
+      "id": "work_exposure_steel_factory",
+      "category": "social history",
+      "clinical": "Worked in a steel factory with potential exposure to chemicals and dust.",
+      "lay": "I worked in the steel factory for most of my working life.",
+      "source_quote": "I worked in the steel factory for most of my working life."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoking 20 cigarettes a day currently, history of smoking for 40 years.",
+      "lay": "I smoke around 20 cigarettes a day right now.",
+      "source_quote": "Yeah, I smoke, I'd say around 20 cigarettes a day right now."
+    },
+    {
+      "id": "previous_smoking_habits",
+      "category": "social history",
+      "clinical": "Previously smoked up to 30 cigarettes a day.",
+      "lay": "I used to smoke up to 30 cigarettes a day.",
+      "source_quote": "I used to smoke up to 30 cigarettes a day."
+    },
+    {
+      "id": "no_cannabis_use",
+      "category": "negatives",
+      "clinical": "No cannabis use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol a couple of times a month.",
+      "lay": "I drink alcohol maybe a couple times a month.",
+      "source_quote": "Um just maybe a couple times a month."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_family_history_similar_symptoms",
+      "category": "family history",
+      "clinical": "No family history of similar symptoms reported.",
+      "lay": "Not that I know of.",
+      "source_quote": "No. Not that I know of."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father passed away from a heart attack in his 60s.",
+      "lay": "My father passed away from a heart attack when he was in his 60s.",
+      "source_quote": "My father passed away from a heart attack when he was in his 60s."
+    },
+    {
+      "id": "family_history_arthritis",
+      "category": "family history",
+      "clinical": "Mother had osteoarthritis.",
+      "lay": "I think my mother had arthritis.",
+      "source_quote": "I think my mother had a, um like I think one of the like, an arthritis."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Uncle had bladder cancer.",
+      "lay": "One of my uncles had bladder cancer.",
+      "source_quote": "one of my uncles had like um bladder cancer."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel or exposure to sick contacts reported.",
+      "lay": "I've been pretty much to myself over the last few months.",
+      "source_quote": "I've been pretty much to myself over the last few months."
+    },
+    {
+      "id": "concern_cancer",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concern about the possibility of lung cancer due to symptoms and smoking history.",
+      "lay": "I thought like you know what if it's a cancer?",
+      "source_quote": "I thought like you know what if it's a cancer?"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "case_id": "MSK0010",
+  "source_transcript": "data/fareez/transcripts/MSK0010.txt",
+  "dropped_facts": [
+    "shoulder_pain_character",
+    "living_with_spouse",
+    "decreased_strength"
+  ],
+  "speaker": "patient",
+  "diagnosis": "rotator cuff impingement syndrome",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "real estate agent"
+  },
+  "opening_line": "I've been having a lot of shoulder pain that's just kind of left me not doing any of my activities recently.",
+  "facts": [
+    {
+      "id": "shoulder_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the left shoulder.",
+      "lay": "It's just in my left shoulder.",
+      "source_quote": "Just in my left shoulder."
+    },
+    {
+      "id": "shoulder_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain started 5 days ago.",
+      "lay": "It started 5 days ago.",
+      "source_quote": "It started 5 days ago."
+    },
+    {
+      "id": "shoulder_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has been progressively worsening over the last couple of weeks.",
+      "lay": "I've been kind of having like a somewhat of a pain for the last couple weeks, but it got really bad just this week.",
+      "source_quote": "I've been kind of having like a somewhat of a pain for the last couple weeks, but it got really bad just this week."
+    },
+    {
+      "id": "shoulder_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity ranges from 2-3 at rest to 7 with activity.",
+      "lay": "If I'm not doing anything or not doing much, it's probably like a two or three, but if I try to carry anything it goes up to like probably like a 7.",
+      "source_quote": "If I'm not doing it, doing anything or not doing much, it's probably like a two or three, but if I try to carry anything it goes up to like probably like a 7."
+    },
+    {
+      "id": "shoulder_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with lifting or carrying objects with the left arm.",
+      "lay": "If I just carry anything with my left arm or if I have to lift anything or place it on my shoulder like it really hurts.",
+      "source_quote": "If I just if I carry anything with my left arm or if I have to lift anything or place it on my shoulder like it really hurts."
+    },
+    {
+      "id": "shoulder_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Resting the shoulder alleviates pain.",
+      "lay": "I just like resting it, not carrying anything.",
+      "source_quote": "I just like resting it, not carrying anything."
+    },
+    {
+      "id": "shoulder_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain is localized to the left shoulder without radiation.",
+      "lay": "Just my whole left shoulder, nothing else really.",
+      "source_quote": "Just my whole left shoulder, nothing else really."
+    },
+    {
+      "id": "shoulder_pain_previous_injury",
+      "category": "past medical history",
+      "clinical": "History of overuse injury to the left shoulder.",
+      "lay": "I did have some issues with the same shoulder, which is why I kind of stopped playing tennis.",
+      "source_quote": "I did have some issues with the same shoulder, which is why I kind of stopped playing tennis."
+    },
+    {
+      "id": "no_trauma",
+      "category": "negatives",
+      "clinical": "No history of trauma to the shoulder.",
+      "lay": "No, not that I know of.",
+      "source_quote": "Um no not that I know of."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin rashes or changes noted.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No pain in other joints reported.",
+      "lay": "No, just my shoulder.",
+      "source_quote": "No, just my shoulder."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections or respiratory symptoms reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits reported.",
+      "lay": "Nope, nothing like that.",
+      "source_quote": "Nope, nothing like that."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "medication_advil",
+      "category": "medication",
+      "clinical": "Taking Advil for pain relief.",
+      "lay": "Just recently I've been taking a lot more of the Advil, but that's about it.",
+      "source_quote": "Just recently I've been taking a lot more of the Advil, but that's about it."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "negatives",
+      "clinical": "No prior surgeries or hospitalizations reported.",
+      "lay": "No, no prior surgeries or hospitalizations.",
+      "source_quote": "No, no prior surgeries or hospitalizations."
+    },
+    {
+      "id": "working_as_real_estate_agent",
+      "category": "social history",
+      "clinical": "Currently employed as a real estate agent.",
+      "lay": "Yeah, I'm working as a real estate agent.",
+      "source_quote": "Yeah, I'm working as a real estate agent."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No history of smoking cigarettes or cannabis.",
+      "lay": "No, I've never smoked.",
+      "source_quote": "No, I've never smoked."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "sleep_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens at night when lying on the left side.",
+      "lay": "It's been pretty painful like I kind of wake up every time I accidentally go on to my left side.",
+      "source_quote": "It's been pretty painful like I kind of wake up every time I accidentally go on to my left side."
+    },
+    {
+      "id": "decreased_range_of_motion",
+      "category": "presenting complaint",
+      "clinical": "Decreased range of motion in the left shoulder.",
+      "lay": "It does hurt like when I try to lift my arm up.",
+      "source_quote": "It does hurt like when I try to lift my arm up."
+    },
+    {
+      "id": "no_altered_sensation",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No, I haven't felt any of that.",
+      "source_quote": "No, I haven't felt any of that."
+    }
+  ]
+}

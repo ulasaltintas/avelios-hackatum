@@ -1,0 +1,374 @@
+{
+  "case_id": "RES0106",
+  "source_transcript": "data/fareez/transcripts/RES0106.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had this cough for the past two weeks.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is two weeks.",
+      "lay": "I've had this cough for the past two weeks.",
+      "source_quote": "I've had, I've had this cough for the past two weeks."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry with occasional phlegm.",
+      "lay": "It's mostly dry, but just sometimes there's like a little bit of phlegm.",
+      "source_quote": "I'm it's mostly dry, but just sometimes there's like a little bit, I guess, yeah, the flat little bit of phlegm."
+    },
+    {
+      "id": "phlegm_color",
+      "category": "presenting complaint",
+      "clinical": "Phlegm is whitish or clear.",
+      "lay": "It's like whitish, sometimes it's clear.",
+      "source_quote": "It's like whitish, sometimes it's clear."
+    },
+    {
+      "id": "no_green_phlegm",
+      "category": "negatives",
+      "clinical": "No green phlegm present.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bloody_phlegm",
+      "category": "negatives",
+      "clinical": "No bloody phlegm present.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Occasional wheezing present with cough.",
+      "lay": "Sometimes, yeah.",
+      "source_quote": "Sometimes, yeah."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Chest pain started a few days ago after coughing.",
+      "lay": "It just kind of hurts me a little bit.",
+      "source_quote": "...especially after I've like coughed a lot, it just kind of hurts me a little bit."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is described as dull and muscular.",
+      "lay": "It just feels like my muscles are hurting.",
+      "source_quote": "I don't know, it just feels like like my muscles are hurting."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest pain goes away after coughing.",
+      "lay": "Dull pain. In the middle of my chest then it goes away.",
+      "source_quote": "Dull pain. In the middle of my chest then it goes away."
+    },
+    {
+      "id": "no_heart_racing",
+      "category": "negatives",
+      "clinical": "No heart racing reported.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in legs, arms, or abdomen.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No excessive fatigue reported.",
+      "lay": "I've haven't been fatigued. I think I'm fine and feel normal.",
+      "source_quote": "I've haven't been fatigued. I think I'm I'm fine and feel normal."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing reported.",
+      "lay": "No, no concerns there.",
+      "source_quote": "No, no concerns there."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy or runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes to smell or taste reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements are normal.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "normal_urine",
+      "category": "presenting complaint",
+      "clinical": "Urine is normal with no concerns.",
+      "lay": "Yep, they've been, no concerns.",
+      "source_quote": "Yep, they've been, no concerns."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "past_cough_episode",
+      "category": "past medical history",
+      "clinical": "Patient had a similar cough episode three to four years ago.",
+      "lay": "I kind of had this about, I don't know three or four years ago.",
+      "source_quote": "I kind of had this about, I don't know three or four years ago."
+    },
+    {
+      "id": "no_diagnosis_past_cough",
+      "category": "negatives",
+      "clinical": "No diagnosis was given for past cough episode.",
+      "lay": "No, I didn't go to see a doctor.",
+      "source_quote": "No, I didn't go to see a doctor."
+    },
+    {
+      "id": "self_treatment_past_cough",
+      "category": "past medical history",
+      "clinical": "Patient treated past cough episode at home.",
+      "lay": "I just kind of stay at home.",
+      "source_quote": "I just kind of stay at home."
+    },
+    {
+      "id": "lozenges_used",
+      "category": "medication",
+      "clinical": "Patient has used lozenges for current cough.",
+      "lay": "I had some like lozenges and those have been helping me.",
+      "source_quote": "I had some like lozenges and I haven't, and those have been helping me."
+    },
+    {
+      "id": "cough_sound",
+      "category": "presenting complaint",
+      "clinical": "Cough sound is described as normal, not barky.",
+      "lay": "It's kind of like a normal cough.",
+      "source_quote": "It's kind of like, like a normal cough."
+    },
+    {
+      "id": "no_longstanding_conditions",
+      "category": "negatives",
+      "clinical": "No longstanding medical conditions reported.",
+      "lay": "No, I don't. I don't.",
+      "source_quote": "No, I don't. I don't."
+    },
+    {
+      "id": "wisdom_teeth_removal",
+      "category": "past medical history",
+      "clinical": "Patient had wisdom teeth removed 8-9 years ago.",
+      "lay": "I have my wisdom teeth removed.",
+      "source_quote": "I have my wisdom teeth removed."
+    },
+    {
+      "id": "birth_control_medication",
+      "category": "medication",
+      "clinical": "Patient is taking birth control pills.",
+      "lay": "I'm just taking this birth control pill.",
+      "source_quote": "I'm just taking this birth control pill."
+    },
+    {
+      "id": "birth_control_start",
+      "category": "medication",
+      "clinical": "Patient started birth control three years ago.",
+      "lay": "I started three years ago.",
+      "source_quote": "I started three years ago."
+    },
+    {
+      "id": "no_birth_control_side_effects",
+      "category": "negatives",
+      "clinical": "No side effects from birth control reported.",
+      "lay": "No, no, it's all good.",
+      "source_quote": "No, no, it's all good."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient is unsure about being up to date with immunizations.",
+      "lay": "Uh, yeah, I think so.",
+      "source_quote": "Uh, yeah, I think so."
+    },
+    {
+      "id": "no_flu_shot",
+      "category": "negatives",
+      "clinical": "Patient did not receive flu shot this year.",
+      "lay": "No I didn't.",
+      "source_quote": "No I didn't."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Uh, I don't, no.",
+      "source_quote": "Uh, I don't, no."
+    },
+    {
+      "id": "family_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes in mother.",
+      "lay": "My mom has diabetes.",
+      "source_quote": "My mom has diabetes."
+    },
+    {
+      "id": "family_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure in father.",
+      "lay": "And my dad has high blood pressure.",
+      "source_quote": "And my dad has high blood pressure."
+    },
+    {
+      "id": "no_family_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_contact_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick people.",
+      "lay": "No, I've just been staying at home.",
+      "source_quote": "No, I've just been staying at home."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "occasional_smoking",
+      "category": "social history",
+      "clinical": "Patient smokes occasionally, about once a month.",
+      "lay": "Maybe when I'm out with my friends I might sometimes, have a cigarette or two.",
+      "source_quote": "Maybe when I'm out with my friends I might sometimes, have a cigarette or two."
+    },
+    {
+      "id": "smoking_start_age",
+      "category": "social history",
+      "clinical": "Patient started smoking at age 18.",
+      "lay": "I started smoking in high school, so when I was 18 years old.",
+      "source_quote": "I started smoking in high school, so when I was 18 years old."
+    },
+    {
+      "id": "smoking_frequency",
+      "category": "social history",
+      "clinical": "Patient used to smoke 6 cigarettes a day but is trying to cut down.",
+      "lay": "At that time I would have about 6 cigarettes a day, but then I like I, I knew that smoking wasn't good for me, so I'm trying to cut it down.",
+      "source_quote": "At that time I would have about 6 cigarettes a day, but then I like I, I knew that smoking wasn't good for me, so I'm trying to cut it down."
+    },
+    {
+      "id": "no_other_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recent use of recreational drugs reported.",
+      "lay": "I tried a few in high school but not since then.",
+      "source_quote": "I tried a few in high school but not since then."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks a glass of wine at night.",
+      "lay": "Yeah I have a glass at night.",
+      "source_quote": "Yeah I have a glass at night."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment with boyfriend.",
+      "lay": "I live in an apartment with my boyfriend, about 20 minutes from here.",
+      "source_quote": "I live, I live in an apartment with my boyfriend, about 20 minutes from here."
+    },
+    {
+      "id": "old_building",
+      "category": "social history",
+      "clinical": "Patient lives in an old building but has not had problems.",
+      "lay": "It is an old building but it's been OK so far.",
+      "source_quote": "It is an old building but it's been OK so far."
+    }
+  ]
+}

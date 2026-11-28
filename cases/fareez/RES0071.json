@@ -1,0 +1,227 @@
+{
+  "case_id": "RES0071",
+  "source_transcript": "data/fareez/transcripts/RES0071.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "community acquired pneumonia",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "nursing student"
+  },
+  "opening_line": "I've had this cough for over a week now, and it just hasn't gone away.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough lasting over a week.",
+      "lay": "I've had this cough for over a week now.",
+      "source_quote": "I've had this cough for over a week now, and it just hasn't gone away."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is white and whitish clear.",
+      "lay": "Sometimes I produce sputum and sometimes I don't. It's white and whitish clear in color.",
+      "source_quote": "Yeah, so I mean sometimes I produce sputum and sometimes I don't. It's uh, white and whiteish clear in color."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Average sputum production is a couple of teaspoons per day.",
+      "lay": "A couple of teaspoons.",
+      "source_quote": "Uh, a couple of teaspoons."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough initially worsened but has remained stable since.",
+      "lay": "It got a little bit worse at first, but then it's been kind of the same.",
+      "source_quote": "It got a little bit worse at first, but then it's been kind of the same."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Sore throat started about five days ago.",
+      "lay": "That started about five days ago.",
+      "source_quote": "Um, that started about five days ago."
+    },
+    {
+      "id": "sore_throat_severity",
+      "category": "presenting complaint",
+      "clinical": "Sore throat is mild and does not significantly affect swallowing.",
+      "lay": "It's a little sore, but it's been OK to eat and drink.",
+      "source_quote": "It's a little sore, but, uh, it's been OK, to eat and drink."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present off and on for the past week.",
+      "lay": "It's been kind of off and on over the past week or so.",
+      "source_quote": "So it's been, uh, kind of off and on over the past, uh, week or so."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache described as a pressure sensation.",
+      "lay": "Feels like a pressure sensation and my head is just really squeezing.",
+      "source_quote": "Feels like a like a pressure sensation and my head is just really squeezing."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is bilateral.",
+      "lay": "Both sides.",
+      "source_quote": "Both sides."
+    },
+    {
+      "id": "headache_pulsating",
+      "category": "negatives",
+      "clinical": "Headache is not pulsating.",
+      "lay": "No.",
+      "source_quote": "No?"
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache comes and goes.",
+      "lay": "It comes and goes.",
+      "source_quote": "It comes and goes."
+    },
+    {
+      "id": "medication_use",
+      "category": "presenting complaint",
+      "clinical": "Patient has used Advil for headaches and over-the-counter medicine for sleep.",
+      "lay": "I have used some Advil for the headaches and over the counter medicine at night time to help sleep.",
+      "source_quote": "Yeah, I have used some Advil for the headaches and over the counter medicine at night time to help sleep."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Patient has experienced chills.",
+      "lay": "I've felt chills.",
+      "source_quote": "Yeah, I've felt chills."
+    },
+    {
+      "id": "chills_duration",
+      "category": "presenting complaint",
+      "clinical": "Chills have been felt throughout the day and night.",
+      "lay": "I've been feeling chills throughout the day and at night, I just feel like I can't get warm even with a blanket on.",
+      "source_quote": "I've been feeling chills throughout the day and at night, I just feel like I can't get warm even with a blanket on."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient has experienced fatigue over the past week.",
+      "lay": "I've been really tired, I've been needing naps and not feeling rested in the morning.",
+      "source_quote": "Just over this past week I've been really tired, I've been been needing naps and not feeling rested in the morning."
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Patient reports chest soreness, particularly when coughing.",
+      "lay": "It does feel sore, kind of, uh, the center of my chest.",
+      "source_quote": "Yeah, It does feel sore, kind of, uh, the center of my chest."
+    },
+    {
+      "id": "chest_pain_coughing",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is exacerbated by coughing.",
+      "lay": "I feel it, like more, like it does hurt when when I'm coughing.",
+      "source_quote": "Yeah, I feel it, like more, like it does hurt when when I'm coughing."
+    },
+    {
+      "id": "chest_pain_breathing",
+      "category": "negatives",
+      "clinical": "No chest pain when breathing in or out.",
+      "lay": "No.",
+      "source_quote": "No?"
+    },
+    {
+      "id": "past_infections",
+      "category": "past medical history",
+      "clinical": "Patient had a runny nose about a month ago that resolved quickly.",
+      "lay": "Maybe like a month ago I had like a runny nose for a couple of days and it just went away.",
+      "source_quote": "Yeah, now that I think about it, I mean, maybe like a month ago I had like a runny nose for a couple of days and it just went away."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "past medical history",
+      "clinical": "Patient has no significant past medical conditions.",
+      "lay": "No, I don't, I'm healthy.",
+      "source_quote": "No, I don't, I'm healthy."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Patient has no known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "regular_medications",
+      "category": "medication",
+      "clinical": "Patient does not take any medications regularly.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "past medical history",
+      "clinical": "Patient has no history of hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history includes mother's high blood pressure.",
+      "lay": "I think my mom has high blood pressure, but that's about it.",
+      "source_quote": "I think my mom has high blood pressure, but that's about it."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Patient has noticed some wheezing.",
+      "lay": "Yeah I have noticed a bit of a wheeze, yes.",
+      "source_quote": "Yeah I have noticed a bit of a wheeze, yes."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment with classmates.",
+      "lay": "I live with a couple of my classmates downtown.",
+      "source_quote": "I live with a couple of my classmates downtown."
+    },
+    {
+      "id": "household_sick",
+      "category": "negatives",
+      "clinical": "No one in the household is sick.",
+      "lay": "No, nobody's been sick.",
+      "source_quote": "No, nobody's been sick."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally on weekends.",
+      "lay": "Sometimes with friends, on a weekend.",
+      "source_quote": "Sometimes with friends, on a weekend."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    }
+  ]
+}

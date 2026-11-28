@@ -1,0 +1,276 @@
+{
+  "case_id": "RES0141",
+  "source_transcript": "data/fareez/transcripts/RES0141.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "null"
+  },
+  "opening_line": "I've been feeling like my head's just been hurting for the past three or four days.",
+  "facts": [
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of headache for several days.",
+      "lay": "I've been feeling like my head's just been hurting for the past three or four days.",
+      "source_quote": "I've been just been feeling um, like my head's just been hurting for the past three or four days."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Location of headache in the forehead and temples.",
+      "lay": "It's kind of just throughout like the front of my forehead and it kind of goes to the side into my temple.",
+      "source_quote": "it's kind of just throughout like the front of my forehead and it kind of goes to the side into my temple."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache as constant aching.",
+      "lay": "It feels like a constant aching.",
+      "source_quote": "It feels like a constant aching."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of headache rated 6 out of 10.",
+      "lay": "I would say probably a 6 out of 10.",
+      "source_quote": "I would say probably a 6 out of 10."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headache over the last four days.",
+      "lay": "It's just been there for the last four days.",
+      "source_quote": "it's just been there for the last four days."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever for several days.",
+      "lay": "I've been feeling really cold throughout the day for the last few days as well.",
+      "source_quote": "I also felt really cold throughout the day for the last few days as well."
+    },
+    {
+      "id": "fever_temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever temperature recorded at 38.7 degrees Celsius.",
+      "lay": "I did end up checking my temperature just yesterday afternoon and it was 38.7 degrees celsius.",
+      "source_quote": "I did end up checking my temperature just yesterday afternoon and it was um, 38.7 degrees celsius."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No, no cough.",
+      "source_quote": "No, no cough."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose or congestion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "smell_changes",
+      "category": "presenting complaint",
+      "clinical": "Change in sense of smell reported.",
+      "lay": "I do actually feel like I, like I am losing my smell today.",
+      "source_quote": "I do actually feel like I, like I am losing my smell today."
+    },
+    {
+      "id": "no_breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties breathing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains reported.",
+      "lay": "Uh, no, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "no_stiff_neck",
+      "category": "negatives",
+      "clinical": "No stiff neck reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats or weight loss reported.",
+      "lay": "No, I've only been gaining weight.",
+      "source_quote": "No, I've only been gaining weight."
+    },
+    {
+      "id": "no_leg_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in legs reported.",
+      "lay": "No, nothing like that really.",
+      "source_quote": "No, nothing like that really."
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I have uh, type 2 diabetes.",
+      "source_quote": "Yes, so I have uh, type 2 diabetes."
+    },
+    {
+      "id": "metformin_medication",
+      "category": "medication",
+      "clinical": "Patient is on metformin for diabetes management.",
+      "lay": "I was just recently started on metformin medication.",
+      "source_quote": "I was just recently started on metformin medication."
+    },
+    {
+      "id": "metformin_duration",
+      "category": "medication",
+      "clinical": "Duration on metformin is approximately two months.",
+      "lay": "It's been around two months.",
+      "source_quote": "So I think around uh, it's been around two months."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "past medical history",
+      "clinical": "No surgeries reported.",
+      "lay": "Uh, no surgeries.",
+      "source_quote": "Uh, no surgeries."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No hospitalizations reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to medications reported.",
+      "lay": "Not to any medications.",
+      "source_quote": "Not to any medications."
+    },
+    {
+      "id": "peanut_allergy",
+      "category": "allergies",
+      "clinical": "Patient has a peanut allergy with anaphylactic reaction.",
+      "lay": "I do get like a, an anaphylactic reaction.",
+      "source_quote": "I do get like a, an anaphylactic reaction."
+    },
+    {
+      "id": "family_diabetes_history",
+      "category": "family history",
+      "clinical": "Family history of diabetes on father's side.",
+      "lay": "On my dad's side, they like all, like all the men seem to have diabetes.",
+      "source_quote": "on my dad's side, they like all, like all the men seem to have diabetes."
+    },
+    {
+      "id": "no_family_conditions_mother",
+      "category": "family history",
+      "clinical": "No medical conditions reported on mother's side.",
+      "lay": "I don't think my mom has any medical conditions.",
+      "source_quote": "I don't think my mom has any medical conditions."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife and two children.",
+      "lay": "I live with my wife, I live with my two kids, a son and daughter.",
+      "source_quote": "Yeah, so I live with my wife, I live with my two kids, a son and daughter."
+    },
+    {
+      "id": "wife_teacher",
+      "category": "social history",
+      "clinical": "Patient's wife is a school teacher.",
+      "lay": "My wife is a school teacher.",
+      "source_quote": "my wife is a school teacher."
+    },
+    {
+      "id": "no_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside the province reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking history reported.",
+      "lay": "No, I've never smoked.",
+      "source_quote": "No, I've never smoked."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional marijuana use reported.",
+      "lay": "I do smoke marijuana just, maybe once or twice a month with some friends.",
+      "source_quote": "I do smoke marijuana just, maybe once or twice a month with some friends."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use reported.",
+      "lay": "I probably drink um, a couple of beers during the weekend.",
+      "source_quote": "I probably drink um, a couple of beers during the weekend."
+    }
+  ]
+}

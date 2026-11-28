@@ -1,0 +1,178 @@
+{
+  "case_id": "RES0171",
+  "source_transcript": "data/fareez/transcripts/RES0171.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pulmonary embolism",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had a shortness of breath, and even at rest.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "This started yesterday.",
+      "source_quote": "This started yesterday."
+    },
+    {
+      "id": "shortness_of_breath_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of shortness of breath at rest and with exertion.",
+      "lay": "Even at rest it's hard to breathe.",
+      "source_quote": "It's, I just feel like even at rest it's hard to breathe."
+    },
+    {
+      "id": "shortness_of_breath_progression",
+      "category": "presenting complaint",
+      "clinical": "Progression of shortness of breath since onset.",
+      "lay": "It's got worse.",
+      "source_quote": "It's mostly been that been the same or actually sorry it's got, got a little bit worse at first."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain with deep breaths.",
+      "lay": "I get a chest pain when I take a deep breath.",
+      "source_quote": "when I take a deep breath I get a chest pain."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain related to breathing.",
+      "lay": "It only occurs when I'm taking a deep breath.",
+      "source_quote": "I pretty much yeah only when I'm taking a deep breath."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "I've had a cough as well over that same time period.",
+      "source_quote": "Yeah, I, I've had a cough as well over that the same same time period."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's dry, yeah, I haven't brought up any sputum or any any any blood."
+    },
+    {
+      "id": "heart_rate",
+      "category": "presenting complaint",
+      "clinical": "Perception of heart rate.",
+      "lay": "I do feel like my heart is beating really fast.",
+      "source_quote": "I do feel like my heart is beating really fast really fast though."
+    },
+    {
+      "id": "surgery",
+      "category": "past medical history",
+      "clinical": "Recent surgical history.",
+      "lay": "About two weeks ago I had a hysterectomy.",
+      "source_quote": "about two weeks ago I had a hysterectomy 'cause I, for abnormal bleeding."
+    },
+    {
+      "id": "leg_pain",
+      "category": "presenting complaint",
+      "clinical": "Presence of leg pain.",
+      "lay": "My right calf is pretty sore.",
+      "source_quote": "Yeah, I have had actually, yeah my right my right calf is pretty sore."
+    },
+    {
+      "id": "high_bmi",
+      "category": "past medical history",
+      "clinical": "History of high BMI.",
+      "lay": "I have a high BMI.",
+      "source_quote": "Um, yeah, yeah and I have a high BMI."
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "Um, yeah, yeah and I have a high BMI. Type 2 diabetes and anxiety."
+    },
+    {
+      "id": "anxiety",
+      "category": "past medical history",
+      "clinical": "History of anxiety disorder.",
+      "lay": "I have anxiety.",
+      "source_quote": "Um, yeah, yeah and I have a high BMI. Type 2 diabetes and anxiety."
+    },
+    {
+      "id": "insulin_use",
+      "category": "medication",
+      "clinical": "Use of insulin.",
+      "lay": "I take insulin, well metformin.",
+      "source_quote": "Yeah, so uh insulin, well metformin."
+    },
+    {
+      "id": "ssri_use",
+      "category": "medication",
+      "clinical": "Use of SSRI for anxiety.",
+      "lay": "I take an SSRI, like I said, low pram for anxiety.",
+      "source_quote": "I'm sorry and then an SSRI. Like I said, low pram for anxiety."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "I live with my husband and our two sons.",
+      "source_quote": "Uh no, I live with my husband and and our two sons."
+    },
+    {
+      "id": "family_support",
+      "category": "social history",
+      "clinical": "Support from family members.",
+      "lay": "My husband's been working from home and the kids have been helpful as well.",
+      "source_quote": "Yeah, it's been mostly the the family members. My husband's been working from home and the kids have been helpful as well."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Current smoking status.",
+      "lay": "I smoke about a half a pack per day.",
+      "source_quote": "I do yes I I smoke about a half a pack per day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Duration of smoking habit.",
+      "lay": "I started smoking about 10 years ago.",
+      "source_quote": "I started in my, yeah, after the kids were born actually, uh so like 10 years ago."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption habits.",
+      "lay": "I'll have some wine on the weekends, maybe a glass or two.",
+      "source_quote": "Yeah I'll have some wine on the on the weekends, but maybe that's like a glass or two."
+    },
+    {
+      "id": "family_stroke_history",
+      "category": "family history",
+      "clinical": "Family history of stroke.",
+      "lay": "My father had a stroke when he was 68.",
+      "source_quote": "Just, uh, yeah, my father actually had a stroke when he was 68."
+    },
+    {
+      "id": "no_previous_stroke",
+      "category": "negatives",
+      "clinical": "No personal history of stroke.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No, I I haven't had anything like that."
+    }
+  ]
+}

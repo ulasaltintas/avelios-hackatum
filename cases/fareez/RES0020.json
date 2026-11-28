@@ -1,0 +1,325 @@
+{
+  "case_id": "RES0020",
+  "source_transcript": "data/fareez/transcripts/RES0020.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "chest pain with shortness of breath",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having this chest pain since last night.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "The chest pain started last night.",
+      "source_quote": "I've been having this chest pain for the since last night."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain is crampy.",
+      "lay": "The pain feels crampy.",
+      "source_quote": "I felt this crampy pain in my chest."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain is in the center of the chest.",
+      "lay": "The pain is located in the center of my chest.",
+      "source_quote": "I'd say like the center of my chest."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest pain has been constant since onset.",
+      "lay": "The pain has been constant since last night.",
+      "source_quote": "Yeah, I would say so."
+    },
+    {
+      "id": "chest_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Chest pain radiates to the throat area.",
+      "lay": "The pain goes up to around my throat area maybe.",
+      "source_quote": "center of my chest going up to around my throat area maybe."
+    },
+    {
+      "id": "chest_pain_worsening_with_breath",
+      "category": "presenting complaint",
+      "clinical": "Chest pain worsens with deep breathing.",
+      "lay": "Taking in a deep breath makes the pain worse.",
+      "source_quote": "I guess taking in a deep breath."
+    },
+    {
+      "id": "chest_pain_change_in_character",
+      "category": "negatives",
+      "clinical": "No change in character of chest pain.",
+      "lay": "It still feels crampy, nothing else.",
+      "source_quote": "Just just crampy, yeah."
+    },
+    {
+      "id": "chest_pain_previous_occurrence",
+      "category": "negatives",
+      "clinical": "No previous episodes of similar chest pain.",
+      "lay": "I've never had a pain like this in my chest before.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain_progression",
+      "category": "presenting complaint",
+      "clinical": "Chest pain has not changed in severity.",
+      "lay": "The pain has been the same.",
+      "source_quote": "It's been the same."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath coincides with chest pain.",
+      "lay": "The shortness of breath started around the same time as the chest pain.",
+      "source_quote": "Around the same time."
+    },
+    {
+      "id": "shortness_of_breath_character",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath is constant.",
+      "lay": "It's just always there.",
+      "source_quote": "it's just always there."
+    },
+    {
+      "id": "shortness_of_breath_worsening_with_exertion",
+      "category": "negatives",
+      "clinical": "Shortness of breath does not worsen with exertion.",
+      "lay": "It doesn't get worse after walking or exerting myself.",
+      "source_quote": "No, it it it, it's just always there."
+    },
+    {
+      "id": "shortness_of_breath_change_in_sound",
+      "category": "presenting complaint",
+      "clinical": "Slight wheeze noted in breathing sounds.",
+      "lay": "I might have a slight wheeze.",
+      "source_quote": "maybe maybe a slight wheeze."
+    },
+    {
+      "id": "fatigue_onset",
+      "category": "presenting complaint",
+      "clinical": "Fatigue started a few days before chest pain.",
+      "lay": "I just have some fatigue, some tiredness.",
+      "source_quote": "Just just some fatigue, some tiredness."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Fatigue has been present for two days prior to chest pain.",
+      "lay": "That started a few days before, like maybe two days before.",
+      "source_quote": "That started a few days before, like maybe two days before."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I have diabetes.",
+      "source_quote": "I have diabetes."
+    },
+    {
+      "id": "diabetes_medication",
+      "category": "medication",
+      "clinical": "Patient is on insulin for diabetes management.",
+      "lay": "I'm on insulin for that.",
+      "source_quote": "I'm on insulin for that."
+    },
+    {
+      "id": "insulin_regimen",
+      "category": "medication",
+      "clinical": "Patient uses long-acting and short-acting insulin.",
+      "lay": "I take long acting before bed and short acting before meals.",
+      "source_quote": "I have like a long acting and short acting, so I just take the long acting before I go to bed and then the short acting before meals."
+    },
+    {
+      "id": "vitamins",
+      "category": "medication",
+      "clinical": "Patient takes vitamins including vitamin D and calcium.",
+      "lay": "I take some vitamins like vitamin D and calcium.",
+      "source_quote": "I take some vitamins and you know, like vitamin D and calcium, but that's it."
+    },
+    {
+      "id": "allergy_penicillin",
+      "category": "allergies",
+      "clinical": "Patient is allergic to penicillin.",
+      "lay": "I'm allergic to penicillin.",
+      "source_quote": "I'm allergic to penicillin."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Patient lives with husband in a townhouse.",
+      "lay": "I live with my husband in a 3 bedroom townhouse.",
+      "source_quote": "I live with my husband. We live in a 3 bedroom townhouse."
+    },
+    {
+      "id": "recent_move",
+      "category": "social history",
+      "clinical": "Patient recently moved to current residence.",
+      "lay": "We recently moved here.",
+      "source_quote": "Yes we did."
+    },
+    {
+      "id": "pets",
+      "category": "social history",
+      "clinical": "Patient has a cat as a pet.",
+      "lay": "We have a cat.",
+      "source_quote": "We have a cat."
+    },
+    {
+      "id": "financial_status",
+      "category": "social history",
+      "clinical": "Patient and husband are retired and have RESP savings.",
+      "lay": "We're both retired, but we have our RESP savings.",
+      "source_quote": "we're both retired, but we have our RESP savings."
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "I don't smoke cigarettes.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I have maybe a glass or two glasses of wine over the weekends.",
+      "source_quote": "I have maybe a glass or two glasses of wine over the weekends."
+    },
+    {
+      "id": "family_history_heart_condition",
+      "category": "family history",
+      "clinical": "Patient's mother had valvular issues.",
+      "lay": "My mother had some valvular issues.",
+      "source_quote": "she had some valvular issues."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "negatives",
+      "clinical": "No family history of heart attacks.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "family_history_lung_condition",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "No no.",
+      "source_quote": "Cancer? No no."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Patient has not had a cough.",
+      "lay": "No cough, no.",
+      "source_quote": "No cough, no."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Patient has not had a sore throat.",
+      "lay": "No sore throat.",
+      "source_quote": "No sore throat."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Patient has not had headaches.",
+      "lay": "Nope, no headaches.",
+      "source_quote": "Nope, no headaches."
+    },
+    {
+      "id": "no_eye_symptoms",
+      "category": "negatives",
+      "clinical": "Patient has not had eye symptoms.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Patient has not had a runny nose.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "Patient has not had changes in weight.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_gastrointestinal_symptoms",
+      "category": "negatives",
+      "clinical": "Patient has not had gastrointestinal symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "Patient has not experienced confusion.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "Patient has not had weakness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "Patient has not noticed any rashes.",
+      "lay": "No none.",
+      "source_quote": "No none."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient has not had a fever.",
+      "lay": "Nope.",
+      "source_quote": "Um, nope."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Patient has not had chills.",
+      "lay": "No chills.",
+      "source_quote": "No chills."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Patient has not had night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    }
+  ]
+}

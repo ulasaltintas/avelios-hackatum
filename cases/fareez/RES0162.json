@@ -1,0 +1,278 @@
+{
+  "case_id": "RES0162",
+  "source_transcript": "data/fareez/transcripts/RES0162.txt",
+  "dropped_facts": [
+    "allergies_spring"
+  ],
+  "speaker": "patient",
+  "diagnosis": "exercise-induced bronchoconstriction",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having these coughing fits for the last couple of months.",
+  "facts": [
+    {
+      "id": "coughing_fits_duration",
+      "category": "presenting complaint",
+      "clinical": "Coughing fits for the last couple of months.",
+      "lay": "I've been having these coughing fits for the last couple of months.",
+      "source_quote": "I've been having this, these coughing fits."
+    },
+    {
+      "id": "coughing_fits_onset",
+      "category": "presenting complaint",
+      "clinical": "Coughing fits started approximately 3 months ago.",
+      "lay": "It started probably 3 months back.",
+      "source_quote": "I would say started, uh probably 3 months back."
+    },
+    {
+      "id": "coughing_fits_character",
+      "category": "presenting complaint",
+      "clinical": "Coughing fits are primarily dry, with occasional light mucus.",
+      "lay": "It's usually a dry cough and sometimes I do bring up like this light material.",
+      "source_quote": "It's usually a dry cough and sometimes I do bring up like this light material."
+    },
+    {
+      "id": "coughing_fits_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing fits occur every other day.",
+      "lay": "I would say probably every other day I'm having these episodes.",
+      "source_quote": "probably every other day I'm having these episodes."
+    },
+    {
+      "id": "coughing_fits_triggers",
+      "category": "presenting complaint",
+      "clinical": "Coughing fits are triggered by exercise and cleaning activities.",
+      "lay": "I notice that when I'm going to the gym or even at home, like during the weekends when we're vacuuming and cleaning the house.",
+      "source_quote": "when I'm going to the gym or even at home, like during the weekends when we're vacuuming and cleaning the house."
+    },
+    {
+      "id": "coughing_fits_duration_of_episodes",
+      "category": "presenting complaint",
+      "clinical": "Episodes last approximately 15 to 20 minutes.",
+      "lay": "Probably, uh 15 to 20 minutes.",
+      "source_quote": "Probably, uh 15 to 20 minutes."
+    },
+    {
+      "id": "coughing_fits_associated_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Episodes are associated with tightness in the chest and difficulty breathing.",
+      "lay": "I do find that it's harder to take a breath at those times.",
+      "source_quote": "I do find that it's harder to take a breath at those times."
+    },
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Tightness in the chest occurs during coughing episodes.",
+      "lay": "When I'm coughing a lot I do get some tightness.",
+      "source_quote": "when I'm coughing a lot I do get some tightness."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No, none of those.",
+      "source_quote": "No, none of those."
+    },
+    {
+      "id": "no_itchy_eyes",
+      "category": "negatives",
+      "clinical": "No itchy eyes reported.",
+      "lay": "No, none of those.",
+      "source_quote": "No, none of those."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy nose reported.",
+      "lay": "No, none of those.",
+      "source_quote": "No, none of those."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No, none of those.",
+      "source_quote": "No, none of those."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unintentional weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "No, I've been very healthy.",
+      "source_quote": "No, I've I've been very healthy."
+    },
+    {
+      "id": "reactine_medication",
+      "category": "medication",
+      "clinical": "Patient takes Reactine for seasonal allergies.",
+      "lay": "I just take Reactine usually during the spring.",
+      "source_quote": "I just take Reactine usually during the spring."
+    },
+    {
+      "id": "no_other_medications",
+      "category": "negatives",
+      "clinical": "No other medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_asthma",
+      "category": "negatives",
+      "clinical": "No family history of asthma reported.",
+      "lay": "Not asthma, my dad also gets those allergies and irritations just like me.",
+      "source_quote": "Not asthma, my dad also gets those allergies and irritations just like me."
+    },
+    {
+      "id": "no_family_conditions",
+      "category": "negatives",
+      "clinical": "No known family medical conditions reported.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    },
+    {
+      "id": "no_recent_contact_with_sick",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside the province reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient has never smoked.",
+      "lay": "No, never smoked.",
+      "source_quote": "No, never smoked."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "Patient has never used marijuana.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "I've had like at University, but generally, maybe just on the weekends.",
+      "source_quote": "I've had like at University, but generally, maybe just on the weekends."
+    },
+    {
+      "id": "studying_from_home",
+      "category": "social history",
+      "clinical": "Patient is currently studying from home.",
+      "lay": "Yeah, I'm not currently working, just studying from home.",
+      "source_quote": "Yeah, I'm not currently working, just studying from home."
+    },
+    {
+      "id": "moved_back_to_parents",
+      "category": "social history",
+      "clinical": "Patient moved back to parents' home recently.",
+      "lay": "I moved back to my parents' home just for a bit right now.",
+      "source_quote": "I moved back to my parents' home just for a bit right now."
+    }
+  ]
+}

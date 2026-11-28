@@ -1,0 +1,173 @@
+{
+  "case_id": "RES0008",
+  "source_transcript": "data/fareez/transcripts/RES0008.txt",
+  "dropped_facts": [
+    "cough_character"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been having this cough and trouble breathing.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started a few days ago.",
+      "lay": "I just started to not feel so well and I've been having this cough.",
+      "source_quote": "I just started to not feel so well and I've been having this cough and trouble breathing."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for 3 days.",
+      "lay": "Yeah, I think like Monday, so, uh, yeah I guess like 3 days ago then.",
+      "source_quote": "Yeah, I think like Monday, so, uh, yeah I guess like 3 days ago then."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing occurs a couple of times per hour.",
+      "lay": "I would say maybe a couple of times per hour.",
+      "source_quote": "Uh I would say maybe a couple of times per hour."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is dark greenish yellow.",
+      "lay": "It's like a dark greenish yellow colour.",
+      "source_quote": "It's like a dark greenish yellow colour."
+    },
+    {
+      "id": "pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Sharp pain started after the cough began.",
+      "lay": "Yeah, I think it might have started a little bit after.",
+      "source_quote": "Yeah, I think it, it might have started a little bit after."
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain is located on the right side of the chest and belly area.",
+      "lay": "It's kind of a sharp pain over on the like the right side of my chest like maybe belly area.",
+      "source_quote": "Um, it's kind of a a sharp pain over on the like the right side of my chest like maybe belly area."
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is sharp in nature.",
+      "lay": "Yeah, yeah, more of a sharp pain.",
+      "source_quote": "Yeah, yeah, more of a sharp pain."
+    },
+    {
+      "id": "pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with coughing or deep breaths.",
+      "lay": "I would say more so when I cough or if I'm like taking a big breath.",
+      "source_quote": "I would say more so when I cough or if I'm like taking a big breath."
+    },
+    {
+      "id": "pain_activity",
+      "category": "negatives",
+      "clinical": "Pain does not worsen with activity.",
+      "lay": "No, don't notice it with any activity.",
+      "source_quote": "No, don't notice it with any any activity."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient has had a fever with a temperature of 38.6°C.",
+      "lay": "I checked my temperature earlier today and it was like 38.6.",
+      "source_quote": "I checked my temperature earlier today and it was like 38.6 so that was one of the reasons why I wanted to come in actually."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient has a history of smoking for 30 years, about a pack per day.",
+      "lay": "Yeah, so I've smoked for the last 30 years or so. About a pack per day.",
+      "source_quote": "Yeah, so I've smoked for the last 30 years or so. About a pack per day."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient does not drink alcohol.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "substance_use",
+      "category": "social history",
+      "clinical": "Patient does not use any other substances.",
+      "lay": "I don't, no.",
+      "source_quote": "I don't, no."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "Um yeah, I have type 2 diabetes.",
+      "source_quote": "Um yeah, I have type 2 diabetes."
+    },
+    {
+      "id": "diabetes_medication",
+      "category": "medication",
+      "clinical": "Patient takes Metformin, an SGLT2 inhibitor, and insulin for diabetes.",
+      "lay": "I take Metformin. Um I think an SGLT 2 inhibitor and then I use insulin for that as well.",
+      "source_quote": "I take Metformin. Um I think an SGLT 2 inhibitor and then I use insulin for that as well."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I do yes.",
+      "source_quote": "I do yes."
+    },
+    {
+      "id": "high_blood_pressure_medication",
+      "category": "medication",
+      "clinical": "Patient takes amlodipine for high blood pressure.",
+      "lay": "Oh yeah, I do. It starts with an 'a' I think, amlodipine.",
+      "source_quote": "Oh yeah, I do. It starts with an 'a' I think, amlodipine."
+    },
+    {
+      "id": "heart_problems",
+      "category": "negatives",
+      "clinical": "Patient has no history of heart problems.",
+      "lay": "No, not that I know. No, I haven't really had any chest pain.",
+      "source_quote": "No, not that I know. No, I haven't really had any chest pain."
+    },
+    {
+      "id": "chronic_cough",
+      "category": "past medical history",
+      "clinical": "Patient has a history of chronic cough, previously diagnosed as bronchitis.",
+      "lay": "Oh yeah, I think I was called like bronchitis in the past or something.",
+      "source_quote": "Oh yeah, I think I was called like bronchitis in the past or something."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Patient's father had a heart attack in his 70s.",
+      "lay": "Yeah, my dad actually had a heart attack. He was in his 70s.",
+      "source_quote": "Yeah, my dad actually had a heart attack. He was in his 70s."
+    },
+    {
+      "id": "family_history_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Patient's mother had high blood pressure.",
+      "lay": "I think my mom had high blood pressure, but other than that, no.",
+      "source_quote": "I think my mom had high blood pressure, but other than that, no."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Patient has environmental allergies, no medication allergies.",
+      "lay": "I think just environmental stuff, no medications. I am aware of.",
+      "source_quote": "I think just environmental stuff, no medications. I am aware of."
+    }
+  ]
+}

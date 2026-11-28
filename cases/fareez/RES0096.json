@@ -1,0 +1,228 @@
+{
+  "case_id": "RES0096",
+  "source_transcript": "data/fareez/transcripts/RES0096.txt",
+  "dropped_facts": [
+    "shortness_of_breath_duration",
+    "cough_blood",
+    "fever",
+    "hospitalizations",
+    "medication_puffers",
+    "family_history_heart_attack",
+    "family_history_mother_age"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've just been feeling very short of breath recently.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent onset of shortness of breath.",
+      "lay": "I've just been feeling very short of breath recently.",
+      "source_quote": "P: Uh, I have just been feeling very short of breath recently."
+    },
+    {
+      "id": "shortness_of_breath_activity",
+      "category": "presenting complaint",
+      "clinical": "Limited activity due to shortness of breath.",
+      "lay": "I can walk a block.",
+      "source_quote": "P: Uhm, I can walk a block."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting several years with recent increase in frequency.",
+      "lay": "I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now.",
+      "source_quote": "P: I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now."
+    },
+    {
+      "id": "cough_sputum",
+      "category": "presenting complaint",
+      "clinical": "Production of sputum during coughing episodes.",
+      "lay": "Most of the times, yes.",
+      "source_quote": "P: Most of the times, yes."
+    },
+    {
+      "id": "cough_change",
+      "category": "presenting complaint",
+      "clinical": "Change from dry to wet cough with sputum production.",
+      "lay": "A bit more of a dry cough before, but now it's more of a wet cough.",
+      "source_quote": "P: A bit more of a dry cough before, but I mean, so sometimes it will be a dry cough sometimes, uh, it was more of a wet cough."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased frequency of coughing over the last month.",
+      "lay": "Oh yeah, I've been coughing more often as well over this last month.",
+      "source_quote": "P: Oh yeah, Oh yeah."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Significant weight loss over the past few months.",
+      "lay": "Oh, yeah, about 20 pounds.",
+      "source_quote": "P: Oh, yeah."
+    },
+    {
+      "id": "weight_loss_duration",
+      "category": "presenting complaint",
+      "clinical": "Weight loss over the last three to four months.",
+      "lay": "I'd say about about, uh, three, three-four months?",
+      "source_quote": "P: I'd say about about, uh, three, three-four months?"
+    },
+    {
+      "id": "weight_loss_starting_weight",
+      "category": "presenting complaint",
+      "clinical": "Starting weight was approximately 210 pounds.",
+      "lay": "Yeah, yeah I was, uhm, 210 pounds.",
+      "source_quote": "P: Yeah, yeah I was, uhm, 210 pounds."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness reported.",
+      "lay": "No, no.",
+      "source_quote": "P: Uhm no, no."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes or muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain or ear pain reported.",
+      "lay": "No, no, no.",
+      "source_quote": "P: No, no, no."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge reported.",
+      "lay": "Nope.",
+      "source_quote": "P: Nope."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose or sore throat reported.",
+      "lay": "No.",
+      "source_quote": "P: no."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "Uh, no.",
+      "source_quote": "P: Uh, no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "P: Uhm, no."
+    },
+    {
+      "id": "previous_conditions",
+      "category": "past medical history",
+      "clinical": "History of COPD, high blood pressure, and high cholesterol.",
+      "lay": "Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol.",
+      "source_quote": "P: Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol."
+    },
+    {
+      "id": "medication_lipitor",
+      "category": "medication",
+      "clinical": "Currently taking Lipitor.",
+      "lay": "I take Lipitor.",
+      "source_quote": "P: Uh, I take Lipitor."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Currently smoking two cigarettes per day.",
+      "lay": "I only have two cigarettes a day.",
+      "source_quote": "P: I've got it down quite a bit. I only have two cigarettes a day."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, primarily during holidays.",
+      "lay": "Uh, once in a while, on Christmas.",
+      "source_quote": "P: Uh, once in a while, on Christmas."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife and receives assistance from son.",
+      "lay": "I live with my wife.",
+      "source_quote": "P: I live with my wife."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Father had lung cancer.",
+      "lay": "My dad died of lung cancer.",
+      "source_quote": "P: My dad died of lung cancer."
+    },
+    {
+      "id": "family_history_father_age",
+      "category": "family history",
+      "clinical": "Father was 65 years old at the time of death.",
+      "lay": "My dad was 65.",
+      "source_quote": "P: Yeah, my dad was 65."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "case_id": "RES0168",
+  "source_transcript": "data/fareez/transcripts/RES0168.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute bacterial rhinosinusitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've had some sinus problems and I feel like I have an infection right now.",
+  "facts": [
+    {
+      "id": "sinus_infection_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sinus infection symptoms.",
+      "lay": "I feel like I have one right now.",
+      "source_quote": "I just feel like I have one right now."
+    },
+    {
+      "id": "sinus_infection_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been present for a few weeks.",
+      "lay": "It's been like a few weeks.",
+      "source_quote": "Because you know, I tried all this stuff that is supposed to be like, you know, conservative like the first steps and it just doesn't seem like it's getting better. It's been like few weeks."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge is green and thick.",
+      "lay": "I'm getting like this greenie gross kind of mucus coming out.",
+      "source_quote": "When I rinse, I'm getting like this greenie gross kind of mucus coming out."
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Presence of sinus headache.",
+      "lay": "Yeah, like I get that like sinusy headache.",
+      "source_quote": "Yeah, like I get that like sinusy headache that you know, it's pretty common for me."
+    },
+    {
+      "id": "facial_pain",
+      "category": "presenting complaint",
+      "clinical": "Facial pain or pressure present.",
+      "lay": "Oh yeah, I have that. It's like yeah, all on the front part of my face.",
+      "source_quote": "Oh yeah, I have that. It's like yeah, all on the front part of my face."
+    },
+    {
+      "id": "nasal_obstruction",
+      "category": "presenting complaint",
+      "clinical": "Nasal obstruction is present.",
+      "lay": "Sometimes it's kind of hard to smell because it's so plugged up.",
+      "source_quote": "Like sometimes it's kind of hard to smell because it's so plugged up."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No, I don't have a cough.",
+      "source_quote": "Uh, no I don't have a cough."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "I don't have a real like shortness of breath.",
+      "source_quote": "Uhm, I don't have a real like shortness of breath."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Absence of wheezing.",
+      "lay": "Uh, no wheeziness.",
+      "source_quote": "Uh, no wheeziness."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "My throat not sore in like the way that you get catch a sore throat.",
+      "source_quote": "Uhm, uh so my throat not sore in like the way that you get catch a sore throat."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "Absence of changes in vision or hearing.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever with a temperature of 99.7°F.",
+      "lay": "I took my temp last night. It was pretty high. It was like 99 point like something, uhm 99 like 7 or something.",
+      "source_quote": "I took my temp last night. It was pretty high. It was like 99 point like something, uhm 99 like 7 or something."
+    },
+    {
+      "id": "no_bowel_movement_issues",
+      "category": "negatives",
+      "clinical": "Bowel movements are normal.",
+      "lay": "Those have been normal.",
+      "source_quote": "Those have been normal."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "Absence of changes in urine.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness or fainting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_longstanding_conditions",
+      "category": "negatives",
+      "clinical": "No longstanding medical conditions reported.",
+      "lay": "No, this is pretty well, pretty well the only thing.",
+      "source_quote": "No, this is pretty well, pretty well the only thing."
+    },
+    {
+      "id": "past_medical_history_acl_repair",
+      "category": "past medical history",
+      "clinical": "History of ACL repair surgery.",
+      "lay": "I had an ACL repair surgery.",
+      "source_quote": "Uh, so I had an ACL repair surgery."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "I went to the emergency department once when I had a bad sinus infection, but I didn't like stay over at the hospital.",
+      "source_quote": "I went to the emergency department once when I had a bad sinus infection, but I didn't like stay over at the hospital."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No current medications reported.",
+      "lay": "No, like I I sometimes like I used this saline rinse.",
+      "source_quote": "No, like I I sometimes like I used this saline rinse."
+    },
+    {
+      "id": "saline_rinse_use",
+      "category": "medication",
+      "clinical": "Uses saline rinse occasionally.",
+      "lay": "I use the rinses the saline rinses.",
+      "source_quote": "So I use the, the rinses the saline rinses."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No significant allergies reported except mild cat allergy.",
+      "lay": "Uh, like a little bit to cats but nothing else.",
+      "source_quote": "Uh, like a little bit to cats but nothing else."
+    },
+    {
+      "id": "no_family_history_lung_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Non-smoker.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, about five to six beers on weekends.",
+      "lay": "I drink a few beers on the weekend.",
+      "source_quote": "I drink a few beers on the weekend."
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "social history",
+      "clinical": "Occasional use of cannabis for recreational purposes and knee pain.",
+      "lay": "I will occasionally take like a cannabis, like a capsule like the oil in the capsule.",
+      "source_quote": "I will occasionally take like a cannabis, like a capsule like the oil in the capsule."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "No, no. I've been working from home.",
+      "source_quote": "No, no. I've been working from home."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife and teenage son.",
+      "lay": "I live here in town with my wife and our teenage son.",
+      "source_quote": "I live here in town with my wife and our teenage son."
+    },
+    {
+      "id": "no_home_sick_contacts",
+      "category": "negatives",
+      "clinical": "No one at home is sick.",
+      "lay": "No, they're fine.",
+      "source_quote": "No, they're fine."
+    },
+    {
+      "id": "no_old_carpets_smoke_asbestos_mold",
+      "category": "negatives",
+      "clinical": "No old carpets, smoke, asbestos, or mold in the home.",
+      "lay": "No, no, it's a pretty new house.",
+      "source_quote": "No, no, it's a pretty new house."
+    },
+    {
+      "id": "dog_pet",
+      "category": "social history",
+      "clinical": "Has a dog, a labradoodle.",
+      "lay": "We have a dog. It's a labradoodle.",
+      "source_quote": "We have a dog. It's a labradoodle."
+    },
+    {
+      "id": "dog_age",
+      "category": "social history",
+      "clinical": "Dog is three years old.",
+      "lay": "Oh, like, he's like 3 now.",
+      "source_quote": "Oh, like, he's like 3 now."
+    }
+  ]
+}

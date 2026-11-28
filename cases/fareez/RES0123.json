@@ -1,0 +1,390 @@
+{
+  "case_id": "RES0123",
+  "source_transcript": "data/fareez/transcripts/RES0123.txt",
+  "dropped_facts": [
+    "family_health_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling pretty sick.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started about a week ago.",
+      "lay": "I have this pretty bad headache that started like probably a week ago.",
+      "source_quote": "I have this pretty bad headache that started like probably a week ago."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present for the past week.",
+      "lay": "I've been feeling pretty sick.",
+      "source_quote": "I've been feeling pretty sick."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is located across the forehead and temples.",
+      "lay": "It's kind of just all across my forehead. It's been going to the sides, like into my temples as well.",
+      "source_quote": "It's kind of just uh, all across my forehead. It's been going to the sides, like into my temples as well."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is described as constant and aching.",
+      "lay": "It feels like, kind of like aching.",
+      "source_quote": "Uh yeah, it feels like, kind of like uh aching."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity rated as 7 out of 10.",
+      "lay": "Probably like a 7.",
+      "source_quote": "Uh, probably like a 7."
+    },
+    {
+      "id": "headache_severity_improvement",
+      "category": "presenting complaint",
+      "clinical": "Headache severity has improved to 5 out of 10.",
+      "lay": "It's actually a bit better now, but yeah, like over the last week it's been a 7. I would say now, it's probably around 5.",
+      "source_quote": "It's actually a bit better now, but yeah, like over the last week it's been a 7. I would say now, it's probably around 5."
+    },
+    {
+      "id": "headache_relief",
+      "category": "presenting complaint",
+      "clinical": "Tylenol provides temporary relief for headache.",
+      "lay": "I take like Tylenol, then like, it gets relieved for a bit, for like a few hours, and then comes back.",
+      "source_quote": "Um I, I take like Tylenol, then like, it gets relieved for a bit, for like a few hours, and then comes back."
+    },
+    {
+      "id": "headache_triggers",
+      "category": "negatives",
+      "clinical": "No specific triggers identified for headache worsening.",
+      "lay": "Nothing makes it worse.",
+      "source_quote": "Uh no it's, it's just kind of there. Nothing makes it worse."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, no nausea or vomiting.",
+      "source_quote": "Uh no, no nausea or vomiting."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, no nausea or vomiting.",
+      "source_quote": "Uh no, no nausea or vomiting."
+    },
+    {
+      "id": "sensitivity_to_light",
+      "category": "negatives",
+      "clinical": "No sensitivity to light reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sensitivity_to_sound",
+      "category": "negatives",
+      "clinical": "No sensitivity to sound reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headache_lateralization",
+      "category": "presenting complaint",
+      "clinical": "Headache is bilateral.",
+      "lay": "It seems like it's on both sides.",
+      "source_quote": "Uh it, it seems like it's on both sides."
+    },
+    {
+      "id": "visual_changes",
+      "category": "negatives",
+      "clinical": "No visual changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills_onset",
+      "category": "presenting complaint",
+      "clinical": "Chills started a few nights ago.",
+      "lay": "I've been having chills for the last few nights.",
+      "source_quote": "I've been having chills for the last few nights."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches have been present for the last three to four days.",
+      "lay": "That's been going on for the last three to four days.",
+      "source_quote": "...and that's been going on for the last three to four days."
+    },
+    {
+      "id": "muscle_aches_location",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches are generalized all over the body.",
+      "lay": "It seems like it's all over.",
+      "source_quote": "It seems like it's all over."
+    },
+    {
+      "id": "confusion",
+      "category": "negatives",
+      "clinical": "No confusion reported.",
+      "lay": "Uh no, I don't think so.",
+      "source_quote": "Uh no, I don't think so."
+    },
+    {
+      "id": "neck_stiffness",
+      "category": "presenting complaint",
+      "clinical": "Mild stiffness in the neck reported.",
+      "lay": "Maybe a little bit of a stiffness in, in my neck.",
+      "source_quote": "Maybe a little bit of a stiffness in, in my neck."
+    },
+    {
+      "id": "eye_redness",
+      "category": "negatives",
+      "clinical": "No redness in eyes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "headache_pattern",
+      "category": "presenting complaint",
+      "clinical": "Headaches are constant throughout the day.",
+      "lay": "They're pretty much like constant throughout the day.",
+      "source_quote": "Uh, they're pretty much like constant throughout the day."
+    },
+    {
+      "id": "runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "Uh no, no I don't.",
+      "source_quote": "Uh no, no I don't."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy nose reported.",
+      "lay": "Uh no, no I don't.",
+      "source_quote": "Uh no, no I don't."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Dry cough started yesterday.",
+      "lay": "Probably just yesterday I noticed myself coughing.",
+      "source_quote": "Probably just yesterday I noticed myself coughing."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "Uh, a dry cough.",
+      "source_quote": "Uh, a dry cough."
+    },
+    {
+      "id": "sputum",
+      "category": "negatives",
+      "clinical": "No sputum production reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "blood_in_sputum",
+      "category": "negatives",
+      "clinical": "No blood in sputum reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties with breathing reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "weakness",
+      "category": "negatives",
+      "clinical": "No weakness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "tingling",
+      "category": "negatives",
+      "clinical": "No tingling reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "exposure_to_sick_people",
+      "category": "negatives",
+      "clinical": "No known exposure to sick individuals.",
+      "lay": "Um, I haven't noticed.",
+      "source_quote": "Um, I haven't noticed."
+    },
+    {
+      "id": "work_environment",
+      "category": "social history",
+      "clinical": "Patient works in an office setting.",
+      "lay": "I do go to work, um, and we recently switched to like in person instead of I, I used to do um, home work, but for the last month I've been going into the office.",
+      "source_quote": "I do go to work, um, and we recently switched to like in person instead of I, I used to do um, home work, but for the last month I've been going into the office."
+    },
+    {
+      "id": "mask_usage",
+      "category": "social history",
+      "clinical": "Patient tries to wear a mask at work.",
+      "lay": "Yeah, well I try to wear the mask.",
+      "source_quote": "Yeah, well I try to wear the mask."
+    },
+    {
+      "id": "social_distancing",
+      "category": "social history",
+      "clinical": "Patient attempts to maintain social distancing at work.",
+      "lay": "Yeah, it's uh, most of the times we're pretty socially distanced when we're eating.",
+      "source_quote": "Yeah, it's uh, most of the times we're pretty socially distanced when we're eating."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, we've been uh, at home.",
+      "source_quote": "No, we've been uh, at home."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Patient lives with wife and daughter.",
+      "lay": "I live with my young, like uh, daughter and then my wife as well.",
+      "source_quote": "I live with my young, like uh, daughter and then my wife as well."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack a day for 20 years.",
+      "lay": "I do, I do smoke um, probably half a pack a day.",
+      "source_quote": "I do, I do smoke um, probably half a pack a day."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Patient consumes marijuana occasionally.",
+      "lay": "Just um, maybe once or twice a month.",
+      "source_quote": "Just um, maybe once or twice a month."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks beer every couple of days.",
+      "lay": "Yeah, I drink probably uh, a beer or two every couple days.",
+      "source_quote": "Yeah, I drink probably uh, a beer or two every couple days."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure under investigation.",
+      "lay": "Uh yeah, so I do, they're saying I might have um, high blood pressure.",
+      "source_quote": "Uh yeah, so I do, they're saying I might have um, high blood pressure."
+    },
+    {
+      "id": "medications_for_hypertension",
+      "category": "negatives",
+      "clinical": "No medications taken for high blood pressure.",
+      "lay": "No, not yet, I haven't been put on any medications.",
+      "source_quote": "No, not yet, I haven't been put on any medications."
+    },
+    {
+      "id": "over_the_counter_medications",
+      "category": "negatives",
+      "clinical": "No over-the-counter medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "past_surgeries",
+      "category": "past medical history",
+      "clinical": "Patient had tonsillectomy in childhood.",
+      "lay": "I had my tonsils removed um, but other than that no no other surgeries or hospitalizations.",
+      "source_quote": "I was pretty young, I had my tonsils removed um, but other than that no no other surgeries or hospitalizations."
+    },
+    {
+      "id": "migraines_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of migraines under stress.",
+      "lay": "Um, yeah, sometimes I, when I'm like stressed at work and like I uh, it's not like anything regular that happens to me. I probably have had migraines in the past.",
+      "source_quote": "Um, yeah, sometimes I, when I'm like stressed at work and like I uh, it's not like anything regular that happens to me. I probably have had migraines in the past."
+    }
+  ]
+}

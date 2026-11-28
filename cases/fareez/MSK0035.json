@@ -1,0 +1,339 @@
+{
+  "case_id": "MSK0035",
+  "source_transcript": "data/fareez/transcripts/MSK0035.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "distal radial fracture",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I fell on my arm while skiing and now my hand is very painful.",
+  "facts": [
+    {
+      "id": "fall_onset",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred during skiing.",
+      "lay": "I fell while skiing yesterday.",
+      "source_quote": "I was skiing yesterday and I fell on my arm."
+    },
+    {
+      "id": "pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain felt immediately after injury.",
+      "lay": "I felt pain right away.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the wrist, below the thumb.",
+      "lay": "The pain is right below the thumb area and just kind of on my wrist.",
+      "source_quote": "it's right below the thumb area and just kind of on my wrist."
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as sharp.",
+      "lay": "It's pretty sharp.",
+      "source_quote": "It's pretty sharp."
+    },
+    {
+      "id": "pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated 5 or 6 out of 10.",
+      "lay": "I give it like a five or six.",
+      "source_quote": "I give it like a five or six."
+    },
+    {
+      "id": "pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain is constant.",
+      "lay": "The pain is constant.",
+      "source_quote": "It's constant."
+    },
+    {
+      "id": "pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Moving the wrist exacerbates pain.",
+      "lay": "I guess moving it makes the pain worse.",
+      "source_quote": "I guess moving it."
+    },
+    {
+      "id": "pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Ibuprofen taken for pain relief.",
+      "lay": "I've been taking ibuprofen for the pain.",
+      "source_quote": "I've been taking ibuprofen for the pain."
+    },
+    {
+      "id": "no_other_injuries",
+      "category": "negatives",
+      "clinical": "No other injuries reported.",
+      "lay": "I didn't have any pain anywhere else.",
+      "source_quote": "No, I don't think so. I didn't have, I don't have any pain anywhere else."
+    },
+    {
+      "id": "no_previous_injury",
+      "category": "negatives",
+      "clinical": "No previous wrist or hand injuries.",
+      "lay": "No, I haven't had an injury like this before.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_neurological_symptoms",
+      "category": "negatives",
+      "clinical": "No neurological symptoms reported.",
+      "lay": "No, I'm not having any neurological symptoms.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "Nothing like that.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No sensory changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits reported.",
+      "lay": "Nope.",
+      "source_quote": "Uhm nope."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Uh no nothing like that.",
+      "source_quote": "Uh no nothing like that."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_appetite_loss",
+      "category": "negatives",
+      "clinical": "No appetite loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "Uhm no.",
+      "source_quote": "Uhm no."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "Uh nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone in an apartment.",
+      "lay": "I live by myself in an apartment downtown.",
+      "source_quote": "I live by myself in an apartment downtown."
+    },
+    {
+      "id": "student",
+      "category": "social history",
+      "clinical": "Patient is a student.",
+      "lay": "I'm in school.",
+      "source_quote": "I'm in school."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Uh nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "Uh no, no one's been sick around me.",
+      "source_quote": "Uh no, no one's been sick around me."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No I don't.",
+      "source_quote": "No I don't."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use reported.",
+      "lay": "I'll have a beer once in awhile.",
+      "source_quote": "I'll have a beer once in awhile."
+    },
+    {
+      "id": "occasional_cannabis_use",
+      "category": "social history",
+      "clinical": "Occasional cannabis use reported.",
+      "lay": "I'll take an edible once in awhile as well.",
+      "source_quote": "I'll take an edible once in awhile as well."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_history",
+      "category": "negatives",
+      "clinical": "No family history of neurological or musculoskeletal problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_autoimmune_conditions",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling or redness observed.",
+      "lay": "Uhm no, I don't see anything like that.",
+      "source_quote": "Uhm no, I don't see anything like that."
+    },
+    {
+      "id": "slight_bruise",
+      "category": "presenting complaint",
+      "clinical": "Slight bruise observed on the wrist.",
+      "lay": "There's maybe a little bit of swelling compared to my left.",
+      "source_quote": "There's maybe a little bit of swelling compared to my left."
+    },
+    {
+      "id": "pain_at_distal_radius",
+      "category": "presenting complaint",
+      "clinical": "Pain reported at the distal radius.",
+      "lay": "There's some pain at the distal radius for sure.",
+      "source_quote": "Uhm there's some pain at the distal radius for sure."
+    },
+    {
+      "id": "pain_on_palm_side",
+      "category": "presenting complaint",
+      "clinical": "Pain located on the palm side of the wrist.",
+      "lay": "It's on the palm side.",
+      "source_quote": "It's on the palm side."
+    },
+    {
+      "id": "full_range_of_motion",
+      "category": "presenting complaint",
+      "clinical": "Full range of motion in wrist reported despite pain.",
+      "lay": "I can flex and extend OK.",
+      "source_quote": "I can flex and extend OK."
+    },
+    {
+      "id": "able_to_make_fist",
+      "category": "presenting complaint",
+      "clinical": "Patient able to make a fist despite pain.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    }
+  ]
+}

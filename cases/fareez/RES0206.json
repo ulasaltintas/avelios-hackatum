@@ -1,0 +1,173 @@
+{
+  "case_id": "RES0206",
+  "source_transcript": "data/fareez/transcripts/RES0206.txt",
+  "dropped_facts": [
+    "exposure_to_sick_people"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "municipality worker"
+  },
+  "opening_line": "I've been having a hard time breathing lately.",
+  "facts": [
+    {
+      "id": "copd_diagnosis_duration",
+      "category": "past medical history",
+      "clinical": "COPD diagnosed 4-5 years ago.",
+      "lay": "I was diagnosed with COPD about 4 or 5 years ago.",
+      "source_quote": "Uhm 4, 5 years ago?"
+    },
+    {
+      "id": "copd_exacerbation_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms worsened over the last 3 days.",
+      "lay": "In the last 3 days, my symptoms have gotten a lot worse.",
+      "source_quote": "But just in the last like 3 days I feel like it's gotten a lot worse."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased frequency of coughing.",
+      "lay": "I feel like I'm coughing more often.",
+      "source_quote": "I feel like I'm coughing more often."
+    },
+    {
+      "id": "sputum_character",
+      "category": "presenting complaint",
+      "clinical": "Sputum is green-yellow and occasionally blood-streaked.",
+      "lay": "I'm producing more sputum, kind of like a green yellowy sputum, and I've noticed a little bit of blood a couple times.",
+      "source_quote": "I'm now, uh, kind of producing more sputum. Kind of like a green yellowy sputum uhm. I even notice that there is like a little bit of blood a couple times."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Increased shortness of breath.",
+      "lay": "I've been finding it harder to breathe than usual.",
+      "source_quote": "I’ve been finding it like harder to breathe than usual."
+    },
+    {
+      "id": "hospitalizations_for_copd",
+      "category": "past medical history",
+      "clinical": "Two emergency visits for COPD exacerbations in the last three years.",
+      "lay": "I've come to emerge a couple times, I think twice maybe over the last like three years.",
+      "source_quote": "I like come to emerge a couple times."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Possible fever reported.",
+      "lay": "I feel like I may have had a fever last night.",
+      "source_quote": "I feel like I may have had a fever last night."
+    },
+    {
+      "id": "sinus_pressure",
+      "category": "presenting complaint",
+      "clinical": "Pressure in the sinus area reported.",
+      "lay": "I've had a bit of a pressure in the sinus area.",
+      "source_quote": "I think I think I have a I've had a bit of a like this pressure in the sinus area."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I haven't had a sore throat at all.",
+      "source_quote": "Oh no."
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Mild headache reported.",
+      "lay": "Maybe a little bit of a headache, yeah.",
+      "source_quote": "Uhm? Maybe a little bit, yeah."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "I haven't had any diarrhea or constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "I haven't had any abdominal pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "unintentional_weight_loss",
+      "category": "negatives",
+      "clinical": "No unintentional weight loss reported.",
+      "lay": "I haven't lost weight unintentionally.",
+      "source_quote": "No no, I wish but no."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "other_medical_conditions",
+      "category": "past medical history",
+      "clinical": "High blood pressure reported.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Um. Yeah I have a high blood pressure."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "No medications currently taken for high blood pressure.",
+      "lay": "I'm not taking any medications for it right now.",
+      "source_quote": "I’m not, I'm not I we talked about it."
+    },
+    {
+      "id": "puffer_usage",
+      "category": "medication",
+      "clinical": "Uses daily puffer and as needed puffer.",
+      "lay": "I have one that I use every day and another one when I need it.",
+      "source_quote": "Oh like I have the one that I use every day."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Rare alcohol consumption reported.",
+      "lay": "I drink alcohol very rarely.",
+      "source_quote": "Oh, very rarely."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit after COPD diagnosis.",
+      "lay": "I used to smoke half a pack a day for probably 20 years, but I quit once they said I have COPD.",
+      "source_quote": "I used to. I quit once they said I have COPD."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana or recreational drug use reported.",
+      "lay": "I don't consume marijuana or any recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "No family history of lung diseases or heart conditions reported.",
+      "lay": "I can't think of any lung diseases or heart conditions that run in the family.",
+      "source_quote": "No, nothing that I can think of."
+    }
+  ]
+}

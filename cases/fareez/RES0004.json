@@ -1,0 +1,321 @@
+{
+  "case_id": "RES0004",
+  "source_transcript": "data/fareez/transcripts/RES0004.txt",
+  "dropped_facts": [
+    "recent_kissing",
+    "school_status"
+  ],
+  "speaker": "patient",
+  "diagnosis": "mononucleosis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Scott",
+    "age": "15",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've had a sore throat now for a couple of weeks and it's just not going away.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat is 2-3 weeks.",
+      "lay": "I've had a sore throat now for a couple of weeks.",
+      "source_quote": "I've had a sore throat now for a couple of weeks and it's just not going away."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Sore throat described as burning or scratchy.",
+      "lay": "It's kinda yeah like burnin' or burning or scratchy.",
+      "source_quote": "I would say it's kinda yeah like burnin' or burning or scratchy."
+    },
+    {
+      "id": "pain_when_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Pain when swallowing food and liquids.",
+      "lay": "It does hurt when I'm eating or swallowing like liquids as well.",
+      "source_quote": "If my throat hurts when I'm eating or Um uh or swallowing like liquid's as well."
+    },
+    {
+      "id": "cold_food_relief",
+      "category": "presenting complaint",
+      "clinical": "Cold food provides relief for sore throat.",
+      "lay": "Cold stuff seems to make it feel a little bit better.",
+      "source_quote": "but cold stuff seems to make it feel a little bit better."
+    },
+    {
+      "id": "neck_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Tenderness in the neck with noticeable lumps.",
+      "lay": "A little tender, I've noticed some lumps at the front of my neck that have been a bit sore.",
+      "source_quote": "A little tender, I've noticed the um some lumps at the front of front of my neck that have been a bit sore."
+    },
+    {
+      "id": "neck_soreness",
+      "category": "presenting complaint",
+      "clinical": "Soreness in the neck, more on the right side.",
+      "lay": "Maybe the right side is a little bit more sore, but I think I can feel it on both sides of my neck.",
+      "source_quote": "I'd say, maybe the, uh, the right side is a little bit more sore, but I think I can feel it on both sides of my neck."
+    },
+    {
+      "id": "neck_discomfort_severity",
+      "category": "presenting complaint",
+      "clinical": "Neck discomfort rated 2-3 out of 10.",
+      "lay": "I would say maybe a two or three if I move my neck I can feel it more.",
+      "source_quote": "I would say maybe a two or three if I move my neck I I can feel it more."
+    },
+    {
+      "id": "sore_throat_prevent_sleep",
+      "category": "negatives",
+      "clinical": "Sore throat does not prevent sleep or daily activities.",
+      "lay": "It's not preventing you from sleeping, going to school, playing, things like that?",
+      "source_quote": "No, it's more so the sore throat when swallowing."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever with a temperature of 38.7°C.",
+      "lay": "I felt hot and I checked my temperature this morning and it was 38.7.",
+      "source_quote": "I checked my temperature this morning and it was 38.7 I think it was."
+    },
+    {
+      "id": "rash_location",
+      "category": "presenting complaint",
+      "clinical": "Rash located on chest and belly area.",
+      "lay": "I've had this, like red I guess pink rash that I have noticed it's come over my chest and and belly area.",
+      "source_quote": "I've had this, uh this, like red I guess pink rash that I have noticed it's come over my chest and and belly area."
+    },
+    {
+      "id": "rash_characteristics",
+      "category": "presenting complaint",
+      "clinical": "Rash is not raised, not itchy, not painful, and not oozing.",
+      "lay": "It's not raised, it's not itchy, and it's not painful.",
+      "source_quote": "No, it's it's not raised."
+    },
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Rash appeared after sore throat.",
+      "lay": "I think that the sore throat started first and maybe a rash came a little bit later.",
+      "source_quote": "I think that the sore throat started first and maybe a rash came a little bit later."
+    },
+    {
+      "id": "swollen_glands",
+      "category": "presenting complaint",
+      "clinical": "Possible swollen glands in the neck.",
+      "lay": "I think so, um maybe that's what's swollen in my neck.",
+      "source_quote": "I think so, um maybe that's what's swollen in my neck."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough present.",
+      "lay": "No, I haven't had a cough no.",
+      "source_quote": "No, I haven't had a cough no."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy or runny nose.",
+      "lay": "Nothing like that.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Generalized muscle aches reported.",
+      "lay": "Yeah, I felt some muscle aches for sure.",
+      "source_quote": "Yeah, I felt so some muscle aches for sure."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, I haven't really had any headaches.",
+      "source_quote": "No, I haven't really had any headaches."
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite noted.",
+      "lay": "I just kind of haven't been feeling so great, so I've probably eating less the last few weeks.",
+      "source_quote": "I just kind of haven't been feeling so great, so I'm I've probably eating less the last few weeks."
+    },
+    {
+      "id": "exposure_to_sick_people",
+      "category": "social history",
+      "clinical": "Exposure to friends with similar symptoms.",
+      "lay": "I think a few of my friends or there was somebody in my gym class knew that I sounded like they had similar symptoms.",
+      "source_quote": "I think a few of my friends or there was somebody in my gym class knew that I sounded like they had similar symptoms."
+    },
+    {
+      "id": "no_eye_issues",
+      "category": "negatives",
+      "clinical": "No eye issues reported.",
+      "lay": "No, nothing like crusting or pus coming out of your eyes?",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Um, no nausea or vomiting.",
+      "source_quote": "Um, no nausea or vomiting."
+    },
+    {
+      "id": "normal_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits.",
+      "lay": "No changes to bowel habits.",
+      "source_quote": "No changes to bowel habits."
+    },
+    {
+      "id": "normal_urine",
+      "category": "presenting complaint",
+      "clinical": "Urine output normal.",
+      "lay": "That's been OK.",
+      "source_quote": "Um, that's been OK."
+    },
+    {
+      "id": "past_sore_throats",
+      "category": "past medical history",
+      "clinical": "History of sore throats in the past.",
+      "lay": "I've had sore throats in the past, but not while feeling like this though.",
+      "source_quote": "I mean I've had sore throats in the past, but not while feeling like this though."
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "Diagnosed with asthma.",
+      "lay": "I was diagnosed with uh with asthma.",
+      "source_quote": "I was diagnosed with uh with asthma."
+    },
+    {
+      "id": "ventolin_use",
+      "category": "medication",
+      "clinical": "Uses Ventolin as needed for asthma.",
+      "lay": "I just use ah Ventolin as needed.",
+      "source_quote": "I just use ah Ventolin as needed."
+    },
+    {
+      "id": "flovent_use",
+      "category": "medication",
+      "clinical": "Takes Flovent daily for asthma.",
+      "lay": "I take Flovent daily.",
+      "source_quote": "I think that's the one, there's there's a couple inhalers that that I take."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "allergies",
+      "clinical": "Has seasonal allergies.",
+      "lay": "Mostly seasonal allergies, bug me like um yeah, like seasonal allergies and dust, maybe.",
+      "source_quote": "Um mostly seasonal allergies, bug me like um yeah, like seasonal allergies and dust, maybe."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Up to date with immunizations, receives flu shot annually.",
+      "lay": "Yeah, my mom makes me get the flu shot every year.",
+      "source_quote": "Yeah, my mom makes me get the flu shot every year."
+    },
+    {
+      "id": "no_previous_doctor_visit",
+      "category": "negatives",
+      "clinical": "Has not seen a doctor for current symptoms.",
+      "lay": "I thought I would have felt better by now and so I haven't seen anybody.",
+      "source_quote": "No, I thought I would have felt better by now and so I haven't seen anybody."
+    },
+    {
+      "id": "tried_tylenol_advil",
+      "category": "medication",
+      "clinical": "Tried Tylenol and Advil for symptom relief.",
+      "lay": "I've tried some Tylenol and it's, I I think what is it Advil?",
+      "source_quote": "I've tried some Tylenol and it's, I I think what is it Advil?"
+    },
+    {
+      "id": "no_family_history_lung_heart_issues",
+      "category": "family history",
+      "clinical": "No family history of lung or heart issues.",
+      "lay": "No, nothing like that, um no.",
+      "source_quote": "No. nothing like that, um no."
+    },
+    {
+      "id": "grandfather_cancer_history",
+      "category": "family history",
+      "clinical": "Grandfather had pancreatic cancer.",
+      "lay": "I think my Grandfather had a like pancreatic cancer.",
+      "source_quote": "I think my Grandfather had a like pancreatic cancer."
+    },
+    {
+      "id": "lives_with_family",
+      "category": "social history",
+      "clinical": "Lives with parents and younger sister.",
+      "lay": "Yeah, I live with my parents and my younger sister. She's 12.",
+      "source_quote": "Yeah, I live with my parents and my younger sister. She's 12."
+    },
+    {
+      "id": "sister_health",
+      "category": "family history",
+      "clinical": "Younger sister is healthy.",
+      "lay": "Yeah she is.",
+      "source_quote": "Yeah she is."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "Um no we've been, we've been at home.",
+      "source_quote": "Um no we've been, we've been at home."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No, I don't smoke."
+    },
+    {
+      "id": "tried_marijuana",
+      "category": "social history",
+      "clinical": "Tried marijuana once or twice, not a regular user.",
+      "lay": "I've tried it once or twice but it was just those couple times, nothing that I do or used regularly.",
+      "source_quote": "I've tried it once or twice but it was just those couple times, nothing that I do or used regularly."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "Does not consume alcohol.",
+      "lay": "No, no alcohol.",
+      "source_quote": "No, no alcohol."
+    },
+    {
+      "id": "not_sexually_active",
+      "category": "negatives",
+      "clinical": "Not sexually active.",
+      "lay": "No, I'm not.",
+      "source_quote": "No, I'm not."
+    },
+    {
+      "id": "girlfriend_symptoms",
+      "category": "negatives",
+      "clinical": "Girlfriend had mild symptoms but is better now.",
+      "lay": "She was, wasn't feeling well for awhile back, but I don't think it was this bad for her.",
+      "source_quote": "Uh, well she she was, wasn't feeling well for awhile back, but, I don't think it was this bad for her."
+    },
+    {
+      "id": "no_sick_people_at_home",
+      "category": "negatives",
+      "clinical": "No one sick at home.",
+      "lay": "Yeah, no ones, no ones sick at home.",
+      "source_quote": "Yeah, no ones, no ones sick at home."
+    },
+    {
+      "id": "exclusive_relationship",
+      "category": "social history",
+      "clinical": "In an exclusive relationship with girlfriend.",
+      "lay": "I think so yeah.",
+      "source_quote": "I I think so yeah."
+    }
+  ]
+}

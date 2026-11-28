@@ -1,0 +1,241 @@
+{
+  "case_id": "RES0066",
+  "source_transcript": "data/fareez/transcripts/RES0066.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "bacterial pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been coughing again and now I have all the same symptoms.",
+  "facts": [
+    {
+      "id": "pneumonia_hospitalization",
+      "category": "past medical history",
+      "clinical": "Recent hospitalization for pneumonia.",
+      "lay": "I was recently hospitalised for pneumonia.",
+      "source_quote": "I was recently hospitalised for pneumonia."
+    },
+    {
+      "id": "hospitalization_discharge",
+      "category": "past medical history",
+      "clinical": "Discharged from the hospital five days ago.",
+      "lay": "I left five days ago.",
+      "source_quote": "I left five days ago."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started again after discharge.",
+      "lay": "As soon as I left that evening, I started coughing again.",
+      "source_quote": "As soon as I left that evening, I started coughing again."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is harsh and persistent.",
+      "lay": "It's harsh, it's persistent.",
+      "source_quote": "Um, it's harsh, it's persistent."
+    },
+    {
+      "id": "sputum_production",
+      "category": "presenting complaint",
+      "clinical": "Producing yellow sputum.",
+      "lay": "I guess a little bit, yeah. Yeah, I guess a little bit and it's yellow.",
+      "source_quote": "Um, I guess a little bit, yeah. Yeah, I guess a little bit and it's yellow."
+    },
+    {
+      "id": "sputum_blood",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "sputum_frequency",
+      "category": "presenting complaint",
+      "clinical": "Produces sputum 10 to 15 times a day.",
+      "lay": "Maybe like, 10 to 15 times in a day I produce enough to fill like the inside of my palm.",
+      "source_quote": "Um, maybe like, 10 to 15 times in a day I produce enough to fill like the inside of my palm."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started after cough.",
+      "lay": "The cough came first, then the shortness of breath.",
+      "source_quote": "Um, so the cough came first, then the shortness of breath."
+    },
+    {
+      "id": "shortness_of_breath_character",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs mainly with activity.",
+      "lay": "The shortness of breath is more with like activity when I'm walking around.",
+      "source_quote": "The shortness of breath is more with like activity when I'm walking around."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started after cough and shortness of breath.",
+      "lay": "Then the fever.",
+      "source_quote": "Um, so the cough came first, then the shortness of breath, and then the fever."
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Experiencing chills and feeling hot during the day.",
+      "lay": "I've been feeling kind of hot during the day.",
+      "source_quote": "Yeah, chills. I've been feeling kind of hot during the day."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Feeling fatigued.",
+      "lay": "I feel fatigued, yes.",
+      "source_quote": "I feel fatigued, yes."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Experiencing muscle aches in lower limbs and generally all over.",
+      "lay": "I would say my lower limbs and just generally all over, but just yeah like the big muscles like my thighs, my shoulders.",
+      "source_quote": "I would say my lower limbs and just generally all over, but just yeah like the big muscles like my thighs, my shoulders."
+    },
+    {
+      "id": "muscle_aches_negatives",
+      "category": "negatives",
+      "clinical": "No swelling in limbs or neck region.",
+      "lay": "No, no swelling.",
+      "source_quote": "No, no swelling."
+    },
+    {
+      "id": "chest_pain_negatives",
+      "category": "negatives",
+      "clinical": "No chest pain with shortness of breath.",
+      "lay": "Um, no nothing like that.",
+      "source_quote": "Um, no nothing like that."
+    },
+    {
+      "id": "dizziness_negatives",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "headaches_negatives",
+      "category": "negatives",
+      "clinical": "No headaches.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "nausea_negatives",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_movement_negatives",
+      "category": "negatives",
+      "clinical": "No bowel movement issues.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_trouble_negatives",
+      "category": "negatives",
+      "clinical": "No urinary trouble.",
+      "lay": "Um, nothing like that.",
+      "source_quote": "Um, nothing like that."
+    },
+    {
+      "id": "weight_loss_negatives",
+      "category": "negatives",
+      "clinical": "No recent weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sleep_disturbance_negatives",
+      "category": "negatives",
+      "clinical": "Cough and chills do not wake the patient at night.",
+      "lay": "Um, no, they don't wake me up. I wouldn't say that.",
+      "source_quote": "Um, no, they don't wake me up. I wouldn't say that."
+    },
+    {
+      "id": "asthma_negatives",
+      "category": "negatives",
+      "clinical": "No past medical history of asthma or COPD.",
+      "lay": "Um, no, nothing like that.",
+      "source_quote": "Um, no, nothing like that."
+    },
+    {
+      "id": "family_history_negatives",
+      "category": "negatives",
+      "clinical": "No family history of asthma, COPD, or lung conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "contact_with_sick_negatives",
+      "category": "negatives",
+      "clinical": "No contact with anyone sick since discharge.",
+      "lay": "No, I went straight home.",
+      "source_quote": "No, I went straight home."
+    },
+    {
+      "id": "recent_travel_negatives",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No, no recent travel.",
+      "source_quote": "No, no recent travel."
+    },
+    {
+      "id": "covid_test_negatives",
+      "category": "negatives",
+      "clinical": "No COVID test done since discharge.",
+      "lay": "Um, no, no COVID tests have been done.",
+      "source_quote": "Um, no, no COVID tests have been done."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit 7 years ago after 20 years of smoking a pack a day.",
+      "lay": "I used to smoke. I don't smoke anymore.",
+      "source_quote": "I used to smoke. I don't smoke anymore."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks a glass of wine a week.",
+      "lay": "I drink like a glass of wine a week.",
+      "source_quote": "I drink like a glass of wine a week."
+    },
+    {
+      "id": "recreational_drugs_negatives",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Taking multivitamins (calcium and vitamin D) and Synthroid.",
+      "lay": "I take some multivitamins particularly calcium and vitamin D, and I'm also on Synthroid.",
+      "source_quote": "I do, I take some multivitamins particularly calcium and vitamin D, and I'm also on Synthroid."
+    },
+    {
+      "id": "hyperthyroidism",
+      "category": "past medical history",
+      "clinical": "Has hyperthyroidism.",
+      "lay": "Yeah, sorry I forgot to mention that.",
+      "source_quote": "Yeah, sorry I forgot to mention that."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "case_id": "CAR0003",
+  "source_transcript": "data/fareez/transcripts/CAR0003.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "congestive heart failure",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "cashier"
+  },
+  "opening_line": "I've just been feeling breathless and it's getting worse.",
+  "facts": [
+    {
+      "id": "breathlessness_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of breathlessness.",
+      "lay": "I first started feeling breathless about two months ago.",
+      "source_quote": "About two months ago."
+    },
+    {
+      "id": "breathlessness_character",
+      "category": "presenting complaint",
+      "clinical": "Gradual onset of breathlessness.",
+      "lay": "It came on gradually.",
+      "source_quote": "I guess gradually, yeah."
+    },
+    {
+      "id": "breathlessness_triggers",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness triggered by exertion.",
+      "lay": "It's worse when I walk more than 50 meters.",
+      "source_quote": "I'd say it's worse when I when I walk more than 50 meters."
+    },
+    {
+      "id": "breathlessness_duration",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness has been worsening over two months.",
+      "lay": "My breathlessness has been getting worse over the last two months.",
+      "source_quote": "I would say so, yes."
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Intermittent cough present.",
+      "lay": "I have a cough sometimes, yeah.",
+      "source_quote": "I have a cough sometimes, yeah."
+    },
+    {
+      "id": "productive_cough",
+      "category": "presenting complaint",
+      "clinical": "Presence of frothy sputum.",
+      "lay": "I have this frothy sputum.",
+      "source_quote": "Yeah, I guess I'd say I have this frothy sputum."
+    },
+    {
+      "id": "breathlessness_positional",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness worsens when lying flat.",
+      "lay": "I'm basically gasping for air when I lay down.",
+      "source_quote": "Yeah, I'm basically gasping for air when I lay down."
+    },
+    {
+      "id": "breathlessness_night",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness is worse at night.",
+      "lay": "It's worse at night because I'm laying down.",
+      "source_quote": "I guess it's worse at night because I'm laying down."
+    },
+    {
+      "id": "stairs_climbing",
+      "category": "presenting complaint",
+      "clinical": "Can climb 3-4 steps before feeling breathless.",
+      "lay": "I would say like 3/4.",
+      "source_quote": "Three or four steps, OK."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue throughout the day.",
+      "lay": "I would say so, yeah.",
+      "source_quote": "Uh, I would say so, yeah."
+    },
+    {
+      "id": "swelling_legs",
+      "category": "presenting complaint",
+      "clinical": "Swelling present in the legs.",
+      "lay": "There is some swelling around my legs.",
+      "source_quote": "There is some swelling."
+    },
+    {
+      "id": "swelling_onset",
+      "category": "presenting complaint",
+      "clinical": "Swelling noticed around the same time as breathlessness.",
+      "lay": "I first noticed this around the same time actually two months ago.",
+      "source_quote": "Around the same time actually two months ago."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Um so, yeah, so I have high blood pressure."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of diabetes.",
+      "lay": "I have diabetes.",
+      "source_quote": "Um so, yeah, so I have high blood pressure, diabetes and high cholesterol."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I have high cholesterol.",
+      "source_quote": "Um so, yeah, so I have high blood pressure, diabetes and high cholesterol."
+    },
+    {
+      "id": "heart_attack_history",
+      "category": "past medical history",
+      "clinical": "Patient had a heart attack four years ago.",
+      "lay": "I had a heart attack four years ago.",
+      "source_quote": "Yeah, actually I had a heart attack four years ago."
+    },
+    {
+      "id": "heart_attack_treatment",
+      "category": "past medical history",
+      "clinical": "Patient had a stent placed after heart attack.",
+      "lay": "Something like a stent or something.",
+      "source_quote": "Something like a stent or something."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient takes aspirin, ramipril, and simvastatin.",
+      "lay": "I take aspirin, ramipril and simvastatin.",
+      "source_quote": "Yep, so I take aspirin, ramipril and simvastatin."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported in the last two months.",
+      "lay": "No, no chest pain.",
+      "source_quote": "No, no chest pain."
+    },
+    {
+      "id": "no_cough_blood",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_surgeries",
+      "category": "negatives",
+      "clinical": "No recent surgeries reported.",
+      "lay": "No recent surgeries, no.",
+      "source_quote": "No recent surgeries, no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_environmental_allergies",
+      "category": "negatives",
+      "clinical": "No environmental allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_exposure_tuberculosis",
+      "category": "negatives",
+      "clinical": "No exposure to tuberculosis reported.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    },
+    {
+      "id": "no_exposure_fumes",
+      "category": "negatives",
+      "clinical": "No exposure to fumes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_pets",
+      "category": "negatives",
+      "clinical": "No pets in the house.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "No alcohol consumption reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "I live by myself.",
+      "source_quote": "I live by myself."
+    },
+    {
+      "id": "living_environment",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment.",
+      "lay": "I live in an apartment.",
+      "source_quote": "I live in an apartment."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Patient has a history of smoking 10 cigarettes a day for 40 years.",
+      "lay": "I used to smoke 10 a day for like 40 years.",
+      "source_quote": "I used to smoke 10 a day for like 40 years."
+    },
+    {
+      "id": "exercise_levels_decline",
+      "category": "social history",
+      "clinical": "Patient's exercise levels have declined in the last two months.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father died of a heart attack at age 60.",
+      "lay": "My father died of a heart attack when he was 60.",
+      "source_quote": "Um, my father died of a heart attack when he was 60."
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "case_id": "RES0095",
+  "source_transcript": "data/fareez/transcripts/RES0095.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "heart failure exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Mary",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had worsening shortness of breath for the past couple of days.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath has worsened over the past couple of days.",
+      "lay": "I've had worsening shortness of breath for the past couple of days.",
+      "source_quote": "I've had, uh, worsening, uhm, shortness of breath, uhm, for the past couple of days."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath has been present for a couple of days.",
+      "lay": "It's been a couple of days now.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "shortness_of_breath_severity",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath is severe enough to limit physical activity.",
+      "lay": "I can barely exercise. I feel so short of breath.",
+      "source_quote": "I can barely exercise. I feel so short of breath."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs after walking a few stairs.",
+      "lay": "I can walk a couple of stairs, two to three stairs before getting short of breath.",
+      "source_quote": "A couple of stairs, two to three stairs."
+    },
+    {
+      "id": "previous_shortness_of_breath",
+      "category": "past medical history",
+      "clinical": "Patient experienced similar shortness of breath six months ago.",
+      "lay": "Yeah, uhm, six months ago.",
+      "source_quote": "Yeah, uhm, six months ago."
+    },
+    {
+      "id": "hospitalization_history",
+      "category": "past medical history",
+      "clinical": "Patient was hospitalized six months ago for shortness of breath.",
+      "lay": "I went to the hospital. They started me on a water pill, kept me for a couple of days and then sent me back home.",
+      "source_quote": "I went to the hospital. They started me on a water pill, kept me for a couple of days and then sent me back home."
+    },
+    {
+      "id": "swelling_onset",
+      "category": "presenting complaint",
+      "clinical": "Swelling has worsened over the past month.",
+      "lay": "It's gotten worse over the past, one month.",
+      "source_quote": "It's gotten worse over the past, one month."
+    },
+    {
+      "id": "weight_change",
+      "category": "presenting complaint",
+      "clinical": "Patient gained five pounds in the past two months.",
+      "lay": "Yep, gained five pounds in the past two months.",
+      "source_quote": "Yep, gained five pounds in the past two months."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I haven't been experiencing any cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I haven't had chest pain.",
+      "source_quote": "No, I haven't had chest pain."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No, I haven't felt my heart racing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting_or_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting or dizziness reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_infectious_symptoms",
+      "category": "negatives",
+      "clinical": "No recent infectious symptoms reported.",
+      "lay": "Not recently, I had that about two months ago, but that got better.",
+      "source_quote": "Not recently, I had that about two months ago, but that got better."
+    },
+    {
+      "id": "urinary_incontinence",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences urinary incontinence.",
+      "lay": "I leak urine sometimes, actually quite often.",
+      "source_quote": "I leak urine sometimes, actually quite often."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient takes multiple medications but cannot recall names.",
+      "lay": "I use a lot of medications, but I don't remember their names.",
+      "source_quote": "I use a lot of medications, uhm, but I don't remember their names."
+    },
+    {
+      "id": "heart_failure_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of heart failure, two heart attacks, high cholesterol, and high blood pressure.",
+      "lay": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure.",
+      "source_quote": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure."
+    },
+    {
+      "id": "overweight",
+      "category": "past medical history",
+      "clinical": "Patient is overweight.",
+      "lay": "I'm also overweight.",
+      "source_quote": "I'm also overweight."
+    },
+    {
+      "id": "stent_history",
+      "category": "past medical history",
+      "clinical": "Patient has had two stents placed after heart attacks.",
+      "lay": "Yeah, I had to stent put in after the first heart attack about five years ago and then another one, uh, three years ago.",
+      "source_quote": "Yeah, I had to stent put in after the first heart attack about five years ago and then another one, uh, three years ago."
+    },
+    {
+      "id": "living_with_daughter",
+      "category": "social history",
+      "clinical": "Patient lives with her daughter after her husband's passing.",
+      "lay": "Yeah, I live with my daughter. My husband passed away, uh, three years ago.",
+      "source_quote": "Yeah, I live with my daughter. My husband passed away, uh, three years ago."
+    },
+    {
+      "id": "daughter_assistance",
+      "category": "social history",
+      "clinical": "Patient's daughter assists her with daily tasks due to shortness of breath.",
+      "lay": "She has to help me out, uhm she has to help me out.",
+      "source_quote": "Oh, she, she, she has to help me out, uhm she has to help me out."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "I don't smoke cigarettes.",
+      "source_quote": "I, I don't."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "Patient does not drink alcohol anymore.",
+      "lay": "Not anymore.",
+      "source_quote": "Not anymore."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No, no I don't.",
+      "source_quote": "No, no I don't."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "Patient has not been around anyone sick recently.",
+      "lay": "No, I've just been staying at home.",
+      "source_quote": "No, I've just been staying at home."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Patient has not traveled recently.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Family history of heart disease and high blood pressure.",
+      "lay": "Oh yeah, everyone in my family has high blood pressure. My mom had a heart attack. My brother had a heart attack. My sister had a heart attack.",
+      "source_quote": "Oh yeah, everyone in my family has high blood pressure. My mom had a heart attack. My brother had a heart attack. My sister had a heart attack."
+    },
+    {
+      "id": "no_other_family_conditions",
+      "category": "family history",
+      "clinical": "No other significant family medical conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "ideas, concerns, expectations",
+      "clinical": "No other symptoms reported.",
+      "lay": "No, I don't think so. It's just the difficulties with breathing and the swelling.",
+      "source_quote": "No, I don't think so. It's just the, the difficulties with breathing and the swelling."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "case_id": "RES0016",
+  "source_transcript": "data/fareez/transcripts/RES0016.txt",
+  "dropped_facts": [
+    "breathlessness_severity",
+    "breathlessness_triggers",
+    "cough_triggers",
+    "weight_loss"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pulmonary fibrosis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Not so well, I feel like I've been having worsening breathlessness and a cough.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting for two years.",
+      "lay": "I've been having a cough for two years now.",
+      "source_quote": "I feel like I've been having just worsening breathlessness and a cough for it's been going on for two years now."
+    },
+    {
+      "id": "breathlessness_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic breathlessness lasting for two years.",
+      "lay": "I've been having worsening breathlessness for two years now.",
+      "source_quote": "I feel like I've been having just worsening breathlessness and a cough for it's been going on for two years now."
+    },
+    {
+      "id": "breathlessness_character",
+      "category": "presenting complaint",
+      "clinical": "Inability to catch breath, difficulty taking a full breath.",
+      "lay": "I can't catch my breath and sometimes I just have trouble being able to take like a full breath.",
+      "source_quote": "It's I think it's more so just I can't catch my breath and sometimes I just have trouble being able to take like a full breath."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough without mucus or blood.",
+      "lay": "It's usually just a dry cough. I don't produce any mucus or blood.",
+      "source_quote": "It's usually just a dry cough. No, no I don't produce any mucus or blood."
+    },
+    {
+      "id": "breathlessness_exertion",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness occurs most of the time.",
+      "lay": "I feel short of breath most of the times.",
+      "source_quote": "I think it's, I feel short of breath most of the times."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No, I don't produce any mucus or blood.",
+      "source_quote": "No, I don't produce any mucus or blood."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, I haven't heard any kind of wheeziness at all.",
+      "source_quote": "No, I haven't heard any kind of wheeziness at all."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain, no no.",
+      "source_quote": "No chest pain, no no."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in arms or legs reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No. No allergies.",
+      "source_quote": "No. No allergies."
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "No recent illness reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, No.",
+      "source_quote": "No, No."
+    },
+    {
+      "id": "no_medical_investigations",
+      "category": "negatives",
+      "clinical": "No previous medical investigations for symptoms.",
+      "lay": "No, I've never really had this issue before, so no investigations.",
+      "source_quote": "No, I've never really had this issue before, so no investigations."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I do have high blood pressure.",
+      "source_quote": "I do have high blood pressure."
+    },
+    {
+      "id": "prostate_enlargement",
+      "category": "past medical history",
+      "clinical": "Enlarged prostate reported.",
+      "lay": "I think they said like my prostate is larger than normal.",
+      "source_quote": "I think they said like my prostate is larger than normal."
+    },
+    {
+      "id": "pneumonia_childhood",
+      "category": "past medical history",
+      "clinical": "History of pneumonia in childhood.",
+      "lay": "I think maybe as a child like I may have had like a pneumonia but nothing else.",
+      "source_quote": "I think maybe as a child like I may have had like a pneumonia but nothing else."
+    },
+    {
+      "id": "medication_ramipril",
+      "category": "medication",
+      "clinical": "Patient is on ramipril for high blood pressure.",
+      "lay": "Just ramipril for my high blood pressure.",
+      "source_quote": "Just ramipril for my high blood pressure."
+    },
+    {
+      "id": "medication_duration_ramipril",
+      "category": "medication",
+      "clinical": "On ramipril for more than 10 years.",
+      "lay": "I've been on that medication for more than 10 years.",
+      "source_quote": "For a pretty long time, I would say more than 10 years."
+    },
+    {
+      "id": "no_side_effects_ramipril",
+      "category": "negatives",
+      "clinical": "No side effects from ramipril reported.",
+      "lay": "No, and my blood pressure is pretty well controlled on that medication.",
+      "source_quote": "No, and my blood pressure is pretty well controlled on that medication."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "Yeah I got my shingles and my pneumonia vaccination everything like that.",
+      "source_quote": "Yeah I got my shingles and my pneumonia vaccination everything like that."
+    },
+    {
+      "id": "family_history_father",
+      "category": "family history",
+      "clinical": "Father had type 2 diabetes, strokes, heart attack, and bowel cancer.",
+      "lay": "My dad had quite a few problems. He had type 2 diabetes then he suffered from 2 strokes and then he also had a heart attack.",
+      "source_quote": "My dad had quite a few problems. He had type 2 diabetes then he suffered from 2 strokes and then he also had a heart attack."
+    },
+    {
+      "id": "family_history_mother",
+      "category": "family history",
+      "clinical": "Mother has type 2 diabetes, high blood pressure, hypothyroidism, and depression.",
+      "lay": "My mom is alive, but she suffered from Type 2 diabetes and high blood pressure as well.",
+      "source_quote": "My mom is alive, but she suffered from Type 2 diabetes and high blood pressure as well."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I live in an apartment by myself right now.",
+      "source_quote": "I live on an apartment and in apartment by myself right now."
+    },
+    {
+      "id": "difficulty_leaving_home",
+      "category": "social history",
+      "clinical": "Difficulty getting out of the house due to breathlessness.",
+      "lay": "I do find it difficult getting out of the house recently just because of my shortness of breath.",
+      "source_quote": "I do find it difficult getting out of the house recently just because of my shortness of breath."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Never smoked.",
+      "lay": "No, I've never smoked in my life.",
+      "source_quote": "No, I've never smoked in my life."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No no marijuana, no cocaine, nothing like that.",
+      "source_quote": "No no marijuana, no cocaine, nothing like that."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "No alcohol consumption reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_sickness_around",
+      "category": "negatives",
+      "clinical": "No one around the patient has been sick recently.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, No.",
+      "source_quote": "No, No."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Experiences night sweats a few times per week for the last couple of months.",
+      "lay": "Just a few times per week I would maybe have to take off my blanket sometimes I notice a lot of my sweat covering the bed sheets.",
+      "source_quote": "Just a few times per week I would maybe have to take off my blanket sometimes I notice a lot of my sweat covering the bed sheets."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Experiences fatigue, attributing it to aging.",
+      "lay": "I feel pretty tired sometimes, but I just thought it was because I'm getting older.",
+      "source_quote": "I feel pretty tired sometimes, but I just thought it was because I'm getting older."
+    }
+  ]
+}

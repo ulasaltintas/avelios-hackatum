@@ -1,0 +1,356 @@
+{
+  "case_id": "RES0190",
+  "source_transcript": "data/fareez/transcripts/RES0190.txt",
+  "dropped_facts": [
+    "sore_throat_duration",
+    "throat_exudate"
+  ],
+  "speaker": "patient",
+  "diagnosis": "group A strep pharyngitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've just been getting soreness in my throat for the past four days.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever for two days.",
+      "lay": "I also had a fever for the last two days as well.",
+      "source_quote": "I also had a fever for the last two days as well."
+    },
+    {
+      "id": "pain_with_solids",
+      "category": "presenting complaint",
+      "clinical": "Pain with swallowing solids.",
+      "lay": "Maybe a little bit with solids.",
+      "source_quote": "Uhm maybe a little bit with solids."
+    },
+    {
+      "id": "no_pain_with_liquids",
+      "category": "negatives",
+      "clinical": "No pain with swallowing liquids.",
+      "lay": "Not so much with liquids.",
+      "source_quote": "not so much with liquids."
+    },
+    {
+      "id": "throat_redness",
+      "category": "presenting complaint",
+      "clinical": "Noticed redness in the back of the mouth.",
+      "lay": "Yeah, I've noticed some redness.",
+      "source_quote": "Yeah, I've noticed some redness."
+    },
+    {
+      "id": "throat_swelling",
+      "category": "presenting complaint",
+      "clinical": "Noticed swelling in the back of the mouth.",
+      "lay": "Yeah, it definitely looks angry.",
+      "source_quote": "Yeah, it definitely looks angry."
+    },
+    {
+      "id": "neck_swelling",
+      "category": "presenting complaint",
+      "clinical": "Noticed swelling and lumps in the neck.",
+      "lay": "I feel kind of like some swelling and lumps.",
+      "source_quote": "I feel kind of like some swelling and lumps."
+    },
+    {
+      "id": "fever_with_chills",
+      "category": "presenting complaint",
+      "clinical": "Fever accompanied by chills.",
+      "lay": "Yeah, I've had chills.",
+      "source_quote": "Yeah, I've had chills."
+    },
+    {
+      "id": "fever_temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever measured at 38.4 degrees Celsius.",
+      "lay": "I think yesterday I took a temperature at night and it was 38.4 degrees Celsius.",
+      "source_quote": "I think yesterday I took a temperature at night and it was 38.4 degrees Celsius."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose_current",
+      "category": "negatives",
+      "clinical": "No current runny nose.",
+      "lay": "I'm not really having any cough or runny nose, it's just a sore throat.",
+      "source_quote": "I'm not really having any cough or runny nose, it's just a sore throat."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "past medical history",
+      "clinical": "Runny nose lasted for five days.",
+      "lay": "Last week I did have a little bit of a runny nose.",
+      "source_quote": "Last week I did have a little bit of a runny nose."
+    },
+    {
+      "id": "no_cough_current",
+      "category": "negatives",
+      "clinical": "No current cough reported.",
+      "lay": "No, no cough right now.",
+      "source_quote": "No, no cough right now."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes to sense of smell or taste.",
+      "lay": "No they've both been the same.",
+      "source_quote": "No they've both been the same."
+    },
+    {
+      "id": "no_loss_appetite",
+      "category": "negatives",
+      "clinical": "No loss of appetite reported.",
+      "lay": "My appetite's been pretty much the same.",
+      "source_quote": "My appetite's been pretty much the same."
+    },
+    {
+      "id": "no_sputum_cough",
+      "category": "negatives",
+      "clinical": "No sputum or blood coughed up.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_shortness_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, no shortness of breath.",
+      "source_quote": "No, no shortness of breath."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, no chest pain.",
+      "source_quote": "No, no chest pain."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "Ah no."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_joint_pain",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains reported.",
+      "lay": "No not that I know of.",
+      "source_quote": "Uh, no not that I know of."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_energy",
+      "category": "negatives",
+      "clinical": "No changes to energy levels reported.",
+      "lay": "I still feel like pretty energetic.",
+      "source_quote": "I still feel like pretty energetic."
+    },
+    {
+      "id": "no_past_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No past medical conditions reported.",
+      "lay": "I've been pretty healthy.",
+      "source_quote": "I've been pretty healthy."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "No regular medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yeah, as far as I know.",
+      "source_quote": "Yeah, as far as I know."
+    },
+    {
+      "id": "living_with_parents_brother",
+      "category": "social history",
+      "clinical": "Lives with parents and older brother.",
+      "lay": "I live with my parents right now in a house just in the city. And I also live with my older brother.",
+      "source_quote": "I live with my parents right now in a, in a house just in the city. And I also live with my older brother."
+    },
+    {
+      "id": "online_school",
+      "category": "social history",
+      "clinical": "Currently attending online school due to the pandemic.",
+      "lay": "Yeah, right now it's online school right now due to the pandemic.",
+      "source_quote": "Yeah, right now it's online school right now due to the pandemic."
+    },
+    {
+      "id": "brother_sick_recently",
+      "category": "family history",
+      "clinical": "Brother had similar sore throat symptoms two weeks ago.",
+      "lay": "My brother did have like similar sore throat symptoms, I think maybe two weeks ago.",
+      "source_quote": "My brother did have like similar sore throat symptoms, I think maybe two weeks ago."
+    },
+    {
+      "id": "brother_received_antibiotics",
+      "category": "family history",
+      "clinical": "Brother received antibiotics for his symptoms.",
+      "lay": "I think he got some antibiotics.",
+      "source_quote": "I think he got some antibiotics."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking_alcohol",
+      "category": "negatives",
+      "clinical": "No history of smoking or alcohol use.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "no_physical_emotional_violence",
+      "category": "negatives",
+      "clinical": "No concerns with physical or emotional violence at home.",
+      "lay": "I feel pretty safe. My parents are pretty caring and loving.",
+      "source_quote": "I feel pretty safe. My parents are pretty caring and loving."
+    },
+    {
+      "id": "not_sexually_active",
+      "category": "negatives",
+      "clinical": "Not sexually active.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_past_sexual_activity",
+      "category": "negatives",
+      "clinical": "Not sexually active in the past.",
+      "lay": "No, not at all.",
+      "source_quote": "No, not at all."
+    },
+    {
+      "id": "no_family_conditions",
+      "category": "family history",
+      "clinical": "No family history of heart, lung problems, or cancers.",
+      "lay": "My parents are pretty healthy.",
+      "source_quote": "Like my parents are pretty healthy."
+    },
+    {
+      "id": "school_adjustment",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Adjusting well to online school.",
+      "lay": "School is going pretty well, no real issues.",
+      "source_quote": "School is going pretty well, no real issues."
+    }
+  ]
+}

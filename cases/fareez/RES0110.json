@@ -1,0 +1,228 @@
+{
+  "case_id": "RES0110",
+  "source_transcript": "data/fareez/transcripts/RES0110.txt",
+  "dropped_facts": [
+    "fever_onset",
+    "no_diarrhea",
+    "no_joint_pain",
+    "no_swelling",
+    "no_asthma",
+    "no_copd",
+    "no_heart_problems"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had this cough and some shortness of breath.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is approximately one week.",
+      "lay": "I've had this cough for the past week or so.",
+      "source_quote": "I've had this cough um and some shortness of breath."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath is approximately one week.",
+      "lay": "I've had some shortness of breath for the past week.",
+      "source_quote": "I've had this cough um and some shortness of breath."
+    },
+    {
+      "id": "shortness_of_breath_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of shortness of breath varies; worsens with exertion.",
+      "lay": "Sometimes it's not so bad, some other times it's really bad.",
+      "source_quote": "Uh it's been sometimes it's not so bad, some other times it's really bad."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath was about one week ago.",
+      "lay": "I think the shortness of breath started about a week ago.",
+      "source_quote": "I've had this cough um and some shortness of breath."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Initially a dry cough, now productive with yellow phlegm.",
+      "lay": "It was a dry cough at first, but now I'm seeing some phlegm and it looks kind of yellow.",
+      "source_quote": "Um it was it was a dry cough at first, but now I'm seeing some phlegm um and it looks kind of yellow."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over time.",
+      "lay": "It's gotten worse.",
+      "source_quote": "Um it's it's gotten worse."
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measured temperature was 38.5 degrees Celsius.",
+      "lay": "I checked my temperature and it was like 38.5 this morning.",
+      "source_quote": "Um I did I it was like 38.5 this morning."
+    },
+    {
+      "id": "confusion_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of confusion was approximately one day ago.",
+      "lay": "That started about yesterday morning.",
+      "source_quote": "That started about um, I think like yesterday morning."
+    },
+    {
+      "id": "confusion_character",
+      "category": "presenting complaint",
+      "clinical": "Experiencing difficulty concentrating and occasional confusion.",
+      "lay": "I just feel fuzzy like I can't concentrate on things as much as I used to be able to.",
+      "source_quote": "I just feel fuzzy like I can't concentrate on things as much as I used to be able to."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Experiencing a runny nose with yellow discharge.",
+      "lay": "I have a little bit of a runny nose.",
+      "source_quote": "Um a little bit of a runny nose, yeah."
+    },
+    {
+      "id": "phlegm_color",
+      "category": "presenting complaint",
+      "clinical": "Phlegm is yellow in color.",
+      "lay": "It looks kind of yellow.",
+      "source_quote": "and it looks kind of yellow."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain was approximately one week ago.",
+      "lay": "That started about the same time as my shortness of breath.",
+      "source_quote": "That started about the same time as my shortness of breath."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is central and occurs with deep breathing.",
+      "lay": "It hurts when I try to take a deep breath in.",
+      "source_quote": "Yeah, it hurt hurts when I try to take a deep breath in."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Experiencing fatigue over the past week.",
+      "lay": "I've been feeling tired.",
+      "source_quote": "Yeah, I've been feeling tired."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "I have no headache.",
+      "source_quote": "Um no, no headache."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I have no nausea or vomiting.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "I don't think I have any allergies.",
+      "source_quote": "Uh no, I don't think so."
+    },
+    {
+      "id": "dvt_history",
+      "category": "past medical history",
+      "clinical": "History of DVT two years ago.",
+      "lay": "I had a DVT two years ago.",
+      "source_quote": "Um sure I had a DVT uh two years ago."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes, currently on insulin.",
+      "lay": "I have diabetes, for which I am on insulin.",
+      "source_quote": "I have diabetes, for which I am on insulin."
+    },
+    {
+      "id": "hypothyroid",
+      "category": "past medical history",
+      "clinical": "History of hypothyroidism.",
+      "lay": "I have hypothyroid.",
+      "source_quote": "And I have hypothyroid."
+    },
+    {
+      "id": "insulin_medication",
+      "category": "medication",
+      "clinical": "Currently taking insulin.",
+      "lay": "I'm on insulin.",
+      "source_quote": "I am on insulin."
+    },
+    {
+      "id": "synthroid_medication",
+      "category": "medication",
+      "clinical": "Currently taking Synthroid.",
+      "lay": "I'm on Synthroid.",
+      "source_quote": "I'm on Synthroid."
+    },
+    {
+      "id": "aspirin_medication",
+      "category": "medication",
+      "clinical": "Currently taking baby aspirin.",
+      "lay": "I'm on aspirin as well, like baby aspirin.",
+      "source_quote": "I'm on aspirin as well, like baby aspirin."
+    },
+    {
+      "id": "calcium_vitamin_d",
+      "category": "medication",
+      "clinical": "Taking calcium and vitamin D supplements.",
+      "lay": "I'm taking some calcium, vitamin D.",
+      "source_quote": "Just some um calcium, vitamin D."
+    },
+    {
+      "id": "living_with_husband",
+      "category": "social history",
+      "clinical": "Lives with husband.",
+      "lay": "I live with my husband.",
+      "source_quote": "Um I live with my husband."
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "No pets in the household.",
+      "lay": "We don't have any pets or animals.",
+      "source_quote": "Uh no, we don't have any pets or animals."
+    },
+    {
+      "id": "independent",
+      "category": "social history",
+      "clinical": "Patient is independent in daily activities.",
+      "lay": "I am pretty independent.",
+      "source_quote": "Uh no, I am pretty independent."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel due to Covid concerns.",
+      "lay": "I've been trying to stay at home because of Covid.",
+      "source_quote": "No, I've been trying to stay at home because of Covid."
+    },
+    {
+      "id": "laundromat_exposure",
+      "category": "social history",
+      "clinical": "Possible exposure to illness at laundromat.",
+      "lay": "We do laundry at a laundromat.",
+      "source_quote": "Um I mean we we do laundry at a laundromat."
+    }
+  ]
+}

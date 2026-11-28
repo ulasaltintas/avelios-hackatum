@@ -1,0 +1,223 @@
+{
+  "case_id": "RES0081",
+  "source_transcript": "data/fareez/transcripts/RES0081.txt",
+  "dropped_facts": [
+    "no_hemoptysis",
+    "no_sore_throat",
+    "no_chest_pain",
+    "no_abdominal_pain",
+    "no_nausea_vomiting",
+    "no_urinary_problems",
+    "no_diarrhea_constipation",
+    "no_skin_changes",
+    "no_muscle_aches",
+    "cold_air_triggers",
+    "no_allergies",
+    "last_asthma_exacerbation",
+    "no_hospitalization_asthma",
+    "no_previous_surgeries",
+    "no_growth_concerns",
+    "no_sick_contacts_home",
+    "no_sick_contacts_other_places",
+    "no_recent_travel",
+    "no_pets",
+    "no_family_lung_conditions",
+    "no_congenital_diseases_family",
+    "no_genetic_diseases_family",
+    "no_cystic_fibrosis_family"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Dave",
+    "age": "5 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi, my son Dave has his asthma has been really bad over the past few days.",
+  "facts": [
+    {
+      "id": "asthma_exacerbation_duration",
+      "category": "presenting complaint",
+      "clinical": "Recent worsening of asthma symptoms.",
+      "lay": "His asthma has been really bad over the past few days.",
+      "source_quote": "my son Dave who's 5 years old, who comes to the clinic quite often, has uh, his asthma has been really bad over the past few days."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Audible wheezing noted.",
+      "lay": "He's just having this wheezing that just doesn't go away.",
+      "source_quote": "he's just having this wheezing that just doesn't go away, like, I can actually hear it, it's frightening."
+    },
+    {
+      "id": "difficulty_sleeping",
+      "category": "presenting complaint",
+      "clinical": "Difficulty falling asleep due to respiratory distress.",
+      "lay": "He's having difficulties falling asleep.",
+      "source_quote": "he's having difficulties falling asleep."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability noted.",
+      "lay": "He's just been very irritable.",
+      "source_quote": "he's just been very irritable."
+    },
+    {
+      "id": "school_absence",
+      "category": "presenting complaint",
+      "clinical": "Missed school due to illness.",
+      "lay": "He didn't go to school yesterday.",
+      "source_quote": "he didn't go to school yesterday."
+    },
+    {
+      "id": "poor_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite noted.",
+      "lay": "He's not eating well either.",
+      "source_quote": "he's not eating well either."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Reported shortness of breath.",
+      "lay": "He said that he was having some difficulty breathing.",
+      "source_quote": "he said that he was having some difficulty breathing."
+    },
+    {
+      "id": "breathlessness_when_eating",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness during meals.",
+      "lay": "He gets a little bit breathless when he's eating.",
+      "source_quote": "he just gets a little bit breathless when he's eating."
+    },
+    {
+      "id": "breathlessness_when_crying",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness noted when crying.",
+      "lay": "He gets a little bit breathless when he's crying.",
+      "source_quote": "he gets a little bit breathless when he's crying."
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Cough present.",
+      "lay": "Yeah he does have a cough.",
+      "source_quote": "Yeah he does, he does have a cough, yeah."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started two days ago.",
+      "lay": "I want to say about two days ago.",
+      "source_quote": "I want to say about two days ago."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production noted.",
+      "lay": "He hasn't been bringing up any sputum.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough_progression",
+      "category": "presenting complaint",
+      "clinical": "Cough has remained unchanged.",
+      "lay": "It's been the same.",
+      "source_quote": "It's been the same."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge noted.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "trigger_exposure_outside",
+      "category": "presenting complaint",
+      "clinical": "Possible trigger exposure to outdoor elements.",
+      "lay": "He did go outside to play with his brother.",
+      "source_quote": "Yeah, you know, if I think about it, he did go outside to play with his brother."
+    },
+    {
+      "id": "trigger_cold_weather",
+      "category": "presenting complaint",
+      "clinical": "Cold weather noted as a trigger.",
+      "lay": "It was a very windy, little bit chilly too.",
+      "source_quote": "Yeah, it was a very windy, little bit chilly too."
+    },
+    {
+      "id": "exercise_triggers",
+      "category": "presenting complaint",
+      "clinical": "Exercise may exacerbate symptoms.",
+      "lay": "Exercise does make it worse sometimes.",
+      "source_quote": "exercise does make it worse sometimes."
+    },
+    {
+      "id": "inhaler_use_frequency",
+      "category": "medication",
+      "clinical": "Inhaler used frequently over the past days.",
+      "lay": "We used his blue inhaler about five times yesterday, and another two or three times earlier today.",
+      "source_quote": "Yeah, we used his blue inhaler about five times yesterday, and another two or three times earlier today."
+    },
+    {
+      "id": "no_spacer_used",
+      "category": "negatives",
+      "clinical": "No spacer used with inhaler.",
+      "lay": "No we don't. I have to go get that and learn how to use it.",
+      "source_quote": "Uhm, no we don't."
+    },
+    {
+      "id": "daily_steroid_inhaler",
+      "category": "medication",
+      "clinical": "Uses a daily steroid inhaler.",
+      "lay": "Yeah, yeah the one that he uses, I think the orange one.",
+      "source_quote": "Yeah, yeah the one that he uses, I think the orange one."
+    },
+    {
+      "id": "past_medical_history_asthma",
+      "category": "past medical history",
+      "clinical": "History of asthma diagnosed.",
+      "lay": "Just the dermatitis and asthma?",
+      "source_quote": "Just the dermatitis and asthma?"
+    },
+    {
+      "id": "normal_birth_history",
+      "category": "past medical history",
+      "clinical": "Normal birth history with no complications.",
+      "lay": "Oh no, everything was normal. He was born via vaginal delivery and no complications.",
+      "source_quote": "Oh no, everything was normal. He was born via vaginal delivery and no complications."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with mother, father, and older brother.",
+      "lay": "He lives with me, his dad and his brother who is 2 years older.",
+      "source_quote": "Yeah, so he lives with me, his dad and his brother who is 2 years older."
+    },
+    {
+      "id": "no_carpets",
+      "category": "negatives",
+      "clinical": "No carpets or curtains in the home.",
+      "lay": "No, we got all those removed when he had his big exacerbation last year.",
+      "source_quote": "No, we got all those removed when he had his big exacerbation last year."
+    },
+    {
+      "id": "husband_smokes_outside",
+      "category": "social history",
+      "clinical": "Husband smokes but not in front of children.",
+      "lay": "My husband smokes, but he smokes outside, he never smokes in front of the kids.",
+      "source_quote": "Uhm, my husband smokes, but he smokes outside, he never smokes in front of the kids."
+    },
+    {
+      "id": "concern_about_asthma_attack",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concern about potential asthma attack.",
+      "lay": "I'm just worried that he's going to have a big asthma attack like last year.",
+      "source_quote": "I'm just worried that he's going to have a big asthma attack like last year."
+    }
+  ]
+}

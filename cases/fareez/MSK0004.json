@@ -1,0 +1,220 @@
+{
+  "case_id": "MSK0004",
+  "source_transcript": "data/fareez/transcripts/MSK0004.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "ankle sprain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "software engineer"
+  },
+  "opening_line": "Hi there, I've just twisted my ankle and it really hurts.",
+  "facts": [
+    {
+      "id": "ankle_injury_onset",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred yesterday.",
+      "lay": "It was just yesterday that it happened.",
+      "source_quote": "Yeah it was just just yesterday that it happened."
+    },
+    {
+      "id": "ankle_injury_mechanism",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred while running and twisting the ankle inwards.",
+      "lay": "I think I stepped on something and I feel like I inverted my ankle.",
+      "source_quote": "I think I stepped on something and it it really hurts."
+    },
+    {
+      "id": "ankle_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is described as dull and achy.",
+      "lay": "It's a dull and achy pain.",
+      "source_quote": "Dull and achy."
+    },
+    {
+      "id": "ankle_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain is located on the right side of the right ankle.",
+      "lay": "It hurts on the right side of the right ankle.",
+      "source_quote": "Yeah, exactly."
+    },
+    {
+      "id": "ankle_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has been constant since the injury.",
+      "lay": "The pain really started a few hours later and has been pretty much constant ever since.",
+      "source_quote": "It was a bit painful, but the pain really started a few hours later and has been pretty much constant ever since."
+    },
+    {
+      "id": "ankle_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain radiates to the sole of the foot.",
+      "lay": "I can kind of feel it around on the sole of my foot as well.",
+      "source_quote": "I can kind of feel it around on the the sole of my foot as well, but mostly on the outside though."
+    },
+    {
+      "id": "ankle_pain_aggravation",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with movement or weight-bearing.",
+      "lay": "It gets worse if I move my ankle or if I'm standing on it.",
+      "source_quote": "It gets worse really to if if I move my ankle or if I'm standing on it."
+    },
+    {
+      "id": "ankle_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Pain improves with rest.",
+      "lay": "It gets better if I rest and avoid moving it.",
+      "source_quote": "Just if I rest and avoid moving it."
+    },
+    {
+      "id": "ankle_swelling",
+      "category": "negatives",
+      "clinical": "No swelling observed.",
+      "lay": "I haven't really noticed any swelling.",
+      "source_quote": "Yeah, no skin changes and no swelling."
+    },
+    {
+      "id": "ankle_bruising",
+      "category": "negatives",
+      "clinical": "No bruising observed.",
+      "lay": "I haven't really noticed any skin changes.",
+      "source_quote": "Yeah, no skin changes and no swelling."
+    },
+    {
+      "id": "ankle_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes observed.",
+      "lay": "I haven't really noticed any skin changes.",
+      "source_quote": "Yeah, no skin changes and no swelling."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "joint_pain_other",
+      "category": "negatives",
+      "clinical": "No pain in other joints reported.",
+      "lay": "No, just my right ankle.",
+      "source_quote": "No, just my my right ankle."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "negatives",
+      "clinical": "No appetite changes reported.",
+      "lay": "No, I've been just training for this race coming up.",
+      "source_quote": "No, I've been I've been just training for this race coming up."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No weight changes reported.",
+      "lay": "My weight has been relatively stable.",
+      "source_quote": "my weight has been relatively stable."
+    },
+    {
+      "id": "numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "No numbness or tingling.",
+      "source_quote": "No numbness or tingling and no muscle weakness either."
+    },
+    {
+      "id": "tingling",
+      "category": "negatives",
+      "clinical": "No tingling reported.",
+      "lay": "No numbness or tingling.",
+      "source_quote": "No numbness or tingling and no muscle weakness either."
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No numbness or tingling and no muscle weakness either.",
+      "source_quote": "No numbness or tingling and no muscle weakness either."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Had diarrhea a few months ago treated with fluoroquinolone.",
+      "lay": "I had diarrhea a few months ago and I was given a fluoroquinolone as an antibiotic.",
+      "source_quote": "I'm uh, I had diarrhea a few months ago and I was given a fluoroquinolone as an antibiotic."
+    },
+    {
+      "id": "current_medications",
+      "category": "medication",
+      "clinical": "Currently taking Vitamin D and other vitamins.",
+      "lay": "I take a Vitamin D and some other vitamins too.",
+      "source_quote": "I I take a Vitamin D and some other vitamins too."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No allergies, no.",
+      "source_quote": "No allergies, no."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_arthritis",
+      "category": "family history",
+      "clinical": "Family history of osteoarthritis and gout.",
+      "lay": "My grandparents have arthritis, and my dad had gout before.",
+      "source_quote": "My grandparents have arthritis, so and my like my dad had had gout before."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Currently living alone in an apartment.",
+      "lay": "Right now I'm actually just living alone in an apartment.",
+      "source_quote": "Right now I'm actually just living alone in a in an apartment."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No, I've never used anything like that in the past.",
+      "source_quote": "No, I've never used anything like that in the past."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Rare alcohol use, approximately once every couple of months.",
+      "lay": "Uh rarely I'll have maybe a glass of wine like once every couple of months.",
+      "source_quote": "Uh rarely I'll have maybe a glass of wine like once every couple of months."
+    }
+  ]
+}

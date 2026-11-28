@@ -1,0 +1,325 @@
+{
+  "case_id": "RES0018",
+  "source_transcript": "data/fareez/transcripts/RES0018.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "engineer"
+  },
+  "opening_line": "I've just been having this cough over the last few days.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started a few days ago.",
+      "lay": "The cough started a few days ago.",
+      "source_quote": "I've just been having this this cough over the last few days."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry, no phlegm production.",
+      "lay": "It's been pretty much like a dry cough.",
+      "source_quote": "No, not really. It's been pretty much like a dry cough."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for at least 2 days.",
+      "lay": "It's been getting worse, more frequent.",
+      "source_quote": "It's been getting worse, more frequent."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough is frequent and persistent.",
+      "lay": "Just it's been pretty nonstop.",
+      "source_quote": "Pretty much, at least for the last few days. Just it's been pretty nonstop."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse over the last few days.",
+      "lay": "It's been getting worse.",
+      "source_quote": "OK and uh, the cough has been been getting worse."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiencing shortness of breath, especially at night.",
+      "lay": "I thought that I had some shortness of breath as well.",
+      "source_quote": "I did just just last night, actually. I thought that I had some shortness of breath as well."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurred while laying down at night.",
+      "lay": "I was actually just laying down and I was sleeping and I just noticed that I couldn't really take deep breaths.",
+      "source_quote": "I was actually just laying down and I was sleeping and I just noticed that I couldn't really take deep breaths."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Experiencing chills at night.",
+      "lay": "I just had like chills over the last two nights.",
+      "source_quote": "I just had like chills over the last two nights."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Feeling fatigued and sick, similar to flu symptoms.",
+      "lay": "I just feel completely just sick like what it feels like I have the flu or something and I just feel really tired too.",
+      "source_quote": "Yeah, I just feel completely just sick like what it feels like I have the flu or something and I just feel really tired too."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "presenting complaint",
+      "clinical": "Experiencing loss of taste.",
+      "lay": "I can't really taste my food.",
+      "source_quote": "I definitely notice I can't really taste my food."
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "No phlegm production noted.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, no wheezing.",
+      "source_quote": "No, no wheezing."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, no chest pain.",
+      "source_quote": "No, no chest pain."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "No episodes of fainting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No abdominal pains.",
+      "source_quote": "No abdominal pains."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "No, it's pretty regular.",
+      "source_quote": "No, it's pretty regular."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle or joint aches reported.",
+      "lay": "No, nothing like that, just feeling tired.",
+      "source_quote": "No, nothing like that, just feeling tired."
+    },
+    {
+      "id": "no_changes_to_vision",
+      "category": "negatives",
+      "clinical": "No changes to vision reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_to_voice",
+      "category": "negatives",
+      "clinical": "No changes to voice reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported, mild nausea present.",
+      "lay": "I haven't vomited.",
+      "source_quote": "I haven't vomited."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No prior medical conditions reported.",
+      "lay": "No, I've been pretty lucky. No medical conditions.",
+      "source_quote": "No, I've been pretty lucky. No medical conditions."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "No regular medications taken.",
+      "lay": "I don't even take any medications either.",
+      "source_quote": "I don't even take any medications either."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies reported.",
+      "lay": "Not that I know.",
+      "source_quote": "Not that I know."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "past medical history",
+      "clinical": "No prior surgeries reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives in a townhouse with wife and two children.",
+      "lay": "I just live in a townhouse with my wife and two children.",
+      "source_quote": "Oh yeah, so I just live in a townhouse with my wife and two children."
+    },
+    {
+      "id": "work_absence",
+      "category": "social history",
+      "clinical": "Missed work due to illness.",
+      "lay": "Yeah, I actually didn't go to work yesterday, just felt terrible yesterday.",
+      "source_quote": "Yeah, I actually didn't go to work yesterday, just felt terrible yesterday."
+    },
+    {
+      "id": "family_symptoms",
+      "category": "negatives",
+      "clinical": "Family members do not have symptoms.",
+      "lay": "They're actually completely fine now.",
+      "source_quote": "They're actually completely fine now."
+    },
+    {
+      "id": "coworker_symptoms",
+      "category": "social history",
+      "clinical": "Coworker had symptoms last week.",
+      "lay": "One of my coworkers was coughing just last week.",
+      "source_quote": "One of my coworkers was coughing just last week."
+    },
+    {
+      "id": "no_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "rare_alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol rarely, a couple of times a month.",
+      "lay": "Just rarely, maybe a couple times a month.",
+      "source_quote": "Just rarely, maybe a couple times a month."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Currently sexually active with wife.",
+      "lay": "Yep.",
+      "source_quote": "Yep."
+    },
+    {
+      "id": "no_other_partners",
+      "category": "social history",
+      "clinical": "No other sexual partners reported.",
+      "lay": "Just my wife, no other sexual partners.",
+      "source_quote": "Just my wife, no other sexual partners."
+    },
+    {
+      "id": "no_stis",
+      "category": "negatives",
+      "clinical": "No history of sexually transmitted infections.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_family_symptoms",
+      "category": "negatives",
+      "clinical": "No family history of similar symptoms.",
+      "lay": "No, not really. Not nothing like this.",
+      "source_quote": "No, not really. Not nothing like this."
+    },
+    {
+      "id": "no_family_heart_strokes",
+      "category": "negatives",
+      "clinical": "No family history of heart attacks or strokes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_cancer_history",
+      "category": "family history",
+      "clinical": "Aunt had breast cancer.",
+      "lay": "I think I've had an aunt who had breast cancer but nothing else.",
+      "source_quote": "I think I've had an aunt who had breast cancer but nothing else."
+    }
+  ]
+}

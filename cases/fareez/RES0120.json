@@ -1,0 +1,311 @@
+{
+  "case_id": "RES0120",
+  "source_transcript": "data/fareez/transcripts/RES0120.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling very unwell for the past four days.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "The shortness of breath started first.",
+      "source_quote": "So, what started first? So, I would say the shortness of breath started first."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath is four days.",
+      "lay": "It's been going on for the past four days.",
+      "source_quote": "Um, it's been going on for the past four days."
+    },
+    {
+      "id": "chills_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chills.",
+      "lay": "I started having these chills.",
+      "source_quote": "I started having these chills."
+    },
+    {
+      "id": "chills_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chills is three days.",
+      "lay": "They've been going on for the past three days.",
+      "source_quote": "They've been going on for the past three days."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "Now my chest hurts.",
+      "source_quote": "and now my chest hurts."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain is four days.",
+      "lay": "It's been going on for the past four days.",
+      "source_quote": "It's been going on for the past four days."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain is sharp.",
+      "lay": "It's a sharp pain when I try to take a deep breath in.",
+      "source_quote": "Um, it's a, it's, it's like a, I don't know. I guess it's a sharp pain when I try to take a deep breath in."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain is central chest wall.",
+      "lay": "It's mostly like centre of my chest.",
+      "source_quote": "Um, it's mostly like centre of my chest."
+    },
+    {
+      "id": "chest_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is triggered by deep breaths.",
+      "lay": "It's definitely when I take a deep breath in.",
+      "source_quote": "Yes, it's definitely when I take a deep breath in."
+    },
+    {
+      "id": "chest_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is relieved by expiration.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "symptoms_constant",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are constant.",
+      "lay": "They're pretty constant.",
+      "source_quote": "Um, they're pretty constant."
+    },
+    {
+      "id": "symptoms_worsening",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are not worsening.",
+      "lay": "It's not getting worse, it was just bad to start with and it's still bad.",
+      "source_quote": "Uh, no it's not getting worse, it was just bad to start with and it's still bad."
+    },
+    {
+      "id": "sitting_forward_relief",
+      "category": "presenting complaint",
+      "clinical": "Sitting forward helps relieve symptoms.",
+      "lay": "I guess sitting forward helps.",
+      "source_quote": "Um I guess sitting forward helps."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of a slight runny nose.",
+      "lay": "Maybe like a slight runny nose, yeah.",
+      "source_quote": "Uh maybe like a slight runny nose, yeah."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough present.",
+      "lay": "No cough.",
+      "source_quote": "No cough."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting episodes.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in legs or hands.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No confirmed fever.",
+      "lay": "I haven't actually taken my temperature, so I'm not too sure about if I actually have a fever.",
+      "source_quote": "I haven't actually taken my temperature, so I'm not too sure about if I actually have a fever."
+    },
+    {
+      "id": "no_heart_racing",
+      "category": "negatives",
+      "clinical": "No heart racing.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_appetite",
+      "category": "negatives",
+      "clinical": "No changes in appetite.",
+      "lay": "Uh, no.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_urinary_pattern",
+      "category": "negatives",
+      "clinical": "No changes in urinary pattern.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes diagnosed 10 years ago.",
+      "lay": "I was diagnosed with diabetes about 10 years ago.",
+      "source_quote": "I was diagnosed about 10 years ago."
+    },
+    {
+      "id": "past_medical_history_high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I was diagnosed with high blood pressure.",
+      "source_quote": "Um I was diagnosed with diabetes, um high blood pressure and high cholesterol."
+    },
+    {
+      "id": "past_medical_history_high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I was diagnosed with high cholesterol.",
+      "source_quote": "Um I was diagnosed with diabetes, um high blood pressure and high cholesterol."
+    },
+    {
+      "id": "medication_insulin",
+      "category": "medication",
+      "clinical": "Takes insulin for diabetes.",
+      "lay": "For the diabetes I take insulin.",
+      "source_quote": "So I take, so, for the diabetes I take insulin."
+    },
+    {
+      "id": "medication_ramipril",
+      "category": "medication",
+      "clinical": "Takes ramipril for high blood pressure.",
+      "lay": "For the high blood pressure I take ramipril.",
+      "source_quote": "For the high blood pressure I take ramipril."
+    },
+    {
+      "id": "medication_rosuvastatin",
+      "category": "medication",
+      "clinical": "Takes rosuvastatin for high cholesterol.",
+      "lay": "For the high cholesterol I take rosuvastatin.",
+      "source_quote": "For the high cholesterol I take rosuvastatin."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_cholecystectomy",
+      "category": "past medical history",
+      "clinical": "History of cholecystectomy 12 years ago.",
+      "lay": "I had a cholecystectomy about, oh gosh, it's like, 12 years ago.",
+      "source_quote": "Uh, I had a cholecystectomy about, oh gosh, it's like, 12 years ago."
+    },
+    {
+      "id": "no_family_history",
+      "category": "family history",
+      "clinical": "No family history of lung or heart conditions or cancers.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with husband in a condo.",
+      "lay": "I live with my husband, um in a condo.",
+      "source_quote": "I live with my husband, um in a condo."
+    },
+    {
+      "id": "retired",
+      "category": "social history",
+      "clinical": "Patient is retired.",
+      "lay": "No I, no I'm retired.",
+      "source_quote": "No I, no I'm retired."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Former smoker, quit 20 years ago.",
+      "lay": "I used to, but not anymore.",
+      "source_quote": "Um I used to, but not anymore."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smoked for 25 years, about a pack a day.",
+      "lay": "I smoked for about 25 years. I smoked about a pack a day.",
+      "source_quote": "Uh, so I stopped about 20 years back. I smoked for about 25 years. I smoked about a pack a day."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No use of recreational drugs.",
+      "lay": "Um, I don't, no.",
+      "source_quote": "Um, I don't, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, a glass of wine.",
+      "lay": "I'll have a glass of wine here and there.",
+      "source_quote": "I, I'll have a glass of wine here and there."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "social history",
+      "clinical": "Recent exposure to sick contacts at grocery store.",
+      "lay": "I guess when I went to the grocery store the other day and there were people coughing around me.",
+      "source_quote": "Uh, I guess when I went to the grocery store the other day and there were people coughing around me."
+    },
+    {
+      "id": "mask_use",
+      "category": "social history",
+      "clinical": "Everyone was wearing masks during exposure.",
+      "lay": "Yeah, everyone was wearing a mask.",
+      "source_quote": "Yeah, everyone was wearing a mask."
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "case_id": "MSK0049",
+  "source_transcript": "data/fareez/transcripts/MSK0049.txt",
+  "dropped_facts": [
+    "no_loss_of_appetite",
+    "high_blood_pressure",
+    "high_cholesterol"
+  ],
+  "speaker": "patient",
+  "diagnosis": "osteoarthritis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having some pain in my left knee for the past two months.",
+  "facts": [
+    {
+      "id": "left_knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of knee pain for two months.",
+      "lay": "I've been having some pain in my left knee for the past two months.",
+      "source_quote": "I've been having some pain in my left knee for the past two months."
+    },
+    {
+      "id": "left_knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as dull but can be sharp.",
+      "lay": "It feels like a dull kind of pain, but it can be sharp.",
+      "source_quote": "It feels, it feels uh, I guess most of the time it's like it's like a dull kind of pain, but it can be sharp."
+    },
+    {
+      "id": "left_knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain rated as 7 out of 10.",
+      "lay": "I would give it maybe uh 7.",
+      "source_quote": "I would give it maybe uh 7."
+    },
+    {
+      "id": "left_knee_stiffness_morning",
+      "category": "presenting complaint",
+      "clinical": "Stiffness in the left knee in the morning.",
+      "lay": "That joint feels stiff when I first wake up in the morning.",
+      "source_quote": "when I first wake up in the morning, that joint feels stiff."
+    },
+    {
+      "id": "left_knee_stiffness_duration",
+      "category": "presenting complaint",
+      "clinical": "Stiffness lasts for 15 to 30 minutes in the morning.",
+      "lay": "The stiffness goes away in like yeah 15 to 30 minutes.",
+      "source_quote": "The stiffness goes away in like yeah 15 to 30 minutes."
+    },
+    {
+      "id": "left_knee_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with a lot of activity.",
+      "lay": "Just with a lot of activity it gets worse.",
+      "source_quote": "Just with a lot of activity it gets worse."
+    },
+    {
+      "id": "left_knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Slight swelling in the left knee compared to the right knee.",
+      "lay": "It appears slightly more swollen than my right knee.",
+      "source_quote": "it appears slightly more swollen than my right knee."
+    },
+    {
+      "id": "no_previous_knee_injury",
+      "category": "negatives",
+      "clinical": "No previous injuries to the knee.",
+      "lay": "No, not that I can think of.",
+      "source_quote": "No, not that I can think of."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss, only weight gain.",
+      "lay": "Uh no, weight gain.",
+      "source_quote": "Uh no, weight gain."
+    },
+    {
+      "id": "weight_gain_amount",
+      "category": "presenting complaint",
+      "clinical": "Weight gain of about 20 pounds over the past six months.",
+      "lay": "I've gained about 20 pounds over the past six months.",
+      "source_quote": "I'd say I've gained about 20 pounds."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "Uh, no night sweats.",
+      "source_quote": "Uh, no night sweats."
+    },
+    {
+      "id": "no_changes_in_vision_or_hearing",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_smell_or_taste",
+      "category": "negatives",
+      "clinical": "No changes to sense of smell or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose_or_sore_throat",
+      "category": "negatives",
+      "clinical": "No runny nose or sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_cough_or_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No cough or shortness of breath.",
+      "lay": "Uh no nothing like that.",
+      "source_quote": "Uh no nothing like that."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_chest_pain_or_palpitations",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_lightheadedness_or_dizziness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_or_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Uh no urinary problems.",
+      "source_quote": "Uh no urinary problems."
+    },
+    {
+      "id": "no_changes_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of diabetes.",
+      "lay": "I have um diabetes.",
+      "source_quote": "Um I have um diabetes."
+    },
+    {
+      "id": "overweight",
+      "category": "past medical history",
+      "clinical": "Patient is overweight.",
+      "lay": "I'm overweight.",
+      "source_quote": "I'm overweight."
+    },
+    {
+      "id": "insulin_medication",
+      "category": "medication",
+      "clinical": "Patient takes insulin for diabetes.",
+      "lay": "I'm on insulin for diabetes.",
+      "source_quote": "I'm on insulin for diabetes."
+    },
+    {
+      "id": "ramipril_medication",
+      "category": "medication",
+      "clinical": "Patient takes Ramipril for high blood pressure.",
+      "lay": "I'm on Ramipril for high blood pressure.",
+      "source_quote": "I'm on Ramipril for high blood pressure."
+    },
+    {
+      "id": "statin_medication",
+      "category": "medication",
+      "clinical": "Patient takes a statin for high cholesterol.",
+      "lay": "I'm also on a statin for the cholesterol.",
+      "source_quote": "I'm also on a statin for the cholesterol."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_with_husband",
+      "category": "social history",
+      "clinical": "Patient lives with husband.",
+      "lay": "I live with my husband in a house downtown.",
+      "source_quote": "I live with my husband in a house downtown."
+    },
+    {
+      "id": "retired",
+      "category": "social history",
+      "clinical": "Patient is retired.",
+      "lay": "I retired early.",
+      "source_quote": "I retired early."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol, approximately 7 drinks per week.",
+      "lay": "I'll have a glass of wine every night.",
+      "source_quote": "I'll have a glass of wine every night."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "Uh no, I don't.",
+      "source_quote": "Uh no, I don't."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_musculoskeletal_conditions",
+      "category": "negatives",
+      "clinical": "No known family history of musculoskeletal issues.",
+      "lay": "Uhm no musculoskeletal issues uh that, I know.",
+      "source_quote": "Uhm no musculoskeletal issues uh that, I know."
+    },
+    {
+      "id": "family_diabetes_history",
+      "category": "family history",
+      "clinical": "Diabetes runs in the family.",
+      "lay": "I know diabetes runs in the family.",
+      "source_quote": "I know diabetes runs in the family."
+    }
+  ]
+}

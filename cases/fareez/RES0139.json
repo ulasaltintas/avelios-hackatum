@@ -1,0 +1,313 @@
+{
+  "case_id": "RES0139",
+  "source_transcript": "data/fareez/transcripts/RES0139.txt",
+  "dropped_facts": [
+    "smoking_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory tract infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "lawyer"
+  },
+  "opening_line": "I've had this cough for the past two weeks and it's just not going away.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is two weeks.",
+      "lay": "I've had this cough for the past two weeks.",
+      "source_quote": "I've had this cough for the past two weeks."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "The cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough."
+    },
+    {
+      "id": "cough_constant",
+      "category": "presenting complaint",
+      "clinical": "The cough is constant throughout the day.",
+      "lay": "It's there throughout the day.",
+      "source_quote": "It's there throughout the day."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "The cough comes on by itself.",
+      "lay": "It comes on by itself.",
+      "source_quote": "It comes on by itself."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "I'm not bringing up any sputum.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "I'm not bringing up any blood.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose.",
+      "lay": "I didn't have a runny nose.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_congestion",
+      "category": "negatives",
+      "clinical": "No nasal congestion.",
+      "lay": "I didn't have congestion.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "I didn't have a sore throat.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever.",
+      "lay": "I haven't had any fevers.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills.",
+      "lay": "I haven't had any chills.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches.",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "Um, no, nothing like that."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue.",
+      "lay": "I haven't felt fatigued.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "I haven't had any shortness of breath.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation.",
+      "lay": "I haven't had any diarrhea or constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing.",
+      "lay": "I haven't had any wheezing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "No recent weight changes.",
+      "lay": "I don't think I've had any changes in my weight.",
+      "source_quote": "Um, no, no, I don't think so."
+    },
+    {
+      "id": "no_urination_issues",
+      "category": "negatives",
+      "clinical": "No issues with urination.",
+      "lay": "I haven't had any issues with my urination.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sleep_interruption",
+      "category": "negatives",
+      "clinical": "Cough has not interrupted sleep.",
+      "lay": "It hasn't interrupted my sleep.",
+      "source_quote": "It hasn't interrupted my sleep."
+    },
+    {
+      "id": "no_loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell.",
+      "lay": "I haven't lost my sense of taste or smell.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_environmental_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to fumes or dust.",
+      "lay": "I haven't been exposed to any fumes or dust.",
+      "source_quote": "No."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I found out I had high blood pressure.",
+      "source_quote": "I found out I had high blood pressure."
+    },
+    {
+      "id": "medication_ramipril",
+      "category": "medication",
+      "clinical": "Patient is taking ramipril for high blood pressure.",
+      "lay": "I'm on a pill called ramipril.",
+      "source_quote": "my doc started me on this pill called ramipril."
+    },
+    {
+      "id": "medication_multivitamin",
+      "category": "medication",
+      "clinical": "Patient takes a multivitamin.",
+      "lay": "I also take a multivitamin.",
+      "source_quote": "I also take, I also take a multivitamin."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "I haven't been hospitalized before or had any surgeries.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "I don't think there's any lung conditions in my family.",
+      "source_quote": "Um no, no, I don't think so."
+    },
+    {
+      "id": "family_cancer_history",
+      "category": "family history",
+      "clinical": "Family history of pancreatic and colon cancer.",
+      "lay": "Pancreatic cancer and colon cancer runs in the family.",
+      "source_quote": "Yeah, uh, pancreatic cancer and colon cancer runs in the family."
+    },
+    {
+      "id": "grandparents_cancer",
+      "category": "family history",
+      "clinical": "Family history of cancer in maternal grandparents.",
+      "lay": "My grandparents on my mom's side had cancer.",
+      "source_quote": "My, my grandparents on my mom's side."
+    },
+    {
+      "id": "occupation_lawyer",
+      "category": "social history",
+      "clinical": "Patient is a lawyer.",
+      "lay": "I'm a lawyer.",
+      "source_quote": "I'm a lawyer."
+    },
+    {
+      "id": "work_from_home",
+      "category": "social history",
+      "clinical": "Patient works from home.",
+      "lay": "I've been working from home.",
+      "source_quote": "You've been working from home."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives alone in an apartment.",
+      "lay": "I live alone in an apartment.",
+      "source_quote": "I live in an apartment. I, um, I live alone."
+    },
+    {
+      "id": "divorce_history",
+      "category": "social history",
+      "clinical": "Patient had a divorce two years ago.",
+      "lay": "I had a divorce two years ago.",
+      "source_quote": "I just got, I had a divorce two years ago."
+    },
+    {
+      "id": "smoking_start",
+      "category": "social history",
+      "clinical": "Patient started smoking again two years ago.",
+      "lay": "I started smoking again two years ago.",
+      "source_quote": "I started again two years ago."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "I don't use any recreational drugs.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol, approximately 5-6 beers a day.",
+      "lay": "I drink maybe 5 or 6 beers a day.",
+      "source_quote": "I, yeah, I, maybe 5 or 6 beers a day."
+    },
+    {
+      "id": "alcohol_use_duration",
+      "category": "social history",
+      "clinical": "Patient's alcohol use started about two years ago.",
+      "lay": "That started about two years ago.",
+      "source_quote": "Again, that started about two years ago."
+    },
+    {
+      "id": "no_other_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No other recreational drugs used.",
+      "lay": "I don't use anything else.",
+      "source_quote": "No, nothing else."
+    },
+    {
+      "id": "no_recent_antibiotics",
+      "category": "negatives",
+      "clinical": "No recent use of antibiotics or penicillin.",
+      "lay": "I haven't taken any antibiotics recently.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergy_penicillin",
+      "category": "allergies",
+      "clinical": "Patient is allergic to penicillin.",
+      "lay": "I'm allergic to penicillin.",
+      "source_quote": "Um, just penicillin."
+    }
+  ]
+}

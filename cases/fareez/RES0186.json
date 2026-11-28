@@ -1,0 +1,222 @@
+{
+  "case_id": "RES0186",
+  "source_transcript": "data/fareez/transcripts/RES0186.txt",
+  "dropped_facts": [
+    "living_arrangement"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been having this cough that's been ongoing for the past two days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough lasting for two days.",
+      "lay": "I've been having this cough that's been ongoing for the past two days.",
+      "source_quote": "I've been having this uhm, cough that's been ongoing for the past two days."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started within the last day.",
+      "lay": "The shortness of breath has been within the last day.",
+      "source_quote": "The shortness of breath has been within the last day."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever with a temperature of 38.5°C.",
+      "lay": "I've also been feeling feverish and I checked my temperature and it was 38 point 5.",
+      "source_quote": "I've also been feeling feverish and I checked my temperature and it was 38 point, uh, point 5."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No sputum or blood in the coughing.",
+      "source_quote": "No sputum or blood in the coughing."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis.",
+      "lay": "No sputum or blood in the coughing.",
+      "source_quote": "No sputum or blood in the coughing."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, I haven't had any chest pain.",
+      "source_quote": "No, I haven't had any chest pain."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No, no heart palpitations.",
+      "source_quote": "No, no heart palpitations."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No, I haven't really had a runny nose.",
+      "source_quote": "No, I haven't really had a runny nose."
+    },
+    {
+      "id": "no_changes_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "No changes to vision or hearing.",
+      "source_quote": "No changes to vision or hearing."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste initially reported.",
+      "lay": "No changes to smell or taste. That's been been normal.",
+      "source_quote": "No changes to smell or taste. That's been been normal."
+    },
+    {
+      "id": "belly_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Belly pain started within the last day.",
+      "lay": "That's just been uh, yeah, within the last day, uh, as well.",
+      "source_quote": "That's just been uh, yeah, within the last day, uh, as well."
+    },
+    {
+      "id": "belly_pain_character",
+      "category": "presenting complaint",
+      "clinical": "General discomfort in the abdomen.",
+      "lay": "It just feels a bit uncomfortable kind of all over.",
+      "source_quote": "It just feels a bit uncomfortable kind of all over."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea reported.",
+      "lay": "Actually I have been a bit, I've had some nausea as well like that's what I feel like with that with the abdominal pain.",
+      "source_quote": "Actually I have been a bit, I've had some nausea as well like that's what I feel like with that with the abdominal pain."
+    },
+    {
+      "id": "loss_of_appetite",
+      "category": "presenting complaint",
+      "clinical": "Loss of appetite reported.",
+      "lay": "Yeah, I haven't. I've had a loss of appetite.",
+      "source_quote": "Yeah, I haven't. I've had a loss of appetite."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches reported.",
+      "lay": "Yeah, I've had like muscle aches.",
+      "source_quote": "Yeah, I've had like muscle aches."
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I have diabetes, type 2 diabetes.",
+      "source_quote": "I have diabetes, type 2 diabetes."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has high blood pressure.",
+      "lay": "I have high blood pressure as well.",
+      "source_quote": "I have high blood pressure as well."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient takes metformin for diabetes.",
+      "lay": "I take metformin.",
+      "source_quote": "I take metformin."
+    },
+    {
+      "id": "medication_ace_inhibitor",
+      "category": "medication",
+      "clinical": "Patient takes an ACE inhibitor for high blood pressure.",
+      "lay": "I also take an ACE inhibitor.",
+      "source_quote": "I also take an ACE inhibitor."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No, I don't think no, no allergies.",
+      "source_quote": "No, I don't think no, no allergies."
+    },
+    {
+      "id": "no_family_history_heart_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung conditions.",
+      "lay": "Uh, no, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "No history of cancer in the family.",
+      "source_quote": "No history of cancer in the family."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, not I don't smoke.",
+      "source_quote": "No, not I don't smoke."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No, I don't use anything like that.",
+      "source_quote": "No, I don't use anything like that."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes one beer daily.",
+      "lay": "Yeah, I'll have like one beer each day so yeah, about yeah, one beer a day.",
+      "source_quote": "Yeah, I'll have like one beer each day so yeah, about yeah, one beer a day."
+    },
+    {
+      "id": "no_one_sick_at_home",
+      "category": "negatives",
+      "clinical": "No one at home is sick.",
+      "lay": "Uh, nobody's been sick at home.",
+      "source_quote": "Uh, nobody's been sick at home."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Uh no travel, just been going to work and doing the essentials and home.",
+      "source_quote": "Uh no travel, just been going to work and doing the essentials and home."
+    },
+    {
+      "id": "no_environmental_triggers",
+      "category": "negatives",
+      "clinical": "No known environmental triggers at home.",
+      "lay": "I don't believe so. No, we yeah, it's a new a newer home and we've done some renovations.",
+      "source_quote": "I don't believe so. No, we yeah, it's a new a newer home and we've done some renovations."
+    }
+  ]
+}

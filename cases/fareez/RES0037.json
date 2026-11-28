@@ -1,0 +1,226 @@
+{
+  "case_id": "RES0037",
+  "source_transcript": "data/fareez/transcripts/RES0037.txt",
+  "dropped_facts": [
+    "antibiotics_duration",
+    "antibiotics_effectiveness",
+    "fever",
+    "allergy_penicillin",
+    "family_history_heart_attack"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been coughing for a few months now.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is over two months.",
+      "lay": "I've been coughing for a few months now.",
+      "source_quote": "I've been coughing for a few months now."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is yellow-greenish with a pink tinge.",
+      "lay": "I've been bringing up this yellow, greenish sputum.",
+      "source_quote": "I've been bringing up this yellow, greenish sputum."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Sputum production is a few teaspoons throughout the day.",
+      "lay": "Maybe a few teaspoons throughout the day.",
+      "source_quote": "maybe a few teaspoons throughout the day."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "negatives",
+      "clinical": "Cough has not worsened since starting antibiotics.",
+      "lay": "The cough has been about the same.",
+      "source_quote": "I would say the cough has been about the same."
+    },
+    {
+      "id": "sputum_worsening",
+      "category": "negatives",
+      "clinical": "Sputum production has not increased since starting antibiotics.",
+      "lay": "It's about the same.",
+      "source_quote": "it's about the same."
+    },
+    {
+      "id": "sputum_pink_tinge",
+      "category": "presenting complaint",
+      "clinical": "Sputum has a pink tinge occasionally.",
+      "lay": "There's a pink tinge in the sputum now.",
+      "source_quote": "there's a pink tinge in the sputum now."
+    },
+    {
+      "id": "travel_history",
+      "category": "social history",
+      "clinical": "Traveled to India about three to four months ago.",
+      "lay": "I did go to India a few months ago.",
+      "source_quote": "I did go to India a few months ago."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing a few times an hour.",
+      "lay": "A few times an hour.",
+      "source_quote": "a few times an hour."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens with movement.",
+      "lay": "If I'm just moving around a little bit more it might bring it on a little bit more.",
+      "source_quote": "if I'm just moving around a little bit more it might bring it on a little bit more."
+    },
+    {
+      "id": "sleep_impairment",
+      "category": "presenting complaint",
+      "clinical": "Cough is impacting sleep with night coughing.",
+      "lay": "It's been impacting my sleep because I've been coughing at night too.",
+      "source_quote": "it's been impacting my sleep because I've been coughing at night too."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Experiencing night sweats.",
+      "lay": "I've been waking up with night sweats.",
+      "source_quote": "I've been waking up with night sweats."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Unintentional weight loss of a few pounds.",
+      "lay": "Maybe a few pounds.",
+      "source_quote": "maybe a few pounds."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Slight decrease in appetite.",
+      "lay": "Maybe eating a little bit less.",
+      "source_quote": "maybe eating a little bit less."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure, type 2 diabetes, and high cholesterol.",
+      "lay": "Yeah, I meant, uh, high blood pressure. Type 2 diabetes and high cholesterol.",
+      "source_quote": "yeah I meant, uh, high blood pressure. Type 2 diabetes and high cholesterol."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Taking medications for blood pressure, diabetes, and Rosuvastatin for cholesterol.",
+      "lay": "I'm taking a few medications for blood pressure and diabetes right now, and I think Rosuvastatin for the cholesterol.",
+      "source_quote": "I'm taking uhm, a few medications for blood pressure and uh, and and diabetes right now, and I think I Rosuvastatin for for the cholesterol."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer or autoimmune conditions.",
+      "lay": "I haven't heard of anything like that in my family.",
+      "source_quote": "I haven't heard of anything like that in my family."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with husband and three sons.",
+      "lay": "I live with my husband and three sons just outside of town here.",
+      "source_quote": "I live with my husband and three sons just outside of town here."
+    },
+    {
+      "id": "family_health",
+      "category": "negatives",
+      "clinical": "No one else in the family has been sick.",
+      "lay": "Everybody's been feeling well at home.",
+      "source_quote": "everybody's been feeling well at home."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes half a pack of cigarettes per day for about 30 years.",
+      "lay": "I smoke about a half a pack of cigarettes per day.",
+      "source_quote": "I smoke about a half a pack of cigarettes per day."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "I've never used anything like that.",
+      "source_quote": "I've never used anything like that."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "Does not drink alcohol.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Yeah, no chest pain.",
+      "source_quote": "Yeah, no chest pain."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "Um, no, not really.",
+      "source_quote": "Um, no, not really."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing sounds reported.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in legs or hands reported.",
+      "lay": "No swelling.",
+      "source_quote": "No swelling."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No bowel movement changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Ah no headaches.",
+      "source_quote": "Ah no headaches."
+    }
+  ]
+}

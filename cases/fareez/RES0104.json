@@ -1,0 +1,342 @@
+{
+  "case_id": "RES0104",
+  "source_transcript": "data/fareez/transcripts/RES0104.txt",
+  "dropped_facts": [
+    "gerd",
+    "smoking_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Mary",
+    "age": null,
+    "gender": "female",
+    "occupation": "retired teacher"
+  },
+  "opening_line": "I've had this cough that started two days ago and it's been getting worse.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started two days ago.",
+      "lay": "My cough started two days ago.",
+      "source_quote": "I've had this, uh, this cough that it started two days ago"
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been worsening over two days.",
+      "lay": "It's been getting worse.",
+      "source_quote": "it's been getting worse."
+    },
+    {
+      "id": "rust_colored_sputum",
+      "category": "presenting complaint",
+      "clinical": "Patient is producing rust-colored sputum.",
+      "lay": "I've been bringing up this rust colored sputum.",
+      "source_quote": "I've been bringing up this rust colored sputum."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Patient produces three to four teaspoons of sputum every couple of hours.",
+      "lay": "I'm producing maybe three or four teaspoons every couple hours.",
+      "source_quote": "I would say, yeah, maybe three or four teaspoons every every couple hours."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs with exertion.",
+      "lay": "I'm getting short of breath with any type of exertion or movement.",
+      "source_quote": "any type of exertion or or movement, I'm getting short of breath."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath is present at rest.",
+      "lay": "Even right now it feels like I'm not able to get a full breath.",
+      "source_quote": "it feels like I'm not able to get, I don't know, a full breath."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient has a fever of 38.2 degrees Celsius.",
+      "lay": "I checked my temperature this morning and it was 38.2.",
+      "source_quote": "I checked my temperature this morning and it was 38.2."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Patient has experienced chills.",
+      "lay": "I was pretty chilly last night.",
+      "source_quote": "I was pretty chilly last night."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing dizziness or fainting episodes.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing chest pain.",
+      "lay": "No, I haven't had any chest pain.",
+      "source_quote": "No, I, I I haven't had any chest pain."
+    },
+    {
+      "id": "no_blood_in_sputum",
+      "category": "negatives",
+      "clinical": "Patient denies producing blood in sputum.",
+      "lay": "No, it wasn't really red, it's kinda orange.",
+      "source_quote": "No, it wasn't really red, it's kinda orange."
+    },
+    {
+      "id": "no_green_yellow_sputum",
+      "category": "negatives",
+      "clinical": "Patient denies producing greenish or yellow sputum.",
+      "lay": "No, I haven't noticed anything like that.",
+      "source_quote": "No, I haven't noticed anything like that."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "Patient denies swelling in feet, ankles, arms, or legs.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing night sweats.",
+      "lay": "No, just a chills last night.",
+      "source_quote": "No, just a chills last night."
+    },
+    {
+      "id": "breathing_faster",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling like they are breathing faster.",
+      "lay": "I have felt like I've been breathing a bit faster.",
+      "source_quote": "I have felt like I've been been breathing a bit faster."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing muscle aches.",
+      "lay": "No, not really.",
+      "source_quote": "Ah no, not really."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling very tired and having poor appetite.",
+      "lay": "I've just felt like sleeping all day. Haven't felt like eating either, my appetite has been really poor.",
+      "source_quote": "I've just felt like sleeping all day. Haven't felt like eating either, my appetite has been really poor."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing headaches.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing nausea or vomiting.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "Patient denies significant weight changes recently.",
+      "lay": "No, my weight's been about the same.",
+      "source_quote": "No, my weight's been about the same."
+    },
+    {
+      "id": "no_exposure_to_dust_animals",
+      "category": "negatives",
+      "clinical": "Patient denies exposure to dust, animals, or fumes.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "Patient denies loss of sense of taste or smell.",
+      "lay": "No, that's been normal.",
+      "source_quote": "No, that's been normal."
+    },
+    {
+      "id": "no_travel_outside_country",
+      "category": "negatives",
+      "clinical": "Patient denies recent travel outside of the country.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "past_stroke",
+      "category": "past medical history",
+      "clinical": "Patient had a stroke six years ago.",
+      "lay": "I had a stroke like that like six years ago.",
+      "source_quote": "I had a stroke like that like six years ago."
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "I have type 2 diabetes."
+    },
+    {
+      "id": "left_hand_problems",
+      "category": "past medical history",
+      "clinical": "Patient has ongoing issues with the left hand post-stroke.",
+      "lay": "My left hand still gives me some problems.",
+      "source_quote": "my left hand, still, still it gives me some some problems."
+    },
+    {
+      "id": "botulinum_toxin_injections",
+      "category": "medication",
+      "clinical": "Patient receives botulinum toxin injections for tightness in the hand.",
+      "lay": "I get Botulinum toxin injections for the tightness in my hand.",
+      "source_quote": "I get uh, uh, Botulinum toxin injections for, for the tightness in my hand."
+    },
+    {
+      "id": "metformin",
+      "category": "medication",
+      "clinical": "Patient takes metformin for diabetes management.",
+      "lay": "I use metformin.",
+      "source_quote": "I use metformin."
+    },
+    {
+      "id": "empagliflozin",
+      "category": "medication",
+      "clinical": "Patient takes empagliflozin (SGLT2 inhibitor) for diabetes management.",
+      "lay": "I take empagliflozin or an SGLT2.",
+      "source_quote": "I use metformin. Empagliflozin or an SGLT2."
+    },
+    {
+      "id": "insulin",
+      "category": "medication",
+      "clinical": "Patient takes insulin for diabetes management.",
+      "lay": "I take insulin.",
+      "source_quote": "insulin."
+    },
+    {
+      "id": "aspirin",
+      "category": "medication",
+      "clinical": "Patient takes aspirin.",
+      "lay": "I think I take aspirin.",
+      "source_quote": "and uh, and aspirin, I think."
+    },
+    {
+      "id": "multivitamin",
+      "category": "medication",
+      "clinical": "Patient takes a multivitamin.",
+      "lay": "I take a multivitamin.",
+      "source_quote": "I take a multivitamin."
+    },
+    {
+      "id": "vitamin_d",
+      "category": "medication",
+      "clinical": "Patient takes vitamin D.",
+      "lay": "I take vitamin D.",
+      "source_quote": "and in vitamin D."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Patient denies allergies to medications or environmental allergens.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_hospitalizations",
+      "category": "negatives",
+      "clinical": "Patient denies recent hospitalizations.",
+      "lay": "No, the last time I was in the hospital was I was for rehab after my stroke.",
+      "source_quote": "No, the last time I was in the hospital was I was for rehab after my stroke."
+    },
+    {
+      "id": "c_section",
+      "category": "past medical history",
+      "clinical": "Patient had a C-section for childbirth many years ago.",
+      "lay": "I did have a C-section for my son but that was many years ago now.",
+      "source_quote": "I did have a C-section for my son but that was many years ago now."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Patient's father had a heart attack in his 80s.",
+      "lay": "My dad had a heart attack actually, but he was in his 80s when that happened.",
+      "source_quote": "my dad had had a heart attack actually, but he was in his 80s when that, when that happened."
+    },
+    {
+      "id": "retired",
+      "category": "social history",
+      "clinical": "Patient is retired.",
+      "lay": "I'm retired.",
+      "source_quote": "I'm retired."
+    },
+    {
+      "id": "former_teacher",
+      "category": "social history",
+      "clinical": "Patient was a teacher for Grade 3.",
+      "lay": "I used to be a teacher for Grade 3.",
+      "source_quote": "I used to be a teacher for Grade 3."
+    },
+    {
+      "id": "no_support_needed",
+      "category": "social history",
+      "clinical": "Patient does not require outside support.",
+      "lay": "We managed to get the shopping done, the cooking and all the cleaning.",
+      "source_quote": "between us two we managed to get the shopping done, the cooking and and all the cleaning."
+    },
+    {
+      "id": "walker_use",
+      "category": "social history",
+      "clinical": "Patient uses a walker for longer distances.",
+      "lay": "I use a walker to get around when we're going longer distances.",
+      "source_quote": "I use a walker to get around when we're going longer distances."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack of cigarettes per day.",
+      "lay": "I smoke about half a pack per day or maybe even less.",
+      "source_quote": "I spoke about half a pack per day or maybe even less."
+    },
+    {
+      "id": "no_copd",
+      "category": "negatives",
+      "clinical": "Patient has not been diagnosed with COPD.",
+      "lay": "No, I was tested actually, uh, a couple of years ago and the results were normal.",
+      "source_quote": "No, I was tested actually, uh, a couple of years ago and that the results were normal."
+    },
+    {
+      "id": "considered_quitting_smoking",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient has considered quitting smoking but feels it is not possible at this time.",
+      "lay": "I've considered it, but I just don't think it'll be possible at this time.",
+      "source_quote": "I've considered it, but I I just don't think it, it'll be possible at this time."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "Patient does not consume alcohol.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

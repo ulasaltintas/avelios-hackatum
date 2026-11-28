@@ -1,0 +1,297 @@
+{
+  "case_id": "CAR0004",
+  "source_transcript": "data/fareez/transcripts/CAR0004.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute chest pain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "25 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I'm just having this really sharp pain in my chest and I'm scared.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "It started about 3 days ago.",
+      "source_quote": "So about 3 days ago."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain.",
+      "lay": "It's kind of right here, right over my heart I think, that's where it's the worst.",
+      "source_quote": "It's kind of right here, right over my heart I think, that's where it's the worst."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain.",
+      "lay": "I would say it's a sharp pain.",
+      "source_quote": "I would say it's a sharp pain."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain episodes.",
+      "lay": "It just lasts for a few seconds and then it goes away.",
+      "source_quote": "It just lasts for a few seconds and then it goes away."
+    },
+    {
+      "id": "chest_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for chest pain.",
+      "lay": "It's usually worse when I'm coughing or laying down.",
+      "source_quote": "Oh, it's usually worse when I'm coughing or laying down."
+    },
+    {
+      "id": "chest_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Relief of chest pain with positional changes.",
+      "lay": "When I lean forward, it actually does get better.",
+      "source_quote": "When I when I lean forward, it actually does get better."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of chest pain on a scale.",
+      "lay": "I would say a 6 out of 10.",
+      "source_quote": "I would say a 6 out of 10."
+    },
+    {
+      "id": "chest_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Radiation of chest pain.",
+      "lay": "I think it kind of goes to my neck sometimes.",
+      "source_quote": "Yeah, I think it kind of goes to my neck sometimes."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Absence of palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "Absence of other symptoms besides chest pain.",
+      "lay": "No, no, nothing else, that's it, just have these sharp episodes of pain that last a couple of seconds.",
+      "source_quote": "No, no, nothing else, that's it, just have these sharp episodes of pain that last a couple of seconds."
+    },
+    {
+      "id": "tylenol_use",
+      "category": "medication",
+      "clinical": "Use of Tylenol for pain relief.",
+      "lay": "I took some Tylenol and that did help.",
+      "source_quote": "Yeah, I took some um, I took some Tylenol and that did help."
+    },
+    {
+      "id": "tylenol_frequency",
+      "category": "medication",
+      "clinical": "Frequency of Tylenol use.",
+      "lay": "I took it once yesterday.",
+      "source_quote": "I took it once yesterday."
+    },
+    {
+      "id": "no_recent_injuries",
+      "category": "negatives",
+      "clinical": "Absence of recent injuries.",
+      "lay": "No, no I haven't.",
+      "source_quote": "No, no I haven't."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Absence of nausea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of current cough.",
+      "lay": "No, well not right now.",
+      "source_quote": "No, well not right now."
+    },
+    {
+      "id": "flu_last_week",
+      "category": "past medical history",
+      "clinical": "Recent flu illness.",
+      "lay": "I did have a flu last week.",
+      "source_quote": "I did have a flu last week."
+    },
+    {
+      "id": "flu_symptoms",
+      "category": "past medical history",
+      "clinical": "Symptoms experienced during flu.",
+      "lay": "I had a fever, had a runny nose. I did have a bit of a cough and I was feeling super tired, but not anymore.",
+      "source_quote": "I had a fever, had a runny nose. I did have a bit of a cough and I was feeling super tired, but not anymore."
+    },
+    {
+      "id": "no_dizziness_history",
+      "category": "negatives",
+      "clinical": "Absence of dizziness history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting_history",
+      "category": "negatives",
+      "clinical": "Absence of fainting history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weakness",
+      "category": "negatives",
+      "clinical": "Absence of weakness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "Absence of numbness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "past medical history",
+      "clinical": "Absence of chronic medical conditions.",
+      "lay": "No. I'm a pretty healthy 25 year old.",
+      "source_quote": "No. I'm a pretty healthy 25 year old."
+    },
+    {
+      "id": "tylenol_medication",
+      "category": "medication",
+      "clinical": "Occasional use of Tylenol.",
+      "lay": "I sometimes take Tylenol.",
+      "source_quote": "I sometimes take Tylenol."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "Absence of known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "Absence of previous surgeries.",
+      "lay": "No no, no surgeries.",
+      "source_quote": "No no, no surgeries."
+    },
+    {
+      "id": "father_heart_attack",
+      "category": "family history",
+      "clinical": "Family history of heart attack.",
+      "lay": "My father had a heart attack two weeks ago and he passed away.",
+      "source_quote": "Yeah, my father, he he had a heart attack two weeks ago and he and he passed away."
+    },
+    {
+      "id": "worried_about_heart_attack",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concern about having a heart attack.",
+      "lay": "I'm worried I am having a heart attack too.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "student_status",
+      "category": "social history",
+      "clinical": "Current student status.",
+      "lay": "I'm a student.",
+      "source_quote": "No, I'm a student."
+    },
+    {
+      "id": "part_time_job",
+      "category": "social history",
+      "clinical": "Part-time job as a postman.",
+      "lay": "I do work as a post man.",
+      "source_quote": "I do work as a post man."
+    },
+    {
+      "id": "studying_engineering",
+      "category": "social history",
+      "clinical": "Field of study in engineering.",
+      "lay": "I'm studying engineering at Western.",
+      "source_quote": "I'm studying engineering at Western."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Living situation with parents.",
+      "lay": "I live with my parents, well my mom now, in a house.",
+      "source_quote": "I live with my parents, well my mom now, in a house."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "I drink occasionally, maybe one or two drinks on the weekends.",
+      "source_quote": "I drink occasionally, maybe one or two drinks on the weekends."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Absence of recreational drug use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Absence of smoking.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

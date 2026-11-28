@@ -1,0 +1,252 @@
+{
+  "case_id": "RES0144",
+  "source_transcript": "data/fareez/transcripts/RES0144.txt",
+  "dropped_facts": [
+    "diapers_output",
+    "coughing",
+    "mouth_check"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "bronchiolitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Liam",
+    "age": "6 months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi, yes, I just brought my son to the ER.",
+  "facts": [
+    {
+      "id": "grunting_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of grunting noises.",
+      "lay": "It was two days ago.",
+      "source_quote": "It was two days ago."
+    },
+    {
+      "id": "grunting_character",
+      "category": "presenting complaint",
+      "clinical": "Grunting noises observed.",
+      "lay": "He's been just making these grunting noises.",
+      "source_quote": "He's been just making these grunting noises."
+    },
+    {
+      "id": "not_himself",
+      "category": "presenting complaint",
+      "clinical": "Behavioral change noted.",
+      "lay": "He seems a little bit like just not himself, just more quiet.",
+      "source_quote": "just seems a little bit like just not himself, just more quiet."
+    },
+    {
+      "id": "crying",
+      "category": "presenting complaint",
+      "clinical": "Reduced crying observed.",
+      "lay": "Not really crying.",
+      "source_quote": "not really crying."
+    },
+    {
+      "id": "breathing_difficulty",
+      "category": "presenting complaint",
+      "clinical": "Difficulty in breathing noted.",
+      "lay": "It seems like he's really trying to breathe more.",
+      "source_quote": "It seems like that like this really trying to breathe more."
+    },
+    {
+      "id": "chest_movement_increased",
+      "category": "presenting complaint",
+      "clinical": "Increased chest movement observed.",
+      "lay": "I see his chest moving a lot more.",
+      "source_quote": "I see moving a lot more."
+    },
+    {
+      "id": "sleep_difficulty",
+      "category": "presenting complaint",
+      "clinical": "Difficulty sleeping noted.",
+      "lay": "Last night it was really hard to get him to sleep.",
+      "source_quote": "last night it was really hard to get him to sleep."
+    },
+    {
+      "id": "sleep_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sleep noted.",
+      "lay": "He did sleep, I would say like around like 4 hours last night.",
+      "source_quote": "He did sleep, I would say like around like 4 hours last night."
+    },
+    {
+      "id": "feeding_difficulty",
+      "category": "presenting complaint",
+      "clinical": "Difficulty feeding observed.",
+      "lay": "Today it's been really hard to get him to feed.",
+      "source_quote": "Today it's been really hard to get him to feed."
+    },
+    {
+      "id": "feeding_attempts",
+      "category": "presenting complaint",
+      "clinical": "Number of feeding attempts noted.",
+      "lay": "Maybe he fed for like one or two times, but not much.",
+      "source_quote": "Maybe he fed for like one or two times, but not much."
+    },
+    {
+      "id": "new_foods",
+      "category": "negatives",
+      "clinical": "No new foods introduced.",
+      "lay": "No, it's just been the bottle feeds.",
+      "source_quote": "it's just been the bottle feeds."
+    },
+    {
+      "id": "solid_foods",
+      "category": "negatives",
+      "clinical": "No solid foods introduced.",
+      "lay": "No, he hasn't had any solid foods yet.",
+      "source_quote": "No solid foods yet?"
+    },
+    {
+      "id": "activity_level",
+      "category": "presenting complaint",
+      "clinical": "Reduced activity level noted.",
+      "lay": "He's not as active as he usually is.",
+      "source_quote": "he's not moving and, as active as he usually is?"
+    },
+    {
+      "id": "temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever suspected.",
+      "lay": "I thought I felt that it was a bit warm, warmer than usual.",
+      "source_quote": "I also thought I felt that it was a bit warm, warmer than usual."
+    },
+    {
+      "id": "drooling",
+      "category": "negatives",
+      "clinical": "No drooling observed.",
+      "lay": "No, I haven't noticed that.",
+      "source_quote": "No, I haven't noticed that."
+    },
+    {
+      "id": "sitting_up",
+      "category": "presenting complaint",
+      "clinical": "Able to sit with support.",
+      "lay": "He can sit up against like a sofa or chair, but not really on his own.",
+      "source_quote": "up against like a sofa or chair, but not really on his own."
+    },
+    {
+      "id": "immunizations",
+      "category": "presenting complaint",
+      "clinical": "Immunizations up to date.",
+      "lay": "He's received all his immunizations, up to date.",
+      "source_quote": "he's received all his immunizations, up to date."
+    },
+    {
+      "id": "recent_vaccination",
+      "category": "negatives",
+      "clinical": "No recent vaccinations noted.",
+      "lay": "He was vaccinated like I think more than two or three weeks ago.",
+      "source_quote": "he was vaccinated like I think more than two or three weeks ago."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea observed.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting observed.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "limp_lethargic",
+      "category": "negatives",
+      "clinical": "No limpness or lethargy observed.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "hydration_status",
+      "category": "presenting complaint",
+      "clinical": "Possible dehydration noted.",
+      "lay": "He hasn't had much to eat and or drink over the past or today.",
+      "source_quote": "He hasn't had much to eat and or drink over the past or today."
+    },
+    {
+      "id": "pregnancy_complications",
+      "category": "past medical history",
+      "clinical": "No complications during pregnancy.",
+      "lay": "Pregnancy was OK, no complications.",
+      "source_quote": "Pregnancy was uh, OK, no complications."
+    },
+    {
+      "id": "prematurity",
+      "category": "past medical history",
+      "clinical": "Born premature at 35 weeks and 4 days.",
+      "lay": "He was premature by two weeks, so I think he was born at 35 and four days.",
+      "source_quote": "he was premature by two weeks, so I think he was born at 35 and four days."
+    },
+    {
+      "id": "respiratory_issue_birth",
+      "category": "past medical history",
+      "clinical": "Initial respiratory distress at birth.",
+      "lay": "When he was born there was they needed to do... initially he wasn't breathing.",
+      "source_quote": "when he was born there was they needed to do, I forgot what it was, but they told me that initially he wasn't breathing."
+    },
+    {
+      "id": "hospitalization_nicu",
+      "category": "past medical history",
+      "clinical": "Admitted to NICU for monitoring after birth.",
+      "lay": "They kept him for three more days.",
+      "source_quote": "they kept him for three more days."
+    },
+    {
+      "id": "growth_monitoring",
+      "category": "past medical history",
+      "clinical": "Normal growth and development since birth.",
+      "lay": "Since then, he's been fine. No, we didn't have to go to the hospital or anything.",
+      "source_quote": "Since then, he's been fine. No, we didn't have to go to the hospital or anything."
+    },
+    {
+      "id": "developmental_milestones",
+      "category": "past medical history",
+      "clinical": "Meeting developmental milestones.",
+      "lay": "He's been meeting his milestones according to like the family doctor.",
+      "source_quote": "he's been meeting his milestones according to like the family doctor."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries or hospitalizations noted.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diagnosis_history",
+      "category": "negatives",
+      "clinical": "No previous diagnoses noted.",
+      "lay": "No, he hasn't been diagnosed with any condition?",
+      "source_quote": "he hasn't been diagnosed with any condition?"
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "family_health_history",
+      "category": "negatives",
+      "clinical": "No significant family medical history.",
+      "lay": "No medical conditions.",
+      "source_quote": "No medical conditions."
+    },
+    {
+      "id": "cystic_fibrosis_family",
+      "category": "negatives",
+      "clinical": "No family history of cystic fibrosis.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    }
+  ]
+}

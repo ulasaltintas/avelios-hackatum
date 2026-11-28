@@ -1,0 +1,362 @@
+{
+  "case_id": "RES0051",
+  "source_transcript": "data/fareez/transcripts/RES0051.txt",
+  "dropped_facts": [
+    "cough_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "12 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this cough for the past five days.",
+  "facts": [
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough severity is worsening.",
+      "lay": "I think it's getting worse.",
+      "source_quote": "I think it's getting worse."
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "No phlegm production.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough_timing",
+      "category": "presenting complaint",
+      "clinical": "Cough primarily during the day and evenings, not at night.",
+      "lay": "It is mostly during the day and in the evenings, it doesn't wake me up from sleep.",
+      "source_quote": "It is mostly during the day and in the evenings, it doesn't wake me up from sleep."
+    },
+    {
+      "id": "no_triggers",
+      "category": "negatives",
+      "clinical": "No identifiable triggers for cough.",
+      "lay": "No, nothing.",
+      "source_quote": "No, nothing."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Presence of sore throat.",
+      "lay": "I have a sore throat.",
+      "source_quote": "I have a sore throat."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Sore throat started around the same time as cough.",
+      "lay": "It started up around the same time as my cough.",
+      "source_quote": "It started up around the same time as my cough."
+    },
+    {
+      "id": "taste_changes",
+      "category": "presenting complaint",
+      "clinical": "Altered taste sensation.",
+      "lay": "I feel like I can't taste things the same.",
+      "source_quote": "I feel like I can't taste things the same."
+    },
+    {
+      "id": "taste_changes_onset",
+      "category": "presenting complaint",
+      "clinical": "Altered taste sensation noticed two days ago.",
+      "lay": "That was two days ago.",
+      "source_quote": "That was two days ago."
+    },
+    {
+      "id": "pain_with_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Pain with swallowing food.",
+      "lay": "Mostly with foods.",
+      "source_quote": "Mostly with foods."
+    },
+    {
+      "id": "no_loss_of_smell",
+      "category": "negatives",
+      "clinical": "No loss of smell reported.",
+      "lay": "No, no I don't think so.",
+      "source_quote": "No, no I don't think so."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_symptoms",
+      "category": "negatives",
+      "clinical": "No previous similar symptoms reported.",
+      "lay": "No, nothing like this.",
+      "source_quote": "No, nothing like this."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Mild fatigue reported.",
+      "lay": "A little bit, yes.",
+      "source_quote": "A little bit, yes."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes to hearing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nasal_symptoms",
+      "category": "negatives",
+      "clinical": "No nasal discharge or congestion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No confirmed fever, possible mild fever reported.",
+      "lay": "I guess I was feeling a little bit hot last night, but I didn't take my temperature.",
+      "source_quote": "I guess I was feeling a little bit hot last night, but I didn't take my temperature."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No night sweats.",
+      "source_quote": "No night sweats."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_gastrointestinal_problems",
+      "category": "negatives",
+      "clinical": "No gastrointestinal problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_regular_physician",
+      "category": "negatives",
+      "clinical": "No regular physician visits reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "possible_penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Possible allergy to penicillin with rash.",
+      "lay": "Possibly penicillin.",
+      "source_quote": "Possibly penicillin."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are believed to be up to date.",
+      "lay": "I think, yeah, I think so.",
+      "source_quote": "I think, yeah, I think so."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "in_school",
+      "category": "social history",
+      "clinical": "Currently in school, grade 6.",
+      "lay": "I'm in grade 6.",
+      "source_quote": "I'm in grade 6."
+    },
+    {
+      "id": "no_classmates_sick",
+      "category": "negatives",
+      "clinical": "No classmates reported sick.",
+      "lay": "No, everything's virtual right now.",
+      "source_quote": "No, everything's virtual right now."
+    },
+    {
+      "id": "no_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Lives with parents and two younger siblings.",
+      "lay": "I live with two of my younger siblings and my mom and dad.",
+      "source_quote": "I live with two of my younger siblings and my mom and dad."
+    },
+    {
+      "id": "no_abuse",
+      "category": "negatives",
+      "clinical": "No abuse reported in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "feels_safe_home",
+      "category": "social history",
+      "clinical": "Patient feels safe at home.",
+      "lay": "Yes yes.",
+      "source_quote": "Yes yes."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke cigarettes.",
+      "lay": "I don't.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "no_substance_use",
+      "category": "negatives",
+      "clinical": "No substance use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "limited_alcohol_use",
+      "category": "social history",
+      "clinical": "Limited alcohol use reported.",
+      "lay": "I have had a sip of wine, but that's that's about it.",
+      "source_quote": "I have had a sip of wine, but that's that's about it."
+    },
+    {
+      "id": "no_family_symptoms",
+      "category": "negatives",
+      "clinical": "No family history of similar symptoms reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "aunt_asthma",
+      "category": "family history",
+      "clinical": "Aunt has asthma.",
+      "lay": "I think my aunt has asthma.",
+      "source_quote": "I think my aunt has asthma."
+    },
+    {
+      "id": "no_asthma",
+      "category": "negatives",
+      "clinical": "No personal history of asthma.",
+      "lay": "I was checked for asthma when I was younger and it turns out I don't have it.",
+      "source_quote": "I was checked for asthma when I was younger and it turns out I don't have it."
+    },
+    {
+      "id": "crohns_disease_family",
+      "category": "family history",
+      "clinical": "Father has Crohn's disease.",
+      "lay": "My father has Crohn's disease.",
+      "source_quote": "My father."
+    }
+  ]
+}

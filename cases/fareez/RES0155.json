@@ -1,0 +1,276 @@
+{
+  "case_id": "RES0155",
+  "source_transcript": "data/fareez/transcripts/RES0155.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "grocery store worker"
+  },
+  "opening_line": "I've had worsening shortness of breath and some discomfort in my chest.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath over the past five days.",
+      "lay": "I've had worsening shortness of breath over the past five days.",
+      "source_quote": "Yeah, so over this past five days I've had um worsening shortness of breath..."
+    },
+    {
+      "id": "chest_discomfort_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest discomfort over the past five days.",
+      "lay": "I've had some discomfort in my chest over the past five days.",
+      "source_quote": "...and uh some discomfort in my chest um and this cough that that's been getting worse as well."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough over the past five days.",
+      "lay": "This cough has been getting worse over the past five days.",
+      "source_quote": "...and this cough that that's been getting worse as well."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is yellowish or greenish.",
+      "lay": "I'm bringing up yellowish or greenish sputum.",
+      "source_quote": "...I'm bringing up sputum uh pretty much um like every time I'm coughing up I'm bringing up some yellowish or greenish uh sputum."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Amount of sputum is about the size of the inside of the palm.",
+      "lay": "I'm bringing up about the size of the inside of my palm each time I cough.",
+      "source_quote": "I I would say its um would would be the like just the little inside of my uh palm each time."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with exertion.",
+      "lay": "I just can't catch my breath with any type of exertion.",
+      "source_quote": "...it's any type of exertion, I just can't catch my breath."
+    },
+    {
+      "id": "chest_discomfort_character",
+      "category": "presenting complaint",
+      "clinical": "Chest discomfort is described as congestion.",
+      "lay": "I feel congested in my chest.",
+      "source_quote": "I kind of I just I feel congested I guess."
+    },
+    {
+      "id": "chest_discomfort_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest discomfort has been present for the past four to five days.",
+      "lay": "It's just kind of been there over these past four or five days.",
+      "source_quote": "It's it's kind of just always, it's just kind of been there over these past uh like four or five days."
+    },
+    {
+      "id": "feverish",
+      "category": "presenting complaint",
+      "clinical": "Patient feels feverish over the last couple of days.",
+      "lay": "I do think I feel a bit feverish over the last couple of days.",
+      "source_quote": "...I do think I I feel a bit feverish. Um uh yeah, and I I've noticed that actually over the last uh couple of days."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "I haven't noticed any blood.",
+      "source_quote": "No, no, no blood."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_travel_recently",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "I've been home, no travel recently.",
+      "source_quote": "No, I I I I've been been home."
+    },
+    {
+      "id": "inhaler_use",
+      "category": "medication",
+      "clinical": "Uses an inhaler, Ventolin and Symbicort.",
+      "lay": "I have a couple of inhalers, I usually use them.",
+      "source_quote": "Yeah, I I did try uh, using an inhaler. I have um a couple up those..."
+    },
+    {
+      "id": "inhaler_frequency",
+      "category": "medication",
+      "clinical": "Uses inhaler two to three times a week, more during exacerbation.",
+      "lay": "I typically use it maybe two or three times a week.",
+      "source_quote": "...but typically I will use it maybe two or three times a week."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches.",
+      "lay": "I haven't noticed any headaches.",
+      "source_quote": "No, I haven't noticed anything like that."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No significant fatigue, energy is OK.",
+      "lay": "My energy has been OK.",
+      "source_quote": "...but my energy has been been OK."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No sensation of palpitations.",
+      "lay": "I haven't felt anything like that.",
+      "source_quote": "No, I haven't felt anything like that."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation.",
+      "lay": "I don't have any diarrhea or constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urination_issues",
+      "category": "negatives",
+      "clinical": "No issues with urination.",
+      "lay": "I have no problems there.",
+      "source_quote": "No, uh no problems there."
+    },
+    {
+      "id": "no_sleep_changes",
+      "category": "negatives",
+      "clinical": "No changes in sleep or appetite.",
+      "lay": "That's been pretty good.",
+      "source_quote": "Um no, that that's been pretty good."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "Uh no, I haven't had any night sweats."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "No significant weight change.",
+      "lay": "I think my weight's been about the same.",
+      "source_quote": "I think my weight's been about the same."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No exposure to anyone sick recently.",
+      "lay": "I haven't been around anybody sick recently.",
+      "source_quote": "So I haven't been around anybody sick recently."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Diagnosed with COPD, high blood pressure, and GERD.",
+      "lay": "I've been diagnosed with COPD, high blood pressure, and GERD.",
+      "source_quote": "Um yeah, so I I have been I've been diagnosed with COPD uh as well as uh, high blood pressure and uh GERD."
+    },
+    {
+      "id": "copd_diagnosis_time",
+      "category": "past medical history",
+      "clinical": "Diagnosed with COPD three years ago.",
+      "lay": "I was diagnosed with COPD about three years ago.",
+      "source_quote": "Uh about three years ago."
+    },
+    {
+      "id": "medication_for_conditions",
+      "category": "medication",
+      "clinical": "Takes Ventolin, Symbicort, ACE inhibitor, and Tums.",
+      "lay": "I take Ventolin, Symbicort daily, and an ACE inhibitor for blood pressure.",
+      "source_quote": "Yeah, so I have a medication uh Ventolin, I take Symbicort daily um which is like a steroid type medication."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "I don't have any allergies to medications.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries.",
+      "lay": "I haven't had any past hospitalizations or surgeries.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "Nothing like that in my family.",
+      "source_quote": "Uh nothing like that, no."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "No cancers in my family.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with daughter in an apartment.",
+      "lay": "I'm living with my daughter in an apartment.",
+      "source_quote": "Yeah, so um I'm living with um with just my uh daughter in a in an apartment."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Works at a grocery store.",
+      "lay": "I've been working at the grocery store.",
+      "source_quote": "Yeah, so I I've been working at the um at the grocery store."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes about a pack a day for 30-40 years.",
+      "lay": "I smoke about a pack a day and I've smoked for about 30 or 40 years.",
+      "source_quote": "I do, yeah. Uh I smoke about a pack a day. Um and I I've smoked for, now well, probably like 30 or 40 years."
+    },
+    {
+      "id": "no_other_drugs",
+      "category": "negatives",
+      "clinical": "No use of other drugs besides cigarettes.",
+      "lay": "I just smoke cigarettes, nothing else.",
+      "source_quote": "Uh no, no, just just cigarettes."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks wine with dinner on weekends.",
+      "lay": "I'll have some wine with dinner on the weekends.",
+      "source_quote": "Uh yeah, I mean I'll have some uh wine with dinner on the weekends, but that's about it."
+    }
+  ]
+}

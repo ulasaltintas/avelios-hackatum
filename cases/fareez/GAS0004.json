@@ -1,0 +1,203 @@
+{
+  "case_id": "GAS0004",
+  "source_transcript": "data/fareez/transcripts/GAS0004.txt",
+  "dropped_facts": [
+    "diarrhea_frequency",
+    "no_blood_in_stool",
+    "no_fever_or_chills"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having diarrhea for the past three to four days.",
+  "facts": [
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of diarrhea episodes.",
+      "lay": "I've been having diarrhea for the past three to four days.",
+      "source_quote": "I've been having diarrhea for the past three to four days."
+    },
+    {
+      "id": "diarrhea_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of diarrhea episodes.",
+      "lay": "It's been pretty bad.",
+      "source_quote": "it's been pretty bad."
+    },
+    {
+      "id": "stool_character",
+      "category": "presenting complaint",
+      "clinical": "Character of stools during diarrhea.",
+      "lay": "They've mostly been loose.",
+      "source_quote": "I think they've mostly been loose."
+    },
+    {
+      "id": "no_previous_diarrhea",
+      "category": "negatives",
+      "clinical": "No previous history of similar diarrhea episodes.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_blood_in_vomit",
+      "category": "negatives",
+      "clinical": "No blood in vomit.",
+      "lay": "No, it's just watery.",
+      "source_quote": "No, it's just watery."
+    },
+    {
+      "id": "nausea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nausea.",
+      "lay": "I have actually, but it's not been as bad as the diarrhea.",
+      "source_quote": "I have actually, but it's not been as bad as the diarrhea."
+    },
+    {
+      "id": "vomiting_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of vomiting episodes.",
+      "lay": "I did vomit, I think twice yesterday.",
+      "source_quote": "I did vomit, I think twice yesterday."
+    },
+    {
+      "id": "nausea_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nausea.",
+      "lay": "It's on and off.",
+      "source_quote": "It's on and off."
+    },
+    {
+      "id": "eating_less",
+      "category": "presenting complaint",
+      "clinical": "Change in appetite.",
+      "lay": "I have been eating less specially since yesterday.",
+      "source_quote": "I have been eating less specially since yesterday."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "No changes in urine or discomfort when urinating.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or changes in skin.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "No significant weight change noted.",
+      "lay": "I actually haven't weighed myself in the past five days, so I don't, I don't know.",
+      "source_quote": "I actually haven't weighed myself in the past five days, so I don't, I don't know."
+    },
+    {
+      "id": "no_digestive_history",
+      "category": "negatives",
+      "clinical": "No history of digestive problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma.",
+      "lay": "I have asthma.",
+      "source_quote": "I have asthma."
+    },
+    {
+      "id": "medication_asthma",
+      "category": "medication",
+      "clinical": "Uses inhalers for asthma management.",
+      "lay": "I've got some puffers that my family doc gave me.",
+      "source_quote": "I've got some puffers that my family doc gave me."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No I don't.",
+      "source_quote": "No I don't."
+    },
+    {
+      "id": "no_hospitalization",
+      "category": "negatives",
+      "clinical": "No history of hospitalization.",
+      "lay": "I wasn't hospitalized, no.",
+      "source_quote": "I wasn't hospitalized, no."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "Nope, I don't think so.",
+      "source_quote": "Nope, I don't think so."
+    },
+    {
+      "id": "living_with_roommates",
+      "category": "social history",
+      "clinical": "Living situation with roommates.",
+      "lay": "I live with two roommates.",
+      "source_quote": "I live with two roommates."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "I might have like a glass or two on the weekends.",
+      "source_quote": "I might have like a glass or two on the weekends."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_substances",
+      "category": "negatives",
+      "clinical": "No use of other substances.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "typical_diet",
+      "category": "social history",
+      "clinical": "Typical dietary habits.",
+      "lay": "I like to have oatmeal for breakfast, maybe like a salad for lunch, and eat out at night.",
+      "source_quote": "I like to have oatmeal for breakfast. I usually make something quick for lunch, maybe like a salad, and then I might have my, I'll probably just like eat out at night."
+    },
+    {
+      "id": "family_history_digestive_problems",
+      "category": "family history",
+      "clinical": "Family history of digestive issues.",
+      "lay": "My brother had appendicitis when he was young.",
+      "source_quote": "My brother had appendicitis when he was young."
+    },
+    {
+      "id": "family_history_surgery",
+      "category": "family history",
+      "clinical": "Family history of surgical procedures.",
+      "lay": "My mom has had a hysterectomy if that counts.",
+      "source_quote": "My mom has had a hysterectomy if that counts."
+    }
+  ]
+}

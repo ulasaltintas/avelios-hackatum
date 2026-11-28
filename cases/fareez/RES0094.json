@@ -1,0 +1,213 @@
+{
+  "case_id": "RES0094",
+  "source_transcript": "data/fareez/transcripts/RES0094.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've had a runny nose over the last few days and I've started to have a sore throat as well.",
+  "facts": [
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose symptoms.",
+      "lay": "The runny nose started about five days ago.",
+      "source_quote": "I would, so the runny nose started, uh, about five days ago."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "The sore throat started about the same time as the runny nose.",
+      "source_quote": "and, and the sore throat, uhm, about the same."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge.",
+      "lay": "It's been kind of watery, it's clear.",
+      "source_quote": "Uh, it's been kind of watery, it's clear."
+    },
+    {
+      "id": "sore_throat_progression",
+      "category": "presenting complaint",
+      "clinical": "Progression of sore throat symptoms.",
+      "lay": "It did get a little bit worse initially and since then it's been kind of stable.",
+      "source_quote": "Uh, it did get a little bit worse initially and since then it's been kind of stable."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "No difficulties swallowing despite sore throat.",
+      "lay": "It is a bit sore to swallow but I've been able to still eat.",
+      "source_quote": "No, it, it is a bit sore, uhm, to swallow so it takes me a little bit longer to eat, but I've been able to still, still eat."
+    },
+    {
+      "id": "hoarseness",
+      "category": "negatives",
+      "clinical": "No changes in voice or hoarseness.",
+      "lay": "No, I haven't noticed any changes in my voice.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nasal_congestion",
+      "category": "presenting complaint",
+      "clinical": "Presence of nasal congestion.",
+      "lay": "Yes, my nose does feel stuffy.",
+      "source_quote": "Yeah it does, yes."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "difficulty_breathing",
+      "category": "negatives",
+      "clinical": "No difficulties breathing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "gastrointestinal_symptoms",
+      "category": "negatives",
+      "clinical": "No gastrointestinal symptoms reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I have felt a little bit more drowsy these last few days.",
+      "source_quote": "I, I have felt a little bit more drowsy these last few days."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Presence of muscle aches.",
+      "lay": "Yeah, I have had some muscle aches as well.",
+      "source_quote": "uhm, yeah my, uhm, I have had some muscle aches as well."
+    },
+    {
+      "id": "medication_use",
+      "category": "medication",
+      "clinical": "Use of over-the-counter cold medication.",
+      "lay": "I did use some cold medication to help because I was having a headache.",
+      "source_quote": "I did use, uh, some uhm, like cold medication to help because I was having a headache as well."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of headache.",
+      "lay": "It's not too bad. It's pretty mild, but it's there.",
+      "source_quote": "It's not too bad. It's pretty mild, but it's there."
+    },
+    {
+      "id": "headache_history",
+      "category": "past medical history",
+      "clinical": "History of similar headaches.",
+      "lay": "I don't usually get headaches, but I have felt a headache like this before.",
+      "source_quote": "I don't usually get headaches, but I have felt uhm, a headache like this before though."
+    },
+    {
+      "id": "medical_conditions",
+      "category": "negatives",
+      "clinical": "No known medical conditions.",
+      "lay": "No, I've been healthy.",
+      "source_quote": "No, I've been healthy."
+    },
+    {
+      "id": "regular_medications",
+      "category": "medication",
+      "clinical": "Occasional use of allergy medications.",
+      "lay": "I'll use like Reactine or Claritin sometimes for allergies, but that's it.",
+      "source_quote": "Uh, I'll use like Reactine or Claritin sometimes for allergies, but that's it."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergies to dust and pollen.",
+      "lay": "I have allergies to dust and some environmental things, like pollen or ragweed.",
+      "source_quote": "I have allergies to dust and some environmental things, like pollen or ragweed I think maybe."
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure.",
+      "lay": "I think my dad has high blood pressure.",
+      "source_quote": "Uh, I think my dad has high blood pressure."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Living with parents and sibling.",
+      "lay": "I live with both my parents and I have an older sister as well.",
+      "source_quote": "So I live with both my parents and I have an older sister as well."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No regular smoking or drug use.",
+      "lay": "I did try a vape once or twice, but didn't really like it so, no.",
+      "source_quote": "I did try a vape once or twice, but, didn't really like it so, no."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "No, I haven't tried that.",
+      "source_quote": "Uh, no, I haven't tried that."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "No alcohol consumption reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, we've been doing classes virtually.",
+      "source_quote": "No, we've been doing classes virtually."
+    },
+    {
+      "id": "contact_with_sick",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

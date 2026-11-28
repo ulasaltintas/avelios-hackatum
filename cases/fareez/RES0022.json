@@ -1,0 +1,321 @@
+{
+  "case_id": "RES0022",
+  "source_transcript": "data/fareez/transcripts/RES0022.txt",
+  "dropped_facts": [
+    "breathing_difficulty_after_activity",
+    "smoking"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really short of breath this week.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute exacerbation of shortness of breath.",
+      "lay": "I've been feeling really short of breath this week.",
+      "source_quote": "It's just over the last week I can't like do anything without just feeling really like short of breath."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of symptoms is one week.",
+      "lay": "It's been really bad this week.",
+      "source_quote": "But just like a week ago, it just got really bad."
+    },
+    {
+      "id": "shortness_of_breath_exacerbation",
+      "category": "presenting complaint",
+      "clinical": "Worsening of chronic condition.",
+      "lay": "It's been getting worse over the past few years, but this week it just got really bad.",
+      "source_quote": "I feel like over a few years it's been getting worse, but this week it just got really bad in particular."
+    },
+    {
+      "id": "activity_limitations",
+      "category": "presenting complaint",
+      "clinical": "Inability to perform normal activities due to dyspnea.",
+      "lay": "I haven't been able to walk my dog around the block.",
+      "source_quote": "I haven't been able to do that like my husband's been doing it."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No, I haven't had any chest pain.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "cough_present",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough associated with COPD.",
+      "lay": "Yeah, I have a cough because of my COPD.",
+      "source_quote": "Yeah, like I again like I do normally because of my COPD."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Worsening of cough symptoms.",
+      "lay": "It's just been really worse this week.",
+      "source_quote": "It's just been really. It's been even worse this week."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Dry cough without significant sputum production.",
+      "lay": "It's been pretty dry.",
+      "source_quote": "It's been pretty dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "Absence of significant sputum production.",
+      "lay": "No, I'm not bringing up any sputum with my cough.",
+      "source_quote": "No, maybe maybe a tiny bit, but I kinda do that like anyways."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "Absence of hemoptysis.",
+      "lay": "No, I haven't coughed up any blood.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Subjective fever without thermometer confirmation.",
+      "lay": "I've felt like really hot.",
+      "source_quote": "I have felt like really hot."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste sensation.",
+      "lay": "I couldn't really taste my breakfast.",
+      "source_quote": "I'm pretty sure I couldn't really taste my breakfast."
+    },
+    {
+      "id": "loss_of_smell",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell sensation.",
+      "lay": "I don't think I've really been smelling much.",
+      "source_quote": "I don't think I've really been smelling much."
+    },
+    {
+      "id": "no_nasal_congestion",
+      "category": "negatives",
+      "clinical": "Absence of nasal congestion.",
+      "lay": "It's not particularly congested or anything.",
+      "source_quote": "It's not, it's not particularly congested or anything."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats.",
+      "lay": "No, I haven't had that.",
+      "source_quote": "Oh no, I haven't had that."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss reported.",
+      "lay": "No, I think I've been pretty well the same.",
+      "source_quote": "No, I think I've been pretty well the same."
+    },
+    {
+      "id": "appetite_normal",
+      "category": "presenting complaint",
+      "clinical": "Normal appetite prior to loss of taste.",
+      "lay": "I think I was eating like pretty OK.",
+      "source_quote": "I think I was eating like pretty OK."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "Absence of palpitations or racing heart.",
+      "lay": "No, I haven't felt like my heart was racing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness or lightheadedness.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Oh no, I don't think so."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Absence of abdominal pain.",
+      "lay": "No, I don't have any abdominal pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No, I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of diarrhea.",
+      "lay": "Maybe maybe a little diarrhea.",
+      "source_quote": "Maybe maybe a little diarrhea."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea started yesterday.",
+      "lay": "It started yesterday.",
+      "source_quote": "Like yesterday."
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea occurred twice with loose stools.",
+      "lay": "I went to the bathroom probably like twice where it was really loose.",
+      "source_quote": "So probably like twice where it was really loose."
+    },
+    {
+      "id": "no_blood_in_diarrhea",
+      "category": "negatives",
+      "clinical": "Absence of blood in diarrhea.",
+      "lay": "No, I didn't notice any blood.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "Absence of urinary problems.",
+      "lay": "No, I haven't had any urinary problems.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of headaches.",
+      "lay": "I've had headaches.",
+      "source_quote": "Come to think of it a little bit, I just thought I was like it was maybe because I was tired."
+    },
+    {
+      "id": "headaches_past",
+      "category": "past medical history",
+      "clinical": "History of headaches related to fatigue.",
+      "lay": "I've only had headaches when there are reasons for it, like being really overtired.",
+      "source_quote": "Um, I mean only when there is like reasons for it, like being really overtired."
+    },
+    {
+      "id": "no_photophobia",
+      "category": "negatives",
+      "clinical": "Absence of photophobia or sensitivity to light.",
+      "lay": "No, I don't have any sensitivity to light.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_aches",
+      "category": "negatives",
+      "clinical": "Absence of joint or muscle aches.",
+      "lay": "No, I don't have any joint aches.",
+      "source_quote": "No."
+    },
+    {
+      "id": "COPD_history",
+      "category": "past medical history",
+      "clinical": "History of chronic obstructive pulmonary disease (COPD).",
+      "lay": "I see a physician for my COPD.",
+      "source_quote": "Just like the COPD."
+    },
+    {
+      "id": "inhaler_use",
+      "category": "medication",
+      "clinical": "Inhaler prescribed for COPD, not recently used.",
+      "lay": "I have an inhaler, but I ran out of it.",
+      "source_quote": "I have an inhaler. Ah. That was probably like before covid that it was prescribed and then I ran out at some point."
+    },
+    {
+      "id": "inhaler_last_used",
+      "category": "medication",
+      "clinical": "Last use of inhaler was two months ago.",
+      "lay": "I probably ran out like two months ago.",
+      "source_quote": "I probably ran out like two months ago."
+    },
+    {
+      "id": "inhaler_usage_frequency",
+      "category": "medication",
+      "clinical": "Inhaler used occasionally, about once a week.",
+      "lay": "I was using it maybe once a week.",
+      "source_quote": "Oh, maybe once you're once a week."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, about one glass of wine per week.",
+      "lay": "I drink maybe like a glass of wine on a Friday.",
+      "source_quote": "Like maybe like a glass of wine on a Friday."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "Absence of marijuana use.",
+      "lay": "No, I don't smoke marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Absence of recreational drug use.",
+      "lay": "No, I don't use recreational drugs.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "family_history_hypertension",
+      "category": "family history",
+      "clinical": "Family history of hypertension.",
+      "lay": "My dad had high blood pressure.",
+      "source_quote": "My dad had like high blood pressure."
+    },
+    {
+      "id": "no_family_history_heart_attack",
+      "category": "negatives",
+      "clinical": "No family history of heart attack.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No, nobody in my family has lung conditions.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "No, there are no cancers that run in my family.",
+      "source_quote": "No."
+    },
+    {
+      "id": "feeling_tired",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling tired.",
+      "lay": "I just feel tired.",
+      "source_quote": "I just feel tired."
+    }
+  ]
+}

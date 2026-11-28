@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0180",
+  "source_transcript": "data/fareez/transcripts/RES0180.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've started to have this cough that started like 2 days ago.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 1-2 days ago.",
+      "lay": "I started to have this cough that started like 2 days ago.",
+      "source_quote": "so I started to have this cough that started like 2 days ago"
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started 1-2 days ago.",
+      "lay": "The headache has come after the cough started.",
+      "source_quote": "I think the the cough started 1st and then the headache and achiness has come after."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity rated 4 out of 10.",
+      "lay": "I'd say a four.",
+      "source_quote": "I'd say a four."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is dull and achy.",
+      "lay": "It's a kind of a dull, achy pain.",
+      "source_quote": "It's a kind of a dull, achy pain."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache located in the front and sides of the head.",
+      "lay": "It's kind of in the front of my head and on both sides as well.",
+      "source_quote": "kind of in the front of uh I have my over my head and on both sides as well."
+    },
+    {
+      "id": "feverish",
+      "category": "presenting complaint",
+      "clinical": "Patient feels feverish but hasn't checked temperature.",
+      "lay": "I felt a bit feverish as well.",
+      "source_quote": "I felt a bit feverish as well."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's pretty dry.",
+      "source_quote": "It's pretty dry."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No blood or sputum.",
+      "source_quote": "No blood or sputum."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "I haven't been short of breath.",
+      "source_quote": "No thats I haven't been short of breath."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "I haven't had any chest pains.",
+      "source_quote": "No, I haven't had any chest pains."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "Nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain or stiffness.",
+      "lay": "Nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No running or stuffy nose.",
+      "lay": "I haven't had anything like that.",
+      "source_quote": "No, my, I haven't had anything like that."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "loss_of_smell",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell confirmed.",
+      "lay": "Yeah, I have actually lost my sense of smell.",
+      "source_quote": "Uh yeah I have actually. Yeah, I have."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste confirmed.",
+      "lay": "Yeah, I have actually lost my sense of taste.",
+      "source_quote": "Uh yeah I have actually. Yeah, I have."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss; weight stable.",
+      "lay": "I've been, that's been stable.",
+      "source_quote": "No weight loss, I've been, that's been stable."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No significant fatigue.",
+      "lay": "Not really. That's been OK.",
+      "source_quote": "Uh, not really. That's been OK."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes.",
+      "lay": "No rashes.",
+      "source_quote": "No rashes."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements normal; no diarrhea or blood in stool.",
+      "lay": "Everything has been normal there.",
+      "source_quote": "No, that, everything has been normal there."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No nausea or vomiting.",
+      "source_quote": "No nausea or vomiting."
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite confirmed.",
+      "lay": "I've been less interested in food for sure.",
+      "source_quote": "I've been, less interested in food for sure."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "No changes in urinary habits.",
+      "lay": "I haven't had any pain or any anything changing to my urinary habits.",
+      "source_quote": "No, I haven't had any any pain or any anything changing to my urinary habits."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I do have high blood pressure.",
+      "source_quote": "Uh, I I do have high blood pressure."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I do have high cholesterol.",
+      "source_quote": "and high cholesterol."
+    },
+    {
+      "id": "taking_statins",
+      "category": "medication",
+      "clinical": "Patient takes a statin.",
+      "lay": "I take a statin.",
+      "source_quote": "I take a statin as well as a what is it, an ACE inhibitor."
+    },
+    {
+      "id": "taking_ace_inhibitor",
+      "category": "medication",
+      "clinical": "Patient takes an ACE inhibitor for blood pressure.",
+      "lay": "I take an ACE inhibitor for the blood pressure.",
+      "source_quote": "I think, for the blood pressure, yeah."
+    },
+    {
+      "id": "up_to_date_immunizations",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I am yes I think so.",
+      "source_quote": "Uh, I am yes I think so."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "I don't, no.",
+      "source_quote": "I don't, no."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "Sometimes I'll have a glass of wine on the weekend.",
+      "source_quote": "Yeah, sometimes I'll have a glass of wine on the weekend or something like that."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I don't think so.",
+      "source_quote": "No, I I don't think so."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife and two sons.",
+      "lay": "I live with my wife and our two sons.",
+      "source_quote": "I live with my wife and our two sons."
+    },
+    {
+      "id": "son_recent_cough",
+      "category": "family history",
+      "clinical": "Son had a cough and sore throat last week.",
+      "lay": "My son actually had a cough and a sore throat I think like last week.",
+      "source_quote": "my son actually had a cough and a sore throat I think like last week or something like that but it just went it went away."
+    },
+    {
+      "id": "no_old_carpets_asbestos_mold",
+      "category": "negatives",
+      "clinical": "No old carpets, asbestos, or mold in the home.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "case_id": "RES0028",
+  "source_transcript": "data/fareez/transcripts/RES0028.txt",
+  "dropped_facts": [
+    "past_medical_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "acute chest pain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "retail store manager"
+  },
+  "opening_line": "My chest is really hurting.",
+  "facts": [
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located on the left side of the chest.",
+      "lay": "It's more on the left side of my chest.",
+      "source_quote": "but more on the left side of my chest."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as stabbing and tight.",
+      "lay": "The pain is stabbing, but also it feels really tight in my chest.",
+      "source_quote": "It's stabbing, but also it feels really really tight in my chest."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain rated 6 out of 10.",
+      "lay": "I think at 6.",
+      "source_quote": "I think at 6."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain started this morning after getting out of bed.",
+      "lay": "It started this morning just right after I got out of bed.",
+      "source_quote": "It started this morning just right after I got out of bed."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain duration approximately 6 hours.",
+      "lay": "I would say about six hours ago.",
+      "source_quote": "I would say about. Six hours ago."
+    },
+    {
+      "id": "chest_pain_progression",
+      "category": "presenting complaint",
+      "clinical": "Pain is getting worse.",
+      "lay": "It's getting worse.",
+      "source_quote": "It's getting worse."
+    },
+    {
+      "id": "chest_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain is localized to the chest.",
+      "lay": "The pain is just in my chest.",
+      "source_quote": "The pain is just in my chest."
+    },
+    {
+      "id": "chest_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Sitting up alleviates pain.",
+      "lay": "Sitting up tends to make it feel a bit better.",
+      "source_quote": "Sitting up tends to make it feel a bit better."
+    },
+    {
+      "id": "chest_pain_aggravation",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with deep breathing.",
+      "lay": "It gets worse every time I breathe in.",
+      "source_quote": "It gets worse every time I breathe in."
+    },
+    {
+      "id": "chest_pain_breathing",
+      "category": "presenting complaint",
+      "clinical": "Sharp stabbing pain when breathing in.",
+      "lay": "It's a sharp stabbing pain.",
+      "source_quote": "It's a sharp stabbing pain."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiencing difficulty breathing.",
+      "lay": "I'm having a hard time breathing.",
+      "source_quote": "I'm having a hard time breathing."
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recent travel to Italy for three weeks.",
+      "lay": "I was in Italy for the past three weeks actually, just got back last night.",
+      "source_quote": "I was in in Italy for the past three weeks actually, just got back last night."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Experiencing chills.",
+      "lay": "I've been having chills the last few days.",
+      "source_quote": "I've been having chills the last few days."
+    },
+    {
+      "id": "leg_swelling",
+      "category": "presenting complaint",
+      "clinical": "Legs felt swollen during flight.",
+      "lay": "My legs felt a bit swollen on the way back on the airplane.",
+      "source_quote": "My legs felt a bit swollen on the way back on the airplane."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Feeling tired, possibly jet lagged.",
+      "lay": "I've been really tired with all of the traveling, so I think maybe I'm just jet lagged.",
+      "source_quote": "I've been really tired with all of the traveling, so I think maybe I'm just jet lagged."
+    },
+    {
+      "id": "palpitations",
+      "category": "presenting complaint",
+      "clinical": "Noticing heart racing since this morning.",
+      "lay": "Since this morning it's felt like my heart is racing.",
+      "source_quote": "since this morning it's felt like my heart is is racing."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Experiencing a dry cough.",
+      "lay": "I've had a cough since last week, but it feels much worse today.",
+      "source_quote": "I've had a cough since last week, but it feels much worse today."
+    },
+    {
+      "id": "no_cough_blood",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No nausea or vomiting.",
+      "source_quote": "No. No nausea or vomiting."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "birth_control",
+      "category": "medication",
+      "clinical": "Taking daily birth control pill for two years.",
+      "lay": "I take a daily birth control pill.",
+      "source_quote": "Yeah, I take a daily birth control pill."
+    },
+    {
+      "id": "multi_vitamins",
+      "category": "medication",
+      "clinical": "Taking daily multivitamin.",
+      "lay": "I also take a daily multi vitamin.",
+      "source_quote": "also a daily multi vitamin."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations reported.",
+      "lay": "None that I can think of.",
+      "source_quote": "Um none that I can think of."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No surgeries.",
+      "source_quote": "No surgeries."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Family history of heart attack; mother died at 43.",
+      "lay": "My mother died of a heart attack when she was 43.",
+      "source_quote": "my mother died of a heart attack when she was 43."
+    },
+    {
+      "id": "family_history_heart_attack_grandmother",
+      "category": "family history",
+      "clinical": "Grandmother had a heart attack at a younger age.",
+      "lay": "My grandma also had a heart attack when she was younger.",
+      "source_quote": "my grandma also had a heart attack when she when she was younger."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I live in an apartment by myself.",
+      "source_quote": "Yeah, I live in an apartment by myself."
+    },
+    {
+      "id": "employment",
+      "category": "social history",
+      "clinical": "Works as a retail store manager.",
+      "lay": "I'm in charge of a retail store as a manager there.",
+      "source_quote": "I'm in charge of um a retail store as a manager there."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use on weekends.",
+      "lay": "Sometimes on weekends or if I'm socializing with friends, but not very often.",
+      "source_quote": "Sometimes on weekends or if I'm socializing with friends, but not very often."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "Never.",
+      "source_quote": "Never."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes approximately 2 packs of cigarettes per day since age 12.",
+      "lay": "I smoke about 2 packs of cigarettes per day. And I've been smoking since I was 12.",
+      "source_quote": "Yes, I smoke about 2 packs of cigarettes per day. And I've been smoking since I was 12."
+    },
+    {
+      "id": "no_exercise",
+      "category": "social history",
+      "clinical": "Limited exercise due to busy lifestyle.",
+      "lay": "Life's a bit too busy and hectic right now.",
+      "source_quote": "Life's a bit too busy and hectic right now right now, unfortunately."
+    },
+    {
+      "id": "poor_diet",
+      "category": "social history",
+      "clinical": "Diet consists mainly of fast food and fried foods.",
+      "lay": "A lot of fast food. I know I could work on that, but again, with the busy lifestyle we tend to eat a lot of fried foods and fatty foods.",
+      "source_quote": "A lot of fast food. I know I could work on that, but again, with the busy lifestyle we tend to eat a lot of fried foods and fatty foods."
+    }
+  ]
+}

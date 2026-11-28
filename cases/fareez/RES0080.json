@@ -1,0 +1,348 @@
+{
+  "case_id": "RES0080",
+  "source_transcript": "data/fareez/transcripts/RES0080.txt",
+  "dropped_facts": [
+    "shortness_of_breath_progression"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired mechanic"
+  },
+  "opening_line": "I'm just feeling worse with my COPD.",
+  "facts": [
+    {
+      "id": "copd",
+      "category": "past medical history",
+      "clinical": "Chronic Obstructive Pulmonary Disease (COPD)",
+      "lay": "I do have COPD.",
+      "source_quote": "I do have COPD."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath",
+      "lay": "I just feel so much worse.",
+      "source_quote": "I just feel so much worse."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath",
+      "lay": "It's been worse over the past three days.",
+      "source_quote": "I just feel so much worse."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath on exertion",
+      "lay": "I'm having more difficulty climbing stairs, or even just going to the bathroom.",
+      "source_quote": "I'm having more difficulty climbing stairs, or even just going to the bathroom."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum",
+      "lay": "It's kinda yellow, green.",
+      "source_quote": "Yeah, I don't know it's kinda yellow, uh, green."
+    },
+    {
+      "id": "sputum_change",
+      "category": "presenting complaint",
+      "clinical": "Change in sputum characteristics",
+      "lay": "Usually it's just sort of whiteish and foamy, and it's different now.",
+      "source_quote": "Yeah, yeah, so usually it's just sort of whiteish and foamy, and uh, yeah it's different."
+    },
+    {
+      "id": "sputum_volume",
+      "category": "presenting complaint",
+      "clinical": "Increased sputum volume",
+      "lay": "It's a lot more than usual, every time I'm coughing it's just like spoonfuls.",
+      "source_quote": "it's just like, spoonfuls, it's a lot more than usual."
+    },
+    {
+      "id": "cough_duration",
+      "category": "past medical history",
+      "clinical": "Duration of cough",
+      "lay": "I've had a cough for the past 20 years.",
+      "source_quote": "Oh yeah, I've had a cough for the past 20 years."
+    },
+    {
+      "id": "cough_exacerbation_smoking",
+      "category": "presenting complaint",
+      "clinical": "Cough exacerbation related to smoking",
+      "lay": "It's a bit worse when I'm smoking.",
+      "source_quote": "Well, it's a bit worse when I'm smoking."
+    },
+    {
+      "id": "cough_worse_recently",
+      "category": "negatives",
+      "clinical": "Cough has not worsened recently",
+      "lay": "No, my cough has not been worse these past couple of days.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported",
+      "lay": "No, I haven't had any headaches.",
+      "source_quote": "No."
+    },
+    {
+      "id": "ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain reported",
+      "lay": "No, I don't have any ear pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain reported",
+      "lay": "No, I don't have any eye pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported",
+      "lay": "No, I don't have a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "loss_of_smell",
+      "category": "negatives",
+      "clinical": "No loss of smell reported",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "negatives",
+      "clinical": "No loss of taste reported",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing present",
+      "lay": "I've had a little bit of wheezing.",
+      "source_quote": "A little bit. It's been there for a while though."
+    },
+    {
+      "id": "wheezing_change",
+      "category": "negatives",
+      "clinical": "No change in wheezing reported",
+      "lay": "No, I don't think so. I can't tell.",
+      "source_quote": "No, I don't think so. I don't know. I can't tell."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported",
+      "lay": "No, I haven't had any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness reported",
+      "lay": "No, I haven't had any lightheadedness.",
+      "source_quote": "No."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported",
+      "lay": "No, I haven't had any heart palpitations.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported",
+      "lay": "No, I haven't had any abdominal pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported",
+      "lay": "No, I haven't had any nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported",
+      "lay": "No, I haven't had any vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported",
+      "lay": "No, I haven't had any urinary problems.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported",
+      "lay": "No, I haven't had any bowel problems.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "fevers",
+      "category": "negatives",
+      "clinical": "No fevers reported",
+      "lay": "No, I haven't had any fevers.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Chills reported",
+      "lay": "I think I was feeling very chilly last night.",
+      "source_quote": "I think I was feeling very chilly last night."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported",
+      "lay": "No, my clothes still fit, they're all fine.",
+      "source_quote": "No, uh, yeah, my clothes still fit, they're all, they're fine."
+    },
+    {
+      "id": "leg_swelling",
+      "category": "negatives",
+      "clinical": "No leg swelling reported",
+      "lay": "No, I haven't noticed any leg swelling.",
+      "source_quote": "No."
+    },
+    {
+      "id": "belly_swelling",
+      "category": "negatives",
+      "clinical": "No belly swelling reported",
+      "lay": "No, I haven't noticed any swelling in my belly.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "past medical history",
+      "clinical": "History of hospitalization for breathing difficulties",
+      "lay": "I've been to the ER a couple of times for breathing difficulties.",
+      "source_quote": "I've been to the ER a couple of times and this one time, it was similar to this time, when I was having difficulties breathing."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "History of knee replacement surgery",
+      "lay": "I had a knee replacement.",
+      "source_quote": "I had, uh, I had a knee replacement."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with wife in an apartment",
+      "lay": "I live with my wife in an apartment.",
+      "source_quote": "Yeah, I live with my wife about ten minutes away from here. We live in an apartment."
+    },
+    {
+      "id": "retirement",
+      "category": "social history",
+      "clinical": "Retired two years ago",
+      "lay": "I retired two years ago.",
+      "source_quote": "I retired two years ago."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Former occupation as a mechanic",
+      "lay": "I used to work at Chrysler, as a mechanic.",
+      "source_quote": "I used to work at Chrysler, as a mechanic."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts",
+      "lay": "No, I haven't been around anybody who might be sick.",
+      "source_quote": "No."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel",
+      "lay": "No, I've just been staying indoors.",
+      "source_quote": "No, I've just been staying indoors."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes approximately one pack of cigarettes per day",
+      "lay": "I smoke about a pack a day.",
+      "source_quote": "I smoke about a pack a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Duration of smoking habit",
+      "lay": "I've been smoking for about forty-five years.",
+      "source_quote": "Let's see, about forty-five years."
+    },
+    {
+      "id": "thoughts_on_quitting",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient has no intention to quit smoking",
+      "lay": "I don't think I can quit. It's not gonna happen.",
+      "source_quote": "I don't think I can quit. It's not gonna happen."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol on weekends",
+      "lay": "I drink a glass or two every weekend.",
+      "source_quote": "I drink a glass or two every weekend."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs",
+      "lay": "No, I don't use any recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure",
+      "lay": "Uhm, high blood pressure runs in my family.",
+      "source_quote": "Uhm, high blood pressure."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "negatives",
+      "clinical": "No family history of lung cancer",
+      "lay": "No, nobody in my family has had lung cancer.",
+      "source_quote": "No."
+    }
+  ]
+}

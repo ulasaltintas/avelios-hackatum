@@ -1,0 +1,255 @@
+{
+  "case_id": "RES0208",
+  "source_transcript": "data/fareez/transcripts/RES0208.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "financial advisor"
+  },
+  "opening_line": "I've just been feeling really short of breath and really rundown.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath for a few days.",
+      "lay": "I've just been feeling really short of breath for the last couple days.",
+      "source_quote": "I've just been feeling really short of breath really rundown."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Fatigue for a few days.",
+      "lay": "I've just been feeling really tired for the last couple days.",
+      "source_quote": "I've just been feeling really short of breath really rundown."
+    },
+    {
+      "id": "weakness",
+      "category": "presenting complaint",
+      "clinical": "Feeling weak.",
+      "lay": "I kind of just feel I feel a bit weak.",
+      "source_quote": "I kind of just feel I feel a bit weak."
+    },
+    {
+      "id": "difficulty_breathing_character",
+      "category": "presenting complaint",
+      "clinical": "Difficulty taking deep breaths, feeling laborious.",
+      "lay": "It's hard to get like super deep breaths.",
+      "source_quote": "it's hard to hard to get like super deep breaths."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Felt hot, possible fever.",
+      "lay": "I felt really hot yesterday.",
+      "source_quote": "I felt I think I felt really hot yesterday."
+    },
+    {
+      "id": "loss_of_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "I haven't really been eating a lot.",
+      "source_quote": "I haven't really been eating a lot so."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste.",
+      "lay": "I couldn't really taste my breakfast.",
+      "source_quote": "I couldn't really taste my breakfast."
+    },
+    {
+      "id": "loss_of_smell",
+      "category": "presenting complaint",
+      "clinical": "Decreased sense of smell.",
+      "lay": "Yeah, kind of.",
+      "source_quote": "I haven't thought about it too hard, but yeah, kind of."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Dry cough possibly starting.",
+      "lay": "I feel like I maybe could be starting starting one.",
+      "source_quote": "I feel like I maybe could be starting starting one."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Sore throat starting.",
+      "lay": "I'm starting to feel a little bit like that.",
+      "source_quote": "I'm starting to feel a little bit like that."
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Headaches present, not increased in frequency.",
+      "lay": "I kind of I get I get headaches fairly often.",
+      "source_quote": "I kind of I get I get headaches fairly often."
+    },
+    {
+      "id": "headache_quality",
+      "category": "presenting complaint",
+      "clinical": "Headaches are stress-related.",
+      "lay": "I usually get kind of difficult stress headache.",
+      "source_quote": "I usually get kind of difficult stress headache."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Overall muscle aches.",
+      "lay": "I feel kind of overall achy.",
+      "source_quote": "I would just say I feel kind of overall achy."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose or congestion.",
+      "lay": "I haven't had a runny nose.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "No, no, I haven't."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "No, I wouldn't say so.",
+      "source_quote": "No, yeah no. No chest pain."
+    },
+    {
+      "id": "no_fast_heart_rate",
+      "category": "negatives",
+      "clinical": "No feeling of fast heart rate.",
+      "lay": "No, I wouldn't say so.",
+      "source_quote": "No, I wouldn't say so."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No pain in the belly.",
+      "lay": "No, I meant I haven’t really been eating but yeah.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms.",
+      "lay": "I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_numbness_or_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling in arms or legs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "exposure_to_sick_person",
+      "category": "social history",
+      "clinical": "Exposure to grandchild with a cold.",
+      "lay": "My grandson has a cold.",
+      "source_quote": "my grandson has a cold."
+    },
+    {
+      "id": "no_travel",
+      "category": "social history",
+      "clinical": "No recent travel outside the province.",
+      "lay": "No, no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "reflux_history",
+      "category": "past medical history",
+      "clinical": "History of reflux.",
+      "lay": "I have some reflux that I see my doctor for.",
+      "source_quote": "I have some um like reflux that I see my doctor for."
+    },
+    {
+      "id": "prostate_issue",
+      "category": "past medical history",
+      "clinical": "History of benign prostatic enlargement.",
+      "lay": "My prostate's a little big.",
+      "source_quote": "my prostate's a little big like it's not cancer."
+    },
+    {
+      "id": "avodart_medication",
+      "category": "medication",
+      "clinical": "Taking Avodart for prostate issue.",
+      "lay": "I take avodart.",
+      "source_quote": "I take avodart."
+    },
+    {
+      "id": "tums_medication",
+      "category": "medication",
+      "clinical": "Occasional use of Tums for reflux.",
+      "lay": "I take a tums here and there.",
+      "source_quote": "I take a tums here and there."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No, no.",
+      "source_quote": "Uh no, no."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No, not that I can think of.",
+      "source_quote": "No, not that I can think of."
+    },
+    {
+      "id": "living_with_spouse",
+      "category": "social history",
+      "clinical": "Lives with wife.",
+      "lay": "I live with my wife.",
+      "source_quote": "I live with my wife."
+    },
+    {
+      "id": "working_from_home",
+      "category": "social history",
+      "clinical": "Working from home as a financial advisor.",
+      "lay": "I'm working from home.",
+      "source_quote": "I'm working from home."
+    },
+    {
+      "id": "no_recent_client_visits",
+      "category": "social history",
+      "clinical": "No client visits in the past week.",
+      "lay": "It's probably been a couple weeks since I saw anyone.",
+      "source_quote": "It's probably been a couple weeks since I saw anyone."
+    },
+    {
+      "id": "no_smoking_history",
+      "category": "social history",
+      "clinical": "No significant smoking history.",
+      "lay": "I maybe did for maybe like three years in my 20s.",
+      "source_quote": "I maybe did for maybe like three years in my 20s."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use on weekends.",
+      "lay": "I usually have a whiskey or two on the weekends.",
+      "source_quote": "I usually have a whiskey or two on the weekends."
+    }
+  ]
+}

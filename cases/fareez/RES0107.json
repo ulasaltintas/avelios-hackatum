@@ -1,0 +1,384 @@
+{
+  "case_id": "RES0107",
+  "source_transcript": "data/fareez/transcripts/RES0107.txt",
+  "dropped_facts": [
+    "previous_symptoms",
+    "childhood_allergy_history"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "allergic rhinitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "James",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi I'm here with my son and he's just been feeling awful.",
+  "facts": [
+    {
+      "id": "sneezing_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sneezing symptoms.",
+      "lay": "He's been sneezing all the time.",
+      "source_quote": "He's just been feeling awful. He just has this runny nose and he's been sneezing all the time."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose symptoms.",
+      "lay": "He's always having that runny nose, but it's just been pretty bad over the past two weeks.",
+      "source_quote": "You know kids always do but it's just been pretty bad over the past um two weeks."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge.",
+      "lay": "It's just clear.",
+      "source_quote": "It's just clear like."
+    },
+    {
+      "id": "sneezing_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sneezing symptoms.",
+      "lay": "The sneezing kind of started at about the same time as the runny nose.",
+      "source_quote": "the sneezing kind of started at about the same time."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of nasal congestion.",
+      "lay": "He's like clearing his throat, so I think he's a little bit stuffy.",
+      "source_quote": "But he's like clearing his throat, so I think he's he's a little bit stuffy."
+    },
+    {
+      "id": "breathing_difficulty",
+      "category": "negatives",
+      "clinical": "Absence of difficulty breathing.",
+      "lay": "He hasn't complained about difficulty with breathing.",
+      "source_quote": "But he hasn't complained about difficulty with breathing or like, he's been, like he sleeps with his mouth closed."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough symptoms.",
+      "lay": "In the morning, he just has to like clear his throat a lot and cough.",
+      "source_quote": "In the morning, so I I see that whenever he wakes up in the morning, he just has to like clear his throat a lot and like cough."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "He brings up a little bit of phlegm when he coughs.",
+      "source_quote": "Um, a little bit."
+    },
+    {
+      "id": "phlegm_character",
+      "category": "presenting complaint",
+      "clinical": "Character of phlegm.",
+      "lay": "It's the same stuff that comes out of his nose.",
+      "source_quote": "It's the same stuff that comes out of his nose."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "Absence of blood in sputum.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_loss_of_smell",
+      "category": "negatives",
+      "clinical": "Absence of loss of smell.",
+      "lay": "No.",
+      "source_quote": "Uhh no."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "Absence of changes in vision or hearing.",
+      "lay": "I don't think so.",
+      "source_quote": "Um I don't think so."
+    },
+    {
+      "id": "no_eye_discharge",
+      "category": "negatives",
+      "clinical": "Absence of eye discharge.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_eye_swelling_redness",
+      "category": "negatives",
+      "clinical": "Absence of eye swelling or redness.",
+      "lay": "No, no, no.",
+      "source_quote": "No, no, no."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "Absence of swelling in face, neck, or limbs.",
+      "lay": "No, no I haven't.",
+      "source_quote": "No, no I haven't. It's just his nose is like a little bit red."
+    },
+    {
+      "id": "itching",
+      "category": "presenting complaint",
+      "clinical": "Presence of itching.",
+      "lay": "He's just itching all the time, just itching his nose, itching his ears.",
+      "source_quote": "And uh yeah, he's just he's just itching all the time, just itching his nose, itching his um ears."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "Absence of rashes.",
+      "lay": "No, I checked yesterday night very carefully.",
+      "source_quote": "No, I checked yesterday night very carefully."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss.",
+      "lay": "No, he's been gaining weight so um good that he's been eating well.",
+      "source_quote": "No, he's been gaining weight so um good that he's been eating well."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "Absence of fever or chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "He's a little bit fatigued because of the sneezing and the runny nose.",
+      "source_quote": "He's a little bit fatigued because of the sneezing and the, and the runny nose."
+    },
+    {
+      "id": "no_rapid_breathing",
+      "category": "negatives",
+      "clinical": "Absence of rapid breathing.",
+      "lay": "No, no, his breathing has been good.",
+      "source_quote": "No, no, his breathing has been good."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "presenting complaint",
+      "clinical": "Normal bowel movements.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urine_problems",
+      "category": "negatives",
+      "clinical": "Absence of urine problems.",
+      "lay": "No, no problems there.",
+      "source_quote": "No, no problems there."
+    },
+    {
+      "id": "no_dizziness_fainting",
+      "category": "negatives",
+      "clinical": "Absence of dizziness or fainting spells.",
+      "lay": "No, no, no. I didn't notice anything like that.",
+      "source_quote": "No, no, no. I didn't notice anything like that."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "Absence of confusion.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "itching_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of itching in the nose.",
+      "lay": "Just his nose is itchy too.",
+      "source_quote": "Um just his uh, just his nose and I think his like, I think his mouth is itchy too."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Possible contact with sick individuals.",
+      "lay": "Maybe he was playing outside with a kid from the neighbourhood.",
+      "source_quote": "Um, I don't, maybe. So, two weeks ago he was playing outside, um and I know that he, he does, his symptoms do get worse when he's outside, so I don't know, maybe."
+    },
+    {
+      "id": "no_travel",
+      "category": "social history",
+      "clinical": "No recent travel history.",
+      "lay": "No, we've just been staying at home.",
+      "source_quote": "No, we've just been staying at home."
+    },
+    {
+      "id": "healthy_child",
+      "category": "presenting complaint",
+      "clinical": "Overall health status of the child.",
+      "lay": "Yeah, yeah, he's an, he's a healthy kid.",
+      "source_quote": "Yeah, yeah, he's an, he's a healthy kid."
+    },
+    {
+      "id": "no_pregnancy_complications",
+      "category": "past medical history",
+      "clinical": "Absence of complications during pregnancy.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_birth_complications",
+      "category": "past medical history",
+      "clinical": "Absence of complications at birth.",
+      "lay": "No, no complications.",
+      "source_quote": "No, no complications."
+    },
+    {
+      "id": "no_hospitalization_after_birth",
+      "category": "past medical history",
+      "clinical": "No hospitalization required after birth.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "past medical history",
+      "clinical": "No history of surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of known allergies.",
+      "lay": "Um I don't think so. I know he's not.",
+      "source_quote": "Um I don't think so. I know he's not."
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "Oh he's, he's had eczema. He had it.",
+      "source_quote": "Oh he's, he's had eczema. He had it."
+    },
+    {
+      "id": "eczema_fluctuation",
+      "category": "past medical history",
+      "clinical": "Eczema symptoms fluctuate.",
+      "lay": "Yeah, comes and goes.",
+      "source_quote": "Yeah, comes and goes."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "No current medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "previous_allergy_medications",
+      "category": "medication",
+      "clinical": "History of using over-the-counter allergy medications.",
+      "lay": "I've tried the, uh, yeah, the ones over the counter, um, they do help.",
+      "source_quote": "I've tried the, uh, yeah, the ones over the counter, um, they do help."
+    },
+    {
+      "id": "previous_allergy_medications_effectiveness",
+      "category": "medication",
+      "clinical": "Previous allergy medications were not effective this time.",
+      "lay": "I tried it this time, but uh it didn't do much.",
+      "source_quote": "I tried it this time, but uh it didn't do much."
+    },
+    {
+      "id": "sleep_impairment",
+      "category": "presenting complaint",
+      "clinical": "Impairment of sleep due to symptoms.",
+      "lay": "It does affect his sleep sometimes he doesn't like um, just the itching really bothers him.",
+      "source_quote": "Uh it does affect his sleep sometimes he doesn't like um, just the itching really bothers him."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "family_asthma_history",
+      "category": "family history",
+      "clinical": "Family history of asthma.",
+      "lay": "I have asthma.",
+      "source_quote": "Uh I have asthma."
+    },
+    {
+      "id": "asthma_control",
+      "category": "family history",
+      "clinical": "Asthma is well controlled.",
+      "lay": "It's pretty well controlled.",
+      "source_quote": "Uh no, it's it's pretty well controlled."
+    },
+    {
+      "id": "childhood_asthma_history",
+      "category": "family history",
+      "clinical": "History of asthma in childhood.",
+      "lay": "I used to have asthma as a child.",
+      "source_quote": "I used to have asthma as a child."
+    },
+    {
+      "id": "no_allergy_testing",
+      "category": "negatives",
+      "clinical": "No allergy testing done.",
+      "lay": "No. I didn't think about it.",
+      "source_quote": "No. I didn't think about it."
+    },
+    {
+      "id": "no_allergy_testing_for_son",
+      "category": "negatives",
+      "clinical": "No allergy testing done for the child.",
+      "lay": "No, but I feel like he probably should.",
+      "source_quote": "No, but I feel like he probably should."
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "social history",
+      "clinical": "No one smokes in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "carpets_removed",
+      "category": "social history",
+      "clinical": "Carpets have been removed from the home.",
+      "lay": "We've got all of, we got our carpets uh removed uh two years ago.",
+      "source_quote": "Uh we've got all of, we got our carpets uh removed uh two years ago."
+    },
+    {
+      "id": "no_mold_or_asbestos",
+      "category": "social history",
+      "clinical": "No mold or asbestos in the home.",
+      "lay": "I don't think so, I don't think there's any spores or things like that.",
+      "source_quote": "I don't think so, I don't think there's any spores or things like that."
+    },
+    {
+      "id": "developmental_health",
+      "category": "presenting complaint",
+      "clinical": "Developmental health is normal.",
+      "lay": "Oh yeah he's doing great.",
+      "source_quote": "Oh yeah he's doing great."
+    }
+  ]
+}

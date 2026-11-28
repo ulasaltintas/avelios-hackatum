@@ -1,0 +1,264 @@
+{
+  "case_id": "GAS0002",
+  "source_transcript": "data/fareez/transcripts/GAS0002.txt",
+  "dropped_facts": [
+    "abdominal_pain_character"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gallbladder disease",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "consultant"
+  },
+  "opening_line": "I've been having this pain right in my abdomen.",
+  "facts": [
+    {
+      "id": "abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located in the upper right quadrant of the abdomen.",
+      "lay": "It's kind of like in the upper right area.",
+      "source_quote": "it's just in the upper right corner of my abdomen, right below where the lungs are"
+    },
+    {
+      "id": "abdominal_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated as 8 out of 10.",
+      "lay": "I would rate it as, right now I would rate it as an 8.",
+      "source_quote": "on a scale of 1 to 10, 10 being the most severe pain, what would you rate it as?"
+    },
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain started three days ago after a meal.",
+      "lay": "I think it started after just three days ago after I had a meal.",
+      "source_quote": "I think it started after just three days ago after I had a meal."
+    },
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has been worsening for the last few hours.",
+      "lay": "It got worse just three or four hours ago before I came to the Emergency Department.",
+      "source_quote": "it got worse, just three or four hours ago before I came to the Emergency Department."
+    },
+    {
+      "id": "abdominal_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain has worsened today compared to previous days.",
+      "lay": "It's the worst today, like especially like a few hours ago.",
+      "source_quote": "it's the worst today, like especially like a few hours ago."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Patient has experienced nausea over the past few days.",
+      "lay": "I've had some nausea over the past few days.",
+      "source_quote": "I've I've had some nausea over the past few days."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I haven't vomited anything.",
+      "source_quote": "I haven't vomited anything."
+    },
+    {
+      "id": "no_blood_in_emesis",
+      "category": "negatives",
+      "clinical": "No blood in vomit reported.",
+      "lay": "Yeah.",
+      "source_quote": "Uh, yeah."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "We haven't traveled anywhere recently.",
+      "source_quote": "Uh no like we haven't traveled anywhere recently."
+    },
+    {
+      "id": "energy_levels",
+      "category": "presenting complaint",
+      "clinical": "Energy levels decreased today due to pain.",
+      "lay": "Today I've been pretty drained from the pain.",
+      "source_quote": "I've been pretty drained from the pain."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported.",
+      "lay": "I don't think I've noticed any kind of skin changes.",
+      "source_quote": "I don't think so. I mean, I don't think I've noticed any kind of skin changes."
+    },
+    {
+      "id": "no_changes_in_urination",
+      "category": "negatives",
+      "clinical": "No changes in urinary habits reported.",
+      "lay": "No changes.",
+      "source_quote": "No no, no changes."
+    },
+    {
+      "id": "no_changes_in_bowel_patterns",
+      "category": "negatives",
+      "clinical": "No changes in bowel patterns reported.",
+      "lay": "No, I don't think so. No changes that I've noticed.",
+      "source_quote": "No, I don't think so. No changes that I've noticed."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "appetite_worsening",
+      "category": "presenting complaint",
+      "clinical": "Appetite has worsened today.",
+      "lay": "Today I didn't really feel like eating.",
+      "source_quote": "I didn't really feel like eating."
+    },
+    {
+      "id": "no_recent_weight_changes",
+      "category": "negatives",
+      "clinical": "No recent weight changes reported.",
+      "lay": "No, no, I don't think so.",
+      "source_quote": "No, no, I don't think so."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections reported.",
+      "lay": "No, not not that I know of.",
+      "source_quote": "No, not not that I know of."
+    },
+    {
+      "id": "weight_loss_advice",
+      "category": "past medical history",
+      "clinical": "Patient advised to lose weight by doctor.",
+      "lay": "My doctor told me that I should lose some weight.",
+      "source_quote": "my doctor told me that I should lose some weight."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No, no allergies.",
+      "source_quote": "Uh no, no allergies."
+    },
+    {
+      "id": "occasional_antacids",
+      "category": "medication",
+      "clinical": "Occasionally takes antacids for heartburn.",
+      "lay": "Sometimes I take like some antacids when I get heartburn.",
+      "source_quote": "sometimes I take like some antacids when I get heartburn."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations except for childbirth.",
+      "lay": "Just for just when I had my children, at the time of their birth, but that's it.",
+      "source_quote": "Just for just when I had my children, at the time of their birth, but that's it."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "negatives",
+      "clinical": "No prior surgeries reported.",
+      "lay": "No prior surgeries.",
+      "source_quote": "Nope, no prior surgeries."
+    },
+    {
+      "id": "family_history_stroke",
+      "category": "family history",
+      "clinical": "Father died of a stroke in his 60s.",
+      "lay": "My father died of a stroke when he was in his 60s.",
+      "source_quote": "my father died of a stroke when he was in his 60s."
+    },
+    {
+      "id": "family_history_gallstones",
+      "category": "family history",
+      "clinical": "Mother has gallstones.",
+      "lay": "My mother does have gallstones.",
+      "source_quote": "my mother does have gallstones."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Works as a consultant at a bank.",
+      "lay": "I work in at the bank as a consultant.",
+      "source_quote": "I work in at the bank as a consultant."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasionally drinks alcohol, about one or two glasses of wine nightly.",
+      "lay": "Sometimes, maybe one or two glasses of wine every night.",
+      "source_quote": "Uh, yeah sometimes, maybe one or two glasses of wine every night."
+    },
+    {
+      "id": "no_cut_down_needed",
+      "category": "negatives",
+      "clinical": "Does not feel the need to cut down on drinking.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_annoyance_about_drinking",
+      "category": "negatives",
+      "clinical": "Has not felt annoyed by criticism of drinking.",
+      "lay": "No.",
+      "source_quote": "Uh No."
+    },
+    {
+      "id": "no_guilt_about_drinking",
+      "category": "negatives",
+      "clinical": "Has not felt guilty about drinking.",
+      "lay": "Uh no, so should I be?",
+      "source_quote": "Uh no, so should I be?"
+    },
+    {
+      "id": "no_morning_drinking",
+      "category": "negatives",
+      "clinical": "Does not drink alcohol in the morning.",
+      "lay": "I've never drank, I don't drink in the morning.",
+      "source_quote": "Uh no, no I've never drank, I don't drink in the morning."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Does not use recreational drugs.",
+      "lay": "No never.",
+      "source_quote": "Uh, no never."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke cigarettes.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "living_with_children_and_partner",
+      "category": "social history",
+      "clinical": "Lives with two children and partner.",
+      "lay": "I'm living with my two children and my partner.",
+      "source_quote": "And so I'm living with my two children and my partner."
+    },
+    {
+      "id": "home_situation",
+      "category": "social history",
+      "clinical": "Home situation is stable and supportive.",
+      "lay": "The home situation is fine, like kids are doing great and my partner is very supportive.",
+      "source_quote": "Yeah, the home situation is fine, like kids are doing great and my partner is very supportive."
+    }
+  ]
+}

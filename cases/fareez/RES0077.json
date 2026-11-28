@@ -1,0 +1,278 @@
+{
+  "case_id": "RES0077",
+  "source_transcript": "data/fareez/transcripts/RES0077.txt",
+  "dropped_facts": [
+    "feverish"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "factory worker"
+  },
+  "opening_line": "I've had this cough for the last three days and it's hard to breathe.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is three days.",
+      "lay": "I've had this cough, ongoing now for the last three days.",
+      "source_quote": "I've had this cough, ongoing now for the last three days."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started two days ago.",
+      "lay": "The shortness of breath started probably about two days ago.",
+      "source_quote": "That started probably about two days ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry with some clear sputum.",
+      "lay": "I've brought up a little bit of sputum. It's been clear, mostly clear and sometimes dry as well.",
+      "source_quote": "I brought up a little bit of sputum. It's been clear, mostly clear and sometimes dry as well."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse over the last couple of days.",
+      "lay": "The cough's been getting worse over the last couple of days.",
+      "source_quote": "The cough's been getting worse over the last couple of days."
+    },
+    {
+      "id": "cough_constant",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant throughout the day.",
+      "lay": "It's just kind of ongoing all day.",
+      "source_quote": "it's just kind of ongoing all day."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Sputum production is approximately two teaspoons a day.",
+      "lay": "I would say, maybe like two teaspoons a day.",
+      "source_quote": "I would say, uh, maybe like two teaspoons a day."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is mostly clear or whitish.",
+      "lay": "It's mostly, yeah, like whiteish or clear.",
+      "source_quote": "it's mostly, yeah, like whiteish or clear."
+    },
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences chest tightness, especially when exerting.",
+      "lay": "I have like, a chest tightness.",
+      "source_quote": "Yeah, I have like, a chest tightness."
+    },
+    {
+      "id": "chest_tightness_onset",
+      "category": "presenting complaint",
+      "clinical": "Chest tightness started within the last two days.",
+      "lay": "That's started within the last two days as well, with the cough.",
+      "source_quote": "that's started within the last two days as well, with the cough."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with exertion.",
+      "lay": "When I exert myself it gets worse.",
+      "source_quote": "I find when I exert myself it gets worse."
+    },
+    {
+      "id": "trouble_catching_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient has trouble catching breath after coughing.",
+      "lay": "After I cough, I have a little bit of trouble catching my breath as well.",
+      "source_quote": "after I cough, I have a little bit of trouble catching my breath as well."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present for one day.",
+      "lay": "I have had a little bit of a headache over the last day.",
+      "source_quote": "I have had a little bit of a headache over the last day."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is described as pressure-like.",
+      "lay": "I would say it's more of a pressure, yeah.",
+      "source_quote": "I would say it's more of a pressure, yeah."
+    },
+    {
+      "id": "headache_medication",
+      "category": "medication",
+      "clinical": "Patient took Advil for headache.",
+      "lay": "I took an Advil this morning. It's taken the edge off a little bit.",
+      "source_quote": "I took an Advil this morning. It's taken the edge off a little bit."
+    },
+    {
+      "id": "loss_of_smell_onset",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell started within the last two days.",
+      "lay": "I haven't been able to smell very well.",
+      "source_quote": "Yeah, I haven't been able to smell very well."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Patient feels sore all over the body.",
+      "lay": "Just kind of all over, my whole body just kind of feels a bit achy.",
+      "source_quote": "Just kind of all over, my whole body just kind of feels a bit achy."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches started last night.",
+      "lay": "Probably like last night, this morning when I was laying down and just felt a bit tired and achy.",
+      "source_quote": "Yeah, probably like last night, this morning when I was laying down and just felt a bit tired and achy."
+    },
+    {
+      "id": "sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Patient did not sleep well last night.",
+      "lay": "I didn't sleep very good last night.",
+      "source_quote": "I didn't sleep very good last night."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Patient has not felt very hungry.",
+      "lay": "I haven't felt very hungry either.",
+      "source_quote": "I haven't felt very hungry either."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "Patient has no history of significant medical conditions.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_recent_surgeries",
+      "category": "negatives",
+      "clinical": "Patient has not had recent surgeries or hospitalizations.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_blood_clots",
+      "category": "negatives",
+      "clinical": "Patient has no history of blood clots.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_cancer",
+      "category": "negatives",
+      "clinical": "Patient has not been diagnosed with cancer.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_swelling_pain_calf",
+      "category": "negatives",
+      "clinical": "Patient has not experienced swelling or pain in calves.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Patient has not experienced nausea or vomiting.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_travel_recently",
+      "category": "negatives",
+      "clinical": "Patient has not traveled outside recently.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_contact_sick_people",
+      "category": "negatives",
+      "clinical": "Patient does not believe they have been in contact with sick individuals.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_runny_nose_sore_throat",
+      "category": "negatives",
+      "clinical": "Patient does not have a runny nose or sore throat.",
+      "lay": "No, I don't have anything like that.",
+      "source_quote": "No, I don't have anything like that."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "Patient has not experienced changes in bowel movements.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Patient has no known allergies except environmental.",
+      "lay": "Just environmental stuff I think.",
+      "source_quote": "Uhm, just environmental stuff I think."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Patient's father had a triple bypass surgery.",
+      "lay": "My dad had a triple bypass surgery done last year.",
+      "source_quote": "Yeah, my dad had a triple bypass surgery done last last year."
+    },
+    {
+      "id": "work_status",
+      "category": "social history",
+      "clinical": "Patient works at a car factory.",
+      "lay": "I work at the Toyota factory.",
+      "source_quote": "I work at the Toyota factory."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Patient lives with girlfriend and son.",
+      "lay": "I live with my girlfriend, and we have a son who's four years old.",
+      "source_quote": "So I live with my girlfriend, and we have a son who's four years old."
+    },
+    {
+      "id": "no_symptoms_in_family",
+      "category": "negatives",
+      "clinical": "No similar symptoms reported in family members.",
+      "lay": "No, they've been good.",
+      "source_quote": "No, they've been good."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No, I don't.",
+      "source_quote": "Uh, no, I don't."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I'll have some wine with dinner, maybe two or three nights a week.",
+      "source_quote": "I'll have some wine with dinner, maybe two or three nights a week."
+    }
+  ]
+}

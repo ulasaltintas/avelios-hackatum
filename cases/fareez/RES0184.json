@@ -1,0 +1,301 @@
+{
+  "case_id": "RES0184",
+  "source_transcript": "data/fareez/transcripts/RES0184.txt",
+  "dropped_facts": [
+    "no_loss_of_smell",
+    "no_fever_or_chills",
+    "no_recent_hospitalizations"
+  ],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this runny nose for the past five days.",
+  "facts": [
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal discharge",
+      "lay": "I've had this runny nose for the past five days.",
+      "source_quote": "I've had this runny nose for the past five days."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge",
+      "lay": "It's pretty clear.",
+      "source_quote": "Yeah, it's, it's pretty clear."
+    },
+    {
+      "id": "nasal_obstruction",
+      "category": "presenting complaint",
+      "clinical": "Nasal obstruction present",
+      "lay": "I have that feeling.",
+      "source_quote": "Uh yeah, I have that feeling."
+    },
+    {
+      "id": "no_face_pain",
+      "category": "negatives",
+      "clinical": "No facial pain reported",
+      "lay": "No, nothing like that.",
+      "source_quote": "Pain? Ah no, nothing like that."
+    },
+    {
+      "id": "no_eye_discharge",
+      "category": "negatives",
+      "clinical": "No eye discharge reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported",
+      "lay": "No sore throat.",
+      "source_quote": "Uhm, no sore throat."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported",
+      "lay": "No.",
+      "source_quote": "Have you had a cough? P: No."
+    },
+    {
+      "id": "headache_present",
+      "category": "presenting complaint",
+      "clinical": "Headache present",
+      "lay": "Just a slight headache.",
+      "source_quote": "Ah, just a slight headache."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache",
+      "lay": "It's kind of always there and it's just on the sides of my head.",
+      "source_quote": "It's kind of always there and it's just on the sides of my head."
+    },
+    {
+      "id": "tylenol_for_headache",
+      "category": "medication",
+      "clinical": "Tylenol used for headache",
+      "lay": "Just some Tylenol, which seems to have helped.",
+      "source_quote": "Just some Tylenol, which seems to have helped."
+    },
+    {
+      "id": "no_cough_last_week",
+      "category": "negatives",
+      "clinical": "No current cough, slight cough last week",
+      "lay": "I did have a slight cough last week.",
+      "source_quote": "Ah no cough like now, uhm, I I did have a slight cough last week."
+    },
+    {
+      "id": "cough_dry",
+      "category": "presenting complaint",
+      "clinical": "Dry cough reported",
+      "lay": "No, it's pretty dry.",
+      "source_quote": "Was it dry or did you were bringing up any sputum or phlegm? P: No, it's pretty dry."
+    },
+    {
+      "id": "diarrhea_last_week",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea reported last week",
+      "lay": "I have had some, like diarrhea so I think part like my stomach hurt a little bit during that time, but I don't have that anymore.",
+      "source_quote": "Uhm, I have had some, like diarrhea so I think part like my stomach hurt a little bit during that time, but I don't have that anymore."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported",
+      "lay": "No.",
+      "source_quote": "Was there any blood in the stool? P: No."
+    },
+    {
+      "id": "no_changes_in_urination",
+      "category": "negatives",
+      "clinical": "No changes in urinary habits reported",
+      "lay": "No.",
+      "source_quote": "have you had any changes to your urinary habits? Like any pain or frequency? P: No."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported",
+      "lay": "No.",
+      "source_quote": "have you had any nausea or vomiting? P: No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported",
+      "lay": "Uh, no, nothing like that.",
+      "source_quote": "have you had any night sweats? P: Uh, no, nothing like that."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported",
+      "lay": "No.",
+      "source_quote": "have you had any weight loss recently? P: No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported",
+      "lay": "No.",
+      "source_quote": "have you had any rashes or skin rashes? P: No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported",
+      "lay": "Oh, no.",
+      "source_quote": "how about any muscle aches or or body pains? P: Oh, no."
+    },
+    {
+      "id": "fatigue_present",
+      "category": "presenting complaint",
+      "clinical": "Fatigue reported",
+      "lay": "A little bit.",
+      "source_quote": "Uhm, a little bit."
+    },
+    {
+      "id": "appetite_normal",
+      "category": "presenting complaint",
+      "clinical": "Normal appetite reported",
+      "lay": "Appetite's been OK, I'm still eating.",
+      "source_quote": "And, uhm have you been diagnosed with any medical conditions before? P: Uh, no, I've been pretty healthy."
+    },
+    {
+      "id": "no_prior_conditions",
+      "category": "negatives",
+      "clinical": "No prior medical conditions reported",
+      "lay": "Uh, no, I've been pretty healthy.",
+      "source_quote": "have you been diagnosed with any medical conditions before? P: Uh, no, I've been pretty healthy."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications reported",
+      "lay": "No.",
+      "source_quote": "do you take any medications regularly, either over the counter or prescribed? P: No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported",
+      "lay": "No, I don't.",
+      "source_quote": "do you have any allergies? P: No, I don't."
+    },
+    {
+      "id": "appendix_surgery",
+      "category": "past medical history",
+      "clinical": "Appendix surgery in childhood",
+      "lay": "Actually, I had my appendix taken out when I was younger, but that was a long time ago.",
+      "source_quote": "Actually, I had my appendix taken out when I was younger, but that was a long time ago."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Living situation",
+      "lay": "I'm living by myself.",
+      "source_quote": "I'm I'm living by myself."
+    },
+    {
+      "id": "student",
+      "category": "social history",
+      "clinical": "Occupation",
+      "lay": "I'm a student.",
+      "source_quote": "I'm a student."
+    },
+    {
+      "id": "living_in_apartment",
+      "category": "social history",
+      "clinical": "Type of residence",
+      "lay": "I live in an apartment.",
+      "source_quote": "I live in an apartment."
+    },
+    {
+      "id": "online_classes",
+      "category": "social history",
+      "clinical": "Mode of education",
+      "lay": "They're all online.",
+      "source_quote": "No, they're all online."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals reported",
+      "lay": "No, not that I can think of.",
+      "source_quote": "have you been around anybody who's been sick? P: No, not that I can think of."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported",
+      "lay": "No.",
+      "source_quote": "have you traveled anywhere recently? P: No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No cigarette smoking reported",
+      "lay": "I don't.",
+      "source_quote": "You smoke cigarettes? P: I don't."
+    },
+    {
+      "id": "cannabis_use",
+      "category": "social history",
+      "clinical": "Occasional cannabis use",
+      "lay": "Occasionally, I will.",
+      "source_quote": "And do you smoke cannabis or use any cannabis products? P: Occasionally, I will."
+    },
+    {
+      "id": "cannabis_frequency",
+      "category": "social history",
+      "clinical": "Frequency of cannabis use",
+      "lay": "I will maybe smoke once a week.",
+      "source_quote": "Uhm I will maybe smoke once a week."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported",
+      "lay": "Oh gosh, no.",
+      "source_quote": "use any recreational drugs like cocaine or opioids? P: Oh gosh, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use",
+      "lay": "Uh yeah, occasionally.",
+      "source_quote": "And do you drink alcohol? P: Uh yeah, occasionally."
+    },
+    {
+      "id": "alcohol_frequency",
+      "category": "social history",
+      "clinical": "Frequency of alcohol consumption",
+      "lay": "I'll have like a bottle of wine a week.",
+      "source_quote": "how many drinks would you say you have per week? P: Uhm, I'll have like a bottle of wine a week."
+    },
+    {
+      "id": "no_family_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions",
+      "lay": "No.",
+      "source_quote": "are there any heart or lung conditions that run in the family? P: No."
+    },
+    {
+      "id": "family_colon_cancer",
+      "category": "family history",
+      "clinical": "Family history of colon cancer",
+      "lay": "I think like colon cancer runs in the family.",
+      "source_quote": "How about any cancers? P: I think like colon cancer runs in the family."
+    }
+  ]
+}

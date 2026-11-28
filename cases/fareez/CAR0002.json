@@ -1,0 +1,251 @@
+{
+  "case_id": "CAR0002",
+  "source_transcript": "data/fareez/transcripts/CAR0002.txt",
+  "dropped_facts": [
+    "chest_pain_location",
+    "shortness_of_breath_onset"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chest pain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I have this pain in my chest.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Chest pain started 30 minutes ago.",
+      "lay": "It started just 30 minutes ago.",
+      "source_quote": "It started just 30 minutes ago."
+    },
+    {
+      "id": "chest_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Chest pain triggered by shoveling the driveway.",
+      "lay": "I was just shovelling the driveway and it came on.",
+      "source_quote": "I was just shovelling the driveway and it came on."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain described as dull with pressure.",
+      "lay": "It feels dull. I feel like there's a lot of pressure on my chest.",
+      "source_quote": "It feels dull. I feel like there's a lot of pressure on my chest."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Chest pain rated 7 out of 10.",
+      "lay": "Uh, seven.",
+      "source_quote": "Seven."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest pain has been present since it started.",
+      "lay": "Yeah the pain has been there this whole time and it's gotten worse ever since it started.",
+      "source_quote": "Yeah the pain has been there this whole time and it's gotten worse ever since it started."
+    },
+    {
+      "id": "chest_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Chest pain worsens with movement and lying down.",
+      "lay": "I think it's a little bit worse when I'm laying down.",
+      "source_quote": "I think it's a little bit worse when I when I'm laying down."
+    },
+    {
+      "id": "chest_injury",
+      "category": "negatives",
+      "clinical": "No recent chest injury reported.",
+      "lay": "But my chest felt fine after that.",
+      "source_quote": "But but my chest felt fine after that."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No, been at home.",
+      "source_quote": "No, been at home."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No one around the patient has been sick.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No nausea or vomiting, but I do feel a little bit hot today.",
+      "source_quote": "No nausea or vomiting, but I do feel a little bit hot today."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient has a fever of 38 degrees Celsius.",
+      "lay": "Uh I did and it was 38 degrees.",
+      "source_quote": "Uh I did and it was 38 degrees."
+    },
+    {
+      "id": "leg_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in legs or feet.",
+      "lay": "Uh, no swelling in my legs.",
+      "source_quote": "Uh, no swelling in my legs."
+    },
+    {
+      "id": "fatigue",
+      "category": "negatives",
+      "clinical": "No increased fatigue reported.",
+      "lay": "No, my energy has been good.",
+      "source_quote": "No, my energy has been good."
+    },
+    {
+      "id": "palpitations",
+      "category": "presenting complaint",
+      "clinical": "Patient feels heart beating faster.",
+      "lay": "It does feel like it's beating faster right now.",
+      "source_quote": "It does feel like it's beating faster right now."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes reported.",
+      "lay": "No rashes.",
+      "source_quote": "No rashes."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I haven't had any cough.",
+      "source_quote": "I haven't had any cough."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting reported.",
+      "lay": "No dizziness and uh no I haven't fainted at all.",
+      "source_quote": "No dizziness and uh no I haven't fainted at all."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "presenting complaint",
+      "clinical": "Patient has high cholesterol and high blood pressure.",
+      "lay": "Yeah, I've been told I have high cholesterol and high blood pressure.",
+      "source_quote": "Yeah, I've been told I have high cholesterol and high blood pressure."
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "Patient takes Rosuvastatin and Lisinopril for high cholesterol and blood pressure.",
+      "lay": "Um, I do take medications for both blood pressure and cholesterol, Rosuvastatin and um Lisinopril and I take a multi vitamin.",
+      "source_quote": "Um, I do take medications for both blood pressure and cholesterol, Rosuvastatin and um Lisinopril and I take a multi vitamin."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations reported.",
+      "lay": "No hospitalizations.",
+      "source_quote": "No hospitalizations."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history",
+      "category": "negatives",
+      "clinical": "No family history of heart attack or cancer.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in a house with parents.",
+      "lay": "I live in a house with um, my parents.",
+      "source_quote": "I I live in a house with um, my parents."
+    },
+    {
+      "id": "employment",
+      "category": "social history",
+      "clinical": "Patient works as a bus driver.",
+      "lay": "Yeah, I drive a bus for the city.",
+      "source_quote": "Yeah, I I drive a bus for the city."
+    },
+    {
+      "id": "exercise",
+      "category": "social history",
+      "clinical": "Patient exercises regularly, usually runs on Sundays.",
+      "lay": "Uhh yeah, usually on Sundays I'll go for a run.",
+      "source_quote": "Uhh yeah, usually on Sundays I'll go for a run."
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Patient describes diet as fairly balanced but eats out often.",
+      "lay": "Uhh, usually I feel like it's fairly balanced overall, I might I eat out a little bit too often, but try to eat as many vegetables as I can.",
+      "source_quote": "Uhh, usually I feel like it's fairly balanced overall, I might I eat out a little bit too often, but try to eat as many vegetables as I can."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack to a pack of cigarettes daily for 20 years.",
+      "lay": "I do yes. Been smoking for the last 20 years roughly.",
+      "source_quote": "I do yes. Been smoking for the last 20 years roughly."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "No alcohol consumption reported.",
+      "lay": "No alcohol.",
+      "source_quote": "No alcohol."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient has used crystal meth a couple of times a month for the last seven years.",
+      "lay": "Um, no marijuana, but I have used crystal meth in the past.",
+      "source_quote": "Um, no marijuana, but I have used crystal meth in the past."
+    },
+    {
+      "id": "last_use_crystal_meth",
+      "category": "social history",
+      "clinical": "Last use of crystal meth was six days ago.",
+      "lay": "Um, six days ago.",
+      "source_quote": "Um, six days ago."
+    },
+    {
+      "id": "frequency_crystal_meth_use",
+      "category": "social history",
+      "clinical": "Uses crystal meth a couple of times a month.",
+      "lay": "I would say a couple of times a month.",
+      "source_quote": "I would say a couple of times a month."
+    },
+    {
+      "id": "duration_crystal_meth_use",
+      "category": "social history",
+      "clinical": "Patient has been using crystal meth for seven years.",
+      "lay": "Uh for the last seven years.",
+      "source_quote": "Uh for the last seven years."
+    }
+  ]
+}

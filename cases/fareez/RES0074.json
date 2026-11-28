@@ -1,0 +1,348 @@
+{
+  "case_id": "RES0074",
+  "source_transcript": "data/fareez/transcripts/RES0074.txt",
+  "dropped_facts": [
+    "brother_high_blood_pressure"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've just been feeling a bit off over the last week.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "My sore throat started about 5 days ago.",
+      "source_quote": "I'd say like 5 days ago it started."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Character of sore throat symptoms.",
+      "lay": "It first began like kind of a tickle, but now it hurts a lot to swallow food.",
+      "source_quote": "it first began like kind of a tickle, but now it's more like, even swallowing food hurts a lot."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of diarrhea symptoms.",
+      "lay": "Diarrhea started around 3 days ago.",
+      "source_quote": "Yeah, diarrhea also started around 3 days ago."
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of diarrhea episodes.",
+      "lay": "I'm going like 6 or 7 times a day now.",
+      "source_quote": "I'm going like 6 or 7 times a day and it's all usually pretty watery."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of muscle aches.",
+      "lay": "The muscle aches started just 3 days ago.",
+      "source_quote": "Yeah, so that started just 3 days ago."
+    },
+    {
+      "id": "muscle_aches_character",
+      "category": "presenting complaint",
+      "clinical": "Character of muscle aches.",
+      "lay": "It started in my thighs, then my upper arms, and now it's just general pain in all of the muscles.",
+      "source_quote": "I remember waking up and my thighs were hurting, then my upper arms and then it kind of went into my upper back and now it's kind of just general pain in all of the muscles."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I definitely feel a lot more tired.",
+      "source_quote": "I definitely feel a lot more tired."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Change in appetite.",
+      "lay": "My appetite's been a bit less over the last few days just because of how much it hurts.",
+      "source_quote": "my appetite's been a bit less over the last few days just because of how much it hurts."
+    },
+    {
+      "id": "no_neck_swelling",
+      "category": "negatives",
+      "clinical": "Absence of neck swelling.",
+      "lay": "I haven't noticed any neck swelling.",
+      "source_quote": "Uh, no, not really."
+    },
+    {
+      "id": "no_redness_throat",
+      "category": "negatives",
+      "clinical": "Absence of redness in the back of the throat.",
+      "lay": "I didn't see too much redness in the back of my throat.",
+      "source_quote": "I checked, I didn't see too much."
+    },
+    {
+      "id": "no_voice_changes",
+      "category": "negatives",
+      "clinical": "Absence of significant voice changes.",
+      "lay": "I wouldn't say it's too significant.",
+      "source_quote": "I wouldn't say too significant."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "Absence of muscle weakness.",
+      "lay": "I don't really feel weakness.",
+      "source_quote": "I don't really feel weakness."
+    },
+    {
+      "id": "no_blood_stool",
+      "category": "negatives",
+      "clinical": "Absence of blood in stool.",
+      "lay": "I don't think I noticed blood.",
+      "source_quote": "No, I don't think I noticed blood."
+    },
+    {
+      "id": "no_dark_stool",
+      "category": "negatives",
+      "clinical": "Absence of dark or tarry stool.",
+      "lay": "It's usually just been loose watery stools.",
+      "source_quote": "No, it's usually just been loose watery stools."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "Not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No, I haven't had any headaches.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "No, I haven't had a runny nose.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_smell_taste",
+      "category": "negatives",
+      "clinical": "Absence of loss of smell or taste.",
+      "lay": "I don't think so, no.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No, I don't have a cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No, I haven't had shortness of breath.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Absence of wheezing.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "Absence of sputum production.",
+      "lay": "No, I haven't brought up any sputum.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness or lightheadedness.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "Absence of heart racing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Presence of abdominal tenderness.",
+      "lay": "I feel like I do have some tenderness in my abdomen.",
+      "source_quote": "I feel like I do have some, Just, tenderness in my abdomen."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "Absence of urinary problems.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "Absence of rashes.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "Absence of recent weight changes.",
+      "lay": "My weight has been around the same.",
+      "source_quote": "No, my weight has been around the same."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Yeah, so I have high blood pressure."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I have high cholesterol.",
+      "source_quote": "and high cholesterol."
+    },
+    {
+      "id": "appendix_removal",
+      "category": "past medical history",
+      "clinical": "History of appendectomy.",
+      "lay": "I had my appendix removed in my teens.",
+      "source_quote": "Just, like, in my teens I had my appendix removed but that's it."
+    },
+    {
+      "id": "no_other_surgeries",
+      "category": "negatives",
+      "clinical": "Absence of other surgeries.",
+      "lay": "No, that's the only surgery.",
+      "source_quote": "No, that's the only surgery."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "Absence of medication allergies.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Living situation with family.",
+      "lay": "I currently live with my wife and son.",
+      "source_quote": "Yeah, so I currently live with my wife and son."
+    },
+    {
+      "id": "isolating_due_to_symptoms",
+      "category": "social history",
+      "clinical": "Isolation due to symptoms.",
+      "lay": "I made sure to just isolate myself to one room and I wear a mask around them just in case.",
+      "source_quote": "I made sure to just isolate myself to one room and I wear a mask around them just in case."
+    },
+    {
+      "id": "no_recent_sickness_family",
+      "category": "negatives",
+      "clinical": "Absence of recent sickness in family.",
+      "lay": "No one has been sick recently in my house.",
+      "source_quote": "No, no one has been sick recently, at least in my house."
+    },
+    {
+      "id": "recent_family_event",
+      "category": "social history",
+      "clinical": "Attendance at a recent family event.",
+      "lay": "I attended a family event two weeks ago.",
+      "source_quote": "just two weeks ago I did attend a family event."
+    },
+    {
+      "id": "no_travel_outside_province",
+      "category": "negatives",
+      "clinical": "Absence of travel outside the province.",
+      "lay": "I haven't left the province.",
+      "source_quote": "I haven't left the province."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Absence of smoking.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No, I don't smoke."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Alcohol consumption frequency.",
+      "lay": "I drink maybe one or two beers a week.",
+      "source_quote": "Yeah, maybe a one or two beers a week."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Absence of recreational drug use.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "no_family_heart_lung_conditions",
+      "category": "family history",
+      "clinical": "Absence of family history of heart or lung conditions.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, no, not that I know of."
+    },
+    {
+      "id": "no_family_heart_attack_stroke",
+      "category": "negatives",
+      "clinical": "Absence of family history of heart attack or stroke.",
+      "lay": "No, nobody's had a heart attack or a stroke.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "father_cancer_history",
+      "category": "family history",
+      "clinical": "Father with a history of cancer.",
+      "lay": "My father has cancer, but it's not the bad skin cancer.",
+      "source_quote": "Oh yeah, cancer, uh, so my father has."
+    },
+    {
+      "id": "no_surgery_for_father_cancer",
+      "category": "negatives",
+      "clinical": "Absence of surgery for father's cancer.",
+      "lay": "No, he hasn't needed surgery for it.",
+      "source_quote": "No?"
+    }
+  ]
+}

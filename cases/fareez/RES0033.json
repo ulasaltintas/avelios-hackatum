@@ -1,0 +1,235 @@
+{
+  "case_id": "RES0033",
+  "source_transcript": "data/fareez/transcripts/RES0033.txt",
+  "dropped_facts": [
+    "cough_duration",
+    "cough_triggers",
+    "cough_severity",
+    "no_medication_allergies",
+    "no_recent_infections",
+    "family_history_eczema",
+    "balanced_diet"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having issues with just a cough that's just been constantly bothering me.",
+  "facts": [
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces dark yellow-green mucus.",
+      "lay": "It does have some dark yellow greenish mucus material every time I cough.",
+      "source_quote": "P: So yeah, it it does have some like dark yellow greenish mucus material every time I cough."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough occurring several times a day.",
+      "lay": "I'm coughing several times a day.",
+      "source_quote": "P: Oh yeah, I would say like I'm coughing especially the last few days coughing several times a day."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started after physical activity.",
+      "lay": "I remember I was in Phys.Ed and we were just doing some laps and that's when I just really started coughing.",
+      "source_quote": "P: So like six months ago I remember I was in just in Phys.Ed and we were just doing some laps and that's when I just really started coughing."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Sputum production approximately one teaspoon per day.",
+      "lay": "Every time I bring it up it's around like one teaspoon, usually one teaspoon in the day.",
+      "source_quote": "P: I would say every time I bring it up it's around like one teaspoon, usually one teaspoon in the day."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, I haven't seen any blood in my sputum.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "Oh no, no nausea or vomiting.",
+      "source_quote": "P: Oh no, no nausea or vomiting."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, no headaches.",
+      "source_quote": "P: No, no headaches."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No confirmed fever, slight warmth felt.",
+      "lay": "I think I felt like a little bit warmer in the past few days, but I didn't really check.",
+      "source_quote": "P: Uh I think I felt like a little bit warmer in the past few days, but I didn't I didn't really check."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "I don't think so, no.",
+      "source_quote": "P: I don't think so, no."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing of the heart reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No symptoms of fatigue.",
+      "lay": "I think my energy levels are fine.",
+      "source_quote": "P: Uh no I, I think my energy levels are fine."
+    },
+    {
+      "id": "chest_pain_with_cough",
+      "category": "presenting complaint",
+      "clinical": "Chest pain occurs with severe coughing.",
+      "lay": "Sometimes when I cough, I sometimes feel like I get some pain in my chest when I'm coughing.",
+      "source_quote": "P: Um, sometimes when I cough, like when it's really bad, I sometimes feel like I get some pain in my chest when I'm coughing."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No, I've been peeing alright, no issues there.",
+      "source_quote": "P: No, I've been peeing alright, no issues there."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "Uh, no.",
+      "source_quote": "P: Uh, no."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes to appetite.",
+      "lay": "No, I think I've been eating the same amount.",
+      "source_quote": "P: No, I think I've been eating the same amount."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No changes to weight.",
+      "lay": "Uh no, still the same.",
+      "source_quote": "P: Uh no, still the same."
+    },
+    {
+      "id": "cold_symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Cold symptoms experienced for the last week.",
+      "lay": "I've been feeling like I might have a cold for almost up to a week now.",
+      "source_quote": "P: Yeah, it's almost up to a week now."
+    },
+    {
+      "id": "sleep_disturbance",
+      "category": "presenting complaint",
+      "clinical": "Sleep disturbed due to coughing at night.",
+      "lay": "I've started coughing at night and woke myself up, so sleep has been a little bit disturbed.",
+      "source_quote": "P: I feel like sometimes just in the past few weeks, like I started coughing at night and woke myself up."
+    },
+    {
+      "id": "no_tb_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to tuberculosis.",
+      "lay": "Oh no, no, not that I know.",
+      "source_quote": "P: Oh no, no, not that I know."
+    },
+    {
+      "id": "no_inhalant_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to inhalants like smoke or dust.",
+      "lay": "Uh no I don't have any pets like there's no like moss or anything in my home. No fumes, dust, yeah, nothing like that.",
+      "source_quote": "P: Uh no I don't have any pets like there's no like moss or anything in my home. No fumes, dust, yeah, nothing like that."
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "I have eczema but nothing else.",
+      "source_quote": "P: Just just like with the skin I I I have eczema but nothing else."
+    },
+    {
+      "id": "animal_allergies",
+      "category": "allergies",
+      "clinical": "Allergic to animals, exacerbates eczema.",
+      "lay": "I do have allergies like sometimes around animals.",
+      "source_quote": "P: I I do have allergies like sometimes around like animals."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "No, no, no, never been hospitalized.",
+      "source_quote": "P: No, no, no, never been hospitalized."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "No surgeries.",
+      "source_quote": "P: No surgeries."
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "family history",
+      "clinical": "Uncertain family history of asthma.",
+      "lay": "I don't know about asthma.",
+      "source_quote": "P: I don't know bout asthma."
+    },
+    {
+      "id": "student",
+      "category": "social history",
+      "clinical": "Currently a student, studying online.",
+      "lay": "I'm a student just doing some online studying.",
+      "source_quote": "P: So currently like I'm not working. I'm a student just doing some online studying."
+    },
+    {
+      "id": "living_at_home",
+      "category": "social history",
+      "clinical": "Living at home with mother.",
+      "lay": "I'm living at home with my mom.",
+      "source_quote": "P: Yeah, so I mean right now it's all online so I'm living at home with my mom."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use at parties.",
+      "lay": "I don't drink often, just when I'm at parties.",
+      "source_quote": "P: Uh not often like just when I'm at like parties."
+    },
+    {
+      "id": "occasional_marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional use of marijuana.",
+      "lay": "I do have marijuana once or twice in a week.",
+      "source_quote": "P: I don't smoke cigarettes, but I do have marijuana once or twice in a week."
+    },
+    {
+      "id": "active_lifestyle",
+      "category": "social history",
+      "clinical": "Fairly active lifestyle, plays soccer and bikes.",
+      "lay": "I feel like I'm fairly active even though I cough when I'm exercising, I still play soccer with my friends.",
+      "source_quote": "P: I feel like I'm fairly active even though like I cough when I'm exercising, I still play soccer with my friends."
+    }
+  ]
+}

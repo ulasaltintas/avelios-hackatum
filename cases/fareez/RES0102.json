@@ -1,0 +1,318 @@
+{
+  "case_id": "RES0102",
+  "source_transcript": "data/fareez/transcripts/RES0102.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "tuberculosis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "administrative work from home"
+  },
+  "opening_line": "I've had this cough that's been ongoing and getting worse, and now I've been having this sharp pain in my chest.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started a couple of weeks ago.",
+      "lay": "The cough started maybe a couple of weeks ago.",
+      "source_quote": "So yeah, like the cough started, uh, started maybe a couple of weeks ago."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse since onset.",
+      "lay": "It's been getting worse.",
+      "source_quote": "it's been getting worse 'cause now I've I've started to notice blood in the sputum that wasn't there at first."
+    },
+    {
+      "id": "blood_in_sputum_onset",
+      "category": "presenting complaint",
+      "clinical": "First noticed blood in sputum two days ago.",
+      "lay": "I first saw some blood two days ago.",
+      "source_quote": "So I, I first saw some blood, uhm, two days ago."
+    },
+    {
+      "id": "blood_in_sputum_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing up blood has occurred multiple times since onset.",
+      "lay": "I've brought up blood yesterday and again this morning.",
+      "source_quote": "I brought up blood yesterday and again this morning."
+    },
+    {
+      "id": "blood_in_sputum_character",
+      "category": "presenting complaint",
+      "clinical": "Blood in sputum is small in amount and red.",
+      "lay": "It's been just about enough to cover a tissue, so it's not a lot of blood each time, but it's pretty red.",
+      "source_quote": "It's been just about enough to cover a tissue, so it's not a lot of blood each time, but it's pretty red."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry with some blood.",
+      "lay": "It's dry mostly with the exception of bringing up some of the blood.",
+      "source_quote": "Uh it, yeah, it's it's dry mostly with the exception of bringing up some of the blood."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Sharp chest pain started a few days ago.",
+      "lay": "This started, yeah, 'bout a few days ago as well.",
+      "source_quote": "So, uh, this started, yeah, 'bout a few days ago as well."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is sharp and localized.",
+      "lay": "I kind of feel it on the left sides and in center I guess kinda more so.",
+      "source_quote": "I kind of feel it on the left sides and in center I guess kinda more so."
+    },
+    {
+      "id": "chest_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Chest pain occurs when coughing and moving.",
+      "lay": "I will feel it when I cough. I also feel it uh, if I'm maybe moving around as well.",
+      "source_quote": "I will feel it when I cough. I also feel it uh, if I'm maybe moving around as well."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest pain lasts for a few minutes.",
+      "lay": "It hurts for a few minutes and then it will kind of settle down.",
+      "source_quote": "It hurts for a few minutes and then it it will kind of settle down."
+    },
+    {
+      "id": "chest_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Leaning forward helps relieve chest pain.",
+      "lay": "The only thing that helps the pain is if I try to lean forward when I'm sitting down.",
+      "source_quote": "the only thing that helps the pain is if I try to lean forward when I'm sitting down."
+    },
+    {
+      "id": "pain_with_breathing",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with deep breathing.",
+      "lay": "It gets worse if I'm taking a deep breath in.",
+      "source_quote": "I do, yeah it it gets worse if I if I'm taking a deep breath in."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Experiencing night sweats intermittently.",
+      "lay": "I've been sweating at night.",
+      "source_quote": "I have been sweating at night, but, uh, yeah that's it."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Lost 20 pounds over the last two months.",
+      "lay": "I'm down 20 pounds. I thought that was great.",
+      "source_quote": "Yeah, I I have actually. I'm I'm down 20 pounds."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Experiencing increased fatigue over the last couple of months.",
+      "lay": "I've been more fatigued over the last couple months.",
+      "source_quote": "I've been more fatigued over the last couple months."
+    },
+    {
+      "id": "no_sputum_production",
+      "category": "negatives",
+      "clinical": "No sputum production prior to blood in sputum.",
+      "lay": "No, I haven't uh, traveled anywhere.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in extremities reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_issues",
+      "category": "negatives",
+      "clinical": "No bowel movement issues reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_issues",
+      "category": "negatives",
+      "clinical": "No urinary issues reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No, I don't. No one smokes in the house.",
+      "source_quote": "No, I don't. No one smokes in the house."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "Yeah I do have uh, type 2 diabetes.",
+      "source_quote": "Yeah I do have uh, type 2 diabetes."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has high blood pressure.",
+      "lay": "as well as high blood pressure.",
+      "source_quote": "as well as high blood pressure."
+    },
+    {
+      "id": "depression_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of depression.",
+      "lay": "I've been diagnosed with depression before as well.",
+      "source_quote": "I've been diagnosed with depression before as well."
+    },
+    {
+      "id": "c_section_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of two C-sections.",
+      "lay": "I had two C sections for my second daughter and and 3rd.",
+      "source_quote": "I had two C sections for my second daughter and and 3rd."
+    },
+    {
+      "id": "no_c_section_complications",
+      "category": "negatives",
+      "clinical": "No complications from C-sections reported.",
+      "lay": "No, everything was was good.",
+      "source_quote": "No, everything was was good."
+    },
+    {
+      "id": "family_stroke_history",
+      "category": "family history",
+      "clinical": "Father had a stroke in late 60s.",
+      "lay": "My dad had a stroke when he was in his late 60s, but that's the only thing I can think of.",
+      "source_quote": "My dad had a stroke when he was in his late 60s, but that's the only thing I can think of."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Patient lives with husband and three daughters.",
+      "lay": "Yeah, I live with my husband and we have three daughters as well.",
+      "source_quote": "Yeah, I live with my husband and we have three daughters as well."
+    },
+    {
+      "id": "husband_cough",
+      "category": "social history",
+      "clinical": "Husband has a cough but no blood in sputum.",
+      "lay": "My husband's had a cough uh, as well, he hasn't brought up any blood or anything though.",
+      "source_quote": "my husband's had a cough uh, as well, he hasn't brought up any blood or anything though."
+    },
+    {
+      "id": "no_daughters_symptoms",
+      "category": "social history",
+      "clinical": "Daughters are feeling well with no symptoms.",
+      "lay": "But my my daughters have felt OK.",
+      "source_quote": "But my my daughters have felt OK."
+    },
+    {
+      "id": "volunteering_duration",
+      "category": "social history",
+      "clinical": "Patient has been volunteering for three to four months.",
+      "lay": "I started this winter, so the last three, three or four months.",
+      "source_quote": "I started this winter, so the last three, three or four months."
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "No recent illness reported prior to cough.",
+      "lay": "No, I I uh, I guess I've been fatigued over the last couple of months, but I haven't had any flu like symptoms.",
+      "source_quote": "No, I I uh, I guess I've been fatigued over the last couple of months, but I haven't had any flu like symptoms."
+    },
+    {
+      "id": "cats_at_home",
+      "category": "social history",
+      "clinical": "Patient has two cats at home for seven years.",
+      "lay": "I do have uh, two cats at home, but I've had them for seven years now.",
+      "source_quote": "I do have uh, two cats at home, but I've had them for seven years now."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Patient has been tested for allergies and is clear.",
+      "lay": "I've been tested for allergies and and I'm clear there.",
+      "source_quote": "I've been tested for allergies and and I'm clear there."
+    },
+    {
+      "id": "no_smoking_in_house",
+      "category": "negatives",
+      "clinical": "No one smokes in the house.",
+      "lay": "No one smokes in the house.",
+      "source_quote": "No one smokes in the house."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "Sometimes I'll have some like red wine with dinner, but that's only on like Christmas or an occasion.",
+      "source_quote": "Sometimes I'll have some like red wine with dinner, but that's only on like Christmas or an occasion."
+    }
+  ]
+}

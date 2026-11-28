@@ -1,0 +1,234 @@
+{
+  "case_id": "RES0211",
+  "source_transcript": "data/fareez/transcripts/RES0211.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Jessica",
+    "age": null,
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having this really dry cough and my throat feels really scratchy.",
+  "facts": [
+    {
+      "id": "dry_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of dry cough is 3-4 days.",
+      "lay": "I've been having this really dry cough for three or four days.",
+      "source_quote": "I’ve been having this really dry cough and my throat feels really scratchy."
+    },
+    {
+      "id": "scratchy_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of scratchy throat was before dry cough.",
+      "lay": "I first noticed that my throat was kind of scratchy.",
+      "source_quote": "I first noticed that my throat was kind of scratchy and then I started coughing, but it's really like dry."
+    },
+    {
+      "id": "dry_cough_character",
+      "category": "presenting complaint",
+      "clinical": "The cough is dry in nature.",
+      "lay": "It's really like dry.",
+      "source_quote": "I started coughing, but it's really like dry."
+    },
+    {
+      "id": "headache_present",
+      "category": "presenting complaint",
+      "clinical": "Patient reports having a headache.",
+      "lay": "I just kind of feel just icky.",
+      "source_quote": "Yeah, little bit. I just kind of feel just icky."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot, indicating possible fever.",
+      "lay": "I have felt really hot.",
+      "source_quote": "I have felt really hot."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot at night, indicating possible night sweats.",
+      "lay": "I feel hot but during the day too I'm just like I'm I'm like hey I'm wearing like just shorts and like a tank top and I just still feel really hot.",
+      "source_quote": "I honestly I felt hot like all the time like yeah yeah night. I feel hot but during the day too I'm just like I'm I'm like hey I'm wearing like just shorts and like a tank top and I just still feel really hot."
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "No phlegm production with cough.",
+      "lay": "I haven't been bringing anything up with it.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, not that. No, nothing like that.",
+      "source_quote": "No, not that. No, nothing like that."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, not that. No, nothing like that.",
+      "source_quote": "No, not that. No, nothing like that."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "No. I mean, I'm I'm tired, but I don't think they're not like hurting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergies_present",
+      "category": "past medical history",
+      "clinical": "Patient has a history of allergies, particularly seasonal.",
+      "lay": "I have allergies. Usually in like the spring in the fall.",
+      "source_quote": "I have I have allergies. Usually in like the spring in the fall."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No, no nothing like that.",
+      "source_quote": "No, no nothing like that."
+    },
+    {
+      "id": "claritin_medication",
+      "category": "medication",
+      "clinical": "Patient takes Claritin for allergies.",
+      "lay": "I take Claritin for allergies but I haven't like right now.",
+      "source_quote": "I take. Claritin for allergies but I haven't like right now."
+    },
+    {
+      "id": "birth_control_medication",
+      "category": "medication",
+      "clinical": "Patient takes oral birth control (Deyo).",
+      "lay": "I take birth control.",
+      "source_quote": "I take birth control."
+    },
+    {
+      "id": "no_asthma_history",
+      "category": "negatives",
+      "clinical": "No history of asthma.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_asthma",
+      "category": "negatives",
+      "clinical": "No family history of asthma except for cousin.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "father_allergies",
+      "category": "family history",
+      "clinical": "Father has allergies.",
+      "lay": "My dad has allergies too. Same kind as me.",
+      "source_quote": "Like the only thing, like my dad has allergies too. Same kind as me."
+    },
+    {
+      "id": "parents_alive",
+      "category": "family history",
+      "clinical": "Both parents are alive.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "parents_health",
+      "category": "family history",
+      "clinical": "Both parents are healthy.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "lives_with_parents",
+      "category": "social history",
+      "clinical": "Patient lives with both parents.",
+      "lay": "Yeah, yeah, like I'm in high school.",
+      "source_quote": "Yeah, yeah, like I'm in high school."
+    },
+    {
+      "id": "has_younger_brother",
+      "category": "family history",
+      "clinical": "Patient has a younger brother.",
+      "lay": "Yeah I have a little brother.",
+      "source_quote": "Yeah I have a little brother."
+    },
+    {
+      "id": "brother_age",
+      "category": "family history",
+      "clinical": "Younger brother is 14 years old.",
+      "lay": "Like 14 now.",
+      "source_quote": "Like 14 now."
+    },
+    {
+      "id": "brother_recent_illness",
+      "category": "family history",
+      "clinical": "Younger brother had a cold a few weeks ago.",
+      "lay": "I think my brother we had like a cold a few weeks ago.",
+      "source_quote": "I think my brother we had like a cold a few weeks ago."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside the country.",
+      "lay": "No, like I just just came here. But like I don't really leave the house.",
+      "source_quote": "No, like I just just came here. But like I don't really leave the house."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_heavy_drinking",
+      "category": "negatives",
+      "clinical": "Patient does not drink heavily.",
+      "lay": "Like before Covid, when I saw my friends like sometimes a little bit but like not really anymore.",
+      "source_quote": "Like before Covid, when I saw my friends like sometimes a little bit but like not really anymore."
+    },
+    {
+      "id": "no_hard_drugs",
+      "category": "negatives",
+      "clinical": "Patient has not used hard drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_injected_drugs",
+      "category": "negatives",
+      "clinical": "Patient has never injected drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "last_menstrual_period",
+      "category": "social history",
+      "clinical": "Last menstrual period was one week ago.",
+      "lay": "Like like I just got done like a week ago.",
+      "source_quote": "Like like I just got done like a week ago."
+    },
+    {
+      "id": "not_sexually_active",
+      "category": "negatives",
+      "clinical": "Patient is not sexually active.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    }
+  ]
+}

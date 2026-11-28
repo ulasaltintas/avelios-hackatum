@@ -1,0 +1,279 @@
+{
+  "case_id": "RES0025",
+  "source_transcript": "data/fareez/transcripts/RES0025.txt",
+  "dropped_facts": [
+    "symptoms_worsening",
+    "scratchy_throat"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "tech worker"
+  },
+  "opening_line": "I've been feeling really nauseous and vomiting.",
+  "facts": [
+    {
+      "id": "nausea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nausea.",
+      "lay": "I started to get really nauseous around three or four days ago.",
+      "source_quote": "Yeah, so uh, like around three or four days ago I started, uh to get really nauseous..."
+    },
+    {
+      "id": "vomiting_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of vomiting.",
+      "lay": "The vomiting started maybe two days ago.",
+      "source_quote": "...maybe the vomiting was more like 2 days ago it started..."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of diarrhea.",
+      "lay": "Diarrhea started just yesterday.",
+      "source_quote": "...and then diarrhea kind of the last day."
+    },
+    {
+      "id": "nausea_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nausea.",
+      "lay": "I've been nauseous for three or four days.",
+      "source_quote": "...the nausea start kind of started three or four days ago..."
+    },
+    {
+      "id": "vomiting_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of vomiting.",
+      "lay": "I've been vomiting every few hours.",
+      "source_quote": "...since then I've been vomiting every few hours..."
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of diarrhea.",
+      "lay": "I've had diarrhea like twice last night and three times this morning.",
+      "source_quote": "...like twice last night and then like three to three times this morning."
+    },
+    {
+      "id": "no_blood_in_vomit",
+      "category": "negatives",
+      "clinical": "Absence of blood in vomit.",
+      "lay": "I haven't noticed any blood in my vomit.",
+      "source_quote": "No, it's been kind of yellowish."
+    },
+    {
+      "id": "no_bright_green_vomit",
+      "category": "negatives",
+      "clinical": "Absence of bright green substance in vomit.",
+      "lay": "I haven't noticed anything bright green in my vomit.",
+      "source_quote": "...nothing bright."
+    },
+    {
+      "id": "appetite_decreased",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "My appetite really hasn't been there.",
+      "source_quote": "My appetite really hasn't been there."
+    },
+    {
+      "id": "diarrhea_only",
+      "category": "presenting complaint",
+      "clinical": "Only diarrhea since onset.",
+      "lay": "It's really only been diarrhea since it started.",
+      "source_quote": "No, it's it. It was started more like yesterday and it's really only been diarrhea since."
+    },
+    {
+      "id": "no_previous_similar_illness",
+      "category": "negatives",
+      "clinical": "No previous similar illness.",
+      "lay": "I haven't been sick like this before.",
+      "source_quote": "No, I haven't been sick like this before."
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recent travel history.",
+      "lay": "I just got back from a trip in the US for work.",
+      "source_quote": "I just got back from a trip in the US was there for work."
+    },
+    {
+      "id": "travel_method",
+      "category": "social history",
+      "clinical": "Method of travel.",
+      "lay": "I traveled by train.",
+      "source_quote": "I I. Traveled by a train."
+    },
+    {
+      "id": "travel_duration",
+      "category": "social history",
+      "clinical": "Duration of travel.",
+      "lay": "I was there for one night and got back five days ago.",
+      "source_quote": "I was there for one night and got back five days ago."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals since returning.",
+      "lay": "I haven't been in contact with anybody who's been sick.",
+      "source_quote": "Um No. I I, I haven't been in contact with anybody, anybody who's been sick."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "I started to feel hot this morning.",
+      "source_quote": "I've I started to feel hot this morning."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills.",
+      "lay": "I haven't had any chills.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "no_shakes",
+      "category": "negatives",
+      "clinical": "Absence of shakes.",
+      "lay": "I haven't had any shakes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "Um no night sweats."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "I haven't really had a cough.",
+      "source_quote": "Umm no, I haven't really had a cough..."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "I wouldn't really say it's sore.",
+      "source_quote": "No, I wouldn't really say it's sore, but."
+    },
+    {
+      "id": "no_changes_in_smell_taste",
+      "category": "negatives",
+      "clinical": "Absence of changes in smell or taste.",
+      "lay": "I haven't noticed any changes to my sense of smell or taste.",
+      "source_quote": "No, I haven't noticed any changes to those."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "I live with my wife and two children.",
+      "source_quote": "I live with my wife and two children."
+    },
+    {
+      "id": "family_health",
+      "category": "family history",
+      "clinical": "Family health history.",
+      "lay": "They've been feeling fine.",
+      "source_quote": "They were. They've been feeling fine."
+    },
+    {
+      "id": "anxiety",
+      "category": "past medical history",
+      "clinical": "History of anxiety.",
+      "lay": "I have anxiety.",
+      "source_quote": "I have anxiety and back pain."
+    },
+    {
+      "id": "back_pain",
+      "category": "past medical history",
+      "clinical": "History of back pain.",
+      "lay": "I have back pain.",
+      "source_quote": "I have anxiety and back pain."
+    },
+    {
+      "id": "hydromorphone_medication",
+      "category": "medication",
+      "clinical": "Current medication for back pain.",
+      "lay": "I get hydromorphone for my back pain.",
+      "source_quote": "So, uh, I do get ah. Some hydromorphone for for that."
+    },
+    {
+      "id": "escitalopram_medication",
+      "category": "medication",
+      "clinical": "Current medication for anxiety.",
+      "lay": "I take Escitalopram.",
+      "source_quote": "Uh, uh, Escitalopram."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "History of back surgery.",
+      "lay": "I had surgery on my back after an accident a few years back.",
+      "source_quote": "Uh, yeah on my on my back I was in an accident a few years back."
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to penicillin.",
+      "lay": "I'm allergic to penicillin.",
+      "source_quote": "Um yeah, to penicillin."
+    },
+    {
+      "id": "no_family_digestive_problems",
+      "category": "family history",
+      "clinical": "No family history of digestive problems.",
+      "lay": "No one in my family has had any problems with their stomach.",
+      "source_quote": "Um Yeah, no one in my families had any problems with their stomach..."
+    },
+    {
+      "id": "no_family_respiratory_problems",
+      "category": "family history",
+      "clinical": "No family history of respiratory problems.",
+      "lay": "I haven't heard of any respiratory problems in my family.",
+      "source_quote": "...I haven't heard of any like colon cancer."
+    },
+    {
+      "id": "family_heart_attack_history",
+      "category": "family history",
+      "clinical": "Family history of heart attack.",
+      "lay": "My dad had a heart attack when he was in his late 60s.",
+      "source_quote": "...my my dad had a heart attack when he was in his late 60s..."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Occupation.",
+      "lay": "I work for a tech company.",
+      "source_quote": "Yeah, I I work for a tech company..."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption.",
+      "lay": "I will have one or two glasses of wine on the weekend.",
+      "source_quote": "Um yeah I will have wine. Maybe one or two glasses on on the weekend."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No current smoking.",
+      "lay": "I don't smoke cigarettes.",
+      "source_quote": "Umm no but I I used to, I I quit about seven years ago."
+    },
+    {
+      "id": "cannabis_use",
+      "category": "social history",
+      "clinical": "Occasional cannabis use.",
+      "lay": "I will have a joint every once in a while with friends.",
+      "source_quote": "Um I will have a joint every once in awhile if I with friends."
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "case_id": "RES0209",
+  "source_transcript": "data/fareez/transcripts/RES0209.txt",
+  "dropped_facts": [
+    "cough_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "10 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been coughing a lot over the past week.",
+  "facts": [
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "It's been pretty dry.",
+      "source_quote": "And it's been pretty dry."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing almost nonstop throughout the day.",
+      "lay": "I've been coughing like almost nonstop throughout the day.",
+      "source_quote": "I've been coughing like almost nonstop throughout the day."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Feeling very short of breath.",
+      "lay": "I'm feeling very short of breath.",
+      "source_quote": "I'm feeling very short of breath."
+    },
+    {
+      "id": "bronchodilator_usage",
+      "category": "presenting complaint",
+      "clinical": "Increased use of bronchodilator.",
+      "lay": "I'm using it a lot now.",
+      "source_quote": "but I found I'm using it a lot now."
+    },
+    {
+      "id": "bronchodilator_frequency_normal",
+      "category": "past medical history",
+      "clinical": "Normally using bronchodilator once every two weeks.",
+      "lay": "I was only using it like maybe once every two weeks or so.",
+      "source_quote": "I was only using it like I don't know. Maybe once every two weeks or so."
+    },
+    {
+      "id": "bronchodilator_frequency_current",
+      "category": "presenting complaint",
+      "clinical": "Currently using bronchodilator five to six times a week.",
+      "lay": "Now I'm using it like almost everyday like five six times a week.",
+      "source_quote": "But now I'm using it like almost everyday like five six times a week."
+    },
+    {
+      "id": "exercise_trigger",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens after exercise.",
+      "lay": "I find I use it more after I run around after gym during recess.",
+      "source_quote": "I find I use it more, both like when it when it's right after I like, run around after gym during recess."
+    },
+    {
+      "id": "cold_trigger",
+      "category": "presenting complaint",
+      "clinical": "Cold air worsens symptoms.",
+      "lay": "The cold also makes it worse.",
+      "source_quote": "the cold also makes it worse."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Experiencing wheezing.",
+      "lay": "I've been wheezing a lot, actually.",
+      "source_quote": "Oh yeah, I've been wheezing a lot, actually."
+    },
+    {
+      "id": "wheezing_frequency",
+      "category": "presenting complaint",
+      "clinical": "Wheezing occurs more frequently than bronchodilator use.",
+      "lay": "I'm getting wheezy even more times than then I'm having to use my bronchodilator.",
+      "source_quote": "Yes, that's right."
+    },
+    {
+      "id": "night_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Experiencing symptoms at night every other day.",
+      "lay": "I've been having it maybe like every other day or like you know, every two days or so.",
+      "source_quote": "I been having it maybe like every other day or like you know, every two days or so."
+    },
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Feeling tightness in the chest.",
+      "lay": "Yes, it gets tight in my chest.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "no_recent_colds",
+      "category": "negatives",
+      "clinical": "No recent colds or infections.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um no, no, nothing like that."
+    },
+    {
+      "id": "no_family_sick",
+      "category": "negatives",
+      "clinical": "No one in the family has been sick recently.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_contact_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_travel",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_health_problems",
+      "category": "negatives",
+      "clinical": "No other health problems besides asthma.",
+      "lay": "Oh no, no no.",
+      "source_quote": "Oh no, no no."
+    },
+    {
+      "id": "no_other_medications",
+      "category": "negatives",
+      "clinical": "Not taking any other medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "suspected_allergies",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Suspected allergies, not formally diagnosed.",
+      "lay": "I think, so I haven't ever been like formally diagnosed.",
+      "source_quote": "I think, so I haven't ever been like formally diagnosed."
+    },
+    {
+      "id": "sister_asthma",
+      "category": "family history",
+      "clinical": "Sister has asthma.",
+      "lay": "I think my sister has asthma too.",
+      "source_quote": "I think my sister has asthma too."
+    },
+    {
+      "id": "no_other_family_breathing_problems",
+      "category": "negatives",
+      "clinical": "No other family members with breathing problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_family_allergies",
+      "category": "negatives",
+      "clinical": "No other family members with allergies.",
+      "lay": "Uh no, I don't think so.",
+      "source_quote": "Uh no, I don't think so."
+    },
+    {
+      "id": "lives_with_parents_sister",
+      "category": "social history",
+      "clinical": "Lives with parents and sister.",
+      "lay": "Yep, that's right.",
+      "source_quote": "Yep, that's right."
+    },
+    {
+      "id": "school_type",
+      "category": "social history",
+      "clinical": "Attending school both online and in person.",
+      "lay": "We do half days.",
+      "source_quote": "Uh both We do half days."
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "No pets in the home, only goldfish.",
+      "lay": "We have just like well I guess we have goldfish.",
+      "source_quote": "we have just like well I guess we have goldfish."
+    },
+    {
+      "id": "no_smoking_in_household",
+      "category": "negatives",
+      "clinical": "No one in the household smokes.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

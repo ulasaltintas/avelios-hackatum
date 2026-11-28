@@ -1,0 +1,278 @@
+{
+  "case_id": "MSK0008",
+  "source_transcript": "data/fareez/transcripts/MSK0008.txt",
+  "dropped_facts": [
+    "knee_pain_triggers"
+  ],
+  "speaker": "patient",
+  "diagnosis": "medial collateral ligament strain",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "17 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've hurt my knee playing soccer.",
+  "facts": [
+    {
+      "id": "knee_injury_onset",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred after being kicked in the knee.",
+      "lay": "I got kicked in the knee and since then my knee has been hurting.",
+      "source_quote": "I got kicked in the knee and since then my knee has been hurting."
+    },
+    {
+      "id": "knee_injury_duration",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred two days ago.",
+      "lay": "This was two days ago.",
+      "source_quote": "This was two days ago."
+    },
+    {
+      "id": "knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is sharp in nature.",
+      "lay": "I'd say it's pretty sharp.",
+      "source_quote": "I'd say it's pretty sharp."
+    },
+    {
+      "id": "knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 5 out of 10.",
+      "lay": "I'd give it about a 5.",
+      "source_quote": "I'd give it about a 5."
+    },
+    {
+      "id": "knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Mild swelling observed on the medial aspect of the knee.",
+      "lay": "Just a little bit.",
+      "source_quote": "Just a little bit."
+    },
+    {
+      "id": "knee_redness",
+      "category": "presenting complaint",
+      "clinical": "Redness observed on the medial aspect of the knee.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "knee_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain has stayed the same or worsened since the injury.",
+      "lay": "It's staying the same or a little bit worse.",
+      "source_quote": "It's staying the same or a little bit worse."
+    },
+    {
+      "id": "knee_pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain down the leg or up into the thigh.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "knee_pain_other_aspects",
+      "category": "negatives",
+      "clinical": "No pain in the posterior or lateral aspect of the knee.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "knee_instability",
+      "category": "negatives",
+      "clinical": "No significant knee instability reported.",
+      "lay": "Um a little bit only when I like try to extend or flex my knee too much.",
+      "source_quote": "Um a little bit only when I like try to extend or flex my knee too much."
+    },
+    {
+      "id": "previous_knee_injuries",
+      "category": "negatives",
+      "clinical": "No previous knee injuries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sensory_changes",
+      "category": "negatives",
+      "clinical": "No sensory changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes to appetite reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "joint_pains_elsewhere",
+      "category": "negatives",
+      "clinical": "No joint pains reported elsewhere.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "medications",
+      "category": "negatives",
+      "clinical": "No current medications reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "surgeries_hospitalizations",
+      "category": "negatives",
+      "clinical": "No past surgeries or hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with both parents and three siblings.",
+      "lay": "I live with both my parents and three of my siblings.",
+      "source_quote": "I live with both my parents and three of my siblings."
+    },
+    {
+      "id": "school_status",
+      "category": "social history",
+      "clinical": "Currently in the last year of grade 12.",
+      "lay": "I'm in my last year of grade 12.",
+      "source_quote": "I'm in my last year of grade 12."
+    },
+    {
+      "id": "sports_played",
+      "category": "social history",
+      "clinical": "Plays soccer and football.",
+      "lay": "I play soccer and football.",
+      "source_quote": "And I play football."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke cigarettes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "Does not drink alcohol.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "Does not use recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sexual_activity",
+      "category": "social history",
+      "clinical": "Currently sexually active and in a relationship for a year.",
+      "lay": "I am. We've been together for a year.",
+      "source_quote": "I am. We've been together for a year."
+    },
+    {
+      "id": "sti_testing",
+      "category": "negatives",
+      "clinical": "No concerns for sexually transmitted infections; both tested.",
+      "lay": "No, we were both tested.",
+      "source_quote": "No, we were both tested."
+    },
+    {
+      "id": "pregnancy_concern",
+      "category": "negatives",
+      "clinical": "No chance of pregnancy reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_conditions",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal or neurological conditions.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    }
+  ]
+}

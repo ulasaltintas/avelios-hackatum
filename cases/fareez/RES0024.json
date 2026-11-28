@@ -1,0 +1,353 @@
+{
+  "case_id": "RES0024",
+  "source_transcript": "data/fareez/transcripts/RES0024.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I can't smell anything and I can't taste any of my food.",
+  "facts": [
+    {
+      "id": "loss_of_smell_duration",
+      "category": "presenting complaint",
+      "clinical": "Anosmia lasting for two days.",
+      "lay": "I can't smell anything.",
+      "source_quote": "I can't smell anything."
+    },
+    {
+      "id": "loss_of_taste_duration",
+      "category": "presenting complaint",
+      "clinical": "Ageusia lasting for two days.",
+      "lay": "I can't taste any of my food.",
+      "source_quote": "I can't taste any of my food."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I haven't actually been coughing.",
+      "source_quote": "I haven't actually been coughing."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_blood",
+      "category": "negatives",
+      "clinical": "No blood in sputum reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_urinary_habits",
+      "category": "negatives",
+      "clinical": "No changes to urinary habits reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "Mmm no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No confirmed fever reported.",
+      "lay": "I don't really know.",
+      "source_quote": "I don't, like I don't have a thermometer, I like maybe felt a little hot, but like like I don't really know."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No changes to weight reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I don't think it's been sore.",
+      "source_quote": "Like I said, it felt like dry, but I don't think it's been sore."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_congestion",
+      "category": "negatives",
+      "clinical": "No congestion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rash",
+      "category": "negatives",
+      "clinical": "No new skin rashes reported.",
+      "lay": "Like I have eczema, but nothing new.",
+      "source_quote": "Like I have eczema, but nothing new."
+    },
+    {
+      "id": "eczema",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "I have eczema.",
+      "source_quote": "Like I have eczema."
+    },
+    {
+      "id": "peanut_allergy",
+      "category": "past medical history",
+      "clinical": "History of peanut allergy.",
+      "lay": "I have like a peanut allergy.",
+      "source_quote": "I have like a peanut allergy."
+    },
+    {
+      "id": "epi_pen",
+      "category": "medication",
+      "clinical": "Patient carries an EpiPen for peanut allergy.",
+      "lay": "Yeah, I have an EpiPen.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "birth_control",
+      "category": "medication",
+      "clinical": "Patient takes birth control.",
+      "lay": "I take birth control.",
+      "source_quote": "I take birth control."
+    },
+    {
+      "id": "eczema_cream_usage",
+      "category": "medication",
+      "clinical": "Uses eczema cream occasionally.",
+      "lay": "I've been using it like maybe a couple times a week.",
+      "source_quote": "I've been using it like maybe a couple times a week."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No medication allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No previous hospitalizations reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "peanut_allergy_hospitalization",
+      "category": "past medical history",
+      "clinical": "Previous hospitalization due to peanut allergy.",
+      "lay": "I went to the Emergency Department when I had my peanut allergy.",
+      "source_quote": "Sorry I went to the Emergency Department like when I had my peanut like the first time I realized I was allergic to peanuts."
+    },
+    {
+      "id": "living_with_boyfriend",
+      "category": "social history",
+      "clinical": "Patient lives with boyfriend.",
+      "lay": "I live with my boyfriend.",
+      "source_quote": "I like live with my boyfriend."
+    },
+    {
+      "id": "no_other_household_members",
+      "category": "social history",
+      "clinical": "No other household members reported.",
+      "lay": "No, just us.",
+      "source_quote": "No, just us."
+    },
+    {
+      "id": "boyfriend_not_sick",
+      "category": "negatives",
+      "clinical": "Boyfriend has not been sick.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_exposure_to_sick_people",
+      "category": "negatives",
+      "clinical": "No recent exposure to sick individuals reported.",
+      "lay": "No like all my classes are online, so I don't really see anyone besides him right now.",
+      "source_quote": "Um no like all my classes are online, so I don't really see anyone besides him right now."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No cigarette smoking reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "occasional_marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional use of marijuana edibles.",
+      "lay": "Like occasionally we will like do an edible or something.",
+      "source_quote": "Like occasionally we will like do an edible or something."
+    },
+    {
+      "id": "no_other_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No other recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Patient is currently sexually active with boyfriend.",
+      "lay": "Yeah, just like with my boyfriend.",
+      "source_quote": "Yeah, just like with my boyfriend."
+    },
+    {
+      "id": "no_stis_history",
+      "category": "negatives",
+      "clinical": "No history of sexually transmitted infections reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use reported.",
+      "lay": "Like maybe a couple of beers on the weekend.",
+      "source_quote": "Like maybe a couple of beers on the weekend."
+    },
+    {
+      "id": "no_family_loss_of_smell",
+      "category": "negatives",
+      "clinical": "No family history of loss of smell reported.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_family_heart_condition",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_lung_condition",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "uncle_prostate_cancer",
+      "category": "family history",
+      "clinical": "Family history of prostate cancer.",
+      "lay": "My Uncle had like prostate cancer.",
+      "source_quote": "Like my like my Uncle um had like prostate cancer."
+    },
+    {
+      "id": "no_family_breast_or_ovarian_cancer",
+      "category": "negatives",
+      "clinical": "No family history of breast or ovarian cancer reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

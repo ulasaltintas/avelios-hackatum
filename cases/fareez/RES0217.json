@@ -1,0 +1,139 @@
+{
+  "case_id": "RES0217",
+  "source_transcript": "data/fareez/transcripts/RES0217.txt",
+  "dropped_facts": [
+    "tick_gardening",
+    "tick_past_bite"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Lyme disease",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Jean",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I found a tick behind my knee and it's a bit sore.",
+  "facts": [
+    {
+      "id": "tick_removal",
+      "category": "presenting complaint",
+      "clinical": "Patient removed a tick from behind the left knee.",
+      "lay": "I removed a tick from behind my left knee.",
+      "source_quote": "Yes I did, it was uh it was behind my left uh knee kind of in like the joint behind where it bends."
+    },
+    {
+      "id": "tick_redness",
+      "category": "presenting complaint",
+      "clinical": "Area behind the knee is red and tender.",
+      "lay": "It's still kind of red and tender there.",
+      "source_quote": "it's still kind of red and tender there."
+    },
+    {
+      "id": "tick_soreness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports soreness in the skin behind the knee.",
+      "lay": "The back of my knee was starting to just feel a bit sore.",
+      "source_quote": "I noticed it because the back of my knee was starting to just feel a bit sore."
+    },
+    {
+      "id": "tick_hiking",
+      "category": "presenting complaint",
+      "clinical": "Patient was hiking prior to noticing the tick.",
+      "lay": "I was hiking on Friday.",
+      "source_quote": "I was hiking on Friday."
+    },
+    {
+      "id": "tick_previous_treatment",
+      "category": "past medical history",
+      "clinical": "Patient was treated with antibiotics for a previous tick bite.",
+      "lay": "I had to take antibiotics for a bit.",
+      "source_quote": "I had to take antibiotics for a bit."
+    },
+    {
+      "id": "no_current_rash",
+      "category": "negatives",
+      "clinical": "Patient does not have a current rash.",
+      "lay": "I don't see that like larger circle rash.",
+      "source_quote": "No, I don't uh as far as I know."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "Patient does not have any joint pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient has not been feeling ill or feverish.",
+      "lay": "No, no, I've been fine.",
+      "source_quote": "No, no, I've been fine."
+    },
+    {
+      "id": "no_other_bites",
+      "category": "negatives",
+      "clinical": "Patient has checked for other possible bites and found none.",
+      "lay": "I looked around and I looked at my husband too, but no, there's been nothing else.",
+      "source_quote": "I looked around and I looked at my husband too 'cause we we were just a little bit, you know, gave us a little bit of a scare, but no, there's been nothing else."
+    },
+    {
+      "id": "no_pet_exposure",
+      "category": "negatives",
+      "clinical": "Patient did not bring a pet while hiking or gardening.",
+      "lay": "No, I didn't.",
+      "source_quote": "Uh no, I didn't, no."
+    },
+    {
+      "id": "no_family_exposure",
+      "category": "negatives",
+      "clinical": "No other family members were exposed to ticks.",
+      "lay": "No it was just uh me and my husband.",
+      "source_quote": "Uh no it was just uh me and my husband."
+    },
+    {
+      "id": "location_hiking",
+      "category": "social history",
+      "clinical": "Patient was hiking in Strathroy along the creek.",
+      "lay": "We were uh in Strathroy along the creek.",
+      "source_quote": "We were uh in Strathroy along the creek."
+    },
+    {
+      "id": "cholesterol_check",
+      "category": "past medical history",
+      "clinical": "Patient sees a doctor for cholesterol management.",
+      "lay": "Just for my cholesterol.",
+      "source_quote": "Uh just for my cholesterol."
+    },
+    {
+      "id": "cholesterol_medication",
+      "category": "medication",
+      "clinical": "Patient takes a statin for cholesterol.",
+      "lay": "I take a uh statin, can't remember which one.",
+      "source_quote": "Uh Yeah, I take a uh statin, can't remember which one."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Patient has no known allergies.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_drug_allergies",
+      "category": "negatives",
+      "clinical": "Patient has no drug allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_health_problems",
+      "category": "negatives",
+      "clinical": "Patient has been healthy since previous treatment.",
+      "lay": "I've been pretty healthy.",
+      "source_quote": "No, no. I've been pretty healthy."
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "case_id": "MSK0029",
+  "source_transcript": "data/fareez/transcripts/MSK0029.txt",
+  "dropped_facts": [
+    "lives_with_husband_and_son"
+  ],
+  "speaker": "patient",
+  "diagnosis": "whiplash injury",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "bank teller"
+  },
+  "opening_line": "Hi, my neck is really painful after a car accident yesterday.",
+  "facts": [
+    {
+      "id": "neck_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Neck pain started after a car accident.",
+      "lay": "My neck started hurting after a car accident yesterday.",
+      "source_quote": "this morning I woke up and my neck is just really painful."
+    },
+    {
+      "id": "neck_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Neck pain duration is approximately 24 hours.",
+      "lay": "It hurt yesterday a little bit, but today it's quite a bit worse.",
+      "source_quote": "It hurt yesterday a little bit, but I mean it was so mild I didn't think much of it. But today it's it's quite a bit worse."
+    },
+    {
+      "id": "neck_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Neck pain is sharp in character.",
+      "lay": "I would say it's sharp, especially if I do any movements.",
+      "source_quote": "I would say it's sharp. Yeah, especially if I do any movements."
+    },
+    {
+      "id": "neck_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Neck pain severity rated 6 or 7 out of 10.",
+      "lay": "It would be probably a 6 or a 7.",
+      "source_quote": "It would be. I would say probably a 6 or a 7."
+    },
+    {
+      "id": "neck_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Neck pain is localized to the neck and upper back.",
+      "lay": "Just really, my neck, maybe a little bit to the upper back.",
+      "source_quote": "No, just just really, my neck."
+    },
+    {
+      "id": "pain_with_movement",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with movement of the neck.",
+      "lay": "It's worse with movement.",
+      "source_quote": "it's worse with movement."
+    },
+    {
+      "id": "pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain radiates to the upper back.",
+      "lay": "Maybe a little bit to the upper back, like when I like trap, trapezius, muscle area.",
+      "source_quote": "Maybe a little bit to the upper back, like when I like trap, trapezius, muscle area."
+    },
+    {
+      "id": "no_other_pain",
+      "category": "negatives",
+      "clinical": "No pain reported in other areas of the body.",
+      "lay": "No, just really, my neck.",
+      "source_quote": "No, just just really, my neck."
+    },
+    {
+      "id": "no_broken_bones",
+      "category": "negatives",
+      "clinical": "No signs of broken bones or fractures.",
+      "lay": "I don't think anything is broken.",
+      "source_quote": "I don't think anything is broken."
+    },
+    {
+      "id": "pain_constant_or_intermittent",
+      "category": "presenting complaint",
+      "clinical": "Pain is intermittent, comes and goes.",
+      "lay": "It kind of comes and goes.",
+      "source_quote": "It kind of comes and goes."
+    },
+    {
+      "id": "no_tingling_or_numbness",
+      "category": "negatives",
+      "clinical": "No tingling or numbness reported.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sleep_affect",
+      "category": "presenting complaint",
+      "clinical": "Sleep affected due to neck pain.",
+      "lay": "Last night it was a little bit more difficult because I was just I slept I just on my back.",
+      "source_quote": "last night it was a little bit more difficult because I was just I slept I just on my back."
+    },
+    {
+      "id": "neck_stiffness",
+      "category": "presenting complaint",
+      "clinical": "Neck feels stiff but movement is possible.",
+      "lay": "It feels a bit stiff, but like I'm able to move it.",
+      "source_quote": "Oh, it feels a bit stiff, but like I'm able to move it."
+    },
+    {
+      "id": "no_blurry_vision",
+      "category": "negatives",
+      "clinical": "No issues with vision reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_ringing_in_ears",
+      "category": "negatives",
+      "clinical": "No ringing in the ears reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_concentration_issues",
+      "category": "negatives",
+      "clinical": "No significant issues with concentration reported.",
+      "lay": "I guess it's been a little bit more difficult to focus on things.",
+      "source_quote": "I guess it's been a little bit more difficult to focus on things."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No changes in weight reported.",
+      "lay": "My weight it's been been the same.",
+      "source_quote": "my weight it's been been the same."
+    },
+    {
+      "id": "no_changes_in_hearing",
+      "category": "negatives",
+      "clinical": "No changes in hearing reported.",
+      "lay": "That's been normal.",
+      "source_quote": "that's been been normal."
+    },
+    {
+      "id": "no_changes_in_smell_or_taste",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste reported.",
+      "lay": "That's been normal.",
+      "source_quote": "That's been normal."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No cough or shortness of breath reported.",
+      "lay": "No, none of that.",
+      "source_quote": "No, none of that."
+    },
+    {
+      "id": "no_bowel_issues",
+      "category": "negatives",
+      "clinical": "No bowel movement issues reported.",
+      "lay": "No, I haven't had any diarrhea or any any any constipation nothing like that.",
+      "source_quote": "No, I haven't had any diarrhea or any any any constipation nothing like that."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No nausea or vomiting.",
+      "source_quote": "No nausea or vomiting."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in appetite reported.",
+      "lay": "My appetite's been good.",
+      "source_quote": "my appetite's been good."
+    },
+    {
+      "id": "no_urinary_changes",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported.",
+      "lay": "I haven't had any any changes to or any urinary symptoms at all.",
+      "source_quote": "I haven't had any any changes to or any urinary symptoms at all."
+    },
+    {
+      "id": "otherwise_healthy",
+      "category": "presenting complaint",
+      "clinical": "Patient reports being otherwise healthy.",
+      "lay": "I am otherwise healthy.",
+      "source_quote": "I am otherwise healthy."
+    },
+    {
+      "id": "birth_control_medication",
+      "category": "medication",
+      "clinical": "Patient takes birth control medication.",
+      "lay": "I just take birth control.",
+      "source_quote": "I just I'd take birth control."
+    },
+    {
+      "id": "birth_control_duration",
+      "category": "past medical history",
+      "clinical": "Patient has been on birth control for five years.",
+      "lay": "I've been taking that for about five years now.",
+      "source_quote": "I've been taking that for about five years now."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations reported.",
+      "lay": "No, I haven’t.",
+      "source_quote": "No, I haven’t."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No past surgeries reported.",
+      "lay": "No, I haven’t.",
+      "source_quote": "No, I haven’t."
+    },
+    {
+      "id": "up_to_date_immunizations",
+      "category": "presenting complaint",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I am yes, I'll get the flu shot every year.",
+      "source_quote": "I am yes, I'll get the flu shot every year."
+    },
+    {
+      "id": "environmental_allergies",
+      "category": "allergies",
+      "clinical": "Patient has environmental allergies.",
+      "lay": "I think they're just all environmental.",
+      "source_quote": "I think they're just all environmental."
+    },
+    {
+      "id": "family_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure and diabetes.",
+      "lay": "I think my dad has high blood pressure, and diabetes.",
+      "source_quote": "I think my dad has high blood pressure, and diabetes."
+    },
+    {
+      "id": "family_no_heart_conditions",
+      "category": "family history",
+      "clinical": "No family history of heart conditions reported.",
+      "lay": "No heart or or lung conditions.",
+      "source_quote": "no heart or or lung conditions."
+    },
+    {
+      "id": "family_musculoskeletal_issues",
+      "category": "family history",
+      "clinical": "Family history of osteoarthritis.",
+      "lay": "I think maybe osteoarthritis and my grandpa, grandparents, but.",
+      "source_quote": "I think maybe osteoarthritis and my grandpa, grandparents, but."
+    },
+    {
+      "id": "no_autoimmune_conditions",
+      "category": "negatives",
+      "clinical": "No autoimmune conditions reported in family history.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_cancers_in_family",
+      "category": "negatives",
+      "clinical": "No cancers reported in family history.",
+      "lay": "No cancers.",
+      "source_quote": "No cancers."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't. No I've never smoked before.",
+      "source_quote": "No, I don't. No I've never smoked before."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "social history",
+      "clinical": "Patient does not use marijuana.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "Every once in a while I'll have a glass of wine.",
+      "source_quote": "Every once in a while I'll have a glass of wine."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "I don't believe so.",
+      "source_quote": "I don't believe so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've been put at home.",
+      "source_quote": "No, I've been put at home."
+    }
+  ]
+}

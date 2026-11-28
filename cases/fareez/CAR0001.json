@@ -1,0 +1,402 @@
+{
+  "case_id": "CAR0001",
+  "source_transcript": "data/fareez/transcripts/CAR0001.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute chest pain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "39 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I'm just having a lot of chest pain and so I thought I should get it checked out.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "It started last night.",
+      "source_quote": "It started last night, but it's becoming sharper."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain.",
+      "lay": "It's located on the left side of my chest.",
+      "source_quote": "It's located on the left side of my chest."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain.",
+      "lay": "It would be a couple of hours now, maybe like 8.",
+      "source_quote": "So I guess it would be a couple of hours now, maybe like 8."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain.",
+      "lay": "I'd say it's pretty sharp.",
+      "source_quote": "I'd say it's pretty sharp, yeah."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of chest pain on a scale of 1 to 10.",
+      "lay": "I'd say it's like a seven or eight. It's pretty bad.",
+      "source_quote": "I'd say it's like a seven or eight. It's pretty bad."
+    },
+    {
+      "id": "chest_pain_constant",
+      "category": "presenting complaint",
+      "clinical": "Nature of chest pain (constant or changing).",
+      "lay": "It's been pretty constant.",
+      "source_quote": "I would say it's been pretty constant, yeah."
+    },
+    {
+      "id": "chest_pain_relief_laying_down",
+      "category": "presenting complaint",
+      "clinical": "Effect of laying down on chest pain.",
+      "lay": "Not laying down helps.",
+      "source_quote": "Um not laying down helps."
+    },
+    {
+      "id": "chest_pain_worse_laying_down",
+      "category": "presenting complaint",
+      "clinical": "Effect of laying down on chest pain.",
+      "lay": "Yes, definitely.",
+      "source_quote": "Yes, definitely."
+    },
+    {
+      "id": "chest_pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain_triggers_deep_breath",
+      "category": "presenting complaint",
+      "clinical": "Deep breath may worsen chest pain.",
+      "lay": "Maybe taking a deep breath.",
+      "source_quote": "Maybe taking a deep breath. Yeah."
+    },
+    {
+      "id": "associated_symptoms_lightheadedness",
+      "category": "presenting complaint",
+      "clinical": "Presence of lightheadedness.",
+      "lay": "I feel a little lightheaded.",
+      "source_quote": "I feel a little lightheaded and I'm having some trouble breathing."
+    },
+    {
+      "id": "associated_symptoms_breathing_trouble",
+      "category": "presenting complaint",
+      "clinical": "Presence of breathing trouble.",
+      "lay": "I'm having some trouble breathing.",
+      "source_quote": "I feel a little lightheaded and I'm having some trouble breathing."
+    },
+    {
+      "id": "loss_of_consciousness",
+      "category": "negatives",
+      "clinical": "No loss of consciousness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "heart_racing",
+      "category": "presenting complaint",
+      "clinical": "Presence of heart racing.",
+      "lay": "A little bit, yeah.",
+      "source_quote": "Um, a little bit, yeah."
+    },
+    {
+      "id": "sweating",
+      "category": "presenting complaint",
+      "clinical": "Presence of sweating.",
+      "lay": "Just from having issues breathing.",
+      "source_quote": "Just from the from having issues breathing."
+    },
+    {
+      "id": "breathing_issues_since_pain_started",
+      "category": "presenting complaint",
+      "clinical": "Breathing issues since pain started.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "immobilization",
+      "category": "negatives",
+      "clinical": "No periods of immobilization.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "infectious_symptoms",
+      "category": "negatives",
+      "clinical": "No infectious symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheeze",
+      "category": "negatives",
+      "clinical": "No wheeze with difficulty breathing.",
+      "lay": "No, not that I've heard.",
+      "source_quote": "No, not that I've heard."
+    },
+    {
+      "id": "changes_breath_sounds",
+      "category": "negatives",
+      "clinical": "No changes to breath sounds.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "previous_occurrences",
+      "category": "negatives",
+      "clinical": "No previous occurrences of similar symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "rashes_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes, but some neck swelling.",
+      "lay": "No rashes, but I guess like my neck seems to be a little swollen.",
+      "source_quote": "No rashes, but I guess like my neck seems to be a little swollen."
+    },
+    {
+      "id": "neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "trauma_chest_back",
+      "category": "negatives",
+      "clinical": "No trauma to chest or back.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "negatives",
+      "clinical": "No prior medical conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_hospitalizations",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "prior_surgeries",
+      "category": "negatives",
+      "clinical": "No prior surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "medication_allergies",
+      "category": "negatives",
+      "clinical": "No medication allergies.",
+      "lay": "None.",
+      "source_quote": "None."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "They are all up to date.",
+      "source_quote": "They are all up to date."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Living situation is an apartment alone.",
+      "lay": "I live in an apartment by myself.",
+      "source_quote": "Sure, I live in an apartment by myself."
+    },
+    {
+      "id": "financial_support",
+      "category": "social history",
+      "clinical": "Occupation is accountant.",
+      "lay": "I'm an accountant.",
+      "source_quote": "I'm an accountant."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes cigarettes.",
+      "lay": "I smoke.",
+      "source_quote": "I do."
+    },
+    {
+      "id": "smoking_amount",
+      "category": "social history",
+      "clinical": "Smokes about a pack a day.",
+      "lay": "I smoke about a pack a day.",
+      "source_quote": "I smoke about a pack a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Smoking for 10 to 15 years.",
+      "lay": "For the past 10 to 15 years.",
+      "source_quote": "For the past 10 to 15 years."
+    },
+    {
+      "id": "cannabis_use",
+      "category": "social history",
+      "clinical": "Sometimes uses cannabis.",
+      "lay": "Uh sometimes.",
+      "source_quote": "Uh sometimes."
+    },
+    {
+      "id": "cannabis_amount",
+      "category": "social history",
+      "clinical": "Uses about 5 milligrams of cannabis per week.",
+      "lay": "Maybe about 5 milligrams. Not that much.",
+      "source_quote": "Per week, maybe about 5 milligrams. Not that much."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of other recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "iv_drugs",
+      "category": "negatives",
+      "clinical": "No history of IV drug use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol.",
+      "lay": "I do.",
+      "source_quote": "I do."
+    },
+    {
+      "id": "alcohol_amount",
+      "category": "social history",
+      "clinical": "Drinks about 10 drinks a week.",
+      "lay": "I have like one or two drinks a day, so about 10 drinks a week.",
+      "source_quote": "Uhm about I would say I have like one or two drinks a day, so about 10 drinks a week."
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Tries to eat healthy for dinner, eats out for lunch.",
+      "lay": "I try to eat healthy for dinner at least, but most of my lunches are, uh I eat out.",
+      "source_quote": "Sure, I try to eat healthy for dinner at least, but most of my lunches are, uh I eat out."
+    },
+    {
+      "id": "exercise",
+      "category": "social history",
+      "clinical": "Exercises every other day, runs for about half an hour.",
+      "lay": "I try to exercise every other day, I run for about half an hour.",
+      "source_quote": "And then in terms of exercise, I try to exercise every other day, I run for about half an hour."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 45.",
+      "lay": "Actually, yes, my father had a heart attack when he was 45.",
+      "source_quote": "Actually, yes, my father had a heart attack when he was 45."
+    },
+    {
+      "id": "family_history_cholesterol_problems",
+      "category": "family history",
+      "clinical": "Father had cholesterol problems.",
+      "lay": "I think my father did.",
+      "source_quote": "I think my father did."
+    },
+    {
+      "id": "family_history_stroke",
+      "category": "family history",
+      "clinical": "No family history of stroke.",
+      "lay": "No strokes.",
+      "source_quote": "No strokes."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "No family history of cancer.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

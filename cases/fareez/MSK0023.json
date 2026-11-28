@@ -1,0 +1,250 @@
+{
+  "case_id": "MSK0023",
+  "source_transcript": "data/fareez/transcripts/MSK0023.txt",
+  "dropped_facts": [
+    "no_skin_changes"
+  ],
+  "speaker": "patient",
+  "diagnosis": "anterior cruciate ligament injury",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "16 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having this knee pain.",
+  "facts": [
+    {
+      "id": "knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of knee pain after a specific activity.",
+      "lay": "It started almost immediately after I was playing basketball.",
+      "source_quote": "it started almost immediately after I was I was playing basketball on the high school team"
+    },
+    {
+      "id": "knee_pain_mechanism",
+      "category": "presenting complaint",
+      "clinical": "Mechanism of injury involves jumping and landing.",
+      "lay": "I jumped up for a rebound and when I landed I heard a pop of my left knee.",
+      "source_quote": "I jumped up for a rebound and I, when I landed I heard a pop of my my left knee"
+    },
+    {
+      "id": "knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of knee pain since the injury.",
+      "lay": "This happened about 6 hours ago.",
+      "source_quote": "this happened about. Probably like 6 hours ago."
+    },
+    {
+      "id": "knee_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of pain is in the left knee.",
+      "lay": "Just my left knee.",
+      "source_quote": "Just my left knee."
+    },
+    {
+      "id": "knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain is sharp.",
+      "lay": "It's pretty sharp.",
+      "source_quote": "It's pretty sharp."
+    },
+    {
+      "id": "knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain rated on a scale.",
+      "lay": "I'd say this is like a 9 or a 10, this is it's really painful.",
+      "source_quote": "Oh, I'd say this is like a 9 or a 10, this is it's really painful."
+    },
+    {
+      "id": "knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Presence of swelling in the knee.",
+      "lay": "It's gotten pretty swollen since then.",
+      "source_quote": "It's gotten pretty swollen since then."
+    },
+    {
+      "id": "knee_bruising",
+      "category": "presenting complaint",
+      "clinical": "Presence of bruising around the knee.",
+      "lay": "It looks bruised as well.",
+      "source_quote": "it looks bruised as well."
+    },
+    {
+      "id": "knee_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain has worsened since the injury.",
+      "lay": "Yeah, it feels a bit more painful than it did earlier.",
+      "source_quote": "Yeah, it's yeah it feels a bit more painful than it did earlier."
+    },
+    {
+      "id": "knee_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Activities that exacerbate knee pain.",
+      "lay": "Bending my knee hurts.",
+      "source_quote": "I would say just like bending my knee, like, yeah, flexing my knee up as well as, like if I try to put any weight on it."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "No episodes of fainting reported.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I I haven't had anything like that."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I I haven't had anything like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No fevers or chills.",
+      "source_quote": "No fevers or chills."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No fevers or chills.",
+      "source_quote": "No fevers or chills."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "No, no tingling.",
+      "source_quote": "No no Mr tingling."
+    },
+    {
+      "id": "no_other_pain",
+      "category": "negatives",
+      "clinical": "No pain reported in areas other than the knee.",
+      "lay": "No, I just feel like pretty like just right in my knee.",
+      "source_quote": "Uh, no I just feel like pretty like just right in my in my knee."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "No, I've been healthy.",
+      "source_quote": "No, I've been healthy."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "No, I don't think anything regularly.",
+      "source_quote": "No, I don't. I don't think anything regularly."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "family_history_rotator_cuff_injury",
+      "category": "family history",
+      "clinical": "Family history of rotator cuff injury in father.",
+      "lay": "I think my dad had a rotator cuff injury.",
+      "source_quote": "I think my dad I had a rotator cuff injury or something like that."
+    },
+    {
+      "id": "no_previous_knee_injury",
+      "category": "negatives",
+      "clinical": "No previous knee injuries reported.",
+      "lay": "I've never injured my knee before.",
+      "source_quote": "I've never injured my knee before."
+    },
+    {
+      "id": "previous_ankle_sprains",
+      "category": "past medical history",
+      "clinical": "History of ankle sprains.",
+      "lay": "I've sprained my ankles in the past.",
+      "source_quote": "I've I've sprained my ankles in the past."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Living situation includes both parents and a sibling.",
+      "lay": "I live with both of my parents and I also have a younger sibling.",
+      "source_quote": "So I live with both of my parents and I also have a younger sibling."
+    },
+    {
+      "id": "younger_sibling",
+      "category": "social history",
+      "clinical": "Has a younger sister.",
+      "lay": "I have a younger sibling. A sister, she's 8 years old.",
+      "source_quote": "A sister, she's 8 years old."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "No alcohol use reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_bullying",
+      "category": "negatives",
+      "clinical": "No issues with bullying reported.",
+      "lay": "No, I don't feel unsafe.",
+      "source_quote": "No, I don't feel unsafe."
+    },
+    {
+      "id": "feeling_safe",
+      "category": "social history",
+      "clinical": "Feels safe at school and home.",
+      "lay": "I generally feel safe.",
+      "source_quote": "But I mean, I, I generally feel safe."
+    }
+  ]
+}

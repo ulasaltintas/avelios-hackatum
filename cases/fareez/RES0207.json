@@ -1,0 +1,201 @@
+{
+  "case_id": "RES0207",
+  "source_transcript": "data/fareez/transcripts/RES0207.txt",
+  "dropped_facts": [
+    "alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "acute bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I woke up this morning feeling very short of breath.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of dyspnea.",
+      "lay": "I woke up this morning and I was just feeling suddenly feeling very short of breath.",
+      "source_quote": "I woke up this morning and I was just feeling suddenly feeling very short of breath."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of cough.",
+      "lay": "I have a cough that started this morning.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "Um it's a dry cough."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Mild fever recorded at 37.4°C.",
+      "lay": "I checked it this morning, it was kind of mild, so 37.4 I think.",
+      "source_quote": "I checked it this morning. I was like it was kind of mild, so 37.4 I think."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever onset this morning.",
+      "lay": "I checked it this morning.",
+      "source_quote": "I checked it this morning."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "No fainting episodes reported.",
+      "lay": "I haven't felt like I'm going to faint.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "seizure_history",
+      "category": "past medical history",
+      "clinical": "History of seizures due to epilepsy.",
+      "lay": "I do have a seizure disorder; I have epilepsy.",
+      "source_quote": "I do have a seizure disorder I have epilepsy."
+    },
+    {
+      "id": "seizure_last_night",
+      "category": "presenting complaint",
+      "clinical": "Seizure occurred last night.",
+      "lay": "I had a seizure last night.",
+      "source_quote": "I had a seizure last night."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "I haven't had any nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I don't have any vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "I don't have any belly pain.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "I don't have any diarrhea.",
+      "source_quote": "Uh no, no I don't."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I haven't been in contact with anyone that's been sick lately.",
+      "source_quote": "Uh no, I haven't."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "I've just been at home.",
+      "source_quote": "No, I've just been at home."
+    },
+    {
+      "id": "no_loss_of_taste_or_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell reported.",
+      "lay": "I haven't lost any of my sense of taste or smell.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I haven't had any sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "No."
+    },
+    {
+      "id": "epilepsy_family_history",
+      "category": "family history",
+      "clinical": "Family history of epilepsy.",
+      "lay": "Epilepsy runs in the family; my mom had it.",
+      "source_quote": "Yeah, epilepsy runs in the family. My mom had it."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Lives with daughter and wife.",
+      "lay": "I live with my daughter and my wife.",
+      "source_quote": "Yeah, yeah, I live with my daughter and my wife."
+    },
+    {
+      "id": "daughter_age",
+      "category": "social history",
+      "clinical": "Daughter is 16 years old.",
+      "lay": "My daughter is 16 years old.",
+      "source_quote": "She's 16 years old."
+    },
+    {
+      "id": "working_from_home",
+      "category": "social history",
+      "clinical": "Currently working from home as an accountant.",
+      "lay": "I’m working from home as an accountant.",
+      "source_quote": "I’m working from home yeah."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Non-smoker.",
+      "lay": "I don’t smoke.",
+      "source_quote": "I don’t, no."
+    },
+    {
+      "id": "no_other_substances",
+      "category": "negatives",
+      "clinical": "No use of other substances reported.",
+      "lay": "I don't use any other substances.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "medication_keppra",
+      "category": "medication",
+      "clinical": "Currently taking Keppra for epilepsy.",
+      "lay": "I'm taking Keppra.",
+      "source_quote": "Um I'm taking Keppra."
+    },
+    {
+      "id": "forgot_medication",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Forgot to take medication due to a change in routine.",
+      "lay": "I kind of forgot to take my med.",
+      "source_quote": "I kind of forgot to take my med."
+    }
+  ]
+}

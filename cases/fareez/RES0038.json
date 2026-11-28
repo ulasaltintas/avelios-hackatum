@@ -1,0 +1,397 @@
+{
+  "case_id": "RES0038",
+  "source_transcript": "data/fareez/transcripts/RES0038.txt",
+  "dropped_facts": [
+    "cough_worse_at_night"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "school teacher"
+  },
+  "opening_line": "I've been coughing since I got back from Mexico.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started after returning from Mexico.",
+      "lay": "I've been coughing since I got back from Mexico.",
+      "source_quote": "I haven't been coughing these last two weeks since I got back from Mexico."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has lasted for about two weeks.",
+      "lay": "It's been about two weeks.",
+      "source_quote": "Yeah, ever since I got back from Mexico it's been yeah so about about two weeks."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's dry and I'm not bringing up any any sputum."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "cough_pattern",
+      "category": "presenting complaint",
+      "clinical": "Cough comes and goes.",
+      "lay": "It comes and goes.",
+      "source_quote": "It, it comes and goes."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens with exercise and cold weather.",
+      "lay": "If I'm exercising or if it's really cold outside, it might get worse.",
+      "source_quote": "I guess if I'm exercising or if it's if it's really cold outside, it might get worse."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough severity is stable.",
+      "lay": "Not really, I think it's about the same.",
+      "source_quote": "Uh, not really, I think it's about the same."
+    },
+    {
+      "id": "itchy_eyes",
+      "category": "presenting complaint",
+      "clinical": "Occasional itchy eyes.",
+      "lay": "Sometimes my eyes can get a little itchy.",
+      "source_quote": "sometimes my eyes can get a little itchy."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose.",
+      "lay": "No runny nose.",
+      "source_quote": "No, sometimes my eyes can get a little itchy, but no runny nose or sore throat."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "No sore throat.",
+      "source_quote": "No, sometimes my eyes can get a little itchy, but no runny nose or sore throat."
+    },
+    {
+      "id": "previous_similar_episodes",
+      "category": "past medical history",
+      "clinical": "History of similar cough episodes in childhood.",
+      "lay": "Maybe years ago when I was in elementary school, but nothing for the last few years.",
+      "source_quote": "Uh, maybe years ago when I like when I was in elementary school, but nothing for the last few years."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough frequency varies, worse at night.",
+      "lay": "It's pretty variable, but it affects me at night too.",
+      "source_quote": "I would say, so if I'm exercising it will it'll throw me into a coughing fit and and sometimes it's really bugging me at night too it'll affect me."
+    },
+    {
+      "id": "inhaler_use",
+      "category": "medication",
+      "clinical": "Tried son's inhaler for cough relief.",
+      "lay": "I tried my son's inhaler and it seemed to actually help.",
+      "source_quote": "I actually I tried my sons inhaler and it seemed to actually help."
+    },
+    {
+      "id": "son_asthma",
+      "category": "family history",
+      "clinical": "Son has asthma.",
+      "lay": "Yeah he does, he was diagnosed with asthma a couple of years ago.",
+      "source_quote": "Yeah he does. Yeah he was diagnosed with asthma a couple of years ago."
+    },
+    {
+      "id": "no_asthma_history",
+      "category": "negatives",
+      "clinical": "No previous asthma diagnosis confirmed.",
+      "lay": "I haven't had any symptoms for years.",
+      "source_quote": "I think if they've said it before when I was young, but I haven't had any symptoms for for for years."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "No headache.",
+      "source_quote": "Uh, nope."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No nausea.",
+      "source_quote": "Uh, nope."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No vomiting.",
+      "source_quote": "Uh, nope."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiences shortness of breath with exertion.",
+      "lay": "It affects me if I'm outside.",
+      "source_quote": "Well, yeah, so it affects me if I'm outside."
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema in childhood.",
+      "lay": "Yeah, I had eczema when I was younger.",
+      "source_quote": "Uh, yeah I had, I had eczema when I was I was younger."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "My energy's been good.",
+      "source_quote": "Ah no, my energy's been been good."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in feet or hands.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No dizziness.",
+      "source_quote": "No dizziness."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "Nothing like that.",
+      "source_quote": "Uh, nothing like that."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No diarrhea.",
+      "source_quote": "No diarrhea."
+    },
+    {
+      "id": "no_changes_urinary_patterns",
+      "category": "negatives",
+      "clinical": "No changes in urinary patterns.",
+      "lay": "No, everything's been normal.",
+      "source_quote": "No, everything's been normal."
+    },
+    {
+      "id": "cough_night_waking",
+      "category": "presenting complaint",
+      "clinical": "Wakes up at night due to cough 2-3 times a week.",
+      "lay": "I would say about two or three nights a week over these last two weeks.",
+      "source_quote": "I would say about two or three nights a week over these last two weeks."
+    },
+    {
+      "id": "weight_stable",
+      "category": "negatives",
+      "clinical": "No changes in weight.",
+      "lay": "My weight's been about the same.",
+      "source_quote": "My weight's been about the same."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in appetite.",
+      "lay": "Been eating well.",
+      "source_quote": "No, been eating well."
+    },
+    {
+      "id": "no_tb_exposure",
+      "category": "negatives",
+      "clinical": "No known exposure to tuberculosis.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell.",
+      "lay": "Neither of those.",
+      "source_quote": "Neither of those."
+    },
+    {
+      "id": "cat_ownership",
+      "category": "social history",
+      "clinical": "Owns two cats for almost a year.",
+      "lay": "We have two cats.",
+      "source_quote": "Um, yeah, we have a, uh, two cats."
+    },
+    {
+      "id": "no_other_medical_conditions",
+      "category": "negatives",
+      "clinical": "No other medical conditions reported.",
+      "lay": "I've been healthy that way.",
+      "source_quote": "No, I've been healthy that way."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "medication",
+      "clinical": "Not currently on any medications.",
+      "lay": "No medications.",
+      "source_quote": "Uh, no medications."
+    },
+    {
+      "id": "pollen_allergy",
+      "category": "allergies",
+      "clinical": "Allergic to pollen and environmental allergens.",
+      "lay": "I'm allergic to pollen and some other environmental allergies as well.",
+      "source_quote": "Uhm yeah, I think I have, I'm allergic to pollen and some other environmental and allergies as well."
+    },
+    {
+      "id": "occasional_wheezing",
+      "category": "presenting complaint",
+      "clinical": "Occasional wheezing noted during cough.",
+      "lay": "I do notice a wheeze.",
+      "source_quote": "Uh occasionally yeah, there, though I do notice a wheeze."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries reported.",
+      "lay": "No surgeries.",
+      "source_quote": "No surgeries."
+    },
+    {
+      "id": "no_recent_illnesses_family",
+      "category": "negatives",
+      "clinical": "No recent illnesses in family.",
+      "lay": "Everybody's been healthy.",
+      "source_quote": "Everybody's been healthy."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No, I mean, my sister had eczema as well, but that's it.",
+      "source_quote": "Uh, no. I mean, my sister had eczema as well, but that's it."
+    },
+    {
+      "id": "no_family_history_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions.",
+      "lay": "No. Everyone's healthy.",
+      "source_quote": "Uh, no. Everyone's healthy."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives in an apartment with boyfriend for four years.",
+      "lay": "I live in an apartment nearby with my boyfriend.",
+      "source_quote": "Yeah, so I live in an apartment nearby with my boyfriend."
+    },
+    {
+      "id": "no_recent_moves",
+      "category": "negatives",
+      "clinical": "No recent moves reported.",
+      "lay": "Uh we've lived there for about four years now.",
+      "source_quote": "Uh we've lived there for about four years now."
+    },
+    {
+      "id": "no_recent_changes_home",
+      "category": "negatives",
+      "clinical": "No recent changes in home environment.",
+      "lay": "I don't think so.",
+      "source_quote": "Uhm, I don't, I don't think so."
+    },
+    {
+      "id": "current_employment",
+      "category": "social history",
+      "clinical": "Currently employed as a school teacher.",
+      "lay": "Yeah, I work as a school teacher.",
+      "source_quote": "Yeah, I work as a a school teacher."
+    },
+    {
+      "id": "no_smoking_currently",
+      "category": "negatives",
+      "clinical": "Currently does not smoke.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "previous_smoking",
+      "category": "social history",
+      "clinical": "Previously smoked a pack a day until one month ago.",
+      "lay": "I smoked a pack a day up until just about a month ago.",
+      "source_quote": "I did, yeah, I, I smoked a pack a day up until just about a month ago."
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "social history",
+      "clinical": "Occasional marijuana use, one or two joints a week.",
+      "lay": "Maybe I'll smoke like one or two joints a week.",
+      "source_quote": "Um, yeah, maybe I'll I'll smoke like one or two joints a week."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks about a bottle of wine on weekends.",
+      "lay": "I would say about a bottle of wine throughout the week.",
+      "source_quote": "Yeah, I would say about a bottle of wine on throughout the week."
+    },
+    {
+      "id": "exercise_activity",
+      "category": "social history",
+      "clinical": "Attempts to maintain an active lifestyle.",
+      "lay": "I tried to run and go for walks but always trying to be a little bit more active.",
+      "source_quote": "I tried to, I tried to run and go for walks but always trying to be a little bit more active."
+    }
+  ]
+}

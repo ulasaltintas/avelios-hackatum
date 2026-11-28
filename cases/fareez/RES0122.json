@@ -1,0 +1,285 @@
+{
+  "case_id": "RES0122",
+  "source_transcript": "data/fareez/transcripts/RES0122.txt",
+  "dropped_facts": [
+    "no_bowel_changes"
+  ],
+  "speaker": "patient",
+  "diagnosis": "rhinosinusitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been having a lot of congestion in my nose and pressure in my head.",
+  "facts": [
+    {
+      "id": "nasal_congestion_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal congestion is 2 weeks.",
+      "lay": "I've been having congestion in my nose for the last 2 weeks.",
+      "source_quote": "I've been having, for the last, I would say 2 weeks, just a lot of congestion in my nose."
+    },
+    {
+      "id": "facial_pressure_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of facial pressure is 2 weeks.",
+      "lay": "I've been feeling a lot of pressure in my head and around my jaws and my face for the last 2 weeks.",
+      "source_quote": "I've been having, for the last, I would say 2 weeks, just a lot of congestion in my nose and then I've also been feeling a lot of pressure in my head as well as just, around my jaws and my face overall."
+    },
+    {
+      "id": "pressure_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pressure in the head is worsening.",
+      "lay": "The pressure's getting worse.",
+      "source_quote": "I'd say it's pretty much been the same, except like the pressure's getting worse."
+    },
+    {
+      "id": "pressure_position",
+      "category": "presenting complaint",
+      "clinical": "Pressure worsens when lying on one side.",
+      "lay": "When I'm lying on one side, it gets really bad on that one side.",
+      "source_quote": "when I'm lying on one side, it gets really bad on that one side and I have to kind of switch over to the other side."
+    },
+    {
+      "id": "facial_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Facial pain started 2 weeks ago.",
+      "lay": "It started about 2 weeks ago.",
+      "source_quote": "And it started about, I would say around 2 weeks ago."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient has a stuffy nose.",
+      "lay": "I definitely have a stuffy nose.",
+      "source_quote": "Yeah, I definitely have a stuffy nose."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences a runny nose sometimes.",
+      "lay": "It sometimes gets like a runny nose as well.",
+      "source_quote": "it sometimes gets like, like a runny nose as well."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Nasal discharge is clear.",
+      "lay": "It's usually clear.",
+      "source_quote": "Uh it's usually clear."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Patient does not have a cough.",
+      "lay": "I don't have a cough.",
+      "source_quote": "No, no coughs."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Patient does not have a sore throat.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_difficulty_breathing",
+      "category": "negatives",
+      "clinical": "Patient does not have difficulty breathing.",
+      "lay": "I haven't noticed any difficulties breathing.",
+      "source_quote": "Um, no, not that I've noticed."
+    },
+    {
+      "id": "no_difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "Patient does not have difficulty swallowing.",
+      "lay": "I don't have difficulty swallowing.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Patient does not have chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Patient does not have abdominal pain.",
+      "lay": "I don't have pain in my belly.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Patient does not have nausea or vomiting.",
+      "lay": "I don't have nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Patient does not have urinary symptoms.",
+      "lay": "I don't have urinary symptoms.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "Patient does not have muscle aches.",
+      "lay": "I don't have muscle aches.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "Patient does not have fever or chills.",
+      "lay": "I haven't noticed any fevers or chills.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "Patient has not experienced weight changes.",
+      "lay": "I haven't had any changes in my weight recently.",
+      "source_quote": "No, no changes."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Patient does not have night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_recent_contact_sick",
+      "category": "negatives",
+      "clinical": "Patient has not had contact with anyone sick recently.",
+      "lay": "I haven't had contact with anyone who could have been sick.",
+      "source_quote": "No, no, I'm very like careful. Um, I barely go out."
+    },
+    {
+      "id": "no_travel_outside_province",
+      "category": "negatives",
+      "clinical": "Patient has not traveled outside the province recently.",
+      "lay": "I haven't traveled anywhere outside the province.",
+      "source_quote": "No."
+    },
+    {
+      "id": "works_from_home",
+      "category": "social history",
+      "clinical": "Patient works from home as an accountant.",
+      "lay": "I work from home right now, I'm an accountant.",
+      "source_quote": "I work from home right now, um, I'm an accountant."
+    },
+    {
+      "id": "lives_with_family",
+      "category": "social history",
+      "clinical": "Patient lives with family.",
+      "lay": "I live with my family, my husband and two daughters.",
+      "source_quote": "I live with my family. I live with my husband and um two daughters."
+    },
+    {
+      "id": "no_recent_illness_family",
+      "category": "negatives",
+      "clinical": "No family members have been sick recently.",
+      "lay": "They've been fine.",
+      "source_quote": "No, they've been fine."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "I don't smoke at all.",
+      "source_quote": "No, not at all."
+    },
+    {
+      "id": "past_marijuana_use",
+      "category": "social history",
+      "clinical": "Patient used marijuana in college.",
+      "lay": "I probably used marijuana the last time in college.",
+      "source_quote": "Probably the last time was in college, um for marijuana."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol, approximately one glass of red wine daily.",
+      "lay": "I'll probably have a glass of red wine a day.",
+      "source_quote": "Alcohol, I'll probably have a glass of red wine a day."
+    },
+    {
+      "id": "no_environmental_allergies",
+      "category": "negatives",
+      "clinical": "Patient has no known environmental allergies.",
+      "lay": "I don't have any carpets, curtains, or animals that might cause allergies.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "Patient has no known medical conditions.",
+      "lay": "I've been completely healthy.",
+      "source_quote": "No, I've been completely healthy."
+    },
+    {
+      "id": "c_section_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of C-sections with both children.",
+      "lay": "I had a c-section with both my children.",
+      "source_quote": "I did have a, um, c-section with both my, both my children."
+    },
+    {
+      "id": "no_complications_after_c_section",
+      "category": "negatives",
+      "clinical": "No complications after C-sections.",
+      "lay": "I didn't have complications after.",
+      "source_quote": "No complications after."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "negatives",
+      "clinical": "Patient has no known allergies to medications, foods, or environmental factors.",
+      "lay": "I don't have any allergies that I know of.",
+      "source_quote": "Nope, not that I know of."
+    },
+    {
+      "id": "takes_tylenol_cold",
+      "category": "medication",
+      "clinical": "Patient takes Tylenol Cold for pain and pressure relief.",
+      "lay": "I take Tylenol cold sometimes to relieve some of the pain and pressure.",
+      "source_quote": "I have uh, I do take uh, Tylenol cold in bed sometimes, to relieve some of the pain and pressure."
+    },
+    {
+      "id": "uses_steam_therapy",
+      "category": "medication",
+      "clinical": "Patient uses steam therapy to relieve symptoms.",
+      "lay": "I've done steam therapies, that sometimes helps.",
+      "source_quote": "I have done those like, kind of those steam um, therapies. That sometimes helps."
+    },
+    {
+      "id": "changes_in_smell",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences changes in sense of smell when congested.",
+      "lay": "When I get really stuffy, I don't really smell anything.",
+      "source_quote": "Yeah, definitely. Uh when I get really stuff, stuffy, like I don't really smell anything."
+    },
+    {
+      "id": "changes_in_taste",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences changes in sense of taste when congested.",
+      "lay": "Sometimes the taste feels weird when my smell is gone.",
+      "source_quote": "Um taste, I guess, like with the smell gone sometimes like the taste feels weird too, but like not, not really."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Patient's father had a heart attack in his late 50s.",
+      "lay": "My father had a heart attack in his late 50s, but he's fine now.",
+      "source_quote": "my father did have a heart attack in his uh, I think it was late 50s, but he's well and alive right now, so he's fine."
+    }
+  ]
+}

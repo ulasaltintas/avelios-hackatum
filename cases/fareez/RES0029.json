@@ -1,0 +1,236 @@
+{
+  "case_id": "RES0029",
+  "source_transcript": "data/fareez/transcripts/RES0029.txt",
+  "dropped_facts": [
+    "no_additional_injuries"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chest trauma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've been having pain in my chest.",
+  "facts": [
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located on the left side of the chest.",
+      "lay": "It's like the whole pretty much the left side of my chest.",
+      "source_quote": "I would say it's like the whole pretty much the left side of my chest."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain started 2 hours ago.",
+      "lay": "I think it started just around 2 hours ago.",
+      "source_quote": "So I think it started just around 2 hours ago."
+    },
+    {
+      "id": "chest_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Pain triggered by falling off a bicycle.",
+      "lay": "I was riding my bicycle and just fell off.",
+      "source_quote": "I actually was riding my bicycle and just fell off on, kind of just slipped."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as stabbing.",
+      "lay": "I think it's more like someone is just stabbing me.",
+      "source_quote": "I think it's more like someone is just stabbing me."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity has increased over the last two hours.",
+      "lay": "I'd say over the last two hours it's been getting worse.",
+      "source_quote": "I'd say over the last two hours it's been getting worse."
+    },
+    {
+      "id": "chest_pain_breathing",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with deep breaths.",
+      "lay": "If I try to take a deep breath it just really hurts.",
+      "source_quote": "If I try to take a deep breath it just really hurts."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient feels like they can't catch their breath.",
+      "lay": "I feel like I can't catch my breath.",
+      "source_quote": "I feel like I can't catch my breath."
+    },
+    {
+      "id": "no_previous_chest_pain",
+      "category": "negatives",
+      "clinical": "No history of chest pain.",
+      "lay": "I've never had any pain in my chest before.",
+      "source_quote": "No, no. I mean, I've never had any pain in my chest before."
+    },
+    {
+      "id": "no_loss_of_consciousness",
+      "category": "negatives",
+      "clinical": "No loss of consciousness during the incident.",
+      "lay": "No, I got right back up.",
+      "source_quote": "No, I got right back up."
+    },
+    {
+      "id": "no_head_injury",
+      "category": "negatives",
+      "clinical": "No head injuries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No, I feel I'm fine.",
+      "source_quote": "No, I feel I'm fine."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "heart_racing",
+      "category": "presenting complaint",
+      "clinical": "Patient reports heart racing in the last hour.",
+      "lay": "I would say like in the last hour a little bit more so than usual.",
+      "source_quote": "I would say like in the last hour a little bit more so than usual."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported.",
+      "lay": "Nothing else.",
+      "source_quote": "but nothing else."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections reported.",
+      "lay": "I've been pretty pretty healthy recently.",
+      "source_quote": "No, I've been pretty pretty healthy recently."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_substance_use_before_fall",
+      "category": "negatives",
+      "clinical": "No alcohol or drug use prior to the incident.",
+      "lay": "I was completely sober. No no drugs or alcohol.",
+      "source_quote": "Oh no, no, I was completely sober. No no drugs or alcohol."
+    },
+    {
+      "id": "no_weakness_numbness",
+      "category": "negatives",
+      "clinical": "No weakness, numbness, or tingling reported.",
+      "lay": "Um no nothing like that.",
+      "source_quote": "Um no nothing like that."
+    },
+    {
+      "id": "last_meal_time",
+      "category": "presenting complaint",
+      "clinical": "Last meal was 3 hours ago.",
+      "lay": "I just had some cereal and just some chocolate milk around breakfast time but nothing else.",
+      "source_quote": "I just had some cereal and, um, just some chocolate milk around breakfast time but nothing else."
+    },
+    {
+      "id": "past_medical_history_hay_fever",
+      "category": "past medical history",
+      "clinical": "History of hay fever.",
+      "lay": "Not other than just a hay fever, but nothing nothing else.",
+      "source_quote": "Uh, not other than just a hay fever, but nothing nothing else."
+    },
+    {
+      "id": "medication_allergy_nasal_spray",
+      "category": "allergies",
+      "clinical": "Allergy to nasal spray steroids.",
+      "lay": "I think I might have an allergy to the steroids that they give me.",
+      "source_quote": "I think I might have an allergy to the steroids that they give me."
+    },
+    {
+      "id": "medication_allergy_antihistamines",
+      "category": "allergies",
+      "clinical": "Allergy to some antihistamines.",
+      "lay": "Sometimes also some of the antihistamines I think I get some allergies from them.",
+      "source_quote": "sometimes also some of the antihistamines I think I get some allergies from them."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Father has type 2 diabetes.",
+      "lay": "Just my father. He has type 2 diabetes but nothing else.",
+      "source_quote": "Just my father. He has type 2 diabetes but nothing else."
+    },
+    {
+      "id": "social_history_employment",
+      "category": "social history",
+      "clinical": "Works as a mechanic and lives alone.",
+      "lay": "I work just as like a mechanic just in the city and currently I just have myself to support. I live alone in an apartment.",
+      "source_quote": "Oh so I work just as like a mechanic just in the city and currently I just have myself to support. I live alone in an apartment."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes 2.5 to 3 packs per day.",
+      "lay": "I smoke around like I'd say 2 and a half to 3 packs per day.",
+      "source_quote": "I smoke around like I'd say 2 and a half to 3 packs per day."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "No, no, no marijuana, no other drugs.",
+      "source_quote": "No, no, no marijuana, no other drugs."
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Occasional alcohol use on weekends.",
+      "lay": "I'll just have a beer or two while watching the game, but not nothing regular.",
+      "source_quote": "I'll just have a beer or two while watching the game, but not nothing regular."
+    }
+  ]
+}

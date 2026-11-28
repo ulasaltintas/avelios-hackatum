@@ -1,0 +1,311 @@
+{
+  "case_id": "RES0147",
+  "source_transcript": "data/fareez/transcripts/RES0147.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've just had this cough that has gotten a lot worse and really short of breath.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough worsening over time.",
+      "lay": "I've just had this cough that has gotten a lot worse.",
+      "source_quote": "I've just had this cough that it that has gotten a lot worse and really short of breath."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath worsening over time.",
+      "lay": "I've just been finding it more and more difficult to breathe.",
+      "source_quote": "Yeah, just over the past, like 12 hours or so, I've just been finding it more and more difficult to to breathe."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath present at rest.",
+      "lay": "Right now at rest I can like I'm OK, but it still is feeling increasingly difficult.",
+      "source_quote": "So like throughout the day, it's just been getting getting worse and the cough has been getting worse also."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough producing sputum.",
+      "lay": "I've been bringing up some sputum.",
+      "source_quote": "I've been bringing up some some sputum."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum is greenish and yellow.",
+      "lay": "It's like greenish and yellow.",
+      "source_quote": "It's like greenish and yellow."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough occurring more frequently throughout the day.",
+      "lay": "It's been just happening more often throughout the day.",
+      "source_quote": "Ah, it's been just happening more often and like just like throughout the day usually."
+    },
+    {
+      "id": "cough_previous_character",
+      "category": "presenting complaint",
+      "clinical": "Previous cough was whitish.",
+      "lay": "It was more like, I don't know, whitish? Or yeah, white I guess, before?",
+      "source_quote": "Yeah, that's new. That's just starting new. It was more like, I don't know, whitish? Or yeah, white I guess, before?"
+    },
+    {
+      "id": "no_previous_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No history of shortness of breath prior to this episode.",
+      "lay": "I had a cough but not really any shortness of breath.",
+      "source_quote": "Uh no, I I I had a cough but not, not really any shortness of breath."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or fuzzy feelings reported.",
+      "lay": "That feels OK.",
+      "source_quote": "No, that that feels OK."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy or runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Chest tightness reported.",
+      "lay": "I do have some chest tightness.",
+      "source_quote": "Ah, yeah I did. I do have a, uh, uh some, well, I guess I guess it's not really pain, it's more like like just chest tightness."
+    },
+    {
+      "id": "no_fast_heart_rate",
+      "category": "negatives",
+      "clinical": "No fast heart rate reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_copd",
+      "category": "past medical history",
+      "clinical": "Diagnosed with COPD two years ago.",
+      "lay": "I was diagnosed with COPD two years ago.",
+      "source_quote": "Yeah, I was diagnosed with COPD uh, two years ago."
+    },
+    {
+      "id": "past_medical_history_high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Yeah, I have high blood pressure."
+    },
+    {
+      "id": "past_medical_history_aortic_stenosis",
+      "category": "past medical history",
+      "clinical": "History of aortic stenosis.",
+      "lay": "I have aortic stenosis.",
+      "source_quote": "Aortic stenosis, uh, and uh, and high cholesterol."
+    },
+    {
+      "id": "past_medical_history_high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I have high cholesterol.",
+      "source_quote": "Aortic stenosis, uh, and uh, and high cholesterol."
+    },
+    {
+      "id": "medication_statin",
+      "category": "medication",
+      "clinical": "Taking a statin medication.",
+      "lay": "I take a statin medication.",
+      "source_quote": "Yeah, I I take a uh, a statin medication."
+    },
+    {
+      "id": "medication_blood_thinner",
+      "category": "medication",
+      "clinical": "Taking a blood thinner medication.",
+      "lay": "I think some type of blood thinner.",
+      "source_quote": "I think some type of blood thinner, as well as something for the blood pressure as well."
+    },
+    {
+      "id": "medication_blood_pressure",
+      "category": "medication",
+      "clinical": "Taking medication for blood pressure.",
+      "lay": "Something for the blood pressure as well.",
+      "source_quote": "I think some type of blood thinner, as well as something for the blood pressure as well."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No, I haven't.",
+      "source_quote": "Uh, no I haven't."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone in a house.",
+      "lay": "I live alone in a house, here in town.",
+      "source_quote": "Yeah, I live alone in a in house, here in town."
+    },
+    {
+      "id": "occupation_retired",
+      "category": "social history",
+      "clinical": "Currently retired, does some volunteering.",
+      "lay": "I just do some volunteering at the golf course in the summer, but otherwise, retired.",
+      "source_quote": "Yeah, I I do, I currently, well, I just do some volunteering at the golf course in the summer, but otherwise, retired."
+    },
+    {
+      "id": "previous_occupation",
+      "category": "social history",
+      "clinical": "Worked at a beer factory.",
+      "lay": "Before, I worked at the Beer Factory in town, Labatt.",
+      "source_quote": "Uh, so before, I worked at the Beer Factory in in town, Labatt."
+    },
+    {
+      "id": "no_exposure_to_irritants",
+      "category": "negatives",
+      "clinical": "No significant exposure to irritants reported.",
+      "lay": "I don't think so.",
+      "source_quote": "Uhm, no, I don't think so."
+    },
+    {
+      "id": "help_from_son",
+      "category": "social history",
+      "clinical": "Receives help from son for meals and groceries.",
+      "lay": "I do get some help from my son who lives nearby.",
+      "source_quote": "I do uh, get some help from my son who lives, who lives nearby."
+    },
+    {
+      "id": "no_cane_or_walker",
+      "category": "negatives",
+      "clinical": "No cane or walker used.",
+      "lay": "No, I don't.",
+      "source_quote": "Uhm, no, I don't."
+    },
+    {
+      "id": "able_to_bathe_and_dress",
+      "category": "social history",
+      "clinical": "Able to bathe and dress independently.",
+      "lay": "Oh yeah, those things are OK.",
+      "source_quote": "Oh yeah, those things are OK."
+    },
+    {
+      "id": "no_oxygen_use",
+      "category": "negatives",
+      "clinical": "No history of oxygen use reported.",
+      "lay": "No, I haven't, but I feel like I could be right now.",
+      "source_quote": "No, I haven't, but I feel like I could be right now."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No known contact with sick individuals.",
+      "lay": "Not that I can think of.",
+      "source_quote": "Not that I can think of."
+    },
+    {
+      "id": "no_travel_recently",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "I've just been helping out at the golf course, but that's all.",
+      "source_quote": "No, I I've just been helping out at the golf course, but that's all."
+    },
+    {
+      "id": "wearing_mask_and_distancing",
+      "category": "social history",
+      "clinical": "Wearing a mask and maintaining social distancing.",
+      "lay": "Yeah, we are like, I'm like helping out with cleaning the carts and kind of helping out with the grounds.",
+      "source_quote": "Yeah, we are like, I'm like helping out with cleaning the carts and kind of helping out with the grounds."
+    },
+    {
+      "id": "using_ventolin",
+      "category": "medication",
+      "clinical": "Using Ventolin inhaler.",
+      "lay": "I have been using Ventolin.",
+      "source_quote": "Ah, yeah, so yeah I have been using uh, sorry I I have been using ventolin."
+    },
+    {
+      "id": "using_spiriva",
+      "category": "medication",
+      "clinical": "Using Spiriva inhaler daily.",
+      "lay": "I've been using that each day.",
+      "source_quote": "I believe. I've been using that each day."
+    }
+  ]
+}

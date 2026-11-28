@@ -1,0 +1,385 @@
+{
+  "case_id": "MSK0041",
+  "source_transcript": "data/fareez/transcripts/MSK0041.txt",
+  "dropped_facts": [
+    "shoes_touch_hurts",
+    "recent_hospitalization",
+    "family_history_arthritis"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gout",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've had this intense pain in my right foot for the past six hours.",
+  "facts": [
+    {
+      "id": "right_foot_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right foot started six hours ago.",
+      "lay": "The pain in my right foot started six hours ago.",
+      "source_quote": "I've had this intense pain in my right foot for the past six hours."
+    },
+    {
+      "id": "right_foot_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "The pain has been constant since onset.",
+      "lay": "The pain has been the same since it started.",
+      "source_quote": "it's been the same since it started."
+    },
+    {
+      "id": "right_foot_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located just below the big toe on the medial side.",
+      "lay": "It's just below my big toe, kind of like on the medial side.",
+      "source_quote": "It's just below my big toe, kind of like on the medial side."
+    },
+    {
+      "id": "right_foot_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as intense and sharp.",
+      "lay": "It's intense, it's sharp.",
+      "source_quote": "It's intense, it's sharp."
+    },
+    {
+      "id": "right_foot_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated as 8 out of 10.",
+      "lay": "I say it's like an 8.",
+      "source_quote": "I say it's like an 8."
+    },
+    {
+      "id": "no_trauma",
+      "category": "negatives",
+      "clinical": "No trauma to the foot reported.",
+      "lay": "No, not no trauma.",
+      "source_quote": "No, not no trauma."
+    },
+    {
+      "id": "no_radiation",
+      "category": "negatives",
+      "clinical": "Pain does not radiate to other areas.",
+      "lay": "I'm feeling it just in that one spot.",
+      "source_quote": "I'm feeling it just in that one spot."
+    },
+    {
+      "id": "no_movement_relief",
+      "category": "negatives",
+      "clinical": "No relief from movement reported.",
+      "lay": "I haven't really tried anything.",
+      "source_quote": "Um no I haven't really tried anything."
+    },
+    {
+      "id": "able_to_walk",
+      "category": "presenting complaint",
+      "clinical": "Patient is able to walk but experiences pain.",
+      "lay": "I'm able to walk on it, it's just very painful.",
+      "source_quote": "I'm able to walk on it, it's just very painful."
+    },
+    {
+      "id": "no_bending_toe",
+      "category": "presenting complaint",
+      "clinical": "Patient cannot bend or flex the affected toe.",
+      "lay": "I can't bend that toe. I can't flex it or extend it.",
+      "source_quote": "I can't bend that toe. I can't flex it or extend it."
+    },
+    {
+      "id": "no_previous_similar_pain",
+      "category": "negatives",
+      "clinical": "No previous similar pain in toes or joints.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "no_neurological_symptoms",
+      "category": "negatives",
+      "clinical": "No neurological symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, no headaches.",
+      "source_quote": "No, no headaches."
+    },
+    {
+      "id": "no_memory_loss",
+      "category": "negatives",
+      "clinical": "No memory loss or confusion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No sensory changes reported.",
+      "lay": "No changes there.",
+      "source_quote": "No changes there."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No cough or shortness of breath reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_urinary_changes",
+      "category": "negatives",
+      "clinical": "No changes to urinary patterns reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue or malaise reported.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_joint_pains_elsewhere",
+      "category": "negatives",
+      "clinical": "No joint pains elsewhere reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "I have um high blood pressure as well as diabetes."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of diabetes.",
+      "lay": "I have diabetes.",
+      "source_quote": "I have um high blood pressure as well as diabetes."
+    },
+    {
+      "id": "overweight",
+      "category": "past medical history",
+      "clinical": "Patient is reported to be overweight.",
+      "lay": "I am a little overweight.",
+      "source_quote": "I am a little overweight."
+    },
+    {
+      "id": "ramipril_medication",
+      "category": "medication",
+      "clinical": "Patient takes ramipril for high blood pressure.",
+      "lay": "I take ramipril for high blood pressure.",
+      "source_quote": "I take ramipril for high blood pressure."
+    },
+    {
+      "id": "insulin_medication",
+      "category": "medication",
+      "clinical": "Patient is on insulin for diabetes.",
+      "lay": "I'm on insulin for the diabetes.",
+      "source_quote": "I'm on insulin for the diabetes."
+    },
+    {
+      "id": "no_medication_changes",
+      "category": "negatives",
+      "clinical": "No recent medication changes reported.",
+      "lay": "Um no, no medication changes.",
+      "source_quote": "Um no, no medication changes."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported except for lithotripsy.",
+      "lay": "No surgeries, just the lithotripsy for the kidney stone.",
+      "source_quote": "No surgeries, just the lithotripsy for the kidney stone."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient's immunizations are up to date.",
+      "lay": "Yep they are.",
+      "source_quote": "Yep they are."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_cannabis_use",
+      "category": "negatives",
+      "clinical": "Patient does not use cannabis products.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes about 2 glasses of wine a day and has started drinking beer daily.",
+      "lay": "I usually have about 2 glasses of wine a day.",
+      "source_quote": "I usually have about 2 glasses of wine a day."
+    },
+    {
+      "id": "living_with_son",
+      "category": "social history",
+      "clinical": "Patient lives with their son.",
+      "lay": "I live with my son in a house.",
+      "source_quote": "I live with my son in a house."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Um no no travel recently.",
+      "source_quote": "Um no no travel recently."
+    },
+    {
+      "id": "diet_red_meat",
+      "category": "social history",
+      "clinical": "Patient eats a lot of red meat.",
+      "lay": "I eat a lot of red meats.",
+      "source_quote": "I eat a lot of red meats."
+    },
+    {
+      "id": "redness_swelling",
+      "category": "presenting complaint",
+      "clinical": "Redness and swelling observed in the affected area.",
+      "lay": "I see some redness and uh, some swelling in that area.",
+      "source_quote": "I see some redness and uh, some swelling in that area."
+    },
+    {
+      "id": "temperature_change",
+      "category": "presenting complaint",
+      "clinical": "Affected foot is warmer than the other.",
+      "lay": "Yes, and the right one is definitely warmer than the left.",
+      "source_quote": "Yes, and the right one is definitely warmer than the left."
+    },
+    {
+      "id": "foot_deformity",
+      "category": "presenting complaint",
+      "clinical": "Swelling and a bump observed on the right foot.",
+      "lay": "It just looks swollen and so there's like a big bump on the right side of my foot.",
+      "source_quote": "It just looks swollen and so there's like a big bump on the right side of my foot."
+    },
+    {
+      "id": "no_pain_other_toes",
+      "category": "negatives",
+      "clinical": "No pain in other toes reported.",
+      "lay": "None of my other toes.",
+      "source_quote": "None of my other toes."
+    },
+    {
+      "id": "no_pain_at_ankle",
+      "category": "negatives",
+      "clinical": "No pain at the ankle reported.",
+      "lay": "Um no pain at the ankle.",
+      "source_quote": "Um no pain at the ankle."
+    },
+    {
+      "id": "able_to_move_ankle",
+      "category": "presenting complaint",
+      "clinical": "Patient can move the ankle through a full range of motion.",
+      "lay": "I can.",
+      "source_quote": "I can."
+    },
+    {
+      "id": "limping",
+      "category": "presenting complaint",
+      "clinical": "Patient exhibits a limping gait due to pain.",
+      "lay": "Somewhat because I'm trying not to put too much weight on my right big toe.",
+      "source_quote": "Somewhat because I'm trying not to put too much weight on my right big toe."
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "case_id": "RES0034",
+  "source_transcript": "data/fareez/transcripts/RES0034.txt",
+  "dropped_facts": [
+    "increased_breathing_rate"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "2 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I'm just calling about my daughter. She's been sick over the last few days.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "The fever started around three to four days ago.",
+      "source_quote": "So they started around three to four days ago."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "The cough started around three to four days ago.",
+      "source_quote": "So they started around three to four days ago."
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose.",
+      "lay": "She was also having a runny nose around the same time.",
+      "source_quote": "And around the same time she was also having like a runny nose."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever.",
+      "lay": "The fever has been going on for the last three and a half to four days.",
+      "source_quote": "they have been going on for the last three and a half to four days."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough.",
+      "lay": "The cough has been going on for the last three and a half to four days.",
+      "source_quote": "they have been going on for the last three and a half to four days."
+    },
+    {
+      "id": "no_period_without_symptoms",
+      "category": "negatives",
+      "clinical": "No period without fever or cough.",
+      "lay": "No, every time I've measured it, she has had a fever and she's been coughing for the last few days.",
+      "source_quote": "Uh no, every time I've measured it, she has had a fever and she's been coughing for the last few days."
+    },
+    {
+      "id": "fever_worsening",
+      "category": "presenting complaint",
+      "clinical": "Worsening of fever.",
+      "lay": "The fever has been getting a little bit worse over the last like, especially today.",
+      "source_quote": "I would say the fever has been getting a little bit worse over the last like, especially today."
+    },
+    {
+      "id": "cough_stable",
+      "category": "presenting complaint",
+      "clinical": "Cough has remained stable.",
+      "lay": "The cough is about the same as what it was when it first started three days ago.",
+      "source_quote": "the cough, coughing is about the same as what it was when it first started three days ago."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of diarrhea.",
+      "lay": "The diarrhea started around two days ago.",
+      "source_quote": "I think I would say it started around two days ago."
+    },
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of diarrhea.",
+      "lay": "She's been having diarrhea for the last two days.",
+      "source_quote": "I think yeah, she's been having diarrhea for the last two days."
+    },
+    {
+      "id": "diarrhea_character",
+      "category": "presenting complaint",
+      "clinical": "Character of diarrhea.",
+      "lay": "The diarrhea seems pretty liquid.",
+      "source_quote": "they seem pretty liquid."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool.",
+      "lay": "No, no, no, I didn't see any blood.",
+      "source_quote": "No, no, no, I didn't see any blood."
+    },
+    {
+      "id": "maximum_temperature",
+      "category": "presenting complaint",
+      "clinical": "Maximum temperature recorded.",
+      "lay": "Her temperature today was around 103 degrees Fahrenheit.",
+      "source_quote": "her temperature today was around 103 degrees Fahrenheit."
+    },
+    {
+      "id": "no_ear_irritation",
+      "category": "negatives",
+      "clinical": "No ear irritation noted.",
+      "lay": "No, she doesn't seem to have any irritation there.",
+      "source_quote": "No, no, she doesn't seem to have any irritation there."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting or regurgitation.",
+      "lay": "No, she's been keeping food down. No issues there.",
+      "source_quote": "No, she's been keeping food down. No issues there."
+    },
+    {
+      "id": "no_eye_discharge",
+      "category": "negatives",
+      "clinical": "No discharge from eyes.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_ear_discharge",
+      "category": "negatives",
+      "clinical": "No discharge from ears.",
+      "lay": "Not that I've noticed, no.",
+      "source_quote": "Not that I've noticed, no."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No new rashes noted.",
+      "lay": "No, I didn't not know like new rashes, no.",
+      "source_quote": "Uh, no, I didn't not know like new rashes, no."
+    },
+    {
+      "id": "irritable_behavior",
+      "category": "presenting complaint",
+      "clinical": "Behavioral changes noted.",
+      "lay": "She's been pretty like she's not herself over the last few days. She's been crying a lot more, just very irritable.",
+      "source_quote": "Oh she's been pretty like she's not herself over the last few days. She's been crying a lot more, just very irritable."
+    },
+    {
+      "id": "inconsolable_at_times",
+      "category": "presenting complaint",
+      "clinical": "Inconsolable behavior noted.",
+      "lay": "Sometimes like yesterday like she, I couldn't get her to stop crying.",
+      "source_quote": "Sometimes like yesterday like she, I couldn't get her to stop crying."
+    },
+    {
+      "id": "coughing_up_sputum",
+      "category": "presenting complaint",
+      "clinical": "Coughing up green sputum.",
+      "lay": "She's coughing up this green slimy content.",
+      "source_quote": "Yeah, I would say, uh, this green slimy content."
+    },
+    {
+      "id": "sputum_volume",
+      "category": "presenting complaint",
+      "clinical": "Volume of sputum produced.",
+      "lay": "She would cough up at least a couple spoonfuls at a time.",
+      "source_quote": "I would say probably like at least, at least a couple spoonfuls at a time, she would cough up."
+    },
+    {
+      "id": "no_blood_in_sputum",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, I didn't notice any blood at all.",
+      "source_quote": "No, I didn't notice any blood at all."
+    },
+    {
+      "id": "no_drooling_or_speech_trouble",
+      "category": "negatives",
+      "clinical": "No drooling or speech difficulties.",
+      "lay": "No, I haven't noticed that.",
+      "source_quote": "Uh, no. I haven't noticed that."
+    },
+    {
+      "id": "normal_voice",
+      "category": "presenting complaint",
+      "clinical": "Voice sounds normal.",
+      "lay": "Her voice hasn't really changed that much.",
+      "source_quote": "Yeah, I think her note, her voice hasn't really changed that much."
+    },
+    {
+      "id": "no_breathing_noise",
+      "category": "negatives",
+      "clinical": "No noisy breathing or wheezing.",
+      "lay": "No, like she's not wheezing or anything.",
+      "source_quote": "Uh, no, like she's not wheezing or anything."
+    },
+    {
+      "id": "no_retractions",
+      "category": "negatives",
+      "clinical": "No retractions noted during breathing.",
+      "lay": "Uh no, I I don't think I've noticed that, no.",
+      "source_quote": "Uh no, I I don't think I've noticed that, no."
+    },
+    {
+      "id": "no_bluish_discoloration",
+      "category": "negatives",
+      "clinical": "No bluish discoloration around lips or mouth.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems noted.",
+      "lay": "No, she's peeing fine.",
+      "source_quote": "Uh, no, she's peeing fine."
+    },
+    {
+      "id": "poor_sleep",
+      "category": "presenting complaint",
+      "clinical": "Poor sleep noted.",
+      "lay": "She hasn't really been sleeping in between the crying and like just being so irritable.",
+      "source_quote": "She hasn't really been sleeping in between the crying and like just being so irritable."
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "No seizures or limb jerking noted.",
+      "lay": "Uh no, not that I've noticed.",
+      "source_quote": "Uh no, not that I've noticed."
+    },
+    {
+      "id": "no_lethargy",
+      "category": "negatives",
+      "clinical": "No lethargy noted; still active.",
+      "lay": "She's not herself and she's still like pretty active.",
+      "source_quote": "Uh, she's not herself and she's still like pretty active."
+    },
+    {
+      "id": "dry_mouth",
+      "category": "presenting complaint",
+      "clinical": "Dry mouth and cracked lips noted.",
+      "lay": "Her mouth is very dry. Her lips are like all cracked.",
+      "source_quote": "I think she's more on the dryer side like she, her mouth is very dry. Her lips are like all cracked."
+    },
+    {
+      "id": "decreased_fluid_intake",
+      "category": "presenting complaint",
+      "clinical": "Decreased fluid intake noted.",
+      "lay": "It seems that she's drinking less water too.",
+      "source_quote": "It seems that she's drinking less water too."
+    },
+    {
+      "id": "wet_diapers_count",
+      "category": "presenting complaint",
+      "clinical": "Count of wet diapers in the last 24 hours.",
+      "lay": "I think I like yesterday changed four to five times.",
+      "source_quote": "I think I like yesterday changed four to five times."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No. No, we've been here.",
+      "source_quote": "No. No, we've been here."
+    },
+    {
+      "id": "past_medical_history_jaundice",
+      "category": "past medical history",
+      "clinical": "Past medical history of jaundice requiring treatment.",
+      "lay": "After she was born, she had to be given the light treatment for jaundice.",
+      "source_quote": "The only thing I could think of was after she was born, she had to be given the light treatment for like jaundice."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "past medical history",
+      "clinical": "No prior surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_prior_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No prior hospitalizations.",
+      "lay": "No, just the light treatment, but other than that nothing.",
+      "source_quote": "No, just the light treatment, but other than that nothing."
+    },
+    {
+      "id": "normal_pregnancy",
+      "category": "past medical history",
+      "clinical": "Normal pregnancy with no complications.",
+      "lay": "My pregnancy was completely normal. No complications during the pregnancy.",
+      "source_quote": "No, my pregnancy was completely normal. No complications during the pregnancy."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "negatives",
+      "clinical": "No current medications being taken.",
+      "lay": "No, just tried the Tylenol but it didn't really seem to work.",
+      "source_quote": "No, just tried the Tylenol but it didn't really seem to work."
+    },
+    {
+      "id": "brother_sick_recently",
+      "category": "social history",
+      "clinical": "Brother has been sick recently with similar symptoms.",
+      "lay": "Just her big brother who goes to daycare was also like a bit sick with a cough and some runny nose for the last four days.",
+      "source_quote": "Just her big brother who goes to daycare was also like a bit sick with a cough and some runny nose for the last four days."
+    },
+    {
+      "id": "no_family_symptoms",
+      "category": "negatives",
+      "clinical": "No other family members with similar symptoms.",
+      "lay": "No, just just her and her brother.",
+      "source_quote": "No, just just her and her brother."
+    },
+    {
+      "id": "vaginal_delivery",
+      "category": "past medical history",
+      "clinical": "Vaginal delivery at 38 weeks with no complications.",
+      "lay": "It was a normal vaginal delivery at 38 weeks there were no problems after the delivery or before the delivery.",
+      "source_quote": "It was a normal vaginal delivery at 38 weeks there were no problems after the delivery or before the delivery."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "All our immunizations are up to date.",
+      "source_quote": "Yeah uh, all our immunizations are up to date."
+    },
+    {
+      "id": "no_growth_concerns",
+      "category": "past medical history",
+      "clinical": "No concerns regarding growth and development.",
+      "lay": "We've been getting her checked regularly. It seems that she's been growing well and developing well.",
+      "source_quote": "Uh, no, we've been getting her checked regularly. It seems that she's been growing well and developing well."
+    },
+    {
+      "id": "primary_caregiver",
+      "category": "social history",
+      "clinical": "Primary caregiver is the mother.",
+      "lay": "Right now I'm staying home with her and her brother goes to daycare.",
+      "source_quote": "Primary caregiver, right now I'm staying home with her and her brother goes to daycare."
+    },
+    {
+      "id": "eating_habits_change",
+      "category": "presenting complaint",
+      "clinical": "Change in eating habits noted.",
+      "lay": "Over the last few days she has been just irritable with everything. So even eating food has just not been great for the last few days.",
+      "source_quote": "So even eating food has just not been great for the last few days."
+    },
+    {
+      "id": "last_checkup",
+      "category": "past medical history",
+      "clinical": "Last checkup was one month ago with no concerns.",
+      "lay": "It was around one month ago and everything was fine then.",
+      "source_quote": "So it was around one month ago and everything was fine then."
+    }
+  ]
+}

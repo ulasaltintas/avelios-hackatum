@@ -1,0 +1,279 @@
+{
+  "case_id": "RES0083",
+  "source_transcript": "data/fareez/transcripts/RES0083.txt",
+  "dropped_facts": [
+    "muscle_aches_duration",
+    "cough_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really bad these last couple of days.",
+  "facts": [
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of muscle aches.",
+      "lay": "I started having these muscle aches about 3 days ago.",
+      "source_quote": "So yeah, about 3 days ago I woke up in the morning with, uh, and yeah, I started having these, like muscle aches and a cough started kind of that day."
+    },
+    {
+      "id": "muscle_aches_character",
+      "category": "presenting complaint",
+      "clinical": "Character of muscle aches is generalized.",
+      "lay": "It feels kind of icky all over.",
+      "source_quote": "Yeah, It's just kinda all over, just feels kind of icky."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "I started having a cough about 3 days ago.",
+      "source_quote": "I started having these, like muscle aches and a cough started kind of that day."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough, I haven't brought up any any sputum and no blood."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over the past 3 days.",
+      "lay": "It's gotten a little worse and more frequent.",
+      "source_quote": "It's got a little worse. I think I would say it's a bit more frequent."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headache.",
+      "lay": "I've had a headache for the last couple of days.",
+      "source_quote": "So within the last couple of days, yeah, I've had a headache."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of headache is 2 days.",
+      "lay": "I've had a headache most of the time for the last couple of days.",
+      "source_quote": "I've had a headache, want to say, most of the time."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache is pressure-like.",
+      "lay": "It feels like my head is being squeezed and I have a pressure on my forehead.",
+      "source_quote": "It feels like my head is being squeezed and I kind of have a pressure, where yeah, that kind of squeezing sensation on my forehead."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache is similar to usual headaches.",
+      "lay": "It is similar to the headaches I usually get.",
+      "source_quote": "It is, yeah, it's yeah, It feels like my head is being squeezed."
+    },
+    {
+      "id": "headache_light_sensitivity",
+      "category": "negatives",
+      "clinical": "Headache is not worse in bright light.",
+      "lay": "It's not worse in bright light.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headache_sound_sensitivity",
+      "category": "negatives",
+      "clinical": "Headache is not worse with noise.",
+      "lay": "It's not worse when there's loud noises around me.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea present.",
+      "lay": "I don't have any nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting present.",
+      "lay": "I don't have any vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "neck_stiffness",
+      "category": "negatives",
+      "clinical": "No neck stiffness present.",
+      "lay": "I can move my head around ok.",
+      "source_quote": "No, that's OK, I mean a bit, like I don't know, like, kind of achy I guess with my upper back and shoulders feel a bit sore but, yeah I can move my head around ok."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "I don't think I've had any fevers.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat present.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose present.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "No."
+    },
+    {
+      "id": "congestion",
+      "category": "negatives",
+      "clinical": "No congestion present.",
+      "lay": "I don't have any congestion.",
+      "source_quote": "No."
+    },
+    {
+      "id": "breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties breathing.",
+      "lay": "I don't have any difficulties breathing.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain present.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations present.",
+      "lay": "I don't feel like my heart's racing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain present.",
+      "lay": "I don't have any pain in my belly.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "I haven't had any diarrhea, things have been normal.",
+      "source_quote": "No, I haven't had any diarrhea, things have been normal."
+    },
+    {
+      "id": "cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I have high cholesterol.",
+      "source_quote": "Yeah I have, uh, high cholesterol and yeah, I just have high cholesterol."
+    },
+    {
+      "id": "statin_medication",
+      "category": "medication",
+      "clinical": "Patient is taking a statin medication.",
+      "lay": "I take a statin.",
+      "source_quote": "Yeah, I take a statin."
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Possible allergy to penicillin.",
+      "lay": "I think I got hives when I was a kid from penicillin.",
+      "source_quote": "Uh, maybe penicillin, I think I got hives when I was a kid or some sort of rash."
+    },
+    {
+      "id": "family_stroke_history",
+      "category": "family history",
+      "clinical": "Family history of stroke in father.",
+      "lay": "My dad had a stroke when he was in his late 70s.",
+      "source_quote": "I know my dad had a stroke when he was in his late 70s."
+    },
+    {
+      "id": "family_high_cholesterol_history",
+      "category": "family history",
+      "clinical": "Family history of high cholesterol in mother.",
+      "lay": "My mom had high cholesterol as well.",
+      "source_quote": "my mom had high cholesterol as well."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient quit smoking 17 years ago.",
+      "lay": "I quit smoking when I had my first kid, so that was about 17 years ago.",
+      "source_quote": "No, I quit smoking when I had my first kid, so that was about, yeah, that was 17 years ago."
+    },
+    {
+      "id": "previous_smoking_amount",
+      "category": "social history",
+      "clinical": "Patient smoked half a pack per day for 12 years.",
+      "lay": "I smoked about a half a pack per day for about 12 years.",
+      "source_quote": "I smoked about a half a pack per day."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol on weekends.",
+      "lay": "I'll have three or four glasses of wine over the weekend.",
+      "source_quote": "Yeah, I'll have three or four glasses of wine over the weekend."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use.",
+      "lay": "I don't use marijuana.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "recreational_drugs_use",
+      "category": "negatives",
+      "clinical": "No recreational drug use.",
+      "lay": "I don't use recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "herbal_medications",
+      "category": "medication",
+      "clinical": "Patient takes magnesium, vitamin D, and a multivitamin.",
+      "lay": "I take magnesium and vitamin D and a multivitamin.",
+      "source_quote": "Yeah, I do take magnesium and, like, vitamin D and, uh, a multi vitamin."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No known contact with sick individuals.",
+      "lay": "I don't think I've had contact with anyone who is sick.",
+      "source_quote": "I don't think so, um, everybody in my family has been been OK."
+    },
+    {
+      "id": "covid_exposure",
+      "category": "negatives",
+      "clinical": "No known exposure to COVID-19.",
+      "lay": "I did go to a family party, but we were maintaining distancing.",
+      "source_quote": "Uh well, I did go to a family party, just last weekend. It was outside and we were maintaining distancing, but, yeah."
+    },
+    {
+      "id": "vaccination_status",
+      "category": "negatives",
+      "clinical": "Patient is not vaccinated against COVID-19.",
+      "lay": "I'm not vaccinated yet.",
+      "source_quote": "No, not yet."
+    }
+  ]
+}

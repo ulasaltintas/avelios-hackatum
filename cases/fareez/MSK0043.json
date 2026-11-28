@@ -1,0 +1,262 @@
+{
+  "case_id": "MSK0043",
+  "source_transcript": "data/fareez/transcripts/MSK0043.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "septic arthritis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've had this pain in my knee.",
+  "facts": [
+    {
+      "id": "knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of knee pain.",
+      "lay": "It started within the last few hours.",
+      "source_quote": "It started within the last few hours."
+    },
+    {
+      "id": "knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling of the left knee.",
+      "lay": "My knee's swollen.",
+      "source_quote": "my knee's swollen."
+    },
+    {
+      "id": "knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Stabbing pain in the knee.",
+      "lay": "It's a stabbing pain.",
+      "source_quote": "It's a, a stabbing pain."
+    },
+    {
+      "id": "knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severe pain rated 9/10.",
+      "lay": "It's a 9.",
+      "source_quote": "Uh, it's a 9."
+    },
+    {
+      "id": "knee_pain_with_movement",
+      "category": "presenting complaint",
+      "clinical": "Pain with movement of the knee.",
+      "lay": "I can't really move it, it'll give me pain.",
+      "source_quote": "I can't um, I can't really move it, it'll give me pain."
+    },
+    {
+      "id": "knee_pain_with_pressure",
+      "category": "presenting complaint",
+      "clinical": "Pain when pressing on the knee.",
+      "lay": "Even pressing on it, it's quite painful.",
+      "source_quote": "And even pressing on it, it's, it's quite painful."
+    },
+    {
+      "id": "knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has been constant since onset.",
+      "lay": "Yeah, it's gotten slightly worse.",
+      "source_quote": "Yeah, it's gotten uh, like it's, it's gotten slightly worse."
+    },
+    {
+      "id": "knee_redness",
+      "category": "presenting complaint",
+      "clinical": "Redness of the left knee.",
+      "lay": "It's really red.",
+      "source_quote": "It is, yeah, it's really red."
+    },
+    {
+      "id": "knee_warmth",
+      "category": "presenting complaint",
+      "clinical": "Warmth of the left knee.",
+      "lay": "And warm as well.",
+      "source_quote": "And warm as well."
+    },
+    {
+      "id": "feverish_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling.",
+      "lay": "I have felt feverish, yeah.",
+      "source_quote": "Um, I have felt uh, uh feverish, yeah."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started within the last day.",
+      "lay": "It started within the last day.",
+      "source_quote": "Uh, just like, today, it's kind of, yeah, it started within the last day."
+    },
+    {
+      "id": "no_other_joint_symptoms",
+      "category": "negatives",
+      "clinical": "No symptoms in other joints.",
+      "lay": "No, just, it's just my left knee.",
+      "source_quote": "No, just, it's just my left knee."
+    },
+    {
+      "id": "no_recent_cold_symptoms",
+      "category": "negatives",
+      "clinical": "No recent cold-like symptoms.",
+      "lay": "Uh, no, I haven't had any, anything like that.",
+      "source_quote": "Uh, no, I haven't had any, anything like that."
+    },
+    {
+      "id": "no_recent_gi_symptoms",
+      "category": "negatives",
+      "clinical": "No gastrointestinal symptoms.",
+      "lay": "Uh, no, I haven't had any, anything like that.",
+      "source_quote": "Uh, no, I haven't had any, anything like that."
+    },
+    {
+      "id": "no_recent_sexually_transmitted_diseases",
+      "category": "negatives",
+      "clinical": "No recent STDs or exposures.",
+      "lay": "Uh, I don't think so.",
+      "source_quote": "Uh, I don't think so."
+    },
+    {
+      "id": "no_recent_knee_procedures",
+      "category": "negatives",
+      "clinical": "No recent procedures on the knee.",
+      "lay": "No, nothing done to my knee.",
+      "source_quote": "No, nothing done to my knee."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes.",
+      "lay": "No, it's just the red knee.",
+      "source_quote": "No, it's just the red knee."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No changes in weight or appetite.",
+      "lay": "Uh no, no.",
+      "source_quote": "Uh no, no."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting.",
+      "lay": "Uh, no, I haven't had any of those symptoms.",
+      "source_quote": "Uh, no, I haven't had any of those symptoms."
+    },
+    {
+      "id": "no_extremity_weakness",
+      "category": "negatives",
+      "clinical": "No weakness in extremities.",
+      "lay": "No, no weakness.",
+      "source_quote": "No, no weakness."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes.",
+      "lay": "I think I have diabetes.",
+      "source_quote": "I think I have diabetes."
+    },
+    {
+      "id": "diabetes_medication",
+      "category": "medication",
+      "clinical": "Taking metformin for diabetes.",
+      "lay": "I take metformin.",
+      "source_quote": "Uh, yeah, I, I take metformin."
+    },
+    {
+      "id": "hepatitis_c_history",
+      "category": "past medical history",
+      "clinical": "History of hepatitis C, treated.",
+      "lay": "I've had hepatitis in the past as well.",
+      "source_quote": "I've had hepatitis in the past as well."
+    },
+    {
+      "id": "hepatitis_c_transmission",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hepatitis C likely transmitted through IV drug use.",
+      "lay": "I was told it was through IV drug use.",
+      "source_quote": "I was told it was through IV uh, drug use."
+    },
+    {
+      "id": "iv_drug_use_duration",
+      "category": "social history",
+      "clinical": "History of IV drug use for 10 years.",
+      "lay": "I've been using now for about 10 years.",
+      "source_quote": "I've been using now for uh, for about 10 years."
+    },
+    {
+      "id": "recent_iv_drug_use",
+      "category": "social history",
+      "clinical": "Last IV drug use was two days ago.",
+      "lay": "About two days ago was the last time.",
+      "source_quote": "Uh, yeah I, about uh, about two days ago was the last time."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional marijuana use.",
+      "lay": "I'll smoke marijuana as well.",
+      "source_quote": "Yeah, I'll smoke, uh, smoke marijuana as well."
+    },
+    {
+      "id": "dilaudid_use",
+      "category": "social history",
+      "clinical": "Occasional use of dilaudid.",
+      "lay": "I'll take uh, pills too like dilaudid.",
+      "source_quote": "I'll take uh, pills too like dilaudid."
+    },
+    {
+      "id": "last_cellulitis",
+      "category": "past medical history",
+      "clinical": "Last cellulitis episode was six months ago.",
+      "lay": "The last time was about six months ago.",
+      "source_quote": "Uh, he last time was about six months ago."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries.",
+      "lay": "Um no, I haven't.",
+      "source_quote": "Um no, I haven't."
+    },
+    {
+      "id": "no_family_history_rheumatologic_conditions",
+      "category": "negatives",
+      "clinical": "No family history of rheumatologic conditions.",
+      "lay": "Uh, I don't think so.",
+      "source_quote": "Uh, I don't think so."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Lives with parents.",
+      "lay": "I live with my parents.",
+      "source_quote": "I live with my uh, with my parents."
+    },
+    {
+      "id": "disability_status",
+      "category": "social history",
+      "clinical": "On disability due to chronic back pain.",
+      "lay": "I've been at home receiving uh, I'm on disability.",
+      "source_quote": "I've been at home receiving uh, I'm on disability."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes half a pack to a pack of cigarettes daily for 20 years.",
+      "lay": "I smoke about half a pack to a pack a day.",
+      "source_quote": "I smoke um, about half a pack uh, to a pack a day."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, a few beers a week.",
+      "lay": "I'll have just a few beers, maybe a few beers a week.",
+      "source_quote": "I'll, I'll have uh, just a few beers, maybe a few beers a week."
+    }
+  ]
+}

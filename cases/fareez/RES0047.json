@@ -1,0 +1,309 @@
+{
+  "case_id": "RES0047",
+  "source_transcript": "data/fareez/transcripts/RES0047.txt",
+  "dropped_facts": [
+    "gallbladder_surgery",
+    "vitamin_d",
+    "sick_contacts",
+    "weight_loss"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've had this chest tightness and been short of breath.",
+  "facts": [
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports chest tightness.",
+      "lay": "My chest feels tight.",
+      "source_quote": "P: Uh, my chest is, it feels tight."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath has worsened over the past three days.",
+      "lay": "I've been short of breath and it's gotten worse over the last few days.",
+      "source_quote": "P: I think the shortness of breath has gotten a bit worse over the um last few days."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for a few years, worsening in the last three days.",
+      "lay": "I've had a cough now for a few years, but over this past three days it's gotten quite a bit worse.",
+      "source_quote": "P: So I've had a cough now for a few years, um but over this past uh three days it's gotten quite a bit worse."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is described as harsh with mucus.",
+      "lay": "It sounds pretty harsh and I can feel mucus moving around in my chest.",
+      "source_quote": "P: Uh yeah, I would say it sounds pretty harsh. You can kind of, it sounds like there's um mucus moving around."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is greenish in color.",
+      "lay": "The sputum I'm bringing up is greenish.",
+      "source_quote": "P: Greenish."
+    },
+    {
+      "id": "sputum_blood",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No blood.",
+      "source_quote": "P: No blood."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Patient reports wheezing associated with cough.",
+      "lay": "Yes, I do have wheeziness with my cough.",
+      "source_quote": "P: Uh, yes I do."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough is triggered by physical activity.",
+      "lay": "If I'm really active, like if I run to catch the bus, I can become short of breath.",
+      "source_quote": "P: Uh, yeah, if I'm doing, um, like if I'm really active like if I run to catch the bus."
+    },
+    {
+      "id": "cough_frequency_before_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough was usually present every day, primarily in the morning.",
+      "lay": "I would usually cough every day, but it was usually just in the morning.",
+      "source_quote": "P: Uh I would usually cough every day, but the cough would be, usually just in the morning."
+    },
+    {
+      "id": "sputum_previous_color",
+      "category": "negatives",
+      "clinical": "Previously, sputum was clear and white.",
+      "lay": "I would bring up sputum, but it's usually clear and white.",
+      "source_quote": "P: I would bring up sputum, but it's usually clear and white."
+    },
+    {
+      "id": "symptom_severity",
+      "category": "presenting complaint",
+      "clinical": "Patient rates severity of symptoms as 8 out of 10.",
+      "lay": "I would say an 8, it's been really tough.",
+      "source_quote": "P: Uh I would say an 8, it's been really tough."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain, only tightness.",
+      "lay": "No, it doesn't really hurt. It's just uncomfortable.",
+      "source_quote": "P: Uh no, no, it doesn't really hurt."
+    },
+    {
+      "id": "swelling_limbs",
+      "category": "presenting complaint",
+      "clinical": "Patient reports slight swelling in feet.",
+      "lay": "Maybe a little bit in my feet, more than usual.",
+      "source_quote": "P: Uh yeah, maybe a little bit in my in my feet, more than usual."
+    },
+    {
+      "id": "heart_racing",
+      "category": "negatives",
+      "clinical": "No racing heart.",
+      "lay": "No.",
+      "source_quote": "P: Uh, no."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "P: Uh I haven't had anything like that."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling very tired over the last three days.",
+      "lay": "I've been feeling really tired these last three days.",
+      "source_quote": "P: Yeah, I've been feeling well, really tired these last three days."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pains or muscle aches.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "copd_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of COPD.",
+      "lay": "I've been told I have COPD before.",
+      "source_quote": "P: Um, well, I use uh these inhalers um and I think I've been told I have COPD before."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "Um yeah I have uh high blood pressure.",
+      "source_quote": "P: Um yeah I have uh high blood pressure."
+    },
+    {
+      "id": "acl_repair",
+      "category": "past medical history",
+      "clinical": "Patient had ACL repair surgery as a teenager.",
+      "lay": "I had an ACL repair like when I was a teenager.",
+      "source_quote": "P: Uh I had an ACL repair like when I was a teenager."
+    },
+    {
+      "id": "medication_inhalers",
+      "category": "medication",
+      "clinical": "Patient uses inhalers for COPD.",
+      "lay": "I use inhalers for my COPD.",
+      "source_quote": "P: Um, well, I use uh these inhalers um and I think I've been told I have COPD before."
+    },
+    {
+      "id": "medication_amlodipine",
+      "category": "medication",
+      "clinical": "Patient takes amlodipine for high blood pressure.",
+      "lay": "I'm on amlodipine for my blood pressure.",
+      "source_quote": "P: Uh amlodipine."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient currently smokes about a pack of cigarettes per day.",
+      "lay": "I smoke about a pack of cigarettes per day now.",
+      "source_quote": "P: Uh I do, yes. I've been trying to quit, I um I smoke about a pack of cigarettes per day now."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Patient has a long history of smoking, approximately 35 years.",
+      "lay": "I started when I was a teenager, so probably like 35.",
+      "source_quote": "P: Uh well, I started when I was a teenager, so probably like 35."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks a few beers on the weekend.",
+      "lay": "I drink a few beers on the weekend.",
+      "source_quote": "P: Yeah, a few beers on the weekend."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives alone in an apartment.",
+      "lay": "I live in an apartment by myself.",
+      "source_quote": "P: I live in an apartment by myself."
+    },
+    {
+      "id": "carpet_in_home",
+      "category": "social history",
+      "clinical": "Patient has a carpet in the bedroom.",
+      "lay": "I do have a carpet in the bedroom.",
+      "source_quote": "P: Uh I mean I do have a carpet in the bedroom."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Uh no, I don't think so.",
+      "source_quote": "P: Uh no, I don't think so."
+    },
+    {
+      "id": "immunizations",
+      "category": "negatives",
+      "clinical": "Patient believes immunizations are up to date.",
+      "lay": "Yeah, I believe so.",
+      "source_quote": "P: Yeah, I believe so."
+    },
+    {
+      "id": "family_history_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "Um, uh no.",
+      "source_quote": "P: Um, uh no."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use.",
+      "lay": "Uh no.",
+      "source_quote": "P: Uh no."
+    },
+    {
+      "id": "cough_improvement",
+      "category": "negatives",
+      "clinical": "Over-the-counter cough syrups have not helped.",
+      "lay": "I've tried some over the counter uh cough syrups in the past, but it hasn't helped.",
+      "source_quote": "P: Um yeah, I've tried some over the counter uh cough syrups in the past, but it hasn't helped."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements are normal.",
+      "lay": "Yeah, that's been normal.",
+      "source_quote": "P: Yeah, that's been normal."
+    },
+    {
+      "id": "normal_urine",
+      "category": "negatives",
+      "clinical": "Urine is normal.",
+      "lay": "Yeah, that's been normal.",
+      "source_quote": "P: Yeah, that's been normal."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy or runny nose.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes to smell or taste.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills.",
+      "lay": "No, I've felt OK.",
+      "source_quote": "P: No, I've felt OK."
+    },
+    {
+      "id": "weight_loss_intentionality",
+      "category": "presenting complaint",
+      "clinical": "Weight loss was unintentional.",
+      "lay": "Unintentional.",
+      "source_quote": "P: Unintentional."
+    }
+  ]
+}

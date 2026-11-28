@@ -1,0 +1,248 @@
+{
+  "case_id": "RES0196",
+  "source_transcript": "data/fareez/transcripts/RES0196.txt",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "acute otitis media",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "8 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "My daughter has been having a lot of ear pain.",
+  "facts": [
+    {
+      "id": "ear_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of ear pain.",
+      "lay": "She started having ear pain about 3 days ago.",
+      "source_quote": "I noticed it like 3 days ago."
+    },
+    {
+      "id": "ear_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of ear pain.",
+      "lay": "It's in her right ear.",
+      "source_quote": "It's the right ear."
+    },
+    {
+      "id": "ear_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of ear pain.",
+      "lay": "She's been pulling at her ear in pain.",
+      "source_quote": "she's been pulling at it."
+    },
+    {
+      "id": "ear_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of ear pain.",
+      "lay": "She's cried a few times because of the pain.",
+      "source_quote": "Yeah, she's cried a few times."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever.",
+      "lay": "She's had a fever for the past two days.",
+      "source_quote": "she's had a fever for the past two days."
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measurement of fever.",
+      "lay": "Her temperature was 38.8 degrees.",
+      "source_quote": "It was 38.8."
+    },
+    {
+      "id": "previous_ear_infections",
+      "category": "past medical history",
+      "clinical": "History of recurrent ear infections.",
+      "lay": "She's had some ear infections on and off since she was 2.",
+      "source_quote": "She's had some ear infections on and off since she was like uh 2."
+    },
+    {
+      "id": "last_ear_infection",
+      "category": "past medical history",
+      "clinical": "Date of last ear infection.",
+      "lay": "Her last ear infection was last year when she was seven.",
+      "source_quote": "It was actually last year when she was seven?"
+    },
+    {
+      "id": "antibiotics_history",
+      "category": "past medical history",
+      "clinical": "History of antibiotic use for ear infections.",
+      "lay": "She has required antibiotics for her ear infections.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "school_absence",
+      "category": "presenting complaint",
+      "clinical": "School absence due to illness.",
+      "lay": "She wasn't going to school for the past three days.",
+      "source_quote": "Yeah, she wasn't going to school for the past three days."
+    },
+    {
+      "id": "tiredness",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "She's been pretty tired.",
+      "source_quote": "Uh she's been pretty tired."
+    },
+    {
+      "id": "no_drainage",
+      "category": "negatives",
+      "clinical": "Absence of ear drainage.",
+      "lay": "I didn't notice any drainage coming out of her ears.",
+      "source_quote": "No, I didn't notice that."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "She hasn't had a cough.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "She hasn't had a runny nose.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "She hasn't had a sore throat.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "She hasn't had any headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Absence of nausea.",
+      "lay": "She hasn't had any nausea.",
+      "source_quote": "Uh No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting.",
+      "lay": "She hasn't had any vomiting.",
+      "source_quote": "Uh No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in bowel movements.",
+      "lay": "There haven't been any changes in her bowel movements.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_sleep_issues",
+      "category": "negatives",
+      "clinical": "Absence of sleep issues.",
+      "lay": "She hasn't had any sleep issues.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_appetite_issues",
+      "category": "negatives",
+      "clinical": "Absence of appetite issues.",
+      "lay": "She hasn't had any appetite issues.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "She doesn't have any allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "No daily medications except multivitamins.",
+      "lay": "She doesn't take any medications every day, just multivitamins.",
+      "source_quote": "Uh no just multivitamins."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "She hasn't been hospitalized.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "She hasn't had any surgeries.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vaginal_delivery",
+      "category": "past medical history",
+      "clinical": "Type of delivery.",
+      "lay": "She was born via vaginal delivery.",
+      "source_quote": "It was vaginal."
+    },
+    {
+      "id": "term_birth",
+      "category": "past medical history",
+      "clinical": "Birth at term.",
+      "lay": "She was born at term.",
+      "source_quote": "She was at term."
+    },
+    {
+      "id": "no_birth_complications",
+      "category": "negatives",
+      "clinical": "No complications during pregnancy.",
+      "lay": "There were no complications during my pregnancy with her.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "no_icu_stay",
+      "category": "negatives",
+      "clinical": "No ICU stay after birth.",
+      "lay": "She was healthy after birth and didn't need to stay in ICU.",
+      "source_quote": "No, she was healthy."
+    },
+    {
+      "id": "normal_development",
+      "category": "past medical history",
+      "clinical": "Normal developmental milestones.",
+      "lay": "She's been pretty good with hitting all her milestones.",
+      "source_quote": "Uh no she's been pretty good with hitting all those milestones."
+    },
+    {
+      "id": "in_person_school",
+      "category": "social history",
+      "clinical": "Currently attending in-person school.",
+      "lay": "She is going to in-person school.",
+      "source_quote": "Ah she is going in person."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Living situation with parents and sibling.",
+      "lay": "She lives at home with me, her father, and her younger sibling.",
+      "source_quote": "Ah should also at home with myself from her father and her younger sibling."
+    },
+    {
+      "id": "no_smoking_in_house",
+      "category": "negatives",
+      "clinical": "No smoking in the household.",
+      "lay": "No one smokes in the house.",
+      "source_quote": "No."
+    }
+  ]
+}

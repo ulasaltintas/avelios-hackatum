@@ -1,0 +1,301 @@
+{
+  "case_id": "RES0150",
+  "source_transcript": "data/fareez/transcripts/RES0150.txt",
+  "dropped_facts": [
+    "nasal_discharge_character",
+    "immunizations",
+    "birth_weight"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "measles",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "James",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi, my son has just been sick over the past couple of days.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started about a week ago.",
+      "lay": "The cough started about a week ago.",
+      "source_quote": "Yeah, so the cough started about a week ago."
+    },
+    {
+      "id": "stuffy_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Stuffy nose started around the same time as the cough.",
+      "lay": "He's sort of had a stuffy nose since around the same time.",
+      "source_quote": "he's sort of had a stuffy nose since around the same time."
+    },
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Rash started after the cough and stuffy nose.",
+      "lay": "He started having this rash on his face that then kind of went down to his neck.",
+      "source_quote": "then he started um having this rash on his face that then kind of went down to his neck."
+    },
+    {
+      "id": "rash_current",
+      "category": "presenting complaint",
+      "clinical": "Rash is currently present.",
+      "lay": "Yeah, the rash is still there right now.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "cough_productive",
+      "category": "negatives",
+      "clinical": "Cough is not productive; no sputum is being brought up.",
+      "lay": "No, he's not bringing up sputum.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood has been brought up.",
+      "lay": "No, he hasn't brought up any blood.",
+      "source_quote": "No."
+    },
+    {
+      "id": "red_eyes",
+      "category": "presenting complaint",
+      "clinical": "Eyes are red and teary.",
+      "lay": "His eyes are also red and kind of teary.",
+      "source_quote": "his eyes are also red and kind of um he's been teary."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "Um no, he hasn't had a sore throat.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes to sense of smell or taste reported.",
+      "lay": "He hasn't said anything about that.",
+      "source_quote": "he hasn't really, uh yeah, he hasn't said anything about that."
+    },
+    {
+      "id": "breathing_problems",
+      "category": "negatives",
+      "clinical": "No breathing problems reported.",
+      "lay": "No, he hasn't had any problems with breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Uh no, he hasn't mentioned anything about chest pain.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Fever present, recorded at 39.5°C.",
+      "lay": "Uh yeah, he does have a fever, um 39.5 I checked yesterday.",
+      "source_quote": "Uh yeah, he does have a fever, um 39.5 I checked yesterday."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever has been present for the past few days.",
+      "lay": "He has had a fever for the past few days.",
+      "source_quote": "Um he has had a fever for the past few days."
+    },
+    {
+      "id": "previous_fever",
+      "category": "presenting complaint",
+      "clinical": "Previous fever was between 37.5°C to 38.5°C.",
+      "lay": "It was around, it was less, between 37.5 to 38.5.",
+      "source_quote": "Um it was around, it was less, between 37.5 to 38.5."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No, he hasn't been having any night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_change",
+      "category": "presenting complaint",
+      "clinical": "Weight has been stable; he is gaining weight.",
+      "lay": "Oh yeah, he's been gaining weight OK still.",
+      "source_quote": "Oh yeah."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, he hasn't had any wheezing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite since feeling unwell.",
+      "lay": "He's just been eating less since he's been feeling unwell.",
+      "source_quote": "Um he's just been eating less since he's been feeling unwell."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches or body pains reported.",
+      "lay": "Uh, no, not really.",
+      "source_quote": "Uh, no, not really."
+    },
+    {
+      "id": "skin_exposure",
+      "category": "negatives",
+      "clinical": "No known exposures that could have caused the rash.",
+      "lay": "I don't think so.",
+      "source_quote": "Um I don't think so."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "negatives",
+      "clinical": "No previous medical conditions diagnosed.",
+      "lay": "No, he's pretty healthy.",
+      "source_quote": "No, he's pretty healthy."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "Um nope.",
+      "source_quote": "Um nope."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "Um no he doesn't.",
+      "source_quote": "Um no he doesn't."
+    },
+    {
+      "id": "medication_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications or environment.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "growth_development_concerns",
+      "category": "negatives",
+      "clinical": "No concerns with growth or development.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pregnancy_complications",
+      "category": "past medical history",
+      "clinical": "Gestational diabetes during pregnancy.",
+      "lay": "Uh I did have gestational diabetes.",
+      "source_quote": "Uh I did have gestational diabetes."
+    },
+    {
+      "id": "insulin_use",
+      "category": "past medical history",
+      "clinical": "Insulin was required for gestational diabetes.",
+      "lay": "Uh yeah, I did have to take insulin.",
+      "source_quote": "Uh yeah, I did have to take insulin."
+    },
+    {
+      "id": "c_section",
+      "category": "past medical history",
+      "clinical": "C-section was performed during delivery.",
+      "lay": "I had to give, get a C-section done.",
+      "source_quote": "I had to give, get a C-section done."
+    },
+    {
+      "id": "surgery_complications",
+      "category": "negatives",
+      "clinical": "No complications during the C-section.",
+      "lay": "No no, no complications at all.",
+      "source_quote": "No no, no complications at all."
+    },
+    {
+      "id": "birth_problems",
+      "category": "negatives",
+      "clinical": "No breathing problems or jaundice at birth.",
+      "lay": "No, he didn't.",
+      "source_quote": "No, he didn't."
+    },
+    {
+      "id": "primary_caregiver",
+      "category": "social history",
+      "clinical": "Mother is the primary caregiver.",
+      "lay": "I'm the primary caregiver.",
+      "source_quote": "I'm the primary caregiver."
+    },
+    {
+      "id": "siblings",
+      "category": "social history",
+      "clinical": "Patient has an older brother.",
+      "lay": "He's got an older brother who's seven years old.",
+      "source_quote": "He's got an older brother who's seven years old."
+    },
+    {
+      "id": "family_pets",
+      "category": "social history",
+      "clinical": "Family has a dog; no allergies reported.",
+      "lay": "And we also have a dog.",
+      "source_quote": "And we also have a dog."
+    },
+    {
+      "id": "pet_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to pets reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abuse_concerns",
+      "category": "negatives",
+      "clinical": "No concerns for physical or emotional abuse in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_heart_lung",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_bleeding_disorders",
+      "category": "negatives",
+      "clinical": "No family history of bleeding or clotting disorders or cancers.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    }
+  ]
+}

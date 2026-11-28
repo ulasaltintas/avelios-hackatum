@@ -1,0 +1,138 @@
+{
+  "case_id": "RES0213",
+  "source_transcript": "data/fareez/transcripts/RES0213.txt",
+  "dropped_facts": [
+    "no_recent_anxiety_attacks"
+  ],
+  "speaker": "patient",
+  "diagnosis": "costochondritis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having some chest pain.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "It's been uncomfortable for like a week and a half.",
+      "source_quote": "it's it's been just very uncomfortable, like it just felt a little odd for like a week and a half."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain described as sharp and strong.",
+      "lay": "It's kind of like a very sharp, strong pain when I take a deep breath.",
+      "source_quote": "it's kind of like a very sharp, strong pain uh when I take a deep breath."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain episodes is about 20 minutes.",
+      "lay": "These chest pains last for about 20 minutes.",
+      "source_quote": "these chest pains last for about 20 minutes."
+    },
+    {
+      "id": "chest_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Chest pain often occurs during specific activities.",
+      "lay": "I notice it when I'm on my walks when I'm alone or like when I'm studying alone.",
+      "source_quote": "it's kind of when I'm, I notice it when I'm on my walks when I'm alone or like when I'm studying alone."
+    },
+    {
+      "id": "chest_pain_exercise",
+      "category": "negatives",
+      "clinical": "Chest pain does not worsen with exercise.",
+      "lay": "It doesn't get worse with exercise.",
+      "source_quote": "Uh I don't think so."
+    },
+    {
+      "id": "chest_pain_frequencies",
+      "category": "presenting complaint",
+      "clinical": "Chest pain occurs several times a day.",
+      "lay": "It comes on several times a day.",
+      "source_quote": "So it comes on several times a day."
+    },
+    {
+      "id": "no_accidents_injuries",
+      "category": "negatives",
+      "clinical": "No recent accidents or injuries reported.",
+      "lay": "No, nothing that I can think of.",
+      "source_quote": "Uh no, nothing that I can think of."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or illness reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Uh no, no, I don't think so."
+    },
+    {
+      "id": "stress",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling stressed due to academic pressures.",
+      "lay": "I've been feeling stressed because I'm working on my final thesis.",
+      "source_quote": "it's just, it's very scary because I'm working on my final uh thesis."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes approximately 5 cigarettes a day.",
+      "lay": "I probably smoked 5 cigarettes a day, but it used to be a little bit more.",
+      "source_quote": "I probably smoked 5 cigarettes a day, but it used to be a little bit more."
+    },
+    {
+      "id": "smoking_start_age",
+      "category": "social history",
+      "clinical": "Patient started smoking at age 18.",
+      "lay": "I started smoking when I was probably 18.",
+      "source_quote": "Um like when I was probably 18."
+    },
+    {
+      "id": "no_asthma_history",
+      "category": "negatives",
+      "clinical": "No history of asthma reported.",
+      "lay": "No, I've never had asthma as a child.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Patient is not currently taking any medications except a multivitamin.",
+      "lay": "I take like a multi vitamin but that's it.",
+      "source_quote": "Uh no, like I take like a multi vitamin but that's it."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone in London for school.",
+      "lay": "I live alone, I haven't really seen very many people lately.",
+      "source_quote": "I live alone, I haven't really seen very many people lately."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Patient's father had a heart attack at a young age.",
+      "lay": "My dad had a heart attack last year, he was pretty young.",
+      "source_quote": "my dad had a heart attack last year, he was pretty young."
+    },
+    {
+      "id": "no_family_arrhythmias",
+      "category": "negatives",
+      "clinical": "No family history of arrhythmias reported.",
+      "lay": "No, just my dad and his heart attack.",
+      "source_quote": "No, no, just my dad and his heart attack."
+    },
+    {
+      "id": "anxiety_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of anxiety attacks.",
+      "lay": "I talked to my family doctor about that when I was a teenager.",
+      "source_quote": "Yeah, um like I talked to my family doctor about that when I was a teenager."
+    }
+  ]
+}

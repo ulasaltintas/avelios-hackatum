@@ -1,0 +1,280 @@
+{
+  "case_id": "RES0093",
+  "source_transcript": "data/fareez/transcripts/RES0093.txt",
+  "dropped_facts": [
+    "shortness_of_breath_progression",
+    "medication_statin",
+    "household_assistance"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've had this cough that started within the last day and I've also been particularly short of breath.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started within the last day.",
+      "lay": "My cough started within the last day.",
+      "source_quote": "I've had this cough that started within the last day."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is wet.",
+      "lay": "It's a wet cough.",
+      "source_quote": "It's wet."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is yellowish-green.",
+      "lay": "The sputum is kind of yellowish green.",
+      "source_quote": "It's kind of, uh, like, yellowish green, type color."
+    },
+    {
+      "id": "sputum_taste",
+      "category": "presenting complaint",
+      "clinical": "Sputum leaves a bad taste in the mouth.",
+      "lay": "It leaves a really bad taste in my mouth when bringing it up.",
+      "source_quote": "It leaves a really bad taste in my mouth when bringing it up."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started within the last twelve hours.",
+      "lay": "I've been particularly short of breath as well.",
+      "source_quote": "I've also been particularly short of breath as well."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with physical activity.",
+      "lay": "When I was having a cigarette earlier today, it got a bit worse.",
+      "source_quote": "if I, uhm, when I was having a cigarette earlier today, it got a bit worse."
+    },
+    {
+      "id": "sputum_smell",
+      "category": "presenting complaint",
+      "clinical": "Sputum has a bad smell.",
+      "lay": "The phlegm also smells really bad.",
+      "source_quote": "the phlegm, also smells really bad."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "I haven't seen any blood.",
+      "source_quote": "No, I haven't seen any blood."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "No, no headache.",
+      "source_quote": "No, no headache."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No, it's really, no.",
+      "source_quote": "No, it's really, no."
+    },
+    {
+      "id": "no_congestion",
+      "category": "negatives",
+      "clinical": "No nasal congestion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Uh, no pain.",
+      "source_quote": "Uh, no pain."
+    },
+    {
+      "id": "no_pain_with_breathing",
+      "category": "negatives",
+      "clinical": "No pain with breathing reported.",
+      "lay": "No, I haven't had any pain.",
+      "source_quote": "No, I haven't had any pain."
+    },
+    {
+      "id": "palpitations",
+      "category": "presenting complaint",
+      "clinical": "Patient feels heart racing.",
+      "lay": "I feel like my heart has been beating a little bit faster.",
+      "source_quote": "I feel like my heart has been beating a little bit faster."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported, slight nausea present.",
+      "lay": "Uh no, but, well I guess I have felt a little nauseous with the, uhm, bad taste in my mouth.",
+      "source_quote": "Uh no, but, well I guess I have felt a little nauseous with the, uhm, bad taste in my mouth."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "Uhm no, I haven't anything like that.",
+      "source_quote": "Uhm no, I haven't anything like that."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Uh yeah, I have uhm, high blood pressure."
+    },
+    {
+      "id": "acid_reflux",
+      "category": "past medical history",
+      "clinical": "Patient has a history of acid reflux (GERD).",
+      "lay": "I also have acid reflux, so uh, gerd I think, think it's called?",
+      "source_quote": "I also have acid reflux, so uh, gerd I think, think it's called?"
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I have high cholesterol as well.",
+      "source_quote": "And, uhm, high cholesterol as well."
+    },
+    {
+      "id": "anxiety_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of anxiety.",
+      "lay": "I've also been, had issues with anxiety in the past as well.",
+      "source_quote": "And I've also been, had issues with anxiety in the past as well."
+    },
+    {
+      "id": "medication_ace_inhibitor",
+      "category": "medication",
+      "clinical": "Patient takes an ACE inhibitor.",
+      "lay": "I take an ACE inhibitor.",
+      "source_quote": "Yeah, I take uhm, an ACE inhibitor."
+    },
+    {
+      "id": "medication_pantoprazole",
+      "category": "medication",
+      "clinical": "Patient takes Pantoprazole for acid reflux.",
+      "lay": "I think, like Pantoprazole.",
+      "source_quote": "I think, like Pantoprazole."
+    },
+    {
+      "id": "gerd_control",
+      "category": "past medical history",
+      "clinical": "GERD is not completely controlled; patient experiences symptoms.",
+      "lay": "It bugs me most days, it's not so bad, I mean, sometimes I'll get a little bit of heartburn and acid in my mouth.",
+      "source_quote": "Uh, it kind of, it bugs me most days, its not so bad, I mean, sometimes I'll get a little bit of heartburn and acid in the, in my mouth."
+    },
+    {
+      "id": "no_panic_attacks",
+      "category": "negatives",
+      "clinical": "No history of panic attacks.",
+      "lay": "No, I haven't had any, any panic attacks.",
+      "source_quote": "No, I haven't had any, any panic attacks."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient usually drinks 4 to 6 beers a day.",
+      "lay": "I usually drink like four to six beers a day.",
+      "source_quote": "I usually, like, like four to six beers a day."
+    },
+    {
+      "id": "alcohol_increase",
+      "category": "social history",
+      "clinical": "Patient increased alcohol consumption yesterday.",
+      "lay": "I had a bit more to drink than usual, more alcohol I mean.",
+      "source_quote": "I had a bit more to drink than, uh, usual, more alcohol I mean."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack of cigarettes per day.",
+      "lay": "Yeah, I smoke, uhm, a half a pack of cigarettes per day.",
+      "source_quote": "Yeah, I smoke, uhm, a half a pack of cigarettes per day."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "family_history_liver_disease",
+      "category": "family history",
+      "clinical": "Patient's father had liver disease and heart problems.",
+      "lay": "My father had, uh, he ended up having liver disease actually, he passed away from that I think.",
+      "source_quote": "Uh yeah, my, my father had, uh, he ended up having liver disease actually, he passed away from that I think."
+    },
+    {
+      "id": "family_history_smoking",
+      "category": "family history",
+      "clinical": "Patient's father was a lifelong smoker.",
+      "lay": "He was a lifelong smoker and didn't really, didn't really take care of himself.",
+      "source_quote": "He was a lifelong smoker and didn't really, didn't really take care of himself."
+    },
+    {
+      "id": "no_previous_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No previous hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife.",
+      "lay": "Yeah, I live with my wife.",
+      "source_quote": "Yeah, I live with my wife."
+    },
+    {
+      "id": "knee_injury",
+      "category": "past medical history",
+      "clinical": "Patient has a history of knee injury and underwent knee replacement.",
+      "lay": "I had a left knee replacement a few years ago.",
+      "source_quote": "Just on my, my left knee. I had a left knee replacement a few years ago."
+    }
+  ]
+}

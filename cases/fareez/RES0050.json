@@ -1,0 +1,358 @@
+{
+  "case_id": "RES0050",
+  "source_transcript": "data/fareez/transcripts/RES0050.txt",
+  "dropped_facts": [
+    "sputum_amount",
+    "medication_blood_pressure",
+    "medication_diabetes",
+    "alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been coughing a lot and feeling short of breath.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting 5 years with recent exacerbation.",
+      "lay": "I've had a cough for the past five years, but over the past three days it's gotten a lot worse.",
+      "source_quote": "I've had a cough for the past five years, but over the past three days it's gotten a lot worse."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough worsened over the past three days.",
+      "lay": "Over the past three days it's gotten a lot worse.",
+      "source_quote": "Over the past three days it's gotten a lot worse."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough worsened after doing groceries.",
+      "lay": "I came home and then I started coughing a little bit more and I haven't been able to stop since.",
+      "source_quote": "I came home and then I started coughing a little bit more and I haven't been able to stop since."
+    },
+    {
+      "id": "cough_time_of_day",
+      "category": "presenting complaint",
+      "clinical": "Cough is worse in the morning.",
+      "lay": "It seems to be worse in the morning.",
+      "source_quote": "It seems to be worse in the morning."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is yellow and sometimes green.",
+      "lay": "It looks yellow and sometimes even green.",
+      "source_quote": "It looks yellow and sometimes even green."
+    },
+    {
+      "id": "sputum_previous_color",
+      "category": "presenting complaint",
+      "clinical": "Prior sputum was clear.",
+      "lay": "I guess some, but it was clear.",
+      "source_quote": "I guess some, but it was clear."
+    },
+    {
+      "id": "wheeze_onset",
+      "category": "presenting complaint",
+      "clinical": "Wheeze noticed mostly last night.",
+      "lay": "I notice that mostly last night.",
+      "source_quote": "I guess I notice that mostly last night."
+    },
+    {
+      "id": "shortness_of_breath_activities",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath with daily activities.",
+      "lay": "Walking, doing day to day things has made me feel a little bit more short of breath than I used to feel.",
+      "source_quote": "Walking, doing day to day things has made me feel a little bit more short of breath than I used to feel."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased tiredness.",
+      "lay": "I feel a little bit more tired.",
+      "source_quote": "I feel a little bit more tired."
+    },
+    {
+      "id": "sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Sleep has been normal.",
+      "lay": "My sleep has been pretty normal.",
+      "source_quote": "My sleep has been, um, pretty normal."
+    },
+    {
+      "id": "ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "discharge_ears",
+      "category": "negatives",
+      "clinical": "No discharge from ears reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "discharge_eyes",
+      "category": "negatives",
+      "clinical": "No discharge from eyes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "congestion",
+      "category": "negatives",
+      "clinical": "No congestion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "No difficulty swallowing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes to smell or taste reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in appetite reported.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain during exertion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain_cough",
+      "category": "presenting complaint",
+      "clinical": "Dull chest pain associated with coughing.",
+      "lay": "My chest feels, I guess sometimes it feels painful because I'm coughing so much.",
+      "source_quote": "my chest feels, I guess sometimes I, it feels painful because I'm coughing so much."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain described as dull.",
+      "lay": "I would say dull.",
+      "source_quote": "I would say dull."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fainting",
+      "category": "negatives",
+      "clinical": "No episodes of fainting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "swelling",
+      "category": "negatives",
+      "clinical": "No swelling in feet, ankles, or hands reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pains reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure and diabetes.",
+      "lay": "I have high blood pressure and diabetes.",
+      "source_quote": "I have high blood pressure and diabetes."
+    },
+    {
+      "id": "other_medications",
+      "category": "medication",
+      "clinical": "Taking calcium and vitamin D supplements.",
+      "lay": "Just some calcium and vitamin D.",
+      "source_quote": "Just some calcium and vitamin D."
+    },
+    {
+      "id": "surgeries",
+      "category": "past medical history",
+      "clinical": "No surgeries reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No allergies to medications reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "immunizations",
+      "category": "past medical history",
+      "clinical": "Immunizations are believed to be up to date, pneumococcal vaccine not received.",
+      "lay": "I believe so, but I recently learned that I should get something called the pneumococcal vaccine. I haven't gotten that yet.",
+      "source_quote": "I believe so, but I recently learned that I should get something called the pneumococcal vaccine. I haven't gotten that yet."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Former smoker, smoked a pack a day for 45 years, quit 2 years ago.",
+      "lay": "I used to smoke a pack a day for 45 years, but I stopped two years ago.",
+      "source_quote": "I smoked a pack a day and I smoked for 45 years, but I stopped two years ago."
+    },
+    {
+      "id": "chemical_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to chemicals reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_heart_lung",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of liver cancer.",
+      "lay": "There was a liver cancer.",
+      "source_quote": "There was a liver cancer."
+    }
+  ]
+}

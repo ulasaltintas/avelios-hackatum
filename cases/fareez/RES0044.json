@@ -1,0 +1,325 @@
+{
+  "case_id": "RES0044",
+  "source_transcript": "data/fareez/transcripts/RES0044.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I have a cough that I've had for a couple of days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 2-3 days.",
+      "lay": "I've had a cough for a couple of days.",
+      "source_quote": "I have, I have a cough that I've had for a couple of days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's really dry.",
+      "source_quote": "Yeah it's really dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing associated with cough.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "No, no, I've been, I feel like I've been tired, but I don't think it's been actually hard to breathe.",
+      "source_quote": "No, no, I've been, I feel like I've been tired, but I don't think it's been actually hard to breathe."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "negatives",
+      "clinical": "No identified environmental triggers for cough.",
+      "lay": "I don't think so.",
+      "source_quote": "I can't think of anything, but I don't think so."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant.",
+      "lay": "It's kind of just been there all the time right now.",
+      "source_quote": "It's kind of just been there all the time right now."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough is worsening over time.",
+      "lay": "I think like today is worse than yesterday.",
+      "source_quote": "I think like today is worse than yesterday."
+    },
+    {
+      "id": "dry_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient reports dry throat.",
+      "lay": "My throat was dry.",
+      "source_quote": "I started to feel like my throat was dry."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient reports mild sore throat.",
+      "lay": "Maybe a little bit this morning, yeah.",
+      "source_quote": "Maybe a little bit this morning, yeah."
+    },
+    {
+      "id": "no_difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "No difficulty swallowing food or fluids.",
+      "lay": "No, it's not hard to swallow things.",
+      "source_quote": "Uh no, it's not hard."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose.",
+      "lay": "No, not particularly.",
+      "source_quote": "No, not particularly."
+    },
+    {
+      "id": "no_changes_hearing_vision",
+      "category": "negatives",
+      "clinical": "No changes in hearing or vision.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste.",
+      "lay": "I could still like taste my coffee this morning.",
+      "source_quote": "I could still like taste my coffee this morning."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient has a fever.",
+      "lay": "The nurse said I had a fever.",
+      "source_quote": "she said I had um, like she said I had a fever."
+    },
+    {
+      "id": "no_chills_night_sweats",
+      "category": "negatives",
+      "clinical": "No chills or night sweats.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes to skin, hair, or nails.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_swelling_limbs",
+      "category": "negatives",
+      "clinical": "No swelling in limbs.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_dizziness_fainting",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No, like I've been just tired.",
+      "source_quote": "Um, no, like I've been just tired."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Um, no, I don't think so."
+    },
+    {
+      "id": "no_changes_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits.",
+      "lay": "No.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "no_changes_urine",
+      "category": "negatives",
+      "clinical": "No changes to urine.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_aches",
+      "category": "negatives",
+      "clinical": "No abdominal aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "digestive_problems",
+      "category": "past medical history",
+      "clinical": "Patient has a history of digestive problems, possibly IBS or Crohn's disease.",
+      "lay": "I have some digestive problems generally.",
+      "source_quote": "I have um, I have uh Like some um Like digestive problems generally."
+    },
+    {
+      "id": "no_hospitalizations_surgeries",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "Not currently taking any medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pineapple_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to pineapple.",
+      "lay": "Just pineapple.",
+      "source_quote": "Um, just uh pineapple."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "Uh yeah yeah.",
+      "source_quote": "Uh yeah yeah."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Family history of heart conditions (uncle had a heart attack).",
+      "lay": "My uncle had a heart attack.",
+      "source_quote": "like my my uncle had a heart attack."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "Patient does not use marijuana.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "Um no, no.",
+      "source_quote": "Um no, no."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption (3-4 drinks on weekends).",
+      "lay": "I drink like a bottle of wine on like a weekend.",
+      "source_quote": "I drink, I don't know maybe I'll drink like a bottle of wine on like a weekend."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives in a townhouse with fiancé.",
+      "lay": "My fiancé and I live in a townhouse.",
+      "source_quote": "my fiancé and I live in a townhouse."
+    },
+    {
+      "id": "no_environmental_triggers",
+      "category": "negatives",
+      "clinical": "No concerns about environmental triggers in living situation.",
+      "lay": "It's like a new building.",
+      "source_quote": "it's like a new a new building."
+    },
+    {
+      "id": "potential_contact_with_sick_person",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Potential exposure to a sick person at work.",
+      "lay": "There was someone else in my office that I think was coughing last week.",
+      "source_quote": "there was someone else in my office that I think was coughing in that, like last week."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "case_id": "RES0197",
+  "source_transcript": "data/fareez/transcripts/RES0197.txt",
+  "dropped_facts": [
+    "wheezing_duration",
+    "cough_duration",
+    "no_sick_family_members"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "16",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been very wheezy for the past week and consistently coughing.",
+  "facts": [
+    {
+      "id": "asthma_duration",
+      "category": "past medical history",
+      "clinical": "Asthma since age 5.",
+      "lay": "I've had asthma since I was like 5.",
+      "source_quote": "Since I was like 5."
+    },
+    {
+      "id": "short_acting_inhaler_usage",
+      "category": "medication",
+      "clinical": "Uses short-acting inhaler almost every day, a couple of times a day.",
+      "lay": "I use the Ventilin almost every day like a couple times a day.",
+      "source_quote": "The ventilin that I use is almost every day like a couple times a day."
+    },
+    {
+      "id": "short_acting_inhaler_frequency",
+      "category": "presenting complaint",
+      "clinical": "Uses short-acting inhaler more than 10 times in the past week.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "school_days_missed",
+      "category": "presenting complaint",
+      "clinical": "Missed 2 days of school due to symptoms.",
+      "lay": "I missed two days.",
+      "source_quote": "I missed two days."
+    },
+    {
+      "id": "waking_night_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Woke up twice last week due to symptoms.",
+      "lay": "I woke up twice last week.",
+      "source_quote": "I woke up twice last week."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "wheezing_character",
+      "category": "presenting complaint",
+      "clinical": "Wheezing occurs on and off, typically after coughing.",
+      "lay": "I'm getting it on and off, but basically every time I cough after that I'll be wheezy for a little bit.",
+      "source_quote": "I'm getting an on and off, but basically every time I cough after that I'll be wheezy for a little bit."
+    },
+    {
+      "id": "exertion_triggers",
+      "category": "presenting complaint",
+      "clinical": "Symptoms triggered mostly by exertion and cold air.",
+      "lay": "It's mostly exertion, but things like cold air can trigger it too.",
+      "source_quote": "It's mostly exertion, but things like cold air can trigger it too."
+    },
+    {
+      "id": "no_new_environments",
+      "category": "negatives",
+      "clinical": "No exposure to new environments that could trigger symptoms.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Uh no nothing like that."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other symptoms like sore throat, runny nose, or shortness of breath.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_blood_in_sputum",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "ventilin_effectiveness",
+      "category": "presenting complaint",
+      "clinical": "Ventilin helps temporarily but is less effective than before.",
+      "lay": "It's been helping temporarily, but it definitely doesn't help as much as it used to.",
+      "source_quote": "Ventilin um it's been helping temporarily, but it definitely doesn't help as much as it used to."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel or contact with sick individuals.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Uhm, no, nothing like that."
+    },
+    {
+      "id": "no_headaches_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No headaches, nausea, or vomiting.",
+      "lay": "No, nothing like that.",
+      "source_quote": "He no, nothing like that."
+    },
+    {
+      "id": "no_dizziness_fainting",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue_due_to_sleep_disturbance",
+      "category": "presenting complaint",
+      "clinical": "Experiencing some fatigue due to poor sleep.",
+      "lay": "Um a little bit because I haven't been sleeping too well.",
+      "source_quote": "Um a little bit because I haven't been sleeping too well."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or racing heart.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_changes_appetite_weight",
+      "category": "negatives",
+      "clinical": "No changes in appetite or weight.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in sense of smell or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_medical_conditions",
+      "category": "negatives",
+      "clinical": "No other medical conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "daily_inhaled_corticosteroid_usage",
+      "category": "medication",
+      "clinical": "Uses inhaled corticosteroid daily.",
+      "lay": "Um yes.",
+      "source_quote": "Um yes."
+    },
+    {
+      "id": "no_other_medications",
+      "category": "medication",
+      "clinical": "No other medications besides multivitamins.",
+      "lay": "No, just some multi vitamins. That's about it.",
+      "source_quote": "No, just some multi vitamins. That's about it."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No known medication allergies.",
+      "lay": "Not to medication I’m allergic to like strawberries and Kiwis.",
+      "source_quote": "Not to medication I’m allergic to like strawberries and Kiwis."
+    },
+    {
+      "id": "hives_reaction",
+      "category": "allergies",
+      "clinical": "Allergic reaction to strawberries and kiwis causes hives.",
+      "lay": "I just break out in hives.",
+      "source_quote": "I just break out in hives."
+    },
+    {
+      "id": "no_previous_hospitalizations",
+      "category": "negatives",
+      "clinical": "No previous hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_past_surgeries",
+      "category": "negatives",
+      "clinical": "No past surgeries.",
+      "lay": "Ah nope.",
+      "source_quote": "Ah nope."
+    },
+    {
+      "id": "living_with_parents_siblings",
+      "category": "social history",
+      "clinical": "Lives with both parents and two siblings.",
+      "lay": "I live with both my parents and two of my siblings.",
+      "source_quote": "I love with both my parents and two of my siblings."
+    },
+    {
+      "id": "no_experimentation_with_substances",
+      "category": "negatives",
+      "clinical": "Has not experimented with alcohol, smoking, or recreational drugs.",
+      "lay": "No, I haven’t.",
+      "source_quote": "No, I haven’t."
+    },
+    {
+      "id": "no_friends_with_substance_experience",
+      "category": "negatives",
+      "clinical": "No friends or peers have tried alcohol or recreational drugs.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "feeling_safe_at_home",
+      "category": "social history",
+      "clinical": "Feels safe at home and school.",
+      "lay": "Oh, I'm pretty, I feel pretty safe.",
+      "source_quote": "Oh, I'm pretty, I feel pretty safe."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

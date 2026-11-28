@@ -1,0 +1,269 @@
+{
+  "case_id": "RES0158",
+  "source_transcript": "data/fareez/transcripts/RES0158.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "nurse"
+  },
+  "opening_line": "I've had a new cough that started this week.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started recently.",
+      "lay": "I've had a new cough that started this week.",
+      "source_quote": "I've had uh a new cough that started um this week."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been ongoing for several days.",
+      "lay": "It's been going on the last like three or four days.",
+      "source_quote": "it's been going on the last like three or four days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No, I haven't been.",
+      "source_quote": "No, I haven't been."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling started recently.",
+      "lay": "I feel, uh, I have felt feverish.",
+      "source_quote": "I feel, uh, I have felt feverish."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling has been ongoing for about a day.",
+      "lay": "I think that yeah, that's kind of started uh like within the last day.",
+      "source_quote": "I think that yeah, that's kind of started uh like within the last day."
+    },
+    {
+      "id": "no_temperature",
+      "category": "negatives",
+      "clinical": "No measured temperature reported.",
+      "lay": "No, I've just been really feeling, yeah feverish and feeling really hot.",
+      "source_quote": "No, I've just been really feeling, yeah feverish and feeling really hot."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started recently.",
+      "lay": "I've been having a headache like I dont know, on and off for this past three or four days as well.",
+      "source_quote": "I've been having a headache like I dont know, on and off for this past three or four days as well."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches reported.",
+      "lay": "I have had muscle aches, my whole body kind of aches.",
+      "source_quote": "I have had muscle aches, my whole body kind of aches."
+    },
+    {
+      "id": "symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been ongoing for about four days.",
+      "lay": "Yeah, so it all just kind of started in the last four days.",
+      "source_quote": "Yeah, so it all just kind of started in the last four days."
+    },
+    {
+      "id": "no_fainting_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting or dizziness episodes reported.",
+      "lay": "Uh no, I haven't had anything like that.",
+      "source_quote": "Uh no, I haven't had anything like that."
+    },
+    {
+      "id": "symptoms_stable",
+      "category": "negatives",
+      "clinical": "Symptoms have not worsened significantly.",
+      "lay": "No, they, well I, initially they did but um they've kind of stayed the same.",
+      "source_quote": "No, they, well I, initially they did but um they've kind of stayed the same."
+    },
+    {
+      "id": "loss_of_smell_taste",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell and taste reported.",
+      "lay": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah.",
+      "source_quote": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah."
+    },
+    {
+      "id": "loss_of_smell_taste_onset",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell and taste started recently.",
+      "lay": "Um within the last uh two days.",
+      "source_quote": "Um within the last uh two days."
+    },
+    {
+      "id": "no_runny_nose_congestion",
+      "category": "negatives",
+      "clinical": "No runny nose or congestion reported.",
+      "lay": "Uh no, not really. Nothing like that.",
+      "source_quote": "Uh no, not really. Nothing like that."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No, I I haven't traveled um, haven't traveled anywhere.",
+      "source_quote": "No, I I haven't traveled um, haven't traveled anywhere."
+    },
+    {
+      "id": "occupation_nurse",
+      "category": "social history",
+      "clinical": "Patient works as a nurse.",
+      "lay": "Um I'm a nurse actually at the at a um a walk in clinic.",
+      "source_quote": "Um I'm a nurse actually at the at a um a walk in clinic."
+    },
+    {
+      "id": "no_exposure_to_covid",
+      "category": "negatives",
+      "clinical": "No known exposure to COVID-19 reported.",
+      "lay": "Uh no, nobody that I'm aware of that's that's tested positive.",
+      "source_quote": "Uh no, nobody that I'm aware of that's that's tested positive."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Um no, I haven't had anything like that.",
+      "source_quote": "Um no, I haven't had anything like that."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain_shortness_breath",
+      "category": "negatives",
+      "clinical": "No chest pain or shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_urination",
+      "category": "negatives",
+      "clinical": "No changes in urination reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_burning_pain",
+      "category": "negatives",
+      "clinical": "No burning sensation or pain reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite reported.",
+      "lay": "I haven't really felt like eating much.",
+      "source_quote": "I haven't really felt like eating much."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No recent weight changes reported.",
+      "lay": "No I, I wish.",
+      "source_quote": "No I, I wish."
+    },
+    {
+      "id": "no_past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "No, I've been. I've been, I've been healthy.",
+      "source_quote": "No, I've been. I've been, I've been healthy."
+    },
+    {
+      "id": "medication_multivitamin",
+      "category": "medication",
+      "clinical": "Patient takes a multivitamin.",
+      "lay": "Um just the uh the multi vitamin and then a like a greens supplement.",
+      "source_quote": "Um just the uh the multi vitamin and then a like a greens supplement."
+    },
+    {
+      "id": "past_knee_scope",
+      "category": "past medical history",
+      "clinical": "Past knee scope surgery reported.",
+      "lay": "I had like a scope on my knee when I was um like a teenager.",
+      "source_quote": "I had like a scope on my knee when I was um like a teenager."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer reported.",
+      "lay": "Um my my grandfather had had lung cancer.",
+      "source_quote": "Um my my grandfather had had lung cancer."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with wife and daughter.",
+      "lay": "Yeah, so I live in a house with my wife um we we have a a young um a daughter.",
+      "source_quote": "Yeah, so I live in a house with my wife um we we have a a young um a daughter."
+    },
+    {
+      "id": "no_symptoms_in_family",
+      "category": "negatives",
+      "clinical": "No similar symptoms reported in family members.",
+      "lay": "No, it's just been me.",
+      "source_quote": "No, it's just been me."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes, occasional marijuana use reported.",
+      "lay": "Uh no cigarettes, um well I uh smoke weed every once in awhile.",
+      "source_quote": "Uh no cigarettes, um well I uh smoke weed every once in awhile."
+    },
+    {
+      "id": "weed_frequency",
+      "category": "social history",
+      "clinical": "Occasional marijuana use reported, approximately once a week.",
+      "lay": "Uh probably like, uh probably once a week.",
+      "source_quote": "Uh probably like, uh probably once a week."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use reported.",
+      "lay": "Um I had some like a couple of beers on the weekend, like one or two.",
+      "source_quote": "Um I had some like a couple of beers on the weekend, like one or two."
+    },
+    {
+      "id": "concern_about_covid",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient is concerned about possible COVID-19 infection.",
+      "lay": "Um just a bit concerned possibly about uh Covid.",
+      "source_quote": "Um just a bit concerned possibly about uh Covid."
+    }
+  ]
+}

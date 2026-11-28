@@ -1,0 +1,402 @@
+{
+  "case_id": "MSK0016",
+  "source_transcript": "data/fareez/transcripts/MSK0016.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "carpal tunnel syndrome",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been having this numbness and tingling in my left hand.",
+  "facts": [
+    {
+      "id": "left_hand_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Numbness, tingling, and burning sensation in the left hand.",
+      "lay": "I've been having this numbness and tingling and kind of burning sensation in my left hand.",
+      "source_quote": "I've um I've been having this numbness and tingling and I guess kind of burning sensation that well uh it's been happening more often in my uh left hand."
+    },
+    {
+      "id": "left_hand_symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been occurring for four to five months.",
+      "lay": "It's been going on for probably four or five months.",
+      "source_quote": "Uh it's been going on for probably four or five months um."
+    },
+    {
+      "id": "left_hand_symptoms_onset",
+      "category": "presenting complaint",
+      "clinical": "Initial symptoms lasted a couple of minutes and improved with movement.",
+      "lay": "It first uh it would only bug me for a couple of minutes at a time and I could kind of shake my hand out, like flick my wrist and um and it would go away after a few minutes.",
+      "source_quote": "Yeah, it first uh it would only bug me for a couple of minutes at a time and I could kind of shake my hand out, like flick like flick my wrist and um and it would go away after a few minutes."
+    },
+    {
+      "id": "left_hand_symptoms_worsening",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have worsened and now occur at night.",
+      "lay": "But now I'm starting to get uh like symptoms at night sometimes as well.",
+      "source_quote": "But now I'm starting to get uh like symptoms at night sometimes as well."
+    },
+    {
+      "id": "left_hand_symptoms_persistence",
+      "category": "presenting complaint",
+      "clinical": "Symptoms come and go.",
+      "lay": "It comes and goes.",
+      "source_quote": "It comes and goes."
+    },
+    {
+      "id": "pain_medications_tried",
+      "category": "medication",
+      "clinical": "Patient has tried Advil and Tylenol for pain relief.",
+      "lay": "I've tried some um Advil um and Tylenol and it's kind of the, hasn't done much um for the pain really.",
+      "source_quote": "Uh better uh I've tried some um Advil um and Tylenol and it's kind of the, hasn't done much um for the pain really."
+    },
+    {
+      "id": "pain_relief_method",
+      "category": "presenting complaint",
+      "clinical": "Resting the hand helps alleviate symptoms.",
+      "lay": "I think only the thing that kind of helps it is just not using it as much.",
+      "source_quote": "I think only the thing that kind of helps it is just not using it as much."
+    },
+    {
+      "id": "pain_quality",
+      "category": "presenting complaint",
+      "clinical": "Patient describes a burning pain.",
+      "lay": "It is a bit painful as well, yeah. I have um like a burning kind of pain.",
+      "source_quote": "Uh I guess I have, it is a bit painful as well, yeah. I have um like a burning kind of pain."
+    },
+    {
+      "id": "pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 6 out of 10 at worst.",
+      "lay": "When it gets to its worst, I would say about a 6.",
+      "source_quote": "Uh when it gets to its worst, I would say about a 6."
+    },
+    {
+      "id": "symptoms_first_time",
+      "category": "presenting complaint",
+      "clinical": "This is the first time experiencing these symptoms.",
+      "lay": "Yeah, this is the first uh really like over these last three months, the first time I've been experiencing it.",
+      "source_quote": "Yeah, this is the first uh really like over these last three months, the first time I've been experiencing it."
+    },
+    {
+      "id": "symptoms_waking_night",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have started to wake the patient at night.",
+      "lay": "The first time that it started it started to wake me up at night though has been like about a couple of weeks ago.",
+      "source_quote": "I think uh the first time that it started it started to wake me up at night though has been like about a couple of weeks ago."
+    },
+    {
+      "id": "symptoms_frequency_night",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have woken the patient two or three times at night.",
+      "lay": "It's woken me up uh like two or three times at night.",
+      "source_quote": "It's woken me up uh like two or three times at night."
+    },
+    {
+      "id": "numbness_location",
+      "category": "presenting complaint",
+      "clinical": "Numbness and tingling localized to the left hand, specifically the thumb, index, and ring fingers.",
+      "lay": "It's really only the first like 3 fingers.",
+      "source_quote": "It's really only the first like 3 fingers."
+    },
+    {
+      "id": "numbness_fingers",
+      "category": "presenting complaint",
+      "clinical": "Numbness affects the thumb, index finger, and part of the ring finger.",
+      "lay": "Yeah, it's just the uh my thumb index finger and ring finger.",
+      "source_quote": "Yeah, it's just the uh my thumb index finger and ring finger."
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "I haven't had any muscle weakness.",
+      "source_quote": "Uh yeah I haven't had any, uh, any muscle um weakness."
+    },
+    {
+      "id": "clumsiness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports increased clumsiness with the left hand.",
+      "lay": "I guess I may be a bit more clumsy um with uh with my left hand like I've dropped a few things.",
+      "source_quote": "I guess I may be a bit more clumsy um with uh with my left hand like I've dropped a few things."
+    },
+    {
+      "id": "confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No, I haven't had any weight loss.",
+      "source_quote": "No, I haven't had any weight loss."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No rashes.",
+      "source_quote": "No rashes."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "Uh no, I haven't had a cough.",
+      "source_quote": "Uh no, I haven't had a cough."
+    },
+    {
+      "id": "wheezing_shortness_breath",
+      "category": "negatives",
+      "clinical": "No wheezing or shortness of breath reported.",
+      "lay": "Nope, neither of those.",
+      "source_quote": "Nope, neither of those."
+    },
+    {
+      "id": "chest_pain_palpitations",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations reported.",
+      "lay": "Um nope, I haven't had that.",
+      "source_quote": "Um nope, I haven't had that."
+    },
+    {
+      "id": "bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Uh nope, I haven't had any diarrhea and no no constipation and no blood either.",
+      "source_quote": "Uh nope, I haven't had any diarrhea and no no constipation and no blood either."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No I haven't had any of that.",
+      "source_quote": "No I haven't had any of that."
+    },
+    {
+      "id": "urination_problems",
+      "category": "negatives",
+      "clinical": "No problems with urination reported.",
+      "lay": "Uh, no I I um haven't had any problems with urination.",
+      "source_quote": "Uh, no I I um haven't had any problems with urination."
+    },
+    {
+      "id": "hypothyroidism",
+      "category": "past medical history",
+      "clinical": "Patient has a history of hypothyroidism.",
+      "lay": "Um I have hypothyroidism, so I take um like uh thyroxine for that.",
+      "source_quote": "Um I have hypothyroidism, so I take um like uh thyroxine for that."
+    },
+    {
+      "id": "thyroid_medication",
+      "category": "medication",
+      "clinical": "Patient takes Synthroid for hypothyroidism.",
+      "lay": "Yeah I do, I take um I take uh Synthroid, I think.",
+      "source_quote": "Yeah I do, I take um I take uh Synthroid, I think."
+    },
+    {
+      "id": "weight_loss_attempts",
+      "category": "social history",
+      "clinical": "Patient is trying to change diet and exercise for weight loss.",
+      "lay": "I've just been trying to uh change diet around when I can and um and trying to um exercise a bit more, but uh it's been it's been tough.",
+      "source_quote": "I've just been trying to uh change diet around when I can and um and trying to um exercise a bit more, but uh it's been it's been tough."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Patient is up to date with immunizations and receives flu shots annually.",
+      "lay": "I am, yeah and I get the flu shot every year.",
+      "source_quote": "I am, yeah and I get the flu shot every year."
+    },
+    {
+      "id": "hospitalizations_surgeries",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries reported.",
+      "lay": "Um I, I, no, I haven't had anything like that.",
+      "source_quote": "Um I, I, no, I haven't had anything like that."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Uh no allergies.",
+      "source_quote": "Uh no allergies."
+    },
+    {
+      "id": "family_history_stroke",
+      "category": "family history",
+      "clinical": "Patient's grandfather had a stroke.",
+      "lay": "Um my grandfather had a stroke when he was in his uh 70s.",
+      "source_quote": "Um my grandfather had a stroke when he was in his uh 70s."
+    },
+    {
+      "id": "family_history_high_cholesterol",
+      "category": "family history",
+      "clinical": "Patient's father has high cholesterol.",
+      "lay": "Um and my dad has high cholesterol.",
+      "source_quote": "Um and my dad has high cholesterol."
+    },
+    {
+      "id": "family_history_osteoarthritis",
+      "category": "family history",
+      "clinical": "Family history of osteoarthritis.",
+      "lay": "Um I think osteoarthritis, a few few people have that.",
+      "source_quote": "Um I think osteoarthritis, a few few people have that."
+    },
+    {
+      "id": "family_history_autoimmune_conditions",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune conditions reported.",
+      "lay": "Uh no, I think I'm the only one with the thyroid.",
+      "source_quote": "Uh no, I think I'm the only one with the thyroid."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer reported.",
+      "lay": "Uh no cancer.",
+      "source_quote": "Uh no cancer."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes 5 to 10 cigarettes per day for the last 10 years.",
+      "lay": "I do, yeah, I smoke about um 5 to 10 cigarettes per day.",
+      "source_quote": "I do, yeah, I smoke about um 5 to 10 cigarettes per day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Patient has been smoking for about 10 years.",
+      "lay": "Uh probably yeah about the last 10 years.",
+      "source_quote": "Uh probably yeah about the last 10 years."
+    },
+    {
+      "id": "smoking_quit_attempts",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient has tried to quit smoking but finds it difficult.",
+      "lay": "I have, yeah I've tried, it's just such uh I mean people just go out and I mean have their coffee and cigarettes and it's sort of a social thing while at work.",
+      "source_quote": "I have, yeah I've tried, it's just such uh I mean people just go out and I mean have their coffee and cigarettes and it's sort of a social thing while at work."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "Um no, I don't.",
+      "source_quote": "Um no, I don't."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "Um nope, I don't use anything like that.",
+      "source_quote": "Um nope, I don't use anything like that."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks wine occasionally, about once a week.",
+      "lay": "Um I'll have wine every once in awhile on the weekends, maybe maybe a drink per week, something like that.",
+      "source_quote": "Um I'll have wine every once in awhile on the weekends, maybe maybe a drink per week, something like that."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals reported.",
+      "lay": "Uh no, I don't believe so.",
+      "source_quote": "Uh no, I don't believe so."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've been I've been at home and and just going to work.",
+      "source_quote": "No, I've been I've been at home and and just going to work."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Patient lives with husband and two daughters.",
+      "lay": "So I live with my husband and our two daughters and we live in a house.",
+      "source_quote": "So I live with my husband and our two daughters and we live and we live in a house."
+    },
+    {
+      "id": "sti_concerns",
+      "category": "negatives",
+      "clinical": "No concerns for STIs reported.",
+      "lay": "No, I'm just um, I've been monogamous with my partner now for uh over 10 years and um no concerns for uh an STI at this time.",
+      "source_quote": "No, I'm just um, I've been monogamous with my partner now for uh over 10 years and um no concerns for uh an STI at this time."
+    },
+    {
+      "id": "left_hand_atrophy",
+      "category": "presenting complaint",
+      "clinical": "Possible slight atrophy noted in the left hand.",
+      "lay": "Maybe uh a little less muscle bulk on the, like where my thumb is.",
+      "source_quote": "Um maybe uh a little less muscle bulk on the, like where my thumb is."
+    },
+    {
+      "id": "pain_elbows",
+      "category": "negatives",
+      "clinical": "No pain at the elbows reported.",
+      "lay": "Uh no pain at the elbows and full, I can move my elbows and shoulders, uh no problem either.",
+      "source_quote": "Uh no pain at the elbows and full, I can move my elbows and shoulders, uh no problem either."
+    },
+    {
+      "id": "pain_neck",
+      "category": "negatives",
+      "clinical": "No neck pain reported.",
+      "lay": "My neck doesn't hurt at all either, I can move my neck around.",
+      "source_quote": "My neck doesn't hurt at all either, I can move my neck around."
+    },
+    {
+      "id": "pain_wrist",
+      "category": "negatives",
+      "clinical": "No pain when palpating the wrist reported.",
+      "lay": "Uh, yeah no, no pain if I'm just pressing or palpating the wrist.",
+      "source_quote": "Uh, yeah no, no pain if I'm just pressing or palpating the wrist."
+    },
+    {
+      "id": "pain_shoulder",
+      "category": "negatives",
+      "clinical": "No pain at the shoulder reported.",
+      "lay": "No, no pain there.",
+      "source_quote": "No, no pain there."
+    },
+    {
+      "id": "pain_biceps",
+      "category": "negatives",
+      "clinical": "No pain at the biceps reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pain_special_tests",
+      "category": "presenting complaint",
+      "clinical": "Positive Tinel's and Phalen's signs indicating carpal tunnel syndrome.",
+      "lay": "I do, yeah.",
+      "source_quote": "I do, yeah."
+    }
+  ]
+}

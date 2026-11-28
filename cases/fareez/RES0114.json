@@ -1,0 +1,269 @@
+{
+  "case_id": "RES0114",
+  "source_transcript": "data/fareez/transcripts/RES0114.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've had this cough for the last five years, but it's been getting worse lately.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting five years.",
+      "lay": "I've had this cough for the last five years.",
+      "source_quote": "I just came in because uh so I I have this cough that's been going on for the last five years."
+    },
+    {
+      "id": "cough_worsening_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over the last month.",
+      "lay": "Over the last month it's really been getting worse.",
+      "source_quote": "but over the last month it's really been getting worse."
+    },
+    {
+      "id": "constant_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant throughout the day.",
+      "lay": "I've just been constantly coughing.",
+      "source_quote": "last week I I've just been constantly coughing."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is harsh in quality.",
+      "lay": "I would say it's harsh.",
+      "source_quote": "I would say it's harsh."
+    },
+    {
+      "id": "phlegm_color",
+      "category": "presenting complaint",
+      "clinical": "Phlegm is primarily white with a yellowish tinge recently.",
+      "lay": "I'm bringing up more of the material, and it's usually white... it's had a yellowish tinge to it as well.",
+      "source_quote": "especially for the last month I would say I'm bringing up more of the material, and it's usually white over the five years, but um I noticed uh in the last week-ish, it's had a yellowish tinge to it as well."
+    },
+    {
+      "id": "cough_worst_time",
+      "category": "presenting complaint",
+      "clinical": "Cough is worst in the morning.",
+      "lay": "It's definitely getting worse... I think, the worst in the morning.",
+      "source_quote": "it's definitely getting worse. Um it is, I think, the worst in the morning."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No significant shortness of breath reported.",
+      "lay": "I don't think so.",
+      "source_quote": "No I I don't think so."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing occurs during activities and coughing fits.",
+      "lay": "I start coughing a lot more when I'm starting to do any kind of activities and sometimes when I start coughing more, I also start wheezing.",
+      "source_quote": "it's like usually I start coughing a lot more when I'm starting to do any kind of activities and sometimes when I start coughing more, I also start wheezing."
+    },
+    {
+      "id": "blood_in_phlegm",
+      "category": "negatives",
+      "clinical": "No blood in phlegm reported.",
+      "lay": "I haven't noticed any blood.",
+      "source_quote": "No, no, I haven't noticed any blood."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No changes to skin or hair reported.",
+      "lay": "Not that I've noticed, no.",
+      "source_quote": "Not that I've noticed, no."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I don't think so.",
+      "source_quote": "Um, I don't think so."
+    },
+    {
+      "id": "fevers",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "exhaustion",
+      "category": "presenting complaint",
+      "clinical": "Increased tiredness reported over the last few months.",
+      "lay": "I would say like for the last few months I am a bit more tired.",
+      "source_quote": "Um yeah, I would say like for the last few months I am a bit more tired."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "memory_issues",
+      "category": "negatives",
+      "clinical": "No memory issues or confusion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "numbness_or_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uh no, no headaches.",
+      "source_quote": "Uh no, no headaches."
+    },
+    {
+      "id": "bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements are normal, once a day.",
+      "lay": "I tend to go like once a day. And yeah, it's pretty normal.",
+      "source_quote": "No, I tend to go like once a day. And yeah, it's pretty normal."
+    },
+    {
+      "id": "nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_copd",
+      "category": "past medical history",
+      "clinical": "Patient has a history of COPD diagnosed five years ago.",
+      "lay": "I was diagnosed with uh COPD around that time.",
+      "source_quote": "I was diagnosed with uh COPD around that time."
+    },
+    {
+      "id": "past_medical_history_high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I do have high blood pressure.",
+      "source_quote": "I do have high blood pressure."
+    },
+    {
+      "id": "swelling_in_limbs",
+      "category": "presenting complaint",
+      "clinical": "Noticed swelling around ankles for the last year.",
+      "lay": "I did notice, like uh a little bit of swelling in my uh both my, like right by my ankles.",
+      "source_quote": "I did notice, like uh a little bit of swelling in my uh both my, like right by my ankles."
+    },
+    {
+      "id": "swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Swelling has been present for at least one year.",
+      "lay": "I've had this issue for like a pretty long time um, probably I would say the last year at least.",
+      "source_quote": "I've had this issue for like a pretty long time um, probably I would say the last year at least."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "Uh no, I don't think so.",
+      "source_quote": "Uh no, I don't think so."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient is taking lisinopril for blood pressure.",
+      "lay": "Yeah, I have this medication uh right now I'm taking it, it's called lisinopril.",
+      "source_quote": "Yeah, I have this medication uh right now I'm taking it, it's called lisinopril."
+    },
+    {
+      "id": "puffers",
+      "category": "medication",
+      "clinical": "Patient uses two puffers, including Ventolin and Spiriva.",
+      "lay": "I'm on um uh two puffers right now. One of them is like just one that I use when I really need it. And then um there's another one, so I think that's like the Ventolin puffer.",
+      "source_quote": "I'm on um uh two puffers right now. One of them is like just one that I use when I really need it. And then um there's another one, so I think that's like the Ventolin puffer."
+    },
+    {
+      "id": "puffer_effectiveness",
+      "category": "presenting complaint",
+      "clinical": "Puffers are less effective than before.",
+      "lay": "I feel like uh before, I didn't really like, it, just last year I didn't really have to take it too much.",
+      "source_quote": "I feel like uh before, I didn't really like, it, just last year I didn't really have to take it too much."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Patient is allergic to amoxicillin.",
+      "lay": "I think I have allergies to uh like um amoxicillin, I got like a rash once.",
+      "source_quote": "I think I have allergies to uh like um amoxicillin, I got like a rash once."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Father had a heart attack in his 60s.",
+      "lay": "My father did have a heart attack in his 60s, but he's fine.",
+      "source_quote": "my father did have a heart attack in his 60s, but he's fine."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Uncle had bladder cancer.",
+      "lay": "I think my uncle from my father's side um had uh bladder cancer.",
+      "source_quote": "I think my uncle from my father's side um had uh bladder cancer."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient used to smoke a pack a day for 30 years and quit a few years ago.",
+      "lay": "I used to smoke. Um I just quit a few years ago.",
+      "source_quote": "I used to smoke. Um I just quit a few years ago."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks approximately one beer a day.",
+      "lay": "I drink every like, maybe a beer a day.",
+      "source_quote": "I drink every like, maybe a beer a day."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife in a condominium.",
+      "lay": "Yeah, it's just uh me and my wife.",
+      "source_quote": "Yeah, it's just uh me and my wife."
+    },
+    {
+      "id": "home_environment",
+      "category": "social history",
+      "clinical": "Condominium is well maintained with no old carpets or mold.",
+      "lay": "No, it's pretty well maintained.",
+      "source_quote": "No, it's pretty well maintained."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I've mainly just been trying to stay inside.",
+      "source_quote": "No, I've mainly just been trying to stay inside."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside the province.",
+      "lay": "Uhm, outside of the province, no, not not for like the last year at least.",
+      "source_quote": "Uhm, outside of the province, no, not not for like the last year at least."
+    }
+  ]
+}

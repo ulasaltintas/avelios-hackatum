@@ -1,0 +1,313 @@
+{
+  "case_id": "RES0035",
+  "source_transcript": "data/fareez/transcripts/RES0035.txt",
+  "dropped_facts": [
+    "asthma_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been experiencing some issues breathing and just a lot of coughing over the past year or so.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 8 months.",
+      "lay": "I've been coughing for about 8 months.",
+      "source_quote": "P: Well, about, about 8 months."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "The cough is wet.",
+      "lay": "It's been a wet cough.",
+      "source_quote": "P: Uh, but it's been a wet cough."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse.",
+      "lay": "I think it's been getting worse.",
+      "source_quote": "P: Yeah, I think it's been getting worse."
+    },
+    {
+      "id": "sputum_character",
+      "category": "presenting complaint",
+      "clinical": "Sputum is usually clear but can be yellow or green.",
+      "lay": "It's usually clear, but sometimes it can look yellow or green.",
+      "source_quote": "P: Um, yeah, it's usually clear, but sometimes it can look yellow or green."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Sputum production is about the size of a thumbprint each time.",
+      "lay": "Every time I cough maybe like the size of my thumbprint.",
+      "source_quote": "P: Every time I cough maybe like the size of my thumbprint."
+    },
+    {
+      "id": "cough_blood",
+      "category": "negatives",
+      "clinical": "No hemoptysis.",
+      "lay": "I haven't coughed up any blood.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "cough_blood_mixed",
+      "category": "negatives",
+      "clinical": "No blood mixed in sputum.",
+      "lay": "No, it's not mixed into the phlegm.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "cough_pattern",
+      "category": "presenting complaint",
+      "clinical": "Cough comes and goes but is persistent.",
+      "lay": "It comes and goes, but there's always like I have a tickle in my throat.",
+      "source_quote": "P: Um, it comes and goes, but there, there it's always like I have a tickle in my throat or something."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Walking triggers coughing and shortness of breath.",
+      "lay": "I guess walking makes it worse.",
+      "source_quote": "P: Um, I guess walking."
+    },
+    {
+      "id": "cough_relief",
+      "category": "presenting complaint",
+      "clinical": "Resting alleviates coughing.",
+      "lay": "Just resting makes it better.",
+      "source_quote": "P: Just resting."
+    },
+    {
+      "id": "exercise_tolerance",
+      "category": "presenting complaint",
+      "clinical": "Can walk about 200 meters before coughing or shortness of breath occurs.",
+      "lay": "About like 200 meters.",
+      "source_quote": "P: About like 200 meters."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough is present throughout the day.",
+      "lay": "It's just kind of always there throughout the day.",
+      "source_quote": "P: Uh, it's just kind of always there, um throughout the day."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Coughing causes fatigue.",
+      "lay": "Coughing a lot makes me tired.",
+      "source_quote": "P: Yeah, I guess coughing a lot makes me tired."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "P: No chest pain."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside the country.",
+      "lay": "I haven't traveled anywhere outside of the country recently.",
+      "source_quote": "P: Uh, no, no."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches, nausea, or vomiting.",
+      "lay": "No, I don't have any headaches or nausea.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever, chills, or night sweats.",
+      "lay": "No, I don't have fever or chills.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "urination_issues",
+      "category": "negatives",
+      "clinical": "No issues with urination.",
+      "lay": "I haven't noticed any issues urinating.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No, I haven't had any changes in my bowel movements.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "sleep_appetite_issues",
+      "category": "negatives",
+      "clinical": "No issues with sleep or appetite.",
+      "lay": "No, I don't have any issues with my sleep or appetite.",
+      "source_quote": "P: Uh, no."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No significant changes in weight.",
+      "lay": "No, I haven't had any significant changes in my weight.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections.",
+      "lay": "Not that I know of.",
+      "source_quote": "P: Not that I know of."
+    },
+    {
+      "id": "antibiotics",
+      "category": "negatives",
+      "clinical": "No antibiotics used for infections.",
+      "lay": "No, I haven't had to use any antibiotics.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "tuberculosis_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to tuberculosis.",
+      "lay": "No, I don't think I have had any exposure to tuberculosis.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "environmental_exposure",
+      "category": "presenting complaint",
+      "clinical": "Has a bird as a pet.",
+      "lay": "I have a bird.",
+      "source_quote": "P: I have a bird."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "P: I have type 2 diabetes and high blood pressure."
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Patient has high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "P: I have type 2 diabetes and high blood pressure."
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "Controlled diabetes and hypertension by diet; takes vitamin D.",
+      "lay": "I take some vitamin D tablets.",
+      "source_quote": "P: I take some vitamin D tablets."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies.",
+      "lay": "No, I don't have any allergies.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalization.",
+      "lay": "No, I've never been hospitalized.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "ill_contacts",
+      "category": "negatives",
+      "clinical": "No ill contacts at home or work.",
+      "lay": "No, there are no ill contacts near me.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries.",
+      "lay": "No, I haven't had any previous surgeries.",
+      "source_quote": "P: No previous surgeries."
+    },
+    {
+      "id": "family_history",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions or cancers.",
+      "lay": "No, there's no family history of lung conditions or cancers.",
+      "source_quote": "P: No lung conditions or cancers."
+    },
+    {
+      "id": "employment",
+      "category": "social history",
+      "clinical": "Patient works as an accountant.",
+      "lay": "I work as an accountant.",
+      "source_quote": "P: I work as an accountant."
+    },
+    {
+      "id": "housing",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment alone.",
+      "lay": "I live in an apartment by myself.",
+      "source_quote": "P: Just by myself."
+    },
+    {
+      "id": "new_changes_home",
+      "category": "negatives",
+      "clinical": "No new changes to the home environment.",
+      "lay": "No, there haven't been any new changes to my house.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No current use of recreational drugs.",
+      "lay": "No, I don't use any recreational drugs.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack of cigarettes a day.",
+      "lay": "I smoke about half a pack a day.",
+      "source_quote": "P: I do."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Patient has been smoking since age 18.",
+      "lay": "I've been smoking since I was 18.",
+      "source_quote": "P: Since I was 18."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally, about 2 glasses of wine a week.",
+      "lay": "I drink maybe 2 glasses of wine a week.",
+      "source_quote": "P: Uhm, maybe 2 glasses of wine a week."
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Patient reports a well-balanced diet.",
+      "lay": "I'd say I get a well-balanced diet.",
+      "source_quote": "P: Um, yeah, I'd say so."
+    },
+    {
+      "id": "exercise_activity",
+      "category": "social history",
+      "clinical": "Patient takes walks and used to ride a bike before symptoms started.",
+      "lay": "I take walks when I can and used to ride my bike before this whole shortness of breath thing.",
+      "source_quote": "P: Um, I take walks when I can. Um, before this whole shortness of breath thing, I used to ride my bike."
+    }
+  ]
+}

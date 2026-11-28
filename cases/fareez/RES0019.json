@@ -1,0 +1,342 @@
+{
+  "case_id": "RES0019",
+  "source_transcript": "data/fareez/transcripts/RES0019.txt",
+  "dropped_facts": [
+    "headache_severity",
+    "sick_at_work"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've been feeling kinda hot for the past couple of days and I have this terrible headache.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started 3 days ago.",
+      "lay": "The headache started about 3 days ago.",
+      "source_quote": "So they started about 3 days ago."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has been ongoing for 3 days.",
+      "lay": "It's been going on for the past three days.",
+      "source_quote": "Uh the same amount of time, so like the past three days."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache primarily affects the sides of the head.",
+      "lay": "Mostly the sides of my head hurt.",
+      "source_quote": "I would say mostly the sides of my head."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache described as crampy.",
+      "lay": "It feels crampy.",
+      "source_quote": "It you know it feels crampy."
+    },
+    {
+      "id": "headache_triggers",
+      "category": "presenting complaint",
+      "clinical": "No identified triggers for the headache.",
+      "lay": "I don't think so. Nothing is helping.",
+      "source_quote": "I don't think so. Nothing is helping, sleeping is not helping, moving around is not helping."
+    },
+    {
+      "id": "headache_worse_laying_flat",
+      "category": "negatives",
+      "clinical": "Headache does not worsen when lying flat.",
+      "lay": "No, I wouldn't say so, no.",
+      "source_quote": "Uh, no, I wouldn't say so, no."
+    },
+    {
+      "id": "neck_pain",
+      "category": "negatives",
+      "clinical": "No pain radiating to neck or shoulders.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "worst_headache",
+      "category": "negatives",
+      "clinical": "Headache is not the worst headache of the patient's life.",
+      "lay": "Uh, no, no.",
+      "source_quote": "Uh, no, no."
+    },
+    {
+      "id": "previous_headaches",
+      "category": "negatives",
+      "clinical": "No history of similar headaches in the past.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sensitivity_light",
+      "category": "negatives",
+      "clinical": "No sensitivity to light reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sensitivity_sound",
+      "category": "negatives",
+      "clinical": "No sensitivity to sound reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "eye_symptoms",
+      "category": "negatives",
+      "clinical": "No eye symptoms such as discharge or itchiness.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot, indicating possible fever.",
+      "lay": "I just feel hot.",
+      "source_quote": "I just feel hot."
+    },
+    {
+      "id": "brain_fog",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling of brain fog.",
+      "lay": "I just don't remember, I remember things, but it's it's like I'm doing everything underwater.",
+      "source_quote": "I just don't remember, I remember things, but it's it's like I'm doing everything underwater."
+    },
+    {
+      "id": "confusion_memory",
+      "category": "negatives",
+      "clinical": "No confusion or significant memory loss reported.",
+      "lay": "Um, no, I haven't forgotten things.",
+      "source_quote": "Um, no, I haven't forgotten things."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports significant fatigue.",
+      "lay": "I would say I am significantly more tired than I used to be.",
+      "source_quote": "Yes, I would say I am significantly more tired than I used to be."
+    },
+    {
+      "id": "sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Sleep pattern reported as normal.",
+      "lay": "My sleep has been pretty normal.",
+      "source_quote": "My sleep has been pretty normal."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Patient reports muscle aches primarily in arms and legs.",
+      "lay": "Some muscle aches, I would say mostly in my arms and just my legs, yeah.",
+      "source_quote": "Some muscle aches, I would say mostly in my arms and just my legs, yeah."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No cough, no.",
+      "source_quote": "No cough, no."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No shortness of breath either.",
+      "source_quote": "No shortness of breath either."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "heart_racing",
+      "category": "negatives",
+      "clinical": "No episodes of heart racing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "Um no no wheezing.",
+      "source_quote": "Um no no wheezing."
+    },
+    {
+      "id": "loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell reported.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No rashes either.",
+      "source_quote": "No rashes either."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "Um no, no diarrhea.",
+      "source_quote": "Um no, no diarrhea."
+    },
+    {
+      "id": "constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No, no changes.",
+      "source_quote": "No, no changes."
+    },
+    {
+      "id": "sexually_active",
+      "category": "presenting complaint",
+      "clinical": "Patient is sexually active.",
+      "lay": "I am.",
+      "source_quote": "I am."
+    },
+    {
+      "id": "partner",
+      "category": "presenting complaint",
+      "clinical": "Patient has a husband and does not use protection but is on birth control.",
+      "lay": "I just my husband, um we we don't use protection. But I'm on the birth control pill.",
+      "source_quote": "Sure, I I just my husband, um, we we don't use protection. But I'm on the birth control pill."
+    },
+    {
+      "id": "previous_sti",
+      "category": "negatives",
+      "clinical": "No history of sexually transmitted infections reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vaginal_discharge_discomfort",
+      "category": "negatives",
+      "clinical": "No vaginal discharge or discomfort reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "medications",
+      "category": "presenting complaint",
+      "clinical": "Patient takes birth control pills.",
+      "lay": "Oh sorry, yes. Just the birth control pills.",
+      "source_quote": "Oh sorry, yes. Just the birth control pills."
+    },
+    {
+      "id": "allergies",
+      "category": "presenting complaint",
+      "clinical": "Patient has seasonal allergies.",
+      "lay": "Just seasonal allergies.",
+      "source_quote": "Just seasonal allergies."
+    },
+    {
+      "id": "immunizations",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yep, they are.",
+      "source_quote": "Yep, they are."
+    },
+    {
+      "id": "sick_at_home",
+      "category": "negatives",
+      "clinical": "No one at home is sick.",
+      "lay": "No, no one is sick.",
+      "source_quote": "No, no one is sick."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes or marijuana.",
+      "lay": "I don't.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "presenting complaint",
+      "clinical": "Patient occasionally takes marijuana edibles.",
+      "lay": "I sometimes take some marijuana edibles, but that's about it.",
+      "source_quote": "I sometimes take some marijuana edibles, but that's about it."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "presenting complaint",
+      "clinical": "Patient drinks alcohol, approximately 4-5 days a week.",
+      "lay": "I do, I'll have a glass of wine with dinner.",
+      "source_quote": "I do, I'll have a glass of wine with dinner."
+    },
+    {
+      "id": "family_symptoms",
+      "category": "negatives",
+      "clinical": "No family history of similar symptoms reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "family_heart_conditions",
+      "category": "presenting complaint",
+      "clinical": "Father had a heart attack at age 75.",
+      "lay": "My father passed away at 75 from a heart attack.",
+      "source_quote": "My father passed away at 75 from a heart attack."
+    },
+    {
+      "id": "family_cancer_history",
+      "category": "negatives",
+      "clinical": "No known family history of cancer.",
+      "lay": "None that I know of.",
+      "source_quote": "None that I know of."
+    }
+  ]
+}

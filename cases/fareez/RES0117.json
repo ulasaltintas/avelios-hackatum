@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0117",
+  "source_transcript": "data/fareez/transcripts/RES0117.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "tuberculosis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been having this nasty cough for like the last week and today I noticed I'm coughing up some blood.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is one week.",
+      "lay": "I've been having this nasty cough for like the last week.",
+      "source_quote": "I've been just having this nasty cough for like the last week."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started approximately 6-7 days ago.",
+      "lay": "This cough started just last week.",
+      "source_quote": "This cough started uh just last week."
+    },
+    {
+      "id": "hemoptysis_onset",
+      "category": "presenting complaint",
+      "clinical": "Coughing up blood started today.",
+      "lay": "Today I also noticed I'm coughing up some blood.",
+      "source_quote": "today morning I also noticed I'm coughing up some blood."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry with no phlegm.",
+      "lay": "My cough is pretty dry.",
+      "source_quote": "my cough is like pretty dry."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "I'm not short of breath.",
+      "source_quote": "No, I'm not short of breath."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheeziness.",
+      "source_quote": "Uh no wheeziness."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose reported.",
+      "lay": "No, no runny or stuffy nose.",
+      "source_quote": "No, no uh runny or stuffy nose."
+    },
+    {
+      "id": "no_changes_in_vision_hearing_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in vision, hearing, smell, or taste reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "weight_loss_duration",
+      "category": "presenting complaint",
+      "clinical": "Weight loss noticed over the last few months.",
+      "lay": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months.",
+      "source_quote": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months."
+    },
+    {
+      "id": "weight_loss_amount",
+      "category": "presenting complaint",
+      "clinical": "Approximately 15 pounds lost.",
+      "lay": "I've probably lost around 15 pounds.",
+      "source_quote": "probably lost around 15 pounds within the last few months."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Chills experienced over the last week.",
+      "lay": "I did have some chills over the last week.",
+      "source_quote": "I did have some chills over the last week."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No, I don't think so, no.",
+      "source_quote": "Um no, I don't think so, no."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_swelling_in_limbs",
+      "category": "negatives",
+      "clinical": "No swelling in limbs reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting_or_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting spells or dizziness reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_confusion_or_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_changes_in_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No, not at all.",
+      "source_quote": "Uh, no. Not at all."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "No changes in urine reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No nausea or vomiting.",
+      "source_quote": "No nausea or vomiting."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_longstanding_medical_conditions",
+      "category": "negatives",
+      "clinical": "No longstanding medical conditions reported.",
+      "lay": "I'm really healthy.",
+      "source_quote": "I'm really healthy."
+    },
+    {
+      "id": "no_hospitalizations_or_surgeries",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications taken.",
+      "lay": "I don't take any medications.",
+      "source_quote": "I don't take any medications."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I've been pretty up to date with all my immunizations.",
+      "source_quote": "I've been yeah, pretty up to date with all my immunizations."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "flu_shot_received",
+      "category": "presenting complaint",
+      "clinical": "Flu shot received this year.",
+      "lay": "Yeah I did.",
+      "source_quote": "Yeah I did."
+    },
+    {
+      "id": "no_family_history_of_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "No, not at all.",
+      "source_quote": "No, not at all."
+    },
+    {
+      "id": "no_family_history_of_lung_cancer",
+      "category": "negatives",
+      "clinical": "No family history of lung cancer reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient has never smoked.",
+      "lay": "I have never smoked a day in my life.",
+      "source_quote": "No, I have never smoked a day in my life."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "I would never take drugs.",
+      "source_quote": "No I would never take drugs."
+    },
+    {
+      "id": "no_alcohol_consumption",
+      "category": "negatives",
+      "clinical": "No alcohol consumption reported.",
+      "lay": "No, no, not at all.",
+      "source_quote": "No, no, not at all."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives alone in a small apartment.",
+      "lay": "I just live in a small apartment by myself.",
+      "source_quote": "I just live in a small apartment by myself."
+    },
+    {
+      "id": "no_asbestos_or_mold",
+      "category": "negatives",
+      "clinical": "No asbestos or mold reported in living environment.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "Not since I've been here, no.",
+      "source_quote": "But other than that, not since I've been here, no."
+    },
+    {
+      "id": "recent_travel_philippines",
+      "category": "social history",
+      "clinical": "Recent travel to the Philippines.",
+      "lay": "This year has just been the Philippines.",
+      "source_quote": "So this year has just been the Philippines."
+    }
+  ]
+}

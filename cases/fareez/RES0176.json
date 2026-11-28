@@ -1,0 +1,299 @@
+{
+  "case_id": "RES0176",
+  "source_transcript": "data/fareez/transcripts/RES0176.txt",
+  "dropped_facts": [
+    "sick_contacts"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "writer"
+  },
+  "opening_line": "I just haven't been feeling very well over the past couple months.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "I've been feeling short of breath.",
+      "source_quote": "I've been feeling short of breath."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath is approximately five to six weeks.",
+      "lay": "It started about five or six weeks ago.",
+      "source_quote": "I say about five or six weeks ago."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "negatives",
+      "clinical": "No shortness of breath at rest.",
+      "lay": "I don't get short of breath at rest.",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath_worsening",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath has not improved and may be slightly worse.",
+      "lay": "It's definitely not getting better.",
+      "source_quote": "Definitely not getting better."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs after walking two to three blocks.",
+      "lay": "I start feeling short of breath after maybe like two blocks or three blocks.",
+      "source_quote": "It's maybe like, two blocks or three blocks."
+    },
+    {
+      "id": "fainting_episode_onset",
+      "category": "presenting complaint",
+      "clinical": "Fainting episode occurred two to three days ago.",
+      "lay": "It just happened two or three days ago.",
+      "source_quote": "Yeah, uh, it just happened two or three days ago."
+    },
+    {
+      "id": "fainting_episode_activity",
+      "category": "presenting complaint",
+      "clinical": "Fainting occurred while going up the stairs.",
+      "lay": "I was just going up the stairs when I fainted.",
+      "source_quote": "I was just, I was-I wasn't really doing much I was I guess just like going up the stairs."
+    },
+    {
+      "id": "fainting_episode_duration",
+      "category": "presenting complaint",
+      "clinical": "Fainting episode lasted a couple of seconds.",
+      "lay": "Maybe a couple of seconds, it's. Yeah. I don't know.",
+      "source_quote": "Maybe a couple of seconds, it's. Yeah. I don't know."
+    },
+    {
+      "id": "heart_racing",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced heart racing during fainting episode.",
+      "lay": "I felt like my heart was like beating kind of fast.",
+      "source_quote": "I felt like my heart was like beating kind of fast."
+    },
+    {
+      "id": "dizziness",
+      "category": "presenting complaint",
+      "clinical": "Patient felt dizzy during fainting episode.",
+      "lay": "I felt a little bit dizzy.",
+      "source_quote": "And I felt little bit dizzy."
+    },
+    {
+      "id": "previous_fainting_episodes",
+      "category": "negatives",
+      "clinical": "No previous fainting episodes reported.",
+      "lay": "No, I haven't had anything like that happen to me before.",
+      "source_quote": "No. No."
+    },
+    {
+      "id": "tongue_biting",
+      "category": "negatives",
+      "clinical": "No tongue biting during fainting episode.",
+      "lay": "No, I didn't bite my tongue during this.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_incontinence",
+      "category": "negatives",
+      "clinical": "No urinary incontinence during fainting episode.",
+      "lay": "No, I didn't wet myself at all.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, I haven't had any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No, I haven't had a cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, I haven't had any wheezing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No, I haven't had any abdominal pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No, I haven't had any urinary problems.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches or body pains reported.",
+      "lay": "No, I haven't had any muscle aches or body pains.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No, I haven't had any fevers or chills.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No changes to weight reported.",
+      "lay": "No, I haven't had any changes to my weight.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes to appetite reported.",
+      "lay": "No, I haven't had any changes to my appetite.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No, I haven't noticed any skin changes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "negatives",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I've been very healthy.",
+      "source_quote": "No, I've been very healthy."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient uses inhalers for asthma but has not used them recently.",
+      "lay": "I just take some puffers for asthma, but I haven't had asthma in awhile.",
+      "source_quote": "I just take some puffers for asthma, but I haven't had asthma in awhile."
+    },
+    {
+      "id": "asthma_exacerbation",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma.",
+      "lay": "I actually thought maybe my asthma was getting worse over the past two three months.",
+      "source_quote": "I actually thought maybe my asthma was getting worse over the past two three months."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No, I don't have any allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations or surgeries reported.",
+      "lay": "No, I haven't had any hospitalizations or surgeries.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pregnancy_history",
+      "category": "past medical history",
+      "clinical": "Patient has one child, born eight years ago.",
+      "lay": "I have a son, about eight years ago.",
+      "source_quote": "I have a son. About eight years ago."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Patient lives with husband and son.",
+      "lay": "I'm living with my husband and my son.",
+      "source_quote": "I'm living with my husband and my son."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I haven't traveled anywhere recently.",
+      "source_quote": "No."
+    },
+    {
+      "id": "carpets",
+      "category": "social history",
+      "clinical": "Patient has carpets in the home but does not believe they are a problem.",
+      "lay": "We do have carpets, but I don't think that's a problem.",
+      "source_quote": "We do have carpets, but I mean I, I don't think that's a problem."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Patient works from home as a writer.",
+      "lay": "I'm at home but I work from home. I'm a writer.",
+      "source_quote": "Yeah, I'm at home but I work from home. I'm a writer."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No, I don't smoke cigarettes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol on weekends, typically one or two glasses of wine.",
+      "lay": "I do, I'll just drink on the weekends.",
+      "source_quote": "I do, I'll just drink on the weekends."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No, I don't use any recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chemical_exposure",
+      "category": "negatives",
+      "clinical": "No past exposure to asbestos or harmful chemicals reported.",
+      "lay": "No, I haven't worked any jobs where I was exposed to asbestos or chemicals.",
+      "source_quote": "No, no, I haven't."
+    },
+    {
+      "id": "family_history_heart_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung conditions reported.",
+      "lay": "No, nobody in my family has heart or lung conditions.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Uncle had prostate cancer.",
+      "lay": "My uncle had prostate cancer.",
+      "source_quote": "Uhm, prostate cancer. My uncle had it."
+    }
+  ]
+}

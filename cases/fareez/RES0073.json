@@ -1,0 +1,367 @@
+{
+  "case_id": "RES0073",
+  "source_transcript": "data/fareez/transcripts/RES0073.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "bacterial sinusitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "grocery store worker"
+  },
+  "opening_line": "I've been feeling some symptoms over the last week.",
+  "facts": [
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose symptoms.",
+      "lay": "It first started with a runny nose.",
+      "source_quote": "It kind of first started with, like a runny nose."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose symptoms.",
+      "lay": "That was around like 5 days ago.",
+      "source_quote": "That was around like 5 days ago."
+    },
+    {
+      "id": "congestion_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nasal congestion symptoms.",
+      "lay": "Then it turned into just a lot of congestion.",
+      "source_quote": "Then it turned into just a lot of congestion."
+    },
+    {
+      "id": "congestion_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal congestion symptoms.",
+      "lay": "The congestion got really bad in the last three days.",
+      "source_quote": "Yeah, so just in the last three days when the congestion got really bad."
+    },
+    {
+      "id": "facial_pressure_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of facial pressure symptoms.",
+      "lay": "I've been feeling so much pressure around my nose and around my jaw.",
+      "source_quote": "And now over the last two days I've been just feeling so much pressure around my nose and around my jaw."
+    },
+    {
+      "id": "facial_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of facial pain symptoms.",
+      "lay": "I've been getting a lot of pain there as well.",
+      "source_quote": "And now over the last two days I've been just feeling so much pressure around my nose and around my jaw so I've been getting a lot of pain there as well."
+    },
+    {
+      "id": "nasal_discharge",
+      "category": "presenting complaint",
+      "clinical": "Presence of nasal discharge.",
+      "lay": "I'm still getting some discharge.",
+      "source_quote": "Yeah, I'm still getting some discharge."
+    },
+    {
+      "id": "post_nasal_drip",
+      "category": "presenting complaint",
+      "clinical": "Presence of post-nasal drip.",
+      "lay": "I feel like I'm getting some dripping at the back of my throat too, especially when I wake up.",
+      "source_quote": "I also feel like I'm getting some dripping at the back of my throat too, especially when I wake up."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge.",
+      "lay": "It's fairly clear and sometimes a bit white.",
+      "source_quote": "Uh, it's fairly clear and sometimes, like a bit white."
+    },
+    {
+      "id": "nasal_obstruction",
+      "category": "presenting complaint",
+      "clinical": "Presence of nasal obstruction.",
+      "lay": "I do have some obstruction.",
+      "source_quote": "So yeah, I do have some obstruction."
+    },
+    {
+      "id": "loss_of_smell_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of loss of smell.",
+      "lay": "I started losing the ability to smell.",
+      "source_quote": "Yeah, so just in the last three days when the congestion got really bad I started losing the ability to smell."
+    },
+    {
+      "id": "no_change_taste",
+      "category": "negatives",
+      "clinical": "No changes to sense of taste.",
+      "lay": "Taste is fine.",
+      "source_quote": "No, taste is fine."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough present.",
+      "lay": "No cough.",
+      "source_quote": "Uh, no. No cough or sore throat."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat present.",
+      "lay": "No sore throat.",
+      "source_quote": "Uh, no. No cough or sore throat."
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of facial pain.",
+      "lay": "Mainly over the cheeks, near the front of my teeth.",
+      "source_quote": "Yes, I would say mainly over the cheeks. It can kind of go near the front of my teeth as well."
+    },
+    {
+      "id": "no_teeth_grinding",
+      "category": "negatives",
+      "clinical": "No teeth grinding at night.",
+      "lay": "No nothing like that.",
+      "source_quote": "No nothing like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "I don't think I've had a fever.",
+      "source_quote": "I don't think I've had a fever."
+    },
+    {
+      "id": "brief_chills",
+      "category": "presenting complaint",
+      "clinical": "Presence of brief chills.",
+      "lay": "I did feel some chills over the last few days, but just very brief episodes.",
+      "source_quote": "I did feel some chills over the last few days, but just very brief episodes."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No weight loss.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing present.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "Not shortness of breath.",
+      "source_quote": "Uh, not shortness of breath."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain present.",
+      "lay": "No, no chest pain.",
+      "source_quote": "No, no chest pain."
+    },
+    {
+      "id": "no_lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea present.",
+      "lay": "No diarrhea.",
+      "source_quote": "No diarrhea."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle or joint aches reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "energy_level",
+      "category": "presenting complaint",
+      "clinical": "Energy level and fatigue status.",
+      "lay": "It's been mainly OK, just maybe sometimes difficult to get to sleep with all the congestion.",
+      "source_quote": "Uhm, it's been mainly OK, just maybe sometimes difficult to get to sleep with all the all the congestion."
+    },
+    {
+      "id": "eye_redness",
+      "category": "presenting complaint",
+      "clinical": "Presence of eye redness.",
+      "lay": "Maybe a little bit of redness.",
+      "source_quote": "Not discharge, but yeah, maybe a little bit of redness."
+    },
+    {
+      "id": "eye_itchiness",
+      "category": "presenting complaint",
+      "clinical": "Presence of eye itchiness.",
+      "lay": "They have been a bit itchy.",
+      "source_quote": "Uhm Yeah, a little bit. I would say they have been a bit itchy."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of dyslipidemia.",
+      "lay": "I have dyslipidemia.",
+      "source_quote": "Uh, just uhm, its called dyslipidemia."
+    },
+    {
+      "id": "medication_statin",
+      "category": "medication",
+      "clinical": "Taking statin medication for dyslipidemia.",
+      "lay": "Just like a Statin medication.",
+      "source_quote": "Just like a Statin medication."
+    },
+    {
+      "id": "no_other_medications",
+      "category": "negatives",
+      "clinical": "No other medications taken.",
+      "lay": "No, other than that I take multivitamins.",
+      "source_quote": "No, other than that I take multivitamins."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "Uh, no, not that I know."
+    },
+    {
+      "id": "no_seasonal_symptoms",
+      "category": "negatives",
+      "clinical": "No symptoms related to seasonal changes.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "previous_similar_episode",
+      "category": "past medical history",
+      "clinical": "History of similar symptoms two years ago.",
+      "lay": "I would say like once before. It happened like two years ago.",
+      "source_quote": "I have had this happen to me, Uh, I would say like once before. It happened like two years ago."
+    },
+    {
+      "id": "no_recent_hospitalizations",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations.",
+      "lay": "No hospitalizations.",
+      "source_quote": "No hospitalizations."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living alone in an apartment.",
+      "lay": "I'm currently living in an apartment by myself, just outside of London.",
+      "source_quote": "Yeah, so I'm currently living in an apartment by myself, just outside of London."
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts.",
+      "lay": "No, not that I know of.",
+      "source_quote": "Uh, no, not that I know of."
+    },
+    {
+      "id": "no_travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside the city.",
+      "lay": "No, I've tried to stay home, besides going to work.",
+      "source_quote": "No, I've tried to stay home, besides going to work."
+    },
+    {
+      "id": "no_coworkers_symptoms",
+      "category": "negatives",
+      "clinical": "No coworkers with symptoms.",
+      "lay": "No, we're pretty careful right now with the pandemic.",
+      "source_quote": "No, we're pretty careful right now with the pandemic."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No current smoking history.",
+      "lay": "No, I quit just a couple of years ago.",
+      "source_quote": "No, I quit just a couple of years ago."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use.",
+      "lay": "Just maybe like red wine a couple of times a week.",
+      "source_quote": "Just maybe like red wine a couple of times a week."
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "social history",
+      "clinical": "Occasional recreational drug use.",
+      "lay": "In a month, maybe once or twice, I smoke a joint.",
+      "source_quote": "Uh, just, in a month, maybe once or twice, I smoke a joint."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_family_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "No, no cancers.",
+      "source_quote": "Uh, no, no cancers."
+    }
+  ]
+}

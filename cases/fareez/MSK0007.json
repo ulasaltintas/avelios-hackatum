@@ -1,0 +1,395 @@
+{
+  "case_id": "MSK0007",
+  "source_transcript": "data/fareez/transcripts/MSK0007.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "medial epicondylitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "assembly line worker"
+  },
+  "opening_line": "I've had this pain in my left elbow for a couple of weeks now.",
+  "facts": [
+    {
+      "id": "left_elbow_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain in the left elbow for a duration of three months, worsening in the last three weeks.",
+      "lay": "I've had this pain in my left elbow for a couple of weeks now.",
+      "source_quote": "I've had this pain in my left elbow for a couple of weeks now and it's not getting any better so."
+    },
+    {
+      "id": "left_elbow_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located on the medial side of the left elbow.",
+      "lay": "It's on the medial side.",
+      "source_quote": "It's on the medial side."
+    },
+    {
+      "id": "left_elbow_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as achey but can be sharp.",
+      "lay": "It's usually achey, but it can be sharp.",
+      "source_quote": "It's usually achey, but it can be sharp."
+    },
+    {
+      "id": "left_elbow_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 5 out of 10.",
+      "lay": "I'd say about 5.",
+      "source_quote": "I'd say about 5."
+    },
+    {
+      "id": "left_elbow_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain has been getting worse over time.",
+      "lay": "The pain's been getting worse.",
+      "source_quote": "Oh the pains been getting worse."
+    },
+    {
+      "id": "left_elbow_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with elbow extension.",
+      "lay": "When I like extend my elbow out it gets worse.",
+      "source_quote": "I guess when I like extend my elbow out it gets worse."
+    },
+    {
+      "id": "no_previous_elbow_injury",
+      "category": "negatives",
+      "clinical": "No history of previous injury to the elbow.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No sensory changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pains_elsewhere",
+      "category": "negatives",
+      "clinical": "No joint pains reported elsewhere.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes to appetite reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "multivitamins",
+      "category": "medication",
+      "clinical": "Patient takes multivitamins.",
+      "lay": "I just take some multivitamins.",
+      "source_quote": "I just take some multivitamins."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to medications reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_fracture",
+      "category": "past medical history",
+      "clinical": "History of a fracture in the humerus bone on the right side.",
+      "lay": "I had a fracture when I was younger. It was in my humerus bone on the right side.",
+      "source_quote": "I I had a fracture when I was younger. It was in my humerus bone on the right side."
+    },
+    {
+      "id": "living_with_partner",
+      "category": "social history",
+      "clinical": "Patient lives with partner in an apartment.",
+      "lay": "I live with my partner of five years. We live in an apartment together.",
+      "source_quote": "I live with my partner of five years. We live in an apartment together."
+    },
+    {
+      "id": "working_currently",
+      "category": "social history",
+      "clinical": "Patient is currently employed.",
+      "lay": "I am.",
+      "source_quote": "I am."
+    },
+    {
+      "id": "occupation_assembly_line",
+      "category": "social history",
+      "clinical": "Patient works on an assembly line for Chrysler.",
+      "lay": "I work on the assembly line for Chrysler.",
+      "source_quote": "I work on the assembly line for Chrysler."
+    },
+    {
+      "id": "repetitive_tasks",
+      "category": "social history",
+      "clinical": "Patient performs repetitive tasks at work.",
+      "lay": "I do repetitive tasks at work.",
+      "source_quote": "I do."
+    },
+    {
+      "id": "pain_after_work",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient notices pain worsening after work shifts.",
+      "lay": "Yes, definitely.",
+      "source_quote": "Yes, definitely."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "I don't.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks a glass of wine every other day.",
+      "lay": "I'll have a glass of wine every other day.",
+      "source_quote": "I'll have a glass of wine every other day."
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "social history",
+      "clinical": "Patient smokes cannabis once a week.",
+      "lay": "I'll smoke a joint once a week.",
+      "source_quote": "I'll smoke a joint once a week."
+    },
+    {
+      "id": "no_family_history_heart_lung",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_history_musculoskeletal_neurological",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal or neurological diseases.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_history_autoimmune",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune diseases.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling_redness",
+      "category": "negatives",
+      "clinical": "No swelling or redness observed in the elbow.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_atrophy",
+      "category": "negatives",
+      "clinical": "No muscle atrophy observed in the forearm or upper arm.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_deformity",
+      "category": "negatives",
+      "clinical": "No joint deformity observed.",
+      "lay": "No, I don't see any of that.",
+      "source_quote": "No, I don't see any of that."
+    },
+    {
+      "id": "no_scars",
+      "category": "negatives",
+      "clinical": "No scars observed on the elbow.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pain_on_medial_elbow",
+      "category": "presenting complaint",
+      "clinical": "Pain felt when pressing on the medial part of the elbow.",
+      "lay": "I do.",
+      "source_quote": "I do."
+    },
+    {
+      "id": "pain_with_pronation",
+      "category": "presenting complaint",
+      "clinical": "Pain reported with pronation of the elbow.",
+      "lay": "With pronation it hurts.",
+      "source_quote": "With pronation it hurts."
+    },
+    {
+      "id": "pain_with_wrist_flexion",
+      "category": "presenting complaint",
+      "clinical": "Pain reported with resisted wrist flexion.",
+      "lay": "Wrist flexion yeah. That hurts too.",
+      "source_quote": "Wrist flexion yeah. That hurts too."
+    },
+    {
+      "id": "pain_with_passive_wrist_extension",
+      "category": "presenting complaint",
+      "clinical": "Pain reported with passive wrist extension.",
+      "lay": "Yes. That hurts too.",
+      "source_quote": "Yes. That hurts too."
+    }
+  ]
+}

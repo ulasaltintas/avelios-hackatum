@@ -1,0 +1,313 @@
+{
+  "case_id": "RES0200",
+  "source_transcript": "data/fareez/transcripts/RES0200.txt",
+  "dropped_facts": [
+    "no_recent_contact_with_sick_people"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling a bit short of breath and coughing a lot more lately.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath in the last few days.",
+      "lay": "I've just been really short of breath, even if I walk a little bit.",
+      "source_quote": "So that's just in the last few days."
+    },
+    {
+      "id": "cough_duration",
+      "category": "past medical history",
+      "clinical": "Chronic cough for approximately 10 years.",
+      "lay": "I've probably had a cough for the last 10 years.",
+      "source_quote": "Yeah I’ve probably had a cough for the last 10 years, I think."
+    },
+    {
+      "id": "cough_worsening_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over the last week.",
+      "lay": "I've been coughing a lot more over the last week.",
+      "source_quote": "Yeah, I've been coughing a lot more."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces yellow phlegm.",
+      "lay": "It's been more yellow in color.",
+      "source_quote": "but this past week it's been more yellow in color."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "I mean notice any blood.",
+      "source_quote": "No, I mean notice any blood."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs with exertion.",
+      "lay": "I just have to take a little bit of a breather, just start coughing.",
+      "source_quote": "Even just walking down the stairs from my bedroom to even the kitchen I just have to take a little bit of a breather, just start coughing."
+    },
+    {
+      "id": "shortness_of_breath_position",
+      "category": "negatives",
+      "clinical": "No shortness of breath when lying down.",
+      "lay": "No, not really, it's mainly just when I'm moving around and doing stuff.",
+      "source_quote": "Uhm no, not really, it's mainly just when I'm moving around and doing stuff."
+    },
+    {
+      "id": "no_orthopnea",
+      "category": "negatives",
+      "clinical": "No orthopnea or paroxysmal nocturnal dyspnea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "COPD_diagnosis_duration",
+      "category": "past medical history",
+      "clinical": "Diagnosed with COPD approximately five years ago.",
+      "lay": "I do have a COPD diagnosis which I was diagnosed with like a couple years ago, but this is this seems to be much worse.",
+      "source_quote": "I do have a COPD diagnosis which I was diagnosed with like a couple years ago."
+    },
+    {
+      "id": "puffer_usage",
+      "category": "medication",
+      "clinical": "Uses Ventolin and Spiriva for COPD management.",
+      "lay": "I'm on this one called Ventilin for the which I’ve been using a lot more recently just for relief and then, I'm on this other puffer thing. It's called spiriva.",
+      "source_quote": "So I'm on this one called Ventilin for the which I’ve been using a lot more recently just for relief and then, I'm on this other puffer thing. It's called spiriva."
+    },
+    {
+      "id": "ventolin_usage_frequency",
+      "category": "medication",
+      "clinical": "Used Ventolin approximately 10 times in the past week.",
+      "lay": "I've probably used Ventilin almost like 10 times this past week.",
+      "source_quote": "Uhm, Ventilin are probably used. Probably almost like 10 times this past week."
+    },
+    {
+      "id": "chest_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Experiences discomfort during coughing fits.",
+      "lay": "Just when I'm having like those coughing fits in with the breathing, I feel some discomfort, but that's it.",
+      "source_quote": "Uhm? Just when I'm having like those coughing fits in with the breathing, I feel some discomfort, but that's it."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_calf_pain",
+      "category": "negatives",
+      "clinical": "No calf pain after walking.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No, no, not that I know.",
+      "source_quote": "Uhm, No, no, not that I know."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in appetite.",
+      "lay": "No, not really. Eating about the same.",
+      "source_quote": "No, not really. Eating about the same."
+    },
+    {
+      "id": "no_urine_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose.",
+      "lay": "Uh, no. I don’t have that.",
+      "source_quote": "Uh, no. I don’t have that."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smell_taste_changes",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No, my weights been pretty steady.",
+      "source_quote": "No, my weights been pretty steady."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Experiences chills occasionally.",
+      "lay": "I've been feeling a bit chilly.",
+      "source_quote": "Uhm, maybe a few times this, like from that last couple days I've been feeling a bit chilly."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Has a history of high cholesterol.",
+      "lay": "I have a like high cholesterol.",
+      "source_quote": "Uhm. I I have a like high cholesterol."
+    },
+    {
+      "id": "no_blood_pressure_medication",
+      "category": "medication",
+      "clinical": "Stopped taking blood pressure medication.",
+      "lay": "I used to take blood pressure medications but I don't right now.",
+      "source_quote": "I I used to take blood pressure medications but I don't right now."
+    },
+    {
+      "id": "ventolin_usage",
+      "category": "medication",
+      "clinical": "Uses Ventolin for relief.",
+      "lay": "I've been using a lot more recently just for relief.",
+      "source_quote": "I've been using a lot more recently just for relief."
+    },
+    {
+      "id": "torvastatin",
+      "category": "medication",
+      "clinical": "Currently taking Torvastatin for cholesterol.",
+      "lay": "Just a Torva Staten.",
+      "source_quote": "Just a Torva Staten."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Up to date with immunizations including COVID-19 vaccine.",
+      "lay": "Yeah, not even a vaccine.",
+      "source_quote": "Yeah, not even a vaccine."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Uh, no, not that I know.",
+      "source_quote": "Uh, no, not that I know."
+    },
+    {
+      "id": "father_lung_cancer",
+      "category": "family history",
+      "clinical": "Father had lung cancer.",
+      "lay": "My father had lung cancer but he smoked a lot.",
+      "source_quote": "Uhm? My father had lung cancer but he smoked a lot."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Currently smokes half a pack a day.",
+      "lay": "Probably half a pack a day.",
+      "source_quote": "Probably half a pack a day."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol a couple of times a month.",
+      "lay": "Just probably maybe like a couple times a month.",
+      "source_quote": "Um just probably maybe like a couple times a month."
+    },
+    {
+      "id": "marital_status",
+      "category": "social history",
+      "clinical": "Currently married and lives with wife.",
+      "lay": "Yeah, I currently live with my wife, in an apartment.",
+      "source_quote": "Yeah, I currently live with my sorry, wife, in an apartment."
+    },
+    {
+      "id": "no_environmental_triggers",
+      "category": "negatives",
+      "clinical": "No known environmental triggers for symptoms.",
+      "lay": "No, nothing like that. We live in like a fairly new apartment.",
+      "source_quote": "No, nothing like that. We live in like a fairly new apartment."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No, just been on our house.",
+      "source_quote": "No, just been on our house."
+    }
+  ]
+}

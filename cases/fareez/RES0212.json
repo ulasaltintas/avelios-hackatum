@@ -1,0 +1,227 @@
+{
+  "case_id": "RES0212",
+  "source_transcript": "data/fareez/transcripts/RES0212.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've just had this cough that's been really bothering me.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough present for three months with recent worsening.",
+      "lay": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away.",
+      "source_quote": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away."
+    },
+    {
+      "id": "cough_worsening_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened in the last three days.",
+      "lay": "It's been really like gross and I've been coughing up this like gunk.",
+      "source_quote": "it's been really like gross and I've been coughing up this like gunk."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces greenish sputum.",
+      "lay": "It's kind of like greenish.",
+      "source_quote": "It's kind of like greenish."
+    },
+    {
+      "id": "cough_blood",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain, only mild pain when coughing.",
+      "lay": "Um no, like it kinda hurts when I cough now but not not like on its own.",
+      "source_quote": "Um no, like it kinda hurts when I cough now but not not like on its own."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No confirmed fever, but feels hot at night.",
+      "lay": "Uh I've been feeling like hot at night in the past couple days, uh but like I didn't actually take my temp.",
+      "source_quote": "Uh I've been feeling like hot at night in the past couple days, uh but like I didn't actually take my temp."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "Uh no, not that.",
+      "source_quote": "Uh no, not that."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No unexplained weight loss.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Normal appetite.",
+      "lay": "Uh yeah, like uh yeah it's like pretty normal.",
+      "source_quote": "Uh yeah, like uh yeah it's like pretty normal."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "Uh no, none of that.",
+      "source_quote": "Uh no, none of that."
+    },
+    {
+      "id": "stiff_neck",
+      "category": "negatives",
+      "clinical": "No stiff neck.",
+      "lay": "No, no I don't.",
+      "source_quote": "No, no I don't."
+    },
+    {
+      "id": "pain",
+      "category": "negatives",
+      "clinical": "No pain or tenderness reported.",
+      "lay": "I don't think so, no.",
+      "source_quote": "I don't think so, no."
+    },
+    {
+      "id": "tiredness",
+      "category": "presenting complaint",
+      "clinical": "Feeling tired due to cough disrupting sleep.",
+      "lay": "I'm just like tired.",
+      "source_quote": "I'm just like tired."
+    },
+    {
+      "id": "cough_wakes_night",
+      "category": "presenting complaint",
+      "clinical": "Cough wakes patient at night.",
+      "lay": "Yeah, like pretty well, for like the last, not like all three months, but probably the last month.",
+      "source_quote": "Yeah, like pretty well, for like the last, not like all three months, but probably the last month."
+    },
+    {
+      "id": "eczema",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "Uh just like eczema.",
+      "source_quote": "Uh just like eczema."
+    },
+    {
+      "id": "eczema_medication",
+      "category": "medication",
+      "clinical": "Uses moisturizing creams for eczema.",
+      "lay": "Just like moisturizing creams.",
+      "source_quote": "Just like moisturizing creams."
+    },
+    {
+      "id": "hospitalization",
+      "category": "negatives",
+      "clinical": "No history of hospitalization.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Possible cat allergy, not severe.",
+      "lay": "I think maybe um maybe cats because, I I don't have one, but sometimes I've noticed stuff.",
+      "source_quote": "I think maybe um maybe cats because, I I don't have one, but sometimes I've noticed stuff."
+    },
+    {
+      "id": "medications",
+      "category": "negatives",
+      "clinical": "Not currently taking any medications.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with a roommate in an apartment.",
+      "lay": "I live in an apartment with a roommate.",
+      "source_quote": "I live in an apartment with a roommate."
+    },
+    {
+      "id": "roommate_health",
+      "category": "negatives",
+      "clinical": "Roommate has not been sick recently.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes, occasional marijuana use.",
+      "lay": "No, like I don't um I don't smoke cigarettes like I sometimes sometimes smoke marijuana, but usually um usually it's like the vape.",
+      "source_quote": "No, like I don't um I don't smoke cigarettes like I sometimes sometimes smoke marijuana, but usually um usually it's like the vape."
+    },
+    {
+      "id": "substance_use_frequency",
+      "category": "social history",
+      "clinical": "Uses marijuana approximately once every two weeks.",
+      "lay": "Oh, like, maybe like once every like 2 weeks or something.",
+      "source_quote": "Oh, like, maybe like once every like 2 weeks or something."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, about once a week.",
+      "lay": "Maybe like one one night like on the weekend.",
+      "source_quote": "Maybe like one one night like on the weekend."
+    },
+    {
+      "id": "alcohol_quantity",
+      "category": "social history",
+      "clinical": "Drinks about 5 or 6 beers on drinking nights.",
+      "lay": "I don't know, maybe like 5 or 6 beers. I guess it just depends on the night.",
+      "source_quote": "I don't know, maybe like 5 or 6 beers. I guess it just depends on the night."
+    },
+    {
+      "id": "menstrual_period",
+      "category": "presenting complaint",
+      "clinical": "Last menstrual period was two weeks ago.",
+      "lay": "Maybe like 2 weeks ago?",
+      "source_quote": "Maybe like 2 weeks ago?"
+    },
+    {
+      "id": "sexual_activity",
+      "category": "social history",
+      "clinical": "Sexually active with boyfriend, uses condoms for contraception.",
+      "lay": "Uh yeah, just with my boyfriend.",
+      "source_quote": "Uh yeah, just with my boyfriend."
+    },
+    {
+      "id": "unprotected_sex",
+      "category": "negatives",
+      "clinical": "No unprotected sex in the last two weeks.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

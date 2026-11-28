@@ -87,6 +87,9 @@ RULES
 def random_real_case():
     """A random transcript-based case (every fact quote-checked); falls back to the hand-written case."""
     paths = list((ROOT / "cases" / "fareez").glob("*.json"))
+    if not paths:
+        print("WARNING: no cases in cases/fareez/ (run `git pull`, or python extract_cases.py). "
+              "Using the single demo patient, so every session will be the same.", file=sys.stderr)
     path = random.choice(paths) if paths else ROOT / "cases" / "asthma_daniel.json"
     return json.loads(path.read_text())
 

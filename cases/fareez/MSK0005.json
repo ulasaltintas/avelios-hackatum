@@ -1,0 +1,184 @@
+{
+  "case_id": "MSK0005",
+  "source_transcript": "data/fareez/transcripts/MSK0005.txt",
+  "dropped_facts": [
+    "elbow_pain_severity",
+    "elbow_pain_worsening",
+    "elbow_pain_preventing_tasks",
+    "elbow_pain_previous_occurrence",
+    "elbow_pain_no_weight_loss"
+  ],
+  "speaker": "patient",
+  "diagnosis": "lateral epicondylitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "Hi, I've had this pain on the outside of my right elbow.",
+  "facts": [
+    {
+      "id": "elbow_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of pain in the elbow several months ago.",
+      "lay": "I first started noticing it several months ago.",
+      "source_quote": "I've I've had this pain on the outside of my uh right elbow now it's it I first started knowing, noticing it several months ago."
+    },
+    {
+      "id": "elbow_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of pain has increased recently.",
+      "lay": "Recently it's just been more painful.",
+      "source_quote": "but recently it's just been more painful."
+    },
+    {
+      "id": "elbow_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is described as achy and sometimes sharp.",
+      "lay": "It's achy and then sometimes depending on the movement it can get sharp as well.",
+      "source_quote": "Uh it's um kind of uh, well, it's achy and then sometimes depending on the movement it can get, it can be sharp as well."
+    },
+    {
+      "id": "elbow_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with wrist movements and lifting heavy objects.",
+      "lay": "It's mostly the movements at my wrist, if I'm bending my wrist down, I can feel it, or if I'm having to pick things up or hold heavy objects at work.",
+      "source_quote": "Um, so like, really it's mostly the movements at my wrist, if I'm bending my wrist down, uh I can I can feel it, or um if I'm having to pick things up or hold heavy objects at work."
+    },
+    {
+      "id": "elbow_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Pain relief noted with rest and ibuprofen.",
+      "lay": "If I'm just resting the elbow it makes it better, and I've tried things like ibuprofen which has helped with the pain.",
+      "source_quote": "Um yeah, if I, really if I'm just resting the elbow um it makes it better, and I've tried uh things like ibuprofen um which has helped with the pain."
+    },
+    {
+      "id": "elbow_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the lateral aspect of the right elbow.",
+      "lay": "I kinda just feel it right over that one spot.",
+      "source_quote": "Uh no, I kinda just feel it right over that that one spot."
+    },
+    {
+      "id": "elbow_pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain noted.",
+      "lay": "No, I kinda just feel it right over that that one spot.",
+      "source_quote": "Uh no, I kinda just feel it right over that that one spot."
+    },
+    {
+      "id": "elbow_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling in the arm.",
+      "lay": "No, no, no numbness or tingling.",
+      "source_quote": "No, no, no numbness or tingling."
+    },
+    {
+      "id": "elbow_swelling",
+      "category": "negatives",
+      "clinical": "No swelling or redness observed in the elbow.",
+      "lay": "Uh no, I don't.",
+      "source_quote": "Uh no, I don't."
+    },
+    {
+      "id": "elbow_symptoms_other_joints",
+      "category": "negatives",
+      "clinical": "No other joint or muscle pain reported.",
+      "lay": "No, it's just right there on the outside of my right elbow.",
+      "source_quote": "No, it's just right there on the outside of my right elbow."
+    },
+    {
+      "id": "elbow_pain_treatment_topical",
+      "category": "presenting complaint",
+      "clinical": "Topical treatments tried with some relief.",
+      "lay": "I tried some stuff that you can get at the drugstore and it did help take the edge off a little bit.",
+      "source_quote": "Uh I did, I yeah, I tried some um some stuff that you can get at the um drugstore and it did help take the edge off a little bit."
+    },
+    {
+      "id": "elbow_full_range_motion",
+      "category": "presenting complaint",
+      "clinical": "Full range of motion in the right arm and hand.",
+      "lay": "I have full range of motion of both the elbow and hand.",
+      "source_quote": "I am, yeah, I I have full range of motion of both the elbow and uh hand."
+    },
+    {
+      "id": "elbow_pain_impact_on_work",
+      "category": "presenting complaint",
+      "clinical": "Pain is starting to become an issue at work.",
+      "lay": "It is starting to become an issue um yeah, with my job.",
+      "source_quote": "but um it is starting to become an issue um yeah, with my job."
+    },
+    {
+      "id": "elbow_pain_no_fever",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No, I haven't had any fevers or chills.",
+      "source_quote": "No, I haven't had any fevers or chills."
+    },
+    {
+      "id": "elbow_pain_no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No, my energy's been good.",
+      "source_quote": "No, my energy's been good."
+    },
+    {
+      "id": "elbow_pain_no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Uh no allergies.",
+      "source_quote": "Uh no allergies."
+    },
+    {
+      "id": "elbow_pain_no_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken, only OTC pain relievers.",
+      "lay": "Um no, I've just been taking uh Tylenol and Advil um for the pain.",
+      "source_quote": "Um no, I've just been taking uh Tylenol and Advil um for the pain."
+    },
+    {
+      "id": "elbow_pain_no_previous_surgeries",
+      "category": "past medical history",
+      "clinical": "No significant past medical history except for a C-section.",
+      "lay": "I had a surgery for um a C-section for uh my, my son, um but that's that's it.",
+      "source_quote": "I had a surgery for um a C-section for uh my, my son, um but that's that's it."
+    },
+    {
+      "id": "elbow_pain_no_family_history",
+      "category": "family history",
+      "clinical": "No family history of skeletal or muscular issues.",
+      "lay": "Um no, nothing like that in the family.",
+      "source_quote": "Um no, nothing like that in the family."
+    },
+    {
+      "id": "elbow_pain_no_smoking",
+      "category": "negatives",
+      "clinical": "No history of smoking.",
+      "lay": "Uh no, I haven't smoked before.",
+      "source_quote": "Uh no, I haven't smoked before."
+    },
+    {
+      "id": "elbow_pain_no_marijuana",
+      "category": "negatives",
+      "clinical": "No history of marijuana use.",
+      "lay": "No, I I don't use that.",
+      "source_quote": "No, I I don't use that."
+    },
+    {
+      "id": "elbow_pain_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use noted.",
+      "lay": "I'll have a glass of wine every once in awhile, but maybe just one, one a week.",
+      "source_quote": "Um uh yeah, I'll have a glass of wine every once in awhile, but maybe just one, one a week."
+    },
+    {
+      "id": "elbow_pain_no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "Uh nope, I've been at home.",
+      "source_quote": "Uh nope, I've been at home."
+    }
+  ]
+}

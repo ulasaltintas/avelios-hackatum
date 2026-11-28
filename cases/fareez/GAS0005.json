@@ -1,0 +1,286 @@
+{
+  "case_id": "GAS0005",
+  "source_transcript": "data/fareez/transcripts/GAS0005.txt",
+  "dropped_facts": [
+    "vomiting_duration",
+    "diarrhea_onset"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "James",
+    "age": "6 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My son has been having a stomach ache.",
+  "facts": [
+    {
+      "id": "stomach_ache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal pain.",
+      "lay": "It started around like I would say 3 days ago.",
+      "source_quote": "so it started around like I would say 3 days ago"
+    },
+    {
+      "id": "vomiting_count",
+      "category": "presenting complaint",
+      "clinical": "Total number of vomiting episodes.",
+      "lay": "In total he's vomited six times.",
+      "source_quote": "he's vomited in total six times over the last two days"
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "Yesterday he also developed a fever.",
+      "source_quote": "yesterday he also developed a fever as well"
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measured temperature during fever.",
+      "lay": "I managed to measure it and it was 38.3 degrees Celsius.",
+      "source_quote": "I managed to measure it and it was 38.3 degrees Celsius."
+    },
+    {
+      "id": "vomiting_character",
+      "category": "presenting complaint",
+      "clinical": "Character of vomit.",
+      "lay": "The first day it was just like he puked up the things that he had eaten, but yesterday it was mainly just yellowish material.",
+      "source_quote": "the first day it was just like he puked up the things that he had eaten, but yesterday it was it was mainly just like uh just yellowish material"
+    },
+    {
+      "id": "vomiting_trigger",
+      "category": "presenting complaint",
+      "clinical": "Trigger for initial vomiting episode.",
+      "lay": "Two days ago it was after lunch when he first vomited.",
+      "source_quote": "two days ago it was it was after after lunch when he first vomited"
+    },
+    {
+      "id": "diarrhea_count",
+      "category": "presenting complaint",
+      "clinical": "Total number of diarrhea episodes.",
+      "lay": "He's had to go probably around like six or seven times.",
+      "source_quote": "he's had to go probably even just in the last day, probably around like six or seven times"
+    },
+    {
+      "id": "diarrhea_character",
+      "category": "presenting complaint",
+      "clinical": "Character of diarrhea.",
+      "lay": "It's definitely just very very watery.",
+      "source_quote": "It's definitely just very very watery."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Behavioral change due to illness.",
+      "lay": "He was a bit just irritable and just not himself.",
+      "source_quote": "at first with the stomach pain he was a bit just irritable and just not himself"
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased sleepiness due to illness.",
+      "lay": "He's been very quiet and just kind of sleeping pretty much the whole day.",
+      "source_quote": "especially yesterday with the fever just been very quiet and just kind of sleeping pretty much the whole day"
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Presence of chills during fever.",
+      "lay": "He was definitely having chills.",
+      "source_quote": "he was still feeling cold so, yeah, definitely was having chills."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Absence of headache.",
+      "lay": "He hasn't complained of any headaches at all.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "Absence of ear pain.",
+      "lay": "Not that he's mentioned to me.",
+      "source_quote": "No, not that he's mentioned to me."
+    },
+    {
+      "id": "no_eye_pain",
+      "category": "negatives",
+      "clinical": "Absence of eye pain.",
+      "lay": "Not that he's mentioned to me.",
+      "source_quote": "No, not that he's mentioned to me."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "Absence of eye redness.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_taste",
+      "category": "negatives",
+      "clinical": "Absence of loss of taste.",
+      "lay": "Not that he has mentioned to me now.",
+      "source_quote": "Uh no, not that he has mentioned to me now."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No, not really.",
+      "source_quote": "Uh, no, not really."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "Absence of urinary problems.",
+      "lay": "No, that's been OK.",
+      "source_quote": "No, that's been OK."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "Absence of skin changes.",
+      "lay": "No, not really, no.",
+      "source_quote": "Uh, no, not not really, no."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "Absence of muscle aches.",
+      "lay": "No, no he hasn't mentioned anything like that.",
+      "source_quote": "No, no he hasn't mentioned anything like that."
+    },
+    {
+      "id": "no_joint_pains",
+      "category": "negatives",
+      "clinical": "Absence of joint pains.",
+      "lay": "No, no he hasn't mentioned anything like that.",
+      "source_quote": "No, no he hasn't mentioned anything like that."
+    },
+    {
+      "id": "no_previous_medical_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions.",
+      "lay": "No nothing like that.",
+      "source_quote": "No nothing like that."
+    },
+    {
+      "id": "no_previous_hospitalizations",
+      "category": "negatives",
+      "clinical": "No previous hospitalizations.",
+      "lay": "No, not at all.",
+      "source_quote": "No, not at all."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are current.",
+      "lay": "Immunizations all up to date.",
+      "source_quote": "Yeah, immunizations all up to date."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Not anything that we know of yet.",
+      "source_quote": "Uh, no, uh, not not anything that we know of yet."
+    },
+    {
+      "id": "normal_birth_history",
+      "category": "past medical history",
+      "clinical": "Normal birth history with no complications.",
+      "lay": "It was a normal vaginal delivery, no issues.",
+      "source_quote": "No, so it was a normal vaginal delivery, uh no issues."
+    },
+    {
+      "id": "birth_weight",
+      "category": "past medical history",
+      "clinical": "Birth weight was within normal range.",
+      "lay": "I think he was probably around 3 kilograms.",
+      "source_quote": "I think he was probably around 3 kilograms."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Living situation with family.",
+      "lay": "He's living with myself, his mother, and my husband, and he has two older siblings.",
+      "source_quote": "he's living with myself, his mother and, and then my husband, and he has two older siblings."
+    },
+    {
+      "id": "no_recent_illness_in_family",
+      "category": "negatives",
+      "clinical": "No recent illness in the household.",
+      "lay": "No, no one has been sick recently.",
+      "source_quote": "Uh no, no one has been sick recently."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No, we've been at home.",
+      "source_quote": "No, we've been, we've been at home."
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "negatives",
+      "clinical": "No smoking in the household.",
+      "lay": "No, no, we don't smoke.",
+      "source_quote": "No, no, we don't smoke."
+    },
+    {
+      "id": "no_pets",
+      "category": "negatives",
+      "clinical": "No pets in the household.",
+      "lay": "Nope, no pets.",
+      "source_quote": "Nope, no pets."
+    },
+    {
+      "id": "no_family_history_of_bowel_disease",
+      "category": "negatives",
+      "clinical": "No family history of bowel diseases.",
+      "lay": "No, no, uh no history of any kind of bowel diseases.",
+      "source_quote": "No, no, uh no history of any kind of bowel diseases."
+    },
+    {
+      "id": "no_family_history_of_congenital_disease",
+      "category": "negatives",
+      "clinical": "No family history of congenital diseases.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_family_history_of_heart_or_lung_problems",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung problems.",
+      "lay": "No, nothing diagnosed yet, no.",
+      "source_quote": "Uh, we are getting the 10 year old tested for just uh, asthma."
+    }
+  ]
+}

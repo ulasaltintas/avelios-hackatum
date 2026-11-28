@@ -1,0 +1,402 @@
+{
+  "case_id": "RES0021",
+  "source_transcript": "data/fareez/transcripts/RES0021.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": null,
+    "gender": "female",
+    "occupation": "secretary"
+  },
+  "opening_line": "I've been feeling a little hot for the past two days.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever",
+      "lay": "I've been feeling a little hot for the past two days.",
+      "source_quote": "I've been feeling a little hot for the past two days."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever",
+      "lay": "This started two days ago.",
+      "source_quote": "Ah yes, two days ago."
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Elevated temperature",
+      "lay": "I just feel really, really hot.",
+      "source_quote": "I just kind of put my hand on my forehead and I just feel really, really hot."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough",
+      "lay": "I've had this awful cough.",
+      "source_quote": "I've had this awful cough."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough",
+      "lay": "I've been hacking for the past two days.",
+      "source_quote": "I've been hacking for the past two days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough",
+      "lay": "It's a dry cough and it's awful.",
+      "source_quote": "It's it's a dry cough and it's awful."
+    },
+    {
+      "id": "fatigue_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fatigue",
+      "lay": "I've just been feeling so tired.",
+      "source_quote": "I've just been feeling so tired."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fatigue",
+      "lay": "I would normally have no issues doing.",
+      "source_quote": "It seems like I can't do normally would be. I would normally have no issues doing."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "Absence of hemoptysis",
+      "lay": "I don't have anything any other symptoms besides those.",
+      "source_quote": "No blood and no definitely no sputum."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "Absence of sputum",
+      "lay": "I don't have anything any other symptoms besides those.",
+      "source_quote": "No blood and no definitely no sputum."
+    },
+    {
+      "id": "no_recent_infection",
+      "category": "negatives",
+      "clinical": "Absence of recent viral illness",
+      "lay": "No, no not not recently.",
+      "source_quote": "No, no not not recently."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches",
+      "lay": "Oh headaches? No, no.",
+      "source_quote": "Oh headaches? No, no."
+    },
+    {
+      "id": "no_eye_ear_symptoms",
+      "category": "negatives",
+      "clinical": "Absence of eye or ear symptoms",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "Absence of loss of taste or smell",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of runny nose or sore throat",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain",
+      "lay": "Nope, no chest pain.",
+      "source_quote": "Nope, no chest pain."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath",
+      "lay": "Nope, no.",
+      "source_quote": "Nope, no."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Absence of wheezing",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "Absence of racing heart",
+      "lay": "Ah no.",
+      "source_quote": "Ah no."
+    },
+    {
+      "id": "no_fainting_spells",
+      "category": "negatives",
+      "clinical": "Absence of fainting spells",
+      "lay": "Um nope, no.",
+      "source_quote": "Um nope, no."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness",
+      "lay": "Oh no no dizziness either.",
+      "source_quote": "Oh no no dizziness either."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea or constipation",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Absence of abdominal pain",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_painful_urination",
+      "category": "negatives",
+      "clinical": "Absence of painful urination",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills_rigors",
+      "category": "negatives",
+      "clinical": "Absence of chills or rigors",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss",
+      "lay": "None.",
+      "source_quote": "None."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "Absence of skin changes",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_joint_pain",
+      "category": "negatives",
+      "clinical": "Absence of muscle or joint pain",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "rheumatoid_arthritis",
+      "category": "past medical history",
+      "clinical": "Diagnosis of rheumatoid arthritis",
+      "lay": "I have rheumatoid arthritis.",
+      "source_quote": "Mmm, I have rheumatoid arthritis."
+    },
+    {
+      "id": "dmard_medication",
+      "category": "medication",
+      "clinical": "Taking DMARD for rheumatoid arthritis",
+      "lay": "They put me on some sort of DMARD.",
+      "source_quote": "Um, yeah, you know they put me on some sort of DMARD."
+    },
+    {
+      "id": "iron_supplement",
+      "category": "medication",
+      "clinical": "Taking iron supplement",
+      "lay": "I take iron and vitamin D, as well as biotin.",
+      "source_quote": "I take iron and vitamin D, as well as biotin."
+    },
+    {
+      "id": "vitamin_d_supplement",
+      "category": "medication",
+      "clinical": "Taking vitamin D supplement",
+      "lay": "I take iron and vitamin D, as well as biotin.",
+      "source_quote": "I take iron and vitamin D, as well as biotin."
+    },
+    {
+      "id": "biotin_supplement",
+      "category": "medication",
+      "clinical": "Taking biotin supplement",
+      "lay": "I take iron and vitamin D, as well as biotin.",
+      "source_quote": "I take iron and vitamin D, as well as biotin."
+    },
+    {
+      "id": "low_iron_history",
+      "category": "past medical history",
+      "clinical": "History of low iron levels",
+      "lay": "At one point or another they said my iron levels were low.",
+      "source_quote": "Uhh at one point or another they said my iron levels were low, but it went back to being normal."
+    },
+    {
+      "id": "living_with_children",
+      "category": "social history",
+      "clinical": "Living situation with children",
+      "lay": "I live with two of my children.",
+      "source_quote": "I live with two of my children."
+    },
+    {
+      "id": "children_ages",
+      "category": "social history",
+      "clinical": "Ages of children",
+      "lay": "They are five and three.",
+      "source_quote": "They are five and three."
+    },
+    {
+      "id": "living_with_boyfriend",
+      "category": "social history",
+      "clinical": "Living with boyfriend",
+      "lay": "I live with my new boyfriend.",
+      "source_quote": "as well as my new boyfriend."
+    },
+    {
+      "id": "no_pregnancy_complications",
+      "category": "past medical history",
+      "clinical": "No complications in pregnancies",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_safety_concerns",
+      "category": "social history",
+      "clinical": "No safety concerns in the home",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking_history",
+      "category": "social history",
+      "clinical": "Quit smoking cigarettes",
+      "lay": "I used to. I quit five years ago.",
+      "source_quote": "I used to. I quit five years ago."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_illness_in_household",
+      "category": "negatives",
+      "clinical": "No recent illness in household",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "children_in_daycare",
+      "category": "social history",
+      "clinical": "Children are in daycare",
+      "lay": "They are in daycare, yeah.",
+      "source_quote": "They are in daycare, yeah."
+    },
+    {
+      "id": "no_sick_children_in_daycare",
+      "category": "negatives",
+      "clinical": "No sick children in daycare",
+      "lay": "No, I checked no one's been sick.",
+      "source_quote": "No, I checked no one's been sick."
+    },
+    {
+      "id": "no_sick_office",
+      "category": "negatives",
+      "clinical": "No sick individuals in the office",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_heart_condition",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_lung_condition",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_pancreatic_cancer",
+      "category": "family history",
+      "clinical": "Family history of pancreatic cancer",
+      "lay": "One of my aunts had pancreatic cancer.",
+      "source_quote": "Um, one of my aunts had pancreatic cancer."
+    },
+    {
+      "id": "no_family_breast_cancer",
+      "category": "negatives",
+      "clinical": "No family history of breast cancer",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_ovarian_colon_cancer",
+      "category": "negatives",
+      "clinical": "No family history of ovarian or colon cancer",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "past medical history",
+      "clinical": "No prior surgeries",
+      "lay": "No. No priors.",
+      "source_quote": "No. No priors."
+    }
+  ]
+}

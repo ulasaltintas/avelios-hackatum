@@ -1,0 +1,332 @@
+{
+  "case_id": "RES0059",
+  "source_transcript": "data/fareez/transcripts/RES0059.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "36 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Oh, not too great I've had this cough the last few days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is three days.",
+      "lay": "I've had this cough for three days.",
+      "source_quote": "I think 3 three days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No, no sputum.",
+      "source_quote": "No sputum."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, no wheezing.",
+      "source_quote": "No, no wheezing."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurred after running.",
+      "lay": "I was a bit more short of breath than I would usually be.",
+      "source_quote": "Now I ran to catch the bus yesterday and I was a bit more short of breath than I would usually be."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot, indicating possible fever.",
+      "lay": "I've felt hot yes.",
+      "source_quote": "I've felt hot yes."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "throat_pain",
+      "category": "presenting complaint",
+      "clinical": "Sore throat reported.",
+      "lay": "My throat's been a little sore.",
+      "source_quote": "Yeah, my throat's been a little sore, but I thought it was maybe just because I was coughing so much."
+    },
+    {
+      "id": "no_difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "No issues with swallowing food.",
+      "lay": "No problems swallowing food.",
+      "source_quote": "Umm, no problems swallowing food."
+    },
+    {
+      "id": "smell_changes",
+      "category": "presenting complaint",
+      "clinical": "Changes in smell reported.",
+      "lay": "I haven't really been able to smell these last few days.",
+      "source_quote": "I haven't really been able to smell these last few days."
+    },
+    {
+      "id": "no_hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes in hearing reported.",
+      "lay": "No changes there.",
+      "source_quote": "No changes there."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain reported.",
+      "lay": "No ear pain, no.",
+      "source_quote": "No ear pain, no."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "Nothing recently.",
+      "source_quote": "Umm, I got glasses last year but nothing recently."
+    },
+    {
+      "id": "no_eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain or discharge reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats or chills reported.",
+      "lay": "Nothing like that.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No weight loss, no.",
+      "source_quote": "No weight loss, no."
+    },
+    {
+      "id": "bowel_movements_regular",
+      "category": "negatives",
+      "clinical": "Bowel movements are regular.",
+      "lay": "Everything's been regular there.",
+      "source_quote": "No, everything's been regular there."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No diarrhea, no constipation, and I haven't noticed any blood.",
+      "source_quote": "No diarrhea, no constipation, and I haven't noticed any blood."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No constipation.",
+      "source_quote": "No constipation."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported.",
+      "lay": "I haven't noticed any blood.",
+      "source_quote": "I haven't noticed any blood."
+    },
+    {
+      "id": "no_urine_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling achy and weak.",
+      "lay": "I guess achy and weak.",
+      "source_quote": "I felt pretty, uh, well, yeah, I guess achy and weak."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches started around the same time as cough.",
+      "lay": "Yeah, I would say it started around the same time.",
+      "source_quote": "Yeah, I would say it started around the same time."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting_spells",
+      "category": "negatives",
+      "clinical": "No fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "I haven't noticed any rashes.",
+      "source_quote": "I haven't noticed any rashes."
+    },
+    {
+      "id": "no_previous_illness",
+      "category": "past medical history",
+      "clinical": "Patient has not been sick for several years.",
+      "lay": "I haven't been sick for several years now.",
+      "source_quote": "I haven't been sick for several years now."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel to areas with illness reported.",
+      "lay": "I haven't heard of anybody being sick.",
+      "source_quote": "I haven't heard of anybody being sick."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I've been told I had high cholesterol before.",
+      "source_quote": "I've been told I had high cholesterol before."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications currently taken except multivitamin.",
+      "lay": "I just take a multivitamin.",
+      "source_quote": "I just take a multivitamin."
+    },
+    {
+      "id": "occasional_tylenol_use",
+      "category": "medication",
+      "clinical": "Occasional use of Tylenol or Ibuprofen for headaches.",
+      "lay": "I'll use my Tylenol or Ibuprofen or Advil I guess if I get the occasional headache.",
+      "source_quote": "I'll use my Tylenol or Ibuprofen or Advil I guess if I get the occasional headache."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "allergies",
+      "clinical": "Patient has seasonal allergies.",
+      "lay": "Just usually like in the springtime.",
+      "source_quote": "Umm, no, just usually like in the springtime."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "Yeah I get the flu shot every year.",
+      "source_quote": "Yeah I get the flu shot every year."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "Nobody's had a heart attack or, uh, no lung conditions either.",
+      "source_quote": "Nobody's had a heart attack or, uh, no lung conditions either."
+    },
+    {
+      "id": "no_family_cancers",
+      "category": "family history",
+      "clinical": "No family history of cancers reported.",
+      "lay": "None, I can't think of any.",
+      "source_quote": "Umm, none, I can't think of any."
+    },
+    {
+      "id": "cannabis_use",
+      "category": "social history",
+      "clinical": "Patient smokes cannabis occasionally.",
+      "lay": "I smoke cannabis every once in awhile.",
+      "source_quote": "I just I smoke cannabis every once in awhile."
+    },
+    {
+      "id": "cannabis_frequency",
+      "category": "social history",
+      "clinical": "Patient smokes cannabis on weekends.",
+      "lay": "I enjoy it on the weekends.",
+      "source_quote": "Um, I would say maybe, I enjoy it on the weekends."
+    },
+    {
+      "id": "no_cigarette_smoking",
+      "category": "negatives",
+      "clinical": "No cigarette smoking reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No other recreational drugs reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol on weekends.",
+      "lay": "I'll have like two or three beers on the weekend.",
+      "source_quote": "Umm, I do, yeah, I'll have like two or three beers on the weekend."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Patient lives in a single-family home with family.",
+      "lay": "I live there with my wife and three kids.",
+      "source_quote": "Yeah, it's a single family home. I live there with my wife and three kids."
+    },
+    {
+      "id": "no_concerns_with_living_arrangements",
+      "category": "negatives",
+      "clinical": "No concerns with living arrangements reported.",
+      "lay": "Actually last year we had most of the carpets taken out, so not anymore.",
+      "source_quote": "Actually last year we had most of the carpets taken out, so not anymore."
+    },
+    {
+      "id": "concern_about_covid",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient is worried about COVID-19.",
+      "lay": "I was just really worried that this could be COVID.",
+      "source_quote": "Yeah, I was just really worried that this could be COVID."
+    }
+  ]
+}

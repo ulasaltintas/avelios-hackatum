@@ -1,0 +1,269 @@
+{
+  "case_id": "RES0089",
+  "source_transcript": "data/fareez/transcripts/RES0089.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling very short of breath for the past two weeks.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "It started two weeks ago.",
+      "source_quote": "Yeah, it started two weeks ago."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath.",
+      "lay": "I've been feeling very short of breath for the past two weeks.",
+      "source_quote": "I've been feeling very short of breath for the past, uh, two weeks."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "I started coughing more about three weeks ago.",
+      "source_quote": "The same amount of time, it started about, maybe three weeks ago, I started coughing more."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough.",
+      "lay": "I've been coughing for about three weeks.",
+      "source_quote": "The same amount of time, it started about, maybe three weeks ago, I started coughing more."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's definitely a wet cough.",
+      "source_quote": "It's definitely wet."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum.",
+      "lay": "My phlegm looks green.",
+      "source_quote": "My phlegm looks green."
+    },
+    {
+      "id": "sputum_color_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of green sputum.",
+      "lay": "It's been like that for the past two weeks.",
+      "source_quote": "It's been like that for the past two weeks."
+    },
+    {
+      "id": "cough_constancy",
+      "category": "presenting complaint",
+      "clinical": "Constancy of cough.",
+      "lay": "It's pretty constant now.",
+      "source_quote": "It's pretty constant now."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Amount of sputum produced.",
+      "lay": "I'm bringing up about two palms of sputum in a day.",
+      "source_quote": "I'm bringing up about, I'd say it would fill like two, two of my palms, like the inside of my palm."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath with exertion.",
+      "lay": "It's more with exertion, but even at rest, I'm coughing and feeling short of breath.",
+      "source_quote": "its, uh, ok, its more with exertion, but right now even at rest, I'm coughing and feeling short of breath."
+    },
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Presence of chest tightness.",
+      "lay": "Yeah, some chest tightness.",
+      "source_quote": "Uh, yeah, some chest tightness."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain.",
+      "lay": "It's a tightness in my chest and it feels throbbing or achy.",
+      "source_quote": "Uhm, I would say it's a, uh, it's a tightness in my chest. And it feels, I guess throbbing or achy?"
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain.",
+      "lay": "It just stays in my chest.",
+      "source_quote": "Uh, it just stays in my chest."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Presence of wheezing.",
+      "lay": "Yeah, some wheezing.",
+      "source_quote": "Uhm, some wheezing, yeah."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "Yeah, I feel fatigued.",
+      "source_quote": "Yeah, I feel fatigued."
+    },
+    {
+      "id": "shortness_of_breath_lying_down",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath when lying down.",
+      "lay": "When I'm laying down sometimes I feel more short of breath than usual.",
+      "source_quote": "yeah when I'm laying down sometimes I feel more short of breath than usual."
+    },
+    {
+      "id": "previous_hospitalization",
+      "category": "past medical history",
+      "clinical": "Previous hospitalization for shortness of breath.",
+      "lay": "I was hospitalized two years ago for shortness of breath and some low oxygen.",
+      "source_quote": "I was hospitalised two years ago for shortness of breath and some low oxygen."
+    },
+    {
+      "id": "copd_diagnosis",
+      "category": "past medical history",
+      "clinical": "Diagnosis of COPD.",
+      "lay": "I got diagnosed with COPD about seven years ago.",
+      "source_quote": "COPD I've been, I got diagnosed about seven years ago."
+    },
+    {
+      "id": "chf_diagnosis",
+      "category": "past medical history",
+      "clinical": "Diagnosis of congestive heart failure.",
+      "lay": "I got diagnosed with CHF about two years ago.",
+      "source_quote": "CHF about two years ago."
+    },
+    {
+      "id": "leg_swelling",
+      "category": "presenting complaint",
+      "clinical": "Presence of swelling in legs.",
+      "lay": "Some swelling in my legs, yeah.",
+      "source_quote": "Some swelling in, some swelling in my legs, yeah?"
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, no fevers.",
+      "source_quote": "No, no fevers."
+    },
+    {
+      "id": "no_coughing_up_blood",
+      "category": "negatives",
+      "clinical": "No coughing up blood reported.",
+      "lay": "Uhm no not that, no blood.",
+      "source_quote": "Uhm no not that, no blood."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "Uhm, no nothing like that.",
+      "source_quote": "Uhm, no nothing like that."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "Uhm, no nothing like that.",
+      "source_quote": "Uhm, no nothing like that."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_increased_sweating",
+      "category": "negatives",
+      "clinical": "No increased sweating reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_heart_racing",
+      "category": "negatives",
+      "clinical": "No heart racing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_appetite_change",
+      "category": "negatives",
+      "clinical": "No change in appetite reported.",
+      "lay": "No, no change in appetite.",
+      "source_quote": "No, no change in appetite."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Uh, no. No, not recently.",
+      "source_quote": "Uh, no. No, not recently."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Stopped smoking two years ago.",
+      "lay": "I stopped smoking two years ago.",
+      "source_quote": "No, I stopped smoking two years ago."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol once a week.",
+      "lay": "I drink maybe once a week.",
+      "source_quote": "I drink some alcohol. I drink maybe once a week."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Smokes marijuana about once a week.",
+      "lay": "I smoke about a joint a week.",
+      "source_quote": "I smoke about a joint a week."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Currently taking multiple medications including ACE inhibitor and puffers.",
+      "lay": "I'm on an ACE inhibitor, Spironolactone, and I have some puffers for my COPD.",
+      "source_quote": "Yeah I'm on, uh, an ACE inhibitor, I'm on, uh, Spironolactone, uhm, I'm on, I have some puffers for my COPD."
+    },
+    {
+      "id": "medication_adherence",
+      "category": "medication",
+      "clinical": "Adheres to medication regimen.",
+      "lay": "Yeah, I've been taking all my medications.",
+      "source_quote": "Yeah, I've been taking all my medications."
+    }
+  ]
+}

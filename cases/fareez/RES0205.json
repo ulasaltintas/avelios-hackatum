@@ -1,0 +1,213 @@
+{
+  "case_id": "RES0205",
+  "source_transcript": "data/fareez/transcripts/RES0205.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": "clerk at the hospital"
+  },
+  "opening_line": "I've had this cough for the past two weeks and it just doesn't go.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is two weeks.",
+      "lay": "I've had this cough for the past two weeks.",
+      "source_quote": "I've had this cough for the past two weeks and it just doesn't go."
+    },
+    {
+      "id": "cough_duration_previous",
+      "category": "past medical history",
+      "clinical": "Previous coughs typically last about one week.",
+      "lay": "I usually get a cold once a year or so, but the cough doesn't last this long.",
+      "source_quote": "I usually get a cold once a year or so. But the cough doesn't last this long, like it's usually over in a week or week and a half or so."
+    },
+    {
+      "id": "cough_character_initial",
+      "category": "presenting complaint",
+      "clinical": "Initial cough was productive with mucus.",
+      "lay": "There was some mucus earlier on, but now it's a dry cough.",
+      "source_quote": "There was some mucus um earlier on, but now it's it's all, it’s a dry cough."
+    },
+    {
+      "id": "cough_character_current",
+      "category": "presenting complaint",
+      "clinical": "Current cough is dry.",
+      "lay": "Now it's a dry cough.",
+      "source_quote": "Now, it's dry."
+    },
+    {
+      "id": "cough_mucus_duration",
+      "category": "presenting complaint",
+      "clinical": "Mucus production lasted for four to five days.",
+      "lay": "For the first four or five days there was this like whitish clear kind of mucus that was coming up.",
+      "source_quote": "Yeah, so maybe for the first four or five days there was this like whitish clear kind of mucus that was coming up."
+    },
+    {
+      "id": "cough_intensity",
+      "category": "presenting complaint",
+      "clinical": "Cough intensity has remained the same over the last two weeks.",
+      "lay": "Kind of the same, I would say.",
+      "source_quote": "Kind of the same, I would say."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing frequency is a couple of times an hour.",
+      "lay": "It's hard for me to quantify, maybe a couple of times an hour, maybe three or four times an hour or so.",
+      "source_quote": "It's hard for me to quantify, maybe a couple of times an hour, maybe three or four times an hour or so."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough is spontaneous with no identifiable triggers.",
+      "lay": "It’s kinda spontaneous. Can't really think of anything.",
+      "source_quote": "It’s kinda, spontaneous um. Can't really think of anything."
+    },
+    {
+      "id": "difficulty_breathing",
+      "category": "negatives",
+      "clinical": "No difficulty breathing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Sore throat was present initially for two to three days.",
+      "lay": "I did initially for the first two or three days and then that got better.",
+      "source_quote": "Um I did initially um for the first two or three days and then that got better."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Runny nose was present initially but resolved within a few days.",
+      "lay": "I did initially yeah, I have like had all those flu symptoms for the first couple of days, but the cough just kinda stayed.",
+      "source_quote": "I did initially yeah, I have like had all those flu symptoms for the first couple of days, but the cough just kinda stayed."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported, but some soreness after coughing.",
+      "lay": "No, but I guess like sometimes when I'm coughing too much my chest hurts a little bit.",
+      "source_quote": "No, but I guess like sometimes when I'm coughing too much my chest hurts a little bit."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "social history",
+      "clinical": "Works at a hospital and wears PPE, minimizing contact with sick individuals.",
+      "lay": "I work at the hospital, but I'm wearing PPE all the time, and I'm very careful so.",
+      "source_quote": "I work at the hospital, but. Um I'm wearing PPE all the time, and I'm very careful so."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside of the province.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "respiratory_problems_history",
+      "category": "negatives",
+      "clinical": "No past respiratory problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chronic_conditions",
+      "category": "past medical history",
+      "clinical": "Has acid reflux and anxiety.",
+      "lay": "I’ve got acid reflux and uh, I also have anxiety.",
+      "source_quote": "I’ve got acid reflux and uh, I also have anxiety."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Used to take medication for anxiety two to three years ago, currently not taking any.",
+      "lay": "I used to take something for anxiety two three years ago.",
+      "source_quote": "I used to take something for anxiety two three years ago."
+    },
+    {
+      "id": "reflux_management",
+      "category": "medication",
+      "clinical": "Manages acid reflux by avoiding trigger foods.",
+      "lay": "I'm just trying to avoid the foods that make things worse for me and I feel like that's helped me quite a bit.",
+      "source_quote": "I'm just trying to avoid the foods that make things worse for me and I feel like that's helped me quite a bit."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Has hay fever as an allergy.",
+      "lay": "Just hay fever.",
+      "source_quote": "Just hay fever."
+    },
+    {
+      "id": "family_history_respiratory",
+      "category": "negatives",
+      "clinical": "No family history of respiratory problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Lives with partner.",
+      "lay": "I live with my partner.",
+      "source_quote": "I live with my partner."
+    },
+    {
+      "id": "children_pets",
+      "category": "negatives",
+      "clinical": "No children or pets living with them.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke.",
+      "lay": "I don’t, no.",
+      "source_quote": "I don’t, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, primarily on Christmas.",
+      "lay": "Occasionally. On Christmas.",
+      "source_quote": "Um occasionally. On Christmas."
+    },
+    {
+      "id": "substance_use",
+      "category": "negatives",
+      "clinical": "No use of other substances reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

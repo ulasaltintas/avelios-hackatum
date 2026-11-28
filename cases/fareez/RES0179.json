@@ -1,0 +1,290 @@
+{
+  "case_id": "RES0179",
+  "source_transcript": "data/fareez/transcripts/RES0179.txt",
+  "dropped_facts": [
+    "weight_loss_amount",
+    "weight_loss_duration",
+    "cough_onset",
+    "chest_pain_severity",
+    "appetite_normal",
+    "a_fib"
+  ],
+  "speaker": "patient",
+  "diagnosis": "lung cancer",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've had this cough for the last six months.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting six months.",
+      "lay": "I've had this cough. It's been going on now for like last six months or so.",
+      "source_quote": "P: Uh, I've had this cough. It's been going on now for like last six months or so and been losing some weight as well."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "It's been dry.",
+      "source_quote": "P: Uhm, it's been it's been dry."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsening over the last six months.",
+      "lay": "The shortness of breath has been getting a bit worse over the last six months.",
+      "source_quote": "P: Uhm, I have, yeah the shortness of breath has been like similarly getting a bit worse over the last, over the last six months."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Dull, aching chest pain on the right side.",
+      "lay": "I've had this kind of like dull kind of aching pain on the right side of my chest.",
+      "source_quote": "P: Uh, yeah, I've had this kind of like dull kind of aching pain that, that I've had kind of work just on the right side of my chest."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Chest pain located on the right side.",
+      "lay": "More kind of on the right side.",
+      "source_quote": "P: More kind of on the right side."
+    },
+    {
+      "id": "chest_pain_persistent",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is always present.",
+      "lay": "It's always there.",
+      "source_quote": "P: It's always there."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood or sputum production.",
+      "lay": "No, no blood or sputum.",
+      "source_quote": "P: Uh no, no blood or sputum."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheezing.",
+      "source_quote": "P: No wheezing."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "Nothing like that.",
+      "source_quote": "P: Nothing like that."
+    },
+    {
+      "id": "no_calf_pain",
+      "category": "negatives",
+      "clinical": "No calf pain when walking.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "Not really, no.",
+      "source_quote": "P: Not really, no."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_smell_taste_changes",
+      "category": "negatives",
+      "clinical": "Normal sense of smell and taste.",
+      "lay": "That's been normal.",
+      "source_quote": "P: That's been normal."
+    },
+    {
+      "id": "no_runny_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No diarrhea.",
+      "source_quote": "P: No diarrhea."
+    },
+    {
+      "id": "no_constipation_blood_stool",
+      "category": "negatives",
+      "clinical": "No constipation or blood in stool.",
+      "lay": "No constipation and no blood in the stool.",
+      "source_quote": "P: No constipation and no blood in the stool."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "urinary_changes",
+      "category": "negatives",
+      "clinical": "No significant changes in urination.",
+      "lay": "No, I mean sometimes I can have a harder time to go because I have large prostate, but I mean that's been OK.",
+      "source_quote": "P: No, I mean sometimes I can have a, I mean harder time to go 'cause as an old guy have large prostate I think they said, but I mean that's been OK."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "P: No headaches."
+    },
+    {
+      "id": "no_numbness_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No numbness or tingling.",
+      "source_quote": "P: No numbness or tingling."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "joint_pain",
+      "category": "presenting complaint",
+      "clinical": "Occasional knee pain attributed to arthritis.",
+      "lay": "Sometimes my knees will hurt, but I think that's just arthritis.",
+      "source_quote": "P: I mean sometimes I can get so like my knees will hurt, but I think that's just arthritis."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "Uh, yeah like high blood pressure.",
+      "source_quote": "P: Uh, yeah like high blood pressure."
+    },
+    {
+      "id": "no_copd",
+      "category": "negatives",
+      "clinical": "No diagnosis of COPD.",
+      "lay": "No, I I I was tested for that with the like the breathing test, I did blow into tube but yeah, they said that I didn't have it.",
+      "source_quote": "P: No, I I I was tested for that with the like the breathing test, I did blow into tube but yeah, they said that I didn't have it."
+    },
+    {
+      "id": "stress_test_normal",
+      "category": "past medical history",
+      "clinical": "Normal stress test results a year ago.",
+      "lay": "I had a stress test about a year ago and the results of that were normal.",
+      "source_quote": "P: Uh, yeah actually, I had a stress test about a year ago and it the results of that were, were normal."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Taking medication for high blood pressure and atrial fibrillation.",
+      "lay": "Yeah, I take one for high blood pressure and I think a beta blocker as well for that like the heart rate and uh, a-fib.",
+      "source_quote": "P: Yeah, I take one for high blood pressure and I think a beta blocker as well for that like the heart rate and uh, a-fib."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Immunizations are up to date.",
+      "lay": "I am yeah.",
+      "source_quote": "P: I am yeah."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Uh, no allergies.",
+      "source_quote": "P: Uh, no allergies."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer.",
+      "lay": "I think like my uncle had lung cancer and I think I've had a couple of family members who had lung cancer actually, but they've all been smokers.",
+      "source_quote": "P: Uhm, I think like my uncle had lung cancer and it, and I think I've had a couple of member family members about who had lung cancer actually, but they've well, they've all been smokers."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes about a pack per day for approximately 60 years.",
+      "lay": "I smoke about a pack per day and I guess probably even smoking now for, I mean, I guess like 60 years almost, maybe longer.",
+      "source_quote": "P: I smoke about a pack per day and I guess probably even smoking now for, I mean, I, I guess like 60 years almost, maybe longer."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks one to two beers daily.",
+      "lay": "Probably one or two beers every day.",
+      "source_quote": "P: Probably one or two beers every day."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with wife in a townhouse.",
+      "lay": "I live with my wife in a townhouse.",
+      "source_quote": "P: Yeah, so I live with my wife in a in a townhouse."
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "No pets in the household.",
+      "lay": "No pets.",
+      "source_quote": "P: No pets."
+    },
+    {
+      "id": "no_recent_contact_sick",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "No, I don't think so.",
+      "source_quote": "P: No, I don't think so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Has not traveled recently.",
+      "lay": "I've been at home.",
+      "source_quote": "P: I've been, uh, yeah we've been at been at home."
+    }
+  ]
+}

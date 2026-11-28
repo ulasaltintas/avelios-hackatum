@@ -1,0 +1,311 @@
+{
+  "case_id": "RES0049",
+  "source_transcript": "data/fareez/transcripts/RES0049.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been having a cough that's been getting worse.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 7 days ago.",
+      "lay": "My cough started about a week ago.",
+      "source_quote": "I, I've been having just over the last week my cough that's been getting worse."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for 7 days.",
+      "lay": "It's been getting worse over the last week.",
+      "source_quote": "I've been having just over the last week my cough that's been getting worse."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever occurred intermittently over the last week.",
+      "lay": "I've had a fever at least three times in the last week.",
+      "source_quote": "I think I've had a fever at least three times in the last week."
+    },
+    {
+      "id": "loss_of_taste_onset",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste started yesterday.",
+      "lay": "I started having a loss of taste just yesterday.",
+      "source_quote": "I started having a loss of taste and smell so that got me really worried."
+    },
+    {
+      "id": "loss_of_smell_onset",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell started yesterday evening.",
+      "lay": "I kind of lost my smell around the evening yesterday.",
+      "source_quote": "I kind of lost around the evening."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is primarily dry and harsh.",
+      "lay": "It's mainly a dry cough, like I'm not bringing anything up.",
+      "source_quote": "I would just say it's like kind of harsh at times, but mainly it's a dry cough."
+    },
+    {
+      "id": "cough_constancy",
+      "category": "presenting complaint",
+      "clinical": "Cough has been constant since onset.",
+      "lay": "Yeah, it's been pretty constant.",
+      "source_quote": "Yeah, it's been pretty constant."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "negatives",
+      "clinical": "No identified triggers for cough.",
+      "lay": "I don't think there are any triggers.",
+      "source_quote": "I don't think there are any triggers."
+    },
+    {
+      "id": "sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No, I'm not bringing anything up.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "Not really, no.",
+      "source_quote": "Um, not really, no."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue reported in the last few days.",
+      "lay": "I have been a bit tired in the last few days.",
+      "source_quote": "I have been a bit tired in the last few days."
+    },
+    {
+      "id": "runny_nose",
+      "category": "past medical history",
+      "clinical": "Runny nose earlier in the week, now subsided.",
+      "lay": "I did have a runny nose earlier this week, but that's kind of subsided.",
+      "source_quote": "I did have a runny nose earlier this week, but that's kind of subsided."
+    },
+    {
+      "id": "tylenol_use",
+      "category": "medication",
+      "clinical": "Taking Tylenol cold for 4 days before sleep.",
+      "lay": "I've been taking Tylenol cold for four days just before going to sleep.",
+      "source_quote": "I've been taking Tylenol, the Tylenol cold so I don't know if that helped."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes in hearing reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "heart_racing",
+      "category": "negatives",
+      "clinical": "No heart racing reported.",
+      "lay": "Uh no, not really.",
+      "source_quote": "Uh no, not really."
+    },
+    {
+      "id": "limb_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in limbs reported.",
+      "lay": "Uh, no, I don't think so.",
+      "source_quote": "Uh, no, I don't think so."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No, not that I can tell.",
+      "source_quote": "No, not that I can tell."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits reported.",
+      "lay": "Oh no, not really.",
+      "source_quote": "Oh no, not really."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "presenting complaint",
+      "clinical": "Slight changes in appetite due to loss of taste and smell.",
+      "lay": "Just maybe in like a little bit with the loss of smell and taste, the food is not really the same.",
+      "source_quote": "Just maybe in like a little bit with the loss of smell and taste, the food is not really the same in the last day."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urine_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine reported.",
+      "lay": "No, I've been peeing alright.",
+      "source_quote": "No, I've been peeing alright."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of asthma as a child, well-controlled for over a decade.",
+      "lay": "I had asthma as a kid, but like I haven't had to use the puffers for more than a decade.",
+      "source_quote": "I had asthma as a kid, but like I haven't had to use the puffers for more than a decade."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries or hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "current_medications",
+      "category": "medication",
+      "clinical": "Currently taking Tylenol cold, no other medications.",
+      "lay": "Currently just the other thing, Tylenol cold, but other than that no other medications.",
+      "source_quote": "Currently just the other thing, Tylenol cold, but other than that no other medications."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to foods or medications.",
+      "lay": "I don't know of any allergies to any foods or medications.",
+      "source_quote": "I don't know of any allergies to any foods or medications."
+    },
+    {
+      "id": "immunizations",
+      "category": "social history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yeah, they're all up to date.",
+      "source_quote": "Yeah, they're all up to date."
+    },
+    {
+      "id": "family_history_heart",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 58.",
+      "lay": "My father did recently have a heart attack at age of 58.",
+      "source_quote": "My father did recently have a heart attack at age of 58."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer reported.",
+      "lay": "Um, no, I don't think so.",
+      "source_quote": "Um, no, I don't think so."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes approximately one pack per day for 10 years.",
+      "lay": "Yeah, I do smoke probably a pack a day.",
+      "source_quote": "Uh, yeah, yeah I do."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "No, no, I've never tried marijuana.",
+      "source_quote": "No, no, I've never tried marijuana."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No other recreational drug use reported.",
+      "lay": "No, um, besides alcohol, nothing else.",
+      "source_quote": "No, um, besides alcohol, nothing else."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol a few times a week, typically a couple of beers.",
+      "lay": "I'd probably say like a few times a week when there's a game on, I just grab a couple of beers.",
+      "source_quote": "I'd probably say like a few times a week when there's a game on."
+    },
+    {
+      "id": "residence",
+      "category": "social history",
+      "clinical": "Lives just outside of London with wife and daughter.",
+      "lay": "I just live just outside of London with my wife and daughter in a small townhouse.",
+      "source_quote": "Yes, I just live just outside of London with my wife and daughter in a small townhouse."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No one else at home is sick.",
+      "lay": "No, I I've kind of stayed away once I noticed some symptoms.",
+      "source_quote": "No. I I've kind of stayed away once I noticed some symptoms."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, umm, I haven't really traveled.",
+      "source_quote": "No, umm, I haven't really traveled."
+    }
+  ]
+}

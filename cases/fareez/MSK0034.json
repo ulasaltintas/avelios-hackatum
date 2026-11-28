@@ -1,0 +1,244 @@
+{
+  "case_id": "MSK0034",
+  "source_transcript": "data/fareez/transcripts/MSK0034.txt",
+  "dropped_facts": [
+    "hip_pain_onset",
+    "school_performance"
+  ],
+  "speaker": "patient",
+  "diagnosis": "slipped capital femoral epiphysis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": null,
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I'm having this pain in my right hip and groin area.",
+  "facts": [
+    {
+      "id": "hip_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain started after a fall yesterday.",
+      "lay": "It just started after.",
+      "source_quote": "It just started after."
+    },
+    {
+      "id": "fall_date",
+      "category": "presenting complaint",
+      "clinical": "The fall occurred yesterday.",
+      "lay": "Yesterday.",
+      "source_quote": "Yesterday."
+    },
+    {
+      "id": "fall_surface",
+      "category": "presenting complaint",
+      "clinical": "The fall occurred on a flat grass surface.",
+      "lay": "I just fell on the grass, like it was a flat surface.",
+      "source_quote": "I just fell on the grass, like it was a flat surface."
+    },
+    {
+      "id": "weight_bearing_difficulty",
+      "category": "presenting complaint",
+      "clinical": "Difficulty bearing weight on the right leg.",
+      "lay": "It's painful for me to bear any weight on my right leg.",
+      "source_quote": "it's painful for me to bear any weight on my right leg."
+    },
+    {
+      "id": "limping",
+      "category": "presenting complaint",
+      "clinical": "Patient is limping after the fall.",
+      "lay": "I'm still limping.",
+      "source_quote": "I'm still limping."
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located on the side of the hip and in the groin area.",
+      "lay": "It's like on the side of my hip as well as like in the groin area.",
+      "source_quote": "It's like on the side of my hip as well as like in the groin area."
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "The pain is described as sharp.",
+      "lay": "It's pretty sharp.",
+      "source_quote": "It's pretty sharp."
+    },
+    {
+      "id": "pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated as 8 out of 10.",
+      "lay": "I would say like an 8.",
+      "source_quote": "How would say like an 8."
+    },
+    {
+      "id": "pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain to other parts of the body.",
+      "lay": "No, just stays in that area.",
+      "source_quote": "No, just stays in that area."
+    },
+    {
+      "id": "numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "Um noo."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported, slight swelling noted.",
+      "lay": "No, it doesn't seem to be red. Maybe some slight swelling.",
+      "source_quote": "Maybe some slight swelling."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath or chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No pain in other joints reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weakness",
+      "category": "negatives",
+      "clinical": "No weakness in upper or lower legs reported.",
+      "lay": "No, not that I can tell no.",
+      "source_quote": "No, not that I can tell no."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "I've been pretty healthy otherwise.",
+      "source_quote": "I've been pretty healthy otherwise."
+    },
+    {
+      "id": "daily_medications",
+      "category": "negatives",
+      "clinical": "No daily medications taken.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "immunizations",
+      "category": "negatives",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yep, they should be.",
+      "source_quote": "Yep, they should be."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pregnancy_complications",
+      "category": "negatives",
+      "clinical": "No complications during pregnancy reported.",
+      "lay": "No complications.",
+      "source_quote": "No complications."
+    },
+    {
+      "id": "birth_complications",
+      "category": "negatives",
+      "clinical": "No complications after birth reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "delivery_type",
+      "category": "negatives",
+      "clinical": "Vaginal delivery reported.",
+      "lay": "It was a vaginal delivery.",
+      "source_quote": "It was a vaginal delivery."
+    },
+    {
+      "id": "instruments_used",
+      "category": "negatives",
+      "clinical": "No instruments used during delivery reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "growth_development_issues",
+      "category": "negatives",
+      "clinical": "No growth or developmental issues reported.",
+      "lay": "I hit all my milestones and otherwise, doing pretty well on par with my peers in terms of milestones.",
+      "source_quote": "I hit all my milestones and otherwise, doing pretty well on par with my peers in terms of milestones."
+    },
+    {
+      "id": "family_history_musculoskeletal_conditions",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal or rheumatologic conditions reported.",
+      "lay": "Uhm no, nothing like that in my family.",
+      "source_quote": "Uhm no, nothing like that in my family."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Patient lives with both parents and a younger sister.",
+      "lay": "I live with both my parents as well as my 7 year old sister.",
+      "source_quote": "I live with both my parents as well as my 7 year old sister."
+    },
+    {
+      "id": "substance_use",
+      "category": "negatives",
+      "clinical": "No use of alcohol, recreational drugs, or cigarettes reported.",
+      "lay": "We haven't.",
+      "source_quote": "we haven't."
+    },
+    {
+      "id": "sexual_activity",
+      "category": "negatives",
+      "clinical": "Patient is not sexually active.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight",
+      "category": "social history",
+      "clinical": "Patient weighs approximately 130 pounds.",
+      "lay": "I weigh about 130 pounds.",
+      "source_quote": "I weigh about um 130 pounds."
+    },
+    {
+      "id": "height",
+      "category": "social history",
+      "clinical": "Patient is approximately 4'8\" tall.",
+      "lay": "I'm about 4'8\".",
+      "source_quote": "I'm about 4'8\"."
+    }
+  ]
+}

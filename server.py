@@ -7,6 +7,7 @@ import json
 import os
 import queue
 import random
+import sys
 import threading
 
 from fastapi import FastAPI, HTTPException
@@ -33,6 +34,9 @@ sessions: dict[str, dict] = {}
 
 def load_cases():
     cases = [json.loads(p.read_text()) for p in sorted((ROOT / "cases" / "fareez").glob("*.json"))]
+    if not cases:
+        print("WARNING: no cases in cases/fareez/ (run `git pull`, or python extract_cases.py). "
+              "Using the single demo patient, so every session will be the same.", file=sys.stderr)
     return cases or [json.loads((ROOT / "cases" / "asthma_daniel.json").read_text())]
 
 

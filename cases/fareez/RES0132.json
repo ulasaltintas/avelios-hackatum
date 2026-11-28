@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0132",
+  "source_transcript": "data/fareez/transcripts/RES0132.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": null,
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been coughing nonstop for the past three days and feeling short of breath.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough lasting for three days.",
+      "lay": "I've been coughing nonstop for the past three days.",
+      "source_quote": "I have been coughing nonstop for the past three days."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started today.",
+      "lay": "Today I have been feeling very short of breath.",
+      "source_quote": "today I have been feeling very short of breath."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "negatives",
+      "clinical": "No identifiable triggers for the cough.",
+      "lay": "I can't think of anything that triggered it.",
+      "source_quote": "No, nothing that I can think of."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is worsening.",
+      "lay": "It seems like it's getting worse.",
+      "source_quote": "it seems like it's getting worse."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is yellow.",
+      "lay": "Yes, it's yellow.",
+      "source_quote": "Um yes, it's yellow."
+    },
+    {
+      "id": "sputum_blood",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, no blood.",
+      "source_quote": "No, no blood."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "negatives",
+      "clinical": "No shortness of breath on exertion prior to this episode.",
+      "lay": "No, no.",
+      "source_quote": "Um no, no."
+    },
+    {
+      "id": "shortness_of_breath_lying_flat",
+      "category": "negatives",
+      "clinical": "No shortness of breath when lying flat.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "Um, no, not that I've noticed."
+    },
+    {
+      "id": "wheeze",
+      "category": "presenting complaint",
+      "clinical": "Experiencing some wheezing.",
+      "lay": "A little bit, yeah.",
+      "source_quote": "A little bit, yeah."
+    },
+    {
+      "id": "infectious_symptoms",
+      "category": "negatives",
+      "clinical": "No infectious-like symptoms such as red eyes, runny nose, or sore throat.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "Nope, nothing like that.",
+      "source_quote": "Nope, nothing like that."
+    },
+    {
+      "id": "lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "heart_racing",
+      "category": "negatives",
+      "clinical": "No racing heart or palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_change",
+      "category": "negatives",
+      "clinical": "Weight has been stable.",
+      "lay": "It's been pretty stable.",
+      "source_quote": "Uh no, it's been pretty stable."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain.",
+      "lay": "No.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "confusion_memory_changes",
+      "category": "negatives",
+      "clinical": "No confusion or changes in memory.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or sense of smell.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Diagnosed with diabetes, high blood pressure, and high cholesterol.",
+      "lay": "I have diabetes, I have high blood pressure and I have high cholesterol.",
+      "source_quote": "Um, I have diabetes, I have high blood pressure and I have high cholesterol."
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "Taking ramipril, rosuvastatin, and insulin.",
+      "lay": "I am on ramipril for the high blood pressure, rosuvastatin for the cholesterol, and insulin for the diabetes.",
+      "source_quote": "I am on ramipril for the high blood pressure, rosuvastatin for the cholesterol, and insulin for the diabetes."
+    },
+    {
+      "id": "copd_history",
+      "category": "past medical history",
+      "clinical": "Diagnosed with COPD five years ago.",
+      "lay": "I was diagnosed with COPD about five years back.",
+      "source_quote": "I was diagnosed with COPD about five years back."
+    },
+    {
+      "id": "gallbladder_removal",
+      "category": "past medical history",
+      "clinical": "Had gallbladder removed.",
+      "lay": "I had my gallbladder removed when I was in my 50s.",
+      "source_quote": "I had my Gallbladder removed when I was in my 50s."
+    },
+    {
+      "id": "hip_fracture",
+      "category": "past medical history",
+      "clinical": "Had a hip fracture three years ago.",
+      "lay": "I had a hip fracture three years ago.",
+      "source_quote": "I had a hip fracture three years ago."
+    },
+    {
+      "id": "mobility",
+      "category": "negatives",
+      "clinical": "Mobility is generally good, with occasional hip issues.",
+      "lay": "My hips still give me some issues once in awhile, but for the most part, it's been okay.",
+      "source_quote": "My hips still give me some issues once in awhile, but um, for the most part, it's been okay."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment on the first floor.",
+      "lay": "I live by myself in an apartment on the 1st floor.",
+      "source_quote": "I live by myself in an apartment on the 1st floor."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Quit smoking two years ago after smoking for over 40 years.",
+      "lay": "I quit two years ago.",
+      "source_quote": "Uh no, I quit two years ago."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, about every other day.",
+      "lay": "I drink once in a while. Like maybe every other day, I'll have a glass of wine.",
+      "source_quote": "I drink once in a while. Like maybe every other day, I'll have a glass of wine."
+    },
+    {
+      "id": "recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent contacts with sick individuals.",
+      "lay": "No.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside the city.",
+      "lay": "Not recently, no.",
+      "source_quote": "Um, not recently, no."
+    },
+    {
+      "id": "dust_chemical_exposure",
+      "category": "social history",
+      "clinical": "Lives in an old building, potential exposure to dust.",
+      "lay": "I live in an old building so maybe.",
+      "source_quote": "Um, I live in an old building so maybe."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Currently retired.",
+      "lay": "I'm retired.",
+      "source_quote": "I'm retired."
+    },
+    {
+      "id": "previous_occupation",
+      "category": "social history",
+      "clinical": "Worked on the assembly line for Chrysler.",
+      "lay": "I used to work on the assembly line for Chrysler.",
+      "source_quote": "I used to work uh, on the assembly line for Chrysler."
+    },
+    {
+      "id": "family_history_lung",
+      "category": "family history",
+      "clinical": "Mother had lung cancer at age 50.",
+      "lay": "My mom had lung cancer when she was 50.",
+      "source_quote": "Um, my mom had lung cancer when she was 50."
+    },
+    {
+      "id": "family_history_diabetes_hypertension_cholesterol",
+      "category": "family history",
+      "clinical": "Family history of diabetes, hypertension, and high cholesterol.",
+      "lay": "All the diabetes, hypertension and high cholesterol runs on my father's side of the family.",
+      "source_quote": "like, all the, like diabetes, hypertension and high cholesterol runs on my, ran on my father's side of the family."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 49.",
+      "lay": "My father had a heart attack when he was 49.",
+      "source_quote": "Uh, yeah, so my father had a heart attack when he was 49."
+    },
+    {
+      "id": "family_history_stroke",
+      "category": "negatives",
+      "clinical": "Uncertain family history of stroke.",
+      "lay": "I'm not too sure about.",
+      "source_quote": "Uh, stroke I'm not too sure about."
+    }
+  ]
+}
