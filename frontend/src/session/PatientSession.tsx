@@ -450,58 +450,67 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
       </main>
       )}
 
-      <form onSubmit={onSubmit} className="border-t border-white/10">
-        <div className="mx-auto flex max-w-3xl gap-2 px-4 py-4 sm:px-8">
-          <button
-            type="button"
-            onPointerDown={(e) => {
-              e.preventDefault()
-              talk.down()
-            }}
-            onPointerUp={talk.up}
-            onPointerLeave={() => listening && talk.up()}
-            disabled={!session || ended || busy}
-            aria-label="Hold to talk"
-            title="Hold to talk"
-            className={`grid h-12 w-12 shrink-0 place-items-center rounded-full border transition disabled:opacity-40 ${
-              listening
-                ? 'border-mint bg-mint text-navy-950 shadow-[0_0_0_6px_rgb(29_233_182/0.2)]'
-                : 'border-white/15 bg-navy-900/80 text-white/80 hover:border-mint/60'
-            }`}
-          >
-            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
-              <rect x="9" y="3" width="6" height="11" rx="3" />
-              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" strokeLinecap="round" />
-            </svg>
-          </button>
-          <input
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            placeholder={
-              !session
-                ? 'Waiting for patient…'
-                : ended
-                  ? 'Consultation ended'
-                  : listening
-                    ? 'Listening… let go to send'
-                    : messages.length === 0
-                      ? 'Say hello to the patient…'
-                      : 'Ask the patient a question…'
-            }
-            disabled={!session || ended}
-            autoFocus
-            className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
-          />
-          <button
-            type="submit"
-            disabled={!session || busy || ended || !input.trim()}
-            className="rounded-full bg-mint px-6 py-3 font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
-          >
-            Send
-          </button>
-        </div>
+      {/* Orb view is voice only: the orb (or Space) replaces the mic button and the text box. */}
+      <form onSubmit={onSubmit} className={view === 'chat' ? 'border-t border-white/10' : ''}>
+        {view === 'chat' && (
+          <div className="mx-auto flex max-w-3xl gap-2 px-4 py-4 sm:px-8">
+            <button
+              type="button"
+              onPointerDown={(e) => {
+                e.preventDefault()
+                talk.down()
+              }}
+              onPointerUp={talk.up}
+              onPointerLeave={() => listening && talk.up()}
+              disabled={!session || ended || busy}
+              aria-label="Hold to talk"
+              title="Hold to talk"
+              className={`grid h-12 w-12 shrink-0 place-items-center rounded-full border transition disabled:opacity-40 ${
+                listening
+                  ? 'border-mint bg-mint text-navy-950 shadow-[0_0_0_6px_rgb(29_233_182/0.2)]'
+                  : 'border-white/15 bg-navy-900/80 text-white/80 hover:border-mint/60'
+              }`}
+            >
+              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
+                <rect x="9" y="3" width="6" height="11" rx="3" />
+                <path d="M5 11a7 7 0 0 0 14 0M12 18v3" strokeLinecap="round" />
+              </svg>
+            </button>
+            <input
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              placeholder={
+                !session
+                  ? 'Waiting for patient…'
+                  : ended
+                    ? 'Consultation ended'
+                    : listening
+                      ? 'Listening… let go to send'
+                      : messages.length === 0
+                        ? 'Say hello to the patient…'
+                        : 'Ask the patient a question…'
+              }
+              disabled={!session || ended}
+              autoFocus
+              className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
+            />
+            <button
+              type="submit"
+              disabled={!session || busy || ended || !input.trim()}
+              className="rounded-full bg-mint px-6 py-3 font-semibold text-navy-950 transition hover:bg-mint-soft disabled:opacity-40"
+            >
+              Send
+            </button>
+          </div>
+        )}
         {session && !ended && messages.length > 1 && (
-          <div className="mx-auto -mt-2 max-w-3xl px-4 pb-3 text-right sm:px-8">
+          <div
+            className={
+              view === 'chat'
+                ? 'mx-auto -mt-2 max-w-3xl px-4 pb-3 text-right sm:px-8'
+                : 'mx-auto max-w-3xl px-4 pt-2 pb-6 text-center sm:px-8'
+            }
+          >
             <button
               type="button"
               onClick={finish}
