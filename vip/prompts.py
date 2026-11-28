@@ -106,10 +106,13 @@ def allowed_sounds(case: dict, persona: dict) -> list[str]:
 
 
 def sounds_block(case: dict, persona: dict) -> str:
-    return (f"SOUNDS\nYou can make ONE of these sounds just before a reply: {', '.join(allowed_sounds(case, persona))}.\n"
+    sounds = allowed_sounds(case, persona)
+    cough = ("You really have a cough, so let it show: cough (sound: coughs) every few replies, and always when "
+             "you talk about your cough.\n") if "coughs" in sounds else ""
+    return (f"SOUNDS\nYou can make ONE of these sounds just before a reply: {', '.join(sounds)}.\n"
             "Use one only when it really fits the moment (a cough when talking about your cough, a groan when the pain "
             "comes up, a sigh when tired or worried) - most replies have no sound, and never two replies in a row. "
-            "Put it in the sound field, never in the reply text.\n")
+            f"Put it in the sound field, never in the reply text.\n{cough}")
 
 
 def build_system_prompt(case: dict, persona: dict, difficulty: str = "realistic") -> str:

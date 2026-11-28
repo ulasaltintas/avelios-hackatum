@@ -339,7 +339,7 @@ class App:
             reply, _ = partial_field(so_far, "reply")
             sentence = first_sentence(reply) if (reply and emotion_done and delivery_done) else None
             if sentence and not DOCTOR_QUESTIONS.search(sentence):  # never speak a doctor's question early
-                sound = "" if session.closing else session.usable_sound(sound)  # same check as the final answer
+                sound = "" if session.closing else session.usable_sound(sound, text)  # same check as the final answer
                 first.update(text=sentence, emotion=emotion if emotion in EMOTIONS else "neutral", delivery=delivery,
                              sound=sound)
                 self.turn_pool.submit(speak, 0, sentence, first["emotion"], delivery, sound)

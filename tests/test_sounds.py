@@ -88,6 +88,21 @@ class SessionSoundTest(unittest.TestCase):
         self.assertEqual("", self.session.ask("And during the day?")["sound"])
         self.assertEqual("coughs", self.session.ask("Anything else?")["sound"])
 
+    def test_coughs_when_asked_about_the_cough(self):
+        self.brain.sound = "sighs"
+        self.assertEqual("sighs", self.session.ask("How are you?")["sound"])
+        self.brain.sound = ""  # the model forgot: the patient still coughs, even right after a sigh
+        self.assertEqual("coughs", self.session.ask("Tell me about the coughing.")["sound"])
+
+    def test_coughs_at_least_every_few_replies(self):
+        sounds = [self.session.ask(q)["sound"] for q in ["Hi.", "Any fever?", "Do you smoke?", "Any allergies?",
+                                                         "Any pets?", "Any travel?", "Weight loss?", "Sleep?"]]
+        self.assertEqual(["", "", "", "coughs", "", "", "", "coughs"], sounds)  # one in every 4 replies
+
+    def test_patients_without_a_cough_never_cough(self):
+        session = PatientSession(case(fact("p", "presenting complaint", "Knee pain when walking.")), CALM, self.brain)
+        self.assertEqual([""] * 6, [session.ask(q)["sound"] for q in ["Do you have a cough?"] * 6])
+
     def test_no_sound_on_the_goodbye(self):
         self.brain.sound = "sighs"
         self.assertEqual("", self.session.ask("Thanks, goodbye, take care.")["sound"])
