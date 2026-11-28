@@ -451,6 +451,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
         {session?.note && <p className="text-center text-sm text-white/50">{session.note}</p>}
         <Orb
           state={orbState}
+          emotion={emotion}
           level={orbLevel}
           onClick={toggleTalk}
           disabled={!session || ended || (busy && !speaking && !listening)}
