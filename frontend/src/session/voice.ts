@@ -1,5 +1,6 @@
 // Push-to-talk and the patient's voice. With an API key the server hears and speaks (OpenAI);
 // in mock mode the browser does both, so nothing is spent.
+import type { AudioMeter } from './meter'
 
 /** Plays the reply's audio pieces one after another. */
 export class Player {
@@ -8,6 +9,7 @@ export class Player {
   private waiters: (() => void)[] = []
   private utterance: SpeechSynthesisUtterance | null = null
   onSpeaking: (on: boolean) => void = () => {}
+  meter: AudioMeter | null = null // set in orb view: measures how loud the patient is speaking
 
   enqueue(src: string, onStart?: () => void) {
     this.queue.push({ src, onStart })
@@ -67,6 +69,7 @@ export class Player {
       return
     }
     const audio = new Audio(item.src)
+    this.meter?.attachElement(audio)
     this.playing = audio
     item.onStart?.()
     this.onSpeaking(true)
@@ -107,6 +110,7 @@ export class Recorder {
   private recorder: MediaRecorder | null = null
   private recognition: SpeechRecognitionLike | null = null
   private listening = false
+  meter: AudioMeter | null = null // set in orb view: measures the microphone
 
   private serverVoice: boolean
   private onHeard: (heard: Heard) => void
@@ -131,6 +135,7 @@ export class Recorder {
     try {
       if (this.serverVoice) {
         if (!this.stream) this.stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+        this.meter?.attachStream(this.stream)
         if (!this.listening) return this.onError('Microphone ready. Hold the button while you speak.')
         const mime = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4'].find((m) => MediaRecorder.isTypeSupported(m))
         const recorder = new MediaRecorder(this.stream, mime ? { mimeType: mime } : undefined)
