@@ -19,9 +19,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "58 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "graphic designer"
   },
   "opening_line": "I haven't been feeling very well over the past two days.",
   "facts": [
@@ -249,5 +249,9 @@
       "lay": "A bleeding disorder, no.",
       "source_quote": "Um, yeah so, there is um, like lung cancer, there's asthma, there's uh, COPD."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

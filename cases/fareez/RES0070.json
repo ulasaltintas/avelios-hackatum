@@ -10,9 +10,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "38 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "mechanic"
   },
   "opening_line": "I've had this awful headache for the past two days.",
   "facts": [
@@ -183,6 +183,18 @@
       "clinical": "No family history of heart conditions or cancers.",
       "lay": "No no no.",
       "source_quote": "No no no."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

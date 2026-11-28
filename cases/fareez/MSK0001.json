@@ -9,7 +9,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "61 years",
     "gender": "male",
     "occupation": "retired school teacher"
   },
@@ -316,5 +316,8 @@
       "lay": "I always use condoms.",
       "source_quote": "Yes, always use uh condoms."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

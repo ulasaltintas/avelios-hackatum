@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "65 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "chef"
   },
   "opening_line": "I've had this cough for the last five years, but it's been getting worse lately.",
   "facts": [
@@ -265,5 +265,9 @@
       "lay": "Uhm, outside of the province, no, not not for like the last year at least.",
       "source_quote": "Uhm, outside of the province, no, not not for like the last year at least."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -10,9 +10,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "74 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've just been a little bit worried about being out of breath when I exercise.",
   "facts": [
@@ -331,5 +331,9 @@
       "lay": "I think they did a chest x-ray after the car crash.",
       "source_quote": "I think they did a chest x-ray after the car crash."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -12,9 +12,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "almost 75 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "Not so well, I feel like I've been having worsening breathlessness and a cough.",
   "facts": [
@@ -249,5 +249,9 @@
       "lay": "I feel pretty tired sometimes, but I just thought it was because I'm getting older.",
       "source_quote": "I feel pretty tired sometimes, but I just thought it was because I'm getting older."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

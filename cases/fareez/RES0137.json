@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "6 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "My daughter has just been having a cough for the past two weeks.",
   "facts": [
@@ -209,5 +209,9 @@
       "lay": "I just don't believe in vaccinations.",
       "source_quote": "I just don't believe in vaccinations."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

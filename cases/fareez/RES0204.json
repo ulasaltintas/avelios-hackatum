@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "40 years",
     "gender": "null",
     "occupation": null
   },
@@ -194,6 +194,17 @@
       "clinical": "Enjoys playing video games and spending time with friends.",
       "lay": "I like playing with my friends, I like playing video games.",
       "source_quote": "Um I like playing with my friends, I like playing video games."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

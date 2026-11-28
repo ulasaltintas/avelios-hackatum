@@ -13,7 +13,7 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "25 years",
     "gender": "male",
     "occupation": "construction worker"
   },
@@ -348,5 +348,8 @@
       "lay": "No, not that I know of.",
       "source_quote": "No, not that I know of."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

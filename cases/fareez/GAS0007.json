@@ -10,7 +10,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "26 years",
     "gender": "male",
     "occupation": "production manager"
   },
@@ -184,5 +184,8 @@
       "lay": "No.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

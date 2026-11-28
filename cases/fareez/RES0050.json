@@ -12,9 +12,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "75 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've been coughing a lot and feeling short of breath.",
   "facts": [
@@ -354,5 +354,9 @@
       "lay": "There was a liver cancer.",
       "source_quote": "There was a liver cancer."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

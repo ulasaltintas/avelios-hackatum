@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "35 years",
     "gender": "female",
     "occupation": "secretary"
   },
@@ -397,6 +397,17 @@
       "clinical": "No prior surgeries",
       "lay": "No. No priors.",
       "source_quote": "No. No priors."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

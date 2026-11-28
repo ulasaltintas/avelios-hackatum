@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "45 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "graphic designer"
   },
   "opening_line": "I've been having a cough that's been getting worse.",
   "facts": [
@@ -307,5 +307,9 @@
       "lay": "No, umm, I haven't really traveled.",
       "source_quote": "No, umm, I haven't really traveled."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

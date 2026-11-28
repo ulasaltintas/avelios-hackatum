@@ -9,7 +9,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "37 years",
     "gender": "female",
     "occupation": "writer"
   },
@@ -295,5 +295,8 @@
       "lay": "My uncle had prostate cancer.",
       "source_quote": "Uhm, prostate cancer. My uncle had it."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

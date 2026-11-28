@@ -9,7 +9,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "44 years",
     "gender": "female",
     "occupation": "stay at home"
   },
@@ -287,6 +287,17 @@
       "clinical": "No family history of heart or lung conditions",
       "lay": "I don't have a history of heart or lung conditions in the family.",
       "source_quote": "No."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

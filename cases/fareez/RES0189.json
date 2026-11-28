@@ -12,9 +12,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "75 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've been having a lot of trouble with shortness of breath.",
   "facts": [
@@ -319,5 +319,9 @@
       "lay": "No, not that I know of.",
       "source_quote": "No, not that I know of."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -9,9 +9,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "41 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "teacher"
   },
   "opening_line": "I've been feeling unwell recently.",
   "facts": [
@@ -211,5 +211,9 @@
       "lay": "I just live in an apartment by myself just outside of London.",
       "source_quote": "Right now I just live in an apartment by myself just outside of London."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

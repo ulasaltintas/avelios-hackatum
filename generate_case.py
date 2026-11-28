@@ -14,7 +14,7 @@ from pathlib import Path
 from openai import OpenAI
 
 from extract_cases import CATEGORIES
-from patient import load_env
+from patient import case_paths, load_env
 from tracing import traced_chat
 
 ROOT = Path(__file__).parent
@@ -79,7 +79,7 @@ Requirements:
 
 
 def load_examples(k=2):
-    pool = [p for p in [*ROOT.glob("cases/*.json"), *ROOT.glob("cases/fareez/*.json")]]
+    pool = [*ROOT.glob("cases/*.json"), *case_paths()]
     examples = []
     for p in random.sample(pool, min(k, len(pool))):
         case = json.loads(p.read_text())

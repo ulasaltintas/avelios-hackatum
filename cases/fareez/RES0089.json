@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "75 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've been feeling very short of breath for the past two weeks.",
   "facts": [
@@ -265,5 +265,9 @@
       "lay": "Yeah, I've been taking all my medications.",
       "source_quote": "Yeah, I've been taking all my medications."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

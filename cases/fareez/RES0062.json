@@ -49,9 +49,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "47 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "receptionist"
   },
   "opening_line": "I've had this cough but the biggest issue is that I've been really short of breath.",
   "facts": [
@@ -125,5 +125,9 @@
       "lay": "I think it's like a sulfa allergy.",
       "source_quote": "I think it's like a sulfa allergy."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

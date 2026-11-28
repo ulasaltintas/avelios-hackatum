@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "16 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "I've been experiencing some breathlessness as well as a bit of cough.",
   "facts": [
@@ -384,5 +384,9 @@
       "lay": "Just like, maybe sometimes at parties, but very rarely.",
       "source_quote": "Um, just like, maybe sometimes at parties, but very rarely."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -10,9 +10,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "39 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "pharmacist"
   },
   "opening_line": "I'm having this pain in my right hip and groin area.",
   "facts": [
@@ -240,5 +240,9 @@
       "lay": "I'm about 4'8\".",
       "source_quote": "I'm about 4'8\"."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

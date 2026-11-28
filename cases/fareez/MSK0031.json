@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "53 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "sales manager"
   },
   "opening_line": "I had a fall just waking up coming down the stairs.",
   "facts": [
@@ -293,5 +293,9 @@
       "lay": "No, I can barely move it.",
       "source_quote": "No, I can barely move it."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

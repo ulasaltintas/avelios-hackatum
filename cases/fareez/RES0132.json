@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "75 years",
     "gender": "male",
     "occupation": "retired"
   },
@@ -292,6 +292,17 @@
       "clinical": "Uncertain family history of stroke.",
       "lay": "I'm not too sure about.",
       "source_quote": "Uh, stroke I'm not too sure about."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

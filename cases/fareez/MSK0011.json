@@ -15,7 +15,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "58 years",
     "gender": "female",
     "occupation": "restaurant worker"
   },
@@ -97,6 +97,17 @@
       "clinical": "Patient does not use recreational drugs.",
       "lay": "No, stayed away from that as well.",
       "source_quote": "P: No, stayed away from that as well."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

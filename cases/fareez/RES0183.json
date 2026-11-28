@@ -29,9 +29,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "child",
-    "age": null,
+    "age": "5 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "Hi there, I brought in my child because he's had this cough that sounds like a barking cough.",
   "facts": [
@@ -147,5 +147,9 @@
       "lay": "It was vaginal and no, no no complications.",
       "source_quote": "It was vaginal and no, no no complications."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

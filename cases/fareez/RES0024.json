@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "17 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "I can't smell anything and I can't taste any of my food.",
   "facts": [
@@ -349,5 +349,9 @@
       "lay": "No.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

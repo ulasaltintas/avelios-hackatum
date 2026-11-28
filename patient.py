@@ -84,11 +84,19 @@ RULES
 """
 
 
+# Case folders written by extract_cases.py (one per dataset).
+CASE_DIRS = ["fareez", "primock57", "agentclinic"]
+
+
+def case_paths():
+    return sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
+
+
 def random_real_case():
-    """A random transcript-based case (every fact quote-checked); falls back to the hand-written case."""
-    paths = list((ROOT / "cases" / "fareez").glob("*.json"))
+    """A random dataset-based case (every fact quote-checked); falls back to the hand-written case."""
+    paths = case_paths()
     if not paths:
-        print("WARNING: no cases in cases/fareez/ (run `git pull`, or python extract_cases.py). "
+        print(f"WARNING: no cases in cases/{{{','.join(CASE_DIRS)}}}/ (run `git pull`, or python extract_cases.py). "
               "Using the single demo patient, so every session will be the same.", file=sys.stderr)
     path = random.choice(paths) if paths else ROOT / "cases" / "asthma_daniel.json"
     return json.loads(path.read_text())

@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "55 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "chef"
   },
   "opening_line": "I've been having this nasty cough for like the last week and today I noticed I'm coughing up some blood.",
   "facts": [
@@ -293,5 +293,9 @@
       "lay": "This year has just been the Philippines.",
       "source_quote": "So this year has just been the Philippines."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

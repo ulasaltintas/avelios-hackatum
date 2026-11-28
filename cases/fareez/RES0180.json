@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "48 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "hairdresser"
   },
   "opening_line": "I've started to have this cough that started like 2 days ago.",
   "facts": [
@@ -293,5 +293,9 @@
       "lay": "No, nothing like that.",
       "source_quote": "Uh, no, nothing like that."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -11,7 +11,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "67 years",
     "gender": "male",
     "occupation": "retired"
   },
@@ -276,5 +276,8 @@
       "lay": "I had a left knee replacement a few years ago.",
       "source_quote": "Just on my, my left knee. I had a left knee replacement a few years ago."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

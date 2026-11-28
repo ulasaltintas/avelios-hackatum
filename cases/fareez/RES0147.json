@@ -7,7 +7,7 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "75 years",
     "gender": "male",
     "occupation": "retired"
   },
@@ -307,5 +307,8 @@
       "lay": "I've been using that each day.",
       "source_quote": "I believe. I've been using that each day."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

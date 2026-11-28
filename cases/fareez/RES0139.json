@@ -9,7 +9,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "65 years",
     "gender": "null",
     "occupation": "lawyer"
   },
@@ -309,5 +309,8 @@
       "lay": "I'm allergic to penicillin.",
       "source_quote": "Um, just penicillin."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

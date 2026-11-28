@@ -12,9 +12,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "75 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've had this chest tightness and been short of breath.",
   "facts": [
@@ -305,5 +305,9 @@
       "lay": "Unintentional.",
       "source_quote": "P: Unintentional."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

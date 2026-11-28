@@ -15,9 +15,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "61 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "construction worker"
   },
   "opening_line": "I've had this cough and some shortness of breath.",
   "facts": [
@@ -224,5 +224,9 @@
       "lay": "We do laundry at a laundromat.",
       "source_quote": "Um I mean we we do laundry at a laundromat."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

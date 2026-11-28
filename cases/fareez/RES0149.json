@@ -9,9 +9,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "50 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "electrician"
   },
   "opening_line": "I've just started having difficulties with breathing this morning.",
   "facts": [
@@ -302,5 +302,9 @@
       "lay": "He said my sugars were good.",
       "source_quote": "he said my sugars were good."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

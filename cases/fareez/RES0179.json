@@ -14,9 +14,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "60 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "shop assistant"
   },
   "opening_line": "I've had this cough for the last six months.",
   "facts": [
@@ -286,5 +286,9 @@
       "lay": "I've been at home.",
       "source_quote": "P: I've been, uh, yeah we've been at been at home."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

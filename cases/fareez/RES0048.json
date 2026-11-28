@@ -14,9 +14,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "28 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "receptionist"
   },
   "opening_line": "I've been having this cough that's getting worse.",
   "facts": [
@@ -244,5 +244,9 @@
       "lay": "No, uh we've been in Canada, Ontario, haven't left to go anywhere.",
       "source_quote": "P: No, uh we've been in Canada, Ontario, haven't left to go anywhere."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

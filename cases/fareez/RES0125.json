@@ -11,7 +11,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "43 years",
     "gender": "male",
     "occupation": null
   },
@@ -325,5 +325,8 @@
       "lay": "I was just worried that it could be COVID.",
       "source_quote": "I was, I guess I was just worried about the cough um, it's just, I was worried that it could be COVID."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

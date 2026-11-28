@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "68 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've been having this cough for the last five to six months.",
   "facts": [
@@ -202,5 +202,9 @@
       "lay": "I've been smoking for my whole life, probably for almost 50 years or maybe even more.",
       "source_quote": "Yeah, I've been smoking for my whole life."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

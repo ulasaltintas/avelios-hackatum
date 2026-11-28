@@ -15,7 +15,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "60 years",
     "gender": "male",
     "occupation": "retired"
   },
@@ -224,5 +224,8 @@
       "lay": "My dad was 65.",
       "source_quote": "P: Yeah, my dad was 65."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

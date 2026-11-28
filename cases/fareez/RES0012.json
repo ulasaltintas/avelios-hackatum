@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Jessica",
-    "age": null,
+    "age": "71 years",
     "gender": "female",
     "occupation": "accountant"
   },
@@ -278,6 +278,17 @@
       "clinical": "Possible contact with sick individuals through sister.",
       "lay": "I saw my sister and like she, I guess she works she works in like a retirement home.",
       "source_quote": "I saw my sister and like she, I guess she works she works in like a retirement home."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

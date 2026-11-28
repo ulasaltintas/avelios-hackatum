@@ -9,7 +9,7 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "63 years",
     "gender": "male",
     "occupation": "accounting clerk"
   },
@@ -239,5 +239,8 @@
       "lay": "I probably just have a couple of beers on the weekends.",
       "source_quote": "Alcohol, just, uh, probably just on the weekends or have a couple of beers."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

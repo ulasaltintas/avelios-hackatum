@@ -1,0 +1,112 @@
+{
+  "case_id": "ACMQ001",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#1",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Myasthenia gravis",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Emily",
+    "age": "35 years",
+    "gender": "female",
+    "occupation": "graphic designer"
+  },
+  "opening_line": "I've been seeing double for a month.",
+  "facts": [
+    {
+      "id": "double_vision_duration",
+      "category": "presenting complaint",
+      "clinical": "1-month history of diplopia.",
+      "lay": "I've been experiencing double vision for a month.",
+      "source_quote": "a 1-month history of experiencing double vision (diplopia)"
+    },
+    {
+      "id": "difficulty_climbing_stairs",
+      "category": "presenting complaint",
+      "clinical": "Difficulty climbing stairs noted.",
+      "lay": "I have difficulty climbing stairs.",
+      "source_quote": "difficulty in climbing stairs"
+    },
+    {
+      "id": "upper_limbs_weakness",
+      "category": "presenting complaint",
+      "clinical": "Weakness in upper limbs reported.",
+      "lay": "I feel weak when trying to brush my hair.",
+      "source_quote": "weakness when trying to brush her hair"
+    },
+    {
+      "id": "symptoms_worsen_with_activity",
+      "category": "presenting complaint",
+      "clinical": "Symptoms worsen after physical activity.",
+      "lay": "My symptoms tend to worsen after physical activity.",
+      "source_quote": "these symptoms tend to worsen after physical activity"
+    },
+    {
+      "id": "symptoms_improve_with_rest",
+      "category": "presenting complaint",
+      "clinical": "Symptoms improve significantly after rest.",
+      "lay": "My symptoms improve significantly after a few hours of rest.",
+      "source_quote": "improve significantly after a few hours of rest"
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history."
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker status.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker"
+    },
+    {
+      "id": "occasional_wine_drinker",
+      "category": "social history",
+      "clinical": "Occasionally drinks wine.",
+      "lay": "I drink wine occasionally.",
+      "source_quote": "drinks wine occasionally"
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "denies experiencing any chest pain"
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Denies palpitations.",
+      "lay": "I don't have palpitations.",
+      "source_quote": "denies experiencing any palpitations"
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Denies shortness of breath.",
+      "lay": "I don't have shortness of breath.",
+      "source_quote": "denies experiencing any shortness of breath"
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "denies experiencing any recent infections"
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

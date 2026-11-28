@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "78 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've been a bit concerned about some breathing difficulties over the last few days.",
   "facts": [
@@ -335,5 +335,9 @@
       "lay": "Nope, I've been in Ontario since the beginning of the pandemic.",
       "source_quote": "Nope, I've been in Ontario since the beginning of the pandemic."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

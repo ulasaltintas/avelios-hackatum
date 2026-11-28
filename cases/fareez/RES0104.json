@@ -10,7 +10,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Mary",
-    "age": null,
+    "age": "80 years",
     "gender": "female",
     "occupation": "retired teacher"
   },
@@ -338,5 +338,8 @@
       "lay": "No.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

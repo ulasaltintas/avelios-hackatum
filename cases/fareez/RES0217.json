@@ -10,9 +10,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Jean",
-    "age": null,
+    "age": "42 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "warehouse worker"
   },
   "opening_line": "I found a tick behind my knee and it's a bit sore.",
   "facts": [
@@ -135,5 +135,9 @@
       "lay": "I've been pretty healthy.",
       "source_quote": "No, no. I've been pretty healthy."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

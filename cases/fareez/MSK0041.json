@@ -11,9 +11,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "70 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've had this intense pain in my right foot for the past six hours.",
   "facts": [
@@ -380,6 +380,18 @@
       "clinical": "Patient exhibits a limping gait due to pain.",
       "lay": "Somewhat because I'm trying not to put too much weight on my right big toe.",
       "source_quote": "Somewhat because I'm trying not to put too much weight on my right big toe."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

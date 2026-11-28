@@ -11,9 +11,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "31 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "sales manager"
   },
   "opening_line": "I've been having a few symptoms for the last 5 days.",
   "facts": [
@@ -332,5 +332,9 @@
       "lay": "Not that I know of.",
       "source_quote": "Not that I know of."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

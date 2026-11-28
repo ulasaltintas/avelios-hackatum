@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "70 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've been coughing again and now I have all the same symptoms.",
   "facts": [
@@ -236,6 +236,18 @@
       "clinical": "Has hyperthyroidism.",
       "lay": "Yeah, sorry I forgot to mention that.",
       "source_quote": "Yeah, sorry I forgot to mention that."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

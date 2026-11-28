@@ -13,9 +13,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "31 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "teacher"
   },
   "opening_line": "I've been having symptoms for the last two days.",
   "facts": [
@@ -264,5 +264,9 @@
       "lay": "No, I've never smoked.",
       "source_quote": "No, I've never smoked."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

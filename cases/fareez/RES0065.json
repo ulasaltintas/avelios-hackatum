@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "29 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "software developer"
   },
   "opening_line": "I've had this sore throat for the past three days.",
   "facts": [
@@ -321,5 +321,9 @@
       "lay": "I don't play any contact sports.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

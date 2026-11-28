@@ -13,7 +13,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "69 years",
     "gender": "female",
     "occupation": "retired"
   },
@@ -221,6 +221,17 @@
       "clinical": "No headaches reported.",
       "lay": "Ah no headaches.",
       "source_quote": "Ah no headaches."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

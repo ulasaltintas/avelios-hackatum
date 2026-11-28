@@ -10,9 +10,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "17 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "I've been feeling really short of breath this week.",
   "facts": [
@@ -316,6 +316,18 @@
       "clinical": "Patient reports feeling tired.",
       "lay": "I just feel tired.",
       "source_quote": "I just feel tired."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

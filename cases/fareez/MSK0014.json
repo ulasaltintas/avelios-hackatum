@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "62 years",
     "gender": "male",
     "occupation": "retired"
   },
@@ -321,5 +321,8 @@
       "lay": "Heart disease runs in my family.",
       "source_quote": "Yeah, so heart disease runs in my family."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

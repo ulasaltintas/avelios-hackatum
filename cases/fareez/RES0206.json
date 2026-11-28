@@ -9,7 +9,7 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "75 years",
     "gender": "female",
     "occupation": "municipality worker"
   },
@@ -168,6 +168,17 @@
       "clinical": "No family history of lung diseases or heart conditions reported.",
       "lay": "I can't think of any lung diseases or heart conditions that run in the family.",
       "source_quote": "No, nothing that I can think of."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

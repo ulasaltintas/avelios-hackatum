@@ -10,7 +10,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "60 years",
     "gender": "male",
     "occupation": "housing worker"
   },
@@ -184,5 +184,8 @@
       "lay": "I've been doing some housing work in the Philippines, the last seven, several years.",
       "source_quote": "P: Yeah, I've been doing some housing work in the Philippines, the last seven, several years."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

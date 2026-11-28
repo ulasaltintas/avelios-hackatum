@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "40 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "cleaner"
   },
   "opening_line": "I've had this fever, this cough, and now my head hurts.",
   "facts": [
@@ -299,6 +299,18 @@
       "clinical": "No recreational drugs used.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

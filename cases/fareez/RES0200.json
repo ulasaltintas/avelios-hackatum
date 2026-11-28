@@ -9,9 +9,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "55 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "graphic designer"
   },
   "opening_line": "I've been feeling a bit short of breath and coughing a lot more lately.",
   "facts": [
@@ -309,5 +309,9 @@
       "lay": "No, just been on our house.",
       "source_quote": "No, just been on our house."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "75 years",
     "gender": "male",
     "occupation": "grocery store worker"
   },
@@ -272,5 +272,8 @@
       "lay": "I'll have some wine with dinner on the weekends.",
       "source_quote": "Uh yeah, I mean I'll have some uh wine with dinner on the weekends, but that's about it."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

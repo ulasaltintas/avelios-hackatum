@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "62 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "office administrator"
   },
   "opening_line": "I've had a cough that's been bugging me for the last several months.",
   "facts": [
@@ -293,5 +293,9 @@
       "lay": "We've been pretty scared with COVID and all that, so we've been staying home for the most part.",
       "source_quote": "No, we've been pretty scared with uh, COVID and all that, so we've been staying, staying home for the most part."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "7 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "I'm bringing my daughter because she's had this cough for several months.",
   "facts": [
@@ -237,5 +237,9 @@
       "lay": "Um no, they don't.",
       "source_quote": "Um no, they don't."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -45,7 +45,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "28 years",
     "gender": "female",
     "occupation": "gardener"
   },
@@ -197,6 +197,17 @@
       "clinical": "Patient can walk normally but experiences pain.",
       "lay": "I can walk normally, it just hurts.",
       "source_quote": "I can walk normally, it just hurts."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

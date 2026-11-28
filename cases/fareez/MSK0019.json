@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "40 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "nurse"
   },
   "opening_line": "I've just been having this pain in my right elbow.",
   "facts": [
@@ -251,5 +251,9 @@
       "lay": "No.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

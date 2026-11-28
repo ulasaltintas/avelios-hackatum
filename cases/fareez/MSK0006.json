@@ -7,7 +7,7 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "40 years",
     "gender": "male",
     "occupation": "truck driver"
   },
@@ -356,5 +356,8 @@
       "lay": "No pain on hip adduction.",
       "source_quote": "No pain on hip adduction."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

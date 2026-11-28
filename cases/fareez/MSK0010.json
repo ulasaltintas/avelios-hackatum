@@ -11,7 +11,7 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "45 years",
     "gender": "male",
     "occupation": "real estate agent"
   },
@@ -220,5 +220,8 @@
       "lay": "No, I haven't felt any of that.",
       "source_quote": "No, I haven't felt any of that."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

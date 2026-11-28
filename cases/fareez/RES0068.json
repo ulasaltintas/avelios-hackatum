@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "47 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "bus driver"
   },
   "opening_line": "I've had this stuffy nose for the past three days.",
   "facts": [
@@ -223,5 +223,9 @@
       "lay": "No, I haven't.",
       "source_quote": "No, I haven't."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

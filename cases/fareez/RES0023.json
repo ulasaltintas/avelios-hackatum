@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "26 years",
     "gender": "male",
     "occupation": "grocery store worker"
   },
@@ -181,5 +181,8 @@
       "lay": "No, I don't use anything like that.",
       "source_quote": "No, I don't use anything like that."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

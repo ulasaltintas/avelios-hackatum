@@ -15,9 +15,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "46 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "hairdresser"
   },
   "opening_line": "Hi, I've just had a runny nose and a cough for the past week.",
   "facts": [
@@ -203,5 +203,9 @@
       "lay": "No, I haven't traveled anywhere.",
       "source_quote": "No, I haven't traveled anywhere."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

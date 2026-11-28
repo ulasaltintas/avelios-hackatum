@@ -9,9 +9,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "35 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "sales manager"
   },
   "opening_line": "I've just been feeling a bit off over the last week.",
   "facts": [
@@ -344,5 +344,9 @@
       "lay": "No, he hasn't needed surgery for it.",
       "source_quote": "No?"
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "25 years",
     "gender": "female",
     "occupation": "student"
   },
@@ -278,6 +278,17 @@
       "clinical": "No significant family medical conditions reported.",
       "lay": "I don't think there are any medical conditions that run in my family.",
       "source_quote": "Um no, I don't think so. Maybe like high blood pressure."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

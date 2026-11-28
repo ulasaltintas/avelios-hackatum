@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "35 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "mechanic"
   },
   "opening_line": "I've just been feeling kind of ill over the past two days.",
   "facts": [
@@ -237,5 +237,9 @@
       "lay": "Oh yeah, I see a cardiologist. I get regular checkups done.",
       "source_quote": "Oh yeah, I see a cardiologist. I get regular checkups done."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

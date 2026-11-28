@@ -7,6 +7,7 @@ import json
 import os
 import queue
 import random
+import re
 import sys
 import threading
 
@@ -15,7 +16,7 @@ from fastapi.responses import StreamingResponse
 from openai import OpenAI
 from pydantic import BaseModel
 
-from patient import ROOT, build_system_prompt, load_env
+from patient import ROOT, build_system_prompt, case_paths, load_env
 from tracing import new_session_id, traced_chat
 
 load_env()
@@ -23,8 +24,8 @@ client = OpenAI()
 MODEL = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
 app = FastAPI()
 
-# Onboarding specialty id -> Fareez transcript prefix. Paediatrics = cases where a parent/carer speaks.
-SPECIALTY_PREFIX = {"respiratory": "RES", "cardiology": "CAR", "gastro": "GAS", "msk": "MSK"}
+# Fareez cases have no "specialty" field: derive it from the case id prefix (RES0001 -> respiratory).
+PREFIX_SPECIALTY = {"RES": "respiratory", "CAR": "cardiology", "GAS": "gastro", "MSK": "msk"}
 # Onboarding personality id -> persona file.
 PERSONA_FILE = {"anxious": "anxious", "downplaying": "downplayer", "chatty": "chatty",
                 "reserved": "reserved", "frustrated": "frustrated", "sceptical": "sceptical"}
@@ -33,17 +34,29 @@ sessions: dict[str, dict] = {}
 
 
 def load_cases():
-    cases = [json.loads(p.read_text()) for p in sorted((ROOT / "cases" / "fareez").glob("*.json"))]
+    cases = [json.loads(p.read_text()) for p in case_paths()]
     if not cases:
-        print("WARNING: no cases in cases/fareez/ (run `git pull`, or python extract_cases.py). "
+        print("WARNING: no cases in cases/ (run `git pull`, or python extract_cases.py). "
               "Using the single demo patient, so every session will be the same.", file=sys.stderr)
     return cases or [json.loads((ROOT / "cases" / "asthma_daniel.json").read_text())]
 
 
+def age_years(case):
+    """'52 years' -> 52, '2 and a half months' -> 0, unknown -> None."""
+    age = str(case["patient"].get("age") or "")
+    m = re.search(r"(\d+)", age)  # also "almost 75 years"
+    if not m:
+        return None
+    return 0 if re.search(r"month|week|day", age, re.IGNORECASE) else int(m.group(1))
+
+
 def matches(case, specialties):
-    prefixes = {SPECIALTY_PREFIX[s] for s in specialties if s in SPECIALTY_PREFIX}
+    specialty = case.get("specialty") or PREFIX_SPECIALTY.get(case["case_id"][:3])
     carer = case.get("speaker", "patient").lower() != "patient"
-    return case["case_id"][:3] in prefixes or ("paediatrics" in specialties and carer)
+    age = age_years(case)
+    return (specialty in specialties
+            or ("paediatrics" in specialties and (carer or (age is not None and age < 16)))
+            or ("geriatrics" in specialties and age is not None and age >= 65))
 
 
 class Preferences(BaseModel):

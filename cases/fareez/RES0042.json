@@ -9,9 +9,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "33 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "construction worker"
   },
   "opening_line": "I've been coughing for the past 3 days.",
   "facts": [
@@ -246,5 +246,9 @@
       "lay": "No, I haven't traveled anywhere recently.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

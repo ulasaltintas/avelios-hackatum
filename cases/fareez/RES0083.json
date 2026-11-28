@@ -10,9 +10,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "50 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "nurse"
   },
   "opening_line": "I've been feeling really bad these last couple of days.",
   "facts": [
@@ -275,5 +275,9 @@
       "lay": "I'm not vaccinated yet.",
       "source_quote": "No, not yet."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

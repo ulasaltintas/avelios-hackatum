@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "60 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "electrician"
   },
   "opening_line": "I've just been feeling a little feverish and I also have a bit of a sore throat.",
   "facts": [
@@ -279,5 +279,9 @@
       "lay": "I live with uh, I live with my son and daughter and my grandson.",
       "source_quote": "I live with uh, I live with my son and daughter and my grandson."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

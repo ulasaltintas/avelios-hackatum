@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "60 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "accountant"
   },
   "opening_line": "I've just been feeling like I can't really take a deep breath.",
   "facts": [
@@ -300,5 +300,9 @@
       "lay": "No, no antibiotics.",
       "source_quote": "No, no antibiotics."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

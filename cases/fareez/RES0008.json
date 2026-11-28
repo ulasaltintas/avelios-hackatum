@@ -9,9 +9,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "54 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "office administrator"
   },
   "opening_line": "I've been having this cough and trouble breathing.",
   "facts": [
@@ -169,5 +169,9 @@
       "lay": "I think just environmental stuff, no medications. I am aware of.",
       "source_quote": "I think just environmental stuff, no medications. I am aware of."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -9,9 +9,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "32 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "chef"
   },
   "opening_line": "I've had this cough that started four days ago.",
   "facts": [
@@ -407,5 +407,9 @@
       "lay": "No, I haven't.",
       "source_quote": "No, I haven't."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

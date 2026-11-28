@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "58 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "construction worker"
   },
   "opening_line": "I have a pain in my belly.",
   "facts": [
@@ -279,5 +279,9 @@
       "lay": "No, I don't.",
       "source_quote": "No, I don't."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

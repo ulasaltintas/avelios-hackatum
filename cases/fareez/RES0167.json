@@ -9,9 +9,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "69 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've just had a real bad cough.",
   "facts": [
@@ -211,5 +211,9 @@
       "lay": "No, no we renovated probably 15 years ago, and there's no no more carpet, and there were never any asbestos problems or anything.",
       "source_quote": "No, no we renovated probably 15 years ago, and there's no no more carpet, and there were never any asbestos problems or anything."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

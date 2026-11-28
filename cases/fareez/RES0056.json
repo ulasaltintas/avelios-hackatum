@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "56 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "accountant"
   },
   "opening_line": "I've just been having a cough for the last week.",
   "facts": [
@@ -335,5 +335,9 @@
       "lay": "You don't think it could be COVID right?",
       "source_quote": "You don't think it could be COVID right?"
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

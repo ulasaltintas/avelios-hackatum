@@ -9,9 +9,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "52",
     "gender": "null",
-    "occupation": null
+    "occupation": "pharmacist"
   },
   "opening_line": "Hi, I just had this sudden shortness of breath and chest pain.",
   "facts": [
@@ -204,5 +204,9 @@
       "lay": "No.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

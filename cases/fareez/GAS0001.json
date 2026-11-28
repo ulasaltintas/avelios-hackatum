@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "40 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "sales manager"
   },
   "opening_line": "I've just been feeling like very nauseated for, it feels like all the time right now.",
   "facts": [
@@ -223,5 +223,9 @@
       "lay": "I guess my dad my dad has like high blood pressure, yeah, I don't think there's anything else.",
       "source_quote": "I guess my dad my dad has like high blood pressure, yeah, I don't think there's anything else."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

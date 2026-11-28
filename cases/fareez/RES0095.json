@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Mary",
-    "age": null,
+    "age": "70 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "retired"
   },
   "opening_line": "I've had worsening shortness of breath for the past couple of days.",
   "facts": [
@@ -236,6 +236,18 @@
       "clinical": "No other symptoms reported.",
       "lay": "No, I don't think so. It's just the difficulties with breathing and the swelling.",
       "source_quote": "No, I don't think so. It's just the, the difficulties with breathing and the swelling."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

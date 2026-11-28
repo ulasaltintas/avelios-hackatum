@@ -11,9 +11,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "46 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "sales manager"
   },
   "opening_line": "I've just been feeling like I have this really sore throat for the last week.",
   "facts": [
@@ -185,5 +185,9 @@
       "lay": "I've been using some lozenges.",
       "source_quote": "Um, just some lozenges."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

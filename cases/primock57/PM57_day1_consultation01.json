@@ -1,0 +1,207 @@
+{
+  "case_id": "PM57_day1_consultation01",
+  "source_transcript": "data/primock57/transcripts/day1_consultation01.txt",
+  "dropped_facts": [
+    "no_alcohol",
+    "living_arrangement"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "John",
+    "age": "20 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "Hello, how are you? I've just had some diarrhea for the last three days.",
+  "facts": [
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "3 days of diarrhea",
+      "lay": "I've just had some diarrhea for the last three days.",
+      "source_quote": "I've just had some diarrhea for the last three days."
+    },
+    {
+      "id": "diarrhea_character",
+      "category": "presenting complaint",
+      "clinical": "Loose and watery stools",
+      "lay": "It's like loose and watery stool.",
+      "source_quote": "it's like loose and watery stool."
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "6-7 times a day",
+      "lay": "I'm going to the toilet probably like six or seven times a day.",
+      "source_quote": "probably like six or seven times a day?"
+    },
+    {
+      "id": "abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain in the lower left abdomen",
+      "lay": "The pain is in my lower abdomen, on the left side.",
+      "source_quote": "in my lower abdomen, so, uh, like, um...yeah, just to one side."
+    },
+    {
+      "id": "abdominal_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Cramplike pain",
+      "lay": "It feels like a cramp, like a muscular cramp.",
+      "source_quote": "it feels, um, like a cramp, like a muscular cramp."
+    },
+    {
+      "id": "abdominal_pain_timing",
+      "category": "presenting complaint",
+      "clinical": "Intermittent pain",
+      "lay": "The pain comes and goes.",
+      "source_quote": "it comes and goes."
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Vomiting at the start of symptoms",
+      "lay": "I vomited at the start of the symptoms but now I've stopped vomiting.",
+      "source_quote": "I vomited at the start of the symptoms but now um I've stopped vomiting."
+    },
+    {
+      "id": "vomiting_character",
+      "category": "presenting complaint",
+      "clinical": "Normal food color, no blood",
+      "lay": "It was just normal vomit, no blood.",
+      "source_quote": "just normal vomit, yeah. No no blood."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever on the first day",
+      "lay": "I did notice a temperature when the symptoms started.",
+      "source_quote": "I did notice um a temperature when the symptoms started."
+    },
+    {
+      "id": "weakness",
+      "category": "presenting complaint",
+      "clinical": "Feeling weak and shaky",
+      "lay": "I feel a bit weak and shaky.",
+      "source_quote": "I feel a bit uh weak and shaky."
+    },
+    {
+      "id": "loss_of_appetite",
+      "category": "presenting complaint",
+      "clinical": "Loss of appetite",
+      "lay": "I haven't been eating as much.",
+      "source_quote": "I had a loss of appetite, um, so I haven't been eating as much."
+    },
+    {
+      "id": "fluid_intake",
+      "category": "presenting complaint",
+      "clinical": "Able to hold down fluids",
+      "lay": "I've been able to hold down fluids.",
+      "source_quote": "I've been able to hold down fluids."
+    },
+    {
+      "id": "food_intake",
+      "category": "presenting complaint",
+      "clinical": "Eating light foods, mainly liquids",
+      "lay": "I've just been eating soups and light foods, like smoothies.",
+      "source_quote": "just soups, and, uh, yeah, light foods. Like smoothies."
+    },
+    {
+      "id": "trigger_takeaway",
+      "category": "presenting complaint",
+      "clinical": "Takeaway food 4 days ago",
+      "lay": "I had takeaway about four days ago.",
+      "source_quote": "I had takeaway about four days ago."
+    },
+    {
+      "id": "trigger_location",
+      "category": "presenting complaint",
+      "clinical": "Ate at a Chinese restaurant",
+      "lay": "I ate at a Chinese restaurant with friends.",
+      "source_quote": "I ate at a Chinese restaurant with friends."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool",
+      "lay": "No, no blood, yeah, just watery and loose stool.",
+      "source_quote": "No, no blood, yeah, just watery and loose stool."
+    },
+    {
+      "id": "no_blood_in_vomit",
+      "category": "negatives",
+      "clinical": "No blood in vomit",
+      "lay": "Yeah, yeah, just normal vomit, yeah. No no blood, no.",
+      "source_quote": "Yeah, yeah, just normal vomit, yeah. No no blood, no."
+    },
+    {
+      "id": "no_fever_recently",
+      "category": "negatives",
+      "clinical": "No fever since first day",
+      "lay": "I haven't had a fever, um, at the moment.",
+      "source_quote": "I haven't had a fever, um, at the moment."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other symptoms reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "History of asthma",
+      "lay": "Other than asthma, everything is fine.",
+      "source_quote": "other than um athsma, um I use an inhaler, everything uh else is fine."
+    },
+    {
+      "id": "asthma_control",
+      "category": "negatives",
+      "clinical": "Asthma well-controlled",
+      "lay": "Yeah, that's fine. I just use an inhaler, and that's under control.",
+      "source_quote": "that's fine. I just, yeah, use an inhaler, and uh that's under control."
+    },
+    {
+      "id": "no_other_medications",
+      "category": "negatives",
+      "clinical": "No other medications",
+      "lay": "No, no other medications.",
+      "source_quote": "No, no other medications."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Non-smoker",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No, I don't smoke."
+    },
+    {
+      "id": "impact_on_daily_life",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Symptoms affecting daily activities",
+      "lay": "It's been affecting my day-to-day activities.",
+      "source_quote": "it's been affecting my day-to-day activities."
+    },
+    {
+      "id": "working_status",
+      "category": "social history",
+      "clinical": "Currently working as an accountant",
+      "lay": "Yes, I work as an accountant.",
+      "source_quote": "I'm an accountant."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

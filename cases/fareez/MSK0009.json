@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "37 years",
     "gender": "female",
     "occupation": "accounting clerk"
   },
@@ -320,6 +320,17 @@
       "clinical": "Patient has been trying to stay immobilized due to pain.",
       "lay": "I've been trying to just like stay rested, just stay seated otherwise it hurts a lot.",
       "source_quote": "Yeah, I've been trying to just like stay rested, just stay seated otherwise it hurts a lot, especially after my fall so."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

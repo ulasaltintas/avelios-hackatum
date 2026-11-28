@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "27 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "electrician"
   },
   "opening_line": "I just got tackled while playing rugby and fell on my right shoulder.",
   "facts": [
@@ -237,5 +237,9 @@
       "lay": "Yeah, it hurts a lot.",
       "source_quote": "Yeah, it hurts a lot."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

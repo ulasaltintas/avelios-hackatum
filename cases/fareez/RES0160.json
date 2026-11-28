@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "52 years",
     "gender": "male",
     "occupation": "car shop worker"
   },
@@ -244,5 +244,8 @@
       "lay": "I had a surgery to remove my appendix in my 20s and since then, no.",
       "source_quote": "Uhm I had a surgery to remove my appendix in my 20s and since then, no."
     }
-  ]
+  ],
+  "generated": {
+    "age": true
+  }
 }

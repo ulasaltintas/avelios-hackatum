@@ -7,7 +7,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "43 years",
     "gender": "null",
     "occupation": "nurse"
   },
@@ -264,6 +264,17 @@
       "clinical": "Patient is concerned about possible COVID-19 infection.",
       "lay": "Um just a bit concerned possibly about uh Covid.",
       "source_quote": "Um just a bit concerned possibly about uh Covid."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

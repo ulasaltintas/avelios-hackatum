@@ -9,7 +9,7 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "67 years",
     "gender": "male",
     "occupation": "retired mechanic"
   },
@@ -343,6 +343,17 @@
       "clinical": "No family history of lung cancer",
       "lay": "No, nobody in my family has had lung cancer.",
       "source_quote": "No."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
 }

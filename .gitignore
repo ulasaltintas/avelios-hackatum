@@ -4,8 +4,8 @@ logs/
 .venv/
 .claude/
 
-# Downloaded dataset (recreate with: python fetch_transcripts.py)
-data/fareez/
+# Downloaded datasets: fareez, primock57, agentclinic (recreate with: python fetch_transcripts.py)
+data/
 
 # Generated patients (recreate with: python generate_case.py)
 cases/generated/

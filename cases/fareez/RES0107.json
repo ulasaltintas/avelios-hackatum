@@ -10,9 +10,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "James",
-    "age": null,
+    "age": "6 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil"
   },
   "opening_line": "Hi I'm here with my son and he's just been feeling awful.",
   "facts": [
@@ -380,5 +380,9 @@
       "lay": "Oh yeah he's doing great.",
       "source_quote": "Oh yeah he's doing great."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

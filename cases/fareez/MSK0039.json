@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Emily",
-    "age": null,
+    "age": "35 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "accountant"
   },
   "opening_line": "I think I broke my leg or something.",
   "facts": [
@@ -272,5 +272,9 @@
       "lay": "No.",
       "source_quote": "No."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

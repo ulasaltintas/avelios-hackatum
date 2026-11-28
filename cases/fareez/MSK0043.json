@@ -7,9 +7,9 @@
   "diagnosis_source": "stated",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "38 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "warehouse worker"
   },
   "opening_line": "I've had this pain in my knee.",
   "facts": [
@@ -257,6 +257,18 @@
       "clinical": "Occasional alcohol use, a few beers a week.",
       "lay": "I'll have just a few beers, maybe a few beers a week.",
       "source_quote": "I'll, I'll have uh, just a few beers, maybe a few beers a week."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
 }

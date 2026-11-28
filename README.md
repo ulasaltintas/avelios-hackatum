@@ -83,6 +83,18 @@ npm run dev   # http://localhost:5173
 
 Onboarding preferences (specialties, skills, personalities, difficulty) are defined in `frontend/src/onboarding/options.ts` and saved to `localStorage` under `vip.preferences`. Later they'll pick which patient cases to serve.
 
+## Datasets
+
+Patient cases are extracted from three datasets into `cases/<dataset>/` (committed). The raw downloads in `data/` are git-ignored; recreate them for free with `python fetch_transcripts.py`. Extraction calls the OpenAI API: check the cost first with `python extract_cases.py --source <name> --dry-run`.
+
+| Dataset | What | Licence | Cases |
+|---|---|---|---|
+| [Fareez et al. (2022)](https://doi.org/10.6084/m9.figshare.c.5545842.v1) | 272 simulated OSCE interviews, mostly respiratory | CC0 | `cases/fareez/` |
+| [PriMock57, Korfiatis et al. (2022)](https://github.com/babylonhealth/primock57) | 57 mock primary-care consultations | CC BY 4.0 | `cases/primock57/` |
+| [AgentClinic-MedQA, Schmidgall et al. (2024)](https://github.com/samuelschmidgall/agentclinic) | 215 OSCE-style patient cases | MIT | `cases/agentclinic/` |
+
+Case files are derived from these datasets: every fact keeps a `source_quote` copied from the original, and facts whose quote is not found there are dropped.
+
 ## Team
 
 - Ulaş Altıntaş

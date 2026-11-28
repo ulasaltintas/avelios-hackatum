@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Alex",
-    "age": null,
+    "age": "40 years",
     "gender": "null",
-    "occupation": null
+    "occupation": "cleaner"
   },
   "opening_line": "I have a really sore throat, started last night.",
   "facts": [
@@ -244,5 +244,9 @@
       "lay": "No, no.",
       "source_quote": "No, no."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }

@@ -7,9 +7,9 @@
   "diagnosis_source": "inferred",
   "patient": {
     "name": "John",
-    "age": null,
+    "age": "43 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "receptionist"
   },
   "opening_line": "I've just had this cough for the past week and I was worried I might have Covid.",
   "facts": [
@@ -279,5 +279,9 @@
       "lay": "Um not that I'm aware of.",
       "source_quote": "Um not that I'm aware of."
     }
-  ]
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
 }
