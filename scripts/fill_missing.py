@@ -301,7 +301,7 @@ def _has(case, category):
 
 
 def _add(case, fid, category, clinical, lay):
-    ids = {f["id"] for f in case["facts"]}
+    ids = {f.get("id") for f in case["facts"]}
     if fid in ids:
         return
     case["facts"].append({"id": fid, "category": category, "clinical": f"{clinical} (default: not covered in the source).",
@@ -424,8 +424,8 @@ def fill_clinical(case, rng):
         if in_source or any(re.search(blocker, f"{f['clinical']} {f['lay']}", re.I) for f in source
                             if kind in ("smoking", "alcohol", "medication")):
             continue  # the recording covers it: never override
-        case["facts"] = [f for f in case["facts"] if f["id"] != neutral_id]
-        if fid not in {f["id"] for f in case["facts"]}:
+        case["facts"] = [f for f in case["facts"] if f.get("id") != neutral_id]
+        if fid not in {f.get("id") for f in case["facts"]}:
             case["facts"].append({"id": fid, "category": category, "clinical": f"{clinical} (added: not covered in the source).",
                                   "lay": lay, "importance": "supporting", "generated": True})
             added.append(fid)
