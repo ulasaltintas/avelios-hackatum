@@ -376,10 +376,24 @@ class PipelineTests(unittest.TestCase):
             for key in ("name", "age", "gender", "occupation", "height_cm", "weight_kg", "handedness"):
                 self.assertTrue(p.get(key) is not None and p.get(key) != "", (cid, key))
             bmi = p["weight_kg"] / (p["height_cm"] / 100) ** 2
-            self.assertTrue((16 <= bmi <= 36) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
+            self.assertTrue((16 <= bmi <= 46) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
             for area in areas:
                 self.assertTrue(any(f["category"] == area for f in c["facts"]), (cid, area))
         self.assertIn("kg (give it roughly", build_system_prompt(DATASET["RES0001"], PERSONAS["anxious"]))
+
+    def test_body_follows_what_the_case_says(self):
+        def body(*lines):
+            case = {"case_id": "B1", "diagnosis": "neuropathy", "facts": [
+                {"category": "past medical history", "clinical": l, "lay": l} for l in lines],
+                "patient": {"name": "Omar", "age": 58, "gender": "male"}}
+            b = fill_missing.pick_body(case, random.Random(1))
+            return b["weight_kg"] / (b["height_cm"] / 100) ** 2, b
+        self.assertGreaterEqual(body("Diagnosed with obesity.")[0], 30)        # the 63 kg at 173 cm "obese" patient
+        self.assertGreaterEqual(body("History of morbid obesity.")[0], 40)
+        self.assertTrue(25 <= body("Patient is overweight.")[0] < 30)
+        self.assertEqual(59, body("I weigh about 130 pounds.")[1]["weight_kg"])
+        self.assertEqual(142, body("I'm about 4'8\" tall.")[1]["height_cm"])
+        self.assertEqual({}, fill_missing.body_from_text("Pain in my right foot for 2 days."))
 
     def test_tidy_fixes_extraction_slips(self):
         baby = {"case_id": "Z3", "speaker": "parent or carer of the patient", "facts": [],

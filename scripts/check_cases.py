@@ -79,6 +79,18 @@ def problems(case: dict) -> list[str]:
                 and age > 25:
             found.append(f"a parent speaks for a patient aged {age}")
     gen = {f.get("id"): f for f in case["facts"] if f.get("generated")}
+    if age is not None and age >= 16 and p.get("height_cm") and p.get("weight_kg"):  # body size vs the case's words
+        bmi = p["weight_kg"] / (p["height_cm"] / 100) ** 2
+        own = " ".join(f"{f['clinical']} {f['lay']}" for f in case["facts"]
+                       if not f.get("generated") and f["category"] != "family history")
+        if re.search(r"\bobes", own, re.I) and not re.search(r"\b(not|no) obes", own, re.I) and bmi < 30:
+            found.append(f"obese, but BMI {bmi:.1f}")
+        if re.search(r"overweight", own, re.I) and bmi < 25:
+            found.append(f"overweight, but BMI {bmi:.1f}")
+        if re.search(r"underweight|\bthin\b|malnourish|cachex", own, re.I) and bmi > 21:
+            found.append(f"underweight, but BMI {bmi:.1f}")
+        if re.search(r"left[- ]handed", own, re.I) and p.get("handedness") != "left":
+            found.append("left-handed in the case, not in the profile")
     positive = " ".join(f["clinical"] for f in case["facts"] if not f.get("generated")
                         and f["category"] not in ("family history", "negatives")
                         and not re.match(r"\s*(no|not|never|denies|nil|none|without)\b", f["clinical"], re.I))
