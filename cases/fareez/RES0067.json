@@ -12,9 +12,9 @@
     "age": "2 years",
     "gender": "female",
     "occupation": "baby, at home",
-    "height_cm": 61,
-    "weight_kg": 6,
-    "handedness": "right"
+    "height_cm": 81,
+    "weight_kg": 11.0,
+    "handedness": "not yet clear"
   },
   "opening_line": "My daughter seems to be getting really sick.",
   "facts": [
@@ -159,10 +159,42 @@
       "generated": true
     },
     {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "other_medication",
       "category": "medication",
       "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
-      "lay": "Nothing else regularly, apart from what I've said.",
+      "lay": "Nothing else regularly, no.",
       "importance": "supporting",
       "generated": true
     }
@@ -170,11 +202,24 @@
   "generated": {
     "allergies": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Ruth",
+    "relation": "mother",
+    "gender": "female",
+    "age": 25,
+    "occupation": "office administrator"
   }
 }

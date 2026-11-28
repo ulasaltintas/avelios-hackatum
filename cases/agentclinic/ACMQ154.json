@@ -13,9 +13,9 @@
     "age": "18 months",
     "gender": "male",
     "occupation": "baby, at home",
-    "height_cm": 176,
-    "weight_kg": 88,
-    "handedness": "right"
+    "height_cm": 68,
+    "weight_kg": 7.0,
+    "handedness": "not yet clear"
   },
   "opening_line": "He's had a fever and a rash for a couple of days.",
   "facts": [
@@ -158,10 +158,42 @@
       "generated": true
     },
     {
-      "id": "other_social",
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
       "category": "social history",
-      "clinical": "No further social history of note (added: not covered in the source).",
-      "lay": "Nothing much else to say really.",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "He lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
       "importance": "supporting",
       "generated": true
     },
@@ -169,7 +201,7 @@
       "id": "regular_medication",
       "category": "medication",
       "clinical": "No regular medication (added: not covered in the source).",
-      "lay": "No, I don't take anything regularly.",
+      "lay": "No, he doesn't take anything regularly.",
       "importance": "supporting",
       "generated": true
     }
@@ -177,12 +209,25 @@
   "generated": {
     "name": true,
     "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "no_smoking_home",
+      "living_situation",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation",
-      "social"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Ruth",
+    "relation": "mother",
+    "gender": "female",
+    "age": 26,
+    "occupation": "bus driver"
   }
 }

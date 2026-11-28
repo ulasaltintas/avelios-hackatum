@@ -34,8 +34,8 @@
     "age": "5 years",
     "gender": "male",
     "occupation": "school pupil",
-    "height_cm": 84,
-    "weight_kg": 11,
+    "height_cm": 104,
+    "weight_kg": 16.7,
     "handedness": "right"
   },
   "opening_line": "Hi, my son Dave has his asthma has been really bad over the past few days.",
@@ -228,14 +228,41 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "immunisations"
+    ],
     "clinical_background": [],
     "profile": [
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Maria",
+    "relation": "mother",
+    "gender": "female",
+    "age": 38,
+    "occupation": "pharmacist"
   }
 }

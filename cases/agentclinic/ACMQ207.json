@@ -4,7 +4,7 @@
   "reviewed": false,
   "source": "ACMQ207 (auto-extracted with gpt-4o-mini)",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "father of the patient",
   "diagnosis": "Ewing sarcoma",
   "diagnosis_source": "stated",
   "specialty": "other",
@@ -13,8 +13,8 @@
     "age": "13 years",
     "gender": "male",
     "occupation": "student",
-    "height_cm": 124,
-    "weight_kg": 27,
+    "height_cm": 147,
+    "weight_kg": 37.8,
     "handedness": "right"
   },
   "opening_line": "I've been having pain in my left leg.",
@@ -132,55 +132,63 @@
       "id": "fh_none_known",
       "category": "family history",
       "clinical": "No known family history of significant illness (default: not covered in the source).",
-      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "pmh_none_known",
       "category": "past medical history",
-      "clinical": "No significant past medical history (default: not covered in the source).",
-      "lay": "No, I've always been pretty healthy.",
+      "clinical": "Born at term without complications; otherwise healthy (default: not covered in the source).",
+      "lay": "He was born on time, no problems, and he's been healthy really.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "non_smoker",
-      "category": "social history",
-      "clinical": "Non-smoker (default: not covered in the source).",
-      "lay": "No, never smoked.",
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "alcohol_occasional",
+      "id": "no_smoking_home",
       "category": "social history",
-      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
-      "lay": "Just the odd drink at the weekend.",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "living_situation",
       "category": "social history",
-      "clinical": "Lives with parents (default: not covered in the source).",
-      "lay": "I still live with my parents.",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "He lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "He's at school, doing fine there.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_concern",
       "category": "ideas, concerns, expectations",
-      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
-      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_expectation",
       "category": "ideas, concerns, expectations",
-      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
-      "lay": "I wanted to see if I need any tests or anything.",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
       "importance": "supporting",
       "generated": true
     },
@@ -188,7 +196,7 @@
       "id": "other_medication",
       "category": "medication",
       "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
-      "lay": "Nothing else regularly, apart from what I've said.",
+      "lay": "Nothing else regularly, no.",
       "importance": "supporting",
       "generated": true
     }
@@ -196,18 +204,28 @@
   "generated": {
     "name": true,
     "allergies": true,
+    "carer": true,
     "history": [
-      "family_history",
-      "past_medical_history",
-      "smoking",
-      "alcohol",
-      "living",
-      "ice"
+      "fh_none_known",
+      "pmh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "living_situation",
+      "school",
+      "ice_concern",
+      "ice_expectation"
     ],
     "clinical_background": [],
     "profile": [
       "body",
       "medication"
     ]
+  },
+  "carer": {
+    "name": "Kenji",
+    "relation": "father",
+    "gender": "male",
+    "age": 37,
+    "occupation": "chef"
   }
 }

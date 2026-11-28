@@ -12,8 +12,8 @@
     "age": "8 years",
     "gender": "female",
     "occupation": "school pupil",
-    "height_cm": 100,
-    "weight_kg": 17,
+    "height_cm": 121,
+    "weight_kg": 25.1,
     "handedness": "right"
   },
   "opening_line": "I've noticed that she's been quite wheezy for the past four to five days.",
@@ -306,6 +306,38 @@
       "source_quote": "Yeah."
     },
     {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "She's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "other_allergies",
       "category": "allergies",
       "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
@@ -317,10 +349,24 @@
   "generated": {
     "occupation": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "school",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "allergies",
       "body"
     ]
+  },
+  "carer": {
+    "name": "Linda",
+    "relation": "mother",
+    "gender": "female",
+    "age": 43,
+    "occupation": "receptionist"
   }
 }

@@ -12,8 +12,8 @@
     "age": "5 years",
     "gender": "female",
     "occupation": "school pupil",
-    "height_cm": 78,
-    "weight_kg": 11,
+    "height_cm": 99,
+    "weight_kg": 17.1,
     "handedness": "right"
   },
   "opening_line": "My daughter is walking funny and has a limp.",
@@ -297,14 +297,50 @@
       "clinical": "No family history of musculoskeletal or neurological conditions.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
+    "carer": true,
+    "history": [
+      "immunisations",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Joanne",
+    "relation": "mother",
+    "gender": "female",
+    "age": 40,
+    "occupation": "electrician"
   }
 }

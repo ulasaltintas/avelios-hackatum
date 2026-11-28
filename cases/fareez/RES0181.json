@@ -4,7 +4,7 @@
   "dropped_facts": [
     "tonsils_soreness"
   ],
-  "speaker": "patient",
+  "speaker": "mother of the patient",
   "diagnosis": "strep throat",
   "diagnosis_source": "stated",
   "patient": {
@@ -12,8 +12,8 @@
     "age": "15 years",
     "gender": "female",
     "occupation": "student",
-    "height_cm": 137,
-    "weight_kg": 35,
+    "height_cm": 159,
+    "weight_kg": 45.5,
     "handedness": "right"
   },
   "opening_line": "I've had a sore throat for the past three days and a fever.",
@@ -350,16 +350,16 @@
     {
       "id": "ice_concern",
       "category": "ideas, concerns, expectations",
-      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
-      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_expectation",
       "category": "ideas, concerns, expectations",
-      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
-      "lay": "I wanted to see if I need any tests or anything.",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
       "importance": "supporting",
       "generated": true
     }
@@ -367,12 +367,21 @@
   "generated": {
     "gender": true,
     "name": true,
+    "carer": true,
     "history": [
-      "ice"
+      "ice_concern",
+      "ice_expectation"
     ],
     "clinical_background": [],
     "profile": [
       "body"
     ]
+  },
+  "carer": {
+    "name": "Ayesha",
+    "relation": "mother",
+    "gender": "female",
+    "age": 49,
+    "occupation": "construction worker"
   }
 }

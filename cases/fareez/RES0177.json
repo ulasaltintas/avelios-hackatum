@@ -10,9 +10,9 @@
     "age": "1 year",
     "gender": "male",
     "occupation": "baby, at home",
-    "height_cm": 59,
-    "weight_kg": 6,
-    "handedness": "right"
+    "height_cm": 79,
+    "weight_kg": 10.8,
+    "handedness": "not yet clear"
   },
   "opening_line": "I brought my son in today because he had a fever and a cough.",
   "facts": [
@@ -274,15 +274,42 @@
       "clinical": "No nausea or vomiting",
       "lay": "He hasn't had any nausea or vomiting.",
       "source_quote": "he hasn't had any, like nausea or vomiting though."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Leah",
+    "relation": "mother",
+    "gender": "female",
+    "age": 36,
+    "occupation": "receptionist"
   }
 }

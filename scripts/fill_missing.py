@@ -70,7 +70,7 @@ def _text(case):
 
 
 def _age_number(age):
-    m = re.search(r"(\d+)", str(age or ""))  # also "almost 75 years"
+    m = re.search(r"(\d+)", "" if age is None else str(age))  # 0 is a real age (a baby)  # also "almost 75 years"
     if not m:
         return None
     return 0 if re.search(r"month|week|day", str(age), re.IGNORECASE) else int(m.group(1))
@@ -257,10 +257,10 @@ def tidy(case):
     if NEWBORN.match(str(p.get("age") or "")):
         p["age"] = "2 weeks"
     lay = " ".join(f["lay"] for f in case["facts"] if f["category"] != "family history")
-    if str(case.get("speaker", "patient")).strip().lower() != "patient":
+    age = _age_number(p.get("age"))
+    if str(case.get("speaker", "patient")).strip().lower() != "patient" and (age is None or age >= 16):
         if len(FIRST_PERSON.findall(lay)) >= 3 and not THIRD_PERSON.search(lay):
             case["speaker"] = "patient"
-    age = _age_number(p.get("age"))
     if str(case.get("speaker", "patient")).strip().lower() == "patient" and age is not None and age < 16 \
             and (OWN_WORK.search(lay) or OWN_WORK.search(_patient_lines(case))):
         p["age"] = None  # e.g. an actor's made-up date of birth: someone who goes to work is an adult; refilled below
@@ -407,14 +407,16 @@ KIND = {
 
 def fill_clinical(case, rng):
     """For about CLINICAL_SHARE of the cases a rule fits: condition-related background. Returns ids added."""
-    if str(case.get("speaker", "patient")).strip().lower() != "patient" or rng.random() >= CLINICAL_SHARE:
+    if str(case.get("speaker", "patient")).strip().lower() != "patient" or is_child(case) \
+            or rng.random() >= CLINICAL_SHARE:
         return []
     dx = str(case.get("diagnosis") or "")
     rule = next((items for pattern, items in CLINICAL if re.search(pattern, dx, re.I)), None)
     if not rule:
         return []
     p, added = case["patient"], []
-    age = _age_number(p.get("age")) or 40
+    age = _age_number(p.get("age"))
+    age = 40 if age is None else age
     source = [f for f in case["facts"] if not f.get("generated")]
     for kind, fid, clinical, lay in rule:
         category, neutral_id, blocker = KIND[kind]
@@ -467,14 +469,30 @@ def pick_any_occupation(case, rng):
     return rng.choice(JOBS)
 
 
+def _age_months(p):
+    text = str(p.get("age_text") or p.get("age") or "")
+    n = _age_number(text) if not re.search(r"month|week|day", text, re.I) else None
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(month|week|day)", text, re.I)
+    if m:
+        v = float(m.group(1))
+        return v if m.group(2).lower().startswith("month") else v / 4.3 if m.group(2).lower().startswith("week") else v / 30
+    return (n or 0) * 12
+
+
 def pick_body(case, rng):
     """Height (cm), weight (kg) and handedness that fit gender, age and the condition."""
     p = case["patient"]
-    age = _age_number(p.get("age")) or 40
+    age = _age_number(p.get("age"))
+    age = 40 if age is None else age
     female = str(p.get("gender", "")).startswith("f")
-    if age < 16:  # children: rough growth-chart values
-        height = round(50 + 6.0 * age + rng.uniform(-4, 4)) if age >= 1 else round(rng.uniform(50, 75))
-        bmi = rng.uniform(15, 19)
+    if age < 16:  # children: rough growth-chart values (WHO / CDC medians, +-1 SD)
+        months = _age_months(p)
+        if months < 12:
+            height = round(50 + 2.1 * months + rng.uniform(-2, 2))
+            weight = round(3.4 + 0.6 * months + rng.uniform(-0.6, 0.6), 1)
+            return {"height_cm": int(height), "weight_kg": weight, "handedness": "not yet clear"}
+        height = round(76 + 6.2 * (age - 1) + rng.uniform(-4, 4))
+        bmi = rng.uniform(15, 18.5)
     else:
         height = round(rng.gauss(163 if female else 176, 6.5 if female else 7))
         if age >= 70:
@@ -490,9 +508,10 @@ def pick_body(case, rng):
             bmi = rng.uniform(27.5, 34.0)
         else:
             bmi = rng.uniform(20.5, 29.0)
-    weight = round(bmi * (height / 100) ** 2) if age >= 1 else round(rng.uniform(3.5, 9.5), 1)
-    return {"height_cm": int(height), "weight_kg": weight,
-            "handedness": "left" if rng.random() < 0.1 else "right"}
+    weight = round(bmi * (height / 100) ** 2, 1 if age < 16 else None)
+    weight = int(weight) if age >= 16 else weight
+    hand = "not yet clear" if age < 4 else "left" if rng.random() < 0.1 else "right"
+    return {"height_cm": int(height), "weight_kg": weight, "handedness": hand}
 
 
 # Standard regular medicines for an ESTABLISHED long-term condition (diagnosis or past history).
@@ -546,7 +565,17 @@ def fill_profile(case, rng):
         re.search(r"medic|tablet|pill|inhaler|prescri|\bmg\b|ibuprofen|paracetamol|antibiotic|insulin|"
                   r"treated with|managed with|controlled with (?!diet)|\btak(es|ing)\b|\bon \w+(ine|ol|pril|sartan|statin|ide|one|in)\b",
                   f"{f['clinical']} {f['lay']}", re.I) for f in source)
-    if not has_med:
+    if not has_med and is_child(case):
+        w = _pron(case)
+        asthma = re.search(r"asthma", str(case.get("diagnosis") or "") + " " + _text(case), re.I) and \
+            ESTABLISHED.search(str(case.get("diagnosis") or ""))
+        clinical, lay = (("Salbutamol (blue) reliever inhaler as needed", "{He} has a blue inhaler for when it's bad.")
+                         if asthma else ("No regular medication", "No, {he} doesn't take anything regularly."))
+        case["facts"].append({"id": "regular_medication", "category": "medication",
+                              "clinical": f"{clinical} (added: not covered in the source).", "lay": lay.format(**w),
+                              "importance": "supporting", "generated": True})
+        done.append("medication")
+    elif not has_med:
         clinical, lay = pick_medication(case)
         case["facts"].append({"id": "regular_medication", "category": "medication",
                               "clinical": f"{clinical} (added: not covered in the source).", "lay": lay,
@@ -563,6 +592,9 @@ def fill_profile(case, rng):
                                  "Nothing else major, no."),
         "social history": ("other_social", "Non-smoker; drinks occasionally", "I don't smoke, and I only drink now and then."),
     }
+    if is_child(case):
+        others["medication"] = (others["medication"][0], others["medication"][1], "Nothing else regularly, no.")
+        others["social history"] = ("other_social", "No smokers at home", "No, nobody smokes at home.")
     for category, (fid, clinical, lay) in others.items():
         if not any(f["category"] == category for f in case["facts"]):
             if category == "social history" and re.search(r"smok|alcohol|drink", _text(case)):
@@ -572,6 +604,77 @@ def fill_profile(case, rng):
                                   "importance": "supporting", "generated": True})
             done.append(category.split()[0])
     return done
+
+
+# ---- children (under 16): a parent answers for them ----
+def is_child(case):
+    age = _age_number(case["patient"].get("age"))
+    return age is not None and age < 16
+
+
+def _pron(case):
+    female = str(case["patient"].get("gender", "")).startswith("f")
+    return {"he": "she" if female else "he", "He": "She" if female else "He", "his": "her" if female else "his",
+            "him": "her" if female else "him", "His": "Her" if female else "His"}
+
+
+def make_parent(case, rng):
+    """The parent who brings the child: speaker and a profile (name, gender, age, job). Returns True if added."""
+    if case.get("carer"):
+        return False
+    speaker = str(case.get("speaker", "patient")).lower()
+    if re.search(r"\b(father|dad)\b", speaker):
+        gender = "male"
+    elif re.search(r"\b(mother|mum|mom)\b", speaker):
+        gender = "female"
+    else:
+        gender = "female" if rng.random() < 0.6 else "male"
+    if speaker == "patient" or not re.search(r"mother|father|mum|mom|dad|parent|carer|guardian", speaker):
+        case["speaker"] = f"{'mother' if gender == 'female' else 'father'} of the patient"
+    child_age = _age_number(case["patient"].get("age")) or 0
+    name = rng.choice([n for n in NAMES[gender] if n != case["patient"].get("name")])
+    case["carer"] = {"name": name, "relation": "mother" if gender == "female" else "father", "gender": gender,
+                     "age": max(20, min(56, child_age + rng.randint(22, 38))), "occupation": rng.choice(JOBS)}
+    return True
+
+
+CHILD_CHRONIC = re.compile(r"asthma|epilep|diabet|cystic fibrosis|eczema|sickle|congenital|cerebral palsy|"
+                           r"down syndrome|autis|adhd", re.I)
+
+
+def fill_child_history(case, rng):
+    """Everyday background for a child, said by the parent in the third person. Returns areas filled."""
+    w, text, filled = _pron(case), _text(case), []
+    age = _age_number(case["patient"].get("age")) or 0
+    dx = str(case.get("diagnosis") or "")
+
+    def add(fid, category, clinical, lay):
+        _add(case, fid, category, clinical, lay.format(**w))
+        filled.append(fid)
+    if not _has(case, "family history"):
+        add("fh_none_known", "family history", "No known family history of significant illness",
+            rng.choice(["Not that we know of, no. Nothing really runs in the family.",
+                        "No, nothing like that in the family as far as I know."]))
+    if not _has(case, "past medical history") and not CHILD_CHRONIC.search(dx):
+        add("pmh_none_known", "past medical history", "Born at term without complications; otherwise healthy",
+            "{He} was born on time, no problems, and {he}'s been healthy really.")
+    if not re.search(r"immunis|immuniz|vaccin|jabs?\b", text):
+        add("immunisations", "past medical history", "Immunisations up to date",
+            "Yes, all {his} jabs are up to date.")
+    if not re.search(r"smok", text):
+        add("no_smoking_home", "social history", "No smokers at home", "No, nobody smokes at home.")
+    if not re.search(r"\blive|living|lives|home", text):
+        add("living_situation", "social history", "Lives at home with parents", "{He} lives at home with us.")
+    if age >= 3 and not re.search(r"school|nursery|daycare|day care|kindergarten", text):
+        add("school", "social history", "Attends nursery" if age < 5 else "Attends school",
+            ("{He} goes to nursery a few days a week." if age < 5 else "{He}'s at school, doing fine there."))
+    if not _has(case, "ideas, concerns, expectations"):
+        add("ice_concern", "ideas, concerns, expectations", "Parent worried it might be something serious",
+            rng.choice(["I'm just worried it might be something serious.", "It's not like {him}, and that's what worries me."]))
+        add("ice_expectation", "ideas, concerns, expectations", "Parent wants to know what is causing it and how to help",
+            rng.choice(["I'd just like to know what's causing it and how to help {him}.",
+                        "I want to make sure {he}'s going to be okay."]))
+    return filled
 
 
 def fill_case(case, ages_by_dx=None):
@@ -622,6 +725,14 @@ def fill_case(case, ages_by_dx=None):
         })
         generated["allergies"] = True
         filled.append("allergies")
+    if is_child(case) and make_parent(case, random.Random(f"parent:{case['case_id']}")):
+        generated["carer"] = True
+        filled.append("carer")
+    if is_child(case) and not generated.get("history"):
+        history = fill_child_history(case, random.Random(f"history:{case['case_id']}"))
+        if history:
+            generated["history"] = history
+            filled.append("history")
     if not generated.get("history"):  # once filled, left alone (idempotent)
         history = fill_history(case, random.Random(f"history:{case['case_id']}"))
         if history:
@@ -644,7 +755,7 @@ def main():
     paths = sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
     cases = {p: json.loads(p.read_text()) for p in paths}
     ages_by_dx = known_ages_by_diagnosis(cases.values())
-    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0, "history": 0, "clinical": 0, "profile": 0}
+    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0, "history": 0, "clinical": 0, "profile": 0, "carer": 0}
     for path, case in cases.items():
         before = json.dumps(case, sort_keys=True)
         filled = fill_case(case, ages_by_dx)

@@ -40,9 +40,9 @@
     "age": "1 year",
     "gender": "female",
     "occupation": "baby, at home",
-    "height_cm": 55,
-    "weight_kg": 5,
-    "handedness": "right"
+    "height_cm": 75,
+    "weight_kg": 9.4,
+    "handedness": "not yet clear"
   },
   "opening_line": "I'm bringing my one year old daughter in because she's had this fever, runny nose and cough.",
   "facts": [
@@ -152,10 +152,50 @@
       "generated": true
     },
     {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "regular_medication",
       "category": "medication",
       "clinical": "No regular medication (added: not covered in the source).",
-      "lay": "No, I don't take anything regularly.",
+      "lay": "No, she doesn't take anything regularly.",
       "importance": "supporting",
       "generated": true
     }
@@ -163,11 +203,25 @@
   "generated": {
     "allergies": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Ayesha",
+    "relation": "mother",
+    "gender": "female",
+    "age": 24,
+    "occupation": "accountant"
   }
 }

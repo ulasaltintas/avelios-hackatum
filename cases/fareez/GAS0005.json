@@ -13,8 +13,8 @@
     "age": "6 years",
     "gender": "male",
     "occupation": "school pupil",
-    "height_cm": 83,
-    "weight_kg": 12,
+    "height_cm": 104,
+    "weight_kg": 18.8,
     "handedness": "left"
   },
   "opening_line": "My son has been having a stomach ache.",
@@ -286,10 +286,34 @@
       "source_quote": "Uh, we are getting the 10 year old tested for just uh, asthma."
     },
     {
-      "id": "other_allergies",
-      "category": "allergies",
-      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
-      "lay": "No other allergies that I know of.",
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "He's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
       "importance": "supporting",
       "generated": true
     },
@@ -297,7 +321,15 @@
       "id": "other_medication",
       "category": "medication",
       "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
-      "lay": "Nothing else regularly, apart from what I've said.",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
       "importance": "supporting",
       "generated": true
     }
@@ -305,11 +337,25 @@
   "generated": {
     "occupation": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "school",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "allergies",
       "body",
       "medication"
     ]
+  },
+  "carer": {
+    "name": "Fatima",
+    "relation": "mother",
+    "gender": "female",
+    "age": 39,
+    "occupation": "software developer"
   }
 }

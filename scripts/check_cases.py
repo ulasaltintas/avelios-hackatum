@@ -71,20 +71,24 @@ def problems(case: dict) -> list[str]:
         if re.search(r"\b(university|college) student\b", job) and not 16 <= age <= 45:
             found.append(f"student aged {age}")
         if job and not re.search(r"pupil|student|retired|child|none|unemployed|preschool|nursery|toddler|"
-                                 r"kindergarten|school", job) and age < 16:
+                                 r"kindergarten|school|baby|home", job) and age < 16:
             found.append(f"works as {job!r} aged {age}")
-        if age < 3 and job:
+        if age < 3 and job and "baby" not in job:
             found.append(f"occupation {job!r} for a {age}-year-old")
         if carer and re.search(r"\b(mother|father|mum|mom|dad|parent)\b", str(case.get("speaker")), re.IGNORECASE) \
                 and age > 25:
             found.append(f"a parent speaks for a patient aged {age}")
+    if age is not None and age < 16:
+        if not carer:
+            found.append(f"a {age}-year-old speaks for themselves")
+        if not (case.get("carer") or {}).get("name"):
+            found.append("a child without a parent profile")
     return found
 
 
 def unused_child(case: dict) -> bool:
-    """Under 16: the app leaves these out (vip.cases.MIN_PATIENT_AGE), so their wording isn't checked."""
-    age = _age_number(case["patient"].get("age"))
-    return age is not None and age < 16
+    """Children are used now (a parent answers), so every case is checked."""
+    return False
 
 
 def main() -> None:

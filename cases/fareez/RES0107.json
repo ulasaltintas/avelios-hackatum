@@ -13,8 +13,8 @@
     "age": "6 years",
     "gender": "male",
     "occupation": "school pupil",
-    "height_cm": 87,
-    "weight_kg": 12,
+    "height_cm": 108,
+    "weight_kg": 18.5,
     "handedness": "right"
   },
   "opening_line": "Hi I'm here with my son and he's just been feeling awful.",
@@ -384,6 +384,14 @@
       "source_quote": "Oh yeah he's doing great."
     },
     {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "He's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "other_allergies",
       "category": "allergies",
       "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
@@ -396,10 +404,21 @@
     "age": true,
     "occupation": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "school"
+    ],
     "clinical_background": [],
     "profile": [
       "allergies",
       "body"
     ]
+  },
+  "carer": {
+    "name": "Mei",
+    "relation": "mother",
+    "gender": "female",
+    "age": 42,
+    "occupation": "pharmacist"
   }
 }

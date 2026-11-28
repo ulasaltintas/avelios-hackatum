@@ -47,13 +47,22 @@ class DatasetCaseTests(unittest.TestCase):
             self.assertIsInstance(case["patient"]["age"], int)
             self.assertIn(case["patient"]["gender"], ("female", "male"), case["case_id"])
 
-    def test_only_patients_of_16_or_older(self):
-        self.assertTrue(all(c["patient"]["age"] >= 16 and c.get("speaker", "patient") == "patient"
-                            for c in DATASET.values()))
-        self.assertGreater(len(list_dataset_cases(min_age=0)), len(DATASET))  # the children are in the files
+    def test_children_have_a_parent_and_adults_speak_for_themselves(self):
+        kids = [c for c in DATASET.values() if c["patient"]["age"] < 16]
+        self.assertGreater(len(kids), 50)
+        for c in kids:
+            self.assertNotEqual("patient", c["speaker"], c["case_id"])
+            self.assertTrue(c["carer"]["name"] and c["carer"]["age"] >= 20, c["case_id"])
+            self.assertLess(c["patient"]["weight_kg"], 80, c["case_id"])
+        for c in DATASET.values():
+            if c["patient"]["age"] >= 16:
+                self.assertEqual("patient", c.get("speaker", "patient"), c["case_id"])
+        prompt = build_system_prompt(kids[0], PERSONAS["anxious"])
+        self.assertIn(f"You are {kids[0]['carer']['name']}", prompt)
+        self.assertIn("always turn them into the third person", prompt)
         from vip.generator import pick_identity, pick_profile
         rng = random.Random(3)
-        self.assertTrue(all(pick_identity(None, rng)["age"] >= 16 for _ in range(300)))
+        self.assertTrue(all(pick_identity(None, rng)["age"] >= 16 for _ in range(300)))  # generated: adults
         self.assertGreaterEqual(pick_profile(None, rng, {"name": "Kid A", "age": 9, "gender": "male"})["age"], 16)
 
     def test_age_text_kept_only_where_it_matters(self):
@@ -337,19 +346,25 @@ class PipelineTests(unittest.TestCase):
         for cid, c in DATASET.items():
             p = c["patient"]
             for key in ("name", "age", "gender", "occupation", "height_cm", "weight_kg", "handedness"):
-                self.assertTrue(p.get(key), (cid, key))
-            self.assertTrue(16 <= p["weight_kg"] / (p["height_cm"] / 100) ** 2 <= 36, cid)  # a plausible BMI
+                self.assertTrue(p.get(key) is not None and p.get(key) != "", (cid, key))
+            bmi = p["weight_kg"] / (p["height_cm"] / 100) ** 2
+            self.assertTrue((16 <= bmi <= 36) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
             for area in areas:
                 self.assertTrue(any(f["category"] == area for f in c["facts"]), (cid, area))
         self.assertIn("kg (give it roughly", build_system_prompt(DATASET["RES0001"], PERSONAS["anxious"]))
 
     def test_tidy_fixes_extraction_slips(self):
+        baby = {"case_id": "Z3", "speaker": "parent or carer of the patient", "facts": [],
+                "patient": {"name": "Ana", "age": "newborn", "gender": "F", "occupation": "null"}}
+        fill_missing.tidy(baby)  # a baby's carer always keeps speaking
+        self.assertEqual(("female", "2 weeks", "parent or carer of the patient"),
+                         (baby["patient"]["gender"], baby["patient"]["age"], baby["speaker"]))
         case = {"case_id": "Z2", "speaker": "parent or carer of the patient", "source_transcript": "data/none.txt",
-                "patient": {"name": "Vincent", "age": "newborn", "gender": "M", "occupation": "null"},
+                "patient": {"name": "Vincent", "age": "40", "gender": "M", "occupation": "null"},
                 "facts": [{"category": "presenting complaint", "clinical": "x", "lay": l} for l in
                           ("I was stung by a wasp.", "My lips feel odd.", "I'm short of breath.")]}
         fill_missing.tidy(case)
-        self.assertEqual(("male", "2 weeks", "patient"), (case["patient"]["gender"], case["patient"]["age"], case["speaker"]))
+        self.assertEqual(("male", "patient"), (case["patient"]["gender"], case["speaker"]))  # an adult speaking as "I"
 
     def test_carer_gender_from_pronouns(self):
         case = {"case_id": "Y", "speaker": "mother of the patient", "patient": {"gender": "null"},

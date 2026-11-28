@@ -13,9 +13,9 @@
     "age": "2 years",
     "gender": "female",
     "occupation": "baby, at home",
-    "height_cm": 61,
-    "weight_kg": 7,
-    "handedness": "right"
+    "height_cm": 81,
+    "weight_kg": 11.4,
+    "handedness": "not yet clear"
   },
   "opening_line": "I've noticed some bumps on her tummy.",
   "facts": [
@@ -134,10 +134,50 @@
       "generated": true
     },
     {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "She lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "regular_medication",
       "category": "medication",
       "clinical": "No regular medication (added: not covered in the source).",
-      "lay": "No, I don't take anything regularly.",
+      "lay": "No, she doesn't take anything regularly.",
       "importance": "supporting",
       "generated": true
     }
@@ -145,11 +185,25 @@
   "generated": {
     "name": true,
     "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "no_smoking_home",
+      "living_situation",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Elif",
+    "relation": "mother",
+    "gender": "female",
+    "age": 40,
+    "occupation": "sales manager"
   }
 }

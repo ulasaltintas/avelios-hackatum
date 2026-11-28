@@ -13,8 +13,8 @@
     "age": "10 years",
     "gender": "male",
     "occupation": "school pupil",
-    "height_cm": 106,
-    "weight_kg": 18,
+    "height_cm": 128,
+    "weight_kg": 25.5,
     "handedness": "right"
   },
   "opening_line": "I'm bringing my son today because he's been coughing and wheezing.",
@@ -181,6 +181,30 @@
       "source_quote": "No, he hasn't actually."
     },
     {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "He lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "other_allergies",
       "category": "allergies",
       "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
@@ -192,11 +216,23 @@
   "generated": {
     "age": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "immunisations",
+      "no_smoking_home",
+      "living_situation"
+    ],
     "clinical_background": [],
     "profile": [
       "allergies",
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Mei",
+    "relation": "mother",
+    "gender": "female",
+    "age": 40,
+    "occupation": "warehouse worker"
   }
 }

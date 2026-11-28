@@ -161,13 +161,14 @@ def normalize_dataset_case(case: dict, dataset: str) -> dict:
     return case
 
 
-# Youngest patient used. Younger patients in the datasets are spoken for by a parent, which confused the
-# patient model (a mother answering "I'm one year old"), so they are left out.
+# Under this age a parent answers for the patient (case["carer"], scripts/fill_missing.py); generated
+# patients start here.
 MIN_PATIENT_AGE = 16
 
 
-def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = MIN_PATIENT_AGE) -> dict[str, dict]:
-    """The real-interview cases, ready to use: patients of min_age or older who speak for themselves.
+def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = 0) -> dict[str, dict]:
+    """The real-interview cases, ready to use: adults who speak for themselves, and children (under
+    MIN_PATIENT_AGE) whose parent answers for them. Adults with someone else answering are left out.
     A broken file is skipped, never fatal."""
     cases = {}
     for directory in dirs:
@@ -180,7 +181,8 @@ def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = MIN_PATIE
             except (CaseError, ValueError, OSError) as err:
                 print(f"Skipping case file {path.name}: {err}")
                 continue
-            if case["patient"]["age"] < min_age or is_carer(case):
+            child = case["patient"]["age"] < MIN_PATIENT_AGE
+            if case["patient"]["age"] < min_age or child != is_carer(case):
                 continue
             cases[case["case_id"]] = case
     return cases

@@ -4,7 +4,7 @@
   "reviewed": false,
   "source": "ACMQ085 (auto-extracted with gpt-4o-mini)",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "mother of the patient",
   "diagnosis": "Nightmare disorder",
   "diagnosis_source": "stated",
   "specialty": "psychiatry",
@@ -13,8 +13,8 @@
     "age": "8 years",
     "gender": "female",
     "occupation": "school pupil",
-    "height_cm": 97,
-    "weight_kg": 17,
+    "height_cm": 119,
+    "weight_kg": 25.6,
     "handedness": "right"
   },
   "opening_line": "I've been having trouble sleeping lately.",
@@ -162,39 +162,39 @@
       "id": "fh_none_known",
       "category": "family history",
       "clinical": "No known family history of significant illness (default: not covered in the source).",
-      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "non_smoker",
-      "category": "social history",
-      "clinical": "Non-smoker (default: not covered in the source).",
-      "lay": "I don't, no.",
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "alcohol_occasional",
+      "id": "no_smoking_home",
       "category": "social history",
-      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
-      "lay": "Just the odd drink at the weekend.",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_concern",
       "category": "ideas, concerns, expectations",
-      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
-      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_expectation",
       "category": "ideas, concerns, expectations",
-      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
-      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
       "importance": "supporting",
       "generated": true
     },
@@ -202,7 +202,7 @@
       "id": "other_medication",
       "category": "medication",
       "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
-      "lay": "Nothing else regularly, apart from what I've said.",
+      "lay": "Nothing else regularly, no.",
       "importance": "supporting",
       "generated": true
     }
@@ -210,17 +210,25 @@
   "generated": {
     "name": true,
     "allergies": true,
+    "carer": true,
     "history": [
-      "family_history",
-      "smoking",
-      "alcohol",
-      "ice"
+      "fh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
     ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Patricia",
+    "relation": "mother",
+    "gender": "female",
+    "age": 35,
+    "occupation": "chef"
   }
 }

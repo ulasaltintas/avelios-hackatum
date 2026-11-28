@@ -4,7 +4,7 @@
   "reviewed": false,
   "source": "ACMQ008 (auto-extracted with gpt-4o-mini)",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "mother of the patient",
   "diagnosis": "Congenital Rubella Infection",
   "diagnosis_source": "stated",
   "specialty": "psychiatry",
@@ -13,9 +13,9 @@
     "age": "2 weeks",
     "gender": "female",
     "occupation": "baby, at home",
-    "height_cm": 167,
-    "weight_kg": 58,
-    "handedness": "left"
+    "height_cm": 50,
+    "weight_kg": 3.8,
+    "handedness": "not yet clear"
   },
   "opening_line": "I've been having some health issues since I was born.",
   "facts": [
@@ -108,47 +108,47 @@
       "id": "fh_none_known",
       "category": "family history",
       "clinical": "No known family history of significant illness (default: not covered in the source).",
-      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "non_smoker",
-      "category": "social history",
-      "clinical": "Non-smoker (default: not covered in the source).",
-      "lay": "I don't, no.",
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "alcohol_occasional",
+      "id": "no_smoking_home",
       "category": "social history",
-      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
-      "lay": "Only socially, now and again.",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "living_situation",
       "category": "social history",
-      "clinical": "Lives alone (default: not covered in the source).",
-      "lay": "I live on my own.",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "She lives at home with us.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_concern",
       "category": "ideas, concerns, expectations",
-      "clinical": "Worried it might be something serious. (default: not covered in the source).",
-      "lay": "I suppose I'm just worried it might be something serious.",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_expectation",
       "category": "ideas, concerns, expectations",
-      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
-      "lay": "I wanted to see if I need any tests or anything.",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
       "importance": "supporting",
       "generated": true
     },
@@ -156,25 +156,33 @@
       "id": "other_medication",
       "category": "medication",
       "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
-      "lay": "Nothing else regularly, apart from what I've said.",
+      "lay": "Nothing else regularly, no.",
       "importance": "supporting",
       "generated": true
     }
   ],
   "generated": {
     "allergies": true,
+    "carer": true,
     "history": [
-      "family_history",
-      "smoking",
-      "alcohol",
-      "living",
-      "ice"
+      "fh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "living_situation",
+      "ice_concern",
+      "ice_expectation"
     ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Elif",
+    "relation": "mother",
+    "gender": "female",
+    "age": 33,
+    "occupation": "mechanic"
   }
 }

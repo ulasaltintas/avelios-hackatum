@@ -15,9 +15,9 @@
     "age": "2 weeks",
     "gender": "male",
     "occupation": "baby, at home",
-    "height_cm": 164,
-    "weight_kg": 60,
-    "handedness": "right"
+    "height_cm": 51,
+    "weight_kg": 4.1,
+    "handedness": "not yet clear"
   },
   "opening_line": "My baby is having trouble breathing.",
   "facts": [
@@ -86,10 +86,50 @@
       "generated": true
     },
     {
-      "id": "other_social",
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
       "category": "social history",
-      "clinical": "Non-smoker; drinks occasionally (added: not covered in the source).",
-      "lay": "I don't smoke, and I only drink now and then.",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "He lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
       "importance": "supporting",
       "generated": true
     },
@@ -97,7 +137,7 @@
       "id": "regular_medication",
       "category": "medication",
       "clinical": "No regular medication (added: not covered in the source).",
-      "lay": "No, I don't take anything regularly.",
+      "lay": "No, he doesn't take anything regularly.",
       "importance": "supporting",
       "generated": true
     }
@@ -105,12 +145,26 @@
   "generated": {
     "gender": true,
     "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "living_situation",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "body",
-      "medication",
-      "occupation",
-      "social"
+      "medication"
     ]
+  },
+  "carer": {
+    "name": "Elif",
+    "relation": "mother",
+    "gender": "female",
+    "age": 31,
+    "occupation": "teacher"
   }
 }

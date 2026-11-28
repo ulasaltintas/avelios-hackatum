@@ -2,7 +2,7 @@
   "case_id": "RES0082",
   "source_transcript": "data/fareez/transcripts/RES0082.txt",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "father of the patient",
   "diagnosis": "common cold",
   "diagnosis_source": "inferred",
   "patient": {
@@ -10,8 +10,8 @@
     "age": "14 years",
     "gender": "male",
     "occupation": "student",
-    "height_cm": 132,
-    "weight_kg": 30,
+    "height_cm": 155,
+    "weight_kg": 40.2,
     "handedness": "right"
   },
   "opening_line": "I've been having nasal congestion and sneezing a lot.",
@@ -251,47 +251,47 @@
       "id": "fh_none_known",
       "category": "family history",
       "clinical": "No known family history of significant illness (default: not covered in the source).",
-      "lay": "Not really, my family's been fairly healthy.",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "pmh_none_known",
       "category": "past medical history",
-      "clinical": "No significant past medical history (default: not covered in the source).",
-      "lay": "No, I've always been pretty healthy.",
+      "clinical": "Born at term without complications; otherwise healthy (default: not covered in the source).",
+      "lay": "He was born on time, no problems, and he's been healthy really.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "non_smoker",
-      "category": "social history",
-      "clinical": "Non-smoker (default: not covered in the source).",
-      "lay": "No, never smoked.",
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
       "importance": "supporting",
       "generated": true
     },
     {
-      "id": "alcohol_occasional",
+      "id": "no_smoking_home",
       "category": "social history",
-      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
-      "lay": "Just the odd drink at the weekend.",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_concern",
       "category": "ideas, concerns, expectations",
-      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
-      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
       "importance": "supporting",
       "generated": true
     },
     {
       "id": "ice_expectation",
       "category": "ideas, concerns, expectations",
-      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
-      "lay": "I'd just like to know what's causing it.",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
       "importance": "supporting",
       "generated": true
     }
@@ -299,16 +299,25 @@
   "generated": {
     "gender": true,
     "name": true,
+    "carer": true,
     "history": [
-      "family_history",
-      "past_medical_history",
-      "smoking",
-      "alcohol",
-      "ice"
+      "fh_none_known",
+      "pmh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
     ],
     "clinical_background": [],
     "profile": [
       "body"
     ]
+  },
+  "carer": {
+    "name": "Patrick",
+    "relation": "father",
+    "gender": "male",
+    "age": 47,
+    "occupation": "accountant"
   }
 }

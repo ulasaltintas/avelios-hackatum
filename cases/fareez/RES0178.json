@@ -10,9 +10,9 @@
     "age": "1 year",
     "gender": "male",
     "occupation": "baby, at home",
-    "height_cm": 59,
-    "weight_kg": 6,
-    "handedness": "left"
+    "height_cm": 79,
+    "weight_kg": 10.2,
+    "handedness": "not yet clear"
   },
   "opening_line": "I'm bringing in my year old son here with a fever and a cough and a runny nose.",
   "facts": [
@@ -290,6 +290,22 @@
       "source_quote": "I don't think so, yeah, it's been all that's been OK."
     },
     {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
       "id": "other_allergies",
       "category": "allergies",
       "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
@@ -300,11 +316,22 @@
   ],
   "generated": {
     "name": true,
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
       "allergies",
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Joanne",
+    "relation": "mother",
+    "gender": "female",
+    "age": 23,
+    "occupation": "bus driver"
   }
 }

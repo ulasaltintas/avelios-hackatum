@@ -12,9 +12,9 @@
     "age": "1 year",
     "gender": "male",
     "occupation": "baby, at home",
-    "height_cm": 53,
-    "weight_kg": 5,
-    "handedness": "right"
+    "height_cm": 73,
+    "weight_kg": 8.5,
+    "handedness": "not yet clear"
   },
   "opening_line": "My son has been complaining of pain in his right ear.",
   "facts": [
@@ -255,15 +255,51 @@
       "clinical": "No complications during pregnancy or delivery.",
       "lay": "No complications, it was just a vaginal birth at 39 weeks.",
       "source_quote": "no complications, it was just a vaginal birth at 39 weeks."
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "name": true,
+    "carer": true,
+    "history": [
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Priya",
+    "relation": "mother",
+    "gender": "female",
+    "age": 30,
+    "occupation": "construction worker"
   }
 }

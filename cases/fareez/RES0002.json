@@ -12,9 +12,9 @@
     "age": "2 and a half months",
     "gender": "male",
     "occupation": "baby, at home",
-    "height_cm": 172,
-    "weight_kg": 77,
-    "handedness": "right"
+    "height_cm": 51,
+    "weight_kg": 3.1,
+    "handedness": "not yet clear"
   },
   "opening_line": "My son is in the ER because he's had this cough, fever and seems like he's breathing too fast.",
   "facts": [
@@ -276,14 +276,41 @@
       "clinical": "No genetic diseases in the family.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
     "clinical_background": [],
     "profile": [
-      "body",
-      "occupation"
+      "body"
     ]
+  },
+  "carer": {
+    "name": "Patricia",
+    "relation": "mother",
+    "gender": "female",
+    "age": 28,
+    "occupation": "hairdresser"
   }
 }
