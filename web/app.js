@@ -309,7 +309,7 @@ function sendTurn(payload) {
 
 async function runTurn(payload) {
   if (state.ending || !state.sessionId) return;
-  const voiced = $("speak").checked && state.status.voice === "openai";
+  const voiced = $("speak").checked && state.status.voice !== "browser";
   const turn = { heard: [], cut: false, finished: false };
   const heardBefore = state.pendingHeard;
   state.pendingHeard = null;
@@ -415,7 +415,7 @@ async function startListening(via) {
   state.listening = true; state.via = via;
   $("talk-btn").classList.add("listening");
   try {
-    if (state.status.voice === "openai") {
+    if (state.status.voice !== "browser") {
       if (!state.stream) state.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       if (!state.listening) { showError("Microphone ready. Hold the button while you speak."); return; }
       const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((m) => MediaRecorder.isTypeSupported(m));
@@ -496,7 +496,7 @@ async function startSession() {
     const resp = await api("/api/session", {
       specialty: state.specialty, persona_id: state.persona, identity: state.identity,
       source: state.source, difficulty: state.difficulty,
-      speak: $("speak").checked && state.status.voice === "openai",
+      speak: $("speak").checked && state.status.voice !== "browser",
     });
     stopPlayback();
     Object.assign(state, { sessionId: resp.session_id, patient: resp.patient, ending: false, turns: 0, turnMs: [],
