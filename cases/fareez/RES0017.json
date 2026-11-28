@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Chronic cough lasting six months.",
       "lay": "I've been having this cough for around, I would say half a year now.",
-      "source_quote": "I've been having this cough for around, I would say half a year now and I just can't seem to get rid of it."
+      "source_quote": "I've been having this cough for around, I would say half a year now and I just can't seem to get rid of it.",
+      "importance": "key",
+      "key_reason": "A chronic cough lasting six months is a cardinal symptom of pulmonary fibrosis and is essential to establish the chronicity of the respiratory complaint."
     },
     {
       "id": "dry_cough",
       "category": "presenting complaint",
       "clinical": "Cough is dry without phlegm.",
       "lay": "No, it's completely dry. I can't bring anything up.",
-      "source_quote": "No, it's completely dry. I can't bring anything up."
+      "source_quote": "No, it's completely dry. I can't bring anything up.",
+      "importance": "key",
+      "key_reason": "A dry (non-productive) cough is characteristic of pulmonary fibrosis and helps distinguish it from other causes of chronic cough such as chronic bronchitis or infection."
     },
     {
       "id": "cough_increased_frequency",
@@ -219,7 +223,9 @@
       "category": "social history",
       "clinical": "Possible long-term exposure to asbestos.",
       "lay": "I do think like the old building that we lived in might have had asbestos.",
-      "source_quote": "I do think like the old building that we lived in might have had asbestos."
+      "source_quote": "I do think like the old building that we lived in might have had asbestos.",
+      "importance": "key",
+      "key_reason": "Long-term asbestos exposure is a major risk factor for pulmonary fibrosis (asbestosis) and must be specifically elicited."
     },
     {
       "id": "fh_none_known",
@@ -283,5 +289,26 @@
       "medication",
       "past"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chronic dry cough",
+      "fact_ids": [
+        "cough_duration",
+        "dry_cough"
+      ]
+    },
+    {
+      "label": "Possible asbestos exposure",
+      "fact_ids": [
+        "asbestos_exposure"
+      ]
+    }
+  ]
 }

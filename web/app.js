@@ -634,19 +634,22 @@ function renderResults(r) {
   if (r.feedback_note) fb.append(el("p", "note", r.feedback_note));  // shown even when feedback exists
   if (r.feedback) {
     const f = r.feedback;
-    const overall = el("div", "glass p-6");
-    overall.append(el("h3", "text-lg font-bold mb-2", "💬 Your teacher's feedback"), el("p", "text-slate-700", f.overall));
-    fb.append(overall);
+    if (f.overall) {  // older results only: the written summary is no longer generated
+      const overall = el("div", "glass p-6");
+      overall.append(el("h3", "text-lg font-bold mb-2", "💬 Your teacher's feedback"), el("p", "text-slate-700", f.overall));
+      fb.append(overall);
+    }
     const grid = el("div", "grid gap-6 md:grid-cols-2");
     [card("✅ What went well", f.strengths, "border-emerald-200 bg-emerald-50/80 text-emerald-900"),
       card("📈 What to improve", f.improvements, "border-amber-200 bg-amber-50/80 text-amber-900"),
-      card("🗣️ Communication", [
+      f.communication && card("🗣️ Communication", [  // older results only: no longer generated
         `Open questions: ${f.communication.open_questions}`, `Empathy: ${f.communication.empathy}`,
         `Structure: ${f.communication.structure}`,
         `Jargon you used: ${f.communication.jargon_used.join(", ") || "none"}`], "border-sky-200 bg-sky-50/80 text-sky-900"),
       card("🩺 Diagnoses your history points to", f.likely_diagnoses_from_history, "border-violet-200 bg-violet-50/80 text-violet-900"),
     ].forEach((x) => x && grid.append(x));
     fb.append(grid);
+    if (f.history) {  // older results only: the structured history is no longer generated
     const hist = el("details", "glass p-6");
     hist.append(el("summary", "cursor-pointer font-bold text-indigo-700", "📝 The patient history you took (structured)"));
     const dl = el("dl", "mt-4 space-y-3");
@@ -655,6 +658,7 @@ function renderResults(r) {
     }
     hist.append(dl);
     fb.append(hist);
+    }
   }
 
   const cats = $("categories");

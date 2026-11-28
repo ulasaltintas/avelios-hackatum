@@ -120,7 +120,7 @@ def simulate(args) -> dict:
         else:
             cov, method = coverage(case, revealed), "live"
         raw, checklist_cost = checklist_call.result()
-        comm = score_checklist(history, raw, cov, checklist_cost, fixed=client is None)
+        comm = score_checklist(history, raw, checklist_cost, fixed=client is None)
     path = RESULTS_DIR / f"{stamp}_simulated_{case['case_id']}.json"
     record = {
         "saved_at": time.strftime("%Y-%m-%d %H:%M:%S"), "session_id": session_id, "case_id": case["case_id"],
@@ -142,7 +142,7 @@ def regenerate(path: Path, fixed: bool) -> dict:
     start_time = time.time()
     with trace_context(record.get("session_id"), app="feedback-cli", case=record.get("case_id")):
         record["communication"] = evaluate_session(client, settings.judge_model, record.get("conversation", []),
-                                                   record.get("coverage"), fixed=client is None)
+                                                   fixed=client is None)
     run_time = time.time() - start_time
     print(f"--------Runtime of evaluating session: {run_time}-------- ")
     _save(record, path)

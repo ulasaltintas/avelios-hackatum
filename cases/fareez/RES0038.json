@@ -30,7 +30,9 @@
       "category": "presenting complaint",
       "clinical": "Cough has lasted for about two weeks.",
       "lay": "It's been about two weeks.",
-      "source_quote": "Yeah, ever since I got back from Mexico it's been yeah so about about two weeks."
+      "source_quote": "Yeah, ever since I got back from Mexico it's been yeah so about about two weeks.",
+      "importance": "key",
+      "key_reason": "A two-week persistent cough is a key presenting feature that requires explanation and is typical in asthma history-taking."
     },
     {
       "id": "cough_character",
@@ -58,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Cough worsens with exercise and cold weather.",
       "lay": "If I'm exercising or if it's really cold outside, it might get worse.",
-      "source_quote": "I guess if I'm exercising or if it's if it's really cold outside, it might get worse."
+      "source_quote": "I guess if I'm exercising or if it's if it's really cold outside, it might get worse.",
+      "importance": "key",
+      "key_reason": "Worsening of cough with exercise and cold weather is highly suggestive of asthma and helps distinguish it from other causes of cough."
     },
     {
       "id": "cough_severity",
@@ -93,7 +97,9 @@
       "category": "past medical history",
       "clinical": "History of similar cough episodes in childhood.",
       "lay": "Maybe years ago when I was in elementary school, but nothing for the last few years.",
-      "source_quote": "Uh, maybe years ago when I like when I was in elementary school, but nothing for the last few years."
+      "source_quote": "Uh, maybe years ago when I like when I was in elementary school, but nothing for the last few years.",
+      "importance": "key",
+      "key_reason": "A history of similar episodes in childhood suggests a predisposition to asthma and supports the diagnosis."
     },
     {
       "id": "cough_frequency",
@@ -233,7 +239,9 @@
       "category": "presenting complaint",
       "clinical": "Wakes up at night due to cough 2-3 times a week.",
       "lay": "I would say about two or three nights a week over these last two weeks.",
-      "source_quote": "I would say about two or three nights a week over these last two weeks."
+      "source_quote": "I would say about two or three nights a week over these last two weeks.",
+      "importance": "key",
+      "key_reason": "Nocturnal symptoms (waking at night due to cough) are characteristic of asthma and help differentiate it from other respiratory conditions."
     },
     {
       "id": "weight_stable",
@@ -289,14 +297,18 @@
       "category": "allergies",
       "clinical": "Allergic to pollen and environmental allergens.",
       "lay": "I'm allergic to pollen and some other environmental allergies as well.",
-      "source_quote": "Uhm yeah, I think I have, I'm allergic to pollen and some other environmental and allergies as well."
+      "source_quote": "Uhm yeah, I think I have, I'm allergic to pollen and some other environmental and allergies as well.",
+      "importance": "key",
+      "key_reason": "Allergy to pollen and environmental allergens is a strong risk factor for asthma and supports an atopic background."
     },
     {
       "id": "occasional_wheezing",
       "category": "presenting complaint",
       "clinical": "Occasional wheezing noted during cough.",
       "lay": "I do notice a wheeze.",
-      "source_quote": "Uh occasionally yeah, there, though I do notice a wheeze."
+      "source_quote": "Uh occasionally yeah, there, though I do notice a wheeze.",
+      "importance": "key",
+      "key_reason": "Wheezing is a classic symptom of asthma and helps distinguish it from other causes of chronic cough."
     },
     {
       "id": "no_hospitalizations",
@@ -423,5 +435,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough features and triggers",
+      "fact_ids": [
+        "cough_duration",
+        "cough_triggers",
+        "cough_night_waking"
+      ]
+    },
+    {
+      "label": "Asthma history and symptoms",
+      "fact_ids": [
+        "previous_similar_episodes",
+        "occasional_wheezing"
+      ]
+    },
+    {
+      "label": "Allergy history",
+      "fact_ids": [
+        "pollen_allergy"
+      ]
+    }
+  ]
 }

@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is 4-5 days.",
       "lay": "I've had this cough for the past four or five days.",
-      "source_quote": "I've had this cough for the past four or five days."
+      "source_quote": "I've had this cough for the past four or five days.",
+      "importance": "key",
+      "key_reason": "The duration of cough (4-5 days) is essential to establish the timeline and supports an acute viral etiology."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's a dry cough.",
-      "source_quote": "Yeah, that's right."
+      "source_quote": "Yeah, that's right.",
+      "importance": "key",
+      "key_reason": "A dry cough is typical of many viral upper respiratory infections and helps distinguish from productive coughs seen in bacterial infections."
     },
     {
       "id": "cough_progression",
@@ -42,14 +46,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of runny nose is a couple of days.",
       "lay": "I've had a runny nose for the past couple of days as well.",
-      "source_quote": "Oh yes, I have had that for the past couple of days as well."
+      "source_quote": "Oh yes, I have had that for the past couple of days as well.",
+      "importance": "key",
+      "key_reason": "The presence and duration of runny nose (a couple of days) is a key symptom of viral URTI."
     },
     {
       "id": "runny_nose_character",
       "category": "presenting complaint",
       "clinical": "Runny nose is clear.",
       "lay": "It's pretty clear.",
-      "source_quote": "It's pretty clear."
+      "source_quote": "It's pretty clear.",
+      "importance": "key",
+      "key_reason": "A clear runny nose is more consistent with a viral infection than with bacterial sinusitis or allergic rhinitis."
     },
     {
       "id": "no_sore_throat",
@@ -63,7 +71,9 @@
       "category": "negatives",
       "clinical": "No fever reported.",
       "lay": "He didn't seem hot.",
-      "source_quote": "He didn't seem hot."
+      "source_quote": "He didn't seem hot.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish a mild viral URTI from more serious infections like influenza or pneumonia."
     },
     {
       "id": "no_back_pain",
@@ -77,7 +87,9 @@
       "category": "negatives",
       "clinical": "No chest pain reported.",
       "lay": "No chest pain.",
-      "source_quote": "Uh no, no chest pain."
+      "source_quote": "Uh no, no chest pain.",
+      "importance": "key",
+      "key_reason": "Absence of chest pain is important to rule out more serious lower respiratory tract involvement or cardiac causes."
     },
     {
       "id": "no_nausea_vomiting",
@@ -262,5 +274,34 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, 4-5 days",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Runny nose: clear, few days",
+      "fact_ids": [
+        "runny_nose_duration",
+        "runny_nose_character"
+      ]
+    },
+    {
+      "label": "No fever or chest pain",
+      "fact_ids": [
+        "no_fever",
+        "no_chest_pain"
+      ]
+    }
+  ]
 }

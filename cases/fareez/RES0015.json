@@ -28,14 +28,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "The cough started around the same time the breathlessness started, so around six weeks.",
-      "source_quote": "I'd say around the same time the breathlessness started, so around six weeks."
+      "source_quote": "I'd say around the same time the breathlessness started, so around six weeks.",
+      "importance": "key",
+      "key_reason": "Chronic cough is a cardinal symptom of pulmonary tuberculosis and its onset/duration is essential for diagnosis."
     },
     {
       "id": "fever_duration",
       "category": "presenting complaint",
       "clinical": "Duration of fever episodes.",
       "lay": "I've kind of had a fever on and off in the last couple weeks.",
-      "source_quote": "The fever I've kind of had on and off in the last couple weeks."
+      "source_quote": "The fever I've kind of had on and off in the last couple weeks.",
+      "importance": "key",
+      "key_reason": "Prolonged low-grade fever is a classic feature of tuberculosis and helps distinguish it from acute infections."
     },
     {
       "id": "breathlessness_frequency",
@@ -77,7 +81,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of sick contacts.",
       "lay": "There are some people living in my house that have a bad cough over the last few weeks.",
-      "source_quote": "there are some people living in my house that have a bad cough over the last few weeks."
+      "source_quote": "there are some people living in my house that have a bad cough over the last few weeks.",
+      "importance": "key",
+      "key_reason": "Contact with individuals with chronic cough or known TB is a major risk factor for tuberculosis transmission."
     },
     {
       "id": "sputum_color",
@@ -98,14 +104,18 @@
       "category": "presenting complaint",
       "clinical": "Frequency of night sweats.",
       "lay": "I've been getting it more frequently, like every other night.",
-      "source_quote": "I think in the last two weeks I've been getting it more frequently, like I would say every other night."
+      "source_quote": "I think in the last two weeks I've been getting it more frequently, like I would say every other night.",
+      "importance": "key",
+      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help differentiate it from other respiratory illnesses."
     },
     {
       "id": "weight_loss",
       "category": "presenting complaint",
       "clinical": "Perceived weight loss.",
       "lay": "I think I'm losing a little bit of weight over the last couple weeks.",
-      "source_quote": "I would say I think I'm losing a little bit of weight over the last couple weeks."
+      "source_quote": "I would say I think I'm losing a little bit of weight over the last couple weeks.",
+      "importance": "key",
+      "key_reason": "Unintentional weight loss is a key systemic feature of tuberculosis and helps distinguish it from other causes of cough and breathlessness."
     },
     {
       "id": "pink_sputum",
@@ -350,5 +360,38 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough onset",
+      "fact_ids": [
+        "cough_onset"
+      ]
+    },
+    {
+      "label": "Fever duration",
+      "fact_ids": [
+        "fever_duration"
+      ]
+    },
+    {
+      "label": "Sick contacts",
+      "fact_ids": [
+        "sick_contacts"
+      ]
+    },
+    {
+      "label": "Night sweats and weight loss",
+      "fact_ids": [
+        "night_sweats_frequency",
+        "weight_loss"
+      ]
+    }
+  ]
 }

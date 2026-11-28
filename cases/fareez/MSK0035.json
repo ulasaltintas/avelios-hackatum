@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Injury occurred during skiing.",
       "lay": "I fell while skiing yesterday.",
-      "source_quote": "I was skiing yesterday and I fell on my arm."
+      "source_quote": "I was skiing yesterday and I fell on my arm.",
+      "importance": "key",
+      "key_reason": "A clear traumatic mechanism (fall during skiing) is essential for diagnosing a distal radial fracture and distinguishes it from atraumatic causes of wrist pain."
     },
     {
       "id": "pain_onset",
       "category": "presenting complaint",
       "clinical": "Pain felt immediately after injury.",
       "lay": "I felt pain right away.",
-      "source_quote": "Yes."
+      "source_quote": "Yes.",
+      "importance": "key",
+      "key_reason": "Immediate onset of pain after trauma is characteristic of a fracture and helps differentiate it from overuse or inflammatory conditions."
     },
     {
       "id": "pain_location",
       "category": "presenting complaint",
       "clinical": "Pain localized to the wrist, below the thumb.",
       "lay": "The pain is right below the thumb area and just kind of on my wrist.",
-      "source_quote": "it's right below the thumb area and just kind of on my wrist."
+      "source_quote": "it's right below the thumb area and just kind of on my wrist.",
+      "importance": "key",
+      "key_reason": "Pain localized to the wrist, specifically below the thumb, is typical for a distal radius injury and helps localize the site of pathology."
     },
     {
       "id": "pain_character",
@@ -315,7 +321,9 @@
       "category": "presenting complaint",
       "clinical": "Pain reported at the distal radius.",
       "lay": "There's some pain at the distal radius for sure.",
-      "source_quote": "Uhm there's some pain at the distal radius for sure."
+      "source_quote": "Uhm there's some pain at the distal radius for sure.",
+      "importance": "key",
+      "key_reason": "Pain specifically at the distal radius is a key discriminating feature for this fracture, as opposed to other wrist or hand injuries."
     },
     {
       "id": "pain_on_palm_side",
@@ -402,5 +410,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Injury and pain onset",
+      "fact_ids": [
+        "fall_onset",
+        "pain_onset"
+      ]
+    },
+    {
+      "label": "Wrist pain location",
+      "fact_ids": [
+        "pain_location",
+        "pain_at_distal_radius"
+      ]
+    }
+  ]
 }

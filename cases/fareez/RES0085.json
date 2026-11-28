@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of grunting noises.",
       "lay": "The grunting started today.",
-      "source_quote": "the grunting started today, like, I think he was a bit on the warmer side last night as well, more irritable last night, but the grunting started this morning."
+      "source_quote": "the grunting started today, like, I think he was a bit on the warmer side last night as well, more irritable last night, but the grunting started this morning.",
+      "importance": "key",
+      "key_reason": "Grunting is a sign of respiratory distress in infants and is a key presenting feature in bronchiolitis."
     },
     {
       "id": "irritability",
@@ -37,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of coughing.",
       "lay": "Yeah, I would say with the grunting there is some coughing in between as well.",
-      "source_quote": "Uhm, yeah, I would say with the grunting there is some coughing in between as well."
+      "source_quote": "Uhm, yeah, I would say with the grunting there is some coughing in between as well.",
+      "importance": "key",
+      "key_reason": "Cough is a cardinal symptom of bronchiolitis and helps distinguish it from other causes of respiratory distress."
     },
     {
       "id": "spit_ups",
@@ -86,7 +90,9 @@
       "category": "presenting complaint",
       "clinical": "Difficulty in feeding.",
       "lay": "It's been difficult.",
-      "source_quote": "Yeah, it's it's been difficult."
+      "source_quote": "Yeah, it's it's been difficult.",
+      "importance": "key",
+      "key_reason": "Feeding difficulty in infants with respiratory symptoms is a red flag for severe disease and risk of dehydration or respiratory failure."
     },
     {
       "id": "breastfeeding",
@@ -149,7 +155,9 @@
       "category": "past medical history",
       "clinical": "Born premature at 36 weeks.",
       "lay": "He was born premature at 36 weeks.",
-      "source_quote": "Yeah, so, uh, healthy but he was born premature at 36 weeks."
+      "source_quote": "Yeah, so, uh, healthy but he was born premature at 36 weeks.",
+      "importance": "key",
+      "key_reason": "Prematurity is a significant risk factor for severe bronchiolitis and complications."
     },
     {
       "id": "no_complications_after_birth",
@@ -305,5 +313,32 @@
     "gender": "male",
     "age": 26,
     "occupation": "warehouse worker"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms",
+      "fact_ids": [
+        "grunting_noise_onset",
+        "coughing"
+      ]
+    },
+    {
+      "label": "Feeding difficulty",
+      "fact_ids": [
+        "feeding_difficulty"
+      ]
+    },
+    {
+      "label": "Premature birth history",
+      "fact_ids": [
+        "premature_birth"
+      ]
+    }
+  ]
 }

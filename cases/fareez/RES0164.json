@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is three days.",
       "lay": "He's had a cough for the past three days.",
-      "source_quote": "he has had, he just had a cough and stuffy nose for the past three days."
+      "source_quote": "he has had, he just had a cough and stuffy nose for the past three days.",
+      "importance": "key",
+      "key_reason": "The acute onset of cough (three days) is a key presenting feature of a viral respiratory infection."
     },
     {
       "id": "stuffy_nose_duration",
       "category": "presenting complaint",
       "clinical": "Duration of stuffy nose is three days.",
       "lay": "He's had a stuffy nose for the past three days.",
-      "source_quote": "he has had, he just had a cough and stuffy nose for the past three days."
+      "source_quote": "he has had, he just had a cough and stuffy nose for the past three days.",
+      "importance": "key",
+      "key_reason": "Concurrent onset of stuffy nose supports an upper respiratory viral etiology."
     },
     {
       "id": "cough_type",
@@ -63,14 +67,18 @@
       "category": "presenting complaint",
       "clinical": "Rash started this morning.",
       "lay": "It started this morning.",
-      "source_quote": "It started this morning."
+      "source_quote": "It started this morning.",
+      "importance": "key",
+      "key_reason": "The new rash starting this morning is a defining feature that could indicate a viral exanthem."
     },
     {
       "id": "rash_location",
       "category": "presenting complaint",
       "clinical": "Rash is located on the face and neck.",
       "lay": "It's on his face and it's kind of a little bit on his neck.",
-      "source_quote": "It's on his face. It started this morning."
+      "source_quote": "It's on his face. It started this morning.",
+      "importance": "key",
+      "key_reason": "The location of the rash (face and neck) is important for distinguishing between different viral exanthems."
     },
     {
       "id": "rash_character",
@@ -105,7 +113,9 @@
       "category": "presenting complaint",
       "clinical": "Patient has been feeling warm, possible fever.",
       "lay": "He has been feeling a little bit warm.",
-      "source_quote": "he has been feeling a little bit warm."
+      "source_quote": "he has been feeling a little bit warm.",
+      "importance": "key",
+      "key_reason": "Fever is a common feature of viral infections and helps distinguish from non-infectious causes."
     },
     {
       "id": "no_shortness_of_breath",
@@ -245,7 +255,9 @@
       "category": "presenting complaint",
       "clinical": "Patient's immunizations were completed later due to refugee status.",
       "lay": "He did get them a little bit later so we came from Syria as refugees.",
-      "source_quote": "He did get them a little bit later so we came from Syria as refugees."
+      "source_quote": "He did get them a little bit later so we came from Syria as refugees.",
+      "importance": "key",
+      "key_reason": "Delayed immunizations increase risk for certain viral infections (e.g., measles) that present with cough, coryza, and rash."
     },
     {
       "id": "fh_none_known",
@@ -327,5 +339,39 @@
     "gender": "female",
     "age": 43,
     "occupation": "hairdresser"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Respiratory symptoms: cough and stuffy nose 3 days",
+      "fact_ids": [
+        "cough_duration",
+        "stuffy_nose_duration"
+      ]
+    },
+    {
+      "label": "Rash: onset today, face and neck",
+      "fact_ids": [
+        "rash_onset",
+        "rash_location"
+      ]
+    },
+    {
+      "label": "Fever: feeling warm, possible fever",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "Immunizations: delayed due to refugee status",
+      "fact_ids": [
+        "immunization_status"
+      ]
+    }
+  ]
 }

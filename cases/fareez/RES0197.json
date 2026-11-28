@@ -39,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Uses short-acting inhaler more than 10 times in the past week.",
       "lay": "Yes.",
-      "source_quote": "Yes."
+      "source_quote": "Yes.",
+      "importance": "key",
+      "key_reason": "Frequent use of short-acting inhaler (>10 times/week) is a key indicator of poor asthma control and possible exacerbation."
     },
     {
       "id": "school_days_missed",
@@ -53,7 +55,9 @@
       "category": "presenting complaint",
       "clinical": "Woke up twice last week due to symptoms.",
       "lay": "I woke up twice last week.",
-      "source_quote": "I woke up twice last week."
+      "source_quote": "I woke up twice last week.",
+      "importance": "key",
+      "key_reason": "Nocturnal symptoms are a hallmark of asthma exacerbation and indicate severity and poor control."
     },
     {
       "id": "cough_character",
@@ -102,7 +106,9 @@
       "category": "presenting complaint",
       "clinical": "Ventilin helps temporarily but is less effective than before.",
       "lay": "It's been helping temporarily, but it definitely doesn't help as much as it used to.",
-      "source_quote": "Ventilin um it's been helping temporarily, but it definitely doesn't help as much as it used to."
+      "source_quote": "Ventilin um it's been helping temporarily, but it definitely doesn't help as much as it used to.",
+      "importance": "key",
+      "key_reason": "Reduced effectiveness of reliever inhaler is a red flag for worsening asthma and risk of severe exacerbation."
     },
     {
       "id": "no_recent_travel",
@@ -288,5 +294,21 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Asthma control and symptoms",
+      "fact_ids": [
+        "short_acting_inhaler_frequency",
+        "waking_night_symptoms",
+        "ventilin_effectiveness"
+      ]
+    }
+  ]
 }

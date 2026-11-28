@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Headache started about a week ago.",
       "lay": "I have this pretty bad headache that started like probably a week ago.",
-      "source_quote": "I have this pretty bad headache that started like probably a week ago."
+      "source_quote": "I have this pretty bad headache that started like probably a week ago.",
+      "importance": "key",
+      "key_reason": "The onset of headache about a week ago is essential to establish the timeline and acute nature of the illness, which is typical for viral infections."
     },
     {
       "id": "headache_duration",
@@ -121,14 +123,18 @@
       "category": "presenting complaint",
       "clinical": "Chills started a few nights ago.",
       "lay": "I've been having chills for the last few nights.",
-      "source_quote": "I've been having chills for the last few nights."
+      "source_quote": "I've been having chills for the last few nights.",
+      "importance": "key",
+      "key_reason": "Chills are a key systemic symptom that supports the diagnosis of an acute viral infection."
     },
     {
       "id": "muscle_aches_onset",
       "category": "presenting complaint",
       "clinical": "Muscle aches have been present for the last three to four days.",
       "lay": "That's been going on for the last three to four days.",
-      "source_quote": "...and that's been going on for the last three to four days."
+      "source_quote": "...and that's been going on for the last three to four days.",
+      "importance": "key",
+      "key_reason": "Generalized muscle aches starting a few days ago are a classic systemic symptom of viral infections and help define the illness."
     },
     {
       "id": "muscle_aches_location",
@@ -149,7 +155,9 @@
       "category": "presenting complaint",
       "clinical": "Mild stiffness in the neck reported.",
       "lay": "Maybe a little bit of a stiffness in, in my neck.",
-      "source_quote": "Maybe a little bit of a stiffness in, in my neck."
+      "source_quote": "Maybe a little bit of a stiffness in, in my neck.",
+      "importance": "key",
+      "key_reason": "Neck stiffness is a potential red flag for meningitis, a serious complication that must be screened for in patients with headache and systemic symptoms."
     },
     {
       "id": "eye_redness",
@@ -184,7 +192,9 @@
       "category": "presenting complaint",
       "clinical": "Dry cough started yesterday.",
       "lay": "Probably just yesterday I noticed myself coughing.",
-      "source_quote": "Probably just yesterday I noticed myself coughing."
+      "source_quote": "Probably just yesterday I noticed myself coughing.",
+      "importance": "key",
+      "key_reason": "The recent onset of a dry cough is a common feature of many viral infections and helps characterize the syndrome."
     },
     {
       "id": "cough_character",
@@ -444,5 +454,33 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Headache and neck stiffness",
+      "fact_ids": [
+        "headache_onset",
+        "neck_stiffness"
+      ]
+    },
+    {
+      "label": "Chills and muscle aches",
+      "fact_ids": [
+        "chills_onset",
+        "muscle_aches_onset"
+      ]
+    },
+    {
+      "label": "Recent dry cough",
+      "fact_ids": [
+        "cough_onset"
+      ]
+    }
+  ]
 }

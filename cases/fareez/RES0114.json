@@ -28,7 +28,9 @@
       "category": "presenting complaint",
       "clinical": "Cough has worsened over the last month.",
       "lay": "Over the last month it's really been getting worse.",
-      "source_quote": "but over the last month it's really been getting worse."
+      "source_quote": "but over the last month it's really been getting worse.",
+      "importance": "key",
+      "key_reason": "Recent worsening of a chronic cough is a key feature of a COPD exacerbation and helps distinguish it from stable COPD."
     },
     {
       "id": "constant_cough",
@@ -49,7 +51,9 @@
       "category": "presenting complaint",
       "clinical": "Phlegm is primarily white with a yellowish tinge recently.",
       "lay": "I'm bringing up more of the material, and it's usually white... it's had a yellowish tinge to it as well.",
-      "source_quote": "especially for the last month I would say I'm bringing up more of the material, and it's usually white over the five years, but um I noticed uh in the last week-ish, it's had a yellowish tinge to it as well."
+      "source_quote": "especially for the last month I would say I'm bringing up more of the material, and it's usually white over the five years, but um I noticed uh in the last week-ish, it's had a yellowish tinge to it as well.",
+      "importance": "key",
+      "key_reason": "Change in sputum color (white to yellowish) suggests increased airway inflammation or infection, which is a hallmark of COPD exacerbation."
     },
     {
       "id": "cough_worst_time",
@@ -70,7 +74,9 @@
       "category": "presenting complaint",
       "clinical": "Wheezing occurs during activities and coughing fits.",
       "lay": "I start coughing a lot more when I'm starting to do any kind of activities and sometimes when I start coughing more, I also start wheezing.",
-      "source_quote": "it's like usually I start coughing a lot more when I'm starting to do any kind of activities and sometimes when I start coughing more, I also start wheezing."
+      "source_quote": "it's like usually I start coughing a lot more when I'm starting to do any kind of activities and sometimes when I start coughing more, I also start wheezing.",
+      "importance": "key",
+      "key_reason": "Wheezing during activities and coughing fits is a classic symptom of COPD exacerbation and helps differentiate it from other causes of cough."
     },
     {
       "id": "blood_in_phlegm",
@@ -154,7 +160,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of COPD diagnosed five years ago.",
       "lay": "I was diagnosed with uh COPD around that time.",
-      "source_quote": "I was diagnosed with uh COPD around that time."
+      "source_quote": "I was diagnosed with uh COPD around that time.",
+      "importance": "key",
+      "key_reason": "A prior diagnosis of COPD is essential for diagnosing a COPD exacerbation, as it establishes the underlying chronic disease."
     },
     {
       "id": "past_medical_history_high_blood_pressure",
@@ -203,7 +211,9 @@
       "category": "presenting complaint",
       "clinical": "Puffers are less effective than before.",
       "lay": "I feel like uh before, I didn't really like, it, just last year I didn't really have to take it too much.",
-      "source_quote": "I feel like uh before, I didn't really like, it, just last year I didn't really have to take it too much."
+      "source_quote": "I feel like uh before, I didn't really like, it, just last year I didn't really have to take it too much.",
+      "importance": "key",
+      "key_reason": "Reduced effectiveness of inhalers indicates worsening airway obstruction, supporting the diagnosis of an exacerbation rather than stable disease."
     },
     {
       "id": "allergies",
@@ -231,7 +241,9 @@
       "category": "social history",
       "clinical": "Patient used to smoke a pack a day for 30 years and quit a few years ago.",
       "lay": "I used to smoke. Um I just quit a few years ago.",
-      "source_quote": "I used to smoke. Um I just quit a few years ago."
+      "source_quote": "I used to smoke. Um I just quit a few years ago.",
+      "importance": "key",
+      "key_reason": "A significant smoking history is the primary risk factor for COPD and is crucial for confirming the diagnosis."
     },
     {
       "id": "alcohol_consumption",
@@ -296,5 +308,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and phlegm changes",
+      "fact_ids": [
+        "cough_worsening_duration",
+        "phlegm_color"
+      ]
+    },
+    {
+      "label": "Wheezing and puffer response",
+      "fact_ids": [
+        "wheezing",
+        "puffer_effectiveness"
+      ]
+    },
+    {
+      "label": "COPD history and smoking",
+      "fact_ids": [
+        "past_medical_history_copd",
+        "smoking"
+      ]
+    }
+  ]
 }

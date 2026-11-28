@@ -51,14 +51,18 @@
       "category": "presenting complaint",
       "clinical": "Fever present for 3-4 days.",
       "lay": "She's had this fever for the past three, four days.",
-      "source_quote": "I'm bringing my one year old daughter in because she's had this fever um, this runny nose and this cough, for the past three, four days."
+      "source_quote": "I'm bringing my one year old daughter in because she's had this fever um, this runny nose and this cough, for the past three, four days.",
+      "importance": "key",
+      "key_reason": "The duration of fever (3-4 days) is essential to characterize the illness and helps distinguish between self-limiting viral infections and more serious causes."
     },
     {
       "id": "fever_highest_temperature",
       "category": "presenting complaint",
       "clinical": "Fever reached up to 39 degrees Celsius.",
       "lay": "Every time I checked her temperature, it would be pretty high, like 38 or 39.",
-      "source_quote": "every time I checked her temperature, I tried to check her twice a day, it would be pretty high, like 38 or uh, 39."
+      "source_quote": "every time I checked her temperature, I tried to check her twice a day, it would be pretty high, like 38 or uh, 39.",
+      "importance": "key",
+      "key_reason": "The highest recorded temperature (39°C) helps assess the severity of the illness and risk of complications."
     },
     {
       "id": "fever_today",
@@ -72,7 +76,9 @@
       "category": "presenting complaint",
       "clinical": "Wheeze started today.",
       "lay": "She sounds really wheezy now.",
-      "source_quote": "but she sounds really wheezy now."
+      "source_quote": "but she sounds really wheezy now.",
+      "importance": "key",
+      "key_reason": "New onset wheeze today is important as it may indicate lower respiratory tract involvement, helping to distinguish between simple viral URTI and bronchiolitis or early asthma."
     },
     {
       "id": "cough_onset",
@@ -114,7 +120,9 @@
       "category": "presenting complaint",
       "clinical": "Eating and drinking normal.",
       "lay": "We've managed to get her to drink and eat okay.",
-      "source_quote": "Yeah, we've managed to get her to drink and eat okay."
+      "source_quote": "Yeah, we've managed to get her to drink and eat okay.",
+      "importance": "key",
+      "key_reason": "Normal eating and drinking is a key safety question in infants, as poor intake can indicate serious illness or risk of dehydration."
     },
     {
       "id": "runny_nose_present",
@@ -223,5 +231,32 @@
     "gender": "female",
     "age": 24,
     "occupation": "accountant"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever duration and severity",
+      "fact_ids": [
+        "fever_duration",
+        "fever_highest_temperature"
+      ]
+    },
+    {
+      "label": "Wheeze onset today",
+      "fact_ids": [
+        "wheeze_onset"
+      ]
+    },
+    {
+      "label": "Normal eating and drinking",
+      "fact_ids": [
+        "eating_drinking_normal"
+      ]
+    }
+  ]
 }

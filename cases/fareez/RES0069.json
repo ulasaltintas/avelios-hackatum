@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat.",
       "lay": "Last night actually.",
-      "source_quote": "Last night actually."
+      "source_quote": "Last night actually.",
+      "importance": "key",
+      "key_reason": "Sore throat onset is a cardinal symptom and helps define the main complaint for a common cold."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Onset of fever.",
       "lay": "This morning.",
-      "source_quote": "This morning."
+      "source_quote": "This morning.",
+      "importance": "key",
+      "key_reason": "Fever onset is a key feature that helps characterize the illness and its severity."
     },
     {
       "id": "no_swallowing_problems",
@@ -70,14 +74,18 @@
       "category": "negatives",
       "clinical": "No shortness of breath present.",
       "lay": "I don't think so.",
-      "source_quote": "I don't think so."
+      "source_quote": "I don't think so.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath helps rule out more serious respiratory conditions such as pneumonia or COVID-19 complications."
     },
     {
       "id": "loss_of_taste",
       "category": "presenting complaint",
       "clinical": "Loss of taste reported.",
       "lay": "It just tasted really bland.",
-      "source_quote": "but it just tasted really bland."
+      "source_quote": "but it just tasted really bland.",
+      "importance": "key",
+      "key_reason": "Loss of taste is unusual for a common cold and may suggest alternative diagnoses such as COVID-19, making it a crucial discriminating feature."
     },
     {
       "id": "appetite",
@@ -310,5 +318,37 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat onset",
+      "fact_ids": [
+        "sore_throat_onset"
+      ]
+    },
+    {
+      "label": "Fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    },
+    {
+      "label": "Loss of taste",
+      "fact_ids": [
+        "loss_of_taste"
+      ]
+    }
+  ]
 }

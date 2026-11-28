@@ -143,7 +143,7 @@ with each fact checked against the transcript when the talk ends: ✓ fully said
 ◐ partly said (half credit, with what is missing), ✗ never came up. Quotes are verified in code, so the
 checker cannot invent evidence. In mock mode the patient's own live tracking is used instead.
 With an API key you also get written feedback with the structured history you took, and a communication
-checklist (Calgary-Cambridge items, a 1-5 score per group, which emotional cues you picked up; see
+checklist (12 Calgary-Cambridge points, each yes or no with the question that shows it, e.g. 6 of 12; see
 `feedback/SCORING.md`). Every turn is logged to
 `logs/turns.jsonl`, and every results screen (scores, feedback and the full conversation) is saved to
 `logs/results/`.

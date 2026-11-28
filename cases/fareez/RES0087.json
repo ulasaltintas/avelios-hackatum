@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of ear pain is 3-4 days.",
       "lay": "He's been having pain in his right ear for the last three to four days.",
-      "source_quote": "he's been complaining of just, seems like pain in his right ear for the last I would say three to four days."
+      "source_quote": "he's been complaining of just, seems like pain in his right ear for the last I would say three to four days.",
+      "importance": "key",
+      "key_reason": "The duration of ear pain (3-4 days) is essential to establish the acute nature of the complaint, which is characteristic of otitis media."
     },
     {
       "id": "ear_pain_side",
       "category": "presenting complaint",
       "clinical": "Ear pain is localized to the right ear.",
       "lay": "It's just his right ear.",
-      "source_quote": "It's just his right ear."
+      "source_quote": "It's just his right ear.",
+      "importance": "key",
+      "key_reason": "Localization of pain to the right ear helps confirm the site of infection and is key for diagnosis."
     },
     {
       "id": "irritability",
       "category": "presenting complaint",
       "clinical": "Increased irritability noted.",
       "lay": "He seems more irritable, just not himself right now.",
-      "source_quote": "he's just more irritable, just not himself right now."
+      "source_quote": "he's just more irritable, just not himself right now.",
+      "importance": "key",
+      "key_reason": "Increased irritability is a common presenting symptom of otitis media in young children who cannot verbalize pain."
     },
     {
       "id": "runny_nose_onset",
@@ -86,7 +92,9 @@
       "category": "negatives",
       "clinical": "No fluid coming from the ears.",
       "lay": "I don't think so.",
-      "source_quote": "I don't think so."
+      "source_quote": "I don't think so.",
+      "importance": "key",
+      "key_reason": "Absence of ear discharge helps distinguish uncomplicated otitis media from otitis media with perforation or otitis externa."
     },
     {
       "id": "no_ear_swelling_redness",
@@ -301,5 +309,32 @@
     "gender": "female",
     "age": 30,
     "occupation": "construction worker"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Right ear pain for 3-4 days",
+      "fact_ids": [
+        "ear_pain_duration",
+        "ear_pain_side"
+      ]
+    },
+    {
+      "label": "Increased irritability",
+      "fact_ids": [
+        "irritability"
+      ]
+    },
+    {
+      "label": "No ear fluid observed",
+      "fact_ids": [
+        "no_ear_fluid"
+      ]
+    }
+  ]
 }

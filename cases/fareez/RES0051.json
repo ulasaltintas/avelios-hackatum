@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Cough severity is worsening.",
       "lay": "I think it's getting worse.",
-      "source_quote": "I think it's getting worse."
+      "source_quote": "I think it's getting worse.",
+      "importance": "key",
+      "key_reason": "Worsening cough is the main presenting symptom and is essential for characterizing the illness."
     },
     {
       "id": "no_phlegm",
       "category": "negatives",
       "clinical": "No phlegm production.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of phlegm helps distinguish a common cold from lower respiratory tract infections like bronchitis or pneumonia."
     },
     {
       "id": "no_hemoptysis",
@@ -58,7 +62,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of sore throat.",
       "lay": "I have a sore throat.",
-      "source_quote": "I have a sore throat."
+      "source_quote": "I have a sore throat.",
+      "importance": "key",
+      "key_reason": "Sore throat is a classic symptom of the common cold and helps define the clinical picture."
     },
     {
       "id": "sore_throat_onset",
@@ -100,7 +106,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is important to rule out more serious respiratory conditions such as asthma exacerbation or pneumonia."
     },
     {
       "id": "no_previous_symptoms",
@@ -142,7 +150,9 @@
       "category": "negatives",
       "clinical": "No confirmed fever, possible mild fever reported.",
       "lay": "I guess I was feeling a little bit hot last night, but I didn't take my temperature.",
-      "source_quote": "I guess I was feeling a little bit hot last night, but I didn't take my temperature."
+      "source_quote": "I guess I was feeling a little bit hot last night, but I didn't take my temperature.",
+      "importance": "key",
+      "key_reason": "Lack of significant fever helps differentiate the common cold from influenza or bacterial pharyngitis."
     },
     {
       "id": "no_night_sweats",
@@ -415,5 +425,28 @@
     "gender": "female",
     "age": 46,
     "occupation": "accountant"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sore throat",
+      "fact_ids": [
+        "cough_severity",
+        "sore_throat"
+      ]
+    },
+    {
+      "label": "No phlegm, shortness of breath, or fever",
+      "fact_ids": [
+        "no_phlegm",
+        "no_shortness_of_breath",
+        "no_fever"
+      ]
+    }
+  ]
 }

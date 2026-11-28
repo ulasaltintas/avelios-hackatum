@@ -26,21 +26,27 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath for two weeks, worsening in the last week.",
       "lay": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath.",
-      "source_quote": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath."
+      "source_quote": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath.",
+      "importance": "key",
+      "key_reason": "Worsening shortness of breath over two weeks is the cardinal symptom of a COPD exacerbation."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Coughing for two weeks, worsening in the last week.",
       "lay": "I'm getting a lot of coughing as well and producing a lot of material.",
-      "source_quote": "I'm getting a lot of coughing as well and producing a lot of material."
+      "source_quote": "I'm getting a lot of coughing as well and producing a lot of material.",
+      "importance": "key",
+      "key_reason": "Worsening cough over two weeks is a key feature of a COPD exacerbation and helps distinguish it from stable COPD."
     },
     {
       "id": "sputum_color_change",
       "category": "presenting complaint",
       "clinical": "Change in sputum color from clear to yellow.",
       "lay": "Usually the color is like clear to whitish but right now it's a bit more yellow.",
-      "source_quote": "Usually the color is like clear to whitish but right now it's a bit more yellow."
+      "source_quote": "Usually the color is like clear to whitish but right now it's a bit more yellow.",
+      "importance": "key",
+      "key_reason": "Change in sputum color from clear to yellow suggests an infective trigger for the COPD exacerbation."
     },
     {
       "id": "shortness_of_breath_onset",
@@ -222,7 +228,9 @@
       "category": "past medical history",
       "clinical": "Diagnosed with COPD approximately 10 years ago.",
       "lay": "I was diagnosed with COPD in my 60s. Probably like 10 years ago.",
-      "source_quote": "I was diagnosed with COPD in my 60s. Probably like 10 years ago."
+      "source_quote": "I was diagnosed with COPD in my 60s. Probably like 10 years ago.",
+      "importance": "key",
+      "key_reason": "A prior diagnosis of COPD is essential to confirm this is an exacerbation rather than a new respiratory illness."
     },
     {
       "id": "past_medical_history_high_blood_pressure",
@@ -306,7 +314,9 @@
       "category": "social history",
       "clinical": "Smoking for approximately 45 years.",
       "lay": "Probably at least 45 years.",
-      "source_quote": "Probably at least 45 years."
+      "source_quote": "Probably at least 45 years.",
+      "importance": "key",
+      "key_reason": "A long history of smoking is the primary risk factor for COPD and its exacerbations."
     },
     {
       "id": "no_family_lung_conditions",
@@ -350,5 +360,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms",
+      "fact_ids": [
+        "shortness_of_breath_duration",
+        "cough_duration"
+      ]
+    },
+    {
+      "label": "Sputum color change",
+      "fact_ids": [
+        "sputum_color_change"
+      ]
+    },
+    {
+      "label": "COPD history and smoking",
+      "fact_ids": [
+        "past_medical_history_copd",
+        "smoking_duration"
+      ]
+    }
+  ]
 }

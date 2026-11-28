@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is approximately three weeks.",
       "lay": "It's almost like three weeks now.",
-      "source_quote": "I would say it's almost I would say almost like three weeks now."
+      "source_quote": "I would say it's almost I would say almost like three weeks now.",
+      "importance": "key",
+      "key_reason": "A cough lasting more than two weeks is a cardinal symptom of pulmonary tuberculosis and distinguishes it from acute respiratory infections."
     },
     {
       "id": "sputum_initial_character",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Coughing up blood mixed with sputum.",
       "lay": "I've also been noticing some blood in it as well.",
-      "source_quote": "but now over the last week I've been also noticing um some blood in it as well."
+      "source_quote": "but now over the last week I've been also noticing um some blood in it as well.",
+      "importance": "key",
+      "key_reason": "Hemoptysis (coughing up blood) is a red flag for serious lung pathology, including tuberculosis."
     },
     {
       "id": "blood_amount",
@@ -105,14 +109,18 @@
       "category": "presenting complaint",
       "clinical": "Patient experienced night sweats two days out of the last week.",
       "lay": "I would say two days out of the last week I've had night sweats where my sheets were kind of just drenched.",
-      "source_quote": "Uhm now that you mention it like I I would say two two days out of the last week I've had night sweats where my sheets were kind of just drenched when I, and then I woke up noticing that."
+      "source_quote": "Uhm now that you mention it like I I would say two two days out of the last week I've had night sweats where my sheets were kind of just drenched when I, and then I woke up noticing that.",
+      "importance": "key",
+      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help distinguish it from other causes of chronic cough."
     },
     {
       "id": "weight_loss",
       "category": "presenting complaint",
       "clinical": "Patient has lost approximately 10 pounds in the last couple of months.",
       "lay": "I think I've lost maybe 10 pounds in the last couple months.",
-      "source_quote": "Yeah, I think I've lost maybe 10 pounds in the last couple months."
+      "source_quote": "Yeah, I think I've lost maybe 10 pounds in the last couple months.",
+      "importance": "key",
+      "key_reason": "Unintentional weight loss is a key systemic symptom of tuberculosis and helps differentiate it from less severe respiratory illnesses."
     },
     {
       "id": "weight_loss_attempt",
@@ -238,7 +246,9 @@
       "category": "social history",
       "clinical": "Potential exposure to tuberculosis in the Philippines.",
       "lay": "There's definitely people who have had tuberculosis in the past.",
-      "source_quote": "Um yeah, there's been, not anyone that I know of, but there's definitely like even where I worked and things like that, there's definitely people who have had tuberculosis in the past."
+      "source_quote": "Um yeah, there's been, not anyone that I know of, but there's definitely like even where I worked and things like that, there's definitely people who have had tuberculosis in the past.",
+      "importance": "key",
+      "key_reason": "A history of potential exposure to tuberculosis in an endemic country is a decisive risk factor for developing active TB."
     },
     {
       "id": "smoking",
@@ -363,5 +373,33 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and haemoptysis",
+      "fact_ids": [
+        "cough_duration",
+        "sputum_blood"
+      ]
+    },
+    {
+      "label": "Night sweats and weight loss",
+      "fact_ids": [
+        "night_sweats",
+        "weight_loss"
+      ]
+    },
+    {
+      "label": "TB exposure risk",
+      "fact_ids": [
+        "tuberculosis_exposure"
+      ]
+    }
+  ]
 }

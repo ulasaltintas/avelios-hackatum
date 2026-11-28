@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of runny nose symptoms.",
       "lay": "The runny nose started first.",
-      "source_quote": "I think the runny nose is what, what started first."
+      "source_quote": "I think the runny nose is what, what started first.",
+      "importance": "key",
+      "key_reason": "Onset of runny nose is a key presenting feature of a viral upper respiratory infection and helps define the main complaint."
     },
     {
       "id": "sneezing_onset",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of dry cough symptoms.",
       "lay": "She did start to cough actually after that.",
-      "source_quote": "Yeah, so she she did start to cough actually after that."
+      "source_quote": "Yeah, so she she did start to cough actually after that.",
+      "importance": "key",
+      "key_reason": "Onset of dry cough is a core symptom of viral URTI and helps distinguish it from other causes of cough."
     },
     {
       "id": "dry_cough_duration",
@@ -77,7 +81,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of fever.",
       "lay": "She did feel a bit warm to touch.",
-      "source_quote": "she did feel a bit warm to touch and has looked a bit flushed in her face."
+      "source_quote": "she did feel a bit warm to touch and has looked a bit flushed in her face.",
+      "importance": "key",
+      "key_reason": "Presence or absence of fever is important for assessing the severity and nature of the infection and helps differentiate viral from some bacterial causes."
     },
     {
       "id": "irritability",
@@ -105,7 +111,9 @@
       "category": "negatives",
       "clinical": "Absence of coughing up green or yellow material or blood.",
       "lay": "No, nothing like that.",
-      "source_quote": "No, nothing like that."
+      "source_quote": "No, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of productive cough (no green/yellow sputum or blood) helps distinguish viral URTI from bacterial infections or pneumonia."
     },
     {
       "id": "no_fever",
@@ -280,5 +288,32 @@
     "gender": "female",
     "age": 29,
     "occupation": "teacher"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Runny nose onset",
+      "fact_ids": [
+        "runny_nose_onset"
+      ]
+    },
+    {
+      "label": "Dry cough onset, not productive",
+      "fact_ids": [
+        "dry_cough_onset",
+        "no_coughing_up_material"
+      ]
+    },
+    {
+      "label": "Fever present",
+      "fact_ids": [
+        "fever"
+      ]
+    }
+  ]
 }

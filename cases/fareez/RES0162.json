@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Coughing fits for the last couple of months.",
       "lay": "I've been having these coughing fits for the last couple of months.",
-      "source_quote": "I've been having this, these coughing fits."
+      "source_quote": "I've been having this, these coughing fits.",
+      "importance": "key",
+      "key_reason": "The chronicity of coughing fits (over months) helps rule out acute infections and supports a diagnosis of a chronic airway condition."
     },
     {
       "id": "coughing_fits_onset",
@@ -51,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Coughing fits are triggered by exercise and cleaning activities.",
       "lay": "I notice that when I'm going to the gym or even at home, like during the weekends when we're vacuuming and cleaning the house.",
-      "source_quote": "when I'm going to the gym or even at home, like during the weekends when we're vacuuming and cleaning the house."
+      "source_quote": "when I'm going to the gym or even at home, like during the weekends when we're vacuuming and cleaning the house.",
+      "importance": "key",
+      "key_reason": "Exercise and cleaning as triggers are highly suggestive of exercise-induced bronchoconstriction and help distinguish it from other causes of cough such as infection or post-nasal drip."
     },
     {
       "id": "coughing_fits_duration_of_episodes",
@@ -65,7 +69,9 @@
       "category": "presenting complaint",
       "clinical": "Episodes are associated with tightness in the chest and difficulty breathing.",
       "lay": "I do find that it's harder to take a breath at those times.",
-      "source_quote": "I do find that it's harder to take a breath at those times."
+      "source_quote": "I do find that it's harder to take a breath at those times.",
+      "importance": "key",
+      "key_reason": "Associated chest tightness and difficulty breathing during episodes are classic features of bronchoconstriction and are essential for diagnosis."
     },
     {
       "id": "chest_tightness",
@@ -332,5 +338,21 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Coughing fits: duration, triggers, symptoms",
+      "fact_ids": [
+        "coughing_fits_duration",
+        "coughing_fits_triggers",
+        "coughing_fits_associated_symptoms"
+      ]
+    }
+  ]
 }

@@ -23,28 +23,36 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat.",
       "lay": "I started off by having this sore throat which started around 5 days ago.",
-      "source_quote": "I started off by having this sore throat which started around 5 days ago."
+      "source_quote": "I started off by having this sore throat which started around 5 days ago.",
+      "importance": "key",
+      "key_reason": "Sore throat onset is the primary presenting symptom and is essential for characterizing the illness."
     },
     {
       "id": "chills_onset",
       "category": "presenting complaint",
       "clinical": "Onset of chills.",
       "lay": "I started having chills like 3 days ago.",
-      "source_quote": "I started having chills like 3 days ago."
+      "source_quote": "I started having chills like 3 days ago.",
+      "importance": "key",
+      "key_reason": "Chills are a key systemic symptom that help define the acute nature of the illness and support a viral etiology."
     },
     {
       "id": "muscle_aches_onset",
       "category": "presenting complaint",
       "clinical": "Onset of muscle aches.",
       "lay": "I've been getting muscle aches all over my body within the last three to four days.",
-      "source_quote": "within the last three to four days I've been getting muscle aches all over my body."
+      "source_quote": "within the last three to four days I've been getting muscle aches all over my body.",
+      "importance": "key",
+      "key_reason": "Muscle aches are a classic feature of viral illnesses and help distinguish from localized or non-infectious causes."
     },
     {
       "id": "difficulty_swallowing_solids",
       "category": "presenting complaint",
       "clinical": "Difficulty swallowing solids due to sore throat.",
       "lay": "I have a little bit of trouble with solids with a sore throat.",
-      "source_quote": "A little bit with solids with a sore throat."
+      "source_quote": "A little bit with solids with a sore throat.",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing solids (but not liquids) helps differentiate between severe pharyngeal inflammation and more dangerous causes like epiglottitis or obstruction."
     },
     {
       "id": "difficulty_swallowing_liquids",
@@ -107,7 +115,9 @@
       "category": "negatives",
       "clinical": "No cough.",
       "lay": "I haven't really noticed the cough.",
-      "source_quote": "No, I haven't really noticed the cough."
+      "source_quote": "No, I haven't really noticed the cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough helps distinguish this presentation from viral or bacterial lower respiratory tract infections."
     },
     {
       "id": "shortness_of_breath",
@@ -372,5 +382,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat and swallowing difficulty",
+      "fact_ids": [
+        "sore_throat_onset",
+        "difficulty_swallowing_solids"
+      ]
+    },
+    {
+      "label": "Chills and muscle aches",
+      "fact_ids": [
+        "chills_onset",
+        "muscle_aches_onset"
+      ]
+    },
+    {
+      "label": "No cough",
+      "fact_ids": [
+        "cough"
+      ]
+    }
+  ]
 }

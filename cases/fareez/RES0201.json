@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "The sore throat started about four days ago.",
-      "source_quote": "the sore throat it started about four days ago."
+      "source_quote": "the sore throat it started about four days ago.",
+      "importance": "key",
+      "key_reason": "The onset of sore throat is essential to characterize the presenting complaint and guide urgency and possible causes."
     },
     {
       "id": "sore_throat_duration",
@@ -42,7 +44,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of difficulty swallowing.",
       "lay": "I'm having some issues swallowing food.",
-      "source_quote": "I'm even having some issues swallowing food."
+      "source_quote": "I'm even having some issues swallowing food.",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing helps distinguish between simple pharyngitis and more serious causes like epiglottitis or abscess."
     },
     {
       "id": "sore_throat_progression",
@@ -56,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of difficulty breathing symptoms.",
       "lay": "That actually started yesterday.",
-      "source_quote": "that actually started yesterday."
+      "source_quote": "that actually started yesterday.",
+      "importance": "key",
+      "key_reason": "Onset of difficulty breathing is crucial as it may indicate a potentially life-threatening airway compromise."
     },
     {
       "id": "difficulty_breathing_duration",
@@ -70,7 +76,9 @@
       "category": "presenting complaint",
       "clinical": "Progression of difficulty breathing symptoms.",
       "lay": "It's getting worse, yeah.",
-      "source_quote": "the, well, I guess it's getting worse, yeah."
+      "source_quote": "the, well, I guess it's getting worse, yeah.",
+      "importance": "key",
+      "key_reason": "Progression of breathing difficulty is a red flag for impending airway obstruction and requires urgent assessment."
     },
     {
       "id": "reduced_taste_onset",
@@ -256,5 +264,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat and swallowing difficulty",
+      "fact_ids": [
+        "sore_throat_onset",
+        "difficulty_swallowing"
+      ]
+    },
+    {
+      "label": "Breathing difficulty onset and progression",
+      "fact_ids": [
+        "difficulty_breathing_onset",
+        "difficulty_breathing_progression"
+      ]
+    }
+  ]
 }

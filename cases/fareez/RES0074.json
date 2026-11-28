@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "My sore throat started about 5 days ago.",
-      "source_quote": "I'd say like 5 days ago it started."
+      "source_quote": "I'd say like 5 days ago it started.",
+      "importance": "key",
+      "key_reason": "The onset of sore throat is essential to establish the presenting complaint and its timeline, which is key for diagnosing viral pharyngitis."
     },
     {
       "id": "sore_throat_character",
       "category": "presenting complaint",
       "clinical": "Character of sore throat symptoms.",
       "lay": "It first began like kind of a tickle, but now it hurts a lot to swallow food.",
-      "source_quote": "it first began like kind of a tickle, but now it's more like, even swallowing food hurts a lot."
+      "source_quote": "it first began like kind of a tickle, but now it's more like, even swallowing food hurts a lot.",
+      "importance": "key",
+      "key_reason": "The character of the sore throat helps distinguish viral pharyngitis from other causes such as bacterial pharyngitis or non-infectious etiologies."
     },
     {
       "id": "diarrhea_onset",
@@ -79,7 +83,9 @@
       "category": "negatives",
       "clinical": "Absence of neck swelling.",
       "lay": "I haven't noticed any neck swelling.",
-      "source_quote": "Uh, no, not really."
+      "source_quote": "Uh, no, not really.",
+      "importance": "key",
+      "key_reason": "Absence of neck swelling helps rule out more serious causes such as peritonsillar abscess or bacterial lymphadenitis."
     },
     {
       "id": "no_redness_throat",
@@ -121,7 +127,9 @@
       "category": "negatives",
       "clinical": "Absence of fever.",
       "lay": "Not that I've noticed.",
-      "source_quote": "No, not that I've noticed."
+      "source_quote": "No, not that I've noticed.",
+      "importance": "key",
+      "key_reason": "Absence of fever makes bacterial pharyngitis (e.g., streptococcal) less likely and supports a viral etiology."
     },
     {
       "id": "no_headaches",
@@ -393,5 +401,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat details",
+      "fact_ids": [
+        "sore_throat_onset",
+        "sore_throat_character"
+      ]
+    },
+    {
+      "label": "No neck swelling or fever",
+      "fact_ids": [
+        "no_neck_swelling",
+        "no_fever"
+      ]
+    }
+  ]
 }

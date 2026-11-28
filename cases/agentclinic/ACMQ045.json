@@ -194,5 +194,20 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_points": [
+    {
+      "label": "Respiratory symptoms for one month",
+      "fact_ids": [
+        "cough_duration",
+        "shortness_of_breath_duration"
+      ]
+    },
+    {
+      "label": "Cough is nonproductive",
+      "fact_ids": [
+        "cough_character"
+      ]
+    }
+  ]
 }

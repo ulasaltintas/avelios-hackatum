@@ -35,7 +35,9 @@
       "category": "presenting complaint",
       "clinical": "Coughing up blood started today.",
       "lay": "Today I also noticed I'm coughing up some blood.",
-      "source_quote": "today morning I also noticed I'm coughing up some blood."
+      "source_quote": "today morning I also noticed I'm coughing up some blood.",
+      "importance": "key",
+      "key_reason": "Hemoptysis (coughing up blood) is a key presenting symptom of pulmonary tuberculosis and is a red flag that must be identified."
     },
     {
       "id": "dry_cough",
@@ -77,7 +79,9 @@
       "category": "presenting complaint",
       "clinical": "Weight loss noticed over the last few months.",
       "lay": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months.",
-      "source_quote": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months."
+      "source_quote": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months.",
+      "importance": "key",
+      "key_reason": "Chronic, unexplained weight loss is a classic constitutional symptom of tuberculosis and helps distinguish it from acute respiratory infections."
     },
     {
       "id": "weight_loss_amount",
@@ -294,7 +298,9 @@
       "category": "social history",
       "clinical": "Recent travel to the Philippines.",
       "lay": "This year has just been the Philippines.",
-      "source_quote": "So this year has just been the Philippines."
+      "source_quote": "So this year has just been the Philippines.",
+      "importance": "key",
+      "key_reason": "Recent travel to the Philippines is a decisive risk factor as TB prevalence is high in this region, increasing the likelihood of exposure."
     },
     {
       "id": "fh_none_known",
@@ -361,5 +367,31 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hemoptysis onset today",
+      "fact_ids": [
+        "hemoptysis_onset"
+      ]
+    },
+    {
+      "label": "Weight loss over months",
+      "fact_ids": [
+        "weight_loss_duration"
+      ]
+    },
+    {
+      "label": "Recent travel to Philippines",
+      "fact_ids": [
+        "recent_travel_philippines"
+      ]
+    }
+  ]
 }

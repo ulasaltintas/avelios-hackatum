@@ -58,14 +58,18 @@
       "category": "presenting complaint",
       "clinical": "Cough duration is several years.",
       "lay": "I've been having this ongoing for the last few years.",
-      "source_quote": "Yeah, I've been having this ongoing for the last few years."
+      "source_quote": "Yeah, I've been having this ongoing for the last few years.",
+      "importance": "key",
+      "key_reason": "A chronic productive cough for several years is the defining feature of chronic bronchitis and distinguishes it from acute causes."
     },
     {
       "id": "cough_pattern",
       "category": "presenting complaint",
       "clinical": "Cough is worse in the morning.",
       "lay": "I find it's worse in the morning.",
-      "source_quote": "I find it's worse in the morning."
+      "source_quote": "I find it's worse in the morning.",
+      "importance": "key",
+      "key_reason": "Cough worse in the morning is characteristic of chronic bronchitis due to overnight mucus accumulation."
     },
     {
       "id": "cough_triggers",
@@ -275,7 +279,9 @@
       "category": "social history",
       "clinical": "Smokes 1-2 packs of cigarettes per day for nearly 40 years.",
       "lay": "I do smoke cigarettes, yes.",
-      "source_quote": "I do smoke cigarettes, yes."
+      "source_quote": "I do smoke cigarettes, yes.",
+      "importance": "key",
+      "key_reason": "A long history of heavy smoking is the most important risk factor for chronic bronchitis."
     },
     {
       "id": "ice_concern",
@@ -313,5 +319,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chronic morning cough",
+      "fact_ids": [
+        "cough_duration",
+        "cough_pattern"
+      ]
+    },
+    {
+      "label": "Long-term heavy smoking",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

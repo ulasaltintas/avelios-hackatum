@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Acute injury to the leg.",
       "lay": "I think I broke my leg or something.",
-      "source_quote": "I think I broke my leg or something."
+      "source_quote": "I think I broke my leg or something.",
+      "importance": "key",
+      "key_reason": "Acute onset of leg injury is essential to establish the traumatic nature of the event, which is typical for a tibial fracture."
     },
     {
       "id": "leg_injury_duration",
@@ -35,21 +37,27 @@
       "category": "presenting complaint",
       "clinical": "Injury occurred during a dance class due to slipping and twisting of the leg.",
       "lay": "My foot slipped and got caught in my dress and I fell down and twisted my leg.",
-      "source_quote": "my foot uh slipped right onto, it got caught in my dress and it just kind of slipped and I I felt right on my, my leg kind of twisted and I fell down."
+      "source_quote": "my foot uh slipped right onto, it got caught in my dress and it just kind of slipped and I I felt right on my, my leg kind of twisted and I fell down.",
+      "importance": "key",
+      "key_reason": "The mechanism of injury (slipping and twisting during dance) is crucial as it suggests a high-risk event for a fracture and helps differentiate from atraumatic causes of leg pain."
     },
     {
       "id": "leg_injury_weight_bearing",
       "category": "presenting complaint",
       "clinical": "Patient is unable to bear weight on the injured leg.",
       "lay": "No, not really. I had to come in the ambulance.",
-      "source_quote": "No, not really. I I had to come in the ambulance."
+      "source_quote": "No, not really. I I had to come in the ambulance.",
+      "importance": "key",
+      "key_reason": "Inability to bear weight is a key discriminating feature for a significant bony injury such as a tibial fracture, as opposed to a soft tissue injury."
     },
     {
       "id": "leg_injury_location",
       "category": "presenting complaint",
       "clinical": "Pain localized to the middle part of the lower leg.",
       "lay": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg.",
-      "source_quote": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg."
+      "source_quote": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg.",
+      "importance": "key",
+      "key_reason": "Pain localized to the mid-shaft of the lower leg helps pinpoint the likely site of fracture and distinguishes it from injuries to the ankle, knee, or soft tissues."
     },
     {
       "id": "leg_injury_pain_character",
@@ -77,7 +85,9 @@
       "category": "presenting complaint",
       "clinical": "Patient reports numbness and tingling below the injury site.",
       "lay": "I do feel some numbness, tingling just below where it happened.",
-      "source_quote": "I do feel some numbness, tingling just below where it happened."
+      "source_quote": "I do feel some numbness, tingling just below where it happened.",
+      "importance": "key",
+      "key_reason": "Numbness and tingling below the injury site is a red flag for possible neurovascular compromise, which is a limb-threatening complication of tibial fractures."
     },
     {
       "id": "no_other_pain",
@@ -339,5 +349,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Leg injury onset and mechanism",
+      "fact_ids": [
+        "leg_injury_onset",
+        "leg_injury_mechanism"
+      ]
+    },
+    {
+      "label": "Pain and weight bearing",
+      "fact_ids": [
+        "leg_injury_weight_bearing",
+        "leg_injury_location"
+      ]
+    },
+    {
+      "label": "Numbness below injury site",
+      "fact_ids": [
+        "leg_injury_numbness"
+      ]
+    }
+  ]
 }

@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever",
       "lay": "I've been feeling a little hot for the past two days.",
-      "source_quote": "I've been feeling a little hot for the past two days."
+      "source_quote": "I've been feeling a little hot for the past two days.",
+      "importance": "key",
+      "key_reason": "The onset of fever is essential to characterize the presenting illness and helps distinguish acute viral infections from other causes."
     },
     {
       "id": "fever_duration",
       "category": "presenting complaint",
       "clinical": "Duration of fever",
       "lay": "This started two days ago.",
-      "source_quote": "Ah yes, two days ago."
+      "source_quote": "Ah yes, two days ago.",
+      "importance": "key",
+      "key_reason": "Duration of fever is key to differentiating self-limited viral infections from more serious or chronic conditions."
     },
     {
       "id": "fever_measurement",
@@ -42,7 +46,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough",
       "lay": "I've had this awful cough.",
-      "source_quote": "I've had this awful cough."
+      "source_quote": "I've had this awful cough.",
+      "importance": "key",
+      "key_reason": "Onset of cough is important to establish the timeline and association with fever, supporting a viral etiology."
     },
     {
       "id": "cough_duration",
@@ -56,7 +62,9 @@
       "category": "presenting complaint",
       "clinical": "Character of cough",
       "lay": "It's a dry cough and it's awful.",
-      "source_quote": "It's it's a dry cough and it's awful."
+      "source_quote": "It's it's a dry cough and it's awful.",
+      "importance": "key",
+      "key_reason": "The character of the cough (dry vs productive) helps distinguish viral infections from bacterial or other respiratory illnesses."
     },
     {
       "id": "fatigue_onset",
@@ -445,5 +453,27 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever onset and duration",
+      "fact_ids": [
+        "fever_onset",
+        "fever_duration"
+      ]
+    },
+    {
+      "label": "Cough onset and character",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    }
+  ]
 }

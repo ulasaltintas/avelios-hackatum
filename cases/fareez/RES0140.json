@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Acute onset of dyspnea.",
       "lay": "This morning after I woke up, I had this sudden shortness of breath.",
-      "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain."
+      "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain.",
+      "importance": "key",
+      "key_reason": "Acute onset of dyspnea is a classic presenting symptom of pulmonary embolism and is essential to establish the diagnosis."
     },
     {
       "id": "chest_pain_onset",
       "category": "presenting complaint",
       "clinical": "Acute onset of chest pain associated with deep breathing.",
       "lay": "Each time I take a deep breath I'm getting this chest pain.",
-      "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain."
+      "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain.",
+      "importance": "key",
+      "key_reason": "Acute pleuritic chest pain is a key symptom of pulmonary embolism and helps distinguish it from other causes of chest pain."
     },
     {
       "id": "chest_pain_trigger",
@@ -93,28 +97,36 @@
       "category": "presenting complaint",
       "clinical": "Pain in the right calf for several days.",
       "lay": "I did notice last night and for the last few days that my right calf feels painful.",
-      "source_quote": "Um, I did notice last, last night and for the last few days that my right calf like, just feels um, painful."
+      "source_quote": "Um, I did notice last, last night and for the last few days that my right calf like, just feels um, painful.",
+      "importance": "key",
+      "key_reason": "Several days of calf pain suggests a preceding deep vein thrombosis, which is a major source of pulmonary emboli."
     },
     {
       "id": "calf_swelling",
       "category": "presenting complaint",
       "clinical": "Swelling noted in the right calf.",
       "lay": "It seems a bit more swollen.",
-      "source_quote": "and it seems a bit more swollen."
+      "source_quote": "and it seems a bit more swollen.",
+      "importance": "key",
+      "key_reason": "Calf swelling supports the presence of DVT, which is a critical risk factor and source for pulmonary embolism."
     },
     {
       "id": "recent_hospitalization",
       "category": "past medical history",
       "clinical": "Recent hospitalization following hip surgery.",
       "lay": "I was just discharged from the hospital last week after a hip surgery.",
-      "source_quote": "I was, I was just discharged from the hospital um, last week after a hip surgery."
+      "source_quote": "I was, I was just discharged from the hospital um, last week after a hip surgery.",
+      "importance": "key",
+      "key_reason": "Recent hospitalization and surgery are major risk factors for venous thromboembolism, including pulmonary embolism."
     },
     {
       "id": "difficulty_moving_after_surgery",
       "category": "past medical history",
       "clinical": "Difficulty moving after hip surgery.",
       "lay": "It's been quite hard.",
-      "source_quote": "but it's been quite hard."
+      "source_quote": "but it's been quite hard.",
+      "importance": "key",
+      "key_reason": "Immobility after surgery significantly increases the risk of DVT and subsequent pulmonary embolism."
     },
     {
       "id": "high_blood_pressure",
@@ -245,5 +257,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Acute chest pain and dyspnea",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "chest_pain_onset"
+      ]
+    },
+    {
+      "label": "Right calf pain and swelling",
+      "fact_ids": [
+        "calf_pain_duration",
+        "calf_swelling"
+      ]
+    },
+    {
+      "label": "Recent hip surgery and immobility",
+      "fact_ids": [
+        "recent_hospitalization",
+        "difficulty_moving_after_surgery"
+      ]
+    }
+  ]
 }

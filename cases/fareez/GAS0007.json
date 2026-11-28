@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of abdominal pain.",
       "lay": "It started hurting more last couple of days, maybe 3 days ago.",
-      "source_quote": "started hurting more last couple of days, maybe 3 days ago I think."
+      "source_quote": "started hurting more last couple of days, maybe 3 days ago I think.",
+      "importance": "key",
+      "key_reason": "The onset of abdominal pain is essential to establish the acute nature of the presentation."
     },
     {
       "id": "abdominal_pain_character",
@@ -38,21 +40,27 @@
       "category": "presenting complaint",
       "clinical": "Location of abdominal pain is in the right lower quadrant.",
       "lay": "Kinda like near my right hip, mainly just in that right lower side.",
-      "source_quote": "kinda like near my right hip like lower where my stomach is that kind of right and below my belly button."
+      "source_quote": "kinda like near my right hip like lower where my stomach is that kind of right and below my belly button.",
+      "importance": "key",
+      "key_reason": "Right lower quadrant pain is the classic location for appendicitis and is crucial for diagnosis."
     },
     {
       "id": "abdominal_pain_duration",
       "category": "presenting complaint",
       "clinical": "Duration of abdominal pain is three days.",
       "lay": "It's been hurting more for the last three days.",
-      "source_quote": "for the last three days you said it's been hurting more."
+      "source_quote": "for the last three days you said it's been hurting more.",
+      "importance": "key",
+      "key_reason": "A three-day duration helps distinguish acute appendicitis from more chronic or non-urgent causes."
     },
     {
       "id": "abdominal_pain_severity",
       "category": "presenting complaint",
       "clinical": "Severity of abdominal pain is worsening.",
       "lay": "I feel it's been getting worse to be honest.",
-      "source_quote": "I feel it's been getting worse to be honest."
+      "source_quote": "I feel it's been getting worse to be honest.",
+      "importance": "key",
+      "key_reason": "Worsening severity is typical of appendicitis and helps differentiate it from self-limiting causes."
     },
     {
       "id": "abdominal_pain_triggers",
@@ -80,7 +88,9 @@
       "category": "presenting complaint",
       "clinical": "Patient felt hot but did not take temperature.",
       "lay": "Felt a bit hot the other day, didn't take a temperature though.",
-      "source_quote": "Felt a bit hot the other day, didn't take a temperature though."
+      "source_quote": "Felt a bit hot the other day, didn't take a temperature though.",
+      "importance": "key",
+      "key_reason": "Fever suggests systemic involvement and possible progression to perforation or sepsis in appendicitis."
     },
     {
       "id": "bowel_habits_change",
@@ -232,5 +242,28 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Abdominal pain: onset, location, duration, severity",
+      "fact_ids": [
+        "abdominal_pain_onset",
+        "abdominal_pain_location",
+        "abdominal_pain_duration",
+        "abdominal_pain_severity"
+      ]
+    },
+    {
+      "label": "Fever: felt hot, no temperature taken",
+      "fact_ids": [
+        "fever"
+      ]
+    }
+  ]
 }

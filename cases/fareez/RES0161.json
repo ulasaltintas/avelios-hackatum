@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of nasal and facial congestion.",
       "lay": "It just started around 5 days ago.",
-      "source_quote": "it's just something that just started an around 5 days ago."
+      "source_quote": "it's just something that just started an around 5 days ago.",
+      "importance": "key",
+      "key_reason": "Onset of nasal and facial congestion is essential to establish the acute nature of the presentation, which is key for diagnosing acute rhinosinusitis."
     },
     {
       "id": "congestion_duration",
       "category": "presenting complaint",
       "clinical": "Duration of nasal and facial congestion.",
       "lay": "It's been getting worse.",
-      "source_quote": "it's just something that just started an around 5 days ago. And it's been getting worse."
+      "source_quote": "it's just something that just started an around 5 days ago. And it's been getting worse.",
+      "importance": "key",
+      "key_reason": "Duration of congestion helps distinguish acute from chronic rhinosinusitis and is critical for diagnosis."
     },
     {
       "id": "headache_onset",
@@ -44,7 +48,9 @@
       "category": "presenting complaint",
       "clinical": "Location of headaches.",
       "lay": "It's mainly over the cheeks and then it goes just above the nose.",
-      "source_quote": "it's kind of mainly over the cheeks and then it goes and just above the nose."
+      "source_quote": "it's kind of mainly over the cheeks and then it goes and just above the nose.",
+      "importance": "key",
+      "key_reason": "Location of headache (e.g., facial pain/pressure) is a classic feature of sinus involvement and helps distinguish sinusitis from other causes of headache."
     },
     {
       "id": "headache_character",
@@ -72,7 +78,9 @@
       "category": "presenting complaint",
       "clinical": "Character of nasal discharge.",
       "lay": "It's kind of like almost like a yellowish discharge.",
-      "source_quote": "it's kind of like almost like a yellowish discharge."
+      "source_quote": "it's kind of like almost like a yellowish discharge.",
+      "importance": "key",
+      "key_reason": "The character of nasal discharge (e.g., purulent vs. clear) helps differentiate acute rhinosinusitis from viral upper respiratory infections or allergic rhinitis."
     },
     {
       "id": "ear_pressure",
@@ -259,5 +267,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal and facial congestion",
+      "fact_ids": [
+        "congestion_onset",
+        "congestion_duration"
+      ]
+    },
+    {
+      "label": "Headache location",
+      "fact_ids": [
+        "headache_location"
+      ]
+    },
+    {
+      "label": "Nasal discharge character",
+      "fact_ids": [
+        "nasal_discharge_character"
+      ]
+    }
+  ]
 }

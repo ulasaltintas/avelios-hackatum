@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of runny nose symptoms.",
       "lay": "The runny nose started about five days ago.",
-      "source_quote": "I would, so the runny nose started, uh, about five days ago."
+      "source_quote": "I would, so the runny nose started, uh, about five days ago.",
+      "importance": "key",
+      "key_reason": "Onset of runny nose is a key presenting symptom for viral upper respiratory infections and helps define the timeline."
     },
     {
       "id": "sore_throat_onset",
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "The sore throat started about the same time as the runny nose.",
-      "source_quote": "and, and the sore throat, uhm, about the same."
+      "source_quote": "and, and the sore throat, uhm, about the same.",
+      "importance": "key",
+      "key_reason": "Onset of sore throat is a core presenting feature and helps establish the acute nature of the illness."
     },
     {
       "id": "runny_nose_character",
@@ -49,7 +53,9 @@
       "category": "negatives",
       "clinical": "No difficulties swallowing despite sore throat.",
       "lay": "It is a bit sore to swallow but I've been able to still eat.",
-      "source_quote": "No, it, it is a bit sore, uhm, to swallow so it takes me a little bit longer to eat, but I've been able to still, still eat."
+      "source_quote": "No, it, it is a bit sore, uhm, to swallow so it takes me a little bit longer to eat, but I've been able to still, still eat.",
+      "importance": "key",
+      "key_reason": "Absence of difficulty swallowing is important to rule out more severe causes such as peritonsillar abscess or epiglottitis."
     },
     {
       "id": "hoarseness",
@@ -63,21 +69,27 @@
       "category": "presenting complaint",
       "clinical": "Presence of nasal congestion.",
       "lay": "Yes, my nose does feel stuffy.",
-      "source_quote": "Yeah it does, yes."
+      "source_quote": "Yeah it does, yes.",
+      "importance": "key",
+      "key_reason": "Nasal congestion is a typical symptom of viral infections and helps distinguish from other causes of sore throat or headache."
     },
     {
       "id": "fever",
       "category": "negatives",
       "clinical": "No fevers or chills reported.",
       "lay": "No, I don't think so.",
-      "source_quote": "No, I don't think so."
+      "source_quote": "No, I don't think so.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish a mild viral infection from more serious bacterial or systemic infections."
     },
     {
       "id": "difficulty_breathing",
       "category": "negatives",
       "clinical": "No difficulties breathing reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of breathing difficulty is crucial to exclude life-threatening complications or lower respiratory tract involvement."
     },
     {
       "id": "cough",
@@ -241,5 +253,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal and throat symptoms",
+      "fact_ids": [
+        "runny_nose_onset",
+        "sore_throat_onset",
+        "nasal_congestion"
+      ]
+    },
+    {
+      "label": "No fever or breathing issues",
+      "fact_ids": [
+        "fever",
+        "difficulty_breathing"
+      ]
+    },
+    {
+      "label": "No difficulty swallowing",
+      "fact_ids": [
+        "difficulty_swallowing"
+      ]
+    }
+  ]
 }

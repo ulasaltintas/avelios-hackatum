@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath over the past five days.",
       "lay": "I've had worsening shortness of breath over the past five days.",
-      "source_quote": "Yeah, so over this past five days I've had um worsening shortness of breath..."
+      "source_quote": "Yeah, so over this past five days I've had um worsening shortness of breath...",
+      "importance": "key",
+      "key_reason": "Acute or subacute worsening of shortness of breath is the cardinal symptom of a COPD exacerbation and must be established."
     },
     {
       "id": "chest_discomfort_onset",
@@ -35,14 +37,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough over the past five days.",
       "lay": "This cough has been getting worse over the past five days.",
-      "source_quote": "...and this cough that that's been getting worse as well."
+      "source_quote": "...and this cough that that's been getting worse as well.",
+      "importance": "key",
+      "key_reason": "New or worsening cough is a key feature of a COPD exacerbation and helps distinguish it from stable COPD."
     },
     {
       "id": "sputum_color",
       "category": "presenting complaint",
       "clinical": "Sputum is yellowish or greenish.",
       "lay": "I'm bringing up yellowish or greenish sputum.",
-      "source_quote": "...I'm bringing up sputum uh pretty much um like every time I'm coughing up I'm bringing up some yellowish or greenish uh sputum."
+      "source_quote": "...I'm bringing up sputum uh pretty much um like every time I'm coughing up I'm bringing up some yellowish or greenish uh sputum.",
+      "importance": "key",
+      "key_reason": "Change in sputum color (yellow/green) suggests infective exacerbation, distinguishing it from non-infective causes or baseline symptoms."
     },
     {
       "id": "sputum_amount",
@@ -259,7 +265,9 @@
       "category": "social history",
       "clinical": "Smokes about a pack a day for 30-40 years.",
       "lay": "I smoke about a pack a day and I've smoked for about 30 or 40 years.",
-      "source_quote": "I do, yeah. Uh I smoke about a pack a day. Um and I I've smoked for, now well, probably like 30 or 40 years."
+      "source_quote": "I do, yeah. Uh I smoke about a pack a day. Um and I I've smoked for, now well, probably like 30 or 40 years.",
+      "importance": "key",
+      "key_reason": "A significant smoking history is the primary risk factor for COPD and its exacerbations, confirming the underlying diagnosis."
     },
     {
       "id": "no_other_drugs",
@@ -320,5 +328,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms onset",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "cough_onset"
+      ]
+    },
+    {
+      "label": "Sputum color change",
+      "fact_ids": [
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "Long-term smoking history",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

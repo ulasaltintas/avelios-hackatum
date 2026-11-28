@@ -25,14 +25,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "It started, really, yesterday.",
-      "source_quote": "P: Yeah, I've had this sore throat. It started, really, yesterday and I've been having problems with eating and drinking."
+      "source_quote": "P: Yeah, I've had this sore throat. It started, really, yesterday and I've been having problems with eating and drinking.",
+      "importance": "key",
+      "key_reason": "Onset of sore throat is essential to establish the presenting complaint and timeline for strep throat."
     },
     {
       "id": "sore_throat_duration",
       "category": "presenting complaint",
       "clinical": "Duration of sore throat symptoms.",
       "lay": "It's been pretty constant, yeah.",
-      "source_quote": "P: It's been pretty constant, yeah."
+      "source_quote": "P: It's been pretty constant, yeah.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish acute bacterial pharyngitis (like strep) from chronic or viral causes."
     },
     {
       "id": "sore_throat_severity",
@@ -102,7 +106,9 @@
       "category": "negatives",
       "clinical": "Absence of cough.",
       "lay": "No, I haven't had a cough.",
-      "source_quote": "P: No, I haven't had a cough."
+      "source_quote": "P: No, I haven't had a cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough is a key Centor criterion that helps differentiate strep throat from viral pharyngitis."
     },
     {
       "id": "no_sputum",
@@ -130,7 +136,9 @@
       "category": "negatives",
       "clinical": "Absence of runny nose.",
       "lay": "No, nothing like that.",
-      "source_quote": "P: No, nothing like that."
+      "source_quote": "P: No, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of runny nose supports a bacterial rather than viral etiology, helping to distinguish strep throat from common viral URTIs."
     },
     {
       "id": "no_fever",
@@ -270,5 +278,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat onset and duration",
+      "fact_ids": [
+        "sore_throat_onset",
+        "sore_throat_duration"
+      ]
+    },
+    {
+      "label": "No cough or runny nose",
+      "fact_ids": [
+        "no_cough",
+        "no_runny_nose"
+      ]
+    }
+  ]
 }

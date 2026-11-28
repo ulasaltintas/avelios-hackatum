@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of pain in the right knee.",
       "lay": "Five days ago I started having this pain and swelling in my right knee.",
-      "source_quote": "Five days ago I started having this pain and swelling in my right knee."
+      "source_quote": "Five days ago I started having this pain and swelling in my right knee.",
+      "importance": "key",
+      "key_reason": "Acute onset of monoarticular knee pain is the classic presenting complaint for gout or pseudogout and is essential to establish."
     },
     {
       "id": "right_knee_swelling",
       "category": "presenting complaint",
       "clinical": "Swelling in the right knee.",
       "lay": "It's been getting more swollen than usual.",
-      "source_quote": "it's been getting more swollen and painful than usual."
+      "source_quote": "it's been getting more swollen and painful than usual.",
+      "importance": "key",
+      "key_reason": "Swelling of the affected joint is a key feature of acute crystal arthropathies and helps distinguish from non-inflammatory causes."
     },
     {
       "id": "right_knee_pain_character",
@@ -56,14 +60,18 @@
       "category": "presenting complaint",
       "clinical": "Joint feels warmer than surrounding areas.",
       "lay": "It does feel a bit warmer than the surrounding areas.",
-      "source_quote": "it does feel like if I touch the joint it does feel a bit warmer than the surrounding areas."
+      "source_quote": "it does feel like if I touch the joint it does feel a bit warmer than the surrounding areas.",
+      "importance": "key",
+      "key_reason": "A warm joint is a hallmark of inflammatory arthritis such as gout or pseudogout, helping to distinguish from osteoarthritis or non-inflammatory pain."
     },
     {
       "id": "right_knee_redness",
       "category": "presenting complaint",
       "clinical": "Joint appears red compared to the other knee.",
       "lay": "It definitely looks more red than my other knee.",
-      "source_quote": "It definitely looks more red than my other knee."
+      "source_quote": "It definitely looks more red than my other knee.",
+      "importance": "key",
+      "key_reason": "Redness over the joint is a classic sign of acute gout or pseudogout and helps differentiate from chronic osteoarthritis."
     },
     {
       "id": "pain_improves_with_rest",
@@ -84,7 +92,9 @@
       "category": "negatives",
       "clinical": "No trauma or injury to the knee reported.",
       "lay": "No, I didn't.",
-      "source_quote": "No, I didn't."
+      "source_quote": "No, I didn't.",
+      "importance": "key",
+      "key_reason": "Absence of trauma helps rule out traumatic causes of acute monoarthritis, supporting a diagnosis of crystal arthropathy."
     },
     {
       "id": "no_fever_or_chills",
@@ -238,7 +248,9 @@
       "category": "medication",
       "clinical": "Currently taking Furosemide, Ramipril, and over-the-counter painkillers.",
       "lay": "I am taking just um Furosemide then Ramipril for my blood pressure.",
-      "source_quote": "Yeah, so I am taking just um Furosemide then Ramipril for my blood pressure."
+      "source_quote": "Yeah, so I am taking just um Furosemide then Ramipril for my blood pressure.",
+      "importance": "key",
+      "key_reason": "Use of Furosemide (a diuretic) is a strong risk factor for gout due to its effect on uric acid excretion."
     },
     {
       "id": "penicillin_allergy",
@@ -351,5 +363,39 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Right knee pain and swelling",
+      "fact_ids": [
+        "right_knee_pain_onset",
+        "right_knee_swelling"
+      ]
+    },
+    {
+      "label": "Right knee warmth and redness",
+      "fact_ids": [
+        "right_knee_temperature_change",
+        "right_knee_redness"
+      ]
+    },
+    {
+      "label": "No knee trauma",
+      "fact_ids": [
+        "no_trauma_to_knee"
+      ]
+    },
+    {
+      "label": "Current medications listed",
+      "fact_ids": [
+        "current_medications"
+      ]
+    }
+  ]
 }

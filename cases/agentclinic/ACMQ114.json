@@ -224,5 +224,22 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_points": [
+    {
+      "label": "Gastrointestinal symptoms onset",
+      "fact_ids": [
+        "abdominal_cramps_onset",
+        "nausea_onset",
+        "vomiting_onset",
+        "diarrhea_onset"
+      ]
+    },
+    {
+      "label": "Recent food intake before symptoms",
+      "fact_ids": [
+        "food_intake"
+      ]
+    }
+  ]
 }

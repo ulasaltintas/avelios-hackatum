@@ -59,21 +59,27 @@
       "category": "presenting complaint",
       "clinical": "Pain in the right knee.",
       "lay": "My right knee is very painful.",
-      "source_quote": "I'm I'm here because my right knee is very painful."
+      "source_quote": "I'm I'm here because my right knee is very painful.",
+      "importance": "key",
+      "key_reason": "Pain in the right knee is the main presenting complaint and essential for diagnosing knee bursitis."
     },
     {
       "id": "right_knee_swelling",
       "category": "presenting complaint",
       "clinical": "Swelling in the right knee.",
       "lay": "It looks kind of swollen.",
-      "source_quote": "It looks kind of swollen."
+      "source_quote": "It looks kind of swollen.",
+      "importance": "key",
+      "key_reason": "Swelling is a key feature of bursitis and helps distinguish it from other causes of knee pain."
     },
     {
       "id": "right_knee_warmth",
       "category": "presenting complaint",
       "clinical": "Warmth in the right knee.",
       "lay": "It's also a little bit warm.",
-      "source_quote": "it's it's also a little bit warm."
+      "source_quote": "it's it's also a little bit warm.",
+      "importance": "key",
+      "key_reason": "Warmth over the knee is a cardinal sign of inflammation, supporting the diagnosis of bursitis."
     },
     {
       "id": "pain_onset",
@@ -87,7 +93,9 @@
       "category": "presenting complaint",
       "clinical": "Pain located just below the kneecap.",
       "lay": "It's right in the middle of my knee, just below the bone that, the big knee bone.",
-      "source_quote": "So it's where, so right in the middle of my knee. So just below the bone that, the big knee bone."
+      "source_quote": "So it's where, so right in the middle of my knee. So just below the bone that, the big knee bone.",
+      "importance": "key",
+      "key_reason": "Pain just below the kneecap is characteristic of prepatellar or infrapatellar bursitis and helps differentiate from intra-articular pathology."
     },
     {
       "id": "pain_character_achy",
@@ -122,7 +130,9 @@
       "category": "past medical history",
       "clinical": "Patient has Class 2 obesity.",
       "lay": "I have Class 2 obesity.",
-      "source_quote": "Uhm I have Class 2 obesity."
+      "source_quote": "Uhm I have Class 2 obesity.",
+      "importance": "key",
+      "key_reason": "Obesity is a significant risk factor for bursitis due to increased mechanical stress on the knee."
     },
     {
       "id": "left_knee_arthritis",
@@ -254,5 +264,28 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Right knee pain, swelling, warmth",
+      "fact_ids": [
+        "right_knee_pain",
+        "right_knee_swelling",
+        "right_knee_warmth",
+        "pain_location"
+      ]
+    },
+    {
+      "label": "Class 2 obesity",
+      "fact_ids": [
+        "class_2_obesity"
+      ]
+    }
+  ]
 }

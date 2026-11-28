@@ -21,35 +21,45 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "That started three days ago.",
-      "source_quote": "That started three days ago."
+      "source_quote": "That started three days ago.",
+      "importance": "key",
+      "key_reason": "The onset of cough is essential to establish the timeline and acuity of the presenting illness, which is key for diagnosing viral laryngitis."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Duration of cough.",
       "lay": "I've had this cough for a couple days.",
-      "source_quote": "I'm here because I, I had this cough for a couple days."
+      "source_quote": "I'm here because I, I had this cough for a couple days.",
+      "importance": "key",
+      "key_reason": "Duration of cough helps distinguish between acute viral causes and more chronic or serious conditions."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Character of cough.",
       "lay": "It's pretty dry.",
-      "source_quote": "No, it's pretty dry."
+      "source_quote": "No, it's pretty dry.",
+      "importance": "key",
+      "key_reason": "The character of the cough (e.g., barking, dry) is classic for laryngitis and helps differentiate it from other respiratory illnesses."
     },
     {
       "id": "voice_change_onset",
       "category": "presenting complaint",
       "clinical": "Onset of voice change.",
       "lay": "That started about yesterday.",
-      "source_quote": "Yeah, that, so, well no, actually that started about yesterday."
+      "source_quote": "Yeah, that, so, well no, actually that started about yesterday.",
+      "importance": "key",
+      "key_reason": "Onset of voice change is a hallmark symptom of laryngitis and is crucial for diagnosis."
     },
     {
       "id": "sore_throat",
       "category": "presenting complaint",
       "clinical": "Presence of sore throat.",
       "lay": "It hurts because I'm coughing, but it doesn't seem like it's my actual throat.",
-      "source_quote": "Um I have, so, it hurts because I'm coughing, but it doesn't seem like it's my actual throat."
+      "source_quote": "Um I have, so, it hurts because I'm coughing, but it doesn't seem like it's my actual throat.",
+      "importance": "key",
+      "key_reason": "Presence of sore throat is a common feature of viral laryngitis and supports the diagnosis."
     },
     {
       "id": "runny_nose",
@@ -308,5 +318,33 @@
     "gender": "male",
     "age": 50,
     "occupation": "pharmacist"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough details",
+      "fact_ids": [
+        "cough_onset",
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Voice change onset",
+      "fact_ids": [
+        "voice_change_onset"
+      ]
+    },
+    {
+      "label": "Sore throat presence",
+      "fact_ids": [
+        "sore_throat"
+      ]
+    }
+  ]
 }

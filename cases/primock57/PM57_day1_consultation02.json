@@ -26,14 +26,18 @@
       "category": "presenting complaint",
       "clinical": "4 days of itchy skin.",
       "lay": "It's been a few days now.",
-      "source_quote": "it's been a few days now."
+      "source_quote": "it's been a few days now.",
+      "importance": "key",
+      "key_reason": "The acute onset and duration of itchy skin is essential to establish the presenting complaint and differentiate from chronic or non-eczematous causes."
     },
     {
       "id": "itchy_skin_location",
       "category": "presenting complaint",
       "clinical": "Itchy skin mainly on chest, hands, and arms.",
       "lay": "It's mostly like my chest, my hands, my arms.",
-      "source_quote": "mostly like my chest, my, my hands, my arms."
+      "source_quote": "mostly like my chest, my, my hands, my arms.",
+      "importance": "key",
+      "key_reason": "The distribution of itch (chest, hands, arms) is typical for eczema and helps distinguish it from other dermatoses."
     },
     {
       "id": "itchy_skin_character",
@@ -54,21 +58,27 @@
       "category": "past medical history",
       "clinical": "History of eczema.",
       "lay": "Earlier I was like prescribed for my eczema.",
-      "source_quote": "I was like prescribed for my eczema."
+      "source_quote": "I was like prescribed for my eczema.",
+      "importance": "key",
+      "key_reason": "A personal history of eczema is a strong risk factor and supports the diagnosis of a flare."
     },
     {
       "id": "eczema_symptoms_difference",
       "category": "ideas, concerns, expectations",
       "clinical": "Current symptoms are itchier and more widespread than previous eczema.",
       "lay": "It's much more like itchy.",
-      "source_quote": "it's much more like itchy."
+      "source_quote": "it's much more like itchy.",
+      "importance": "key",
+      "key_reason": "Symptoms being more widespread and itchier than previous episodes may suggest a more severe or atypical flare, or possible complications."
     },
     {
       "id": "cracked_skin",
       "category": "presenting complaint",
       "clinical": "Skin is cracked in some areas.",
       "lay": "My skin is a bit cracked in some parts.",
-      "source_quote": "my skin is a bit cracked in some parts."
+      "source_quote": "my skin is a bit cracked in some parts.",
+      "importance": "key",
+      "key_reason": "Cracked skin is a key feature of eczema and helps distinguish it from other pruritic conditions."
     },
     {
       "id": "no_bleeding_or_discharge",
@@ -150,5 +160,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Itchy skin details",
+      "fact_ids": [
+        "itchy_skin_duration",
+        "itchy_skin_location"
+      ]
+    },
+    {
+      "label": "Eczema history and symptom change",
+      "fact_ids": [
+        "eczema_history",
+        "eczema_symptoms_difference"
+      ]
+    },
+    {
+      "label": "Cracked skin",
+      "fact_ids": [
+        "cracked_skin"
+      ]
+    }
+  ]
 }

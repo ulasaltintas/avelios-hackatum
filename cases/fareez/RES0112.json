@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever.",
       "lay": "He had this temperature of like 38.5.",
-      "source_quote": "he had this temperature of like 38.5"
+      "source_quote": "he had this temperature of like 38.5",
+      "importance": "key",
+      "key_reason": "Fever onset is the main presenting complaint and is essential to establish the acute nature of the illness."
     },
     {
       "id": "fever_duration",
       "category": "presenting complaint",
       "clinical": "Duration of fever is about one day.",
       "lay": "This started about a day ago.",
-      "source_quote": "all of this started about a day ago"
+      "source_quote": "all of this started about a day ago",
+      "importance": "key",
+      "key_reason": "Duration of fever (about one day) helps distinguish between acute and chronic causes and guides urgency."
     },
     {
       "id": "difficulty_swallowing",
       "category": "presenting complaint",
       "clinical": "Difficulty swallowing food.",
       "lay": "He's not swallowing his food.",
-      "source_quote": "he's not swallowing his food"
+      "source_quote": "he's not swallowing his food",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing is a key symptom that helps differentiate between simple viral infections and more serious causes like epiglottitis or abscess."
     },
     {
       "id": "vomiting_food",
@@ -51,7 +57,9 @@
       "category": "presenting complaint",
       "clinical": "Drooling observed.",
       "lay": "He's drooling now.",
-      "source_quote": "he's drooling now"
+      "source_quote": "he's drooling now",
+      "importance": "key",
+      "key_reason": "Drooling is a red flag in a child with fever and difficulty swallowing, suggesting possible airway compromise."
     },
     {
       "id": "muffled_speech",
@@ -65,7 +73,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath observed.",
       "lay": "He's been very short of breath.",
-      "source_quote": "he's been very short of breath"
+      "source_quote": "he's been very short of breath",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a critical red flag indicating potential airway obstruction or respiratory distress."
     },
     {
       "id": "previous_infection_duration",
@@ -79,7 +89,9 @@
       "category": "presenting complaint",
       "clinical": "Hydration status is poor, with reduced urine output.",
       "lay": "Yesterday it was like 2 diapers.",
-      "source_quote": "yesterday it was like 2"
+      "source_quote": "yesterday it was like 2",
+      "importance": "key",
+      "key_reason": "Poor hydration status with reduced urine output is a danger sign in a young child and may indicate severity of illness or risk of dehydration."
     },
     {
       "id": "irritability",
@@ -281,5 +293,39 @@
     "gender": "female",
     "age": 37,
     "occupation": "chef"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever onset and duration",
+      "fact_ids": [
+        "fever_onset",
+        "fever_duration"
+      ]
+    },
+    {
+      "label": "Difficulty swallowing and drooling",
+      "fact_ids": [
+        "difficulty_swallowing",
+        "drooling"
+      ]
+    },
+    {
+      "label": "Shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath"
+      ]
+    },
+    {
+      "label": "Poor hydration status",
+      "fact_ids": [
+        "hydration_status"
+      ]
+    }
+  ]
 }

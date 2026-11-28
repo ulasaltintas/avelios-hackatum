@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started 1-2 days ago.",
       "lay": "I started to have this cough that started like 2 days ago.",
-      "source_quote": "so I started to have this cough that started like 2 days ago"
+      "source_quote": "so I started to have this cough that started like 2 days ago",
+      "importance": "key",
+      "key_reason": "Acute onset cough is a cardinal symptom of COVID-19 and is essential to establish the timeline and infectious risk."
     },
     {
       "id": "headache_onset",
@@ -63,7 +65,9 @@
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's pretty dry.",
-      "source_quote": "It's pretty dry."
+      "source_quote": "It's pretty dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is characteristic of COVID-19 and helps distinguish it from other respiratory infections that may present with productive cough."
     },
     {
       "id": "no_hemoptysis",
@@ -133,14 +137,18 @@
       "category": "presenting complaint",
       "clinical": "Loss of smell confirmed.",
       "lay": "Yeah, I have actually lost my sense of smell.",
-      "source_quote": "Uh yeah I have actually. Yeah, I have."
+      "source_quote": "Uh yeah I have actually. Yeah, I have.",
+      "importance": "key",
+      "key_reason": "Loss of smell (anosmia) is a highly discriminating symptom for COVID-19 compared to other viral respiratory illnesses."
     },
     {
       "id": "loss_of_taste",
       "category": "presenting complaint",
       "clinical": "Loss of taste confirmed.",
       "lay": "Yeah, I have actually lost my sense of taste.",
-      "source_quote": "Uh yeah I have actually. Yeah, I have."
+      "source_quote": "Uh yeah I have actually. Yeah, I have.",
+      "importance": "key",
+      "key_reason": "Loss of taste (ageusia) is another key discriminating symptom that strongly suggests COVID-19 over other common viral infections."
     },
     {
       "id": "no_changes_in_vision_hearing",
@@ -333,5 +341,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Recent dry cough",
+      "fact_ids": [
+        "cough_onset",
+        "dry_cough"
+      ]
+    },
+    {
+      "label": "Loss of smell and taste",
+      "fact_ids": [
+        "loss_of_smell",
+        "loss_of_taste"
+      ]
+    }
+  ]
 }

@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Cough lasting for two weeks.",
       "lay": "I've had this cough now, it's been going on for about two weeks.",
-      "source_quote": "Yeah, so I've had this cough now, it's been going on for about two weeks, just, just hasn't gone away."
+      "source_quote": "Yeah, so I've had this cough now, it's been going on for about two weeks, just, just hasn't gone away.",
+      "importance": "key",
+      "key_reason": "A cough lasting more than two weeks is the defining feature of a post-viral cough and distinguishes it from acute viral infections."
     },
     {
       "id": "cough_character",
@@ -37,35 +39,45 @@
       "category": "negatives",
       "clinical": "Cough has not worsened over the past two weeks.",
       "lay": "No, it's been about the same.",
-      "source_quote": "No, it's been about the same."
+      "source_quote": "No, it's been about the same.",
+      "importance": "key",
+      "key_reason": "The fact that the cough has not worsened helps distinguish post-viral cough from progressive or more serious causes like pneumonia or malignancy."
     },
     {
       "id": "hemoptysis",
       "category": "negatives",
       "clinical": "No blood in sputum.",
       "lay": "No, I haven't noticed any blood.",
-      "source_quote": "No, I haven't noticed any blood."
+      "source_quote": "No, I haven't noticed any blood.",
+      "importance": "key",
+      "key_reason": "Absence of hemoptysis is important to rule out serious causes such as tuberculosis or malignancy."
     },
     {
       "id": "fever",
       "category": "negatives",
       "clinical": "No fevers or chills reported.",
       "lay": "Not, no.",
-      "source_quote": "Not, no."
+      "source_quote": "Not, no.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps exclude ongoing infection or pneumonia, supporting a benign post-viral process."
     },
     {
       "id": "runny_nose",
       "category": "presenting complaint",
       "clinical": "Runny nose reported last week, now improved.",
       "lay": "Yeah, my nose was a bit runny last week, but it's, that's better now.",
-      "source_quote": "Yeah, my nose was a bit runny last week, but it's, that's better now."
+      "source_quote": "Yeah, my nose was a bit runny last week, but it's, that's better now.",
+      "importance": "key",
+      "key_reason": "A preceding runny nose suggests a recent upper respiratory tract infection, supporting a post-viral etiology."
     },
     {
       "id": "sore_throat",
       "category": "presenting complaint",
       "clinical": "Sore throat experienced last week for three days.",
       "lay": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue.",
-      "source_quote": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue."
+      "source_quote": "Yeah, I had a sore throat and a little bit of a headache as well, uhm, and, and some aches and fatigue.",
+      "importance": "key",
+      "key_reason": "A recent sore throat further supports a preceding viral illness, which is typical in post-viral cough."
     },
     {
       "id": "symptoms_duration",
@@ -240,5 +252,34 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough duration and stability",
+      "fact_ids": [
+        "cough_duration",
+        "cough_worsening"
+      ]
+    },
+    {
+      "label": "No hemoptysis or fever",
+      "fact_ids": [
+        "hemoptysis",
+        "fever"
+      ]
+    },
+    {
+      "label": "Recent runny nose and sore throat",
+      "fact_ids": [
+        "runny_nose",
+        "sore_throat"
+      ]
+    }
+  ]
 }

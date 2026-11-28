@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath in the morning.",
       "lay": "I just started having difficulties with breathing starting this morning.",
-      "source_quote": "I just started having difficulties with uh breathing starting this morning."
+      "source_quote": "I just started having difficulties with uh breathing starting this morning.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a classic presenting feature of pulmonary embolism and is essential to establish the timeline."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -72,7 +74,9 @@
       "category": "presenting complaint",
       "clinical": "Chest pain worsens with deep breathing, coughing, or laughing.",
       "lay": "When I take a deep breath it's like really, really bad or when I um yeah, when I like cough or like I'm laughing or something, it just gets really bad.",
-      "source_quote": "When I take a deep breath it's like really, really bad or when I um yeah, when I like cough or like I'm laughing or something, it just gets really bad."
+      "source_quote": "When I take a deep breath it's like really, really bad or when I um yeah, when I like cough or like I'm laughing or something, it just gets really bad.",
+      "importance": "key",
+      "key_reason": "Pleuritic chest pain (worse with deep breathing, coughing, or laughing) is highly suggestive of pulmonary embolism and helps distinguish it from other causes of chest pain such as myocardial infarction."
     },
     {
       "id": "left_leg_pain",
@@ -86,21 +90,27 @@
       "category": "presenting complaint",
       "clinical": "Left leg pain located in the calf area.",
       "lay": "Um kind of in the calf area.",
-      "source_quote": "Um kind of in the calf area."
+      "source_quote": "Um kind of in the calf area.",
+      "importance": "key",
+      "key_reason": "Calf pain suggests deep vein thrombosis, which is the most common source of pulmonary emboli, making this a key discriminating feature."
     },
     {
       "id": "left_leg_warmth",
       "category": "presenting complaint",
       "clinical": "Left leg is warm to the touch.",
       "lay": "It's a little bit warm too.",
-      "source_quote": "It's a little bit warm too."
+      "source_quote": "It's a little bit warm too.",
+      "importance": "key",
+      "key_reason": "Warmth in the calf supports the diagnosis of DVT as the embolic source, which is critical for diagnosing pulmonary embolism."
     },
     {
       "id": "travel_recent",
       "category": "social history",
       "clinical": "Recent travel to India two days ago.",
       "lay": "I came back um two days ago. Um I went to um I went to India to visit my family.",
-      "source_quote": "I came back um two days ago. Um I went to um I went to India to visit my family."
+      "source_quote": "I came back um two days ago. Um I went to um I went to India to visit my family.",
+      "importance": "key",
+      "key_reason": "Recent long-distance travel is a major risk factor for venous thromboembolism due to prolonged immobility."
     },
     {
       "id": "no_cough",
@@ -342,5 +352,38 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shortness of breath onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Chest pain triggers",
+      "fact_ids": [
+        "chest_pain_triggers"
+      ]
+    },
+    {
+      "label": "Left calf pain and warmth",
+      "fact_ids": [
+        "left_leg_pain_location",
+        "left_leg_warmth"
+      ]
+    },
+    {
+      "label": "Recent travel history",
+      "fact_ids": [
+        "travel_recent"
+      ]
+    }
+  ]
 }

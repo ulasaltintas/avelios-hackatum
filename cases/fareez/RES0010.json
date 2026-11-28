@@ -21,28 +21,36 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "It started last night.",
-      "source_quote": "Yeah, so I have like a really sore throat, started last night."
+      "source_quote": "Yeah, so I have like a really sore throat, started last night.",
+      "importance": "key",
+      "key_reason": "Establishing the onset of sore throat is essential to characterize the main complaint and guide differential diagnosis."
     },
     {
       "id": "sore_throat_duration",
       "category": "presenting complaint",
       "clinical": "Duration of sore throat symptoms.",
       "lay": "I've had it for one night.",
-      "source_quote": "Yeah, I just I think it's getting worse."
+      "source_quote": "Yeah, I just I think it's getting worse.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish between acute and chronic causes of sore throat, which is key for diagnosis and management."
     },
     {
       "id": "sore_throat_character",
       "category": "presenting complaint",
       "clinical": "Character of sore throat symptoms.",
       "lay": "It's at the back of my throat and it's kind of burning.",
-      "source_quote": "It's at the back of my throat and it's kind of burning."
+      "source_quote": "It's at the back of my throat and it's kind of burning.",
+      "importance": "key",
+      "key_reason": "The character of the sore throat (e.g., severity, burning, scratchy) helps differentiate viral from bacterial or other causes."
     },
     {
       "id": "difficulty_swallowing",
       "category": "presenting complaint",
       "clinical": "Difficulty swallowing due to sore throat.",
       "lay": "It hurts when I swallow.",
-      "source_quote": "I said it hurts when I swallow, right."
+      "source_quote": "I said it hurts when I swallow, right.",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing is a core symptom that can indicate severity and help distinguish pharyngitis from other conditions."
     },
     {
       "id": "hoarse_voice",
@@ -112,7 +120,9 @@
       "category": "presenting complaint",
       "clinical": "Fever indicated by high temperature.",
       "lay": "I think when I first got here, they took my temperature and said it was like pretty high.",
-      "source_quote": "I think when I first got here, they took my temperature and said it was like it was like pretty high."
+      "source_quote": "I think when I first got here, they took my temperature and said it was like it was like pretty high.",
+      "importance": "key",
+      "key_reason": "Fever is a common associated symptom in pharyngitis and helps assess the likelihood of infection."
     },
     {
       "id": "mild_belly_soreness",
@@ -182,7 +192,9 @@
       "category": "social history",
       "clinical": "Contact with a person who had a sore throat.",
       "lay": "My girlfriend said that her throat was feeling a little sore.",
-      "source_quote": "Uh, my my girlfriend said that she was kind of, that her throat was feeling a little sore."
+      "source_quote": "Uh, my my girlfriend said that she was kind of, that her throat was feeling a little sore.",
+      "importance": "key",
+      "key_reason": "Recent contact with a person with a sore throat is a key risk factor for infectious pharyngitis, supporting the diagnosis."
     },
     {
       "id": "no_recent_travel",
@@ -294,5 +306,39 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat details",
+      "fact_ids": [
+        "sore_throat_onset",
+        "sore_throat_duration",
+        "sore_throat_character"
+      ]
+    },
+    {
+      "label": "Difficulty swallowing",
+      "fact_ids": [
+        "difficulty_swallowing"
+      ]
+    },
+    {
+      "label": "Fever",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "Contact with sick person",
+      "fact_ids": [
+        "contact_with_sick_person"
+      ]
+    }
+  ]
 }

@@ -267,7 +267,7 @@ class ServerFixes(unittest.TestCase):
         self.assertEqual(200, code, end)
         self.assertEqual("live", end["coverage_method"])
         self.assertIn("read timed out", end["feedback_note"])
-        self.assertEqual("Solid start.", end["feedback"]["overall"])  # feedback still written
+        self.assertEqual(["Good opening"], end["feedback"]["strengths"])  # feedback still written
 
     def test_feedback_sees_the_verified_checklist(self):  # finding: feedback contradicting the checklist
         _, s = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious",

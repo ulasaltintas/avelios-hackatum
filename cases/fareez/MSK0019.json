@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of elbow pain.",
       "lay": "I started having it around three days ago.",
-      "source_quote": "I started having it around three days ago."
+      "source_quote": "I started having it around three days ago.",
+      "importance": "key",
+      "key_reason": "Onset of elbow pain is essential to establish the presenting complaint and differentiate acute from chronic causes."
     },
     {
       "id": "elbow_pain_duration",
       "category": "presenting complaint",
       "clinical": "Duration of elbow pain.",
       "lay": "It's been pretty persistent.",
-      "source_quote": "It's been pretty persistent."
+      "source_quote": "It's been pretty persistent.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish between acute injury and chronic overuse, which is typical for lateral epicondylitis."
     },
     {
       "id": "elbow_pain_character",
@@ -49,14 +53,18 @@
       "category": "presenting complaint",
       "clinical": "Triggers for elbow pain.",
       "lay": "It's been getting worse with any kind of gripping motion.",
-      "source_quote": "it's just been getting worse with any kind of gripping motion."
+      "source_quote": "it's just been getting worse with any kind of gripping motion.",
+      "importance": "key",
+      "key_reason": "Pain triggered by specific movements (e.g., wrist extension or gripping) is characteristic of lateral epicondylitis and helps differentiate it from other elbow pathologies."
     },
     {
       "id": "elbow_pain_relief",
       "category": "presenting complaint",
       "clinical": "Relief of elbow pain with rest.",
       "lay": "It's better with rest.",
-      "source_quote": "it's just been getting worse with any kind of gripping motion or, yeah, so it's, it's been getting worse."
+      "source_quote": "it's just been getting worse with any kind of gripping motion or, yeah, so it's, it's been getting worse.",
+      "importance": "key",
+      "key_reason": "Relief with rest supports a diagnosis of overuse injury like lateral epicondylitis rather than inflammatory or systemic causes."
     },
     {
       "id": "no_previous_elbow_pain",
@@ -70,7 +78,9 @@
       "category": "negatives",
       "clinical": "No numbness or tingling in the arm.",
       "lay": "No, no, nothing like that.",
-      "source_quote": "Um, no, no, nothing like that."
+      "source_quote": "Um, no, no, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of numbness or tingling helps rule out nerve involvement, which would suggest alternative diagnoses such as radial tunnel syndrome."
     },
     {
       "id": "no_pain_elsewhere",
@@ -309,5 +319,28 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Elbow pain onset, duration, triggers, relief",
+      "fact_ids": [
+        "elbow_pain_onset",
+        "elbow_pain_duration",
+        "elbow_pain_triggers",
+        "elbow_pain_relief"
+      ]
+    },
+    {
+      "label": "No numbness or tingling",
+      "fact_ids": [
+        "no_numbness_or_tingling"
+      ]
+    }
+  ]
 }

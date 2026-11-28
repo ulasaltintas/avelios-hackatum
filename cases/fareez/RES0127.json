@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Chronic sneezing for years.",
       "lay": "I've had it for awhile, but it's just been very irritating.",
-      "source_quote": "I've had it for awhile, but it's just. You know, I decided to like, come in to find out what's. What's wrong with me?"
+      "source_quote": "I've had it for awhile, but it's just. You know, I decided to like, come in to find out what's. What's wrong with me?",
+      "importance": "key",
+      "key_reason": "Chronic sneezing is a cardinal symptom of allergic rhinitis and its chronicity helps distinguish it from acute infections."
     },
     {
       "id": "runny_nose_duration",
       "category": "presenting complaint",
       "clinical": "Chronic runny nose for years.",
       "lay": "I've had it for awhile, but it's just been very irritating.",
-      "source_quote": "I've had it for awhile, but it's just. You know, I decided to like, come in to find out what's. What's wrong with me?"
+      "source_quote": "I've had it for awhile, but it's just. You know, I decided to like, come in to find out what's. What's wrong with me?",
+      "importance": "key",
+      "key_reason": "A chronic runny nose is a key feature of allergic rhinitis and supports the diagnosis over acute or infectious causes."
     },
     {
       "id": "sneezing_severity",
       "category": "presenting complaint",
       "clinical": "Severe sneezing, especially in spring.",
       "lay": "It just gets really bad at that time.",
-      "source_quote": "It just gets really bad at that time."
+      "source_quote": "It just gets really bad at that time.",
+      "importance": "key",
+      "key_reason": "Severe sneezing, especially with seasonal variation (spring), is highly suggestive of allergic rhinitis compared to other causes of rhinitis."
     },
     {
       "id": "runny_nose_severity",
@@ -51,7 +57,9 @@
       "category": "presenting complaint",
       "clinical": "Dust triggers sneezing.",
       "lay": "Dust makes it a lot worse.",
-      "source_quote": "Yeah, dust makes it a lot worse."
+      "source_quote": "Yeah, dust makes it a lot worse.",
+      "importance": "key",
+      "key_reason": "Sneezing triggered by dust is a classic feature of allergic rhinitis and helps differentiate it from non-allergic causes."
     },
     {
       "id": "coughing",
@@ -177,7 +185,9 @@
       "category": "family history",
       "clinical": "Family history of allergic rhinitis.",
       "lay": "I think it kind of runs in my family like everyone in my family is just kind of always having this runny nose and sneezing.",
-      "source_quote": "Yeah, I think it kind of runs in my family like everyone in my family is just kind of always having this runny nose and sneezing."
+      "source_quote": "Yeah, I think it kind of runs in my family like everyone in my family is just kind of always having this runny nose and sneezing.",
+      "importance": "key",
+      "key_reason": "A family history of allergic rhinitis is a strong risk factor and supports the diagnosis of allergic rhinitis."
     },
     {
       "id": "living_with_family",
@@ -248,5 +258,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chronic sneezing and runny nose",
+      "fact_ids": [
+        "sneezing_duration",
+        "runny_nose_duration"
+      ]
+    },
+    {
+      "label": "Severe sneezing with triggers",
+      "fact_ids": [
+        "sneezing_severity",
+        "sneezing_triggers"
+      ]
+    },
+    {
+      "label": "Family history of allergic rhinitis",
+      "fact_ids": [
+        "family_history_allergies"
+      ]
+    }
+  ]
 }

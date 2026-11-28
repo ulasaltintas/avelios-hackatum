@@ -24,14 +24,18 @@
       "category": "presenting complaint",
       "clinical": "Cough started about two days ago.",
       "lay": "The cough started about two days ago.",
-      "source_quote": "the cough started but it only really started getting noticeably different about the night of the first day, about two days ago."
+      "source_quote": "the cough started but it only really started getting noticeably different about the night of the first day, about two days ago.",
+      "importance": "key",
+      "key_reason": "The acute onset of cough (two days ago) is typical for a viral infection and helps distinguish it from chronic or allergic causes."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough described as barky and harsh.",
       "lay": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh.",
-      "source_quote": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh."
+      "source_quote": "Barky might be a good word to describe it, like he's had colds before his coughs were quiet but this sounds harsh.",
+      "importance": "key",
+      "key_reason": "A barky, harsh cough is characteristic of viral upper respiratory infections (such as croup) in young children and helps differentiate from other causes like asthma or bacterial pneumonia."
     },
     {
       "id": "cough_triggers",
@@ -101,7 +105,9 @@
       "category": "presenting complaint",
       "clinical": "Initial runny nose noted, now less frequent.",
       "lay": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose.",
-      "source_quote": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose."
+      "source_quote": "Yeah yeah, that's kind of how it first started three days ago. Maybe had a runny nose.",
+      "importance": "key",
+      "key_reason": "Initial runny nose is a common prodrome in viral infections and supports the diagnosis over non-infectious causes."
     },
     {
       "id": "sore_throat",
@@ -199,7 +205,9 @@
       "category": "social history",
       "clinical": "Contact with cousin who was sick five days ago.",
       "lay": "You know, like 5 days ago we had a playdate with his cousin.",
-      "source_quote": "You know, like 5 days ago we had a playdate with his cousin."
+      "source_quote": "You know, like 5 days ago we had a playdate with his cousin.",
+      "importance": "key",
+      "key_reason": "Recent contact with a sick cousin is a key risk factor for acquiring a viral infection in a young child."
     },
     {
       "id": "travel_history",
@@ -282,5 +290,32 @@
     "gender": "female",
     "age": 36,
     "occupation": "bus driver"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough onset and character",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Runny nose history",
+      "fact_ids": [
+        "runny_nose"
+      ]
+    },
+    {
+      "label": "Recent sick contact",
+      "fact_ids": [
+        "contact_with_sick_people"
+      ]
+    }
+  ]
 }

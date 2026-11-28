@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of hemoptysis.",
       "lay": "I started coughing up blood this morning.",
-      "source_quote": "I started coughing up blood this morning."
+      "source_quote": "I started coughing up blood this morning.",
+      "importance": "key",
+      "key_reason": "Hemoptysis is a classic presenting symptom of pulmonary embolism and its onset is crucial for diagnosis."
     },
     {
       "id": "coughing_up_blood_duration",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of calf swelling and tenderness.",
       "lay": "For the last two days I've been having a lot of swelling and tenderness on my right calf.",
-      "source_quote": "for the last two days I've been having some, like on my right calf, just a lot of swelling and tenderness."
+      "source_quote": "for the last two days I've been having some, like on my right calf, just a lot of swelling and tenderness.",
+      "importance": "key",
+      "key_reason": "Onset of calf swelling suggests a possible deep vein thrombosis, which is a major risk factor and source for pulmonary embolism."
     },
     {
       "id": "calf_swelling_location",
@@ -56,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Character of calf pain.",
       "lay": "It's pretty tender when I press on it.",
-      "source_quote": "It's yeah, it's pretty tender when I press on it."
+      "source_quote": "It's yeah, it's pretty tender when I press on it.",
+      "importance": "key",
+      "key_reason": "The character of calf pain helps distinguish DVT (and thus PE) from other causes of leg symptoms."
     },
     {
       "id": "calf_pain_at_rest",
@@ -84,7 +90,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of shortness of breath.",
       "lay": "I do feel like I do have to take like a deeper breath.",
-      "source_quote": "I do feel like I do have to take like a deeper breath."
+      "source_quote": "I do feel like I do have to take like a deeper breath.",
+      "importance": "key",
+      "key_reason": "Acute shortness of breath is a key presenting feature of pulmonary embolism and must be elicited."
     },
     {
       "id": "shortness_of_breath_at_rest",
@@ -98,7 +106,9 @@
       "category": "presenting complaint",
       "clinical": "Increased heart rate sensation.",
       "lay": "I do feel like my heart is beating like faster, especially today.",
-      "source_quote": "I do feel like my heart is beating like faster, especially today."
+      "source_quote": "I do feel like my heart is beating like faster, especially today.",
+      "importance": "key",
+      "key_reason": "Tachycardia is a red flag for PE and indicates hemodynamic compromise."
     },
     {
       "id": "lightheadedness",
@@ -355,5 +365,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hemoptysis onset",
+      "fact_ids": [
+        "coughing_up_blood_onset"
+      ]
+    },
+    {
+      "label": "Calf swelling and pain",
+      "fact_ids": [
+        "calf_swelling_onset",
+        "calf_pain_character"
+      ]
+    },
+    {
+      "label": "Shortness of breath and tachycardia",
+      "fact_ids": [
+        "shortness_of_breath",
+        "heart_rate_increased"
+      ]
+    }
+  ]
 }

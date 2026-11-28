@@ -227,5 +227,26 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_points": [
+    {
+      "label": "Acute shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "shortness_of_breath_duration"
+      ]
+    },
+    {
+      "label": "Recent C-section",
+      "fact_ids": [
+        "c_section_history"
+      ]
+    },
+    {
+      "label": "Tachycardia",
+      "fact_ids": [
+        "tachycardia"
+      ]
+    }
+  ]
 }

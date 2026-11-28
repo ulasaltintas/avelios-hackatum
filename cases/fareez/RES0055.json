@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough symptoms.",
       "lay": "The cough started about a week ago.",
-      "source_quote": "the cough at least a week back"
+      "source_quote": "the cough at least a week back",
+      "importance": "key",
+      "key_reason": "Onset of cough is essential to establish the acute change from baseline in a patient with COPD, which is required to diagnose an exacerbation."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath symptoms.",
       "lay": "The trouble breathing started about two to three days ago.",
-      "source_quote": "it started I would say two to three days ago"
+      "source_quote": "it started I would say two to three days ago",
+      "importance": "key",
+      "key_reason": "Acute or worsening shortness of breath is a cardinal symptom of COPD exacerbation and must be elicited."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Character of cough is wet with sputum production.",
       "lay": "I usually have a cough, but this past week the coughing has been much worse with a lot of more sputum.",
-      "source_quote": "the coughing has been much worse with a lot of more sputum"
+      "source_quote": "the coughing has been much worse with a lot of more sputum",
+      "importance": "key",
+      "key_reason": "A wet cough with sputum production helps distinguish an infective or inflammatory exacerbation from other causes of breathlessness."
     },
     {
       "id": "sputum_color",
@@ -63,7 +69,9 @@
       "category": "past medical history",
       "clinical": "History of chronic obstructive pulmonary disease (COPD).",
       "lay": "I've had COPD for a long time.",
-      "source_quote": "I've had COPD for a long time"
+      "source_quote": "I've had COPD for a long time",
+      "importance": "key",
+      "key_reason": "A known history of COPD is required to diagnose a COPD exacerbation and differentiates it from other causes of cough and breathlessness."
     },
     {
       "id": "copd_duration",
@@ -280,7 +288,9 @@
       "category": "social history",
       "clinical": "Current smoking status is one pack per day for 20 years.",
       "lay": "I've been smoking for around, I would say the last 20 years.",
-      "source_quote": "Yeah, I've been smoking for around, I would say the last 20 years."
+      "source_quote": "Yeah, I've been smoking for around, I would say the last 20 years.",
+      "importance": "key",
+      "key_reason": "Current smoking is a major risk factor for both COPD and its exacerbations, and is crucial for diagnosis and management."
     },
     {
       "id": "smoking_amount",
@@ -376,5 +386,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: onset and wet with sputum",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Shortness of breath: onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "COPD history and smoking",
+      "fact_ids": [
+        "past_medical_history_copd",
+        "smoking"
+      ]
+    }
+  ]
 }

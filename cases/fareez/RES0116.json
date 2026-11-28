@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of ear pain is one week.",
       "lay": "He's been complaining of ear ache for the last week.",
-      "source_quote": "he's been complaining of uh ear ache in his uh I think it's mainly in his left ear for the last, I'd say at least a week."
+      "source_quote": "he's been complaining of uh ear ache in his uh I think it's mainly in his left ear for the last, I'd say at least a week.",
+      "importance": "key",
+      "key_reason": "A one-week duration of ear pain is essential to establish the acute onset and timeline of symptoms for acute otitis media."
     },
     {
       "id": "ear_ache_character",
@@ -44,7 +46,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever was yesterday.",
       "lay": "He actually had a fever just yesterday of like 39 degrees Celsius.",
-      "source_quote": "he actually had a fever just yesterday of like 39 degrees Celsius."
+      "source_quote": "he actually had a fever just yesterday of like 39 degrees Celsius.",
+      "importance": "key",
+      "key_reason": "Recent onset of fever supports an acute infectious process, which is characteristic of acute otitis media."
     },
     {
       "id": "fever_temperature",
@@ -58,7 +62,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of clear to yellowish fluid from the left ear.",
       "lay": "We did see some clear to almost clear to yellowish fluid from his affected ear.",
-      "source_quote": "I think we did uh see some um just kind of clear to almost uh clear to yellowish fluid from his affected ear."
+      "source_quote": "I think we did uh see some um just kind of clear to almost uh clear to yellowish fluid from his affected ear.",
+      "importance": "key",
+      "key_reason": "Presence of ear discharge suggests tympanic membrane perforation or otorrhea, which helps distinguish acute otitis media with perforation from otitis externa or simple viral illness."
     },
     {
       "id": "ear_discharge_color",
@@ -114,7 +120,9 @@
       "category": "past medical history",
       "clinical": "History of stuffy nose last week.",
       "lay": "He was a bit stuffy like last week.",
-      "source_quote": "he was a bit like stuffy like last week I would say."
+      "source_quote": "he was a bit like stuffy like last week I would say.",
+      "importance": "key",
+      "key_reason": "A preceding history of upper respiratory tract infection (stuffy nose) is a key risk factor for developing acute otitis media in children."
     },
     {
       "id": "stuffy_nose_duration",
@@ -353,5 +361,32 @@
     "gender": "female",
     "age": 36,
     "occupation": "mechanic"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Ear pain and discharge",
+      "fact_ids": [
+        "ear_ache_duration",
+        "ear_discharge"
+      ]
+    },
+    {
+      "label": "Recent fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Recent stuffy nose",
+      "fact_ids": [
+        "stuffy_nose_history"
+      ]
+    }
+  ]
 }

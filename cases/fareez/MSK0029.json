@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Neck pain started after a car accident.",
       "lay": "My neck started hurting after a car accident yesterday.",
-      "source_quote": "this morning I woke up and my neck is just really painful."
+      "source_quote": "this morning I woke up and my neck is just really painful.",
+      "importance": "key",
+      "key_reason": "Neck pain starting after a car accident is the defining feature of whiplash injury and establishes the causal trauma."
     },
     {
       "id": "neck_pain_duration",
@@ -58,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Pain worsens with movement of the neck.",
       "lay": "It's worse with movement.",
-      "source_quote": "it's worse with movement."
+      "source_quote": "it's worse with movement.",
+      "importance": "key",
+      "key_reason": "Pain that worsens with neck movement is characteristic of whiplash and helps distinguish it from other causes of neck pain such as referred pain or infection."
     },
     {
       "id": "pain_radiation",
@@ -93,7 +97,9 @@
       "category": "negatives",
       "clinical": "No tingling or numbness reported.",
       "lay": "No, I haven't had anything like that.",
-      "source_quote": "No, I haven't had anything like that."
+      "source_quote": "No, I haven't had anything like that.",
+      "importance": "key",
+      "key_reason": "Absence of tingling or numbness is important to rule out nerve root or spinal cord involvement, which would be a red flag requiring urgent attention."
     },
     {
       "id": "no_dizziness",
@@ -360,5 +366,31 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Neck pain after car accident",
+      "fact_ids": [
+        "neck_pain_onset"
+      ]
+    },
+    {
+      "label": "Pain worse with neck movement",
+      "fact_ids": [
+        "pain_with_movement"
+      ]
+    },
+    {
+      "label": "No tingling or numbness",
+      "fact_ids": [
+        "no_tingling_or_numbness"
+      ]
+    }
+  ]
 }

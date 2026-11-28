@@ -35,21 +35,27 @@
       "category": "presenting complaint",
       "clinical": "Cough lasting for four days.",
       "lay": "The cough has stayed the same for four days.",
-      "source_quote": "The cough has stayed the same."
+      "source_quote": "The cough has stayed the same.",
+      "importance": "key",
+      "key_reason": "A new cough of four days' duration is a cardinal symptom of COVID-19 and is essential to establish the timeline and infectious risk."
     },
     {
       "id": "fever_duration",
       "category": "presenting complaint",
       "clinical": "Fever lasting for two days.",
       "lay": "I feel hot like I have a fever, and I've had it for the past two days.",
-      "source_quote": "I think I've had for the past two days."
+      "source_quote": "I think I've had for the past two days.",
+      "importance": "key",
+      "key_reason": "Fever for two days is a key symptom of COVID-19 and helps distinguish it from other causes of cough and headache."
     },
     {
       "id": "cough_blood",
       "category": "presenting complaint",
       "clinical": "Coughing up small amounts of blood.",
       "lay": "Sometimes I cough up bits that look like blood.",
-      "source_quote": "sometimes I cough up, like bits of like. You know little bits that look like blood or something."
+      "source_quote": "sometimes I cough up, like bits of like. You know little bits that look like blood or something.",
+      "importance": "key",
+      "key_reason": "Coughing up blood is a red flag that may indicate severe infection or complications and must be specifically elicited."
     },
     {
       "id": "cough_triggers",
@@ -441,7 +447,9 @@
       "category": "social history",
       "clinical": "Recently traveled to a hiking trail with many people.",
       "lay": "We went on a hiking trail that was outside the city recently.",
-      "source_quote": "We went up to we just went to um like a, we went on a hiking trail that was outside the city recently."
+      "source_quote": "We went up to we just went to um like a, we went on a hiking trail that was outside the city recently.",
+      "importance": "key",
+      "key_reason": "Recent travel to a crowded area without mask use is a significant risk factor for COVID-19 exposure."
     },
     {
       "id": "mask_usage",
@@ -515,5 +523,32 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and haemoptysis",
+      "fact_ids": [
+        "cough_duration",
+        "cough_blood"
+      ]
+    },
+    {
+      "label": "Fever duration",
+      "fact_ids": [
+        "fever_duration"
+      ]
+    },
+    {
+      "label": "Recent travel exposure",
+      "fact_ids": [
+        "recent_travel"
+      ]
+    }
+  ]
 }

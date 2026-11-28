@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of rash.",
       "lay": "It's been looking weird for about a week.",
-      "source_quote": "it's been it's been looking weird for about a week, but only yes, it started hurting yesterday and started looking strange and I just wanted to come in to get it checked out."
+      "source_quote": "it's been it's been looking weird for about a week, but only yes, it started hurting yesterday and started looking strange and I just wanted to come in to get it checked out.",
+      "importance": "key",
+      "key_reason": "The onset of the rash is essential to determine the acuity and progression of cellulitis."
     },
     {
       "id": "rash_pain_onset",
@@ -37,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Character of rash.",
       "lay": "Swollen, it looks bigger than it did before.",
-      "source_quote": "Swollen, it looks bigger than it did before, and meaner, if that makes sense."
+      "source_quote": "Swollen, it looks bigger than it did before, and meaner, if that makes sense.",
+      "importance": "key",
+      "key_reason": "The character of the rash (e.g., erythema, swelling, tenderness) helps distinguish cellulitis from other causes of rash."
     },
     {
       "id": "rash_color",
@@ -51,7 +55,9 @@
       "category": "past medical history",
       "clinical": "Patient has diabetes.",
       "lay": "I've got diabetes and I'm not exactly the best with it.",
-      "source_quote": "I've got diabetes and I'm not exactly the best with it."
+      "source_quote": "I've got diabetes and I'm not exactly the best with it.",
+      "importance": "key",
+      "key_reason": "Diabetes is a major risk factor for cellulitis due to impaired immunity and poor wound healing."
     },
     {
       "id": "ulcers_present",
@@ -72,7 +78,9 @@
       "category": "presenting complaint",
       "clinical": "Location of leg problem.",
       "lay": "Right now it's on my right, so my ankle.",
-      "source_quote": "Right now it's on my right, so my ankle."
+      "source_quote": "Right now it's on my right, so my ankle.",
+      "importance": "key",
+      "key_reason": "The location of the leg problem is crucial, as cellulitis typically affects a localized area, often the lower limb."
     },
     {
       "id": "sugar_control",
@@ -107,7 +115,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of leaking from wound.",
       "lay": "It also started leaking this like white stuff from one of the one of what used to be a scab.",
-      "source_quote": "it also started leaking this like white stuff from one of the one of what used to be a scab so now like kind of an open wound now."
+      "source_quote": "it also started leaking this like white stuff from one of the one of what used to be a scab so now like kind of an open wound now.",
+      "importance": "key",
+      "key_reason": "Leaking from the wound may indicate severe infection or abscess formation, which are complications of cellulitis."
     },
     {
       "id": "leg_hotter_than_other",
@@ -247,5 +257,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Rash: onset and character",
+      "fact_ids": [
+        "rash_onset",
+        "rash_character"
+      ]
+    },
+    {
+      "label": "Leg: problem location, leaking wound",
+      "fact_ids": [
+        "leg_problem_location",
+        "leaking_wound"
+      ]
+    },
+    {
+      "label": "Diabetes history",
+      "fact_ids": [
+        "diabetes"
+      ]
+    }
+  ]
 }

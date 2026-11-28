@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "I just started having difficulty with breathing starting yesterday.",
-      "source_quote": "I just started having, um, difficulty with breathing um, starting yesterday."
+      "source_quote": "I just started having, um, difficulty with breathing um, starting yesterday.",
+      "importance": "key",
+      "key_reason": "Onset of shortness of breath is a key presenting symptom in aspiration pneumonia and helps define the acuity and severity of the illness."
     },
     {
       "id": "cough_onset",
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "I also developed this cough yesterday morning.",
-      "source_quote": "And I also developed this cough um, yesterday morning."
+      "source_quote": "And I also developed this cough um, yesterday morning.",
+      "importance": "key",
+      "key_reason": "Onset of cough is a cardinal symptom of pneumonia and is essential to establish the timeline and nature of the respiratory illness."
     },
     {
       "id": "cough_character",
@@ -84,7 +88,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of bad breath.",
       "lay": "I've also noticed that my breath just smells really bad.",
-      "source_quote": "I've also noticed that I have, my breath just smells really bad."
+      "source_quote": "I've also noticed that I have, my breath just smells really bad.",
+      "importance": "key",
+      "key_reason": "Sudden onset of bad breath (halitosis) is suggestive of anaerobic infection, which is characteristic of aspiration pneumonia and helps distinguish it from other causes of pneumonia."
     },
     {
       "id": "bad_breath_duration",
@@ -238,7 +244,9 @@
       "category": "medication",
       "clinical": "Patient takes morphine for pain management.",
       "lay": "I took the first dose um, yesterday night, um, I actually took an extra pill um, um, of the morphine.",
-      "source_quote": "I actually took an extra pill um, um, of the morphine."
+      "source_quote": "I actually took an extra pill um, um, of the morphine.",
+      "importance": "key",
+      "key_reason": "Morphine use increases the risk of aspiration due to its sedative effects and suppression of cough reflex, making it a decisive risk factor for aspiration pneumonia."
     },
     {
       "id": "medication_advil",
@@ -334,5 +342,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms",
+      "fact_ids": [
+        "breathing_difficulty_onset",
+        "cough_onset"
+      ]
+    },
+    {
+      "label": "Bad breath onset",
+      "fact_ids": [
+        "bad_breath_onset"
+      ]
+    },
+    {
+      "label": "Morphine use for pain",
+      "fact_ids": [
+        "medication_morphine"
+      ]
+    }
+  ]
 }

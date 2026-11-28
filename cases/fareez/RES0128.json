@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough during soccer practice.",
       "lay": "He developed this pretty severe cough during soccer practice yesterday.",
-      "source_quote": "he developed this pretty severe cough and he couldn't catch his breath."
+      "source_quote": "he developed this pretty severe cough and he couldn't catch his breath.",
+      "importance": "key",
+      "key_reason": "Onset of cough during exercise (soccer practice) is a classic trigger for asthma and is essential to establish the context of symptoms."
     },
     {
       "id": "cough_duration",
@@ -56,7 +58,9 @@
       "category": "presenting complaint",
       "clinical": "Patient sounds wheezy.",
       "lay": "He does sound a little bit wheezy now.",
-      "source_quote": "he's still sounding a little bit wheezy now."
+      "source_quote": "he's still sounding a little bit wheezy now.",
+      "importance": "key",
+      "key_reason": "Wheezing is a cardinal symptom of asthma and must be elicited to support the diagnosis."
     },
     {
       "id": "wheezing_improvement",
@@ -70,7 +74,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath occurred yesterday.",
       "lay": "He was short of breath yesterday.",
-      "source_quote": "he was, he was short of breath yesterday."
+      "source_quote": "he was, he was short of breath yesterday.",
+      "importance": "key",
+      "key_reason": "Shortness of breath, especially if associated with exercise, is a key symptom of asthma."
     },
     {
       "id": "shortness_of_breath_resolution",
@@ -119,7 +125,9 @@
       "category": "presenting complaint",
       "clinical": "Patient has environmental allergies.",
       "lay": "Yeah, to mostly environmental triggers.",
-      "source_quote": "Yeah, to mostly environmental triggers."
+      "source_quote": "Yeah, to mostly environmental triggers.",
+      "importance": "key",
+      "key_reason": "A history of environmental allergies increases the risk of asthma and supports an atopic background."
     },
     {
       "id": "no_asthma_diagnosis",
@@ -133,7 +141,9 @@
       "category": "family history",
       "clinical": "Sister has asthma.",
       "lay": "His sister has asthma.",
-      "source_quote": "his sister has asthma."
+      "source_quote": "his sister has asthma.",
+      "importance": "key",
+      "key_reason": "A family history of asthma (in a sibling) is a strong risk factor for childhood asthma."
     },
     {
       "id": "no_changes_in_vision_hearing",
@@ -210,7 +220,9 @@
       "category": "past medical history",
       "clinical": "History of eczema as a baby.",
       "lay": "He would get some itchy skin when he was a bit when he was like a baby.",
-      "source_quote": "he would get some itchy skin when he was a bit when he was like a baby."
+      "source_quote": "he would get some itchy skin when he was a bit when he was like a baby.",
+      "importance": "key",
+      "key_reason": "Personal history of eczema is part of the atopic triad and increases the likelihood of asthma."
     },
     {
       "id": "no_current_medications",
@@ -364,5 +376,34 @@
     "gender": "female",
     "age": 30,
     "occupation": "electrician"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Respiratory symptoms onset",
+      "fact_ids": [
+        "cough_onset",
+        "wheezing",
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Allergy and atopy history",
+      "fact_ids": [
+        "environmental_allergies",
+        "eczema_history"
+      ]
+    },
+    {
+      "label": "Family history of asthma",
+      "fact_ids": [
+        "sister_asthma"
+      ]
+    }
+  ]
 }

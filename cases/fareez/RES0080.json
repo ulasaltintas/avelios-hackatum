@@ -23,21 +23,27 @@
       "category": "past medical history",
       "clinical": "Chronic Obstructive Pulmonary Disease (COPD)",
       "lay": "I do have COPD.",
-      "source_quote": "I do have COPD."
+      "source_quote": "I do have COPD.",
+      "importance": "key",
+      "key_reason": "A known diagnosis of COPD is essential as it defines the population at risk for COPD exacerbation."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath",
       "lay": "I just feel so much worse.",
-      "source_quote": "I just feel so much worse."
+      "source_quote": "I just feel so much worse.",
+      "importance": "key",
+      "key_reason": "The onset of shortness of breath is the cardinal symptom of a COPD exacerbation and must be established."
     },
     {
       "id": "shortness_of_breath_duration",
       "category": "presenting complaint",
       "clinical": "Duration of shortness of breath",
       "lay": "It's been worse over the past three days.",
-      "source_quote": "I just feel so much worse."
+      "source_quote": "I just feel so much worse.",
+      "importance": "key",
+      "key_reason": "Duration of shortness of breath helps distinguish acute exacerbation from chronic baseline symptoms."
     },
     {
       "id": "shortness_of_breath_exertion",
@@ -58,7 +64,9 @@
       "category": "presenting complaint",
       "clinical": "Change in sputum characteristics",
       "lay": "Usually it's just sort of whiteish and foamy, and it's different now.",
-      "source_quote": "Yeah, yeah, so usually it's just sort of whiteish and foamy, and uh, yeah it's different."
+      "source_quote": "Yeah, yeah, so usually it's just sort of whiteish and foamy, and uh, yeah it's different.",
+      "importance": "key",
+      "key_reason": "A change in sputum characteristics (color, volume, purulence) is a key feature distinguishing exacerbation from stable COPD."
     },
     {
       "id": "sputum_volume",
@@ -303,7 +311,9 @@
       "category": "social history",
       "clinical": "Smokes approximately one pack of cigarettes per day",
       "lay": "I smoke about a pack a day.",
-      "source_quote": "I smoke about a pack a day."
+      "source_quote": "I smoke about a pack a day.",
+      "importance": "key",
+      "key_reason": "Ongoing smoking is a major risk factor for both COPD progression and acute exacerbations."
     },
     {
       "id": "smoking_duration",
@@ -372,5 +382,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "COPD history and smoking",
+      "fact_ids": [
+        "copd",
+        "smoking"
+      ]
+    },
+    {
+      "label": "Shortness of breath details",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "shortness_of_breath_duration"
+      ]
+    },
+    {
+      "label": "Change in sputum",
+      "fact_ids": [
+        "sputum_change"
+      ]
+    }
+  ]
 }

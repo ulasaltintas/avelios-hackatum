@@ -49,7 +49,9 @@
       "category": "presenting complaint",
       "clinical": "Pain radiates down the right leg.",
       "lay": "I feel it just in the buttock and down the leg.",
-      "source_quote": "I feel it just uh just in the buttock and down the leg."
+      "source_quote": "I feel it just uh just in the buttock and down the leg.",
+      "importance": "key",
+      "key_reason": "Radiation of pain down the leg is a defining feature of sciatica, distinguishing it from localized musculoskeletal pain."
     },
     {
       "id": "buttock_pain_persistent",
@@ -91,21 +93,27 @@
       "category": "presenting complaint",
       "clinical": "Numbness and tingling in the right leg.",
       "lay": "I've had some numbness and tingling down the right leg.",
-      "source_quote": "I've I've had some numbness and tingling down the the right leg."
+      "source_quote": "I've I've had some numbness and tingling down the the right leg.",
+      "importance": "key",
+      "key_reason": "Numbness and tingling in the leg are classic neurological symptoms of nerve root irritation seen in sciatica."
     },
     {
       "id": "groin_numbness",
       "category": "negatives",
       "clinical": "No numbness or tingling in the groin area.",
       "lay": "No, it's just kind of down the back of my leg.",
-      "source_quote": "No, it's just kind of down the back of my leg."
+      "source_quote": "No, it's just kind of down the back of my leg.",
+      "importance": "key",
+      "key_reason": "Absence of groin numbness helps exclude cauda equina syndrome, a surgical emergency that can mimic sciatica."
     },
     {
       "id": "urinary_incontinence",
       "category": "negatives",
       "clinical": "No urinary incontinence reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of urinary incontinence is crucial to rule out cauda equina syndrome, which requires urgent intervention."
     },
     {
       "id": "stool_incontinence",
@@ -387,5 +395,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Right leg pain and sensory changes",
+      "fact_ids": [
+        "buttock_pain_radiation",
+        "numbness_tingling"
+      ]
+    },
+    {
+      "label": "No groin numbness or incontinence",
+      "fact_ids": [
+        "groin_numbness",
+        "urinary_incontinence"
+      ]
+    }
+  ]
 }

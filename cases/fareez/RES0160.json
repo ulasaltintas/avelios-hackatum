@@ -49,28 +49,36 @@
       "category": "presenting complaint",
       "clinical": "Diarrhea started 2 days ago.",
       "lay": "The diarrhea started just two days ago.",
-      "source_quote": "The diarrhea started just two days ago."
+      "source_quote": "The diarrhea started just two days ago.",
+      "importance": "key",
+      "key_reason": "Acute onset of diarrhea is a defining feature of viral gastroenteritis and helps distinguish it from chronic causes."
     },
     {
       "id": "diarrhea_frequency",
       "category": "presenting complaint",
       "clinical": "Diarrhea occurs 8 to 10 times in the last 2 days.",
       "lay": "I'm having to go like almost 8 to 10 times in the last two days.",
-      "source_quote": "I'm having to go like almost 8 to 10 times in the last two days."
+      "source_quote": "I'm having to go like almost 8 to 10 times in the last two days.",
+      "importance": "key",
+      "key_reason": "High frequency of diarrhea (8-10 times in 2 days) is characteristic of acute gastroenteritis and important for assessing severity and risk of dehydration."
     },
     {
       "id": "diarrhea_character",
       "category": "presenting complaint",
       "clinical": "Stool is mostly watery.",
       "lay": "Yeah, it's mostly watery.",
-      "source_quote": "Yeah, it's mostly watery."
+      "source_quote": "Yeah, it's mostly watery.",
+      "importance": "key",
+      "key_reason": "Watery stool is typical of viral gastroenteritis and helps distinguish it from bacterial or inflammatory causes, which often present with bloody or mucoid stools."
     },
     {
       "id": "diarrhea_blood",
       "category": "negatives",
       "clinical": "No blood in stool.",
       "lay": "No blood.",
-      "source_quote": "No blood."
+      "source_quote": "No blood.",
+      "importance": "key",
+      "key_reason": "Absence of blood in stool helps rule out invasive bacterial or inflammatory causes, supporting a viral etiology."
     },
     {
       "id": "headache_onset",
@@ -283,5 +291,22 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Diarrhea: acute, frequent, watery, no blood",
+      "fact_ids": [
+        "diarrhea_onset",
+        "diarrhea_frequency",
+        "diarrhea_character",
+        "diarrhea_blood"
+      ]
+    }
+  ]
 }

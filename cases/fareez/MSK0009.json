@@ -84,14 +84,18 @@
       "category": "presenting complaint",
       "clinical": "Swelling noted in the right calf.",
       "lay": "I also think there's some swelling in my right calf as well. Since yesterday.",
-      "source_quote": "Yes, I also think there's some swelling in my right calf as well. Since yesterday."
+      "source_quote": "Yes, I also think there's some swelling in my right calf as well. Since yesterday.",
+      "importance": "key",
+      "key_reason": "Calf swelling is a cardinal feature of DVT and must be elicited to support the diagnosis."
     },
     {
       "id": "calf_pain_on_touch",
       "category": "presenting complaint",
       "clinical": "Pain in the calf upon palpation.",
       "lay": "Yeah if I touch my right calf it's painful.",
-      "source_quote": "Yeah if I touch my right calf it's painful and then if I press down on it's really painful."
+      "source_quote": "Yeah if I touch my right calf it's painful and then if I press down on it's really painful.",
+      "importance": "key",
+      "key_reason": "Calf tenderness is a key symptom of DVT and helps distinguish it from isolated knee injury."
     },
     {
       "id": "knee_pain_on_touch",
@@ -322,7 +326,9 @@
       "category": "presenting complaint",
       "clinical": "Patient has been trying to stay immobilized due to pain.",
       "lay": "I've been trying to just like stay rested, just stay seated otherwise it hurts a lot.",
-      "source_quote": "Yeah, I've been trying to just like stay rested, just stay seated otherwise it hurts a lot, especially after my fall so."
+      "source_quote": "Yeah, I've been trying to just like stay rested, just stay seated otherwise it hurts a lot, especially after my fall so.",
+      "importance": "key",
+      "key_reason": "Recent immobilization is a major risk factor for DVT and must be identified in the history."
     },
     {
       "id": "no_known_allergies",
@@ -359,5 +365,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Calf swelling and pain",
+      "fact_ids": [
+        "calf_swelling",
+        "calf_pain_on_touch"
+      ]
+    },
+    {
+      "label": "Immobilization due to pain",
+      "fact_ids": [
+        "immobilization"
+      ]
+    }
+  ]
 }

@@ -25,28 +25,36 @@
       "category": "presenting complaint",
       "clinical": "Duration of nasal discharge",
       "lay": "I've had this runny nose for the past five days.",
-      "source_quote": "I've had this runny nose for the past five days."
+      "source_quote": "I've had this runny nose for the past five days.",
+      "importance": "key",
+      "key_reason": "The duration of nasal discharge is essential to establish the acute, self-limited nature typical of the common cold."
     },
     {
       "id": "runny_nose_character",
       "category": "presenting complaint",
       "clinical": "Character of nasal discharge",
       "lay": "It's pretty clear.",
-      "source_quote": "Yeah, it's, it's pretty clear."
+      "source_quote": "Yeah, it's, it's pretty clear.",
+      "importance": "key",
+      "key_reason": "The character of nasal discharge helps distinguish a common cold (usually clear or mucoid) from other causes like bacterial sinusitis (which may be purulent)."
     },
     {
       "id": "nasal_obstruction",
       "category": "presenting complaint",
       "clinical": "Nasal obstruction present",
       "lay": "I have that feeling.",
-      "source_quote": "Uh yeah, I have that feeling."
+      "source_quote": "Uh yeah, I have that feeling.",
+      "importance": "key",
+      "key_reason": "Nasal obstruction is a cardinal symptom of the common cold and helps confirm the diagnosis."
     },
     {
       "id": "no_face_pain",
       "category": "negatives",
       "clinical": "No facial pain reported",
       "lay": "No, nothing like that.",
-      "source_quote": "Pain? Ah no, nothing like that."
+      "source_quote": "Pain? Ah no, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of facial pain helps rule out sinusitis, which is a key differential diagnosis."
     },
     {
       "id": "no_eye_discharge",
@@ -337,5 +345,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal symptoms: discharge and obstruction",
+      "fact_ids": [
+        "runny_nose_duration",
+        "runny_nose_character",
+        "nasal_obstruction"
+      ]
+    },
+    {
+      "label": "No facial pain",
+      "fact_ids": [
+        "no_face_pain"
+      ]
+    }
+  ]
 }

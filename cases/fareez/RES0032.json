@@ -24,14 +24,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is one month.",
       "lay": "I think it started about a month ago.",
-      "source_quote": "P: I think it started about a month ago."
+      "source_quote": "P: I think it started about a month ago.",
+      "importance": "key",
+      "key_reason": "A chronic cough (over several weeks) is essential for diagnosing chronic bronchitis and distinguishes it from acute causes."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is productive with phlegm.",
       "lay": "I'm bringing up some phlegm if that's what you mean.",
-      "source_quote": "P: I I'm bringing up some phlegm if that's what you mean."
+      "source_quote": "P: I I'm bringing up some phlegm if that's what you mean.",
+      "importance": "key",
+      "key_reason": "A productive cough is a defining feature of chronic bronchitis and helps differentiate it from other chronic cough etiologies."
     },
     {
       "id": "phlegm_color",
@@ -45,7 +49,9 @@
       "category": "presenting complaint",
       "clinical": "Patient reports blood-like appearance in phlegm.",
       "lay": "The dark it does kind of look like blood, so that's what scared me and wanted me to come in today.",
-      "source_quote": "P: Yeah, the dark it does kind of look like blood, so that's what scared me and wanted me to come in today."
+      "source_quote": "P: Yeah, the dark it does kind of look like blood, so that's what scared me and wanted me to come in today.",
+      "importance": "key",
+      "key_reason": "Hemoptysis is a red flag that may indicate complications such as malignancy or infection and must be elicited."
     },
     {
       "id": "phlegm_amount",
@@ -129,7 +135,9 @@
       "category": "social history",
       "clinical": "Patient smokes 1 to 2 packs of cigarettes per day.",
       "lay": "I do smoke cigarettes, I've smoked most of my life.",
-      "source_quote": "P: Yes, I I do smoke cigarettes, I I've smoked most of my life, similar to my my father, probably 1 to 2 packs per day."
+      "source_quote": "P: Yes, I I do smoke cigarettes, I I've smoked most of my life, similar to my my father, probably 1 to 2 packs per day.",
+      "importance": "key",
+      "key_reason": "Heavy smoking is the most important risk factor for chronic bronchitis and is crucial for diagnosis."
     },
     {
       "id": "no_allergies",
@@ -250,5 +258,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: one month, productive, blood in phlegm",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character",
+        "blood_in_phlegm"
+      ]
+    },
+    {
+      "label": "Smoking: 1-2 packs per day",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

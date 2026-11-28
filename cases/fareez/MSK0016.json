@@ -91,7 +91,9 @@
       "category": "presenting complaint",
       "clinical": "Symptoms have started to wake the patient at night.",
       "lay": "The first time that it started it started to wake me up at night though has been like about a couple of weeks ago.",
-      "source_quote": "I think uh the first time that it started it started to wake me up at night though has been like about a couple of weeks ago."
+      "source_quote": "I think uh the first time that it started it started to wake me up at night though has been like about a couple of weeks ago.",
+      "importance": "key",
+      "key_reason": "Nocturnal symptoms waking the patient are a hallmark of carpal tunnel syndrome and help confirm the diagnosis."
     },
     {
       "id": "symptoms_frequency_night",
@@ -112,7 +114,9 @@
       "category": "presenting complaint",
       "clinical": "Numbness affects the thumb, index finger, and part of the ring finger.",
       "lay": "Yeah, it's just the uh my thumb index finger and ring finger.",
-      "source_quote": "Yeah, it's just the uh my thumb index finger and ring finger."
+      "source_quote": "Yeah, it's just the uh my thumb index finger and ring finger.",
+      "importance": "key",
+      "key_reason": "Numbness affecting the thumb, index, and part of the ring finger is classic for median nerve distribution and distinguishes carpal tunnel syndrome from other neuropathies."
     },
     {
       "id": "muscle_weakness",
@@ -210,7 +214,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of hypothyroidism.",
       "lay": "Um I have hypothyroidism, so I take um like uh thyroxine for that.",
-      "source_quote": "Um I have hypothyroidism, so I take um like uh thyroxine for that."
+      "source_quote": "Um I have hypothyroidism, so I take um like uh thyroxine for that.",
+      "importance": "key",
+      "key_reason": "Hypothyroidism is a known risk factor for carpal tunnel syndrome and must be identified in the history."
     },
     {
       "id": "thyroid_medication",
@@ -357,7 +363,9 @@
       "category": "presenting complaint",
       "clinical": "Possible slight atrophy noted in the left hand.",
       "lay": "Maybe uh a little less muscle bulk on the, like where my thumb is.",
-      "source_quote": "Um maybe uh a little less muscle bulk on the, like where my thumb is."
+      "source_quote": "Um maybe uh a little less muscle bulk on the, like where my thumb is.",
+      "importance": "key",
+      "key_reason": "Atrophy of the hand muscles is a red flag indicating possible chronic or severe median nerve compression requiring urgent attention."
     },
     {
       "id": "pain_elbows",
@@ -399,7 +407,9 @@
       "category": "presenting complaint",
       "clinical": "Positive Tinel's and Phalen's signs indicating carpal tunnel syndrome.",
       "lay": "I do, yeah.",
-      "source_quote": "I do, yeah."
+      "source_quote": "I do, yeah.",
+      "importance": "key",
+      "key_reason": "Positive Tinel's and Phalen's signs are specific clinical tests that support the diagnosis of carpal tunnel syndrome."
     },
     {
       "id": "other_allergies",
@@ -419,5 +429,38 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nocturnal symptoms and hand atrophy",
+      "fact_ids": [
+        "symptoms_waking_night",
+        "left_hand_atrophy"
+      ]
+    },
+    {
+      "label": "Numbness in median nerve distribution",
+      "fact_ids": [
+        "numbness_fingers"
+      ]
+    },
+    {
+      "label": "Positive carpal tunnel tests",
+      "fact_ids": [
+        "pain_special_tests"
+      ]
+    },
+    {
+      "label": "History of hypothyroidism",
+      "fact_ids": [
+        "hypothyroidism"
+      ]
+    }
+  ]
 }

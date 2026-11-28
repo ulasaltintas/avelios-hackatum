@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "I've been feeling short of breath.",
-      "source_quote": "I've been feeling short of breath."
+      "source_quote": "I've been feeling short of breath.",
+      "importance": "key",
+      "key_reason": "The onset of shortness of breath is the presenting complaint and is essential to establish the timeline and acuity of the problem."
     },
     {
       "id": "shortness_of_breath_duration",
       "category": "presenting complaint",
       "clinical": "Duration of shortness of breath is approximately five to six weeks.",
       "lay": "It started about five or six weeks ago.",
-      "source_quote": "I say about five or six weeks ago."
+      "source_quote": "I say about five or six weeks ago.",
+      "importance": "key",
+      "key_reason": "The duration of five to six weeks helps distinguish between acute and chronic causes of breathlessness, which is crucial for diagnosis."
     },
     {
       "id": "shortness_of_breath_at_rest",
@@ -51,7 +55,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath occurs after walking two to three blocks.",
       "lay": "I start feeling short of breath after maybe like two blocks or three blocks.",
-      "source_quote": "It's maybe like, two blocks or three blocks."
+      "source_quote": "It's maybe like, two blocks or three blocks.",
+      "importance": "key",
+      "key_reason": "Exertional shortness of breath (after walking two to three blocks) is a key feature of asthma exacerbation and helps differentiate from other causes."
     },
     {
       "id": "fainting_episode_onset",
@@ -198,14 +204,18 @@
       "category": "medication",
       "clinical": "Patient uses inhalers for asthma but has not used them recently.",
       "lay": "I just take some puffers for asthma, but I haven't had asthma in awhile.",
-      "source_quote": "I just take some puffers for asthma, but I haven't had asthma in awhile."
+      "source_quote": "I just take some puffers for asthma, but I haven't had asthma in awhile.",
+      "importance": "key",
+      "key_reason": "The fact that the patient uses inhalers for asthma but has not used them recently is important, as poor adherence can precipitate an exacerbation."
     },
     {
       "id": "asthma_exacerbation",
       "category": "past medical history",
       "clinical": "Patient has a history of asthma.",
       "lay": "I actually thought maybe my asthma was getting worse over the past two three months.",
-      "source_quote": "I actually thought maybe my asthma was getting worse over the past two three months."
+      "source_quote": "I actually thought maybe my asthma was getting worse over the past two three months.",
+      "importance": "key",
+      "key_reason": "A history of asthma is a decisive risk factor for an asthma exacerbation and must be established."
     },
     {
       "id": "allergies",
@@ -334,5 +344,28 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shortness of breath details",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "shortness_of_breath_duration",
+        "shortness_of_breath_triggers"
+      ]
+    },
+    {
+      "label": "Asthma history and medication use",
+      "fact_ids": [
+        "medications",
+        "asthma_exacerbation"
+      ]
+    }
+  ]
 }

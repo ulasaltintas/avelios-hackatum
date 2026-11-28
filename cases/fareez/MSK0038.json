@@ -56,7 +56,9 @@
       "category": "presenting complaint",
       "clinical": "Physical activity triggers pain.",
       "lay": "It's mostly just the activity, if I'm going upstairs or downstairs or during running is really where it hurts the most.",
-      "source_quote": "it's mostly just the the activity, if I'm going upstairs or um downstairs or uh during running is really where it hurts the most."
+      "source_quote": "it's mostly just the the activity, if I'm going upstairs or um downstairs or uh during running is really where it hurts the most.",
+      "importance": "key",
+      "key_reason": "Pain triggered by physical activity is characteristic of iliotibial band syndrome and helps differentiate it from inflammatory or degenerative causes."
     },
     {
       "id": "left_knee_pain_effect_on_daily_life",
@@ -294,7 +296,9 @@
       "category": "presenting complaint",
       "clinical": "Pain reported in the lateral ligaments above the joint line.",
       "lay": "on the lateral side though I do get some pain along the um like above the joint line.",
-      "source_quote": "on the lateral side though I I do get some pain along the um like above the joint line."
+      "source_quote": "on the lateral side though I I do get some pain along the um like above the joint line.",
+      "importance": "key",
+      "key_reason": "Lateral knee pain above the joint line is the hallmark location for iliotibial band syndrome and distinguishes it from other knee pathologies."
     },
     {
       "id": "pain_when_standing_up",
@@ -322,7 +326,9 @@
       "category": "presenting complaint",
       "clinical": "Positive Ober test indicating tightness in the iliotibial band.",
       "lay": "Oh yeah, I can't really, it's kind of like stuck out there. It feels really tight if I'm trying to like bring it, bring it back down.",
-      "source_quote": "Oh yeah, I can't really, it's kind of like stuck out there. It feels really tight if I'm trying to like bring it, bring it back down."
+      "source_quote": "Oh yeah, I can't really, it's kind of like stuck out there. It feels really tight if I'm trying to like bring it, bring it back down.",
+      "importance": "key",
+      "key_reason": "A positive Ober test is a specific clinical sign for iliotibial band tightness, supporting the diagnosis over other causes of knee pain."
     },
     {
       "id": "alcohol_occasional",
@@ -370,5 +376,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Pain location and triggers",
+      "fact_ids": [
+        "left_knee_pain_triggers",
+        "pain_in_lateral_ligaments"
+      ]
+    },
+    {
+      "label": "IT band tightness on exam",
+      "fact_ids": [
+        "positive_ober_test"
+      ]
+    }
+  ]
 }

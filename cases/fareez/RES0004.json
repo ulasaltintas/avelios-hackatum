@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of sore throat is 2-3 weeks.",
       "lay": "I've had a sore throat now for a couple of weeks.",
-      "source_quote": "I've had a sore throat now for a couple of weeks and it's just not going away."
+      "source_quote": "I've had a sore throat now for a couple of weeks and it's just not going away.",
+      "importance": "key",
+      "key_reason": "A prolonged sore throat (2-3 weeks) is a key feature of mononucleosis and distinguishes it from most viral pharyngitis, which typically resolves sooner."
     },
     {
       "id": "sore_throat_character",
@@ -52,7 +54,9 @@
       "category": "presenting complaint",
       "clinical": "Tenderness in the neck with noticeable lumps.",
       "lay": "A little tender, I've noticed some lumps at the front of my neck that have been a bit sore.",
-      "source_quote": "A little tender, I've noticed the um some lumps at the front of front of my neck that have been a bit sore."
+      "source_quote": "A little tender, I've noticed the um some lumps at the front of front of my neck that have been a bit sore.",
+      "importance": "key",
+      "key_reason": "Neck tenderness with noticeable lumps suggests lymphadenopathy, a hallmark of mononucleosis."
     },
     {
       "id": "neck_soreness",
@@ -80,7 +84,9 @@
       "category": "presenting complaint",
       "clinical": "Fever with a temperature of 38.7°C.",
       "lay": "I felt hot and I checked my temperature this morning and it was 38.7.",
-      "source_quote": "I checked my temperature this morning and it was 38.7 I think it was."
+      "source_quote": "I checked my temperature this morning and it was 38.7 I think it was.",
+      "importance": "key",
+      "key_reason": "Fever is a common presenting symptom in mononucleosis and helps define the acute illness."
     },
     {
       "id": "rash_location",
@@ -115,7 +121,9 @@
       "category": "negatives",
       "clinical": "No cough present.",
       "lay": "No, I haven't had a cough no.",
-      "source_quote": "No, I haven't had a cough no."
+      "source_quote": "No, I haven't had a cough no.",
+      "importance": "key",
+      "key_reason": "Absence of cough helps distinguish mononucleosis from other viral upper respiratory infections like influenza or common cold."
     },
     {
       "id": "no_stuffy_nose",
@@ -354,5 +362,37 @@
     "gender": "female",
     "age": 49,
     "occupation": "shop assistant"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat duration",
+      "fact_ids": [
+        "sore_throat_duration"
+      ]
+    },
+    {
+      "label": "Neck tenderness and lumps",
+      "fact_ids": [
+        "neck_tenderness"
+      ]
+    },
+    {
+      "label": "Fever",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "No cough",
+      "fact_ids": [
+        "no_cough"
+      ]
+    }
+  ]
 }

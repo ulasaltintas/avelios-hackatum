@@ -29,7 +29,9 @@
       "category": "presenting complaint",
       "clinical": "Recent onset of shortness of breath.",
       "lay": "I've just been feeling very short of breath recently.",
-      "source_quote": "P: Uh, I have just been feeling very short of breath recently."
+      "source_quote": "P: Uh, I have just been feeling very short of breath recently.",
+      "importance": "key",
+      "key_reason": "Recent onset of shortness of breath is the primary presenting symptom and is essential for identifying an acute exacerbation."
     },
     {
       "id": "shortness_of_breath_activity",
@@ -43,14 +45,18 @@
       "category": "presenting complaint",
       "clinical": "Chronic cough lasting several years with recent increase in frequency.",
       "lay": "I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now.",
-      "source_quote": "P: I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now."
+      "source_quote": "P: I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now.",
+      "importance": "key",
+      "key_reason": "A chronic cough with recent increase in frequency is characteristic of COPD and helps distinguish an exacerbation from other acute respiratory illnesses."
     },
     {
       "id": "cough_sputum",
       "category": "presenting complaint",
       "clinical": "Production of sputum during coughing episodes.",
       "lay": "Most of the times, yes.",
-      "source_quote": "P: Most of the times, yes."
+      "source_quote": "P: Most of the times, yes.",
+      "importance": "key",
+      "key_reason": "Sputum production is a key feature of COPD exacerbation and helps differentiate it from other causes of cough."
     },
     {
       "id": "cough_change",
@@ -183,7 +189,9 @@
       "category": "past medical history",
       "clinical": "History of COPD, high blood pressure, and high cholesterol.",
       "lay": "Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol.",
-      "source_quote": "P: Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol."
+      "source_quote": "P: Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol.",
+      "importance": "key",
+      "key_reason": "A known history of COPD is crucial for diagnosing an exacerbation rather than a new respiratory condition."
     },
     {
       "id": "medication_lipitor",
@@ -197,7 +205,9 @@
       "category": "social history",
       "clinical": "Currently smoking two cigarettes per day.",
       "lay": "I only have two cigarettes a day.",
-      "source_quote": "P: I've got it down quite a bit. I only have two cigarettes a day."
+      "source_quote": "P: I've got it down quite a bit. I only have two cigarettes a day.",
+      "importance": "key",
+      "key_reason": "Current smoking is a major risk factor for COPD and its exacerbations, making it essential to elicit."
     },
     {
       "id": "alcohol_use",
@@ -263,5 +273,28 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "cough_duration",
+        "cough_sputum"
+      ]
+    },
+    {
+      "label": "Relevant medical history",
+      "fact_ids": [
+        "previous_conditions",
+        "smoking"
+      ]
+    }
+  ]
 }

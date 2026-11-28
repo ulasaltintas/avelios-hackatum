@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath has worsened over the past couple of days.",
       "lay": "I've had worsening shortness of breath for the past couple of days.",
-      "source_quote": "I've had, uh, worsening, uhm, shortness of breath, uhm, for the past couple of days."
+      "source_quote": "I've had, uh, worsening, uhm, shortness of breath, uhm, for the past couple of days.",
+      "importance": "key",
+      "key_reason": "Acute worsening of shortness of breath is the cardinal symptom of heart failure exacerbation and must be established."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -63,7 +65,9 @@
       "category": "presenting complaint",
       "clinical": "Swelling has worsened over the past month.",
       "lay": "It's gotten worse over the past, one month.",
-      "source_quote": "It's gotten worse over the past, one month."
+      "source_quote": "It's gotten worse over the past, one month.",
+      "importance": "key",
+      "key_reason": "Worsening peripheral edema is a key feature of fluid overload in heart failure exacerbation."
     },
     {
       "id": "weight_change",
@@ -112,7 +116,9 @@
       "category": "negatives",
       "clinical": "No recent infectious symptoms reported.",
       "lay": "Not recently, I had that about two months ago, but that got better.",
-      "source_quote": "Not recently, I had that about two months ago, but that got better."
+      "source_quote": "Not recently, I had that about two months ago, but that got better.",
+      "importance": "key",
+      "key_reason": "Absence of infectious symptoms helps distinguish heart failure exacerbation from respiratory infections as a cause of dyspnea."
     },
     {
       "id": "urinary_incontinence",
@@ -133,7 +139,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of heart failure, two heart attacks, high cholesterol, and high blood pressure.",
       "lay": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure.",
-      "source_quote": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure."
+      "source_quote": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure.",
+      "importance": "key",
+      "key_reason": "A known history of heart failure is essential to support the diagnosis of an exacerbation."
     },
     {
       "id": "overweight",
@@ -257,5 +265,32 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and swelling worsening",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "swelling_onset"
+      ]
+    },
+    {
+      "label": "No recent infection symptoms",
+      "fact_ids": [
+        "no_infectious_symptoms"
+      ]
+    },
+    {
+      "label": "History of heart and vascular disease",
+      "fact_ids": [
+        "heart_failure_history"
+      ]
+    }
+  ]
 }

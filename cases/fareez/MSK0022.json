@@ -30,7 +30,9 @@
       "category": "presenting complaint",
       "clinical": "Pain in the joints of the hands.",
       "lay": "I get it in some of the joints in my hands.",
-      "source_quote": "So I get it in some of the joints in my hands."
+      "source_quote": "So I get it in some of the joints in my hands.",
+      "importance": "key",
+      "key_reason": "Involvement of the small joints of the hands is typical for rheumatoid arthritis and helps distinguish it from other causes of joint pain."
     },
     {
       "id": "joint_pain_location_feet",
@@ -65,14 +67,18 @@
       "category": "presenting complaint",
       "clinical": "Morning stiffness lasts more than 30 minutes.",
       "lay": "The morning stiffness lasts more than 30 minutes.",
-      "source_quote": "Yeah, exactly, yeah there's morning stiffness and it does get a little bit better with with movement."
+      "source_quote": "Yeah, exactly, yeah there's morning stiffness and it does get a little bit better with with movement.",
+      "importance": "key",
+      "key_reason": "Morning stiffness lasting more than 30 minutes is a key feature that distinguishes rheumatoid arthritis from osteoarthritis and other joint conditions."
     },
     {
       "id": "joint_symmetry",
       "category": "presenting complaint",
       "clinical": "Pain is symmetrical in both hands and feet.",
       "lay": "It is symmetrical, it's the same joints on both sides of my body that I'm seeing that are affected.",
-      "source_quote": "Yeah it is actually now that you mentioned that, it is symmetrical."
+      "source_quote": "Yeah it is actually now that you mentioned that, it is symmetrical.",
+      "importance": "key",
+      "key_reason": "Symmetrical joint involvement is characteristic of rheumatoid arthritis and helps differentiate it from other arthritides such as gout or osteoarthritis."
     },
     {
       "id": "joint_pain_location_knuckles",
@@ -100,7 +106,9 @@
       "category": "presenting complaint",
       "clinical": "More than 10 joints are swollen and painful.",
       "lay": "I think I have like more than 10 joints that are swollen and painful.",
-      "source_quote": "I think I have like more than 10 joints that are swollen and painful."
+      "source_quote": "I think I have like more than 10 joints that are swollen and painful.",
+      "importance": "key",
+      "key_reason": "Swelling and pain in more than 10 joints is a hallmark of active rheumatoid arthritis and is essential for diagnosis."
     },
     {
       "id": "joint_pain_severity",
@@ -339,5 +347,32 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hand and foot joint pain",
+      "fact_ids": [
+        "joint_pain_location_hands",
+        "joint_symmetry"
+      ]
+    },
+    {
+      "label": "Prolonged morning stiffness",
+      "fact_ids": [
+        "joint_stiffness_duration"
+      ]
+    },
+    {
+      "label": "Multiple swollen, painful joints",
+      "fact_ids": [
+        "joint_swelling"
+      ]
+    }
+  ]
 }

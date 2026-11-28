@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Pain located in the upper right quadrant of the abdomen.",
       "lay": "It's kind of like in the upper right area.",
-      "source_quote": "it's just in the upper right corner of my abdomen, right below where the lungs are"
+      "source_quote": "it's just in the upper right corner of my abdomen, right below where the lungs are",
+      "importance": "key",
+      "key_reason": "Right upper quadrant abdominal pain is the classic presenting feature of gallbladder disease and is essential to elicit."
     },
     {
       "id": "abdominal_pain_severity",
@@ -37,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Pain started three days ago after a meal.",
       "lay": "I think it started after just three days ago after I had a meal.",
-      "source_quote": "I think it started after just three days ago after I had a meal."
+      "source_quote": "I think it started after just three days ago after I had a meal.",
+      "importance": "key",
+      "key_reason": "Onset of pain after a meal is characteristic of biliary colic and helps distinguish gallbladder disease from other causes of abdominal pain."
     },
     {
       "id": "abdominal_pain_duration",
@@ -51,7 +55,9 @@
       "category": "presenting complaint",
       "clinical": "Pain has worsened today compared to previous days.",
       "lay": "It's the worst today, like especially like a few hours ago.",
-      "source_quote": "it's the worst today, like especially like a few hours ago."
+      "source_quote": "it's the worst today, like especially like a few hours ago.",
+      "importance": "key",
+      "key_reason": "Worsening pain over hours suggests progression from biliary colic to possible cholecystitis, a key feature in acute presentations."
     },
     {
       "id": "nausea",
@@ -191,7 +197,9 @@
       "category": "family history",
       "clinical": "Mother has gallstones.",
       "lay": "My mother does have gallstones.",
-      "source_quote": "my mother does have gallstones."
+      "source_quote": "my mother does have gallstones.",
+      "importance": "key",
+      "key_reason": "A family history of gallstones is a significant risk factor for gallbladder disease and should be specifically sought."
     },
     {
       "id": "occupation",
@@ -299,5 +307,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Right upper quadrant abdominal pain",
+      "fact_ids": [
+        "abdominal_pain_location",
+        "abdominal_pain_onset",
+        "abdominal_pain_worsening"
+      ]
+    },
+    {
+      "label": "Family history of gallstones",
+      "fact_ids": [
+        "family_history_gallstones"
+      ]
+    }
+  ]
 }

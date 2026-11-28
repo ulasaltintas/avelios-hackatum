@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Ongoing numbness and tingling in feet for 2 years, worsening in the last 3 months.",
       "lay": "It's been ongoing for the past like 2 years, but recently I've seen the past like 3 months it's gotten worse.",
-      "source_quote": "It's been on going for the past like 2 years, but recently I've seen the past like 3 months it's gotten worse."
+      "source_quote": "It's been on going for the past like 2 years, but recently I've seen the past like 3 months it's gotten worse.",
+      "importance": "key",
+      "key_reason": "Chronic, progressive numbness and tingling in the feet is the cardinal symptom of peripheral neuropathy and its duration and progression are key to diagnosis."
     },
     {
       "id": "numbness_tingling_location",
       "category": "presenting complaint",
       "clinical": "Numbness and tingling felt in both feet up to the ankles.",
       "lay": "It goes right up until my ankles.",
-      "source_quote": "It it goes right up until my ankles."
+      "source_quote": "It it goes right up until my ankles.",
+      "importance": "key",
+      "key_reason": "The bilateral, distal (feet up to ankles) distribution is characteristic of peripheral neuropathy and helps distinguish it from other neurological conditions."
     },
     {
       "id": "open_wounds",
       "category": "presenting complaint",
       "clinical": "Presence of open wounds on feet that the patient cannot feel.",
       "lay": "I've noticed these open wounds on my feet as well and I'm not feeling it, but it's there.",
-      "source_quote": "I've had this numbness and tingling in my feet for awhile now and I started to notice these open wounds on my feet as well and I'm not feeling it, but it's there."
+      "source_quote": "I've had this numbness and tingling in my feet for awhile now and I started to notice these open wounds on my feet as well and I'm not feeling it, but it's there.",
+      "importance": "key",
+      "key_reason": "Painless open wounds on the feet are a serious complication of neuropathy, indicating loss of protective sensation and risk for infection or amputation."
     },
     {
       "id": "muscle_weakness",
@@ -70,7 +76,9 @@
       "category": "past medical history",
       "clinical": "Diagnosed with diabetes.",
       "lay": "I've been diagnosed with diabetes.",
-      "source_quote": "Um yeah, so I've been diagnosed with diabetes."
+      "source_quote": "Um yeah, so I've been diagnosed with diabetes.",
+      "importance": "key",
+      "key_reason": "Diabetes is the most common cause of peripheral neuropathy and its presence is crucial for diagnosis and management."
     },
     {
       "id": "hypertension",
@@ -345,5 +353,32 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Numbness and tingling in both feet",
+      "fact_ids": [
+        "numbness_tingling_duration",
+        "numbness_tingling_location"
+      ]
+    },
+    {
+      "label": "Open foot wounds without sensation",
+      "fact_ids": [
+        "open_wounds"
+      ]
+    },
+    {
+      "label": "History of diabetes",
+      "fact_ids": [
+        "diabetes"
+      ]
+    }
+  ]
 }

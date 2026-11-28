@@ -21,35 +21,45 @@
       "category": "past medical history",
       "clinical": "Patient has a history of asthma diagnosed in childhood.",
       "lay": "I was told that I have asthma like I had it when I was a little kid.",
-      "source_quote": "they told me that I have asthma like I had it when I was a little kid"
+      "source_quote": "they told me that I have asthma like I had it when I was a little kid",
+      "importance": "key",
+      "key_reason": "A prior diagnosis of asthma in childhood is a decisive risk factor and establishes the chronicity and likelihood of current symptoms being due to asthma."
     },
     {
       "id": "breathing_difficulty_exercise",
       "category": "presenting complaint",
       "clinical": "Patient experiences difficulty breathing during exercise.",
       "lay": "I can't really breathe when I'm running that fast.",
-      "source_quote": "I can't really breathe when I'm running that fast."
+      "source_quote": "I can't really breathe when I'm running that fast.",
+      "importance": "key",
+      "key_reason": "Exertional breathing difficulty is a classic presenting feature of asthma and is essential to establish the main complaint."
     },
     {
       "id": "breathing_difficulty_duration",
       "category": "presenting complaint",
       "clinical": "Breathing difficulty resolves within a few minutes after stopping the activity.",
       "lay": "If I stop doing like the thing I'm doing it doesn't take very long, like a couple of minutes.",
-      "source_quote": "If I stop doing like the thing I'm doing it, I I don't know not very long like couple of minutes."
+      "source_quote": "If I stop doing like the thing I'm doing it, I I don't know not very long like couple of minutes.",
+      "importance": "key",
+      "key_reason": "Resolution of symptoms within minutes after stopping activity helps distinguish asthma from other causes of exertional dyspnea, such as cardiac or structural lung disease."
     },
     {
       "id": "breathing_difficulty_cold_weather",
       "category": "presenting complaint",
       "clinical": "Patient experiences chest tightness and difficulty breathing in cold weather.",
       "lay": "Sometimes when it's really cold outside, my chest feels tight and I can't breathe.",
-      "source_quote": "sometimes when it's really cold outside, I'll go out and like it. My chest feels tight and just feel like I can't breathe."
+      "source_quote": "sometimes when it's really cold outside, I'll go out and like it. My chest feels tight and just feel like I can't breathe.",
+      "importance": "key",
+      "key_reason": "Asthma symptoms triggered by cold weather are characteristic and help differentiate asthma from other respiratory conditions."
     },
     {
       "id": "breathing_difficulty_cats",
       "category": "presenting complaint",
       "clinical": "Patient experiences wheezing and difficulty breathing around cats.",
       "lay": "When I was around the cats, I felt like I got wheezy and it took longer for my breathing to get easier.",
-      "source_quote": "When I was around the cats, yeah."
+      "source_quote": "When I was around the cats, yeah.",
+      "importance": "key",
+      "key_reason": "Wheezing and difficulty breathing around cats suggest an atopic trigger, supporting the diagnosis of asthma and distinguishing it from non-allergic causes."
     },
     {
       "id": "no_cough",
@@ -242,5 +252,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Asthma history",
+      "fact_ids": [
+        "asthma_diagnosis"
+      ]
+    },
+    {
+      "label": "Exercise-induced breathing difficulty",
+      "fact_ids": [
+        "breathing_difficulty_exercise",
+        "breathing_difficulty_duration"
+      ]
+    },
+    {
+      "label": "Breathing issues with cold and cats",
+      "fact_ids": [
+        "breathing_difficulty_cold_weather",
+        "breathing_difficulty_cats"
+      ]
+    }
+  ]
 }

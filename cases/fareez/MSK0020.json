@@ -24,14 +24,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of hip and knee pain.",
       "lay": "I've been having issues with my hips as well as my knees for about two months.",
-      "source_quote": "I've just come in today because I've been having some issues with my hips as well as my knees. Just over the last probably a month or two..."
+      "source_quote": "I've just come in today because I've been having some issues with my hips as well as my knees. Just over the last probably a month or two...",
+      "importance": "key",
+      "key_reason": "Onset of hip and knee pain is essential to establish the presenting complaint and differentiate chronic osteoarthritis from acute causes."
     },
     {
       "id": "hip_knee_pain_duration",
       "category": "presenting complaint",
       "clinical": "Duration of hip and knee pain.",
       "lay": "It's been going on for about two months.",
-      "source_quote": "Yeah, maybe up to two months actually."
+      "source_quote": "Yeah, maybe up to two months actually.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish chronic osteoarthritis from acute or subacute joint pathology."
     },
     {
       "id": "hip_knee_pain_character",
@@ -59,7 +63,9 @@
       "category": "presenting complaint",
       "clinical": "Pain worsens with exertion.",
       "lay": "It gets worse if I'm just exerting myself too much.",
-      "source_quote": "...if I'm just exerting myself too much."
+      "source_quote": "...if I'm just exerting myself too much.",
+      "importance": "key",
+      "key_reason": "Pain that worsens with exertion is characteristic of osteoarthritis and helps distinguish it from inflammatory arthropathies, which often worsen with rest."
     },
     {
       "id": "hip_knee_pain_improvement_advil",
@@ -80,7 +86,9 @@
       "category": "presenting complaint",
       "clinical": "Stiffness in hips and knees.",
       "lay": "I've been getting this stiffness and pain throughout the day.",
-      "source_quote": "...I've been just getting, this stiffness and pain especially, uh, throughout the day..."
+      "source_quote": "...I've been just getting, this stiffness and pain especially, uh, throughout the day...",
+      "importance": "key",
+      "key_reason": "Stiffness is a cardinal symptom of osteoarthritis and is necessary to establish the diagnosis."
     },
     {
       "id": "hip_knee_pain_history",
@@ -213,7 +221,9 @@
       "category": "past medical history",
       "clinical": "Patient is overweight.",
       "lay": "I'm a bit more on the overweight side.",
-      "source_quote": "Uhm, so I do have a prior history of hypertension as well as high cholesterol, diabetes, type 2 diabetes and also a bit more on the overweight side."
+      "source_quote": "Uhm, so I do have a prior history of hypertension as well as high cholesterol, diabetes, type 2 diabetes and also a bit more on the overweight side.",
+      "importance": "key",
+      "key_reason": "Being overweight is a major modifiable risk factor for osteoarthritis, especially in weight-bearing joints like the hips and knees."
     },
     {
       "id": "medication_telmisartan",
@@ -411,5 +421,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hip and knee pain details",
+      "fact_ids": [
+        "hip_knee_pain_onset",
+        "hip_knee_pain_duration",
+        "hip_knee_pain_exertion"
+      ]
+    },
+    {
+      "label": "Hip and knee stiffness",
+      "fact_ids": [
+        "hip_knee_stiffness"
+      ]
+    },
+    {
+      "label": "Overweight status",
+      "fact_ids": [
+        "overweight"
+      ]
+    }
+  ]
 }

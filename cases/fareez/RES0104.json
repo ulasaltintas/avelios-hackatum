@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started two days ago.",
       "lay": "My cough started two days ago.",
-      "source_quote": "I've had this, uh, this cough that it started two days ago"
+      "source_quote": "I've had this, uh, this cough that it started two days ago",
+      "importance": "key",
+      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
     },
     {
       "id": "cough_duration",
@@ -38,7 +40,9 @@
       "category": "presenting complaint",
       "clinical": "Patient is producing rust-colored sputum.",
       "lay": "I've been bringing up this rust colored sputum.",
-      "source_quote": "I've been bringing up this rust colored sputum."
+      "source_quote": "I've been bringing up this rust colored sputum.",
+      "importance": "key",
+      "key_reason": "Rust-colored sputum is classic for pneumococcal pneumonia and helps differentiate it from other causes of cough and sputum production."
     },
     {
       "id": "sputum_amount",
@@ -59,14 +63,18 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath is present at rest.",
       "lay": "Even right now it feels like I'm not able to get a full breath.",
-      "source_quote": "it feels like I'm not able to get, I don't know, a full breath."
+      "source_quote": "it feels like I'm not able to get, I don't know, a full breath.",
+      "importance": "key",
+      "key_reason": "Shortness of breath at rest indicates severe respiratory compromise and is a red flag for pneumonia severity."
     },
     {
       "id": "fever",
       "category": "presenting complaint",
       "clinical": "Patient has a fever of 38.2 degrees Celsius.",
       "lay": "I checked my temperature this morning and it was 38.2.",
-      "source_quote": "I checked my temperature this morning and it was 38.2."
+      "source_quote": "I checked my temperature this morning and it was 38.2.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of pneumonia and supports an infectious etiology."
     },
     {
       "id": "chills",
@@ -311,7 +319,9 @@
       "category": "social history",
       "clinical": "Patient smokes half a pack of cigarettes per day.",
       "lay": "I smoke about half a pack per day or maybe even less.",
-      "source_quote": "I spoke about half a pack per day or maybe even less."
+      "source_quote": "I spoke about half a pack per day or maybe even less.",
+      "importance": "key",
+      "key_reason": "Smoking is a major risk factor for pneumonia, especially in elderly patients."
     },
     {
       "id": "no_copd",
@@ -369,5 +379,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sputum",
+      "fact_ids": [
+        "cough_onset",
+        "rust_colored_sputum"
+      ]
+    },
+    {
+      "label": "Breathing and fever",
+      "fact_ids": [
+        "shortness_of_breath_at_rest",
+        "fever"
+      ]
+    },
+    {
+      "label": "Smoking history",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

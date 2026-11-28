@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Fever onset",
       "lay": "He had a fever that started two days ago.",
-      "source_quote": "he had a fever that started two days ago"
+      "source_quote": "he had a fever that started two days ago",
+      "importance": "key",
+      "key_reason": "Fever onset is a key presenting symptom of pneumonia and helps establish the timeline and acuity of illness."
     },
     {
       "id": "cough_onset",
       "category": "presenting complaint",
       "clinical": "Cough onset",
       "lay": "Since then he's had a cough that started as well.",
-      "source_quote": "he's had a cough that started as well"
+      "source_quote": "he's had a cough that started as well",
+      "importance": "key",
+      "key_reason": "Cough onset is essential as it is a cardinal symptom of pneumonia and helps differentiate from other febrile illnesses."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "Shortness of breath onset",
       "lay": "He's been short of breath.",
-      "source_quote": "he's been short of breath"
+      "source_quote": "he's been short of breath",
+      "importance": "key",
+      "key_reason": "Shortness of breath onset is crucial as it indicates lower respiratory tract involvement, supporting the diagnosis of pneumonia."
     },
     {
       "id": "fever_temperature",
@@ -231,7 +237,9 @@
       "category": "social history",
       "clinical": "Contact with sick person",
       "lay": "He has a younger sister that goes to daycare and she was sick last week.",
-      "source_quote": "he has a younger sister that goes to daycare and she was sick last week."
+      "source_quote": "he has a younger sister that goes to daycare and she was sick last week.",
+      "importance": "key",
+      "key_reason": "Contact with a sick person is a decisive risk factor for community-acquired pneumonia, especially in young children."
     },
     {
       "id": "sister_fever",
@@ -311,5 +319,27 @@
     "gender": "female",
     "age": 36,
     "occupation": "receptionist"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever, cough, and breathlessness onset",
+      "fact_ids": [
+        "fever_onset",
+        "cough_onset",
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Contact with sick person",
+      "fact_ids": [
+        "contact_with_sick_person"
+      ]
+    }
+  ]
 }

@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever.",
       "lay": "The fever started around three to four days ago.",
-      "source_quote": "So they started around three to four days ago."
+      "source_quote": "So they started around three to four days ago.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of viral upper respiratory infection and its onset is essential to establish the timeline and acuity of illness."
     },
     {
       "id": "cough_onset",
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "The cough started around three to four days ago.",
-      "source_quote": "So they started around three to four days ago."
+      "source_quote": "So they started around three to four days ago.",
+      "importance": "key",
+      "key_reason": "Cough is a defining feature of viral URTI and its onset helps confirm the diagnosis and rule out other causes."
     },
     {
       "id": "runny_nose_onset",
       "category": "presenting complaint",
       "clinical": "Onset of runny nose.",
       "lay": "She was also having a runny nose around the same time.",
-      "source_quote": "And around the same time she was also having like a runny nose."
+      "source_quote": "And around the same time she was also having like a runny nose.",
+      "importance": "key",
+      "key_reason": "Runny nose is a classic symptom of viral URTI and its presence supports the diagnosis."
     },
     {
       "id": "fever_duration",
@@ -198,14 +204,18 @@
       "category": "negatives",
       "clinical": "No noisy breathing or wheezing.",
       "lay": "No, like she's not wheezing or anything.",
-      "source_quote": "Uh, no, like she's not wheezing or anything."
+      "source_quote": "Uh, no, like she's not wheezing or anything.",
+      "importance": "key",
+      "key_reason": "Absence of noisy breathing or wheeze helps rule out lower respiratory tract involvement or airway compromise, which are red flags."
     },
     {
       "id": "no_retractions",
       "category": "negatives",
       "clinical": "No retractions noted during breathing.",
       "lay": "Uh no, I I don't think I've noticed that, no.",
-      "source_quote": "Uh no, I I don't think I've noticed that, no."
+      "source_quote": "Uh no, I I don't think I've noticed that, no.",
+      "importance": "key",
+      "key_reason": "No retractions indicates the child is not in respiratory distress, which is a key red flag to exclude."
     },
     {
       "id": "no_bluish_discoloration",
@@ -240,7 +250,9 @@
       "category": "negatives",
       "clinical": "No lethargy noted; still active.",
       "lay": "She's not herself and she's still like pretty active.",
-      "source_quote": "Uh, she's not herself and she's still like pretty active."
+      "source_quote": "Uh, she's not herself and she's still like pretty active.",
+      "importance": "key",
+      "key_reason": "No lethargy is crucial to establish that the child is not systemically unwell or at risk of serious illness."
     },
     {
       "id": "dry_mouth",
@@ -439,5 +451,34 @@
     "gender": "female",
     "age": 30,
     "occupation": "chef"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever, cough, and runny nose onset",
+      "fact_ids": [
+        "fever_onset",
+        "cough_onset",
+        "runny_nose_onset"
+      ]
+    },
+    {
+      "label": "No noisy breathing or retractions",
+      "fact_ids": [
+        "no_breathing_noise",
+        "no_retractions"
+      ]
+    },
+    {
+      "label": "No lethargy, remains active",
+      "fact_ids": [
+        "no_lethargy"
+      ]
+    }
+  ]
 }

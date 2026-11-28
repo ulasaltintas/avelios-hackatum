@@ -25,7 +25,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of knee pain for two months.",
       "lay": "I've been having some pain in my left knee for the past two months.",
-      "source_quote": "I've been having some pain in my left knee for the past two months."
+      "source_quote": "I've been having some pain in my left knee for the past two months.",
+      "importance": "key",
+      "key_reason": "Chronicity (pain for two months) is essential for diagnosing osteoarthritis, which is a long-term degenerative condition."
     },
     {
       "id": "left_knee_pain_character",
@@ -53,14 +55,18 @@
       "category": "presenting complaint",
       "clinical": "Stiffness lasts for 15 to 30 minutes in the morning.",
       "lay": "The stiffness goes away in like yeah 15 to 30 minutes.",
-      "source_quote": "The stiffness goes away in like yeah 15 to 30 minutes."
+      "source_quote": "The stiffness goes away in like yeah 15 to 30 minutes.",
+      "importance": "key",
+      "key_reason": "Morning stiffness lasting less than 30 minutes is characteristic of osteoarthritis and helps distinguish it from inflammatory arthritides like rheumatoid arthritis, which typically have longer stiffness."
     },
     {
       "id": "left_knee_pain_trigger",
       "category": "presenting complaint",
       "clinical": "Pain worsens with a lot of activity.",
       "lay": "Just with a lot of activity it gets worse.",
-      "source_quote": "Just with a lot of activity it gets worse."
+      "source_quote": "Just with a lot of activity it gets worse.",
+      "importance": "key",
+      "key_reason": "Pain that worsens with activity is typical of osteoarthritis and helps differentiate it from inflammatory causes, which often improve with movement."
     },
     {
       "id": "left_knee_swelling",
@@ -207,7 +213,9 @@
       "category": "past medical history",
       "clinical": "Patient is overweight.",
       "lay": "I'm overweight.",
-      "source_quote": "I'm overweight."
+      "source_quote": "I'm overweight.",
+      "importance": "key",
+      "key_reason": "Being overweight is a major modifiable risk factor for osteoarthritis, especially in weight-bearing joints like the knee."
     },
     {
       "id": "insulin_medication",
@@ -329,5 +337,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Left knee pain and stiffness",
+      "fact_ids": [
+        "left_knee_pain_duration",
+        "left_knee_stiffness_duration",
+        "left_knee_pain_trigger"
+      ]
+    },
+    {
+      "label": "Overweight",
+      "fact_ids": [
+        "overweight"
+      ]
+    }
+  ]
 }

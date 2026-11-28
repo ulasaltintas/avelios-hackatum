@@ -56,7 +56,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of fever for several days.",
       "lay": "I've been feeling really cold throughout the day for the last few days as well.",
-      "source_quote": "I also felt really cold throughout the day for the last few days as well."
+      "source_quote": "I also felt really cold throughout the day for the last few days as well.",
+      "importance": "key",
+      "key_reason": "Several days of fever is a key presenting feature of COVID-19 and helps define the acute infectious process."
     },
     {
       "id": "fever_temperature",
@@ -70,7 +72,9 @@
       "category": "negatives",
       "clinical": "No cough reported.",
       "lay": "No, no cough.",
-      "source_quote": "No, no cough."
+      "source_quote": "No, no cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough helps distinguish this presentation from typical influenza or other respiratory viral infections, which usually present with cough."
     },
     {
       "id": "no_runny_nose",
@@ -91,14 +95,18 @@
       "category": "presenting complaint",
       "clinical": "Change in sense of smell reported.",
       "lay": "I do actually feel like I, like I am losing my smell today.",
-      "source_quote": "I do actually feel like I, like I am losing my smell today."
+      "source_quote": "I do actually feel like I, like I am losing my smell today.",
+      "importance": "key",
+      "key_reason": "Loss or change in sense of smell is a hallmark symptom that strongly suggests COVID-19 over other viral illnesses or causes of headache and fever."
     },
     {
       "id": "no_breathing_difficulties",
       "category": "negatives",
       "clinical": "No difficulties breathing reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "It is essential to ask about breathing difficulties as their presence would indicate possible severe COVID-19 or another serious respiratory illness requiring urgent intervention."
     },
     {
       "id": "no_chest_pain",
@@ -175,7 +183,9 @@
       "category": "past medical history",
       "clinical": "Patient has type 2 diabetes.",
       "lay": "I have uh, type 2 diabetes.",
-      "source_quote": "Yes, so I have uh, type 2 diabetes."
+      "source_quote": "Yes, so I have uh, type 2 diabetes.",
+      "importance": "key",
+      "key_reason": "Type 2 diabetes is a significant risk factor for severe COVID-19 and influences both diagnostic suspicion and management."
     },
     {
       "id": "metformin_medication",
@@ -303,5 +313,33 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever and smell changes",
+      "fact_ids": [
+        "fever_duration",
+        "smell_changes"
+      ]
+    },
+    {
+      "label": "No cough or breathing difficulties",
+      "fact_ids": [
+        "no_cough",
+        "no_breathing_difficulties"
+      ]
+    },
+    {
+      "label": "History of type 2 diabetes",
+      "fact_ids": [
+        "type_2_diabetes"
+      ]
+    }
+  ]
 }

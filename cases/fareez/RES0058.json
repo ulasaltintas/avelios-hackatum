@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Loss of taste for two days.",
       "lay": "I've noticed I just can't taste it for the last two days.",
-      "source_quote": "these last couple of days I've noticed I just can't taste it."
+      "source_quote": "these last couple of days I've noticed I just can't taste it.",
+      "importance": "key",
+      "key_reason": "Loss of taste is a hallmark symptom of COVID-19 and its recent onset is highly suggestive of this diagnosis."
     },
     {
       "id": "loss_of_taste_character",
@@ -38,14 +40,18 @@
       "category": "presenting complaint",
       "clinical": "Cough started three to four days ago.",
       "lay": "I've had a cough for maybe three or four days.",
-      "source_quote": "that's when the cough started, maybe three or four days ago."
+      "source_quote": "that's when the cough started, maybe three or four days ago.",
+      "importance": "key",
+      "key_reason": "A new cough is a core presenting symptom of COVID-19 and helps establish the timeline of illness."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Dry cough.",
       "lay": "Yeah, it's a dry cough.",
-      "source_quote": "Yeah, it's a dry cough."
+      "source_quote": "Yeah, it's a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry cough is more typical of COVID-19 than other respiratory infections like bacterial pneumonia, which often presents with a productive cough."
     },
     {
       "id": "no_sputum",
@@ -234,7 +240,9 @@
       "category": "social history",
       "clinical": "Contact with a classmate who had cough and fever.",
       "lay": "Yeah there is this guy in my class who was sick in class last week.",
-      "source_quote": "Yeah there is this guy in my class who was sick in class last week."
+      "source_quote": "Yeah there is this guy in my class who was sick in class last week.",
+      "importance": "key",
+      "key_reason": "Contact with a classmate who had cough and fever is a key epidemiological risk factor for COVID-19 transmission."
     },
     {
       "id": "no_recent_travel",
@@ -360,5 +368,32 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Loss of taste duration",
+      "fact_ids": [
+        "loss_of_taste_duration"
+      ]
+    },
+    {
+      "label": "Cough onset and character",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Recent sick contact",
+      "fact_ids": [
+        "recent_sick_contact"
+      ]
+    }
+  ]
 }

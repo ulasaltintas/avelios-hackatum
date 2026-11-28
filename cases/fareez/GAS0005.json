@@ -24,21 +24,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of abdominal pain.",
       "lay": "It started around like I would say 3 days ago.",
-      "source_quote": "so it started around like I would say 3 days ago"
+      "source_quote": "so it started around like I would say 3 days ago",
+      "importance": "key",
+      "key_reason": "Onset and nature of abdominal pain are essential to establish the main complaint and differentiate gastroenteritis from other causes of abdominal pain."
     },
     {
       "id": "vomiting_count",
       "category": "presenting complaint",
       "clinical": "Total number of vomiting episodes.",
       "lay": "In total he's vomited six times.",
-      "source_quote": "he's vomited in total six times over the last two days"
+      "source_quote": "he's vomited in total six times over the last two days",
+      "importance": "key",
+      "key_reason": "The number of vomiting episodes is key to assessing severity and dehydration risk in gastroenteritis."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Onset of fever.",
       "lay": "Yesterday he also developed a fever.",
-      "source_quote": "yesterday he also developed a fever as well"
+      "source_quote": "yesterday he also developed a fever as well",
+      "importance": "key",
+      "key_reason": "Fever onset helps confirm an infectious etiology and is a core symptom in gastroenteritis."
     },
     {
       "id": "fever_measurement",
@@ -66,21 +72,27 @@
       "category": "presenting complaint",
       "clinical": "Total number of diarrhea episodes.",
       "lay": "He's had to go probably around like six or seven times.",
-      "source_quote": "he's had to go probably even just in the last day, probably around like six or seven times"
+      "source_quote": "he's had to go probably even just in the last day, probably around like six or seven times",
+      "importance": "key",
+      "key_reason": "Frequency of diarrhea is central to diagnosing gastroenteritis and gauging fluid loss."
     },
     {
       "id": "diarrhea_character",
       "category": "presenting complaint",
       "clinical": "Character of diarrhea.",
       "lay": "It's definitely just very very watery.",
-      "source_quote": "It's definitely just very very watery."
+      "source_quote": "It's definitely just very very watery.",
+      "importance": "key",
+      "key_reason": "The character of diarrhea (e.g., watery, bloody) helps distinguish gastroenteritis from other causes like surgical abdomen or inflammatory bowel disease."
     },
     {
       "id": "irritability",
       "category": "presenting complaint",
       "clinical": "Behavioral change due to illness.",
       "lay": "He was a bit just irritable and just not himself.",
-      "source_quote": "at first with the stomach pain he was a bit just irritable and just not himself"
+      "source_quote": "at first with the stomach pain he was a bit just irritable and just not himself",
+      "importance": "key",
+      "key_reason": "Irritability in a child with gastroenteritis may indicate significant dehydration or systemic illness, which are red flags."
     },
     {
       "id": "fatigue",
@@ -357,5 +369,39 @@
     "gender": "female",
     "age": 39,
     "occupation": "software developer"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Abdominal pain onset",
+      "fact_ids": [
+        "stomach_ache_onset"
+      ]
+    },
+    {
+      "label": "Vomiting and diarrhea details",
+      "fact_ids": [
+        "vomiting_count",
+        "diarrhea_count",
+        "diarrhea_character"
+      ]
+    },
+    {
+      "label": "Fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Behavioral change: irritability",
+      "fact_ids": [
+        "irritability"
+      ]
+    }
+  ]
 }

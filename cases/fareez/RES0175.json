@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever",
       "lay": "I think yesterday night I developed a fever.",
-      "source_quote": "I think yesterday night I developed a fever."
+      "source_quote": "I think yesterday night I developed a fever.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of viral illness and its onset is essential to characterize the acute nature of the illness."
     },
     {
       "id": "cough_onset",
       "category": "presenting complaint",
       "clinical": "Onset of cough",
       "lay": "The cough started two days ago.",
-      "source_quote": "Two days ago."
+      "source_quote": "Two days ago.",
+      "importance": "key",
+      "key_reason": "Cough is a key presenting symptom in many viral illnesses and its onset helps define the timeline and possible infectious etiology."
     },
     {
       "id": "dry_cough",
       "category": "presenting complaint",
       "clinical": "Dry cough",
       "lay": "It's kind of dry cough nothing.",
-      "source_quote": "No, it's kind of dry cough nothing."
+      "source_quote": "No, it's kind of dry cough nothing.",
+      "importance": "key",
+      "key_reason": "A dry cough helps distinguish viral respiratory infections from bacterial or other causes that may present with productive cough."
     },
     {
       "id": "chills",
@@ -56,7 +62,9 @@
       "category": "presenting complaint",
       "clinical": "Loss of taste",
       "lay": "Foods have just been tasting a little bland since yesterday.",
-      "source_quote": "I kind of just foods have just been tasting little bland, since yesterday."
+      "source_quote": "I kind of just foods have just been tasting little bland, since yesterday.",
+      "importance": "key",
+      "key_reason": "Loss of taste is a discriminating symptom, particularly relevant for certain viral illnesses such as COVID-19, and helps differentiate from other causes of fever and cough."
     },
     {
       "id": "wheezing",
@@ -277,5 +285,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Cough onset and character",
+      "fact_ids": [
+        "cough_onset",
+        "dry_cough"
+      ]
+    },
+    {
+      "label": "Loss of taste",
+      "fact_ids": [
+        "loss_of_taste"
+      ]
+    }
+  ]
 }

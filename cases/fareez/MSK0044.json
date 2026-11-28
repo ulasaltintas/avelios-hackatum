@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Pain duration of approximately 2 hours.",
       "lay": "It happened about, just a couple of hours ago.",
-      "source_quote": "It happened about, just a couple of hours ago."
+      "source_quote": "It happened about, just a couple of hours ago.",
+      "importance": "key",
+      "key_reason": "Acute onset of pain (2 hours) is consistent with traumatic injury such as a fracture."
     },
     {
       "id": "shoulder_pain_location",
@@ -52,21 +54,27 @@
       "category": "presenting complaint",
       "clinical": "Limited movement of the affected arm.",
       "lay": "I've just been holding my arm up against my chest with my elbow flexed. I haven't really moved it at all.",
-      "source_quote": "I've just been holding my arm up by, uh, I kind of made a sling out of, yeah, like the coaches helped make a sling out of one of the, uh, what we, like a shirt or something like that at the practice."
+      "source_quote": "I've just been holding my arm up by, uh, I kind of made a sling out of, yeah, like the coaches helped make a sling out of one of the, uh, what we, like a shirt or something like that at the practice.",
+      "importance": "key",
+      "key_reason": "Limited movement of the affected arm is typical in clavicular fractures due to pain and mechanical disruption."
     },
     {
       "id": "shoulder_appearance",
       "category": "presenting complaint",
       "clinical": "Shoulder appears sagging with visible deformity.",
       "lay": "Yeah it does.",
-      "source_quote": "Yeah it does."
+      "source_quote": "Yeah it does.",
+      "importance": "key",
+      "key_reason": "Sagging shoulder with visible deformity is highly suggestive of a clavicular fracture and distinguishes it from soft tissue injuries."
     },
     {
       "id": "shoulder_bruising_swelling",
       "category": "presenting complaint",
       "clinical": "Bruising and swelling noted over the affected area.",
       "lay": "Maybe a little bit of bruising and swelling like over the area where I can see like my skin pointing up.",
-      "source_quote": "Um, like maybe a little bit of bruising and swelling like over the area where I can see like my, my skin pointing up."
+      "source_quote": "Um, like maybe a little bit of bruising and swelling like over the area where I can see like my, my skin pointing up.",
+      "importance": "key",
+      "key_reason": "Bruising and swelling over the clavicle are classic signs of fracture and help differentiate from non-traumatic causes of pain."
     },
     {
       "id": "no_other_joint_pain",
@@ -248,5 +256,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shoulder pain and movement restriction",
+      "fact_ids": [
+        "shoulder_pain_duration",
+        "shoulder_movement_restriction"
+      ]
+    },
+    {
+      "label": "Shoulder deformity, bruising, and swelling",
+      "fact_ids": [
+        "shoulder_appearance",
+        "shoulder_bruising_swelling"
+      ]
+    }
+  ]
 }

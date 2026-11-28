@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Cough started approximately 5-6 days ago.",
       "lay": "It's been probably like five or six days since my cough started.",
-      "source_quote": "P: A bit less than that, I would say it's been probably like five or six days."
+      "source_quote": "P: A bit less than that, I would say it's been probably like five or six days.",
+      "importance": "key",
+      "key_reason": "The onset and duration of cough are essential to establish the timeline and acuity of the illness, which is typical for a viral URI."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "The cough is primarily dry.",
       "lay": "It's mainly like a dry cough.",
-      "source_quote": "P: No, it's mainly like a dry cough."
+      "source_quote": "P: No, it's mainly like a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry cough is characteristic of viral URIs and helps distinguish from bacterial or lower respiratory tract infections."
     },
     {
       "id": "nasal_discharge_character",
       "category": "presenting complaint",
       "clinical": "Nasal discharge is clear to whitish.",
       "lay": "It's more like kind of a clear to maybe whitish discharge.",
-      "source_quote": "P: Yeah, it's more like kind of a clear to maybe whitish discharge."
+      "source_quote": "P: Yeah, it's more like kind of a clear to maybe whitish discharge.",
+      "importance": "key",
+      "key_reason": "Clear to whitish nasal discharge supports a viral etiology and helps differentiate from bacterial sinusitis, which often presents with purulent discharge."
     },
     {
       "id": "congestion_duration",
@@ -105,7 +111,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath reported.",
       "lay": "Uh no.",
-      "source_quote": "P: Uh no."
+      "source_quote": "P: Uh no.",
+      "importance": "key",
+      "key_reason": "Excluding shortness of breath is crucial to rule out more serious lower respiratory tract involvement or complications."
     },
     {
       "id": "no_eye_redness",
@@ -126,7 +134,9 @@
       "category": "negatives",
       "clinical": "No fevers or chills reported.",
       "lay": "No, nothing like that.",
-      "source_quote": "P: No, nothing like that."
+      "source_quote": "P: No, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish a mild viral URI from more serious infections like influenza or pneumonia."
     },
     {
       "id": "no_night_sweats",
@@ -344,5 +354,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, started 5-6 days ago",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Nasal discharge: clear to whitish",
+      "fact_ids": [
+        "nasal_discharge_character"
+      ]
+    },
+    {
+      "label": "No shortness of breath or fever",
+      "fact_ids": [
+        "no_shortness_breath",
+        "no_fever"
+      ]
+    }
+  ]
 }

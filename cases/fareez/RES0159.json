@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Chronic cough lasting for several months.",
       "lay": "I've been having this cough for the last five to six months.",
-      "source_quote": "I've been having this cough uh for the last five to six months."
+      "source_quote": "I've been having this cough uh for the last five to six months.",
+      "importance": "key",
+      "key_reason": "A chronic cough is a cardinal symptom of COPD and is required to establish the diagnosis."
     },
     {
       "id": "cough_worsening",
@@ -35,14 +37,18 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath lasting for one month.",
       "lay": "I've been becoming more short of breath over the last month.",
-      "source_quote": "I've also been becoming more short of breath, so I just wanted to come and check if I need to do anything."
+      "source_quote": "I've also been becoming more short of breath, so I just wanted to come and check if I need to do anything.",
+      "importance": "key",
+      "key_reason": "Progressive and persistent shortness of breath is a key feature of COPD and helps distinguish it from acute respiratory illnesses."
     },
     {
       "id": "shortness_of_breath_exertion",
       "category": "presenting complaint",
       "clinical": "Shortness of breath worsens with exertion.",
       "lay": "It's definitely worse when I'm exerting myself.",
-      "source_quote": "Um, yeah, it's definitely worse."
+      "source_quote": "Um, yeah, it's definitely worse.",
+      "importance": "key",
+      "key_reason": "Exertional dyspnea is typical of COPD and helps differentiate it from other causes of chronic cough."
     },
     {
       "id": "shortness_of_breath_rest",
@@ -203,7 +209,9 @@
       "category": "social history",
       "clinical": "Smoked for approximately 55 years, currently one pack per day.",
       "lay": "I've been smoking for my whole life, probably for almost 50 years or maybe even more.",
-      "source_quote": "Yeah, I've been smoking for my whole life."
+      "source_quote": "Yeah, I've been smoking for my whole life.",
+      "importance": "key",
+      "key_reason": "A long history of smoking is the most significant risk factor for developing COPD and is essential to establish the diagnosis."
     },
     {
       "id": "fh_none_known",
@@ -260,5 +268,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chronic cough",
+      "fact_ids": [
+        "cough_duration"
+      ]
+    },
+    {
+      "label": "Shortness of breath, worse on exertion",
+      "fact_ids": [
+        "shortness_of_breath_duration",
+        "shortness_of_breath_exertion"
+      ]
+    },
+    {
+      "label": "Long-term heavy smoking",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

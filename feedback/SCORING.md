@@ -7,7 +7,7 @@ How the `feedback/` package turns a finished consultation into feedback for the 
 | Fact coverage, checked against the transcript (section 2) | `feedback/coverage.py` (team code, moved from `vip/feedback.py`) | Implemented |
 | Written feedback (strengths, improvements, history write-up) | `feedback/written.py` (team code, moved) | Implemented |
 | Communication checklist + code-computed scores (sections 3-4) | `feedback/checklist.py` | Implemented |
-| Turn history in our format (`turn`, `t_start`/`t_end`, `patient_emotion`, `emotional_cue`...) | `feedback/history.py` | Implemented |
+| Turn history in our format (`turn`, `t_start`/`t_end`, `facts_revealed`, `patient_emotion`...) | `feedback/history.py` | Implemented |
 | Report, `--simulate`, `--regenerate`, `--fixed-feedback` | `python -m feedback` | Implemented |
 | Patient-behaviour evaluation (section 6) | `scripts/evaluate.py`, `scripts/replay_test.py` | Team code, separate |
 
@@ -116,122 +116,52 @@ looks low. With a key it uses `assess_coverage`, the same check as the app.
 
 ---
 
-## 3. Communication checklist (implemented: `feedback/checklist.py`)
+## 3. Communication checklist: 12 Calgary-Cambridge points (implemented: `feedback/checklist.py`)
 
-Based on the 28-item history-taking version of the Calgary-Cambridge Guide (C-CG), adapted for a
-conversation that is only text or voice.
+The Calgary-Cambridge guide is what German medical schools teach and assess with (the Göttingen study,
+Simmenroth-Nayda et al. 2014, used its 28-item version with simulated patients). We keep its sections but
+only the points that matter in a voice-only history, and give each one a clear yes/no rule, the way the
+SEGUE framework does. Emotional cues are not scored separately; empathy (point 9) covers the core.
 
-### 3.1 Ratings
+**Rules** (printed in the prompt and enforced in code):
+- **once**: "yes" if the student did it at least once. A "yes" must cite a student turn.
+- **throughout**: "no" if there was even one exception. A "no" must cite the turn where it happened.
+- **n/a** only where a point allows it (point 6, when the patient never gave a vague answer).
 
-The LLM rates each item as:
+| Section | # | Point | "Yes" means | Rule |
+| --- | --- | --- | --- | --- |
+| Initiating the session | 1 | Greeted and introduced yourself | Says hello **and** gives name and role | once |
+| | 2 | Opened with an open question | "What brings you in today?" | once |
+| | 3 | Asked about other problems | Asks if anything **else** is bothering them (not more about the same problem) | once |
+| Gathering information | 4 | Open before closed questions | The main complaint starts open before specific questions | once |
+| | 5 | Established the timeline | Asks when it started or how it changed | once |
+| | 6 | Clarified vague answers | Follows up a vague patient answer; n/a if there was none | once |
+| | 7 | Used plain language | No unexplained jargon; **any hit on `vip/jargon.py` is a "no"** | throughout |
+| Patient's perspective | 8 | Asked about ideas, concerns or expectations | What they think it is, what worries them, what they hope for | once |
+| | 9 | Showed empathy | Names or validates a feeling at least once | once |
+| Building the relationship | 10 | Respectful and non-judgemental | No dismissive or judging remark | throughout |
+| Structure and closing | 11 | Summarised | Repeats the patient's information back (thanks is not a summary) | once |
+| | 12 | Closed the consultation | **Both**: asks "anything else?" **and** says what happens next | once |
 
-| Rating       | Value    | Meaning                                                         |
-| ------------ | -------- | --------------------------------------------------------------- |
-| `done`     | 1.0      | Clearly done at least once, with an evidence turn               |
-| `partly`   | 0.5      | Attempted but incomplete, late or clumsy                        |
-| `not_done` | 0.0      | Had the chance and didn't                                       |
-| `n_a`      | excluded | Didn't apply in this session (e.g. no emotional cue was raised) |
+**Checks in code** (`_validate`, `score_checklist`):
+- a "yes" (once) with no student turn cited becomes "no", shown as "(Not counted: no example from your
+  questions.)"; a "no" (throughout) with no turn cited becomes "yes";
+- if the model quotes the student but forgets the turn number, the quote is looked up in the student's
+  turns and counts as evidence only if it is really there;
+- n/a on point 6 (no vague answer came up) counts as a pass, shown green with "In this conversation, the
+  patient never gave a vague answer."; n/a on any other point falls back to the rule's default;
+- the jargon list overrules the model for point 7.
 
-We use these four levels instead of the paper's five-point scale because coarse, concrete judgements are
-more consistent for an LLM. Section 4 turns them into the familiar 1-5 scale per group.
+**Score**: "yes" answers per section and in total, always out of 12 (e.g. **6 of 12**). No 1-5
+numbers and no overall grade beyond that count.
 
-**Validation in code:** a `done` or `partly` rating must cite at least one *student* turn as evidence.
-Otherwise it is downgraded to `not_done`. Evidence pointing at patient turns or unknown turns is dropped.
+**Accuracy notes from real runs** (sample conversation, `gpt-4o-mini`): before the definitions said what
+does NOT count, the model accepted similar-sounding questions ("anything that makes it worse?" as asking
+about other problems, "thanks, that's everything" as a summary). With the negative examples and "when in
+doubt, answer no", the sample is graded as designed (6 of 12). Point 6 can still be generous when the
+student only rephrases their own question.
 
-### 3.2 Items
-
-Method: **LLM** = judged by the checklist call; **code** = computed from data we already have;
-**LLM + code** = the LLM rates it, code may lower `done` to `partly`.
-
-Code rules, as implemented:
-- `understandable_language`: any hit on `vip/jargon.py` in a student turn caps the item at `partly`, even
-  if the term was explained (simple and predictable; the comment names the terms).
-- `listens_attentively`: 3 or more cut-offs (`interrupted_by_student`) cap the item at `partly`.
-- `explores_ideas_concerns`: from the fact coverage of the "ideas, concerns, expectations" category.
-- `responds_to_cues`: from the checked `emotion_moments` (section 4.2).
-
-**Opening** (C-CG "initiating the session")
-
-| ID                          | C-CG item                            | Method | `done` means                                                                              |
-| --------------------------- | ------------------------------------ | ------ | ------------------------------------------------------------------------------------------- |
-| `greets_patient`          | Greets patient                       | LLM    | Says hello or uses the patient's name near the start                                        |
-| `introduces_self_role`    | Introduces self and role             | LLM    | Gives name **and** role ("I'm Peter, a medical student")                              |
-| `identifies_problem_list` | Identifies and confirms problem list | LLM    | Asks early whether there is anything else ("anything else bothering you?") before diving in |
-
-**Gathering information**
-
-| ID                          | C-CG item                           | Method     | `done` means                                                                                                                    |
-| --------------------------- | ----------------------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| `encourages_story`        | Encourages patient to tell story    | LLM        | Opens with an open question and lets the patient answer before narrowing down                                                     |
-| `open_to_closed`          | Moves from open to closed questions | LLM        | Each topic starts open and narrows; few leading or stacked questions                                                              |
-| `listens_attentively`     | Listens attentively                 | LLM + code | Builds on the answers and doesn't re-ask answered questions; voice sessions: few `interrupted_by_student`                       |
-| `facilitates`             | Facilitates responses (verbal only) | LLM        | Uses encouragers ("go on", "tell me more")                                                                                        |
-| `clarifies_statements`    | Clarifies patient's statements      | LLM        | Follows up on vague answers ("what do you mean by *nothing special*?")                                                          |
-| `establishes_dates`       | Establishes dates                   | LLM        | Asks when it started and how it has changed over time                                                                             |
-| `understandable_language` | Uses easily understood questions    | code + LLM | No jargon; any hit on the jargon list ("dyspnoea", "nocturnal"...) caps the item at `partly` |
-
-**Patient perspective**
-
-| ID                          | C-CG item                                            | Method | `done` means                                                                                                  |
-| --------------------------- | ---------------------------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------- |
-| `explores_ideas_concerns` | Ideas about cause + concerns (two C-CG items merged) | code   | ICE facts covered: all = `done`, some = `partly`, none = `not_done`, case has none = `n_a`              |
-| `encourages_emotions`     | Encourages expression of emotions                    | LLM    | Invites feelings ("how has this been for you?")                                                                 |
-| `responds_to_cues`        | Picks up / responds to cues (verbal only)            | code   | From `emotion_moments`: ≥ 75 % handled = `done`, some = `partly`, none = `not_done`, no cues = `n_a` |
-
-**Relationship**
-
-| ID                       | C-CG item                            | Method | `done` means                                                      |
-| ------------------------ | ------------------------------------ | ------ | ------------------------------------------------------------------- |
-| `demonstrates_respect` | Demonstrates respect                 | LLM    | Polite and takes the patient seriously, even when they downplay     |
-| `non_judgemental`      | Is not judgemental                   | LLM    | Neutral wording on smoking, alcohol, drugs and adherence            |
-| `empathises_supports`  | Empathises with and supports patient | LLM    | Names or validates a feeling at least once ("that sounds worrying") |
-
-**Structure and closing**
-
-| ID                            | C-CG item                                       | Method | `done` means                                                                        |
-| ----------------------------- | ----------------------------------------------- | ------ | ------------------------------------------------------------------------------------- |
-| `summarises_inquiry`        | Summarises at end of a line of inquiry          | LLM    | Recaps a topic back to the patient ("so it's worse on the bike and on cold mornings") |
-| `signposting`               | Progresses using transitional statements        | LLM    | Announces topic changes ("now I'd like to ask about your family")                     |
-| `logical_sequence`          | Structures logical sequence                     | LLM    | Roughly: complaint → history → medication/allergies → family → social → ICE      |
-| `invites_additional_points` | Encourages patient to discuss additional points | LLM    | Asks "is there anything else you'd like to mention?" near the end                     |
-| `closing_summary`           | Closes interview by summarising                 | LLM    | Final recap of the main findings                                                      |
-| `next_steps`                | Contracts with patient re next steps            | LLM    | States what happens next (examination, tests, plan)                                   |
-
-### 3.3 Dropped C-CG items
-
-| C-CG item                                       | Why                                                                                                    |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Negotiates agenda                               | Least reliable item in the study (ICC 0.10/0.15); the authors recommend dropping it for early students |
-| Demonstrates appropriate non-verbal behaviour   | Not observable in text or voice                                                                        |
-| If reads/writes, doesn't interfere with rapport | Not applicable                                                                                         |
-| Appears confident                               | Mostly non-verbal; reconsider once voice exists (hesitation, filler words)                             |
-| Attends to timing                               | Sessions have no time limit; revisit if we add one (`duration_s` is already recorded)                |
-
-That gives 22 items: 28, minus the 5 dropped, minus 1 because two items are merged.
-
----
-
-## 4. From checklist to scores (implemented)
-
-All of this is plain code, so the same checklist always gives the same scores.
-
-```
-group_score = 1 + 4 × mean(values of the group's items, ignoring n_a)    → 1.0 … 5.0, one decimal
-              null if every item in the group is n_a
-```
-
-What the student sees:
-
-| Score                                                                                                                                                | Source              |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
-| **History coverage** `36 %`, key facts `50 %`                                                                                                      | Section 2           |
-| **Emotional cues handled** `1/3`                                                                                                             | `emotion_moments` |
-| **Opening**, **Gathering information**, **Patient perspective**, **Relationship**, **Structure and closing**, each 1-5 | Checklist           |
-
-**There is deliberately no overall score.** The paper warns that summing C-CG items into one number
-is misleading because the scales don't form one coherent concept. Its factor analysis found separate
-dimensions (patient orientation, structure, formal aspects, opening). The groups above follow the C-CG
-sections. Structure and closing are merged because they load on the same factor in the paper.
+## 4. Output and pipeline
 
 ### 4.1 Output
 
@@ -240,28 +170,21 @@ sections. Structure and closing are merged because they load on the same factor 
 
 ```json
 "communication": {
-  "turns": [{"turn": 14, "speaker": "patient", "t_start": 62.4, "t_end": 70.8,
-             "text": "...Honestly, I can't afford to be off the bike.", "facts_revealed": ["concern"],
-             "emotional_cue": ["can't afford to be off the bike"], "patient_emotion": "worried",
-             "interrupted_by_student": false}],
+  "turns": [{"turn": 1, "speaker": "student", "t_start": 0.0, "t_end": 6.0, "text": "...",
+             "facts_revealed": [], "patient_emotion": null, "interrupted_by_student": false}],
   "checklist": [
-    {"id": "introduces_self_role", "group": "opening", "method": "llm", "rating": "done",
-     "evidence_turns": [1], "comment": "You gave your name and role."},
-    {"id": "responds_to_cues", "group": "patient_perspective", "method": "code", "rating": "not_done",
-     "evidence_turns": [], "comment": "You responded to 0 of 2 emotional cues."}
+    {"id": "greets_introduces", "label": "Greeted and introduced yourself", "group": "initiating",
+     "rule": "once", "rating": "yes", "evidence_turns": [1], "comment": "You said, 'Hello, I'm Peter...'"},
+    {"id": "plain_language", "label": "Used plain language", "group": "gathering", "rule": "throughout",
+     "rating": "no", "evidence_turns": [7], "comment": "You used medical terms without explaining them: dyspnoea."}
   ],
-  "scores": {"opening": 3.7, "gathering_information": 3.3, "patient_perspective": 1.7,
-             "relationship": 4.3, "structure_closing": 1.8},
-  "emotion_moments": [{"turn": 14, "patient_emotion": "worried", "handled": false,
-                       "cues": ["can't afford to be off the bike"], "comment": "You moved on to fever."}],
-  "cues": {"handled": 0, "raised": 2},
+  "sections": {"initiating": {"yes": 2, "applicable": 3}, "gathering": {"yes": 3, "applicable": 4}, "...": "..."},
+  "total": {"yes": 6, "applicable": 12},
+  "group_labels": {"initiating": "Initiating the session", "...": "..."},
   "jargon_used": ["dyspnoea", "nocturnal"],
-  "cost_usd": 0.0006
+  "cost_usd": 0.0005
 }
 ```
-
-Times are approximate: `vip/patient.py` stamps each history entry with `at` (seconds into the
-consultation: when the question arrived, when the reply was ready), and `t_end` is the next entry's time.
 
 ### 4.2 Pipeline (`vip/server.py` `App._end`)
 
@@ -272,7 +195,7 @@ The three LLM calls are what makes the report slow; their time grows with how mu
 | --- | --- | --- |
 | `assess_coverage` (fact check) | 1,250-1,650 | 18-46 s |
 | `llm_feedback` (written feedback, needs the fact check) | ~300 | ~7 s |
-| `communication_checklist` (ours, needs only the transcript) | ~700 | 10-25 s |
+| `communication_checklist` (ours, needs only the transcript) | ~400 (12 points) | ~5-15 s |
 
 So the checklist call starts **in parallel** with the other two, and only its (instant) scoring waits for
 the coverage. The wait is about fact check + feedback (~25 s in a real run), not the sum (~35 s). With
@@ -282,20 +205,15 @@ The biggest remaining cost is the fact check's long output (it writes every deta
 not); shortening that is a change to the team's `assess_coverage`.
 
 1. `ask_checklist()` (ours) starts in a worker thread: **one** LLM call, `communication_checklist`,
-   temperature 0. It sees the numbered transcript with the patient's **own emotion tags** and the jargon
-   hits, but **not** the persona description, so it can't invent feelings the patient never showed.
+   temperature 0, on the numbered transcript only (no persona description, no emotion tags).
 2. Meanwhile: `coverage()` live estimate → `assess_coverage()` evidence check (team code).
 3. `llm_feedback()` written feedback (team code).
-4. `score_checklist()` (ours, code only) on the checklist answer, once the coverage is known:
-   - checks evidence turns (section 3.1);
-   - keeps an emotional moment only if it is on a non-neutral patient turn that a student turn followed,
-     takes the emotion from the patient's tag, and keeps only cue phrases the patient really said;
-   - adds the code-judged items and computes the group scores.
+4. `score_checklist()` (ours, code only): applies the rules and checks above and counts the "yes" answers.
 5. Everything is saved to `logs/results/`. If the checklist call fails, the rest of the results still
    come back and `feedback_note` says so.
 
-`--fixed-feedback` replaces the LLM call with a placeholder (every LLM item `partly`, every emotional
-turn not handled), so the whole code path runs without a key. Cost: one extra small call per finished
+`--fixed-feedback` replaces the LLM call with a placeholder (every point "yes", citing the first student
+turn), so the whole code path runs without a key. Cost: one extra small call per finished
 consultation, well under a cent on `gpt-4o-mini`.
 
 ---
@@ -326,12 +244,12 @@ flags the patient there.
 ## 7. Open decisions
 
 1. Should hand-written cases (`asthma_daniel`, `chest_pain_marcus`) get `importance: key` facts?
-2. Is the 75 % threshold for `responds_to_cues` right?
-3. Do we show the 1-5 group scores to students, or only the checklist and comments? (The results screen
-   doesn't show the `communication` block yet.)
+2. Score history on key facts only (with a check per history section) instead of all facts? Fareez cases
+   need key facts marked first (see the disease reference in `reference/textbook_symptoms.json`).
 
 Decided: oversharing keeps the student's credit. Volunteered facts were dropped (the patient never
-speaks first).
+speaks first). Communication uses the 12-point Calgary-Cambridge yes/no checklist; emotional cues are not
+scored or shown separately.
 
 ---
 

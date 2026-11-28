@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "It started two weeks ago.",
-      "source_quote": "Yeah, it started two weeks ago."
+      "source_quote": "Yeah, it started two weeks ago.",
+      "importance": "key",
+      "key_reason": "The onset of shortness of breath is essential to characterize the acute change that defines an exacerbation."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "I started coughing more about three weeks ago.",
-      "source_quote": "The same amount of time, it started about, maybe three weeks ago, I started coughing more."
+      "source_quote": "The same amount of time, it started about, maybe three weeks ago, I started coughing more.",
+      "importance": "key",
+      "key_reason": "The onset of cough helps establish the timeline and acuity of respiratory symptoms, which is key in exacerbation."
     },
     {
       "id": "cough_duration",
@@ -56,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Color of sputum.",
       "lay": "My phlegm looks green.",
-      "source_quote": "My phlegm looks green."
+      "source_quote": "My phlegm looks green.",
+      "importance": "key",
+      "key_reason": "Change in sputum color (e.g., green) suggests infection, a common trigger for COPD exacerbation and helps distinguish from other causes."
     },
     {
       "id": "sputum_color_onset",
@@ -140,7 +146,9 @@
       "category": "past medical history",
       "clinical": "Diagnosis of COPD.",
       "lay": "I got diagnosed with COPD about seven years ago.",
-      "source_quote": "COPD I've been, I got diagnosed about seven years ago."
+      "source_quote": "COPD I've been, I got diagnosed about seven years ago.",
+      "importance": "key",
+      "key_reason": "A prior diagnosis of COPD is essential to confirm that this is an exacerbation of a chronic condition rather than a new diagnosis."
     },
     {
       "id": "chf_diagnosis",
@@ -238,7 +246,9 @@
       "category": "social history",
       "clinical": "Stopped smoking two years ago.",
       "lay": "I stopped smoking two years ago.",
-      "source_quote": "No, I stopped smoking two years ago."
+      "source_quote": "No, I stopped smoking two years ago.",
+      "importance": "key",
+      "key_reason": "Smoking is the primary risk factor for COPD and its exacerbations, so current or past smoking status is crucial."
     },
     {
       "id": "alcohol_use",
@@ -324,5 +334,28 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "cough_onset",
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "COPD history and smoking",
+      "fact_ids": [
+        "copd_diagnosis",
+        "smoking_status"
+      ]
+    }
+  ]
 }

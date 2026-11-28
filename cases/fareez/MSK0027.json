@@ -51,7 +51,9 @@
       "category": "negatives",
       "clinical": "No numbness or tingling reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of numbness or tingling excludes neurovascular compromise, which would be a red flag requiring urgent intervention."
     },
     {
       "id": "muscle_weakness",
@@ -191,7 +193,9 @@
       "category": "presenting complaint",
       "clinical": "No swelling or redness observed in the elbow.",
       "lay": "The elbows look fine, neither elbow appears red or swollen.",
-      "source_quote": "The elbows look fine, neither elbow appears red or swollen."
+      "source_quote": "The elbows look fine, neither elbow appears red or swollen.",
+      "importance": "key",
+      "key_reason": "Absence of swelling or redness helps distinguish radial head subluxation from septic arthritis or fracture, which typically present with these signs."
     },
     {
       "id": "elbow_examination_pain_with_touch",
@@ -219,7 +223,9 @@
       "category": "presenting complaint",
       "clinical": "Injury possibly related to being swung by the father.",
       "lay": "I know her father was swinging her arms yesterday, They were playing in the park, so maybe.",
-      "source_quote": "I know her father was swinging her arms yesterday, They were playing in the park, so maybe."
+      "source_quote": "I know her father was swinging her arms yesterday, They were playing in the park, so maybe.",
+      "importance": "key",
+      "key_reason": "A history of being swung by the arm is classic for radial head subluxation (nursemaid's elbow) and is essential for diagnosis."
     },
     {
       "id": "delivery_method",
@@ -313,5 +319,26 @@
     "gender": "female",
     "age": 38,
     "occupation": "electrician"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Elbow injury mechanism",
+      "fact_ids": [
+        "elbow_injury_mechanism"
+      ]
+    },
+    {
+      "label": "No swelling, redness, numbness or tingling",
+      "fact_ids": [
+        "elbow_examination_swelling_redness",
+        "numbness_tingling"
+      ]
+    }
+  ]
 }

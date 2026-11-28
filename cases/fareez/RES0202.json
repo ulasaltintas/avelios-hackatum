@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "He started to have a bit of like a cough.",
-      "source_quote": "he started to have a bit of like a cough."
+      "source_quote": "he started to have a bit of like a cough.",
+      "importance": "key",
+      "key_reason": "Onset of cough is essential to establish the presenting complaint and timeline for a possible viral infection."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Duration of cough is 3 days.",
       "lay": "It's been more like 3 days.",
-      "source_quote": "Its been more like like 3 days."
+      "source_quote": "Its been more like like 3 days.",
+      "importance": "key",
+      "key_reason": "Duration of cough (3 days) helps distinguish acute viral illness from chronic or more serious causes."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "I think it's dry.",
-      "source_quote": "I think it's dry."
+      "source_quote": "I think it's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is typical of many viral infections and helps differentiate from bacterial or other causes with productive cough."
     },
     {
       "id": "cough_severity",
@@ -51,14 +57,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever.",
       "lay": "He was like having a bit of a cough. Then yesterday it seemed to get a little bit worse and he was really tired.",
-      "source_quote": "Then yesterday it seemed to get a little bit worse and he was really tired."
+      "source_quote": "Then yesterday it seemed to get a little bit worse and he was really tired.",
+      "importance": "key",
+      "key_reason": "Onset of fever is a key symptom in viral infections and helps define the acute illness."
     },
     {
       "id": "fever_max_temp",
       "category": "presenting complaint",
       "clinical": "Maximum temperature recorded is over 100°F.",
       "lay": "It was like over 100 though.",
-      "source_quote": "It was like over 100 though."
+      "source_quote": "It was like over 100 though.",
+      "importance": "key",
+      "key_reason": "Maximum temperature over 100°F supports the presence of a febrile illness, which is common in viral infections."
     },
     {
       "id": "no_productive_cough",
@@ -306,5 +316,28 @@
     "gender": "female",
     "age": 38,
     "occupation": "warehouse worker"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: onset, duration, dry character",
+      "fact_ids": [
+        "cough_onset",
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Fever: onset and max temperature",
+      "fact_ids": [
+        "fever_onset",
+        "fever_max_temp"
+      ]
+    }
+  ]
 }

@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Mass located below the right knee.",
       "lay": "There's a lump below my right knee.",
-      "source_quote": "I don't know what this thing is, just mass right below, or kind of like a lump or mass below my right knee."
+      "source_quote": "I don't know what this thing is, just mass right below, or kind of like a lump or mass below my right knee.",
+      "importance": "key",
+      "key_reason": "The location of the mass below the knee is characteristic for osteochondroma, which commonly arises from the metaphysis of long bones such as the tibia or femur."
     },
     {
       "id": "mass_onset",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Mass described as hard.",
       "lay": "I feel like a hard lump.",
-      "source_quote": "It's um, yeah, I just feel like uh, like a hard lump."
+      "source_quote": "It's um, yeah, I just feel like uh, like a hard lump.",
+      "importance": "key",
+      "key_reason": "A hard, bony mass is typical of osteochondroma, distinguishing it from soft tissue lesions or cysts."
     },
     {
       "id": "mass_severity",
@@ -56,7 +60,9 @@
       "category": "negatives",
       "clinical": "No pain associated with the mass.",
       "lay": "It's not painful.",
-      "source_quote": "No, it's not really, uh, that painful."
+      "source_quote": "No, it's not really, uh, that painful.",
+      "importance": "key",
+      "key_reason": "The absence of pain is important as osteochondromas are usually painless unless they compress surrounding structures, helping to distinguish from malignant or infectious causes."
     },
     {
       "id": "no_trauma",
@@ -77,7 +83,9 @@
       "category": "negatives",
       "clinical": "No unexpected weight loss reported.",
       "lay": "No, not that I can remember.",
-      "source_quote": "Uh, no, not that I can remember."
+      "source_quote": "Uh, no, not that I can remember.",
+      "importance": "key",
+      "key_reason": "Absence of weight loss helps rule out malignancy, which is a key red flag in the assessment of a new mass."
     },
     {
       "id": "no_neurological_symptoms",
@@ -294,7 +302,9 @@
       "category": "negatives",
       "clinical": "No family history of bone tumors or cancers reported.",
       "lay": "I don't think anyone's had like a bone tumour or anything like that.",
-      "source_quote": "Um, I don't think anyone's had like a bone tumour or anything like that."
+      "source_quote": "Um, I don't think anyone's had like a bone tumour or anything like that.",
+      "importance": "key",
+      "key_reason": "Lack of family history of bone tumors or cancers reduces the likelihood of hereditary multiple exostoses or malignant transformation."
     },
     {
       "id": "pmh_none_known",
@@ -360,5 +370,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hard mass below right knee",
+      "fact_ids": [
+        "mass_location",
+        "mass_character"
+      ]
+    },
+    {
+      "label": "No pain or weight loss",
+      "fact_ids": [
+        "no_pain",
+        "no_weight_loss"
+      ]
+    },
+    {
+      "label": "No family history of cancer",
+      "fact_ids": [
+        "no_family_cancer"
+      ]
+    }
+  ]
 }

@@ -35,7 +35,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of shortness of breath is six days.",
       "lay": "I've been pretty breathless for the past six days.",
-      "source_quote": "I've been pretty breathless for the past six days."
+      "source_quote": "I've been pretty breathless for the past six days.",
+      "importance": "key",
+      "key_reason": "The duration of shortness of breath (six days) helps distinguish acute from chronic causes and supports an infectious etiology."
     },
     {
       "id": "shortness_of_breath_exertion",
@@ -56,7 +58,9 @@
       "category": "presenting complaint",
       "clinical": "Cough produces rusty colored sputum.",
       "lay": "I've noticed this weird rusty colored sputum.",
-      "source_quote": "I've noticed this weird rusty colored sputum."
+      "source_quote": "I've noticed this weird rusty colored sputum.",
+      "importance": "key",
+      "key_reason": "Rusty colored sputum is more characteristic of pneumonia than a typical upper respiratory tract infection, making this a key discriminating feature."
     },
     {
       "id": "cough_duration",
@@ -112,7 +116,9 @@
       "category": "presenting complaint",
       "clinical": "Patient feels feverish but hasn't taken temperature.",
       "lay": "I guess I have been feeling a little feverish.",
-      "source_quote": "I guess I have been feeling a little feverish."
+      "source_quote": "I guess I have been feeling a little feverish.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of infection and is important to establish in the context of a suspected upper respiratory tract infection."
     },
     {
       "id": "wheezing",
@@ -347,5 +353,31 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shortness of breath duration",
+      "fact_ids": [
+        "shortness_of_breath_duration"
+      ]
+    },
+    {
+      "label": "Cough with rusty sputum",
+      "fact_ids": [
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Feverish sensation",
+      "fact_ids": [
+        "feverish"
+      ]
+    }
+  ]
 }

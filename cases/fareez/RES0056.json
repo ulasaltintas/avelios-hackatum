@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Cough started a week ago.",
       "lay": "The cough started around a week ago.",
-      "source_quote": "Yeah, around a week ago OK"
+      "source_quote": "Yeah, around a week ago OK",
+      "importance": "key",
+      "key_reason": "The onset of cough a week ago is essential to establish the timeline and acute nature of the illness, which is typical for viral respiratory infections."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Fever started two to three days ago.",
       "lay": "The fever started two to three days ago.",
-      "source_quote": "the fever started two to three days ago."
+      "source_quote": "the fever started two to three days ago.",
+      "importance": "key",
+      "key_reason": "Fever starting two to three days ago is a key symptom that supports an infectious etiology, such as a viral infection."
     },
     {
       "id": "cough_duration",
@@ -49,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Cough is described as a wet cough with sputum production.",
       "lay": "It's more like a wet cough. I'm definitely bringing up some sputum.",
-      "source_quote": "It's more like a wet cough. I'm definitely bringing up some some sputum."
+      "source_quote": "It's more like a wet cough. I'm definitely bringing up some some sputum.",
+      "importance": "key",
+      "key_reason": "A wet cough with sputum production helps characterize the respiratory tract involvement and distinguishes from dry coughs seen in some other conditions."
     },
     {
       "id": "sputum_color",
@@ -126,7 +132,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath reported.",
       "lay": "No, no.",
-      "source_quote": "No, no."
+      "source_quote": "No, no.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is important as its presence would be a red flag for more severe or complicated infection (e.g., pneumonia or COVID-19 complications)."
     },
     {
       "id": "no_wheezing",
@@ -217,7 +225,9 @@
       "category": "social history",
       "clinical": "Patient's wife was sick last week with fever and cough.",
       "lay": "My wife was actually just sick last week, but she recovered.",
-      "source_quote": "My wife was actually just sick last week, but she recovered."
+      "source_quote": "My wife was actually just sick last week, but she recovered.",
+      "importance": "key",
+      "key_reason": "Recent close contact with a sick person (wife with fever and cough) is a decisive risk factor for acquiring a viral infection."
     },
     {
       "id": "wife_covid_test_negative",
@@ -367,5 +377,38 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: wet, with sputum, 1 week onset",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Fever: started 2-3 days ago",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    },
+    {
+      "label": "Contact: wife sick with similar symptoms",
+      "fact_ids": [
+        "contact_with_sick_person"
+      ]
+    }
+  ]
 }

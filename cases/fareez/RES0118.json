@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of runny nose symptoms.",
       "lay": "It started about seven days ago.",
-      "source_quote": "So it started about I'd say, seven days ago."
+      "source_quote": "So it started about I'd say, seven days ago.",
+      "importance": "key",
+      "key_reason": "The onset of runny nose symptoms is essential to establish the acute nature typical of the common cold."
     },
     {
       "id": "stuffy_nose_onset",
@@ -35,14 +37,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of runny nose symptoms.",
       "lay": "I've had this like on and off runny nose and stuffy nose for the past week.",
-      "source_quote": "I've had this like on and off runny nose and stuffy nose for the past week."
+      "source_quote": "I've had this like on and off runny nose and stuffy nose for the past week.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish a self-limiting viral illness like the common cold from chronic or allergic causes."
     },
     {
       "id": "runny_nose_character",
       "category": "presenting complaint",
       "clinical": "Character of nasal discharge.",
       "lay": "There's some discharge from my nose, like it's runny, but it's not yellow or anything, it's clear.",
-      "source_quote": "I mean there's some discharge from my nose, like it's runny, but it's it's not yellow or anything, it's clear."
+      "source_quote": "I mean there's some discharge from my nose, like it's runny, but it's it's not yellow or anything, it's clear.",
+      "importance": "key",
+      "key_reason": "The character of nasal discharge (e.g., clear, purulent) can help differentiate viral from bacterial or allergic etiologies."
     },
     {
       "id": "runny_nose_severity",
@@ -105,7 +111,9 @@
       "category": "negatives",
       "clinical": "Absence of shortness of breath.",
       "lay": "Uh no.",
-      "source_quote": "Uh no."
+      "source_quote": "Uh no.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement or complications."
     },
     {
       "id": "no_chest_pain",
@@ -154,7 +162,9 @@
       "category": "negatives",
       "clinical": "Absence of fever.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish the common cold from influenza or more serious infections."
     },
     {
       "id": "no_chills",
@@ -379,5 +389,28 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Runny nose details",
+      "fact_ids": [
+        "runny_nose_onset",
+        "runny_nose_duration",
+        "runny_nose_character"
+      ]
+    },
+    {
+      "label": "No fever or breathlessness",
+      "fact_ids": [
+        "no_shortness_of_breath",
+        "no_fever"
+      ]
+    }
+  ]
 }

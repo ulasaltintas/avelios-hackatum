@@ -28,7 +28,9 @@
       "category": "presenting complaint",
       "clinical": "Cough has lasted for four weeks.",
       "lay": "I've had it for about four weeks.",
-      "source_quote": "Uhm, I've had it for uhm, yeah, about about four weeks."
+      "source_quote": "Uhm, I've had it for uhm, yeah, about about four weeks.",
+      "importance": "key",
+      "key_reason": "A cough lasting more than two to three weeks is a key feature of pulmonary tuberculosis and distinguishes it from most acute respiratory infections."
     },
     {
       "id": "cough_character",
@@ -49,7 +51,9 @@
       "category": "presenting complaint",
       "clinical": "Blood in sputum observed this morning.",
       "lay": "I coughed up some phlegm and there was some blood in it.",
-      "source_quote": "I coughed up some phlegm and there was some blood in it."
+      "source_quote": "I coughed up some phlegm and there was some blood in it.",
+      "importance": "key",
+      "key_reason": "Hemoptysis (blood in sputum) is a classic and potentially serious sign of pulmonary tuberculosis and must be specifically elicited."
     },
     {
       "id": "blood_in_sputum_frequency",
@@ -84,14 +88,18 @@
       "category": "presenting complaint",
       "clinical": "Experiencing fevers throughout the day.",
       "lay": "I've been having ah, so fevers throughout the day.",
-      "source_quote": "Yeah, I've been having ah, so fevers throughout the day."
+      "source_quote": "Yeah, I've been having ah, so fevers throughout the day.",
+      "importance": "key",
+      "key_reason": "Fever, especially when persistent, is a key systemic symptom of tuberculosis and supports the diagnosis."
     },
     {
       "id": "night_sweats",
       "category": "presenting complaint",
       "clinical": "Experiencing night sweats a few times this past week.",
       "lay": "I've what woke up soaked.",
-      "source_quote": "Uhm, also a few times this past week, I've what woke up soaked."
+      "source_quote": "Uhm, also a few times this past week, I've what woke up soaked.",
+      "importance": "key",
+      "key_reason": "Night sweats are a hallmark systemic symptom of tuberculosis and help distinguish it from other causes of chronic cough."
     },
     {
       "id": "fatigue",
@@ -161,7 +169,9 @@
       "category": "presenting complaint",
       "clinical": "Unintentional weight loss of 15 pounds since summer.",
       "lay": "I think I'm down like 15 pounds since the summer time, which is great.",
-      "source_quote": "Yeah, I think I'm down like 15 pounds since the summer time, which is great."
+      "source_quote": "Yeah, I think I'm down like 15 pounds since the summer time, which is great.",
+      "importance": "key",
+      "key_reason": "Unintentional weight loss is a classic constitutional symptom of tuberculosis and is important for diagnosis."
     },
     {
       "id": "appendix_surgery",
@@ -288,5 +298,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and blood in sputum",
+      "fact_ids": [
+        "cough_duration",
+        "blood_in_sputum_onset"
+      ]
+    },
+    {
+      "label": "Fever and night sweats",
+      "fact_ids": [
+        "fever",
+        "night_sweats"
+      ]
+    },
+    {
+      "label": "Unintentional weight loss",
+      "fact_ids": [
+        "weight_loss"
+      ]
+    }
+  ]
 }

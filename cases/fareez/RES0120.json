@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "The shortness of breath started first.",
-      "source_quote": "So, what started first? So, I would say the shortness of breath started first."
+      "source_quote": "So, what started first? So, I would say the shortness of breath started first.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a cardinal symptom of pneumonia and is essential to establish the presenting complaint."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of chills.",
       "lay": "I started having these chills.",
-      "source_quote": "I started having these chills."
+      "source_quote": "I started having these chills.",
+      "importance": "key",
+      "key_reason": "Chills are a classic systemic symptom of infection such as pneumonia and help define the acute infectious process."
     },
     {
       "id": "chills_duration",
@@ -63,7 +67,9 @@
       "category": "presenting complaint",
       "clinical": "Character of chest pain is sharp.",
       "lay": "It's a sharp pain when I try to take a deep breath in.",
-      "source_quote": "Um, it's a, it's, it's like a, I don't know. I guess it's a sharp pain when I try to take a deep breath in."
+      "source_quote": "Um, it's a, it's, it's like a, I don't know. I guess it's a sharp pain when I try to take a deep breath in.",
+      "importance": "key",
+      "key_reason": "Sharp, pleuritic chest pain (worse on deep breaths) is typical of pneumonia and helps distinguish it from cardiac causes of chest pain."
     },
     {
       "id": "chest_pain_location",
@@ -119,7 +125,9 @@
       "category": "negatives",
       "clinical": "No cough present.",
       "lay": "No cough.",
-      "source_quote": "No cough."
+      "source_quote": "No cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough is atypical for pneumonia and is important to note, as cough is usually present in most cases, raising consideration of alternative diagnoses."
     },
     {
       "id": "no_dizziness",
@@ -196,7 +204,9 @@
       "category": "past medical history",
       "clinical": "History of diabetes diagnosed 10 years ago.",
       "lay": "I was diagnosed with diabetes about 10 years ago.",
-      "source_quote": "I was diagnosed about 10 years ago."
+      "source_quote": "I was diagnosed about 10 years ago.",
+      "importance": "key",
+      "key_reason": "Diabetes is a significant risk factor for pneumonia due to impaired immune response."
     },
     {
       "id": "past_medical_history_high_blood_pressure",
@@ -337,5 +347,38 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and chest symptoms",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "chest_pain_character"
+      ]
+    },
+    {
+      "label": "Chills",
+      "fact_ids": [
+        "chills_onset"
+      ]
+    },
+    {
+      "label": "No cough",
+      "fact_ids": [
+        "no_cough"
+      ]
+    },
+    {
+      "label": "Diabetes history",
+      "fact_ids": [
+        "past_medical_history_diabetes"
+      ]
+    }
+  ]
 }

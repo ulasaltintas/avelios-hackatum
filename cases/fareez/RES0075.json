@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of chest pain.",
       "lay": "I just started having this chest pain when I'm breathing.",
-      "source_quote": "just randomly like 2 days ago I just started having this chest pain when I'm breathing"
+      "source_quote": "just randomly like 2 days ago I just started having this chest pain when I'm breathing",
+      "importance": "key",
+      "key_reason": "Sudden onset chest pain is classic for pneumothorax and distinguishes it from many other causes of chest pain."
     },
     {
       "id": "chest_pain_duration",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Character of chest pain.",
       "lay": "It feels like a stabbing pain.",
-      "source_quote": "it feels like a stabbing pain"
+      "source_quote": "it feels like a stabbing pain",
+      "importance": "key",
+      "key_reason": "The sharp, pleuritic nature of pain is typical for pneumothorax and helps differentiate it from cardiac or musculoskeletal causes."
     },
     {
       "id": "chest_pain_location",
@@ -63,7 +67,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "Since yesterday it's been pretty constant.",
-      "source_quote": "Since yesterday it's been pretty constant"
+      "source_quote": "Since yesterday it's been pretty constant",
+      "importance": "key",
+      "key_reason": "Acute onset shortness of breath is a key feature of pneumothorax and helps distinguish it from more chronic respiratory conditions."
     },
     {
       "id": "shortness_of_breath_character",
@@ -360,5 +366,26 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chest pain: onset and character",
+      "fact_ids": [
+        "chest_pain_onset",
+        "chest_pain_character"
+      ]
+    },
+    {
+      "label": "Shortness of breath: onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    }
+  ]
 }

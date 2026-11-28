@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "New cough onset",
       "lay": "I've had a cough for the past three days.",
-      "source_quote": "I've had um I've had a cough for the past um three days"
+      "source_quote": "I've had um I've had a cough for the past um three days",
+      "importance": "key",
+      "key_reason": "New cough onset is the primary presenting symptom and essential for defining the main complaint in an upper respiratory infection."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Fever onset",
       "lay": "I also developed a fever.",
-      "source_quote": "I also developed a fever, um I think, so I checked it yesterday night, it was um 38."
+      "source_quote": "I also developed a fever, um I think, so I checked it yesterday night, it was um 38.",
+      "importance": "key",
+      "key_reason": "Fever onset is a key feature of many respiratory infections and helps define the acuity and infectious nature of the illness."
     },
     {
       "id": "fever_duration",
@@ -58,7 +62,9 @@
       "category": "presenting complaint",
       "clinical": "Dry cough",
       "lay": "It's a new cough.",
-      "source_quote": "It's a new cough."
+      "source_quote": "It's a new cough.",
+      "importance": "key",
+      "key_reason": "Dry cough helps distinguish upper respiratory infection from lower respiratory or productive infections like pneumonia or bronchitis."
     },
     {
       "id": "sputum",
@@ -79,7 +85,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath",
       "lay": "I haven't had any shortness of breath.",
-      "source_quote": "Uhm no, I haven't."
+      "source_quote": "Uhm no, I haven't.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement or complications."
     },
     {
       "id": "wheezing",
@@ -335,5 +343,32 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: new, dry",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Fever: recent onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Breathing: no shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath"
+      ]
+    }
+  ]
 }

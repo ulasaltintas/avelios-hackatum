@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Injury occurred after being kicked in the knee.",
       "lay": "I got kicked in the knee and since then my knee has been hurting.",
-      "source_quote": "I got kicked in the knee and since then my knee has been hurting."
+      "source_quote": "I got kicked in the knee and since then my knee has been hurting.",
+      "importance": "key",
+      "key_reason": "A direct blow (being kicked) is a classic mechanism for medial collateral ligament (MCL) injury and is essential for diagnosis."
     },
     {
       "id": "knee_injury_duration",
@@ -51,14 +53,18 @@
       "category": "presenting complaint",
       "clinical": "Mild swelling observed on the medial aspect of the knee.",
       "lay": "Just a little bit.",
-      "source_quote": "Just a little bit."
+      "source_quote": "Just a little bit.",
+      "importance": "key",
+      "key_reason": "Medial knee swelling supports a local ligamentous injury such as MCL strain."
     },
     {
       "id": "knee_redness",
       "category": "presenting complaint",
       "clinical": "Redness observed on the medial aspect of the knee.",
       "lay": "Yes.",
-      "source_quote": "Yes."
+      "source_quote": "Yes.",
+      "importance": "key",
+      "key_reason": "Redness may indicate more severe injury or possible infection, which must be excluded."
     },
     {
       "id": "knee_pain_worsening",
@@ -86,7 +92,9 @@
       "category": "negatives",
       "clinical": "No significant knee instability reported.",
       "lay": "Um a little bit only when I like try to extend or flex my knee too much.",
-      "source_quote": "Um a little bit only when I like try to extend or flex my knee too much."
+      "source_quote": "Um a little bit only when I like try to extend or flex my knee too much.",
+      "importance": "key",
+      "key_reason": "Absence of instability helps distinguish MCL strain from more severe ligamentous injuries (e.g., complete tear or multi-ligament injury)."
     },
     {
       "id": "previous_knee_injuries",
@@ -339,5 +347,22 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Knee injury and symptoms",
+      "fact_ids": [
+        "knee_injury_onset",
+        "knee_swelling",
+        "knee_redness",
+        "knee_instability"
+      ]
+    }
+  ]
 }

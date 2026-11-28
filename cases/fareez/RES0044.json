@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is 2-3 days.",
       "lay": "I've had a cough for a couple of days.",
-      "source_quote": "I have, I have a cough that I've had for a couple of days."
+      "source_quote": "I have, I have a cough that I've had for a couple of days.",
+      "importance": "key",
+      "key_reason": "The short duration (2-3 days) of cough is essential to establish the acute onset typical of viral respiratory infections like COVID-19."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's really dry.",
-      "source_quote": "Yeah it's really dry."
+      "source_quote": "Yeah it's really dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is a hallmark symptom of COVID-19 and helps distinguish it from other causes of cough with sputum."
     },
     {
       "id": "no_sputum",
@@ -126,7 +130,9 @@
       "category": "presenting complaint",
       "clinical": "Patient has a fever.",
       "lay": "The nurse said I had a fever.",
-      "source_quote": "she said I had um, like she said I had a fever."
+      "source_quote": "she said I had um, like she said I had a fever.",
+      "importance": "key",
+      "key_reason": "Fever is a key systemic symptom that, together with cough, strongly suggests an infectious etiology such as COVID-19."
     },
     {
       "id": "no_chills_night_sweats",
@@ -315,7 +321,9 @@
       "category": "ideas, concerns, expectations",
       "clinical": "Potential exposure to a sick person at work.",
       "lay": "There was someone else in my office that I think was coughing last week.",
-      "source_quote": "there was someone else in my office that I think was coughing in that, like last week."
+      "source_quote": "there was someone else in my office that I think was coughing in that, like last week.",
+      "importance": "key",
+      "key_reason": "Recent potential exposure to a sick person is a decisive risk factor for COVID-19, given its high transmissibility."
     },
     {
       "id": "no_recent_travel",
@@ -342,5 +350,32 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, 2-3 days duration",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Fever present",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "Possible sick contact at work",
+      "fact_ids": [
+        "potential_contact_with_sick_person"
+      ]
+    }
+  ]
 }

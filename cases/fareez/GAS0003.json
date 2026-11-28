@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of abdominal pain.",
       "lay": "It started a couple hours ago.",
-      "source_quote": "It started a couple hours ago."
+      "source_quote": "It started a couple hours ago.",
+      "importance": "key",
+      "key_reason": "The onset of abdominal pain is essential to establish the acute nature of the presentation, which is key for acute cholecystitis."
     },
     {
       "id": "belly_pain_location",
       "category": "presenting complaint",
       "clinical": "Location of abdominal pain.",
       "lay": "It's mostly up here on the right side.",
-      "source_quote": "It's mostly up here on the right side."
+      "source_quote": "It's mostly up here on the right side.",
+      "importance": "key",
+      "key_reason": "The location of pain (typically right upper quadrant) is crucial for distinguishing cholecystitis from other causes of abdominal pain."
     },
     {
       "id": "belly_pain_character",
       "category": "presenting complaint",
       "clinical": "Character of abdominal pain.",
       "lay": "It's an aching pain I'd say.",
-      "source_quote": "Oh I guess it's a, it's an aching pain I'd say."
+      "source_quote": "Oh I guess it's a, it's an aching pain I'd say.",
+      "importance": "key",
+      "key_reason": "The character of the pain (e.g., constant, colicky) helps differentiate cholecystitis from other abdominal conditions."
     },
     {
       "id": "belly_pain_duration",
@@ -63,7 +69,9 @@
       "category": "presenting complaint",
       "clinical": "Triggers for abdominal pain.",
       "lay": "Eating sometimes makes it worse.",
-      "source_quote": "Well, I guess eating sometimes makes it worse."
+      "source_quote": "Well, I guess eating sometimes makes it worse.",
+      "importance": "key",
+      "key_reason": "Pain triggered or worsened by fatty meals is a discriminating feature for biliary pathology such as cholecystitis."
     },
     {
       "id": "belly_pain_relief",
@@ -175,7 +183,9 @@
       "category": "past medical history",
       "clinical": "History of diabetes.",
       "lay": "I do have diabetes.",
-      "source_quote": "I do have diabetes."
+      "source_quote": "I do have diabetes.",
+      "importance": "key",
+      "key_reason": "Diabetes is a significant risk factor for gallbladder disease and can influence the severity and presentation of acute cholecystitis."
     },
     {
       "id": "medication_diabetes",
@@ -320,5 +330,28 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Abdominal pain details",
+      "fact_ids": [
+        "belly_pain_onset",
+        "belly_pain_location",
+        "belly_pain_character",
+        "belly_pain_triggers"
+      ]
+    },
+    {
+      "label": "Diabetes history",
+      "fact_ids": [
+        "past_medical_history_diabetes"
+      ]
+    }
+  ]
 }

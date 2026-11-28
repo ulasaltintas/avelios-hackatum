@@ -25,7 +25,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started about a week ago.",
       "lay": "The cough started about a week ago.",
-      "source_quote": "Yeah, so the cough started about a week ago."
+      "source_quote": "Yeah, so the cough started about a week ago.",
+      "importance": "key",
+      "key_reason": "Measles typically begins with a prodrome of cough, which is a key early symptom and helps distinguish it from other causes of rash."
     },
     {
       "id": "stuffy_nose_onset",
@@ -39,7 +41,9 @@
       "category": "presenting complaint",
       "clinical": "Rash started after the cough and stuffy nose.",
       "lay": "He started having this rash on his face that then kind of went down to his neck.",
-      "source_quote": "then he started um having this rash on his face that then kind of went down to his neck."
+      "source_quote": "then he started um having this rash on his face that then kind of went down to his neck.",
+      "importance": "key",
+      "key_reason": "The classic measles rash appears a few days after the onset of fever and respiratory symptoms, making the timing of rash onset crucial for diagnosis."
     },
     {
       "id": "rash_current",
@@ -67,7 +71,9 @@
       "category": "presenting complaint",
       "clinical": "Eyes are red and teary.",
       "lay": "His eyes are also red and kind of teary.",
-      "source_quote": "his eyes are also red and kind of um he's been teary."
+      "source_quote": "his eyes are also red and kind of um he's been teary.",
+      "importance": "key",
+      "key_reason": "Conjunctivitis (red, teary eyes) is a classic feature of measles and helps differentiate it from other viral exanthems."
     },
     {
       "id": "sore_throat",
@@ -102,7 +108,9 @@
       "category": "presenting complaint",
       "clinical": "Fever present, recorded at 39.5°C.",
       "lay": "Uh yeah, he does have a fever, um 39.5 I checked yesterday.",
-      "source_quote": "Uh yeah, he does have a fever, um 39.5 I checked yesterday."
+      "source_quote": "Uh yeah, he does have a fever, um 39.5 I checked yesterday.",
+      "importance": "key",
+      "key_reason": "High fever is a hallmark of measles and is necessary to establish the diagnosis in the context of rash and respiratory symptoms."
     },
     {
       "id": "fever_duration",
@@ -381,5 +389,37 @@
     "gender": "female",
     "age": 24,
     "occupation": "receptionist"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough onset and duration",
+      "fact_ids": [
+        "cough_onset"
+      ]
+    },
+    {
+      "label": "Rash onset after cough",
+      "fact_ids": [
+        "rash_onset"
+      ]
+    },
+    {
+      "label": "Red, teary eyes",
+      "fact_ids": [
+        "red_eyes"
+      ]
+    },
+    {
+      "label": "Fever to 39.5°C",
+      "fact_ids": [
+        "fever_present"
+      ]
+    }
+  ]
 }

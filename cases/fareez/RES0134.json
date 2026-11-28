@@ -33,21 +33,27 @@
       "category": "presenting complaint",
       "clinical": "New cough started 1.5 days ago.",
       "lay": "I have had this cough, it started about a day and a half ago.",
-      "source_quote": "I have had this cough, I'm feeling very short of breath and I'm feeling very feverish as well."
+      "source_quote": "I have had this cough, I'm feeling very short of breath and I'm feeling very feverish as well.",
+      "importance": "key",
+      "key_reason": "A new cough is a cardinal symptom of pneumonia and helps establish the acute onset of a respiratory infection."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "New shortness of breath started 1.5 days ago.",
       "lay": "I'm feeling very short of breath, it started about a day and a half ago.",
-      "source_quote": "I have had this cough, I'm feeling very short of breath and I'm feeling very feverish as well."
+      "source_quote": "I have had this cough, I'm feeling very short of breath and I'm feeling very feverish as well.",
+      "importance": "key",
+      "key_reason": "New shortness of breath is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Feverish feeling started 1.5 days ago.",
       "lay": "I'm feeling very feverish as well, maybe around the same time like right after the cough and shortness of breath started.",
-      "source_quote": "Feverish, maybe around the same time like right after the cough and shortness of breath started, maybe like a day and a half ago."
+      "source_quote": "Feverish, maybe around the same time like right after the cough and shortness of breath started, maybe like a day and a half ago.",
+      "importance": "key",
+      "key_reason": "Fever is a classic sign of infection and is essential for diagnosing pneumonia."
     },
     {
       "id": "night_sweats",
@@ -68,7 +74,9 @@
       "category": "presenting complaint",
       "clinical": "Sharp chest pain when taking a deep breath.",
       "lay": "It hurts, my chest hurts when I try to take a really deep breath in.",
-      "source_quote": "well actually, when I try to take a really deep breath in, it, it hurts, my chest hurts."
+      "source_quote": "well actually, when I try to take a really deep breath in, it, it hurts, my chest hurts.",
+      "importance": "key",
+      "key_reason": "Sharp chest pain on inspiration (pleuritic pain) is characteristic of pneumonia and helps distinguish it from other causes of cough and breathlessness."
     },
     {
       "id": "chest_pain_location",
@@ -173,7 +181,9 @@
       "category": "past medical history",
       "clinical": "History of pulmonary embolism.",
       "lay": "I had a PE um, a long time ago.",
-      "source_quote": "Um, I had a PE um, a long time ago."
+      "source_quote": "Um, I had a PE um, a long time ago.",
+      "importance": "key",
+      "key_reason": "A history of pulmonary embolism is a critical red flag as it raises the possibility of PE recurrence, which can mimic pneumonia and requires urgent exclusion."
     },
     {
       "id": "no_previous_conditions",
@@ -298,5 +308,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Respiratory symptoms onset",
+      "fact_ids": [
+        "cough_onset",
+        "shortness_of_breath_onset",
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Chest pain on deep breath",
+      "fact_ids": [
+        "chest_pain"
+      ]
+    },
+    {
+      "label": "History of pulmonary embolism",
+      "fact_ids": [
+        "pulmonary_embolism"
+      ]
+    }
+  ]
 }

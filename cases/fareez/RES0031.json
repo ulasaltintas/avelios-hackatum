@@ -26,14 +26,18 @@
       "category": "presenting complaint",
       "clinical": "Pain localized to the back of the throat.",
       "lay": "It's mostly at the back of my throat.",
-      "source_quote": "I would say it's mostly at the back of my throat."
+      "source_quote": "I would say it's mostly at the back of my throat.",
+      "importance": "key",
+      "key_reason": "Localization of pain to the back of the throat is essential to establish pharyngitis as the primary site of infection."
     },
     {
       "id": "sore_throat_onset",
       "category": "presenting complaint",
       "clinical": "Symptoms started last night.",
       "lay": "I think it started last night.",
-      "source_quote": "I think it started last night."
+      "source_quote": "I think it started last night.",
+      "importance": "key",
+      "key_reason": "Acute onset of symptoms helps distinguish infectious pharyngitis from chronic or non-infectious causes."
     },
     {
       "id": "sore_throat_character",
@@ -75,7 +79,9 @@
       "category": "presenting complaint",
       "clinical": "Pain while swallowing solids, liquids are tolerated.",
       "lay": "I'm still able to swallow liquids but it's just the solids that cause some pain.",
-      "source_quote": "I'm still able to swallow liquids but it's just the solids that causes some pain."
+      "source_quote": "I'm still able to swallow liquids but it's just the solids that causes some pain.",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing solids (odynophagia) can indicate severe inflammation or possible complications such as abscess formation."
     },
     {
       "id": "chills",
@@ -89,7 +95,9 @@
       "category": "presenting complaint",
       "clinical": "Patient had a fever upon arrival.",
       "lay": "I didn't take any temperatures. I think you guys did take a temperature when I came in today.",
-      "source_quote": "I didn't take any temperatures. I think you guys did take a temperature when I came in today."
+      "source_quote": "I didn't take any temperatures. I think you guys did take a temperature when I came in today.",
+      "importance": "key",
+      "key_reason": "Fever is a key systemic symptom supporting an infectious cause of sore throat."
     },
     {
       "id": "no_headaches",
@@ -124,7 +132,9 @@
       "category": "negatives",
       "clinical": "No difficulty breathing reported.",
       "lay": "No, I think my breathing has been fine.",
-      "source_quote": "No, I think my breathing has been fine."
+      "source_quote": "No, I think my breathing has been fine.",
+      "importance": "key",
+      "key_reason": "Absence of breathing difficulty is crucial to rule out airway compromise, a potential emergency in severe pharyngitis."
     },
     {
       "id": "poor_appetite",
@@ -328,5 +338,38 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat onset and location",
+      "fact_ids": [
+        "sore_throat_location",
+        "sore_throat_onset"
+      ]
+    },
+    {
+      "label": "Swallowing difficulty with solids",
+      "fact_ids": [
+        "difficulty_swallowing_solids"
+      ]
+    },
+    {
+      "label": "Fever present",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "No breathing difficulty",
+      "fact_ids": [
+        "no_breathing_difficulty"
+      ]
+    }
+  ]
 }

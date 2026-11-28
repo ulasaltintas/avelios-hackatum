@@ -25,21 +25,27 @@
       "category": "presenting complaint",
       "clinical": "Chronic cough lasting several years.",
       "lay": "I've had a cough for a number of years now.",
-      "source_quote": "I've had, I've had a cough for a number of years now."
+      "source_quote": "I've had, I've had a cough for a number of years now.",
+      "importance": "key",
+      "key_reason": "A chronic cough is a hallmark of COPD and distinguishes it from acute respiratory illnesses."
     },
     {
       "id": "cough_worsening_duration",
       "category": "presenting complaint",
       "clinical": "Cough worsened over the past day.",
       "lay": "It's been worse over this last day.",
-      "source_quote": "it's been worse over this last day."
+      "source_quote": "it's been worse over this last day.",
+      "importance": "key",
+      "key_reason": "Recent worsening of cough is key for diagnosing an acute exacerbation of COPD."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "Shortness of breath started less than a day ago.",
       "lay": "It just really kind of started last night.",
-      "source_quote": "maybe just really kind of started last night."
+      "source_quote": "maybe just really kind of started last night.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a defining feature of a COPD exacerbation."
     },
     {
       "id": "chest_pressure",
@@ -60,7 +66,9 @@
       "category": "presenting complaint",
       "clinical": "Sputum is greenish-yellow.",
       "lay": "It's usually like white or clear and it's a lot more greenish, yellow.",
-      "source_quote": "it's a lot more like, uh it's a lot more greenish, yellow."
+      "source_quote": "it's a lot more like, uh it's a lot more greenish, yellow.",
+      "importance": "key",
+      "key_reason": "Change to greenish-yellow sputum suggests infective exacerbation, helping distinguish from non-infective causes."
     },
     {
       "id": "chills",
@@ -81,14 +89,18 @@
       "category": "past medical history",
       "clinical": "Patient was hospitalized for COPD exacerbation last winter.",
       "lay": "Last winter I was hospitalized for a COPD exacerbation.",
-      "source_quote": "last last winter I was hospitalized for a COPD exacerbation."
+      "source_quote": "last last winter I was hospitalized for a COPD exacerbation.",
+      "importance": "key",
+      "key_reason": "Previous COPD exacerbations increase the risk of future exacerbations and are important for diagnosis and management."
     },
     {
       "id": "smoking",
       "category": "social history",
       "clinical": "Patient smokes half a pack to a pack per day.",
       "lay": "I do, yeah. Currently, yeah, maybe half a pack to a pack per day.",
-      "source_quote": "I do, yeah. Currently, yeah, maybe half a pack to a pack per day."
+      "source_quote": "I do, yeah. Currently, yeah, maybe half a pack to a pack per day.",
+      "importance": "key",
+      "key_reason": "Active smoking is the most important risk factor for COPD and its exacerbations."
     },
     {
       "id": "smoking_duration",
@@ -338,5 +350,39 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough history and recent worsening",
+      "fact_ids": [
+        "cough_duration",
+        "cough_worsening_duration"
+      ]
+    },
+    {
+      "label": "Acute shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Greenish-yellow sputum",
+      "fact_ids": [
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "COPD history and smoking",
+      "fact_ids": [
+        "copd_exacerbation_history",
+        "smoking"
+      ]
+    }
+  ]
 }

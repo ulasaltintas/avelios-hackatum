@@ -26,7 +26,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of headache.",
       "lay": "The headache started first, so that was around four days ago.",
-      "source_quote": "So, the headache started first, so that was around four days ago."
+      "source_quote": "So, the headache started first, so that was around four days ago.",
+      "importance": "key",
+      "key_reason": "The onset of headache is crucial to characterize the presenting complaint and helps distinguish between acute and chronic infectious processes."
     },
     {
       "id": "headache_duration",
@@ -68,7 +70,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of fever.",
       "lay": "Just two days ago I noticed that I had a fever.",
-      "source_quote": "Just two days ago I noticed that I had a fever."
+      "source_quote": "Just two days ago I noticed that I had a fever.",
+      "importance": "key",
+      "key_reason": "Fever onset is a key feature of infection and helps establish the timeline and acuity of the illness."
     },
     {
       "id": "fever_duration",
@@ -82,7 +86,9 @@
       "category": "presenting complaint",
       "clinical": "Highest recorded temperature.",
       "lay": "My highest recorded temperature was like 38 to 39.",
-      "source_quote": "Like 38 to 39."
+      "source_quote": "Like 38 to 39.",
+      "importance": "key",
+      "key_reason": "The highest recorded temperature helps assess the severity of the infection and can guide urgency of management."
     },
     {
       "id": "chills_onset",
@@ -124,14 +130,18 @@
       "category": "negatives",
       "clinical": "Absence of confusion or memory loss.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of confusion is important to rule out severe CNS infection or sepsis, which would require urgent intervention."
     },
     {
       "id": "no_neck_pain",
       "category": "negatives",
       "clinical": "Absence of neck pain.",
       "lay": "Not neck pain but like just below my neck, like my back, upper back hurts as well.",
-      "source_quote": "Uhm, not neck pain but like just below my neck, like my back, upper back hurts as well."
+      "source_quote": "Uhm, not neck pain but like just below my neck, like my back, upper back hurts as well.",
+      "importance": "key",
+      "key_reason": "Absence of neck pain helps rule out meningitis, a life-threatening infectious complication."
     },
     {
       "id": "no_weight_loss",
@@ -331,5 +341,33 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Headache and fever onset",
+      "fact_ids": [
+        "headache_onset",
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Fever severity",
+      "fact_ids": [
+        "fever_highest_temperature"
+      ]
+    },
+    {
+      "label": "No confusion or neck pain",
+      "fact_ids": [
+        "no_confusion",
+        "no_neck_pain"
+      ]
+    }
+  ]
 }

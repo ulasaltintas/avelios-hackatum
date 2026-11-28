@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is two weeks.",
       "lay": "I've had this cough for the past two weeks.",
-      "source_quote": "I've had this cough for the past two weeks and it just doesn't go."
+      "source_quote": "I've had this cough for the past two weeks and it just doesn't go.",
+      "importance": "key",
+      "key_reason": "A cough lasting two weeks is the defining feature of acute bronchitis and distinguishes it from shorter viral illnesses."
     },
     {
       "id": "cough_duration_previous",
@@ -35,14 +37,18 @@
       "category": "presenting complaint",
       "clinical": "Initial cough was productive with mucus.",
       "lay": "There was some mucus earlier on, but now it's a dry cough.",
-      "source_quote": "There was some mucus um earlier on, but now it's it's all, it’s a dry cough."
+      "source_quote": "There was some mucus um earlier on, but now it's it's all, it’s a dry cough.",
+      "importance": "key",
+      "key_reason": "An initial productive cough with mucus is typical of acute bronchitis and helps differentiate it from other causes of cough such as asthma or post-nasal drip."
     },
     {
       "id": "cough_character_current",
       "category": "presenting complaint",
       "clinical": "Current cough is dry.",
       "lay": "Now it's a dry cough.",
-      "source_quote": "Now, it's dry."
+      "source_quote": "Now, it's dry.",
+      "importance": "key",
+      "key_reason": "A transition from productive to dry cough is characteristic of the natural course of acute bronchitis."
     },
     {
       "id": "cough_mucus_duration",
@@ -77,14 +83,18 @@
       "category": "negatives",
       "clinical": "No difficulty breathing reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of difficulty breathing is important to rule out more serious conditions like pneumonia or acute asthma exacerbation."
     },
     {
       "id": "fever",
       "category": "negatives",
       "clinical": "No fevers reported.",
       "lay": "No.",
-      "source_quote": "Uhm, no."
+      "source_quote": "Uhm, no.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish acute bronchitis from pneumonia, which is more likely to present with fever."
     },
     {
       "id": "sore_throat",
@@ -249,5 +259,28 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: 2 weeks, changed from productive to dry",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character_initial",
+        "cough_character_current"
+      ]
+    },
+    {
+      "label": "No fever or breathing difficulty",
+      "fact_ids": [
+        "difficulty_breathing",
+        "fever"
+      ]
+    }
+  ]
 }

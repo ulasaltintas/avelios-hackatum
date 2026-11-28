@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "I’ve had this sore throat for the past three days.",
-      "source_quote": "Yeah, I've had this sore throat for the past three days and it doesn't seem to be getting any better at all."
+      "source_quote": "Yeah, I've had this sore throat for the past three days and it doesn't seem to be getting any better at all.",
+      "importance": "key",
+      "key_reason": "Establishing the onset of sore throat is essential to characterize the presenting complaint and guide the differential diagnosis."
     },
     {
       "id": "sore_throat_duration",
       "category": "presenting complaint",
       "clinical": "Duration of sore throat symptoms.",
       "lay": "It's been three days since I started having this sore throat.",
-      "source_quote": "Three days ago."
+      "source_quote": "Three days ago.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish between acute and chronic causes of sore throat, which is key for diagnosis and management."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Onset of fever symptoms.",
       "lay": "I noticed the fever maybe a day back.",
-      "source_quote": "The fever I noticed maybe a day back."
+      "source_quote": "The fever I noticed maybe a day back.",
+      "importance": "key",
+      "key_reason": "Fever onset is important to assess the acuity and infectious nature of the illness."
     },
     {
       "id": "fever_duration",
@@ -70,7 +76,9 @@
       "category": "negatives",
       "clinical": "Absence of cough symptoms.",
       "lay": "I don't have a cough.",
-      "source_quote": "No, no cough."
+      "source_quote": "No, no cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough helps differentiate viral pharyngitis from other causes such as viral upper respiratory tract infections or bacterial pharyngitis (e.g., Centor criteria for strep throat)."
     },
     {
       "id": "lozenges_use",
@@ -105,7 +113,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of lumps in the neck region.",
       "lay": "I have felt some lumps in my neck.",
-      "source_quote": "I have felt some lumps in my neck."
+      "source_quote": "I have felt some lumps in my neck.",
+      "importance": "key",
+      "key_reason": "Presence of neck lumps may indicate lymphadenopathy, which can be a sign of more severe infection or alternative diagnoses such as infectious mononucleosis or malignancy."
     },
     {
       "id": "swelling_elsewhere",
@@ -362,5 +372,38 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat onset and duration",
+      "fact_ids": [
+        "sore_throat_onset",
+        "sore_throat_duration"
+      ]
+    },
+    {
+      "label": "Fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "No cough",
+      "fact_ids": [
+        "cough"
+      ]
+    },
+    {
+      "label": "Neck lumps present",
+      "fact_ids": [
+        "neck_lumps"
+      ]
+    }
+  ]
 }

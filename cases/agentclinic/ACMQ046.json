@@ -196,5 +196,26 @@
     "gender": "female",
     "age": 35,
     "occupation": "pharmacist"
-  }
+  },
+  "key_points": [
+    {
+      "label": "Rash onset and spread",
+      "fact_ids": [
+        "rash_onset",
+        "rash_spread"
+      ]
+    },
+    {
+      "label": "Recent high fever",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "History of seizure",
+      "fact_ids": [
+        "seizure_history"
+      ]
+    }
+  ]
 }
