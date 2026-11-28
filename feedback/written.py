@@ -27,14 +27,26 @@ def _words(text: str) -> set[str]:
 def without_example(improvement: str, example: str) -> str:
     """Drop a sentence of the improvement that quotes the example ("Next time, try asking, 'What ...?'"): the
     example is shown on its own right below it. Keeps at least one sentence."""
-    if not example:
+    text, want = improvement.strip(), _words(example)
+    if not want:
         return improvement
-    sentences = re.split(r"(?<=[.!?])\s+", improvement.strip())
-    def quotes_it(sentence: str) -> bool:
-        quoted = " ".join(re.findall(r"['\"“‘]([^'\"”’]{6,})['\"”’]", sentence))
-        return bool(quoted) and len(_words(quoted) & _words(example)) >= 0.6 * max(len(_words(example)), 1)
-    kept = [x for x in sentences if not quotes_it(x)]
-    return " ".join(kept) if kept else improvement
+    # A quote opens after a space, comma or colon and closes before a space, punctuation or the end, so the
+    # apostrophe in "I'm" is neither; the quote may hold several sentences ("Can you...? Is it dry?").
+    for m in _OPEN.finditer(text):
+        close = _CLOSE.search(text, m.end())
+        if not close or len(_words(text[m.end():close.start()]) & want) < 0.6 * len(want):
+            continue
+        start = max((b.end() for b in _SENTENCE_END.finditer(text, 0, m.start())), default=0)
+        stop = _REST_OF_SENTENCE.match(text, close.end()).end()
+        kept = " ".join((text[:start] + " " + text[stop:]).split())
+        return without_example(kept, example) if kept else improvement
+    return improvement
+
+
+_OPEN = re.compile(r"(?:^|(?<=[\s,:(]))['\"“‘]")
+_CLOSE = re.compile(r"['\"”’](?![a-z])", re.I)
+_SENTENCE_END = re.compile(r"[.!?]+\s+")
+_REST_OF_SENTENCE = re.compile(r"[^.!?]*[.!?]*")
 
 
 # Points almost everyone passes with minimal effort: praised only when there is nothing better to praise.
