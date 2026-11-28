@@ -19,8 +19,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     setMessages([])
     try {
       const s = await createSession(prefs)
-      setSession(s)
-      setMessages([{ role: 'patient', text: s.opening_line }])
+      setSession(s) // the doctor speaks first, so the chat starts empty
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e))
     }
@@ -100,6 +99,11 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
       <main className="flex-1 overflow-y-auto">
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-6 sm:px-8">
           {session?.note && <p className="text-center text-sm text-white/50">{session.note}</p>}
+          {session && messages.length === 0 && (
+            <p className="text-center text-sm text-white/50">
+              The patient has just sat down. You start: greet them or ask what brings them in.
+            </p>
+          )}
           {messages.map((m, i) => (
             <div
               key={i}
@@ -126,7 +130,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
           <input
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder={session ? 'Ask the patient a question…' : 'Waiting for patient…'}
+            placeholder={!session ? 'Waiting for patient…' : messages.length === 0 ? 'Say hello to the patient…' : 'Ask the patient a question…'}
             disabled={!session}
             autoFocus
             className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"

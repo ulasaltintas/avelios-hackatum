@@ -16,7 +16,7 @@ from fastapi.responses import StreamingResponse
 from openai import OpenAI
 from pydantic import BaseModel
 
-from patient import ROOT, build_system_prompt, case_paths, load_env
+from patient import MAX_REPLY_TOKENS, ROOT, build_system_prompt, case_paths, load_env
 from tracing import new_session_id, traced_chat
 
 load_env()
@@ -84,12 +84,9 @@ def create_session(prefs: Preferences):
     persona = json.loads((ROOT / "personas" / f"{random.choice(persona_ids)}.json").read_text())
 
     sid = new_session_id()
-    opening = case.get("opening_line") or "Hi, doctor."
+    # The doctor (student) speaks first, so the conversation starts with only the system prompt.
     sessions[sid] = {
-        "messages": [
-            {"role": "system", "content": build_system_prompt(case, persona, prefs.difficulty)},
-            {"role": "assistant", "content": opening},
-        ],
+        "messages": [{"role": "system", "content": build_system_prompt(case, persona, prefs.difficulty)}],
         "tags": {"app": "patient-web", "case": case["case_id"], "persona": persona["persona_id"],
                  "difficulty": prefs.difficulty},
     }
@@ -100,7 +97,6 @@ def create_session(prefs: Preferences):
         "patient": {"name": p.get("name"), "age": p.get("age"), "gender": p.get("gender")},
         "speaker": case.get("speaker", "patient"),
         "persona": persona["persona_id"],
-        "opening_line": opening,
         "note": note,
     }
 
@@ -118,6 +114,7 @@ def chat(body: ChatIn):
     def run():
         try:
             reply = traced_chat(client, model=MODEL, messages=list(messages), temperature=0.9,
+                                max_completion_tokens=MAX_REPLY_TOKENS,
                                 session_id=body.session_id, tags=session["tags"], on_token=tokens.put)
             messages.append({"role": "assistant", "content": reply})
         except Exception as e:  # traced_chat already logged it

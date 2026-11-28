@@ -5,7 +5,6 @@ export type SessionInfo = {
   patient: { name: string | null; age: string | number | null; gender: string | null }
   speaker: string
   persona: string
-  opening_line: string
   note: string | null
 }
 

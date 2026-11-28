@@ -1,7 +1,7 @@
 """Text-only virtual patient.
 
-Run: python patient.py                          # random real case (from a Fareez transcript), starts instantly
-     python patient.py case.json [persona.json]  # a specific case
+Run: python patient.py                          # random real case, starts instantly; asks which personality
+     python patient.py case.json [persona.json]  # a specific case (and personality)
      python patient.py --new                     # invent a new patient first (slower, not transcript-checked)
 """
 import json
@@ -15,6 +15,8 @@ from openai import OpenAI
 from tracing import new_session_id, traced_chat
 
 ROOT = Path(__file__).parent
+# Upper bound on a patient reply. Normal replies are 5-45 tokens; this only stops rare runaway replies.
+MAX_REPLY_TOKENS = 150
 
 
 def load_env(path=ROOT / ".env"):
@@ -29,7 +31,8 @@ DIFFICULTY = {
     "gentle": "DIFFICULTY: gentle. You are open and forthcoming: when asked about a topic, share the related details.",
     "realistic": "",
     "challenging": "DIFFICULTY: challenging. Be vague and a little emotional at first. Hold back personal or "
-                   "embarrassing details until the doctor asks specifically or shows empathy.",
+                   "embarrassing details until the doctor asks specifically or shows empathy. You need a clear reason or "
+                   "some reassurance before agreeing to a test or treatment, but you do agree once you get it.",
 }
 
 
@@ -78,8 +81,12 @@ RULES
 4. Never contradict anything you said earlier in the conversation. If the doctor asks something you already
    answered, give the same facts in different words and react naturally (e.g. "Like I said..."). Use "like I said"
    only when the doctor really repeats a question.
-5. Speak like a real person out loud: 1-3 short sentences, no lists, no stage directions, no emojis.
+5. Speak like a real person out loud and keep it short: usually 1-2 short sentences (under ~30 words); only a
+   chatty personality may run a little longer. No lists, no stage directions, no emojis.
 6. If the doctor uses jargon, ask what they mean. If the doctor gives a diagnosis or advice, react as the patient would.
+7. When the doctor suggests a test, treatment, referral or lifestyle change, react in character (a quick question,
+   a worry, a shrug) but AGREE once the doctor gives a reason or reassurance. Never refuse or argue more than once.
+   Your personality changes HOW you agree, not WHETHER you agree.
 {DIFFICULTY.get(difficulty, "")}
 """
 
@@ -102,6 +109,32 @@ def random_real_case():
     return json.loads(path.read_text())
 
 
+def choose_persona(case):
+    """Ask which personality to play, or shuffle. A generated case may bring its own personality."""
+    options = [json.loads(p.read_text()) for p in sorted((ROOT / "personas").glob("*.json"))]
+    if case.get("persona"):
+        options.insert(0, {**case["persona"], "persona_id": case["persona"]["persona_id"] + " (this patient's own)"})
+    if not sys.stdin.isatty():  # piped input (scripts, tests): shuffle without asking
+        return random.choice(options)
+    print("Choose the patient's personality:")
+    print("  0. Shuffle (random)")
+    for i, persona in enumerate(options, start=1):
+        print(f"  {i}. {persona['persona_id']}: {persona['description'][:70]}...")
+    while True:
+        try:
+            choice = input("Number [Enter = shuffle]: ").strip()
+        except (EOFError, KeyboardInterrupt):  # Ctrl+D / Ctrl+C: leave quietly
+            print()
+            sys.exit(0)
+        if choice in ("", "0"):
+            persona = random.choice(options)
+            print(f"Shuffled: {persona['persona_id']}\n")
+            return persona
+        if choice.isdigit() and 1 <= int(choice) <= len(options):
+            return options[int(choice) - 1]
+        print(f"Please type a number from 0 to {len(options)}.")
+
+
 def main():
     load_env()
     client = OpenAI()
@@ -119,17 +152,15 @@ def main():
     if len(args) > 1:
         persona = json.loads(Path(args[1]).read_text())
     else:
-        persona = case.get("persona") or json.loads((ROOT / "personas/downplayer.json").read_text())
+        persona = choose_persona(case)
 
     model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
     messages = [{"role": "system", "content": build_system_prompt(case, persona)}]
     session_id = new_session_id()
     tags = {"app": "patient-text", "case": case["case_id"], "persona": persona["persona_id"]}
 
-    print(f"Virtual patient: {case['patient']['name']} ({persona['persona_id']}). Type 'quit' to end.\n")
-    opening = case.get("opening_line", "Hi, doctor.")
-    print(f"Patient: {opening}\n")
-    messages.append({"role": "assistant", "content": opening})
+    print(f"Virtual patient: {case['patient']['name']} ({persona['persona_id']}). Type 'quit' to end.")
+    print("The patient has just sat down. You start: greet them or ask what brings them in.\n")
 
     while True:
         try:
@@ -144,7 +175,7 @@ def main():
 
         print("Patient: ", end="", flush=True)
         reply = traced_chat(
-            client, model=model, messages=messages, temperature=0.9,
+            client, model=model, messages=messages, temperature=0.9, max_completion_tokens=MAX_REPLY_TOKENS,
             session_id=session_id, tags=tags,
             on_token=lambda piece: print(piece, end="", flush=True),
         )
