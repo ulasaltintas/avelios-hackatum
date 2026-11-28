@@ -79,6 +79,12 @@ def problems(case: dict) -> list[str]:
                 and age > 25:
             found.append(f"a parent speaks for a patient aged {age}")
     gen = {f.get("id"): f for f in case["facts"] if f.get("generated")}
+    ai_written = str(case.get("source") or "") in ("teacher", "generated") or str(case.get("case_id", "")).startswith("gen_")
+    for f in case["facts"]:  # an AI-written fact that contradicts itself (real patients may say both, and mean it)
+        if (f.get("added_by_ai") or (ai_written and not str(case.get("source")) == "teacher")) and re.search(r"comes and goes|on and off|intermittent", f["lay"], re.I) and \
+                re.search(r"\b(constant|all the time|never stops|continuous)", f["lay"], re.I) and \
+                not re.search(r"not constant|isn't constant|wasn't constant", f["lay"], re.I):
+            found.append(f"'{f['id']}' says both 'comes and goes' and 'constant'")
     if age is not None and age >= 16 and p.get("height_cm") and p.get("weight_kg"):  # body size vs the case's words
         bmi = p["weight_kg"] / (p["height_cm"] / 100) ** 2
         own = " ".join(f"{f['clinical']} {f['lay']}" for f in case["facts"]

@@ -55,8 +55,12 @@ SCHEMA = {
         "diagnosis_fit": {"type": "object", "properties": {
             "ok": {"type": "boolean"}, "note": {"type": "string", "description": "empty if ok, else why not"}},
             "required": ["ok", "note"], "additionalProperties": False},
+        "realism": {"type": "object", "properties": {
+            "ok": {"type": "boolean"}, "note": {"type": "string", "description": "empty if ok, else why not"}},
+            "required": ["ok", "note"], "additionalProperties": False},
     },
-    "required": ["patient", "diagnosis", "specialty", "personality", "facts", "teacher_details", "diagnosis_fit"],
+    "required": ["patient", "diagnosis", "specialty", "personality", "facts", "teacher_details", "diagnosis_fit",
+                 "realism"],
     "additionalProperties": False,
 }
 
@@ -65,6 +69,15 @@ practising history-taking with a virtual patient.
 
 - The teacher's description is the ground truth. Keep EVERY detail exactly (numbers, timings, people, habits).
   Never contradict it, never leave a detail out. Mark those facts from_teacher: true.
+- SETTING: an ordinary consultation at a GP practice or outpatient clinic; the patient came in themselves
+  and can sit and talk calmly. Unless the teacher says otherwise (e.g. "in the emergency department").
+- Fill in what the teacher did NOT specify with ordinary, lifelike values that match the description and the
+  setting, never the most dramatic textbook version: symptoms over days to weeks, or since this morning but
+  eased; pain that comes and goes with clear triggers; moderate severity (usually 4-7/10). A severe ongoing
+  emergency (crushing pain that began an hour ago) does not fit a clinic visit. Details the teacher DID give
+  always win, even if dramatic.
+- Facts must not contradict each other (no "comes and goes" next to "constant", no symptom both present and
+  denied), and added details must point to the same diagnosis, not to a different one.
 - Add what a complete history needs and the teacher did not give, consistent with the diagnosis and the
   description: the main symptom in detail (onset, site, character, radiation, timing, what makes it better or
   worse, severity), 2-4 relevant negatives, past medical history, medication, allergies, family history, social
@@ -79,6 +92,8 @@ practising history-taking with a virtual patient.
 - teacher_details: split the teacher's description into its separate details, each copied word for word,
   with the ids of the facts that contain it.
 - diagnosis_fit: ok false if the description doesn't fit the diagnosis (say why in note), else true.
+- realism: ok false if this patient would not realistically be having a calm conversation in this setting
+  (e.g. an ongoing emergency in a clinic), or the timeline or severity is implausible; say why in note.
 """
 
 
@@ -97,7 +112,8 @@ def _norm(text: str) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
 
 
-def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list[str]) -> list[dict]:
+def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list[str],
+           realism: dict | None = None) -> list[dict]:
     """What the teacher sees before publishing: {"ok": bool, "text": str} per check."""
     ids = {f["id"] for f in case["facts"]}
     out, missing = [], []
@@ -108,6 +124,9 @@ def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list
                 "Not found in the case: " + "; ".join(missing)})
     out.append({"ok": bool(fit.get("ok")), "text": "The history fits the diagnosis." if fit.get("ok") else
                 f"The history may not fit the diagnosis: {fit.get('note') or 'please check'}"})
+    realism = realism or {"ok": True}
+    out.append({"ok": bool(realism.get("ok")), "text": "Realistic for a clinic visit." if realism.get("ok") else
+                f"May not be realistic: {realism.get('note') or 'please check the timeline and severity'}"})
     out.append({"ok": not issues, "text": "No contradictions found." if not issues else
                 "Possible contradictions: " + "; ".join(issues)})
     hidden = [f["clinical"] for f in case["facts"] if f.get("hidden")]
@@ -164,7 +183,8 @@ def draft(client, model: str, prompt: str, form: dict | None = None, previous: d
     if form.get("difficulty"):
         case["difficulty"] = form["difficulty"]
     issues = _fill_and_check(case)
-    return case, checks(case, prompt, result["teacher_details"], result["diagnosis_fit"], issues), cost
+    return case, checks(case, prompt, result["teacher_details"], result["diagnosis_fit"], issues,
+                        result.get("realism")), cost
 
 
 def publish(case: dict) -> str:

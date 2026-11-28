@@ -77,6 +77,20 @@ class ConstructorTests(unittest.TestCase):
         self.assertTrue(any("58-year-old bus driver" in t for t in texts), checks)  # a lost detail is reported
         self.assertGreater(cost, 0)
 
+    def test_unrealistic_drafts_are_flagged(self):
+        class Dramatic(FakeClient):
+            def chat_json(self, *a, **k):
+                r, u = super().chat_json(*a, **k)
+                r["realism"] = {"ok": False, "note": "crushing pain that began an hour ago is an emergency"}
+                r["facts"].append(fact("timing", "presenting complaint", "Comes and goes, constant",
+                                       "It comes and goes, but it's constant.", mine=False))
+                return r, u
+        _, checks, _ = teacher.draft(Dramatic(), "gpt-4o-mini", PROMPT)
+        warnings = " ".join(c["text"] for c in checks if not c["ok"])
+        self.assertIn("May not be realistic: crushing pain that began an hour ago", warnings)
+        self.assertIn("says both 'comes and goes' and 'constant'", warnings)
+        self.assertIn("ordinary, lifelike values", teacher.INSTRUCTIONS)  # unspecified details: no drama
+
     def test_hidden_fact_reaches_the_patient(self):
         case, _, _ = teacher.draft(FakeClient(), "gpt-4o-mini", PROMPT)
         prompt = build_system_prompt(case, list_personas()["downplayer"])
