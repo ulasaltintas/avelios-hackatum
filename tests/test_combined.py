@@ -104,27 +104,6 @@ class EndingTests(unittest.TestCase):
         for text in ("Before you go, do you have any questions?", "Do you take care of anyone at home?",
                      "What brings you in?", "Okay.", "Is it okay if we see you next week?"):
             self.assertFalse(is_goodbye(text), text)
-        for text in ("See you next week, but first let me listen to your chest.",
-                     "Take care of that wrist, and also I want to check your blood pressure.",
-                     "Okay, bye. Oh wait, one more thing.", "Goodbye for now. Actually, can I ask about your sleep.",
-                     "Take care. Before you go, let me print the prescription."):
-            self.assertFalse(is_goodbye(text), text)  # the doctor still has something to add
-        for text in ("I'll print the prescription for you. Take care!", "Great, that's everything. Bye now.",
-                     "Thanks for coming in, see you in two weeks."):
-            self.assertTrue(is_goodbye(text), text)
-
-    def test_only_the_doctor_ends_the_consultation(self):
-        class EagerBrain:  # a model that says goodbye on its own
-            model = "fake"
-
-            def respond(self, session, question):
-                return {"reply": "Okay, thanks, bye!", "emotion": "relieved", "revealed_fact_ids": [],
-                        "new_details": [], "ending": True, "delivery": ""}, {}, "fake"
-
-        session = PatientSession(DATASET["RES0001"], PERSONAS["anxious"], EagerBrain())
-        self.assertFalse(session.ask("We'll do a blood test, and I'd like to examine your chest.")["ending"])
-        self.assertFalse(session.ended)  # the doctor wasn't done
-        self.assertTrue(session.ask("Alright, that's everything. Take care.")["ending"])
 
     def test_goodbye_ends_for_certain_and_locks(self):
         class SilentBrain:  # a model that forgets to set ending

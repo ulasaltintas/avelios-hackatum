@@ -86,26 +86,9 @@ MAX_TURN_TOKENS = 400
 _TRIGGERS = {sound: re.compile(pattern, re.IGNORECASE) for sound, pattern in SOUND_TRIGGERS.items()}
 
 
-# Words after a goodbye that show the doctor isn't finished ("See you next week, but first let me...").
-_MORE = re.compile(r"\b(but|before (you|we|i)|one more|another thing|also|first|wait|actually|hang on|hold on|"
-                   r"quick(ly)?|let me|let's|i('d| would) (like|want) to|i want to|can you|could you|and then|then)\b",
-                   re.IGNORECASE)
-
-
 def is_goodbye(text: str) -> bool:
-    """Did the doctor close the consultation? The goodbye must come at the END of the message (its last two
-    sentences) with nothing after it that continues the consultation, and the message is not a question."""
     text = text.strip()
-    if not text or text.endswith("?"):
-        return False
-    sentences = [s for s in re.split(r"(?<=[.!])\s+", text) if s.strip()]
-    tail = " ".join(sentences[-2:])
-    match = None
-    for match in _CLOSING.finditer(tail):
-        pass  # the last goodbye phrase in the closing sentences
-    if match is None:
-        return False
-    return not _MORE.search(tail[match.end():])
+    return bool(_CLOSING.search(text)) and not text.endswith("?")
 
 
 class ConsultationEnded(Exception):
@@ -213,9 +196,8 @@ class PatientSession:
         }
 
     def _finish_if_closing(self, model_says_ending: bool) -> bool:
-        """The consultation ends only when the DOCTOR closes it (is_goodbye). The model's own "ending" is
-        ignored: a patient who says goodbye early must not cut the doctor off."""
-        ending = self.closing
+        """The consultation ends when the doctor said goodbye (code) or the model ended it."""
+        ending = self.closing or model_says_ending
         self.ended = self.ended or ending
         self.closing = False
         return ending
