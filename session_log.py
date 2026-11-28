@@ -13,8 +13,16 @@ pass speech start/end from STT/TTS and set `interrupted_by_student` when the stu
 Print a report (latest session by default), or re-run the feedback on a saved session:
 
     python session_log.py [logs/sessions/<id>.json] [--regenerate]
+
+Test the whole pipeline without the patient: feed a conversation of "S: ..." / "P: ..." lines
+(type it and press Ctrl-D, or pipe a file). Add --fixed-feedback to skip the feedback LLM call
+and get a predetermined feedback instead (turn labelling still calls the API).
+
+    python session_log.py --simulate < samples/asthma_daniel_session.txt
+    python session_log.py --simulate --fixed-feedback --case asthma_daniel --persona downplayer
 """
 import argparse
+import copy
 import json
 import os
 import sys
@@ -132,17 +140,23 @@ class SessionRecorder:
         turn["patient_emotion"] = labels["patient_emotion"]
         turn["emotional_cue"] = labels["emotional_cue"] if labels["patient_emotion"] != "neutral" else []
 
-    def finish(self, feedback=True) -> dict:
-        """Wait for pending labels, build the summary, optionally add feedback, and save it."""
+    def finish(self, feedback=True, fixed_feedback=False) -> dict:
+        """Wait for pending labels, build the summary, optionally add feedback, and save it.
+
+        fixed_feedback=True uses FIXED_FEEDBACK instead of calling the feedback LLM.
+        """
         for future in self._pending:
             future.result()
         self._pool.shutdown()
+        # Simulated sessions pass made-up timestamps, so trust the last turn's end time if it is later.
+        last_end = self.history[-1]["t_end"] if self.history else 0
         summary = build_summary(self.case, self.persona, self.history, self.session_id,
-                                self.started_at, duration_s=self.now())
+                                self.started_at, duration_s=max(self.now(), last_end))
         if feedback and any(t["speaker"] == "student" for t in self.history):
             try:
                 summary["performance_eval"] = evaluate(self.client, self.feedback_model, self.case, self.persona,
-                                                       self.history, session_id=self.session_id)
+                                                       self.history, session_id=self.session_id,
+                                                       fixed=fixed_feedback)
             except Exception as e:
                 print(f"[session_log] feedback failed: {e}", file=sys.stderr)
                 summary["performance_eval"] = {"coverage": coverage(self.case, self.history),
@@ -153,16 +167,31 @@ class SessionRecorder:
 
 # ---------------------------------------------------------------- summary + feedback
 
+def _volunteered_turns(history) -> set:
+    """Turn numbers of patient turns before the student's first turn (in practice: the opening line)."""
+    first_student = next((t["turn"] for t in history if t["speaker"] == "student"), float("inf"))
+    return {t["turn"] for t in history if t["speaker"] == "patient" and t["turn"] < first_student}
+
+
 def coverage(case, history) -> dict:
-    """Which case facts the patient revealed during the talk, per category."""
-    revealed = {fid for t in history for fid in t["facts_revealed"]}
+    """Which case facts the patient revealed during the talk, per category.
+
+    Facts revealed before the student's first turn are "volunteered": listed, but left out of both the
+    found count and the total, since finding out why the patient came isn't the skill being tested.
+    Facts the patient overshares later still count as elicited. See docs/scoring.md, section 2.
+    """
+    early = _volunteered_turns(history)
+    volunteered = {fid for t in history if t["turn"] in early for fid in t["facts_revealed"]}
+    revealed = {fid for t in history if t["turn"] not in early for fid in t["facts_revealed"]} - volunteered
     by_category = {}
     for f in case["facts"]:
-        bucket = by_category.setdefault(f["category"], {"elicited": [], "missed": []})
-        bucket["elicited" if f["id"] in revealed else "missed"].append(f["id"])
-    total = len(case["facts"])
+        bucket = by_category.setdefault(f["category"], {"elicited": [], "missed": [], "volunteered": []})
+        key = "volunteered" if f["id"] in volunteered else "elicited" if f["id"] in revealed else "missed"
+        bucket[key].append(f["id"])
     n = sum(len(b["elicited"]) for b in by_category.values())
+    total = sum(len(b["elicited"]) + len(b["missed"]) for b in by_category.values())
     return {"elicited": n, "total": total, "percent": round(100 * n / total) if total else 0,
+            "volunteered": [fid for b in by_category.values() for fid in b["volunteered"]],
             "by_category": by_category}
 
 
@@ -176,7 +205,7 @@ def build_summary(case, persona, history, session_id, started_at, duration_s) ->
             "case_id": case["case_id"],
             "persona": persona["persona_id"],
             "disease": [case["diagnosis"]],
-            "symptoms": symptoms,  # symptoms the student actually elicited
+            "symptoms": symptoms,  # symptoms mentioned in the talk, volunteered ones included
             "started_at": started_at,
             "duration_s": round(duration_s, 1),
             "audio_file_path": None,
@@ -250,14 +279,36 @@ def _transcript(history):
     return "\n".join(lines)
 
 
-def evaluate(client, model, case, persona, history, session_id=None) -> dict:
+# Returned instead of calling the LLM when fixed=True (--fixed-feedback): handy for testing the
+# pipeline or a frontend without spending tokens. Coverage is still computed from the real labels.
+FIXED_FEEDBACK = {
+    "scores": {
+        "questioning_technique": {"score": 3, "why": "Fixed feedback: mix of open and closed questions."},
+        "empathy_rapport": {"score": 4, "why": "Fixed feedback: friendly introduction and tone."},
+        "emotion_handling": {"score": 2, "why": "Fixed feedback: the patient's worry was not explored."},
+        "structure": {"score": 3, "why": "Fixed feedback: covered the main complaint, no summary at the end."},
+        "clear_language": {"score": 4, "why": "Fixed feedback: mostly plain language."},
+    },
+    "emotion_moments": [],
+    "strengths": ["Fixed feedback: you opened with an open question."],
+    "improvements": ["Fixed feedback: ask about medication, allergies and the patient's concerns."],
+    "feedback": "This is a fixed placeholder feedback (--fixed-feedback); no LLM was called to grade this session.",
+}
+
+
+def evaluate(client, model, case, persona, history, session_id=None, fixed=False) -> dict:
     cov = coverage(case, history)
+    if fixed:
+        return {"coverage": cov, "fixed": True, **copy.deepcopy(FIXED_FEEDBACK)}
     missed = [fid for b in cov["by_category"].values() for fid in b["missed"]]
     facts = {f["id"]: f for f in case["facts"]}
     user = f"""CASE: {case['patient'].get('name')}, diagnosis: {case['diagnosis']}
 PATIENT PERSONALITY: {persona.get('description', persona['persona_id'])}
 
-ELICITED {cov['elicited']}/{cov['total']} case facts. MISSED:
+VOLUNTEERED by the patient before the student asked anything (neither credit nor criticism):
+{chr(10).join(f"- {fid}: {facts[fid]['clinical']}" for fid in cov['volunteered']) or '- none'}
+
+ELICITED {cov['elicited']}/{cov['total']} remaining case facts. MISSED:
 {chr(10).join(f"- {fid} [{facts[fid]['category']}]: {facts[fid]['clinical']}" for fid in missed) or '- none'}
 
 TRANSCRIPT
@@ -290,12 +341,14 @@ def print_report(summary):
     mins, secs = divmod(int(s["duration_s"]), 60)
     print(f"\n=== Session {s['session_id']} · {s['case_id']} · {s['persona']} · {mins}m {secs:02d}s ===\n")
 
+    early = _volunteered_turns(summary["history"])
     for t in summary["history"]:
         who = "Student" if t["speaker"] == "student" else "Patient"
         mood = f" ({t['patient_emotion']})" if t["patient_emotion"] and t["patient_emotion"] != "neutral" else ""
         print(f"[{t['turn']:>2}] {t['t_start']:>6.1f}s  {who}{mood}: {t['text']}")
         if t["facts_revealed"]:
-            print(f"{'':12}+ facts: {', '.join(t['facts_revealed'])}")
+            label = "volunteered" if t["turn"] in early else "facts"
+            print(f"{'':12}+ {label}: {', '.join(t['facts_revealed'])}")
         if t["emotional_cue"]:
             print(f"{'':12}~ cues:  {' | '.join(t['emotional_cue'])}")
 
@@ -303,6 +356,8 @@ def print_report(summary):
         return
     cov = ev["coverage"]
     print(f"\nHistory coverage: {cov['elicited']}/{cov['total']} facts ({cov['percent']}%)")
+    if cov.get("volunteered"):  # older session files have no "volunteered" key
+        print(f"  volunteered in the opening, not scored: {', '.join(cov['volunteered'])}")
     for cat, b in cov["by_category"].items():
         n = len(b["elicited"]) + len(b["missed"])
         missed = f"   missed: {', '.join(b['missed'])}" if b["missed"] else ""
@@ -338,11 +393,72 @@ def _find(folder, item_id, key):
     raise SystemExit(f"Could not find {folder} with {key}={item_id!r}")
 
 
+# ---------------------------------------------------------------- simulated sessions
+
+WORDS_PER_S = 2.5  # rough speaking rate, used to fake turn timestamps
+PAUSE_S = 0.8      # gap between turns
+
+
+def parse_script(lines):
+    """'S: text' / 'P: text' lines -> [(speaker, text)]. Blank lines and # comments are skipped."""
+    turns = []
+    for n, raw in enumerate(lines, 1):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        prefix, sep, text = line.partition(":")
+        speaker = {"S": "student", "P": "patient"}.get(prefix.strip().upper())
+        if not sep or speaker is None or not text.strip():
+            print(f"[simulate] skipped line {n} (expected 'S: ...' or 'P: ...'): {line}", file=sys.stderr)
+            continue
+        turns.append((speaker, text.strip()))
+    return turns
+
+
+def simulate(turns, case, persona, client, model, fixed_feedback=False) -> dict:
+    """Run scripted turns through a SessionRecorder with made-up but realistic timestamps."""
+    rec = SessionRecorder(case, persona, client, model)
+    t = 0.0
+    for speaker, text in turns:
+        duration = max(1.0, len(text.split()) / WORDS_PER_S)
+        rec.add_turn(speaker, text, t_start=t, t_end=t + duration)
+        t += duration + PAUSE_S
+    return rec.finish(fixed_feedback=fixed_feedback)
+
+
+def _openai():
+    from openai import OpenAI
+    from patient import load_env
+    load_env()
+    return OpenAI(), os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
+
+
 def main():
-    ap = argparse.ArgumentParser(description="Print a session report, optionally re-running feedback.")
+    ap = argparse.ArgumentParser(description="Print a session report, re-run its feedback, or simulate a session.")
     ap.add_argument("path", nargs="?", help="session JSON (default: latest in logs/sessions)")
-    ap.add_argument("--regenerate", action="store_true", help="re-run the feedback LLM call and save")
+    ap.add_argument("--regenerate", action="store_true", help="re-run the feedback on a saved session and save")
+    ap.add_argument("--simulate", action="store_true",
+                    help="read a conversation ('S: ...' / 'P: ...' lines) from stdin and run the full pipeline")
+    ap.add_argument("--case", default="asthma_daniel", help="case_id for --simulate (default: asthma_daniel)")
+    ap.add_argument("--persona", default="downplayer", help="persona_id for --simulate (default: downplayer)")
+    ap.add_argument("--fixed-feedback", action="store_true",
+                    help="use a predetermined feedback instead of calling the feedback LLM")
     args = ap.parse_args()
+
+    if args.simulate:
+        if args.path or args.regenerate:
+            ap.error("--simulate reads from stdin; do not pass a session file or --regenerate")
+        case = _find("cases", args.case, "case_id")
+        persona = _find("personas", args.persona, "persona_id")
+        if sys.stdin.isatty():
+            print("Type the conversation, one turn per line as 'S: ...' (student) or 'P: ...' (patient).\n"
+                  "Press Ctrl-D on an empty line to finish.", file=sys.stderr)
+        turns = parse_script(sys.stdin)
+        if not turns:
+            raise SystemExit("No turns given.")
+        client, model = _openai()
+        print_report(simulate(turns, case, persona, client, model, fixed_feedback=args.fixed_feedback))
+        return
 
     if args.path:
         path = Path(args.path)
@@ -354,14 +470,13 @@ def main():
     summary = json.loads(path.read_text(encoding="utf-8"))
 
     if args.regenerate:
-        from openai import OpenAI
-        from patient import load_env
-        load_env()
         case = _find("cases", summary["session"]["case_id"], "case_id")
         persona = _find("personas", summary["session"]["persona"], "persona_id")
-        model = os.environ.get("FEEDBACK_MODEL") or os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
-        summary["performance_eval"] = evaluate(OpenAI(), model, case, persona, summary["history"],
-                                               session_id=summary["session"]["session_id"])
+        client, model = (None, None) if args.fixed_feedback else _openai()  # fixed feedback needs no API key
+        model = os.environ.get("FEEDBACK_MODEL") or model
+        summary["performance_eval"] = evaluate(client, model, case, persona, summary["history"],
+                                               session_id=summary["session"]["session_id"],
+                                               fixed=args.fixed_feedback)
         path = save(summary)
     summary["path"] = str(path)
     print_report(summary)

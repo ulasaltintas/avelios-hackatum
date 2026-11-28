@@ -80,6 +80,10 @@ python tracing.py
 ```bash
 python session_log.py                       # report for the latest session
 python session_log.py logs/sessions/<id>.json --regenerate   # re-run only the feedback call
+
+# test the pipeline without the patient: a scripted conversation of "S: ..." / "P: ..." lines
+python session_log.py --simulate < samples/asthma_daniel_session.txt
+python session_log.py --simulate --fixed-feedback < samples/asthma_daniel_session.txt  # no feedback LLM call
 ```
 
 ### Frontend (React + Vite + Tailwind)
