@@ -152,6 +152,13 @@ def diagnosis_known(case: dict) -> bool:
                f["clinical"], re.I) and mentions_diagnosis(f"{f['clinical']} {f['lay']}", dx) for f in case["facts"])
 
 
+def names_in_history(case: dict) -> bool:
+    """Does a past-illness fact name the diagnosis (so the patient knows they have it)?"""
+    dx = case.get("diagnosis") or ""
+    return any(f["category"] == "past medical history" and not re.match(r"\s*(no|not|never|denies|nil|none)\b",
+               f["clinical"], re.I) and mentions_diagnosis(f"{f['clinical']} {f['lay']}", dx) for f in case["facts"])
+
+
 def claims_diagnosis(text: str, diagnosis: str) -> bool:
     """The patient speaks as if they HAVE the diagnosis ("my diabetes", "I have diabetes", "diagnosed with...")."""
     terms = diagnosis_terms(diagnosis)

@@ -500,6 +500,9 @@ class App:
         if not 10 <= len(prompt) <= 4000:
             raise ApiError("Describe the patient in a few words (10 to 4000 characters).")
         form = {k: body.get(k) for k in ("name", "age", "gender", "personality", "difficulty")}
+        if body.get("diagnosis_mode") not in (None, "", "hidden", "known"):
+            raise ApiError("Unknown diagnosis mode.")
+        form["diagnosis_mode"] = body.get("diagnosis_mode") or "hidden"
         if form.get("personality") and form["personality"] not in self.personas:
             raise ApiError("Unknown personality.")
         if form.get("difficulty") and form["difficulty"] not in DIFFICULTY:

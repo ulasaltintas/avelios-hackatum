@@ -1,0 +1,174 @@
+{
+  "case_id": "T69825C",
+  "source": "teacher",
+  "teacher_prompt": "Emma Fischer is a 32-year-old female diagnosed with asthma. She has a medical history of seasonal allergies and eczema. Recently, she has experienced shortness of breath, persistent coughing, and chest tightness, particularly during physical activity. Her mother also suffers from asthma, while her younger sister has allergic rhinitis. Emma currently uses a prescribed budesonide-formoterol inhaler to manage her symptoms.",
+  "speaker": "patient",
+  "diagnosis": "asthma",
+  "specialty": "respiratory",
+  "diagnosis_known": true,
+  "patient": {
+    "name": "Emma Fischer",
+    "age": 32,
+    "gender": "female",
+    "occupation": "teacher",
+    "height_cm": 160,
+    "weight_kg": 67,
+    "handedness": "right"
+  },
+  "facts": [
+    {
+      "id": "presenting_complaint_1",
+      "category": "presenting complaint",
+      "clinical": "shortness of breath",
+      "lay": "I've been feeling short of breath, especially when I'm active.",
+      "importance": "key"
+    },
+    {
+      "id": "presenting_complaint_2",
+      "category": "presenting complaint",
+      "clinical": "persistent coughing",
+      "lay": "I have this persistent cough that just won't go away.",
+      "importance": "key"
+    },
+    {
+      "id": "presenting_complaint_3",
+      "category": "presenting complaint",
+      "clinical": "chest tightness",
+      "lay": "There's this tightness in my chest that makes me uncomfortable, especially when I exercise.",
+      "importance": "key"
+    },
+    {
+      "id": "presenting_complaint_4",
+      "category": "presenting complaint",
+      "clinical": "symptoms during physical activity",
+      "lay": "These symptoms really get worse when I do physical activities, like running or even walking fast.",
+      "importance": "key"
+    },
+    {
+      "id": "negatives_1",
+      "category": "negatives",
+      "clinical": "no fever",
+      "lay": "I haven't had a fever or anything like that.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "negatives_2",
+      "category": "negatives",
+      "clinical": "no wheezing",
+      "lay": "I don't really hear any wheezing when I breathe, just the cough and tightness.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "negatives_3",
+      "category": "negatives",
+      "clinical": "no recent infections",
+      "lay": "I haven't had any recent colds or infections that I know of.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "past_medical_history_1",
+      "category": "past medical history",
+      "clinical": "asthma",
+      "lay": "I have asthma, which I was diagnosed with a few years ago.",
+      "importance": "supporting"
+    },
+    {
+      "id": "past_medical_history_2",
+      "category": "past medical history",
+      "clinical": "seasonal allergies",
+      "lay": "I also have seasonal allergies that bother me every spring.",
+      "importance": "supporting"
+    },
+    {
+      "id": "past_medical_history_3",
+      "category": "past medical history",
+      "clinical": "eczema",
+      "lay": "And I have eczema, which flares up sometimes, especially in the winter.",
+      "importance": "supporting"
+    },
+    {
+      "id": "medication_1",
+      "category": "medication",
+      "clinical": "budesonide-formoterol inhaler",
+      "lay": "I use a budesonide-formoterol inhaler that my doctor prescribed to help with my asthma symptoms.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history_1",
+      "category": "family history",
+      "clinical": "mother with asthma",
+      "lay": "My mother has asthma too, so I guess it runs in the family.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history_2",
+      "category": "family history",
+      "clinical": "younger sister with allergic rhinitis",
+      "lay": "My younger sister has allergic rhinitis, which is another allergy issue.",
+      "importance": "supporting"
+    },
+    {
+      "id": "social_history_1",
+      "category": "social history",
+      "clinical": "non-smoker",
+      "lay": "I don't smoke at all, never have.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "social_history_2",
+      "category": "social history",
+      "clinical": "occasional alcohol use",
+      "lay": "I drink alcohol occasionally, maybe a couple of times a month.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "ideas_concerns_expectations_1",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried her breathing will get worse",
+      "lay": "I'm really worried my breathing might get worse.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "ideas_concerns_expectations_2",
+      "category": "ideas, concerns, expectations",
+      "clinical": "expecting help with management",
+      "lay": "I hope you can help me manage these symptoms better, maybe adjust my treatment.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and children (default: not covered in the source).",
+      "lay": "I live with my partner and the kids.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    }
+  ],
+  "opening_line": "Hello, doctor.",
+  "personality": "chatty",
+  "generated": {
+    "history": [
+      "living"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
+  }
+}

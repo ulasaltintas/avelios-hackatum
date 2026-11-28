@@ -17,7 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from vip.cases import claims_diagnosis, diagnosis_known  # noqa: E402
+from vip.cases import claims_diagnosis, diagnosis_known, mentions_diagnosis  # noqa: E402
 from fill_missing import CASE_DIRS, NAMES, NOT_A_NAME, ROOT, _age_number  # noqa: E402
 
 FEMALE_ONLY = re.compile(r"\b(pregnan\w*|my periods?|menstrua\w*|hysterectomy|miscarriage|menopaus\w*|"
@@ -82,6 +82,13 @@ def problems(case: dict) -> list[str]:
             found.append(f"a parent speaks for a patient aged {age}")
     gen = {f.get("id"): f for f in case["facts"] if f.get("generated")}
     dx = case.get("diagnosis") or ""
+    if dx and case.get("diagnosis_known"):  # known condition: named only in past illnesses and medicines
+        for f in case["facts"]:
+            if f["category"] not in ("past medical history", "medication", "family history", "negatives") \
+                    and mentions_diagnosis(f["lay"], dx):
+                found.append(f"'{f['id']}' ({f['category']}) names the known condition; it may only come up when "
+                             "the doctor asks about medical history or medicines")
+                break
     if dx and not diagnosis_known(case):  # an AI-written fact must not talk as if the patient has a diagnosis
         for f in case["facts"]:                # they were never told (real recordings are left alone)
             ai = f.get("added_by_ai") or f.get("generated") or str(case.get("case_id", "")).startswith("gen_")

@@ -15,7 +15,7 @@ import re
 import sys
 import uuid
 
-from .cases import CATEGORIES, diagnosis_known, mentions_diagnosis
+from .cases import CATEGORIES, diagnosis_known, mentions_diagnosis, names_in_history
 from .config import ROOT, chat_cost
 
 TEACHER_DIR = ROOT / "cases" / "teacher"
@@ -90,9 +90,7 @@ practising history-taking with a virtual patient.
   jargon, containing every detail of the clinical wording.
 - importance: 'key' for the 6-10 facts most useful for reaching the diagnosis, else 'supporting'.
 - hidden: true only for things the teacher says the patient hides, denies, downplays or is embarrassed about.
-- The diagnosis is ALWAYS hidden: the student must find it. Even if the teacher writes "diagnosed with X", NO fact
-  may name the diagnosis or speak as if the patient has it (no "I have diabetes", no "my diabetes"). Describe only
-  what the patient feels and notices, their other illnesses, medicines and life. Set diagnosis_known false.
+- DIAGNOSIS MODE: follow the MODE line at the end of the teacher's request exactly.
 - If the patient is under 16, still write the facts in the first person; a parent will speak for them.
 - teacher_details: split the teacher's description into its separate details, each copied word for word,
   with the ids of the facts that contain it.
@@ -100,6 +98,19 @@ practising history-taking with a virtual patient.
 - realism: ok false if this patient would not realistically be having a calm conversation in this setting
   (e.g. an ongoing emergency in a clinic), or the timeline or severity is implausible; say why in note.
 """
+
+
+MODE_HIDDEN = """MODE: HIDDEN DIAGNOSIS. The student must find the diagnosis; the patient doesn't know it. Even if
+the teacher writes "diagnosed with X", NO fact may name the diagnosis or speak as if the patient has it (no "I have
+diabetes", no "my diabetes"). Describe only what the patient feels and notices, their other illnesses, medicines
+and life. Set diagnosis_known false."""
+MODE_KNOWN = """MODE: KNOWN CONDITION GOT WORSE. The patient already knows they have the condition (a doctor told them
+before) and came because it got worse or something new happened. Set diagnosis_known true. Add ONE past medical
+history fact naming the condition in everyday words, with how long they've had it ("I have type 2 diabetes,
+for about three years"), and its usual treatment as a medication fact unless the teacher gives the treatment or
+says diet-controlled. The presenting complaint describes what is worse or new, WITHOUT naming the condition. Name
+the condition ONLY in that past medical history fact and the medication fact: never in the presenting
+complaint, the opening, the negatives or the patient's concerns."""
 
 
 def _fill_and_check(case: dict) -> list[str]:
@@ -165,12 +176,20 @@ def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list
                 f"May not be realistic: {realism.get('note') or 'please check the timeline and severity'}"})
     out.append({"ok": not issues, "text": "No contradictions found." if not issues else
                 "Possible contradictions: " + "; ".join(issues)})
-    if mentions_diagnosis(prompt, case.get("diagnosis") or ""):
-        out.append({"ok": True, "text": f"The patient never names {case.get('diagnosis')}: it's what the student "
-                                         "has to find."})
-    if diagnosis_known(case):
-        out.append({"ok": False, "text": f"A past illness gives away the diagnosis ({case.get('diagnosis')}). "
-                                          "Regenerate: the patient must not know it."})
+    dx = case.get("diagnosis") or ""
+    if case.get("diagnosis_known"):
+        if names_in_history(case):
+            out.append({"ok": True, "text": f"Known condition: the patient knows they have {dx} and says so only when "
+                                             "asked about their medical history or medicines."})
+        else:
+            out.append({"ok": False, "text": f"Known condition, but no past illness tells the patient they have {dx}. "
+                                              "Regenerate."})
+    else:
+        if diagnosis_known(case):
+            out.append({"ok": False, "text": f"A past illness gives away the diagnosis ({dx}). Regenerate: the patient "
+                                              "must not know it."})
+        else:
+            out.append({"ok": True, "text": f"Hidden diagnosis: the patient never names {dx}; the student has to find it."})
     hidden = [f["clinical"] for f in case["facts"] if f.get("hidden")]
     if hidden:
         out.append({"ok": True, "text": "Hidden until asked well: " + "; ".join(hidden)})
@@ -182,7 +201,9 @@ def draft(client, model: str, prompt: str, form: dict | None = None, previous: d
     """A case from the teacher's description (or the previous draft revised with the requested changes).
     Returns (case, checks, cost)."""
     form = {k: v for k, v in (form or {}).items() if v not in (None, "")}
+    known = form.pop("diagnosis_mode", "hidden") == "known"
     ask = f"TEACHER'S DESCRIPTION:\n{prompt.strip()}"
+    ask += "\n\n" + (MODE_KNOWN if known else MODE_HIDDEN)
     if form:
         ask += "\n\nFIXED BY THE TEACHER (use exactly): " + json.dumps(form)
     if previous:
@@ -221,7 +242,7 @@ def draft(client, model: str, prompt: str, form: dict | None = None, previous: d
         "case_id": (previous or {}).get("case_id") or f"T{uuid.uuid4().hex[:6].upper()}",
         "source": "teacher", "teacher_prompt": prompt.strip(), "speaker": "patient",
         "diagnosis": result["diagnosis"], "specialty": result["specialty"] if result["specialty"] != "other" else None,
-        "diagnosis_known": False,  # never: the student must find the diagnosis
+        "diagnosis_known": known,  # teacher's choice: known condition got worse, or hidden (the default)
         "patient": p, "facts": facts, "opening_line": "Hello, doctor.",
     }
     persona = form.get("personality") or (result["personality"] if result["personality"] != "none" else None)

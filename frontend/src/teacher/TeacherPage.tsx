@@ -18,6 +18,7 @@ type Case = {
   case_id: string
   diagnosis: string
   personality?: string
+  diagnosis_known?: boolean
   patient: { name: string; age: number; gender: string; occupation?: string }
   speaker?: string
   carer?: { name: string; relation: string }
@@ -46,6 +47,7 @@ async function post<T>(path: string, body: unknown): Promise<T> {
 export default function TeacherPage() {
   const [prompt, setPrompt] = useState('')
   const [form, setForm] = useState({ name: '', age: '', gender: '', personality: '' })
+  const [mode, setMode] = useState<'hidden' | 'known'>('hidden') // hidden diagnosis, or a known condition got worse
   const [draftId, setDraftId] = useState<string | null>(null)
   const [draft, setDraft] = useState<Case | null>(null)
   const [checks, setChecks] = useState<Check[]>([])
@@ -69,7 +71,7 @@ export default function TeacherPage() {
     setError(null)
     setPublished(null)
     try {
-      const body = { prompt, ...form, ...(revise && draftId ? { draft_id: draftId, changes } : {}) }
+      const body = { prompt, ...form, diagnosis_mode: mode, ...(revise && draftId ? { draft_id: draftId, changes } : {}) }
       const r = await post<{ draft_id: string; case: Case; checks: Check[] }>('/api/teacher/draft', body)
       setDraftId(r.draft_id)
       setDraft(r.case)
@@ -127,6 +129,25 @@ export default function TeacherPage() {
               placeholder={EXAMPLE}
               className={`${field} mt-4 w-full resize-y text-base`}
             />
+            <div className="mt-4 grid gap-2 sm:grid-cols-2">
+              {([
+                ['hidden', 'Hidden diagnosis', 'The patient never names it, whatever is asked. The student has to find it.'],
+                ['known', 'Known condition got worse', 'The patient knows they have it (e.g. asthma, diabetes) and came because it got worse. They mention it only when asked about their medical history or medicines.'],
+              ] as const).map(([id, label, hint]) => (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => setMode(id)}
+                  aria-pressed={mode === id}
+                  className={`rounded-2xl border p-3 text-left text-sm transition ${
+                    mode === id ? 'border-mint/70 bg-mint/10' : 'border-white/10 bg-navy-800/40 hover:border-white/25'
+                  }`}
+                >
+                  <span className="block font-semibold">{label}</span>
+                  <span className="mt-0.5 block text-white/55">{hint}</span>
+                </button>
+              ))}
+            </div>
             <div className="mt-3 flex flex-wrap items-center gap-2">
               <input className={`${field} w-40`} placeholder="Name (optional)" value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })} />
@@ -169,7 +190,8 @@ export default function TeacherPage() {
                     </p>
                   </div>
                   <span className="rounded-full bg-rose/15 px-3 py-1 text-sm text-rose">
-                    Hidden from students: {draft.diagnosis}
+                    {draft.diagnosis_known ? 'Known condition: ' : 'Hidden from students: '}
+                    {draft.diagnosis}
                   </span>
                 </div>
                 <ul className="mt-4 space-y-1.5 text-sm">

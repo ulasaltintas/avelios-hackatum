@@ -108,7 +108,7 @@ class ConstructorTests(unittest.TestCase):
         clean, checks, _ = teacher.draft(Writer([]), "gpt-4o-mini", prompt)
         self.assertFalse(clean["diagnosis_known"])  # never known, whatever the model says
         self.assertTrue(all(c["ok"] for c in checks if "diagnosis" in c["text"]), checks)
-        self.assertIn("The patient never names type 2 diabetes", " ".join(c["text"] for c in checks))
+        self.assertIn("Hidden diagnosis: the patient never names type 2 diabetes", " ".join(c["text"] for c in checks))
         system = build_system_prompt(clean, list_personas()["anxious"])
         self.assertIn("You do not know your\n   diagnosis and never guess one.", system)
         # a draft that gives it away is flagged, either as a past illness or as "my diabetes" (Michael Weber's bug)
@@ -119,6 +119,39 @@ class ConstructorTests(unittest.TestCase):
                                                   "I'm worried my diabetes is getting worse.", mine=False)]),
                                      "gpt-4o-mini", prompt)
         self.assertIn("says the patient has type 2 diabetes", " ".join(c["text"] for c in checks if not c["ok"]))
+
+    def test_known_condition_mode_reveals_it_only_when_asked(self):
+        prompt = "32-year-old woman diagnosed with asthma, more wheezy and breathless for a week since a cold."
+
+        class Writer(FakeClient):
+            def __init__(self, concern):
+                super().__init__()
+                self.concern = concern
+
+            def chat_json(self, *a, **k):
+                r, u = super().chat_json(*a, **k)
+                r.update(diagnosis="asthma", teacher_details=[])
+                r["facts"] = [fact("wheeze", "presenting complaint", "More wheezy for a week", "I've been more wheezy for a week."),
+                              fact("pmh_asthma", "past medical history", "Asthma for 10 years", "I have asthma, for about ten years."),
+                              fact("worry", "ideas, concerns, expectations", "Worried", self.concern, mine=False)]
+                return r, u
+        client = Writer("I'm worried it's getting worse.")
+        case, checks, _ = teacher.draft(client, "gpt-4o-mini", prompt, {"diagnosis_mode": "known"})
+        self.assertIn("MODE: KNOWN CONDITION GOT WORSE", client.asks[-1])
+        self.assertTrue(case["diagnosis_known"])
+        self.assertIn("Known condition: the patient knows they have asthma", " ".join(c["text"] for c in checks if c["ok"]))
+        system = build_system_prompt(case, list_personas()["anxious"])
+        self.assertIn("Mention it ONLY when the doctor asks about your medical history", system)
+        self.assertNotIn("You do not know your diagnosis", system)
+        # named outside the history (here in her worries): flagged, it would come out before the doctor asks
+        _, checks, _ = teacher.draft(Writer("I'm worried, especially since I have asthma."), "gpt-4o-mini", prompt,
+                                     {"diagnosis_mode": "known"})
+        self.assertIn("names the known condition", " ".join(c["text"] for c in checks if not c["ok"]))
+        # the default stays hidden
+        client = Writer("I'm worried.")
+        case, _, _ = teacher.draft(client, "gpt-4o-mini", prompt)
+        self.assertIn("MODE: HIDDEN DIAGNOSIS", client.asks[-1])
+        self.assertFalse(case["diagnosis_known"])
 
     def test_source_labels_are_decided_in_code(self):
         self.assertTrue(teacher.from_teacher({"clinical": "Smokes daily", "lay": "I smoke every day."}, PROMPT.replace("20 a day for 30 years", "daily")))
