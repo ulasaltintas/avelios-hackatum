@@ -278,6 +278,15 @@ def tidy(case):
     gender = str(p.get("gender") or "").strip().lower()
     if gender in GENDER_WORDS and p.get("gender") != GENDER_WORDS[gender]:
         p["gender"] = GENDER_WORDS[gender]
+    if str(case.get("speaker", "patient")).strip().lower() == "patient":  # "my wife" / "my husband"
+        own = " ".join(f["lay"] for f in case["facts"] if not f.get("generated"))
+        wife, husband = re.search(r"\bmy wife\b", own, re.I), re.search(r"\bmy husband\b", own, re.I)
+        if wife and not husband and p.get("gender") == "female" and not FEMALE_CLUES.search(own.lower()):
+            p["gender"] = "male"
+            p.pop("height_cm", None); p.pop("weight_kg", None)  # re-picked for the right gender
+        elif husband and not wife and p.get("gender") == "male" and not MALE_CLUES.search(own.lower()):
+            p["gender"] = "female"
+            p.pop("height_cm", None); p.pop("weight_kg", None)
     if NEWBORN.match(str(p.get("age") or "")):
         p["age"] = "2 weeks"
     lay = " ".join(f["lay"] for f in case["facts"] if f["category"] != "family history")
@@ -711,6 +720,29 @@ def fill_child_history(case, rng):
     return filled
 
 
+LONG_TERM = re.compile(r"\b(diabet\w*|hypertension|high blood pressure|high cholesterol|asthma|copd|epilep\w*|"
+                       r"heart failure|angina|atrial fibrillation|hypothyroid\w*|arthritis|kidney disease|cancer)\b", re.I)
+
+
+def soften_defaults(case):
+    """'Always healthy' / 'no regular medication' added by us must not deny an illness the case mentions anywhere:
+    then they say 'nothing else, apart from what I've mentioned'."""
+    if is_child(case):
+        return
+    positive = " ".join(f["clinical"] for f in case["facts"] if not f.get("generated")
+                        and f["category"] not in ("family history", "negatives")
+                        and not re.match(r"\s*(no|not|never|denies|nil|none|without)\b", f["clinical"], re.I))
+    if not LONG_TERM.search(positive):
+        return
+    for f in case["facts"]:
+        if f.get("id") == "pmh_none_known":
+            f["clinical"] = "No other significant past medical history (default: not covered in the source)."
+            f["lay"] = "Nothing else major, apart from what I've mentioned."
+        if f.get("id") == "regular_medication" and f["clinical"].startswith("No regular"):
+            f["clinical"] = "No other regular medication besides any mentioned (added: not covered in the source)."
+            f["lay"] = "Nothing else regularly, apart from what I've said."
+
+
 def fill_case(case, ages_by_dx=None):
     """Fill missing age / occupation / allergies in place. Returns the list of fields filled."""
     tidy(case)
@@ -776,7 +808,9 @@ def fill_case(case, ages_by_dx=None):
         generated["clinical_background"] = fill_clinical(case, random.Random(f"clinical:{case['case_id']}"))
         if generated["clinical_background"]:
             filled.append("clinical")
+    soften_defaults(case)
     profile = fill_profile(case, random.Random(f"profile:{case['case_id']}"))
+    soften_defaults(case)  # also covers a medication fact added just now
     if profile:
         generated["profile"] = sorted(set(generated.get("profile", []) + profile))
         filled.append("profile")
