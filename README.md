@@ -97,7 +97,7 @@ npm run dev                     # then open http://localhost:5173
 ```
 
 `npm run dev` starts the Python server (`run.py`, port 8000) and the React app (`frontend/`, port 5173)
-together: the onboarding (areas, skills, personalities, difficulty) and the chat with voice. The Python side
+together: the onboarding (areas, personalities, difficulty) and the chat with voice. The Python side
 needs nothing installed. The older one-page UI is still served by `python run.py` alone at
 http://127.0.0.1:8000.
 
@@ -112,7 +112,7 @@ Without an API key this starts in **mock mode**. For the real patient:
 ### Using the React app (`npm run dev`)
 
 The onboarding asks which patients you want to meet (several areas; geriatrics means 65 or older; every
-patient is 16 or older and speaks for themselves), what you want to practise, which personalities (or a surprise mix)
+patient is 16 or older and speaks for themselves), which personalities (or a surprise mix)
 and how hard it should be. Each patient is a real recorded interview from those areas. You start the
 conversation: type, or hold the mic button to speak. **Voice on** in the header makes the patient speak
 (OpenAI voice with a key, the browser's voice in mock mode); with voice off the reply appears word by word.

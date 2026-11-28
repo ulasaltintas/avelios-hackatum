@@ -154,8 +154,7 @@ class ReactOnboardingTests(unittest.TestCase):
 
     def test_areas_and_personalities_from_onboarding(self):
         for _ in range(5):
-            code, s = post(self.base, "/api/session", {"specialties": ["cardiology", "msk"], "skills": ["history-taking"],
-                                                      "personalities": ["downplaying"], "difficulty": "gentle"})
+            code, s = post(self.base, "/api/session", {"specialties": ["cardiology", "msk"], "personalities": ["downplaying"], "difficulty": "gentle"})
             self.assertEqual(200, code, s)
             self.assertTrue(s["real"])
             self.assertEqual("downplayer", s["persona"]["persona_id"])
