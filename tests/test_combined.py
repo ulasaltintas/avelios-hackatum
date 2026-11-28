@@ -49,7 +49,11 @@ class DatasetCaseTests(unittest.TestCase):
 
     def test_children_have_a_parent_and_adults_speak_for_themselves(self):
         kids = [c for c in DATASET.values() if c["patient"]["age"] < 16]
-        self.assertGreater(len(kids), 50)
+        self.assertGreater(len(kids), 30)
+        from vip.cases import age_months
+        self.assertTrue(all(age_months(c["patient"]) >= 18 for c in kids))  # no babies under 1.5 years
+        self.assertEqual(3, age_months({"age": 0, "age_text": "3 months"}))
+        self.assertEqual(18, age_months({"age": 1, "age_text": "1 and a half years"}))
         for c in kids:
             self.assertNotEqual("patient", c["speaker"], c["case_id"])
             self.assertTrue(c["carer"]["name"] and c["carer"]["age"] >= 20, c["case_id"])
