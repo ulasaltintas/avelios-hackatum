@@ -166,7 +166,12 @@ def main() -> None:
 
     for case in selected:
         src = case.get("source_transcript")
-        transcript = Path(src) if src and Path(src).is_absolute() else settings.dataset_dir / (src or "")
+        if src and Path(src).is_absolute():
+            transcript = Path(src)
+        elif src and (ROOT / src).is_file():  # dataset cases: data/fareez/transcripts/RES0001.txt
+            transcript = ROOT / src
+        else:
+            transcript = settings.dataset_dir / (src or "")
         if not src or not transcript.is_file():
             print(f"skip {case['case_id']}: source transcript not found ({transcript})")
             continue

@@ -167,12 +167,13 @@ class OpenAIClient:
 
     # -- endpoints -------------------------------------------------------
     def chat_json(self, model: str, messages: list[dict], schema_name: str, schema: dict,
-                  temperature: float = 0.7) -> tuple[dict, dict]:
+                  temperature: float = 0.7, max_tokens: int | None = None) -> tuple[dict, dict]:
         """Chat completion constrained to a JSON schema. Returns (parsed JSON, usage)."""
         payload = {
             "model": model,
             "messages": messages,
             "temperature": temperature,
+            **({"max_completion_tokens": max_tokens} if max_tokens else {}),
             "response_format": {
                 "type": "json_schema",
                 "json_schema": {"name": schema_name, "strict": True, "schema": schema},
@@ -192,10 +193,11 @@ class OpenAIClient:
         return parsed, data.get("usage", {})
 
     def chat_json_stream(self, model: str, messages: list[dict], schema_name: str, schema: dict,
-                         temperature: float = 0.7, on_text=None) -> tuple[dict, dict]:
+                         temperature: float = 0.7, on_text=None, max_tokens: int | None = None) -> tuple[dict, dict]:
         """Like chat_json, but streamed: on_text(text_so_far) is called as the JSON is written."""
         payload = {
             "model": model, "messages": messages, "temperature": temperature,
+            **({"max_completion_tokens": max_tokens} if max_tokens else {}),
             "stream": True, "stream_options": {"include_usage": True},
             "response_format": {"type": "json_schema",
                                 "json_schema": {"name": schema_name, "strict": True, "schema": schema}},

@@ -22,7 +22,8 @@ const EMOTIONS = { // emoji, colour, soft colour, browser-voice [rate, pitch]
   relieved: ["😌", "#059669", "#ecfdf5", [1, 1]],
   amused: ["😄", "#ca8a04", "#fefce8", [1.05, 1.1]],
 };
-const PERSONA_EMOJI = { random: "🎲", anxious: "😰", chatty: "💬", downplayer: "🤷", matter_of_fact: "🙂" };
+const PERSONA_EMOJI = { random: "🎲", anxious: "😰", chatty: "💬", downplayer: "🤷", matter_of_fact: "🙂",
+  reserved: "🤐", frustrated: "😤", sceptical: "🤨" };
 const SPECIALTY_EMOJI = {
   any: "🎲", respiratory: "🫁", cardiovascular: "❤️", gastrointestinal: "🍽️", musculoskeletal: "🦴",
   neurological: "🧠", genitourinary: "💧", endocrine: "⚖️", infection_ent: "🤧", mental_health: "🌧️",

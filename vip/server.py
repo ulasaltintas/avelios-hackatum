@@ -20,9 +20,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from .cases import CaseError, case_summary, list_cases, list_personas, persona_summary
+from .cases import CaseError, case_summary, list_cases, list_dataset_cases, list_personas, persona_summary
 from .config import ROOT, Settings, get_settings
 from .feedback import assess_coverage, coverage, llm_feedback
+from .prompts import DIFFICULTY
 from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pick_identity
 from .openai_api import OpenAIClient, OpenAIError
 from .patient import DOCTOR_QUESTIONS, PatientSession, make_brain
@@ -53,6 +54,7 @@ class App:
     def __init__(self, settings: Settings):
         self.settings = settings
         self.cases = list_cases()
+        self.dataset_cases = list_dataset_cases()  # real-interview cases: instant, quote-checked
         self.personas = list_personas()
         self.brain = make_brain(settings)
         self.voice = None if settings.mock else Voice(settings)
@@ -131,13 +133,31 @@ class App:
                 "models": None if s.mock else {"chat": s.chat_model, "stt": s.stt_model, "tts": s.tts_model}}
 
     def list_cases(self) -> dict:
+        real_counts = {}
+        for c in self.dataset_cases.values():
+            real_counts[c.get("specialty") or "other"] = real_counts.get(c.get("specialty") or "other", 0) + 1
         return {"cases": [case_summary(c) for c in self.cases.values()],
+                "real_case_counts": {"any": len(self.dataset_cases), **real_counts},
                 "personas": [persona_summary(p) for p in self.personas.values()],
                 "specialties": [{"id": "any", "label": "Surprise me"}]
                 + [{"id": k, "label": v} for k, v in SPECIALTIES.items()]}
 
+    def real_case(self, specialty: str) -> tuple[dict | None, str | None]:
+        """A random real-interview case for this area (instant). Returns (case, note for the student)."""
+        pool = [c for c in self.dataset_cases.values() if specialty == "any" or c.get("specialty") == specialty]
+        if pool:
+            return self.rng.choice(pool), None
+        if not self.dataset_cases:
+            return None, None
+        note = f"No real interviews for {SPECIALTIES.get(specialty, specialty)} yet, so here is one from another area."
+        return self.rng.choice(list(self.dataset_cases.values())), note
+
     def create_session(self, body: dict) -> dict:
         persona_id = body.get("persona_id") or "random"
+        difficulty = body.get("difficulty") or "realistic"
+        if difficulty not in DIFFICULTY:
+            raise ApiError("Unknown difficulty.")
+        note = None
         if persona_id == "random":
             persona_id = self.rng.choice(sorted(self.personas))
         persona = self.personas.get(persona_id)
@@ -147,10 +167,16 @@ class App:
             specialty = body.get("specialty") or "any"
             if specialty != "any" and specialty not in SPECIALTIES:
                 raise ApiError("Unknown specialty.")
-            case = self.new_patient(specialty, self._clean_identity(body.get("identity")))
+            # source "real": a real-interview case (instant; the setup screen's default).
+            # source "generate" (the API default, kept for older clients): a brand-new patient (10-30 s).
+            case = None
+            if body.get("source", "generate") == "real":
+                case, note = self.real_case(specialty)
+            if case is None:
+                case = self.new_patient(specialty, self._clean_identity(body.get("identity")))
         if not case or not persona:
             raise ApiError("Pick a valid patient case and personality.")
-        session = PatientSession(case, persona, self.brain)
+        session = PatientSession(case, persona, self.brain, difficulty)
         session.cost_usd += case.get("_generation_cost", 0.0)
         session.turn_ms = []
         if self.client is not None:  # open connections now, so the first question doesn't wait for them
@@ -162,8 +188,10 @@ class App:
                 del self.sessions[sid]
             self.sessions[session.id] = session
         p = case["patient"]
-        return {"session_id": session.id,
-                "patient": {"name": p["name"], "age": p["age"], "gender": p["gender"], "occupation": p["occupation"]},
+        return {"session_id": session.id, "note": note, "speaker": case.get("speaker", "patient"),
+                "real": "_dataset" in case, "difficulty": difficulty,
+                "patient": {"name": p["name"], "age": p["age"], "age_text": p.get("age_text"),
+                            "gender": p["gender"], "occupation": p.get("occupation") or ""},
                 "specialty": SPECIALTIES.get(case.get("specialty"), "General"),
                 "persona": persona_summary(persona), "emotion": mood["emotion"]}
 
@@ -196,9 +224,16 @@ class App:
                 "newly_revealed": len(answer["newly_revealed"]), "jargon": answer["jargon"],
                 "timings_ms": timings, "turn_cost_usd": cost, "session_cost_usd": session.cost_usd}
 
+    @staticmethod
+    def _open(session: PatientSession) -> PatientSession:
+        """Refuse questions once the doctor has closed the consultation (before spending on speech-to-text)."""
+        if session.ended:
+            raise ApiError("This consultation has ended. Start a new patient.", 409)
+        return session
+
     def turn(self, body: dict) -> dict:
         """One turn, answered in one piece (used by the tests and simple clients)."""
-        session = self._session(body)
+        session = self._open(self._session(body))
         started, timings = time.perf_counter(), {}
         text, cost = self._hear(session, body, timings)
         answer = session.ask(text)
@@ -216,7 +251,7 @@ class App:
         and the rest follows, so the patient starts talking about a second sooner. start() sends the
         response headers (errors before it still get a normal error reply); write(event) sends one event.
         """
-        session = self._session(body)
+        session = self._open(self._session(body))
         started, timings = time.perf_counter(), {}
         text, cost = self._hear(session, body, timings)
         start()

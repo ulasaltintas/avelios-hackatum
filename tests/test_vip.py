@@ -172,7 +172,8 @@ class CaseTests(unittest.TestCase):
     def test_bundled_files_load(self):
         self.assertIn("chest_pain_marcus", CASES)
         self.assertIn("asthma_daniel", CASES)
-        self.assertEqual({"anxious", "chatty", "downplayer", "matter_of_fact"}, set(PERSONAS))
+        self.assertEqual({"anxious", "chatty", "downplayer", "matter_of_fact", "reserved", "frustrated",
+                          "sceptical"}, set(PERSONAS))
 
     def test_validation_catches_errors(self):
         bad = {"case_id": "x", "patient": {"name": "A", "age": "forty"}, "opening_line": "Hi",

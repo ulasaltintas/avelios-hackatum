@@ -34,3 +34,11 @@ def question_answer_pairs(turns: list[tuple[str, str]]) -> list[dict]:
 
 def load_pairs(path: Path) -> list[dict]:
     return question_answer_pairs(parse_transcript(Path(path).read_text(encoding="utf-8", errors="replace")))
+
+
+def fareez_dir(settings) -> Path:
+    """The Fareez transcripts: data/fareez/transcripts (scripts/fetch_transcripts.py) if present,
+    otherwise the folder under VIP_DATASET_DIR."""
+    from .config import ROOT
+    local = ROOT / "data" / "fareez" / "transcripts"
+    return local if local.is_dir() else Path(settings.dataset_dir) / "Fareez OSCE" / "Clean Transcripts"

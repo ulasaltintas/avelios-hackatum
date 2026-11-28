@@ -15,7 +15,7 @@ import uuid
 from .config import Settings, chat_cost
 from .jargon import find_jargon
 from .openai_api import OpenAIClient
-from .prompts import EMOTIONS, TURN_SCHEMA, build_system_prompt, memory_note
+from .prompts import EMOTIONS, GOODBYE_NOTE, TURN_SCHEMA, build_system_prompt, memory_note
 
 
 # Questions only the doctor asks. If the model slips into the doctor's role, these sentences are removed.
@@ -68,13 +68,37 @@ def mark_repeat(reply: str, earlier: list[str]) -> str:
     return lead + (reply if keep_capital else reply[0].lower() + reply[1:])
 
 
+# The doctor closing the consultation. A message ending in "?" is never a goodbye ("Before you go, any
+# questions?"). Decided in code, so the consultation always really ends, whatever the model writes.
+_CLOSING = re.compile(
+    r"\b(good ?bye|bye(-bye)?|see you|take care|get well soon|feel better soon|"
+    r"have a (good|nice|great|lovely) (day|one|evening|weekend)|you('re| are) free to go|you can go( home| now)?|"
+    r"that'?s (all|everything) for today|we'?re (all )?done( for today| here)?)\b",
+    re.IGNORECASE)
+# Upper bound on one patient turn (JSON: emotion, delivery, reply, ids). Replies are normally ~60-150
+# tokens; this only stops a runaway reply from making the student wait.
+MAX_TURN_TOKENS = 400
+
+
+def is_goodbye(text: str) -> bool:
+    text = text.strip()
+    return bool(_CLOSING.search(text)) and not text.endswith("?")
+
+
+class ConsultationEnded(Exception):
+    """A question arrived after the consultation was closed."""
+
+
 class PatientSession:
-    def __init__(self, case: dict, persona: dict, brain):
+    def __init__(self, case: dict, persona: dict, brain, difficulty: str = "realistic"):
         self.id = uuid.uuid4().hex
         self.case = case
         self.persona = persona
         self.brain = brain
-        self.system_prompt = build_system_prompt(case, persona)
+        self.difficulty = difficulty
+        self.system_prompt = build_system_prompt(case, persona, difficulty)
+        self.closing = False            # this turn answers the doctor's goodbye
+        self.ended = False              # the consultation is over: no more questions
         self.history: list[dict] = []   # {"role": "doctor"|"patient", "text", "emotion"?}
         self.revealed: list[str] = []   # fact ids in the order they came out
         self.details: list[str] = []    # invented non-medical details
@@ -101,6 +125,9 @@ class PatientSession:
 
     def _ask(self, question: str, on_text=None) -> dict:
         question = question.strip()
+        if self.ended:
+            raise ConsultationEnded("This consultation has ended; start a new patient.")
+        self.closing = is_goodbye(question)
         started = time.perf_counter()
         if on_text and hasattr(self.brain, "respond_stream"):
             result, usage, model = self.brain.respond_stream(self, question, on_text)
@@ -126,15 +153,24 @@ class PatientSession:
         self.cost_usd += cost
         return {
             "reply": reply, "emotion": emotion, "revealed_fact_ids": ids, "newly_revealed": newly,
-            "details_added": added, "ending": bool(result.get("ending")),
+            "details_added": added, "ending": self._finish_if_closing(bool(result.get("ending"))),
             "role_slip_removed": reply != raw_reply and bool(DOCTOR_QUESTIONS.search(raw_reply)),
             "delivery": str(result.get("delivery", "")).strip()[:200],
             "jargon": find_jargon(reply), "llm_ms": llm_ms, "usage": usage, "cost_usd": cost,
         }
 
+    def _finish_if_closing(self, model_says_ending: bool) -> bool:
+        """The consultation ends when the doctor said goodbye (code) or the model ended it."""
+        ending = self.closing or model_says_ending
+        self.ended = self.ended or ending
+        self.closing = False
+        return ending
+
     def undo(self, answer: dict) -> None:
         """Take back a turn the student never heard (its delivery failed), keeping its cost."""
         with self.lock:
+            if answer.get("ending"):
+                self.ended = False  # the goodbye was never heard: the consultation goes on
             if (len(self.history) >= 2 and self.history[-1]["role"] == "patient"
                     and self.history[-1]["text"] == answer["reply"]):
                 del self.history[-2:]
@@ -179,17 +215,21 @@ class OpenAIBrain:
             role = "user" if turn["role"] == "doctor" else "assistant"
             messages.append({"role": role, "content": turn["text"]})
         messages.append({"role": "system", "content": memory_note(session.case, session.revealed, session.details)})
+        if session.closing:
+            messages.append({"role": "system", "content": GOODBYE_NOTE})
         messages.append({"role": "user", "content": question})
         return messages
 
     def respond(self, session: PatientSession, question: str):
         result, usage = self.client.chat_json(
-            self.model, self.messages(session, question), "patient_turn", TURN_SCHEMA, self.temperature)
+            self.model, self.messages(session, question), "patient_turn", TURN_SCHEMA, self.temperature,
+            max_tokens=MAX_TURN_TOKENS)
         return result, usage, self.model
 
     def respond_stream(self, session: PatientSession, question: str, on_text):
         result, usage = self.client.chat_json_stream(
-            self.model, self.messages(session, question), "patient_turn", TURN_SCHEMA, self.temperature, on_text)
+            self.model, self.messages(session, question), "patient_turn", TURN_SCHEMA, self.temperature, on_text,
+            max_tokens=MAX_TURN_TOKENS)
         return result, usage, self.model
 
 

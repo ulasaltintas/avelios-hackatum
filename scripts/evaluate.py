@@ -25,12 +25,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from vip.cases import list_cases, list_personas  # noqa: E402
+from vip.cases import list_cases, list_dataset_cases, list_personas  # noqa: E402
 from vip.config import ROOT, chat_cost, get_settings  # noqa: E402
 from vip.jargon import find_jargon  # noqa: E402
 from vip.openai_api import OpenAIClient  # noqa: E402
 from vip.patient import DOCTOR_QUESTIONS, PatientSession, make_brain  # noqa: E402
-from vip.transcripts import load_pairs  # noqa: E402
+from vip.transcripts import fareez_dir, load_pairs  # noqa: E402
 
 REPORT_DIR = ROOT / "reports"
 
@@ -425,7 +425,11 @@ def pick_sample(transcript_dir: Path, plan: dict | None = None) -> list[Path]:
 
 
 def sample_case(path: Path, cases: dict) -> dict | None:
-    return cases.get("chest_pain_marcus" if path.stem == "CAR0001" else f"gen_{path.stem.lower()}")
+    """The case file for a transcript: the hand-checked one for CAR0001, else the quote-checked dataset
+    case (cases/fareez/<ID>.json), else an older auto-extracted gen_<id> file."""
+    if path.stem == "CAR0001" and "chest_pain_marcus" in cases:
+        return cases["chest_pain_marcus"]
+    return cases.get(path.stem.upper()) or cases.get(f"gen_{path.stem.lower()}")
 
 
 def sample_turns(case: dict, path: Path, max_turns: int) -> list[dict]:
@@ -447,9 +451,9 @@ def null_cells(rows: list[dict]) -> list[str]:
 
 def run_sample(settings, cases: dict, personas: dict, brain, client, max_turns: int, workers: int,
                plan: dict | None = None, only: list[str] | None = None) -> dict:
-    paths = pick_sample(settings.dataset_dir / "Fareez OSCE" / "Clean Transcripts", plan)
+    paths = pick_sample(fareez_dir(settings), plan)
     if only:  # re-check just a few interviews instead of paying for the whole sample again
-        tdir = settings.dataset_dir / "Fareez OSCE" / "Clean Transcripts"
+        tdir = fareez_dir(settings)
         paths = [tdir / f"{i.upper()}.txt" for i in only if (tdir / f"{i.upper()}.txt").is_file()]
     jobs = [(p, sample_case(p, cases)) for p in paths]
     missing = [p.stem for p, c in jobs if c is None]
@@ -575,12 +579,12 @@ def main() -> None:
     settings = get_settings()
     if args.mock:
         settings = replace(settings, api_key="")
-    cases, personas = list_cases(), list_personas()
+    cases, personas = {**list_cases(), **list_dataset_cases()}, list_personas()
     brain = make_brain(settings)
     client = None if settings.mock else OpenAIClient(settings.api_key, settings.base_url)
     plan = SMALL_PLAN if args.small else SAMPLE_PLAN
     if args.list_sample:
-        print(" ".join(p.stem for p in pick_sample(settings.dataset_dir / "Fareez OSCE" / "Clean Transcripts", plan)))
+        print(" ".join(p.stem for p in pick_sample(fareez_dir(settings), plan)))
         return
     if args.rescore:
         saved = json.loads(args.rescore.read_text(encoding="utf-8"))
@@ -607,7 +611,7 @@ def main() -> None:
             "cases": {cid: cases[cid] for cid in SCRIPTS}}
     plan = [(f"core_{cid}", cid, "matter_of_fact", core_turns(cid)) for cid in SCRIPTS]
     plan += [(f"personality_{p}", "asthma_daniel", p, PERSONALITY_TURNS) for p in ("anxious", "chatty", "downplayer")]
-    src = settings.dataset_dir / "Fareez OSCE" / "Clean Transcripts" / "CAR0001.txt"
+    src = fareez_dir(settings) / "CAR0001.txt"
     if src.is_file():
         long_turns = [{"q": p["question"], "kind": "replay",
                        "expect": f"a natural, truthful answer (for reference, the real patient said: {p['answer']})"}

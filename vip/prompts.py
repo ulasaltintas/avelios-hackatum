@@ -33,6 +33,22 @@ TURN_SCHEMA = {
 }
 
 
+# How readily the patient shares (chosen on the setup screen). "realistic" adds nothing to the rules.
+DIFFICULTY = {
+    "gentle": "DIFFICULTY: gentle. You are open and forthcoming: when asked about a topic, share the related "
+              "details from your case.\n",
+    "realistic": "",
+    "challenging": "DIFFICULTY: challenging. Be vague and a little emotional at first. Hold back personal or "
+                   "embarrassing details until the doctor asks specifically or shows empathy. You need a clear "
+                   "reason or some reassurance before agreeing to a test or treatment, but you do agree once "
+                   "you get it.\n",
+}
+# Sent for the patient's last turn when the doctor's message is a goodbye (decided in code: vip/patient.py).
+GOODBYE_NOTE = ("The doctor is ending the consultation now. Reply with a short, natural goodbye in character "
+                "(one sentence, e.g. thanking them), set ending to true, and do not ask anything or bring up "
+                "new symptoms.")
+
+
 def _pronouns(case: dict) -> str:
     gender = str(case["patient"].get("gender", "")).lower()
     return {"female": "she/her (e.g. 'my daughter', 'she')", "male": "he/him (e.g. 'my son', 'he')"}.get(
@@ -115,7 +131,10 @@ RULES
 10. If the doctor clearly ends the consultation (says goodbye, tells you that you can go, wraps up with "take
    care" or "we'll see you"), give a short, natural goodbye in character and set ending to true. Asking
    whether you have any questions, or explaining next steps, is NOT the end: reply normally, ending false.
-
+11. When the doctor suggests a test, treatment, referral or lifestyle change, react in character (a quick
+   question, a worry, a shrug) but AGREE once the doctor gives a reason or reassurance. Never refuse or argue
+   more than once. Your personality changes HOW you agree, not WHETHER you agree.
+{DIFFICULTY.get(difficulty, "")}
 OUTPUT
 Return JSON, in this order: emotion (how you feel saying it), delivery (a short direction for the
 voice actor for THIS reply: tone, pace, volume, a sigh or small laugh, e.g. "sighs first, quiet and a bit
