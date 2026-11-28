@@ -392,7 +392,7 @@ class ServerTests(unittest.TestCase):
             self.assertIsNone(end["feedback"])
             self.assertIn("location", str(end["coverage"]))
             with urllib.request.urlopen(base + "/", timeout=10) as r:
-                self.assertIn(b"Virtual Interview Patient", r.read())
+                self.assertIn(b"Anamnesis", r.read())
             self.assertEqual(404, post(base, "/api/turn", {"session_id": "nope", "text": "hi"})[0])
 
             # a freshly generated patient each time, random personality, goodbye ends the talk

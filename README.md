@@ -6,6 +6,8 @@ Our team's project for the **Avelios** challenge at [HackaTUM 2026](https://hack
 
 **VIP – Virtual Interview Patient:** _give every future doctor a patient to practise on._
 
+Our project: **Anamnesis**, a virtual patient you can talk to at 11 pm: real voice, real personality, and honest feedback on your history taking.
+
 Medical students need to practise history-taking and breaking bad news, but simulated-patient actors are expensive and hard to book. The goal is a virtual patient students can **talk to by voice**, any time.
 
 The patient has:

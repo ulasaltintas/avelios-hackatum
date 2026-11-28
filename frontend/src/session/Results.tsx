@@ -129,6 +129,11 @@ export default function ResultsView({
               })}
             </div>
           </section>
+
+          <p className="px-1 text-xs leading-relaxed text-white/45">
+            Practice feedback written by an AI, not a formal assessment of clinical skills. The patient was simulated
+            and may contain errors.
+          </p>
         </main>
       </div>
     </div>

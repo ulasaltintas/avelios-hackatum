@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Logo from '../Logo'
 import {
   DEFAULT_PREFERENCES,
   PERSONALITIES,
@@ -161,6 +162,11 @@ function Welcome({ onStart }: { onStart: () => void }) {
           <Feature title="Real personalities" text="Two patients with the same illness never feel the same." />
           <Feature title="Facts on request" text="Nothing is handed to you. Ask well, learn more." />
         </div>
+
+        <p className="mt-12 max-w-3xl text-xs leading-relaxed text-white/45">
+          Anamnesis is a training simulation for medical education. Patients are simulated and partly AI-generated, may
+          contain errors, and are not medical advice.
+        </p>
       </main>
     </div>
   )
@@ -203,11 +209,9 @@ function Summary({ prefs }: { prefs: Preferences }) {
 function Wordmark() {
   return (
     <div className="flex items-center gap-2.5">
-      <div className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-mint to-azure text-sm font-black text-navy-950">
-        V
-      </div>
-      <span className="text-lg font-bold tracking-tight">VIP</span>
-      <span className="hidden text-sm text-white/40 sm:inline">Virtual Interview Patient</span>
+      <Logo className="h-9 w-9 drop-shadow-[0_6px_20px_rgb(29_233_182/0.35)]" />
+      <span className="text-lg font-bold tracking-tight">Anamnesis</span>
+      <span className="hidden text-sm text-white/40 sm:inline">History-taking practice</span>
     </div>
   )
 }
