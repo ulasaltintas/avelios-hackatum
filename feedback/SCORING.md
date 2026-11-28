@@ -144,8 +144,8 @@ SEGUE framework does. Emotional cues are not scored separately; empathy (point 9
 | | 12 | Closed the consultation | **Both**: asks "anything else?" **and** says what happens next | once |
 
 **Checks in code** (`_validate`, `score_checklist`):
-- a "yes" (once) with no student turn cited becomes "no", shown as "(Not counted: no example from your
-  questions.)"; a "no" (throughout) with no turn cited becomes "yes";
+- a "yes" (once) with no student turn cited becomes "no", with the comment "No clear example of this was
+  found in your questions." (the model's unsupported comment is dropped);
 - if the model quotes the student but forgets the turn number, the quote is looked up in the student's
   turns and counts as evidence only if it is really there;
 - n/a on point 6 (no vague answer came up) counts as a pass, shown green with "In this conversation, the

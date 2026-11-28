@@ -208,15 +208,25 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
   if (last !== undefined) consultationRows.push(['Length', `${clock(last)} min`])
   panel('Consultation', consultationRows)
 
-  // ---- final diagnosis (highlighted)
+  // ---- final diagnosis (highlighted), with whether the student told the patient the right one
   doc.setFont('helvetica', 'bold')
   doc.setFontSize(12.5)
   const diagnosis: string[] = doc.splitTextToSize(plain(r.diagnosis ? capitalise(r.diagnosis.trim()) : 'Not given for this case'), width - 28)
-  const diagH = 38 + diagnosis.length * 15
+  const check = r.too_short ? null : r.diagnosis_check
+  const said = check?.stated ? `"${capitalise(check.stated)}"` : ''
+  const verdict = check && {
+    correct: { kind: 'yes' as MarkKind, head: 'Your diagnosis was correct', rest: said && ` - you told the patient ${said}` },
+    partly: { kind: 'partly' as MarkKind, head: 'Your diagnosis was partly right', rest: said && ` - you told the patient ${said}` },
+    incorrect: { kind: 'no' as MarkKind, head: 'Your diagnosis was incorrect', rest: said && ` - you told the patient ${said}` },
+    not_stated: { kind: 'na' as MarkKind, head: 'You did not tell the patient a diagnosis', rest: '' },
+  }[check.verdict]
+  const verdictLines = verdict ? linesOf(verdict.head + verdict.rest, width - 48, 10, 'bold') : 0
+  const diagH = 38 + diagnosis.length * 15 + (verdict ? 10 + verdictLines * 13 : 0)
   doc.setFillColor(...PANEL)
   doc.setDrawColor(...TEAL)
   doc.setLineWidth(1.2)
   doc.roundedRect(PAGE.margin, y, width, diagH, 6, 6, 'FD')
+  const boxTop = y
   y += 20
   text('FINAL DIAGNOSIS', PAGE.margin + 14, 8.5, 'bold', TEAL)
   y += 18
@@ -224,7 +234,17 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
   doc.setFontSize(12.5)
   doc.setTextColor(...INK)
   doc.text(diagnosis, PAGE.margin + 14, y, { lineHeightFactor: 1.2 })
-  y += diagH - 38 + 26
+  y += diagnosis.length * 15
+  if (verdict) {
+    y += 8
+    drawMark(doc, verdict.kind, PAGE.margin + 19.5, y - 3.5)
+    doc.setFont('helvetica', 'bold')
+    doc.setFontSize(10)
+    doc.setTextColor(...MARK_COLOR[verdict.kind])
+    const lines: string[] = doc.splitTextToSize(plain(verdict.head + verdict.rest), width - 48)
+    doc.text(lines, PAGE.margin + 32, y, { lineHeightFactor: 1.3 })
+  }
+  y = boxTop + diagH + 26
 
   // ---- transcript
   sectionTitle('Transcript')
@@ -272,11 +292,6 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
       stats.push(['Key points found', `${found} of ${points.length}${partly ? ` (+${partly} partly)` : ''}`])
     }
     if (comm) stats.push(['Communication', `${comm.total.yes} of ${comm.total.applicable} points`])
-    const check = r.diagnosis_check
-    if (check) {
-      const verdict = { correct: 'Correct', partly: 'Partly right', incorrect: 'Incorrect', not_stated: 'Not given' }[check.verdict]
-      stats.push(['Your diagnosis', check.stated ? `${verdict} - you said "${check.stated}"` : verdict])
-    }
     if (stats.length) {
       panel('Summary', stats)
       y += 12
@@ -302,7 +317,7 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
       sectionTitle('Communication (Calgary-Cambridge)', `${comm.total.yes} of ${comm.total.applicable} points`)
       for (const [group, label] of Object.entries(comm.group_labels)) {
         const count = comm.sections[group] ?? { yes: 0, applicable: 0 }
-        room(36)
+        room(80) // the section heading together with at least its first point
         text(label, PAGE.margin, 10.5, 'bold')
         doc.setFont('helvetica', 'normal')
         doc.setFontSize(10)

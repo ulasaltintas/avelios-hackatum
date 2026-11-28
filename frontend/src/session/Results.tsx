@@ -72,7 +72,7 @@ export default function ResultsView({
           {tooShort && <TooShort questions={r.turns} diagnosis={r.diagnosis} />}
 
           {!tooShort && (
-          <div className={`grid gap-3 ${check ? 'sm:grid-cols-2 lg:grid-cols-4' : 'sm:grid-cols-3'}`}>
+          <div className="grid gap-3 sm:grid-cols-3">
             <Stat
               label="Key points found"
               value={keyPoints.length ? `${keyFound}/${keyPoints.length}` : '–'}
@@ -86,8 +86,7 @@ export default function ResultsView({
                 hint="Calgary-Cambridge points"
               />
             )}
-            {check && <YourDiagnosisCard check={check} />}
-            <DiagnosisCard diagnosis={r.diagnosis} />
+            <DiagnosisCard diagnosis={r.diagnosis} check={check} />
           </div>
           )}
 
@@ -261,32 +260,24 @@ const VERDICT: Record<DiagnosisCheck['verdict'], { text: string; mark: MarkKind;
   not_stated: { text: 'Not given', mark: 'na', className: 'text-white/60' },
 }
 
-/** Did the student tell the patient the right diagnosis? Shows what they said, not the answer itself. */
-function YourDiagnosisCard({ check }: { check: DiagnosisCheck }) {
-  const v = VERDICT[check.verdict]
-  return (
-    <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5 backdrop-blur">
-      <p className="text-sm text-white/50">Your diagnosis</p>
-      <p className={`mt-1.5 flex items-center gap-2 text-2xl font-bold ${v.className}`}>
-        <Mark kind={v.mark} />
-        {v.text}
-      </p>
-      <p className="mt-1.5 text-xs text-white/50">
-        {check.stated ? `You told the patient: “${capitalise(check.stated)}”` : 'You did not tell the patient what you think is wrong.'}
-      </p>
-    </div>
-  )
-}
-
-function DiagnosisCard({ diagnosis }: { diagnosis: string | null }) {
+/** The diagnosis, in one card. With a check of what the student told the patient: "Correct" shows the
+ *  diagnosis right away; otherwise the verdict (Incorrect, Partly right, Not given) and a reveal button.
+ *  Without a check (too short, older results): just the reveal button. */
+function DiagnosisCard({ diagnosis, check = null }: { diagnosis: string | null; check?: DiagnosisCheck | null }) {
   const [shown, setShown] = useState(false)
+  const v = check ? VERDICT[check.verdict] : null
+  const answer = diagnosis ? capitalise(diagnosis.trim()) : 'Not given for this case'
   return (
     <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5 backdrop-blur">
       <p className="text-sm text-white/50">Diagnosis</p>
-      {shown ? (
-        <p className="mt-1.5 text-base leading-snug font-semibold text-white">
-          {diagnosis ? capitalise(diagnosis.trim()) : 'Not given for this case'}
+      {v && (
+        <p className={`mt-1.5 flex items-center gap-2 text-2xl font-bold ${v.className}`}>
+          <Mark kind={v.mark} />
+          {v.text}
         </p>
+      )}
+      {check?.verdict === 'correct' || shown ? (
+        <p className="mt-1.5 text-base leading-snug font-semibold text-white">{answer}</p>
       ) : (
         <button
           onClick={() => setShown(true)}

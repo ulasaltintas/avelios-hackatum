@@ -112,7 +112,7 @@ class ChecklistTests(unittest.TestCase):
                        summarises={"rating": "no", "evidence_turns": [3], "comment": "x"})
         result = by_id(evaluate_session(FakeClient(items), "m", HISTORY))
         self.assertEqual("no", result["greets_introduces"]["rating"])
-        self.assertIn("Not counted: no example", result["greets_introduces"]["comment"])
+        self.assertEqual("No clear example of this was found in your questions.", result["greets_introduces"]["comment"])
         self.assertEqual("no", result["timeline"]["rating"])
         self.assertEqual([5], result["empathy"]["evidence_turns"])  # deduplicated, patient turn dropped
         self.assertEqual([], result["summarises"]["evidence_turns"])  # a "no" on a once point cites nothing

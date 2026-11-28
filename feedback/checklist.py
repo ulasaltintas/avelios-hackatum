@@ -33,7 +33,8 @@ ITEMS = [
     ("greets_introduces", "initiating", "Greeted and introduced yourself", "once",
      "Says hello AND gives their name and role (e.g. 'I'm Peter, one of the medical students').", False),
     ("open_question", "initiating", "Opened with an open question", "once",
-     "Asks why the patient came with an open question (e.g. 'What brings you in today?').", False),
+     "Asks why the patient came with an open question (e.g. 'What brings you in today?', 'How can I help?'). "
+     "It still counts if the wording is clumsy or ungrammatical ('what can you help you?').", False),
     ("screens_problems", "initiating", "Asked about other problems", "once",
      "Early on, asks whether anything ELSE is bothering the patient, i.e. other problems (e.g. 'Is there anything "
      "else you'd like to talk about today?'). A question about the same problem ('Anything that makes it worse?') "
@@ -43,8 +44,9 @@ ITEMS = [
     ("timeline", "gathering", "Established the timeline", "once",
      "Asks when the problem started or how it has changed over time.", False),
     ("clarifies", "gathering", "Clarified vague answers", "once",
-     "Follows up a vague patient answer (e.g. 'What do you mean by nothing special?', 'When you say it comes "
-     "and goes, how often?'). A patient answer is VAGUE if it is hedged or unclear ('kinda', 'sort of', 'a "
+     "Follows up a vague patient answer by asking for specifics (e.g. 'What do you mean by nothing special?', "
+     "'When you say it comes and goes, how often?', or after 'it seemed a bit high': 'Do you remember the exact "
+     "reading?'). A patient answer is VAGUE if it is hedged or unclear ('kinda', 'sort of', 'a "
      "bit', 'comes and goes', 'nothing special', 'I guess') or does not answer the question asked. Rephrasing "
      "your own question because the patient didn't understand it does NOT count. Answer n_a ONLY if no patient "
      "answer in the whole conversation was vague.", True),
@@ -53,9 +55,13 @@ ITEMS = [
     ("ideas_concerns", "perspective", "Asked about ideas, concerns or expectations", "once",
      "Asks what the patient thinks is going on, what worries them, or what they hope for.", False),
     ("empathy", "perspective", "Showed empathy", "once",
-     "Names or validates a feeling at least once (e.g. 'that sounds worrying').", False),
+     "Names or validates the patient's feeling at least once (e.g. 'that sounds worrying', 'I can see this is "
+     "scary for you'). Calling the patient's worry 'interesting' or 'cool', or changing the subject, is NOT "
+     "empathy.", False),
     ("respectful", "relationship", "Respectful and non-judgemental", "throughout",
-     "No dismissive or judging remark (e.g. about smoking, drinking or not taking medicines).", False),
+     "No dismissive or judging remark: 'no' if the student judges the patient (e.g. about smoking, drinking or "
+     "not taking medicines) or makes light of their worry (e.g. 'that sounds interesting, super cool' when the "
+     "patient is scared).", False),
     ("summarises", "closing", "Summarised", "once",
      "Repeats the patient's information back to them or restates the patients inquiry and future plan discussed during the meeting (e.g. 'So it started three weeks ago and is worse on the "
      "bike?'). Thanks or 'that's everything' is NOT a summary.", False),
@@ -170,7 +176,7 @@ def _validate(raw: dict, turns: list[dict]) -> dict:
         if rating == "n_a":  # n/a isn't an option here: fall back to the rule's default
             rating = "no" if rule == "once" else "yes"
         if rule == "once" and rating == "yes" and not evidence:
-            rating, comment = "no", f"(Not counted: no example from your questions.) {comment}".strip()
+            rating, comment = "no", "No clear example of this was found in your questions."
         if rule == "throughout" and rating == "no" and not evidence:
             rating, comment = "yes", "No example of this was found in your questions."
         if not comment:  # the model sometimes leaves a "yes" on a throughout point without a comment
