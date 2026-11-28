@@ -128,6 +128,7 @@ class PatientSession:
         if self.ended:
             raise ConsultationEnded("This consultation has ended; start a new patient.")
         self.closing = is_goodbye(question)
+        asked_at = round(time.time() - self.created, 2)  # seconds into the consultation (for feedback/)
         started = time.perf_counter()
         if on_text and hasattr(self.brain, "respond_stream"):
             result, usage, model = self.brain.respond_stream(self, question, on_text)
@@ -147,8 +148,9 @@ class PatientSession:
         added = [d for d in dict.fromkeys(result.get("new_details", [])) if d and d not in self.details]
         self.details += added
 
-        self.history.append({"role": "doctor", "text": question})
-        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly})
+        self.history.append({"role": "doctor", "text": question, "at": asked_at})
+        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly,
+                             "at": round(time.time() - self.created, 2)})
         cost = chat_cost(model, usage)
         self.cost_usd += cost
         return {
