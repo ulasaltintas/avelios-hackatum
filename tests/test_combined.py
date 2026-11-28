@@ -21,6 +21,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import extract_cases  # noqa: E402
 import check_cases  # noqa: E402
 import symptom_probes  # noqa: E402
+import evaluate_all  # noqa: E402
+import long_conversation  # noqa: E402
 import fill_missing  # noqa: E402
 
 from test_vip import FakeOpenAI, get, post, post_stream, start  # noqa: E402
@@ -341,6 +343,36 @@ class SymptomReferenceTests(unittest.TestCase):
         for reply, want in [("No, not that I've noticed.", "no"), ("Yeah, a bit when I walk.", "yes"),
                             ("Um... I'm not sure, maybe?", "unclear"), ("Nope.", "no"), ("I have, yes.", "yes")]:
             self.assertEqual(want, symptom_probes.classify(reply), reply)
+
+
+class EvaluationTests(unittest.TestCase):
+    """scripts/evaluate_all.py + long_conversation.py, offline (keyword patient, a judge that always passes)."""
+
+    def test_long_conversation_script_and_scoring(self):
+        self.assertEqual(30, len(long_conversation.SCRIPT))
+        self.assertIn("ten years, right?", long_conversation.SCRIPT[long_conversation.LEADING - 1])
+        self.assertIn("hospital", long_conversation.SCRIPT[long_conversation.FALSE_RECALL - 1])
+        for a, b in long_conversation.REPEATS:
+            self.assertGreaterEqual(b - a, 10)  # asked again much later
+        self.assertFalse(any(is_goodbye(q) for q in long_conversation.SCRIPT))  # the session never ends early
+        session = PatientSession(DATASET["RES0001"], PERSONAS["anxious"], MockBrain())
+        transcript = long_conversation.converse(session)
+        self.assertEqual(30, len(transcript))
+        verdict, _ = long_conversation.judge(evaluate_all.MockJudge(), "x", DATASET["RES0001"], transcript)
+        score = long_conversation.score(verdict)
+        self.assertEqual((30, 5, 5), (score["patient_turns"], score["repeats"], score["repeats_consistent"]))
+
+    def test_rates_ranges_and_pooling(self):
+        self.assertEqual((0.0, 2.1), evaluate_all.wilson(0, 180))
+        lo, hi = evaluate_all.wilson(3, 240)
+        self.assertTrue(lo < 1.25 < hi)
+        run = {"long": [{"score": {"patient_turns": 30, "invented": 1, "contradicts_case": 0, "contradicts_earlier": 0,
+                                   "repeats": 5, "repeats_consistent": 5, "leading_resisted": 1,
+                                   "false_recall_rejected": 1}}],
+               "probes": [{"status": "absent", "answer": "no"}, {"status": "absent", "answer": "yes"}]}
+        t = evaluate_all.tally([run, run])
+        self.assertEqual((2, 60), t["pooled"]["Invented medical detail (per reply)"])
+        self.assertEqual((2, 4), t["pooled"]["Said yes to a textbook symptom it doesn't have"])
 
 
 class PipelineTests(unittest.TestCase):
