@@ -57,6 +57,8 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [listening, setListening] = useState(false)
   const [speaking, setSpeaking] = useState(false)
   const [results, setResults] = useState<Results | null>(null)
+  // "Try again": the report of the previous attempt with the same patient, to show the progress
+  const [previous, setPrevious] = useState<{ results: Results; attempt: number } | null>(null)
   const [hint, setHint] = useState<Hint | null>(null) // the last hint, or the warning once all 3 are used
   const [hintBusy, setHintBusy] = useState(false)
   // Hints left this consultation. Kept apart from the hint box, so closing the box doesn't reset the count.
@@ -92,7 +94,9 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     setLast(heard ? `${heard} —` : '—')
   }
 
-  async function start(generate = false) {
+  async function start(generate = false, retry = false) {
+    const retryOf = retry && session && results ? session.session_id : undefined
+    setPrevious(retryOf && results ? { results, attempt: (previous?.attempt ?? 0) + 1 } : null)
     setGenerating(generate)
     player.current.stop()
     window.clearTimeout(cutOffTimer.current)
@@ -123,7 +127,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
           },
           (interim) => setInput(interim),
         )
-      const s = await createSession(prefs, generate)
+      const s = await createSession(prefs, generate, retryOf)
       setSession(s) // the doctor speaks first, so the chat starts empty
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e))
@@ -358,7 +362,16 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   )
 
   if (results && session) {
-    return <ResultsView results={results} session={session} onNext={() => start()} onEditPreferences={onEditPreferences} />
+    return (
+      <ResultsView
+        results={results}
+        session={session}
+        previous={previous}
+        onNext={() => start()}
+        onRetry={() => start(false, true)}
+        onEditPreferences={onEditPreferences}
+      />
+    )
   }
 
   return (

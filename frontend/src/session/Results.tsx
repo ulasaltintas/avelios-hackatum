@@ -9,12 +9,16 @@ import { downloadTranscriptPdf, uniqueQuote } from './transcriptPdf'
 export default function ResultsView({
   results: r,
   session,
+  previous = null,
   onNext,
+  onRetry,
   onEditPreferences,
 }: {
   results: Results
   session: SessionInfo
+  previous?: { results: Results; attempt: number } | null // the last attempt with this patient ("Try again")
   onNext: () => void
+  onRetry: () => void
   onEditPreferences: () => void
 }) {
   const c = r.coverage
@@ -38,6 +42,7 @@ export default function ResultsView({
               {p.name}, {p.age_text ?? `${p.age} years`}
             </h1>
             <p className="mt-1 text-sm text-white/55">
+              {previous && <span className="font-semibold text-mint">Attempt {previous.attempt + 1} · </span>}
               {r.turns} questions · {session.persona.label} patient
             </p>
           </div>
@@ -54,6 +59,12 @@ export default function ResultsView({
               </button>
             )}
             <button
+              onClick={onRetry}
+              className="rounded-full border border-mint/50 px-5 py-2 text-sm font-semibold text-mint transition hover:bg-mint/10"
+            >
+              Try again with {p.name.split(' ')[0]}
+            </button>
+            <button
               onClick={onNext}
               className="rounded-full bg-mint px-6 py-2.5 text-sm font-semibold text-navy-950 transition hover:bg-mint-soft"
             >
@@ -69,6 +80,9 @@ export default function ResultsView({
         </header>
 
         <main className="animate-rise mt-6 space-y-5">
+          {previous && !tooShort && !previous.results.too_short && (
+            <Progress before={previous.results} now={r} attempt={previous.attempt + 1} />
+          )}
           {tooShort && <TooShort questions={r.turns} diagnosis={r.diagnosis} />}
 
           {!tooShort && (
@@ -97,7 +111,7 @@ export default function ResultsView({
           {!tooShort && f && (
             <div className="grid gap-3 sm:grid-cols-2">
               <Points title="What went well" items={f.strengths} good />
-              <Points title="What to improve" items={f.improvements} good={false} />
+              <Points title="What to improve" items={f.improvements} good={false} examples={f.try_saying} />
             </div>
           )}
 
@@ -293,20 +307,93 @@ function DiagnosisCard({ diagnosis, check = null }: { diagnosis: string | null; 
   )
 }
 
-function Points({ title, items, good }: { title: string; items: string[]; good: boolean }) {
+function Points({ title, items, good, examples = [] }: { title: string; items: string[]; good: boolean; examples?: string[] }) {
   if (!items.length) return null
   return (
     <div className="rounded-2xl border border-white/10 bg-navy-800/50 p-5">
       <h3 className={`font-semibold ${good ? 'text-mint' : 'text-rose'}`}>{title}</h3>
       <ul className="mt-3 space-y-2.5 text-sm text-white/80">
-        {items.map((item) => (
+        {items.map((item, i) => (
           <li key={item} className="flex gap-3">
             <Mark kind={good ? 'found' : 'missedKey'} />
-            <span>{item}</span>
+            <div className="min-w-0 flex-1">
+              <span>{item}</span>
+              {examples[i] && <TrySaying text={examples[i]} />}
+            </div>
           </li>
         ))}
       </ul>
     </div>
+  )
+}
+
+// An example of how it could sound: the exact words the student could say next time.
+function TrySaying({ text }: { text: string }) {
+  return (
+    <div className="mt-2 rounded-xl border border-mint/20 bg-mint/5 px-3 py-2">
+      <p className="text-white/85">
+        <span className="mr-1 text-xs font-semibold tracking-wide text-mint uppercase">Try saying</span>
+        <span className="italic">“{text}”</span>
+      </p>
+    </div>
+  )
+}
+
+// "Try again": what changed since the last attempt with this patient.
+function Progress({ before, now, attempt }: { before: Results; now: Results; attempt: number }) {
+  const kp = (r: Results) => r.coverage.key_points ?? []
+  const found = (r: Results) => kp(r).filter((k) => k.status === 'covered').length
+  const comm = (r: Results) => (r.communication?.total ? r.communication : null)
+  const verdict: Record<string, string> = { correct: 'Correct', partly: 'Partly right', incorrect: 'Incorrect', not_stated: 'Not given' }
+  const dx = (r: Results) => (r.diagnosis_check ? verdict[r.diagnosis_check.verdict] : null)
+  const was = new Map((comm(before)?.checklist ?? []).map((c) => [c.id, c.rating]))
+  const fixed = (comm(now)?.checklist ?? []).filter((c) => was.get(c.id) === 'no' && c.rating === 'yes')
+  const slipped = (comm(now)?.checklist ?? []).filter((c) => was.get(c.id) === 'yes' && c.rating === 'no')
+  const wasFound = new Set(kp(before).filter((k) => k.status === 'covered').map((k) => k.label))
+  const newlyFound = kp(now).filter((k) => k.status === 'covered' && !wasFound.has(k.label))
+  const rows: { label: string; from: string; to: string; delta: number }[] = []
+  const cb = comm(before), cn = comm(now)
+  if (cb && cn) rows.push({ label: 'Communication', from: `${cb.total.yes}/${cb.total.applicable}`, to: `${cn.total.yes}/${cn.total.applicable}`, delta: cn.total.yes - cb.total.yes })
+  if (kp(now).length) rows.push({ label: 'Key points', from: `${found(before)}/${kp(before).length}`, to: `${found(now)}/${kp(now).length}`, delta: found(now) - found(before) })
+  const db = dx(before), dn = dx(now)
+  const rank = (v: string | null) => ['Not given', 'Incorrect', 'Partly right', 'Correct'].indexOf(v ?? '')
+  if (db && dn) rows.push({ label: 'Diagnosis', from: db, to: dn, delta: rank(dn) - rank(db) })
+  const tone = (d: number) => (d > 0 ? 'text-mint' : d < 0 ? 'text-rose' : 'text-white/50')
+  return (
+    <section className="rounded-2xl border border-mint/30 bg-mint/[0.06] p-5">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="text-lg font-semibold">Your progress</h2>
+        <span className="text-sm text-white/55">Attempt {attempt - 1} → attempt {attempt}</span>
+      </div>
+      <div className="mt-3 grid gap-3 sm:grid-cols-3">
+        {rows.map((row) => (
+          <div key={row.label} className="rounded-xl bg-navy-900/50 px-4 py-3">
+            <p className="text-xs text-white/55">{row.label}</p>
+            <p className="mt-1 text-lg font-semibold">
+              <span className="text-white/45">{row.from}</span>
+              <span className="mx-2 text-white/35">→</span>
+              <span className={tone(row.delta)}>{row.to}</span>
+              {row.delta !== 0 && row.label !== 'Diagnosis' && (
+                <span className={`ml-2 text-sm ${tone(row.delta)}`}>{row.delta > 0 ? `+${row.delta}` : row.delta}</span>
+              )}
+            </p>
+          </div>
+        ))}
+      </div>
+      {(fixed.length > 0 || newlyFound.length > 0 || slipped.length > 0) && (
+        <ul className="mt-4 space-y-1.5 text-sm">
+          {fixed.map((c) => (
+            <li key={c.id} className="flex gap-2.5"><Mark kind="found" /><span><span className="text-white/90">{c.label}</span> <span className="text-white/45">· done this time</span></span></li>
+          ))}
+          {newlyFound.map((k) => (
+            <li key={k.label} className="flex gap-2.5"><Mark kind="found" /><span><span className="text-white/90">{k.label}</span> <span className="text-white/45">· found this time</span></span></li>
+          ))}
+          {slipped.map((c) => (
+            <li key={c.id} className="flex gap-2.5"><Mark kind="missedKey" /><span><span className="text-white/90">{c.label}</span> <span className="text-white/45">· done last time, missed now</span></span></li>
+          ))}
+        </ul>
+      )}
+    </section>
   )
 }
 
