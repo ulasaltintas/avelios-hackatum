@@ -1,0 +1,155 @@
+{
+  "case_id": "RES0183",
+  "source_transcript": "data/fareez/transcripts/RES0183.txt",
+  "dropped_facts": [
+    "stridor",
+    "no_runny_nose",
+    "no_abdominal_pain",
+    "no_diarrhea",
+    "no_constipation",
+    "no_blood_in_stool",
+    "no_skin_rashes",
+    "no_muscle_aches",
+    "no_nausea",
+    "no_vomiting",
+    "no_hospitalizations",
+    "immunizations_up_to_date",
+    "no_family_illness",
+    "no_recent_travel",
+    "no_smoking_in_home",
+    "no_pregnancy_complications",
+    "milestones_met",
+    "no_vision_hearing_concerns",
+    "normal_growth",
+    "no_family_conditions",
+    "no_asthma_family_history"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "croup",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "child",
+    "age": "5 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "Hi there, I brought in my child because he's had this cough that sounds like a barking cough.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started two days ago.",
+      "lay": "It started about two days ago.",
+      "source_quote": "It started about two days ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is described as barking and dry.",
+      "lay": "It sounds pretty dry, yeah.",
+      "source_quote": "It sounds pretty dry, yeah."
+    },
+    {
+      "id": "cough_time",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs mostly at night but also throughout the day.",
+      "lay": "Mostly at night, but also it happens throughout the day.",
+      "source_quote": "mostly at night, but also it happens throughout the day."
+    },
+    {
+      "id": "wheezing_inhalation",
+      "category": "presenting complaint",
+      "clinical": "Wheezing noted during inhalation.",
+      "lay": "It's more when he inhales that I hear it.",
+      "source_quote": "It's more when he inhales that I hear it."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever recorded at 38.7 degrees Celsius yesterday.",
+      "lay": "He has had a fever. Actually it was 38.7 yesterday.",
+      "source_quote": "he has had a fever. Actually it was 38.7 yesterday."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite decreased but still eating.",
+      "lay": "Not as great as it usually is, but he's still eating.",
+      "source_quote": "Not as great as it usually is, but he's still eating."
+    },
+    {
+      "id": "mood_changes",
+      "category": "presenting complaint",
+      "clinical": "Increased fussiness noted.",
+      "lay": "He's been a little bit more fussy than usual.",
+      "source_quote": "he's been a little bit more fussy than usual."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No shortness of breath or difficulty breathing.",
+      "source_quote": "Uh, no shortness of breath or difficulty breathing."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No sore throat.",
+      "source_quote": "No sore throat."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge reported.",
+      "lay": "I haven't noticed anything like that.",
+      "source_quote": "Uhm, no, I haven't noticed anything like that."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "past medical history",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "Uh, no, he's been a pretty healthy child.",
+      "source_quote": "Uh, no, he's been a pretty healthy child."
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Allergic to penicillin with rash as reaction.",
+      "lay": "I think he's allergic to penicillin.",
+      "source_quote": "Uh, I think he's allergic to penicillin."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Lives with both parents and an older sister.",
+      "lay": "He lives with his, both his parents and his older sister.",
+      "source_quote": "Ah, he lives with his, both his parents and his older sister."
+    },
+    {
+      "id": "no_abuse_concerns",
+      "category": "social history",
+      "clinical": "No concerns for abuse or violence in the home.",
+      "lay": "Oh no, no.",
+      "source_quote": "Oh no, no."
+    },
+    {
+      "id": "primary_caregiver_mother",
+      "category": "social history",
+      "clinical": "Primary caregiver is the mother.",
+      "lay": "It's usually his, his mom, yeah.",
+      "source_quote": "Uhm, it's usually his, his mom, yeah."
+    },
+    {
+      "id": "vaginal_delivery",
+      "category": "past medical history",
+      "clinical": "Delivery was vaginal with no complications.",
+      "lay": "It was vaginal and no, no no complications.",
+      "source_quote": "It was vaginal and no, no no complications."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

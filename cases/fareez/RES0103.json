@@ -1,0 +1,230 @@
+{
+  "case_id": "RES0103",
+  "source_transcript": "data/fareez/transcripts/RES0103.txt",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "2 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "My daughter has been complaining about a runny nose and sneezing a lot.",
+  "facts": [
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose symptoms.",
+      "lay": "The runny nose started first.",
+      "source_quote": "I think the runny nose is what, what started first."
+    },
+    {
+      "id": "sneezing_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sneezing symptoms.",
+      "lay": "The sneezing probably started the same day or the next day.",
+      "source_quote": "Surely after that probably maybe the same day or or the next day."
+    },
+    {
+      "id": "dry_cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of dry cough symptoms.",
+      "lay": "She did start to cough actually after that.",
+      "source_quote": "Yeah, so she she did start to cough actually after that."
+    },
+    {
+      "id": "dry_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of dry cough symptoms.",
+      "lay": "The cough has been there for the last maybe two to three days.",
+      "source_quote": "so that the cough has been there for the last, for the last maybe two to three days."
+    },
+    {
+      "id": "dry_cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough."
+    },
+    {
+      "id": "symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of overall symptoms.",
+      "lay": "The symptoms started three or four days ago.",
+      "source_quote": "I think the symptoms maybe started three or four days ago."
+    },
+    {
+      "id": "symptoms_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of symptoms.",
+      "lay": "Her symptoms are at their worst right now.",
+      "source_quote": "I think now yeah, her symptoms are at her, at the worst right now."
+    },
+    {
+      "id": "constant_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Nature of symptoms (constant or intermittent).",
+      "lay": "They've been pretty constant.",
+      "source_quote": "They've been pretty constant."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "She did feel a bit warm to touch.",
+      "source_quote": "she did feel a bit warm to touch and has looked a bit flushed in her face."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability.",
+      "lay": "She's been a bit more irritable.",
+      "source_quote": "she's been a, maybe a bit more, maybe a bit more tired and and a bit more irritable."
+    },
+    {
+      "id": "tiredness",
+      "category": "presenting complaint",
+      "clinical": "Increased tiredness.",
+      "lay": "She's been a bit more tired.",
+      "source_quote": "she's been a, maybe a bit more, maybe a bit more tired."
+    },
+    {
+      "id": "missed_school",
+      "category": "presenting complaint",
+      "clinical": "Missed school due to illness.",
+      "lay": "She missed school today but went yesterday.",
+      "source_quote": "She, she missed school today but went yesterday."
+    },
+    {
+      "id": "no_coughing_up_material",
+      "category": "negatives",
+      "clinical": "Absence of coughing up green or yellow material or blood.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever, chills, shortness of breath.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches, nausea, or vomiting.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "negatives",
+      "clinical": "Normal bowel movements.",
+      "lay": "No, that's been normal.",
+      "source_quote": "No, that's been normal."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "Absence of urinary problems.",
+      "lay": "No, she had a urinary tract infection when she was like little but hasn't had any since.",
+      "source_quote": "No, she had a urinary tract infection when she was like little but hasn't had any since."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of known allergies.",
+      "lay": "Not that I'm aware of.",
+      "source_quote": "Not that I'm aware of."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "Absence of current medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "Absence of past hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_developmental_issues",
+      "category": "negatives",
+      "clinical": "No developmental issues reported.",
+      "lay": "No, there hasn't been any concerns.",
+      "source_quote": "No, there hasn't been any concerns."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "They are, yeah.",
+      "source_quote": "They are, yeah."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, we've been at home.",
+      "source_quote": "No, we've been at home."
+    },
+    {
+      "id": "no_exposure_to_allergens",
+      "category": "negatives",
+      "clinical": "No exposure to allergens or irritants.",
+      "lay": "No, I can't think of anything like that.",
+      "source_quote": "No, I can't think of anything like that."
+    },
+    {
+      "id": "no_pets",
+      "category": "negatives",
+      "clinical": "No pets in the home.",
+      "lay": "We don't have any pets at home.",
+      "source_quote": "We don't have any pets at Home."
+    },
+    {
+      "id": "father_smokes",
+      "category": "social history",
+      "clinical": "Father smokes half a pack a day.",
+      "lay": "My husband does smoke, but he smokes outside usually.",
+      "source_quote": "my husband does smoke, but uh, I mean he smokes outside usually and and he smokes, I don't know, maybe a half a pack a day."
+    },
+    {
+      "id": "mother_high_cholesterol",
+      "category": "family history",
+      "clinical": "Mother has a history of high cholesterol.",
+      "lay": "I have high cholesterol.",
+      "source_quote": "Uhm, I I have high cholesterol but, and ah, and I'm taking a, a medication for it, but no, nothing else."
+    },
+    {
+      "id": "no_pregnancy_complications",
+      "category": "past medical history",
+      "clinical": "No complications during pregnancy or delivery.",
+      "lay": "No, it was a vaginal delivery at 38 weeks and she was a normal weight.",
+      "source_quote": "No, it was a vaginal delivery at 38 weeks and she was a normal weight."
+    },
+    {
+      "id": "normal_weight_at_birth",
+      "category": "past medical history",
+      "clinical": "Normal weight at birth.",
+      "lay": "She was a normal weight.",
+      "source_quote": "she was a normal weight."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

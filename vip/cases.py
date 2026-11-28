@@ -1,18 +1,27 @@
 """Loading and validating case files and personalities.
 
 Case format (same as the text-prototype branch, plus optional fields):
-  case_id, diagnosis, patient{name, age, gender, occupation}, opening_line,
-  facts[{id, category, clinical, lay, importance?, keywords?}],
-  source?, source_transcript?, reviewed?
+  case_id, diagnosis, patient{name, age, gender, occupation?}, opening_line,
+  facts[{id, category, clinical, lay, importance?, keywords?, source_quote?, generated?}],
+  source?, source_transcript?, reviewed?, speaker?, specialty?, generated?
+
+Dataset cases (cases/fareez|primock57|agentclinic, from scripts/extract_cases.py) store age as text
+("52 years", "3 months") and may name a carer as the speaker ("mother of the patient");
+normalize_dataset_case() turns them into the format above when they are loaded.
 """
 from __future__ import annotations
 
 import json
 from pathlib import Path
 
+import re
+
 from .config import ROOT
 
 CASE_DIRS = [ROOT / "cases", ROOT / "cases" / "generated"]
+# Real-interview cases, one folder per dataset (see scripts/extract_cases.py).
+DATASETS = ["fareez", "primock57", "agentclinic"]
+DATASET_DIRS = [ROOT / "cases" / d for d in DATASETS]
 PERSONA_DIR = ROOT / "personas"
 
 CATEGORIES = [
@@ -40,9 +49,11 @@ def validate_case(case: dict) -> list[str]:
     if not isinstance(patient, dict):
         errors.append("patient must be an object")
         patient = {}
-    for key in ("name", "gender", "occupation"):
+    for key in ("name", "gender"):
         if not isinstance(patient.get(key), str) or not patient.get(key, "").strip():
             errors.append(f"patient missing '{key}'")
+    if patient.get("occupation") is not None and not isinstance(patient.get("occupation"), str):
+        errors.append("patient.occupation must be text")  # may be empty: babies, unknown jobs
     if not isinstance(patient.get("age"), int) or isinstance(patient.get("age"), bool):
         errors.append("patient.age must be a whole number")
     if "opening_line" in case and (not isinstance(case["opening_line"], str) or not case["opening_line"].strip()):
@@ -103,6 +114,70 @@ def list_cases(dirs: list[Path] = CASE_DIRS) -> dict[str, dict]:
     return cases
 
 
+# Dataset "specialty" ids (as tagged by extract_cases.py) -> areas of medicine on the setup screen
+# (vip/generator.py SPECIALTIES). Fareez cases have no tag: their id prefix says it (RES0001).
+SPECIALTY_MAP = {"respiratory": "respiratory", "cardiology": "cardiovascular", "gastro": "gastrointestinal",
+                 "msk": "musculoskeletal", "neurology": "neurological", "psychiatry": "mental_health",
+                 "endocrine": "endocrine", "infectious": "infection_ent"}
+PREFIX_SPECIALTY = {"RES": "respiratory", "CAR": "cardiovascular", "GAS": "gastrointestinal",
+                    "MSK": "musculoskeletal"}
+
+
+def age_years(age) -> int | None:
+    """52 -> 52, "52 years" / "almost 75 years" -> 52 / 75, "3 months" -> 0, unknown -> None."""
+    if isinstance(age, int) and not isinstance(age, bool):
+        return age
+    m = re.search(r"(\d+)", str(age or ""))
+    if not m:
+        return None
+    return 0 if re.search(r"month|week|day", str(age), re.IGNORECASE) else int(m.group(1))
+
+
+def is_carer(case: dict) -> bool:
+    """Does a parent or carer answer for the patient (e.g. a baby's mother)?"""
+    return str(case.get("speaker", "patient")).strip().lower() != "patient"
+
+
+def age_label(patient: dict) -> str:
+    """'52-year-old' or, for text ages, '3 months old'."""
+    text = patient.get("age_text")
+    return f"{text} old" if text else f"{patient['age']}-year-old"
+
+
+def normalize_dataset_case(case: dict, dataset: str) -> dict:
+    """Make an extracted dataset case match the format above (whole-number age, area of medicine)."""
+    p = case.setdefault("patient", {})
+    if not isinstance(p.get("age"), int) or isinstance(p.get("age"), bool):
+        text = str(p.get("age") or "").strip()
+        p["age"] = age_years(text)
+        # Keep the words only where a plain number would lose meaning ("3 months", "almost 75 years").
+        if text and not re.fullmatch(r"\d+(\s*(years?|yrs?)(\s*old)?)?", text, re.IGNORECASE):
+            p["age_text"] = text
+    p["occupation"] = p.get("occupation") or ""
+    tag = case.get("specialty")
+    case["specialty"] = SPECIALTY_MAP.get(tag) or PREFIX_SPECIALTY.get(case.get("case_id", "")[:3])
+    case.setdefault("opening_line", "Hi, doctor.")  # unused (the doctor speaks first) but required
+    case["_dataset"] = dataset
+    return case
+
+
+def list_dataset_cases(dirs: list[Path] = DATASET_DIRS) -> dict[str, dict]:
+    """The real-interview cases, ready to use. A broken file is skipped, never fatal."""
+    cases = {}
+    for directory in dirs:
+        for path in sorted(Path(directory).glob("*.json")):
+            try:
+                case = normalize_dataset_case(json.loads(path.read_text(encoding="utf-8")), Path(directory).name)
+                errors = validate_case(case)
+                if errors:
+                    raise CaseError("; ".join(errors))
+            except (CaseError, ValueError, OSError) as err:
+                print(f"Skipping case file {path.name}: {err}")
+                continue
+            cases[case["case_id"]] = case
+    return cases
+
+
 def list_personas(directory: Path = PERSONA_DIR) -> dict[str, dict]:
     return {p["persona_id"]: p for p in (load_persona(path) for path in sorted(Path(directory).glob("*.json")))}
 
@@ -112,7 +187,7 @@ def case_summary(case: dict) -> dict:
     p = case["patient"]
     return {
         "case_id": case["case_id"],
-        "label": f"{p['name']}, {p['age']}, {p['gender']}",
+        "label": f"{p['name']}, {p.get('age_text') or p['age']}, {p['gender']}",
         "occupation": p["occupation"],
         "generated": case.get("_generated", False),
         "reviewed": case.get("reviewed", not case.get("_generated", False)),

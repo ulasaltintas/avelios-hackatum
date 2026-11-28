@@ -1,0 +1,212 @@
+{
+  "case_id": "RES0140",
+  "source_transcript": "data/fareez/transcripts/RES0140.txt",
+  "dropped_facts": [
+    "smoking_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pulmonary embolism",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "52",
+    "gender": "null",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "Hi, I just had this sudden shortness of breath and chest pain.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of dyspnea.",
+      "lay": "This morning after I woke up, I had this sudden shortness of breath.",
+      "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of chest pain associated with deep breathing.",
+      "lay": "Each time I take a deep breath I'm getting this chest pain.",
+      "source_quote": "this sudden shortness of breath and like each time I take a deep breath I'm getting this chest pain."
+    },
+    {
+      "id": "chest_pain_trigger",
+      "category": "presenting complaint",
+      "clinical": "Chest pain occurs primarily with deep breathing.",
+      "lay": "Mainly it's during that time.",
+      "source_quote": "Yeah, mainly it's during that time."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no. No, nothing like that."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no. No, nothing like that."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no. No, nothing like that."
+    },
+    {
+      "id": "no_congestion",
+      "category": "negatives",
+      "clinical": "No nasal congestion reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no. No, nothing like that."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no. No, nothing like that."
+    },
+    {
+      "id": "no_bowel_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "calf_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right calf for several days.",
+      "lay": "I did notice last night and for the last few days that my right calf feels painful.",
+      "source_quote": "Um, I did notice last, last night and for the last few days that my right calf like, just feels um, painful."
+    },
+    {
+      "id": "calf_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling noted in the right calf.",
+      "lay": "It seems a bit more swollen.",
+      "source_quote": "and it seems a bit more swollen."
+    },
+    {
+      "id": "recent_hospitalization",
+      "category": "past medical history",
+      "clinical": "Recent hospitalization following hip surgery.",
+      "lay": "I was just discharged from the hospital last week after a hip surgery.",
+      "source_quote": "I was, I was just discharged from the hospital um, last week after a hip surgery."
+    },
+    {
+      "id": "difficulty_moving_after_surgery",
+      "category": "past medical history",
+      "clinical": "Difficulty moving after hip surgery.",
+      "lay": "It's been quite hard.",
+      "source_quote": "but it's been quite hard."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "Yes, I have high blood pressure.",
+      "source_quote": "Yes, I have uh, high blood pressure."
+    },
+    {
+      "id": "varicose_veins",
+      "category": "past medical history",
+      "clinical": "History of varicose veins.",
+      "lay": "I also have this thing like, like varicose veins.",
+      "source_quote": "and um, I also have this thing like, like varicose veins."
+    },
+    {
+      "id": "lisinopril",
+      "category": "medication",
+      "clinical": "Patient takes lisinopril for hypertension.",
+      "lay": "I take this medication called um, lisinopril.",
+      "source_quote": "I, I take this medication called um, lisinopril."
+    },
+    {
+      "id": "no_new_medications",
+      "category": "negatives",
+      "clinical": "No new medications started after hospitalization.",
+      "lay": "Um, no, they gave me like some pain medications.",
+      "source_quote": "Um, no, they gave me like some pain medications I seem to, uh, um I got hydromorphone medication."
+    },
+    {
+      "id": "tylenol_use",
+      "category": "medication",
+      "clinical": "Patient uses Tylenol for pain management.",
+      "lay": "I've been trying to stay away from it though, just taking Tylenol instead.",
+      "source_quote": "I've been trying to stay away from it though, just taking Tylenol instead."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies.",
+      "lay": "Uh, no allergies.",
+      "source_quote": "Uh, no allergies."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "Yeah, right now I live alone in an apartment.",
+      "source_quote": "Yeah, right now I live alone in an apartment."
+    },
+    {
+      "id": "nurse_support",
+      "category": "social history",
+      "clinical": "Patient has nursing support at home.",
+      "lay": "Yeah, I do have a nurse coming in, like every, everyday.",
+      "source_quote": "Yeah, I do have a nurse coming in, like every, everyday."
+    },
+    {
+      "id": "no_recent_exposures",
+      "category": "negatives",
+      "clinical": "No recent exposures to COVID-19.",
+      "lay": "No, I've been just at home, just the nurse.",
+      "source_quote": "No, I've been just at home, just the nurse."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit after having children.",
+      "lay": "I used to smoke in my 20s and 30s, but then I stopped when I had kids.",
+      "source_quote": "I used to smoke in, probably in my 20s and 30s, but then I stopped when I had kids and stuff."
+    },
+    {
+      "id": "smoking_amount",
+      "category": "social history",
+      "clinical": "Smoked half a pack a day.",
+      "lay": "Probably like, like half a pack a day.",
+      "source_quote": "probably like, like half a pack a day."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "Yeah, probably a glass, once or twice every couple days.",
+      "source_quote": "Um, yeah, probably uh, a glass, once or twice um, every couple days."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

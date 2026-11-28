@@ -1,0 +1,349 @@
+{
+  "case_id": "RES0131",
+  "source_transcript": "data/fareez/transcripts/RES0131.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this cough that started three days ago.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started three days ago.",
+      "lay": "I've had this cough that started three days ago.",
+      "source_quote": "I've had this cough that started um, three days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for three days.",
+      "lay": "It's been happening more often since it started.",
+      "source_quote": "It's just been happening more often."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's, it's dry."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened since onset.",
+      "lay": "I think it's gotten a little bit worse since it started.",
+      "source_quote": "It's just been happening more often."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started two days ago.",
+      "lay": "That's been more in the last two days.",
+      "source_quote": "That's been more in the last two days."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present for two days.",
+      "lay": "It's been there for the past couple of days.",
+      "source_quote": "These past couple of days, yeah, it's kind of, it, it's been there."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache rated 4 out of 10 in severity.",
+      "lay": "I would rate it a 4.",
+      "source_quote": "A 4."
+    },
+    {
+      "id": "muscle_ache_onset",
+      "category": "presenting complaint",
+      "clinical": "Muscle ache started two to three days ago.",
+      "lay": "It's been there for about two or three days.",
+      "source_quote": "Yeah, it's been there for about two, yeah about two or three days."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling fatigued.",
+      "lay": "I've been feeling really fatigued.",
+      "source_quote": "I wake up in the morning and I've been feeling like really fatigued and achy."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a sore throat.",
+      "lay": "I have had a little bit of a sore throat as well.",
+      "source_quote": "I have had a little bit of a sore throat as well."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Sore throat is mild and worse in the morning.",
+      "lay": "It's kind of worse in the morning and it's not so bad later on.",
+      "source_quote": "It's kind of worse in the morning and it's not so bad later on."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences slight shortness of breath after coughing fits.",
+      "lay": "A little bit after, if I have like a coughing fit that's bad enough.",
+      "source_quote": "Uh, a little bit after, um, if I have like a coughing fit that's bad enough."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No, I haven't felt like that.",
+      "source_quote": "No, I haven't felt like that."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No confirmed fever, but patient felt hot.",
+      "lay": "I didn't check my temperature.",
+      "source_quote": "I didn't check my temperature."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "My weight's been pretty stable.",
+      "source_quote": "No, I've been, my weight's been pretty stable."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "I haven't noticed any rashes.",
+      "source_quote": "No, I haven't noticed any rashes."
+    },
+    {
+      "id": "no_changes_hearing_vision",
+      "category": "negatives",
+      "clinical": "No changes in hearing or vision reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "I've been regular.",
+      "source_quote": "No, I've been uh, regular."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope, I haven't had anything like that.",
+      "source_quote": "Nope, I haven't had anything like that."
+    },
+    {
+      "id": "no_changes_urine",
+      "category": "negatives",
+      "clinical": "No changes in urine reported.",
+      "lay": "Everything's been normal.",
+      "source_quote": "So yeah, everything's been normal."
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma.",
+      "lay": "I have asthma.",
+      "source_quote": "Uh, I have asthma, which I will like, asthma and allergies."
+    },
+    {
+      "id": "asthma_medication",
+      "category": "medication",
+      "clinical": "Patient uses Ventolin for asthma.",
+      "lay": "I just use Ventolin for that.",
+      "source_quote": "I'll use um, just Ventolin for that every like once in awhile."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No, well I, I've had my, my wisdom teeth taken out.",
+      "source_quote": "No, well I, I've had my, my wisdom teeth taken out."
+    },
+    {
+      "id": "tonsillectomy",
+      "category": "past medical history",
+      "clinical": "Patient had tonsils removed at age 12.",
+      "lay": "I had my tonsils out as well when I was 12.",
+      "source_quote": "I had my tonsils out as well when I was 12."
+    },
+    {
+      "id": "birth_control",
+      "category": "medication",
+      "clinical": "Patient is on birth control.",
+      "lay": "I currently take birth control.",
+      "source_quote": "Yeah I, I currently, I think a birth control."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I am, yeah. I get the flu shot every year.",
+      "source_quote": "I am, yeah. I get the flu shot every year."
+    },
+    {
+      "id": "cat_allergy",
+      "category": "allergies",
+      "clinical": "Patient is allergic to cats.",
+      "lay": "I'm allergic to cats.",
+      "source_quote": "Uh yeah, to cats."
+    },
+    {
+      "id": "environmental_allergy",
+      "category": "allergies",
+      "clinical": "Patient has environmental allergies.",
+      "lay": "I think environmental triggers.",
+      "source_quote": "like, I think environmental triggers."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No medication allergies reported.",
+      "lay": "No medicines.",
+      "source_quote": "No medicines."
+    },
+    {
+      "id": "family_history_stroke",
+      "category": "family history",
+      "clinical": "Family history of stroke in grandfather.",
+      "lay": "My grandfather had a stroke when he was in his 70s.",
+      "source_quote": "Um, my grandfather had, had a stroke when he was in his 70s."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No, I don't use anything like that.",
+      "source_quote": "No, I don't use anything like that."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "Sometimes, I'll have a cocktail on the weekend.",
+      "source_quote": "Yeah, sometimes, I'll have a or maybe a cocktail on the weekend."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Patient is sexually active with boyfriend.",
+      "lay": "I am, yeah with my boyfriend.",
+      "source_quote": "I am, yeah with uh, with my boyfriend."
+    },
+    {
+      "id": "condom_use",
+      "category": "social history",
+      "clinical": "Patient uses condoms for protection.",
+      "lay": "We use condoms as well.",
+      "source_quote": "we use uh, condoms as well."
+    },
+    {
+      "id": "relationship_duration",
+      "category": "social history",
+      "clinical": "Patient has been in a relationship for six months.",
+      "lay": "We've been together for six months.",
+      "source_quote": "Um, uh six months."
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts reported.",
+      "lay": "Not that I'm aware of.",
+      "source_quote": "Um, not that I'm aware of."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Nope, just been doing online classes.",
+      "source_quote": "Nope, just been um, going to, or just been doing online uh, classes."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with a roommate.",
+      "lay": "I live in an apartment downtown here just with one of my friends who's a roommate.",
+      "source_quote": "Yeah, so I live in an apartment downtown here um, just with uh one of, one of my friends who's a roommate."
+    },
+    {
+      "id": "roommate_health",
+      "category": "social history",
+      "clinical": "Roommate is healthy with no symptoms.",
+      "lay": "She hasn't had any symptoms either.",
+      "source_quote": "Yeah, she hasn't had any any symptoms, any symptoms either."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

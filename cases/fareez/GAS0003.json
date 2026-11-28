@@ -1,0 +1,287 @@
+{
+  "case_id": "GAS0003",
+  "source_transcript": "data/fareez/transcripts/GAS0003.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute cholecystitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "58 years",
+    "gender": "null",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I have a pain in my belly.",
+  "facts": [
+    {
+      "id": "belly_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal pain.",
+      "lay": "It started a couple hours ago.",
+      "source_quote": "It started a couple hours ago."
+    },
+    {
+      "id": "belly_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of abdominal pain.",
+      "lay": "It's mostly up here on the right side.",
+      "source_quote": "It's mostly up here on the right side."
+    },
+    {
+      "id": "belly_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of abdominal pain.",
+      "lay": "It's an aching pain I'd say.",
+      "source_quote": "Oh I guess it's a, it's an aching pain I'd say."
+    },
+    {
+      "id": "belly_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of abdominal pain.",
+      "lay": "For the past I'd say five to six hours, it's been constant.",
+      "source_quote": "now for the past I'd say five to six hours, it's been constant."
+    },
+    {
+      "id": "belly_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of abdominal pain.",
+      "lay": "It's about an 8 maybe.",
+      "source_quote": "It's about to a 10, an 8 maybe."
+    },
+    {
+      "id": "belly_pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "belly_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for abdominal pain.",
+      "lay": "Eating sometimes makes it worse.",
+      "source_quote": "Well, I guess eating sometimes makes it worse."
+    },
+    {
+      "id": "belly_pain_relief",
+      "category": "negatives",
+      "clinical": "No relief measures for abdominal pain.",
+      "lay": "I don't think there's anything that's making it better.",
+      "source_quote": "I don't think there's anything that's making it better."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Presence of nausea.",
+      "lay": "I am a little nauseous.",
+      "source_quote": "I am a little nauseous."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting.",
+      "lay": "I haven't vomited yet, no.",
+      "source_quote": "I haven't vomited yet, no."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever.",
+      "lay": "I don't feel feverish.",
+      "source_quote": "I don't feel feverish."
+    },
+    {
+      "id": "sweats",
+      "category": "negatives",
+      "clinical": "No sweats or chills.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I'm a little fatigued maybe.",
+      "source_quote": "I guess I'm not, uh a little fatigued maybe."
+    },
+    {
+      "id": "urinary_changes",
+      "category": "negatives",
+      "clinical": "No changes in urinary patterns.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No changes in skin or rashes.",
+      "lay": "Nothing that I've noticed, no, I don't think so.",
+      "source_quote": "Nothing that I've noticed, no, I don't think so."
+    },
+    {
+      "id": "urine_color_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine color.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "blood_in_stools",
+      "category": "negatives",
+      "clinical": "No blood in stools.",
+      "lay": "I have not, no.",
+      "source_quote": "I have not, no."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "I've been eating less than usual.",
+      "source_quote": "I think I've been eating less than usual."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes.",
+      "lay": "I do have diabetes.",
+      "source_quote": "I do have diabetes."
+    },
+    {
+      "id": "medication_diabetes",
+      "category": "medication",
+      "clinical": "Taking metformin for diabetes.",
+      "lay": "I take metformin.",
+      "source_quote": "I take metformin."
+    },
+    {
+      "id": "other_medications",
+      "category": "negatives",
+      "clinical": "No other medications taken.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "medication_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No no, no, I don't.",
+      "source_quote": "No no, no, I don't."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations.",
+      "lay": "I haven't ever. I've been very uh healthy.",
+      "source_quote": "I haven't ever. I've been very uh healthy."
+    },
+    {
+      "id": "past_surgeries",
+      "category": "past medical history",
+      "clinical": "History of wisdom teeth removal.",
+      "lay": "I got my wisdom teeth removed when I was a teenager.",
+      "source_quote": "I got my wisdom teeth removed when I was a teenager."
+    },
+    {
+      "id": "contact_with_illness",
+      "category": "negatives",
+      "clinical": "No contact with anyone ill recently.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer or IBD.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack in his 60s.",
+      "lay": "My dad had a heart attack when he was in his 60s.",
+      "source_quote": "My dad had a heart attack when he was in his 60s."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Currently laid off due to COVID.",
+      "lay": "I'm laid off because of COVID.",
+      "source_quote": "I'm laid off because of COVID."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I live in an apartment, I live alone.",
+      "source_quote": "I live in an apartment, I live alone."
+    },
+    {
+      "id": "exercise_routine",
+      "category": "social history",
+      "clinical": "Engages in running for exercise.",
+      "lay": "I usually go out for a run.",
+      "source_quote": "I usually go out for a run."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally.",
+      "lay": "Sometimes I drink a glass of wine at night.",
+      "source_quote": "Uh, sometimes."
+    },
+    {
+      "id": "alcohol_amount",
+      "category": "social history",
+      "clinical": "Average alcohol consumption of 1-2 drinks per day.",
+      "lay": "One to two drinks a day.",
+      "source_quote": "One to two drinks a day."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Non-smoker.",
+      "lay": "I don't, no.",
+      "source_quote": "I don't, no."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

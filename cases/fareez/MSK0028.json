@@ -1,0 +1,286 @@
+{
+  "case_id": "MSK0028",
+  "source_transcript": "data/fareez/transcripts/MSK0028.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "biceps tendon tear",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "57 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been having this sudden pain over my shoulder and elbow.",
+  "facts": [
+    {
+      "id": "shoulder_elbow_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of pain after physical activity.",
+      "lay": "The pain started just yesterday after my workout.",
+      "source_quote": "I've been having this just just yesterday it started this sudden just pain over the front of my kind of like a shoulder an also elbow."
+    },
+    {
+      "id": "shoulder_elbow_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain is sharp and stabbing.",
+      "lay": "It's a sharp pain, like something stabbing in there.",
+      "source_quote": "it's sharp. Yeah, I just feel like something stabbing in there."
+    },
+    {
+      "id": "shoulder_elbow_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located in the right shoulder and elbow.",
+      "lay": "The pain is right at the front of my right elbow as well as near my shoulder.",
+      "source_quote": "The pain right now is a. Yeah, just kind of right at the front of my right elbow as well as near my shoulder as well."
+    },
+    {
+      "id": "shoulder_elbow_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of pain is one day.",
+      "lay": "It just started yesterday.",
+      "source_quote": "just just started yesterday."
+    },
+    {
+      "id": "shoulder_elbow_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain is 8 to 9 out of 10.",
+      "lay": "Probably at least an 8, maybe a 9.",
+      "source_quote": "Probably at least an 8, maybe a 9."
+    },
+    {
+      "id": "shoulder_elbow_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain does not radiate to other areas.",
+      "lay": "No, it's kind of in the same area as they described.",
+      "source_quote": "No, it's kind of in the same area as they described."
+    },
+    {
+      "id": "shoulder_elbow_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain has worsened since onset.",
+      "lay": "I think it's the same, probably a bit worse.",
+      "source_quote": "I think it's the same, probably a bit worse."
+    },
+    {
+      "id": "shoulder_elbow_pain_relief_attempts",
+      "category": "presenting complaint",
+      "clinical": "No effective relief measures attempted.",
+      "lay": "I tried like Advil but nothing's really worked.",
+      "source_quote": "No nothings I tried like Advil nothings really worked."
+    },
+    {
+      "id": "shoulder_elbow_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling present in the biceps area.",
+      "lay": "Yeah, it's painful there swelling there as well.",
+      "source_quote": "Yeah, it's painful there swelling there as well."
+    },
+    {
+      "id": "shoulder_elbow_mass",
+      "category": "presenting complaint",
+      "clinical": "Mass observed in the biceps area.",
+      "lay": "I kind of also have like this mass right where my biceps is.",
+      "source_quote": "I kind of also have like this. It it's weird, it's just like this mass right where my biceps is."
+    },
+    {
+      "id": "shoulder_elbow_range_of_motion",
+      "category": "presenting complaint",
+      "clinical": "Limited range of motion in elbow flexion and supination.",
+      "lay": "I can't really flex and really move my upper arm in my elbow.",
+      "source_quote": "I can't really flex an really move my upper upper arm in my elbow."
+    },
+    {
+      "id": "previous_shoulder_pain",
+      "category": "past medical history",
+      "clinical": "History of shoulder pain requiring physiotherapy.",
+      "lay": "A few years ago I did have some pain with like some, they they told me not to do like overhead work.",
+      "source_quote": "A few years ago I did have some pain um with like some, they they told me not to do like overhead work."
+    },
+    {
+      "id": "pre_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of pre-diabetes.",
+      "lay": "They think I do have like pre diabetes but I'm not on any medication.",
+      "source_quote": "I they think I do have like pre diabetes but I'm not on any medication."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "past medical history",
+      "clinical": "No significant past surgeries except tonsillectomy.",
+      "lay": "I had my tonsils removed when I was probably like 10 or something, but that's about it.",
+      "source_quote": "I had my tonsils removed when I was probably like 10 or something, but that's about it."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not taking any medications regularly.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_appetite_loss",
+      "category": "negatives",
+      "clinical": "No appetite loss reported.",
+      "lay": "No.",
+      "source_quote": "Uhm no."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uhm no.",
+      "source_quote": "Uhm no."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No sensory changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms reported.",
+      "lay": "Uhm no nothing like that.",
+      "source_quote": "Uhm no nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements reported.",
+      "lay": "No nothing like that.",
+      "source_quote": "No nothing like that."
+    },
+    {
+      "id": "no_urination_problems",
+      "category": "negatives",
+      "clinical": "No urination problems reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_neurological_symptoms",
+      "category": "negatives",
+      "clinical": "No neurological symptoms reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported except in the affected area.",
+      "lay": "No that's it's only my right upper arm.",
+      "source_quote": "Um no that's it's only my right upper arm."
+    },
+    {
+      "id": "no_family_history_musculoskeletal",
+      "category": "family history",
+      "clinical": "No family history of musculoskeletal problems.",
+      "lay": "Not that I know of, no.",
+      "source_quote": "Not that I know of, no."
+    },
+    {
+      "id": "no_family_history_autoimmune",
+      "category": "family history",
+      "clinical": "No family history of autoimmune diseases.",
+      "lay": "Uh, no, I don't think so.",
+      "source_quote": "Uh, no, I don't think so."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Lives with wife and daughter.",
+      "lay": "I'm living with my wife and um daughter.",
+      "source_quote": "Yeah so I'm living with my wife and um daughter."
+    },
+    {
+      "id": "working_from_home",
+      "category": "social history",
+      "clinical": "Works from home as an accountant.",
+      "lay": "I'm an accountant. I'm working from home.",
+      "source_quote": "Yeah, so I'm an accountant. I'm working from home."
+    },
+    {
+      "id": "active_lifestyle",
+      "category": "social history",
+      "clinical": "Engages in weight training and bodybuilding.",
+      "lay": "I just actually probably started this past year.",
+      "source_quote": "I just actually probably started this past year."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes or cannabis.",
+      "lay": "No, I uh, probably tried a couple times but just it was never my thing.",
+      "source_quote": "No, I uh, probably tried a couple times and. High School and University, but just it was never my thing."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

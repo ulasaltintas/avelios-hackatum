@@ -1,0 +1,287 @@
+{
+  "case_id": "RES0108",
+  "source_transcript": "data/fareez/transcripts/RES0108.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "cough due to medication side effect",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "43 years",
+    "gender": "male",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've just had this cough for the past week and I was worried I might have Covid.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough present for one week.",
+      "lay": "I've just had this cough for the past week.",
+      "source_quote": "I've just had this cough for the past week and I was worried I might have Covid."
+    },
+    {
+      "id": "cough_persistent",
+      "category": "presenting complaint",
+      "clinical": "Cough has been persistent.",
+      "lay": "It's just been there.",
+      "source_quote": "Um it's just been there."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "No, it's a dry cough."
+    },
+    {
+      "id": "cough_improvement",
+      "category": "presenting complaint",
+      "clinical": "Cough improves temporarily with cough syrup.",
+      "lay": "I also tried a cough syrup, it helped for a couple hours, but then it was back again.",
+      "source_quote": "I also tried a cough syrup, um it didn't, it helped for a couple hours, but then it was back again."
+    },
+    {
+      "id": "itchy_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences an itchy sensation in the throat.",
+      "lay": "I just get this itchy sort of like scratchy sensation in my throat.",
+      "source_quote": "I just get this itchy sort of uh like scratchy sensation in my throat."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "No phlegm production reported.",
+      "lay": "No, it's a dry cough.",
+      "source_quote": "No, it's a dry cough."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in cough reported.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in limbs reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "No fainting spells reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No nasal congestion reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss of smell or taste reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I checked no, no, I don't have a fever.",
+      "source_quote": "I checked no, no, I don't have a fever."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "constipation_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of constipation.",
+      "lay": "I've just been constipated from time to time, but that's nothing, that's not new.",
+      "source_quote": "Um uh no, I've just been constipated from time to time, but that's nothing, that's not new."
+    },
+    {
+      "id": "constipation_duration",
+      "category": "past medical history",
+      "clinical": "Constipation has been a problem for years.",
+      "lay": "Oh it's a problem for years. I don't eat enough fibre.",
+      "source_quote": "Oh it's a problem for years. I don't eat enough fibre."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has diabetes for seven years.",
+      "lay": "I have diabetes.",
+      "source_quote": "I have diabetes."
+    },
+    {
+      "id": "diabetes_duration",
+      "category": "past medical history",
+      "clinical": "Diabetes diagnosed seven years ago.",
+      "lay": "It's about, it's been uh seven years now.",
+      "source_quote": "It's about, it's been uh seven years now."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "metformin",
+      "category": "medication",
+      "clinical": "Patient takes metformin for diabetes.",
+      "lay": "I've been taking uh metformin for the past uh, for the past five years.",
+      "source_quote": "Uh yeah, I've been taking uh metformin for the past uh, for the past five years."
+    },
+    {
+      "id": "ramipril",
+      "category": "medication",
+      "clinical": "Patient started ramipril two weeks ago.",
+      "lay": "My family Doc started me on uh ramipril about two weeks ago.",
+      "source_quote": "My family Doc started me on uh ramipril about two weeks ago."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Patient has a penicillin allergy.",
+      "lay": "I just get uh I get a rash.",
+      "source_quote": "Uhm penicillin, I just get uh I get a rash."
+    },
+    {
+      "id": "no_family_history",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart conditions reported.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol on weekends.",
+      "lay": "I drink on the weekends.",
+      "source_quote": "Uh yeah, I drink on the weekends."
+    },
+    {
+      "id": "alcohol_amount",
+      "category": "social history",
+      "clinical": "Patient consumes two to three bottles of beer on weekends.",
+      "lay": "I'll have maybe two or three uh bottles of beer.",
+      "source_quote": "I'll have maybe two or three uh bottles of beer."
+    },
+    {
+      "id": "no_contact_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick people reported.",
+      "lay": "No, no, I've just been staying at home.",
+      "source_quote": "No, no, I've just been staying at home."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife and two kids.",
+      "lay": "I live in a house with my wife and my two kids.",
+      "source_quote": "I live in a house with my wife and my two kids."
+    },
+    {
+      "id": "family_health",
+      "category": "social history",
+      "clinical": "Patient's family members are healthy.",
+      "lay": "Yeah, they're all healthy.",
+      "source_quote": "Yeah, they're all healthy."
+    },
+    {
+      "id": "no_home_hazards",
+      "category": "negatives",
+      "clinical": "No known home hazards reported.",
+      "lay": "Um not that I'm aware of.",
+      "source_quote": "Um not that I'm aware of."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

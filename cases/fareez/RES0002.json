@@ -1,0 +1,278 @@
+{
+  "case_id": "RES0002",
+  "source_transcript": "data/fareez/transcripts/RES0002.txt",
+  "dropped_facts": [
+    "breathing_difficulty_onset"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "bronchiolitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "2 and a half months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My son is in the ER because he's had this cough, fever and seems like he's breathing too fast.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started two days ago.",
+      "lay": "He started coughing two days ago.",
+      "source_quote": "It’s been happening for the past two days."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started two days ago.",
+      "lay": "He had a fever starting two days ago.",
+      "source_quote": "It seemed like he had a fever."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is present with yellow sputum.",
+      "lay": "He has a cough with yellow sputum.",
+      "source_quote": "Um yes yeah yellow sputum yeah."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, I didn't notice any blood in the sputum.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fever_measurement_method",
+      "category": "presenting complaint",
+      "clinical": "Fever was checked rectally.",
+      "lay": "We did a rectal check for his fever.",
+      "source_quote": "We did, we did a rectal."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever has been present intermittently over the past two days.",
+      "lay": "We checked twice for his fever.",
+      "source_quote": "We checked twice. We checked on the first day and then again last night."
+    },
+    {
+      "id": "breathing_noisy",
+      "category": "presenting complaint",
+      "clinical": "Slight wheezing noted.",
+      "lay": "He sounds slightly wheezy.",
+      "source_quote": "I would say he sounds slightly wheezy."
+    },
+    {
+      "id": "no_whistling",
+      "category": "negatives",
+      "clinical": "No whistling sounds during breathing.",
+      "lay": "I wouldn't say whistling, no.",
+      "source_quote": "I wouldn't say whistling no, no."
+    },
+    {
+      "id": "wet_diapers",
+      "category": "presenting complaint",
+      "clinical": "Fewer wet diapers than normal.",
+      "lay": "He hasn't gone through as many wet diapers as he normally does.",
+      "source_quote": "He hasn't gone through as many wet diapers as he normally does."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite noted.",
+      "lay": "His appetite hasn't been the greatest.",
+      "source_quote": "Um not the greatest, no."
+    },
+    {
+      "id": "behavior",
+      "category": "presenting complaint",
+      "clinical": "Patient is very fussy and inconsolable.",
+      "lay": "He's been very fussy.",
+      "source_quote": "He's been very, very fussy."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "No, not that we noticed.",
+      "source_quote": "No, not that we noticed."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts.",
+      "lay": "No, everybody else has been well.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel by the patient.",
+      "lay": "We haven't traveled recently.",
+      "source_quote": "We haven't traveled recently."
+    },
+    {
+      "id": "grandma_recent_travel",
+      "category": "social history",
+      "clinical": "Grandmother traveled to Mexico recently.",
+      "lay": "His grandma traveled to Mexico recently.",
+      "source_quote": "My mom, so his grandma had traveled recently and he saw her last week."
+    },
+    {
+      "id": "grandma_health",
+      "category": "social history",
+      "clinical": "Grandmother is currently well.",
+      "lay": "She's doing fine, yeah.",
+      "source_quote": "She's doing fine, yeah."
+    },
+    {
+      "id": "previous_symptoms",
+      "category": "past medical history",
+      "clinical": "Similar symptoms last month diagnosed as viral infection.",
+      "lay": "Last month he kinda had similar symptoms.",
+      "source_quote": "I guess last month he kinda had similar symptoms and they said it was a viral infection."
+    },
+    {
+      "id": "previous_hospitalization",
+      "category": "past medical history",
+      "clinical": "Hospitalized for two days for previous viral infection.",
+      "lay": "He was hospitalized for two days just to help his breathing.",
+      "source_quote": "At that time that he had the bronchiolitis or viral infection, he was hospitalized for two days."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "No regular medications taken.",
+      "lay": "No, he doesn't take any medications regularly.",
+      "source_quote": "Uh he, no no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known medication allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "normal_birth_history",
+      "category": "past medical history",
+      "clinical": "Normal birth and prenatal history.",
+      "lay": "Everything was normal and he was a healthy baby.",
+      "source_quote": "No, I wouldn't say so, no, It was normal."
+    },
+    {
+      "id": "first_child",
+      "category": "family history",
+      "clinical": "This is the mother's first child.",
+      "lay": "He's the first one.",
+      "source_quote": "No, he's he's the first one."
+    },
+    {
+      "id": "no_maternal_complications",
+      "category": "past medical history",
+      "clinical": "No maternal complications during pregnancy.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_growth_concerns",
+      "category": "negatives",
+      "clinical": "No concerns with growth or development.",
+      "lay": "No, he's been normal.",
+      "source_quote": "No, he's been normal."
+    },
+    {
+      "id": "no_vision_hearing_concerns",
+      "category": "negatives",
+      "clinical": "No concerns with vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yes, they are.",
+      "source_quote": "Uh, yes they are."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives in a house with mother and father.",
+      "lay": "We live in a house, it's him, myself, and my husband.",
+      "source_quote": "Yeah, so we live in a house, it's him, myself, and my husband."
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "No pets in the home, only a goldfish.",
+      "lay": "No pets, just a goldfish.",
+      "source_quote": "No pets, No. Just, well actually a goldfish."
+    },
+    {
+      "id": "no_verbal_abuse",
+      "category": "negatives",
+      "clinical": "No verbal abuse concerns in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_physical_abuse",
+      "category": "negatives",
+      "clinical": "No physical abuse concerns in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No one smokes in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, one glass of wine weekly.",
+      "lay": "We have like a glass of wine once a week.",
+      "source_quote": "Mmm, we have like a glass of wine once a week."
+    },
+    {
+      "id": "primary_caregiver",
+      "category": "social history",
+      "clinical": "Both parents are primary caregivers.",
+      "lay": "We both are.",
+      "source_quote": "I guess we both are."
+    },
+    {
+      "id": "family_asthma_history",
+      "category": "family history",
+      "clinical": "Family history of asthma in the aunt.",
+      "lay": "My sister has asthma.",
+      "source_quote": "Um, my sister. So his aunt has asthma."
+    },
+    {
+      "id": "no_congenital_diseases",
+      "category": "family history",
+      "clinical": "No congenital diseases in the family.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_genetic_diseases",
+      "category": "family history",
+      "clinical": "No genetic diseases in the family.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

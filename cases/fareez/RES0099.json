@@ -1,0 +1,272 @@
+{
+  "case_id": "RES0099",
+  "source_transcript": "data/fareez/transcripts/RES0099.txt",
+  "dropped_facts": [
+    "cough_onset",
+    "cough_severity",
+    "no_night_sweats",
+    "no_recent_travel",
+    "alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "31 years",
+    "gender": "male",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've been having symptoms for the last two days.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started two days ago.",
+      "lay": "A headache started at the beginning two days ago.",
+      "source_quote": "I’ve been having for the last two days, uh, it just started randomly."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present for two days.",
+      "lay": "I've had this headache for two days.",
+      "source_quote": "I’ve been having for the last two days, uh, it just started randomly."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache described as pressure in the forehead area.",
+      "lay": "It just feels like pressure in there.",
+      "source_quote": "It just feels like, like pressure in there."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is located at the front, near the forehead, on both sides.",
+      "lay": "It's kind of like at the front near my forehead, on both sides.",
+      "source_quote": "Yes, it's just kind of like at the front like near my forehead, on, on kind of like both sides more."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache is described as continuous and constant.",
+      "lay": "I think it's more continuous constant.",
+      "source_quote": "I think it's more continuous constant."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches started two days ago.",
+      "lay": "My body just started aching throughout the day.",
+      "source_quote": "my body just started aching throughout the day."
+    },
+    {
+      "id": "muscle_aches_character",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches are generalized throughout the body.",
+      "lay": "Just a general whole body feeling.",
+      "source_quote": "Just a general whole body feeling."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling developed yesterday.",
+      "lay": "I just developed, I think it was a fever, I didn't really get a chance to check.",
+      "source_quote": "yesterday I just developed, I think it was a fever."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in cough.",
+      "lay": "No, no, no blood.",
+      "source_quote": "No, no, no blood."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_flu_like_symptoms",
+      "category": "negatives",
+      "clinical": "No flu-like symptoms reported.",
+      "lay": "No, I don't have any of those symptoms.",
+      "source_quote": "No, I don't have any of those symptoms."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, no chest pain.",
+      "source_quote": "No, no chest pain."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling of extremities reported.",
+      "lay": "No. Nope.",
+      "source_quote": "Uh, no. Nope."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No belly pain.",
+      "source_quote": "No belly pain."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No diarrhea.",
+      "source_quote": "No diarrhea."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes reported.",
+      "lay": "No, not at all.",
+      "source_quote": "No, not at all."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "No, no joint pain.",
+      "source_quote": "Uh, no, no musc, sorry no joint pain."
+    },
+    {
+      "id": "energy_level",
+      "category": "presenting complaint",
+      "clinical": "Energy level was low yesterday.",
+      "lay": "Yesterday I felt a bit drained.",
+      "source_quote": "Yesterday I felt a bit drained."
+    },
+    {
+      "id": "medication_tylenol",
+      "category": "medication",
+      "clinical": "Patient took Tylenol for headache and pain.",
+      "lay": "I took a Tylenol. I actually took a couple Tylenols.",
+      "source_quote": "I, I took a Tylenol. I actually took a couple Tylenols."
+    },
+    {
+      "id": "medication_effectiveness",
+      "category": "medication",
+      "clinical": "Tylenol helped for a couple of hours.",
+      "lay": "It did help a bit for a couple hours, but it just kind of came back.",
+      "source_quote": "It did help a bit for a couple hours, but it just kind of came back."
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of type 2 diabetes.",
+      "lay": "I had type 2 diabetes, that's it.",
+      "source_quote": "Just uh, like I had type 2 diabetes, that's it."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient is taking Metformin for diabetes.",
+      "lay": "Yeah, I've been on Metformin.",
+      "source_quote": "Yeah, I've been on Metformin."
+    },
+    {
+      "id": "no_insulin_use",
+      "category": "negatives",
+      "clinical": "Patient has never used insulin.",
+      "lay": "No, no, I've never had to use insulin.",
+      "source_quote": "No, no, I've never had to use insulin."
+    },
+    {
+      "id": "weight_loss",
+      "category": "social history",
+      "clinical": "Patient has lost approximately 30 pounds over the last year.",
+      "lay": "I feel like I've probably lost around 30 pounds over the last year.",
+      "source_quote": "I feel like I've probably lost around 30 pounds over the last year."
+    },
+    {
+      "id": "exercise_frequency",
+      "category": "social history",
+      "clinical": "Patient exercises daily.",
+      "lay": "I've been exercising a lot like uhm, gym every day.",
+      "source_quote": "I've been exercising a lot like uhm, gym every day."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known medication allergies.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "family history",
+      "clinical": "Patient's son has asthma.",
+      "lay": "My son actually just recently was diagnosed with asthma.",
+      "source_quote": "my, my son actually just recently was diagnosed with asthma."
+    },
+    {
+      "id": "no_asthma",
+      "category": "negatives",
+      "clinical": "Patient does not have asthma.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife and son.",
+      "lay": "Yeah, it's just us three.",
+      "source_quote": "Yeah, it's just us three."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes or marijuana.",
+      "lay": "No, I've never smoked.",
+      "source_quote": "No, I've never smoked."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

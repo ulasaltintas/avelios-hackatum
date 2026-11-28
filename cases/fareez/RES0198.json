@@ -1,0 +1,300 @@
+{
+  "case_id": "RES0198",
+  "source_transcript": "data/fareez/transcripts/RES0198.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "23 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had a stuffy nose and a runny nose for the past week.",
+  "facts": [
+    {
+      "id": "stuffy_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal congestion.",
+      "lay": "It's been on and off for the past week.",
+      "source_quote": "that's been on and off, as well as a runny nose for the past week"
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of rhinorrhea.",
+      "lay": "I've had a runny nose for the past week.",
+      "source_quote": "as well as a runny nose for the past week"
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge.",
+      "lay": "It's mostly clear.",
+      "source_quote": "It's mostly clear."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "I'm not coughing at all.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "I don't have shortness of breath.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "Absence of chills.",
+      "lay": "I don't have chills.",
+      "source_quote": "No."
+    },
+    {
+      "id": "congestion_location",
+      "category": "presenting complaint",
+      "clinical": "Location of nasal congestion.",
+      "lay": "It's just mostly for my nose.",
+      "source_quote": "it's just mostly for my nose."
+    },
+    {
+      "id": "symptoms_constancy",
+      "category": "presenting complaint",
+      "clinical": "Constancy of symptoms.",
+      "lay": "It's been pretty constant for the past week.",
+      "source_quote": "It's been pretty constant for the past week."
+    },
+    {
+      "id": "previous_cold",
+      "category": "past medical history",
+      "clinical": "History of previous cold.",
+      "lay": "I've had a cold before, but not recently.",
+      "source_quote": "I've had I've had a cold before but not recently."
+    },
+    {
+      "id": "decongestants_tried",
+      "category": "medication",
+      "clinical": "Use of decongestants.",
+      "lay": "I've tried decongestants.",
+      "source_quote": "I've tried like decongestants."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I don't think I've been in contact with anyone sick.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "I don't have headaches.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "Absence of nausea.",
+      "lay": "I don't have nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting.",
+      "lay": "I don't have vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I've been a little bit fatigued.",
+      "source_quote": "A little bit."
+    },
+    {
+      "id": "loss_of_taste_or_smell",
+      "category": "negatives",
+      "clinical": "Absence of loss of taste or smell.",
+      "lay": "I haven't noticed any loss of taste or smell.",
+      "source_quote": "No, um not that I've noticed."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "I haven't had any changes in my bowel movements.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urination_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties in urinating.",
+      "lay": "I don't have any difficulties in urinating.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sleeping_eating_well",
+      "category": "presenting complaint",
+      "clinical": "Good sleeping and eating habits.",
+      "lay": "I've been sleeping and eating well.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No significant weight changes.",
+      "lay": "I haven't had any significant weight loss recently.",
+      "source_quote": "No, no, no, nothing like that."
+    },
+    {
+      "id": "exposure_to_fumes",
+      "category": "negatives",
+      "clinical": "No exposure to fumes, dust, or animals.",
+      "lay": "I haven't been exposed to any fumes or dust.",
+      "source_quote": "No."
+    },
+    {
+      "id": "type_one_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 1 diabetes.",
+      "lay": "I have type one diabetes.",
+      "source_quote": "I have type one diabetes."
+    },
+    {
+      "id": "diabetes_diagnosis_age",
+      "category": "past medical history",
+      "clinical": "Age at diagnosis of diabetes.",
+      "lay": "I was diagnosed when I was about 7.",
+      "source_quote": "When I was like 7."
+    },
+    {
+      "id": "insulin_medication",
+      "category": "medication",
+      "clinical": "Use of insulin for diabetes management.",
+      "lay": "I'm on insulin for my diabetes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "endocrinologist",
+      "category": "past medical history",
+      "clinical": "Regular visits to an endocrinologist.",
+      "lay": "I see an endocrinologist.",
+      "source_quote": "I do."
+    },
+    {
+      "id": "other_medications",
+      "category": "negatives",
+      "clinical": "No other medications besides insulin.",
+      "lay": "I'm not on any other medications.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hospitalizations_or_surgeries",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "I haven't been hospitalized or had any surgeries.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_lungs_heart",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "There's no family history of lung or heart conditions.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_autoimmune",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune diseases.",
+      "lay": "There's no family history of autoimmune diseases.",
+      "source_quote": "No."
+    },
+    {
+      "id": "current_occupation",
+      "category": "social history",
+      "clinical": "Current status as a student.",
+      "lay": "I'm in school right now.",
+      "source_quote": "I’m in school right now."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living alone in an apartment.",
+      "lay": "I live in an apartment by myself.",
+      "source_quote": "I live in an apartment by myself."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Occasional use of edibles.",
+      "lay": "I might have an edible once a month.",
+      "source_quote": "maybe like once a month I'll have an edible."
+    },
+    {
+      "id": "other_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of other recreational drugs.",
+      "lay": "I don't use other recreational drugs.",
+      "source_quote": "Oh no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "No alcohol consumption.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "tobacco_use",
+      "category": "negatives",
+      "clinical": "No tobacco use.",
+      "lay": "I don't smoke tobacco.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "case_id": "RES0216",
+  "source_transcript": "data/fareez/transcripts/RES0216.txt",
+  "dropped_facts": [
+    "no_cough"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "26 years",
+    "gender": "male",
+    "occupation": "financial advisor"
+  },
+  "opening_line": "I've been having some chest tightness for the last few days.",
+  "facts": [
+    {
+      "id": "chest_tightness_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest tightness.",
+      "lay": "It started about three days ago.",
+      "source_quote": "Yeah, it's uh, for the last maybe three days..."
+    },
+    {
+      "id": "chest_tightness_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest tightness.",
+      "lay": "It's been pretty steady since it started.",
+      "source_quote": "it just kind of came on and now it's been pretty steady."
+    },
+    {
+      "id": "chest_tightness_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest tightness.",
+      "lay": "It feels a bit tight in my chest area when I breathe in especially.",
+      "source_quote": "it just feels a bit tight in my chest area when I breathe in especially..."
+    },
+    {
+      "id": "chest_tightness_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of chest tightness.",
+      "lay": "It's kind of always there, but it gets worse when I go for my walk.",
+      "source_quote": "I feel like it's kind of always there, but it gets worse when I go for my walk."
+    },
+    {
+      "id": "chest_tightness_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for chest tightness.",
+      "lay": "It feels more tight especially when I go for my walks.",
+      "source_quote": "it just feels a bit tight in my chest area when I breathe in especially, and it just gets a bit harder to breathe..."
+    },
+    {
+      "id": "chest_tightness_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest tightness.",
+      "lay": "It's kind of just all over my chest.",
+      "source_quote": "Kind of just all over."
+    },
+    {
+      "id": "breathlessness",
+      "category": "presenting complaint",
+      "clinical": "Presence of breathlessness.",
+      "lay": "I feel like it was kind of harder to get a whole breath.",
+      "source_quote": "I feel like it was kind of harder to get a whole breath, um so yeah, yeah, I guess."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "There's not pain, it just feels tight.",
+      "source_quote": "No, there's not there's not pain, it just feels like, when I breathe in it feels tight."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "I can't say that, no.",
+      "source_quote": "No, can't say that, no."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of unexplained weight loss.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma.",
+      "lay": "I have asthma.",
+      "source_quote": "Uhm, I mean I have asthma um so I've had some trouble breathing before..."
+    },
+    {
+      "id": "asthma_medication",
+      "category": "medication",
+      "clinical": "Current asthma medication.",
+      "lay": "I take the salbutamol every day.",
+      "source_quote": "Uh I take the, uh, salbutamol."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Uhm, I have uh high blood pressure..."
+    },
+    {
+      "id": "ramipril",
+      "category": "medication",
+      "clinical": "Current medication for high blood pressure.",
+      "lay": "I take Ramipril.",
+      "source_quote": "And, uh, sometimes a Tylenol if you know, if I have a headache or something, but not very often."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Non-smoker status.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption.",
+      "lay": "I have a few beers on the weekend.",
+      "source_quote": "I mean I I have um you know a few beers on the weekend, but I don't do very, I don't do any drugs and I don't drink much other than that."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of significant allergies.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "Uhm no, no, like I, uh, when I was younger I got some seasonal allergies sometimes in the springtime, but other than that, I I like I, it's really been uh many years since I've noticed that."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

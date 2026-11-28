@@ -1,0 +1,296 @@
+{
+  "case_id": "RES0097",
+  "source_transcript": "data/fareez/transcripts/RES0097.txt",
+  "dropped_facts": [
+    "fatigue_present",
+    "past_medical_history_cf"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "cystic fibrosis exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Thomas",
+    "age": "11 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "Hi, I'm the mom of the patient and I just wanted to talk to you about Thomas here. He's just been not feeling well.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 3-4 days.",
+      "lay": "He's had this cough for the past three or four days.",
+      "source_quote": "He's had this cough for the past three or four days."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened.",
+      "lay": "Gotten a bit worse, I would say.",
+      "source_quote": "Gotten a bit worse, I would say."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "cough_interferes_sleep",
+      "category": "presenting complaint",
+      "clinical": "Cough interferes with sleep, worse at night.",
+      "lay": "His cough is usually worse at night.",
+      "source_quote": "his cough is usually worse, uhm, at night."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose is 3-4 days.",
+      "lay": "It's just, uh, it's watery.",
+      "source_quote": "It's just, uh, it's watery."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Watery nasal discharge.",
+      "lay": "It's just, uh, it's watery.",
+      "source_quote": "It's just, uh, it's watery."
+    },
+    {
+      "id": "nasal_obstruction",
+      "category": "presenting complaint",
+      "clinical": "Breathing with mouth open, nasal voice due to stuffy nose.",
+      "lay": "He's just been breathing with his mouth open.",
+      "source_quote": "he's just been breathing with his mouth open."
+    },
+    {
+      "id": "no_facial_pain",
+      "category": "negatives",
+      "clinical": "No facial pain reported.",
+      "lay": "No, not really.",
+      "source_quote": "Uhm, no, not really."
+    },
+    {
+      "id": "loss_of_smell",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell reported.",
+      "lay": "Yeah, I don't think he can smell much right now.",
+      "source_quote": "Yeah, I don't think he can smell much right now."
+    },
+    {
+      "id": "loss_of_smell_duration",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell started with stuffy nose.",
+      "lay": "Yeah, yeah, since he's been complaining of his stuffy nose.",
+      "source_quote": "Yeah, yeah, since he's been complaining of his stuffy nose."
+    },
+    {
+      "id": "fever_present",
+      "category": "presenting complaint",
+      "clinical": "Fever present, measured at 39°C.",
+      "lay": "Yeah, I did, I did. It was uh, 39 last night.",
+      "source_quote": "Yeah, I did, I did. It was uh, 39 last night."
+    },
+    {
+      "id": "chills_present",
+      "category": "presenting complaint",
+      "clinical": "Chills reported.",
+      "lay": "Yeah, he's, but he's been feeling pretty chilly.",
+      "source_quote": "Yeah, he's, but he's been feeling pretty chilly."
+    },
+    {
+      "id": "sore_throat_present",
+      "category": "presenting complaint",
+      "clinical": "Sore throat present, worse in the morning.",
+      "lay": "Yeah, it's usually worse in the morning.",
+      "source_quote": "Yeah, it's usually worse in the morning."
+    },
+    {
+      "id": "sore_throat_cause",
+      "category": "presenting complaint",
+      "clinical": "Sore throat likely due to post-nasal drip.",
+      "lay": "I think it's more of a, I guess the post nasal drip you know with the, with a runny nose.",
+      "source_quote": "I think it's more of a, I guess the post nasal drip you know with the, with a runny nose."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches_present",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches reported.",
+      "lay": "Yeah, yeah he definitely has that. He's complaining a lot about muscle aches.",
+      "source_quote": "Yeah, yeah he definitely has that. He's complaining a lot about muscle aches."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported, gaining weight.",
+      "lay": "No. He's been gaining weight actually.",
+      "source_quote": "No. He's been gaining weight actually."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "medication",
+      "clinical": "Not on any medications currently.",
+      "lay": "He's not really on any medications right now.",
+      "source_quote": "he is, he's not really on any medications right now."
+    },
+    {
+      "id": "hospitalizations_history",
+      "category": "past medical history",
+      "clinical": "History of hospitalizations, approximately every two years.",
+      "lay": "Yeah, he's he's had about, uh, one hospitalization every two years?",
+      "source_quote": "Yeah, he's he's had about, uh, one hospitalization every two years?"
+    },
+    {
+      "id": "followed_by_respirologist",
+      "category": "past medical history",
+      "clinical": "Currently followed by a respirologist.",
+      "lay": "Yes, yes, yes.",
+      "source_quote": "Yes, yes, yes."
+    },
+    {
+      "id": "no_exacerbations_recent",
+      "category": "negatives",
+      "clinical": "No recent exacerbations reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergy_sulfa_drugs",
+      "category": "allergies",
+      "clinical": "Allergic to sulfa drugs, causes rash.",
+      "lay": "Uhm, Sulfa drugs.",
+      "source_quote": "Uhm, Sulfa drugs."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Oh yeah, yeah, we're very careful about that given his diagnosis.",
+      "source_quote": "Oh yeah, yeah, we're very careful about that given his diagnosis."
+    },
+    {
+      "id": "primary_caregiver",
+      "category": "social history",
+      "clinical": "Primary caregiver is the mother.",
+      "lay": "I'm the primary caregiver, its just, uh, me, him and my husband.",
+      "source_quote": "I'm the primary caregiver, its just, uh, me, him and my husband."
+    },
+    {
+      "id": "school_grade",
+      "category": "social history",
+      "clinical": "Currently in grade six.",
+      "lay": "He's in grade six?",
+      "source_quote": "He's in grade six?"
+    },
+    {
+      "id": "no_developmental_concerns",
+      "category": "negatives",
+      "clinical": "No concerns about development or growth.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "no_birth_complications",
+      "category": "past medical history",
+      "clinical": "No complications during pregnancy or birth.",
+      "lay": "Uhm, no, nothing at birth or during pregnancy.",
+      "source_quote": "Uhm, no, nothing at birth or during pregnancy."
+    },
+    {
+      "id": "no_family_smoking",
+      "category": "social history",
+      "clinical": "No one in the household smokes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_alcohol",
+      "category": "social history",
+      "clinical": "No one in the household drinks alcohol.",
+      "lay": "no.",
+      "source_quote": "no."
+    },
+    {
+      "id": "no_family_pets",
+      "category": "social history",
+      "clinical": "No pets in the household.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "social history",
+      "clinical": "No known sick contacts recently.",
+      "lay": "I don't, I don't think so.",
+      "source_quote": "I don't, I don't think so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "No, just been at home.",
+      "source_quote": "No, just been at home."
+    },
+    {
+      "id": "no_family_cf",
+      "category": "negatives",
+      "clinical": "No other family members with cystic fibrosis.",
+      "lay": "No, no, no, no one else does.",
+      "source_quote": "No, no, no, no one else does."
+    },
+    {
+      "id": "carriers_of_cf_gene",
+      "category": "family history",
+      "clinical": "Parents are carriers of the cystic fibrosis gene.",
+      "lay": "we were both found, my, my husband and I were found out have the gene for it.",
+      "source_quote": "we were both found, my, my husband and I were found out have the gene for it."
+    },
+    {
+      "id": "no_family_heart_conditions",
+      "category": "family history",
+      "clinical": "No family history of heart conditions.",
+      "lay": "No, nothing else.",
+      "source_quote": "No, nothing else."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No, nothing else.",
+      "source_quote": "No, nothing else."
+    },
+    {
+      "id": "concern_about_fever",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concern about high fever and potential need for hospitalization.",
+      "lay": "I'm just worried about him, uhm about his fever specifically, it's been high.",
+      "source_quote": "I'm just worried about him, uhm about his fever specifically, it's been high."
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

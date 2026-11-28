@@ -1,0 +1,415 @@
+{
+  "case_id": "RES0046",
+  "source_transcript": "data/fareez/transcripts/RES0046.txt",
+  "dropped_facts": [
+    "dizziness"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "32 years",
+    "gender": "male",
+    "occupation": "chef"
+  },
+  "opening_line": "I've had this cough that started four days ago.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started four days ago.",
+      "lay": "My cough started four days ago.",
+      "source_quote": "I've had this cough that started four days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been ongoing for four days.",
+      "lay": "It's been going on for four days.",
+      "source_quote": "Last four days."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough is getting worse.",
+      "lay": "It's getting worse.",
+      "source_quote": "it's getting getting worse."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing at least every hour for the last two days.",
+      "lay": "I've been coughing at least every hour.",
+      "source_quote": "at least every hour I've been coughing."
+    },
+    {
+      "id": "cough_triggers_smoking",
+      "category": "presenting complaint",
+      "clinical": "Smoking worsens the cough.",
+      "lay": "Smoking definitely makes it worse.",
+      "source_quote": "smoking definitely makes it worse."
+    },
+    {
+      "id": "cough_quality",
+      "category": "presenting complaint",
+      "clinical": "Cough is harsh.",
+      "lay": "The cough's like, yeah, harsh.",
+      "source_quote": "the cough's like, yeah, harsh."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough severity rated 7 out of 10.",
+      "lay": "I'd say it's a 7.",
+      "source_quote": "I'd say it's a 7."
+    },
+    {
+      "id": "cough_dry",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's it's dry."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in cough.",
+      "lay": "Yeah no no blood, just yeah, it's been mostly dry.",
+      "source_quote": "Yeah no no blood, just yeah, it's been mostly dry."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiences shortness of breath after coughing.",
+      "lay": "I've been short of breath after I cough.",
+      "source_quote": "I well I guess I've been short of breath after I cough."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No feelings of heart racing.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_limbs_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in limbs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_calf_pain",
+      "category": "negatives",
+      "clinical": "No pain in calves when walking.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "No fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_throat_pain",
+      "category": "negatives",
+      "clinical": "No pain in throat.",
+      "lay": "My throat's felt OK.",
+      "source_quote": "my throat's felt OK."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No stuffy or runny nose.",
+      "lay": "Nothing like that.",
+      "source_quote": "Uh nothing like that."
+    },
+    {
+      "id": "taste_smell_changes",
+      "category": "presenting complaint",
+      "clinical": "Problems with taste and smell started this morning.",
+      "lay": "I've had problems with both taste and smell.",
+      "source_quote": "I feel like I've um had problems with both taste and smell."
+    },
+    {
+      "id": "taste_smell_onset",
+      "category": "presenting complaint",
+      "clinical": "Changes in taste and smell noticed this morning.",
+      "lay": "I think this morning, I really noticed that.",
+      "source_quote": "I think this morning, um, yeah, I really noticed that."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Weight has been stable.",
+      "lay": "Weight's been stable.",
+      "source_quote": "No, weight's been stable."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No chills reported, felt hot.",
+      "lay": "I felt hot but no chills.",
+      "source_quote": "I felt hot but no chills."
+    },
+    {
+      "id": "no_temperature_taken",
+      "category": "negatives",
+      "clinical": "Temperature has not been taken.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes to hair, nails, or skin.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches_fatigue",
+      "category": "presenting complaint",
+      "clinical": "Experiencing muscle aches and fatigue.",
+      "lay": "I've had a bit of muscle aches and fatigue.",
+      "source_quote": "maybe I've had a bit of uh muscle aches um and fatigue."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea started two days ago.",
+      "lay": "I've had diarrhea for the last two days.",
+      "source_quote": "maybe the last like two days."
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements every few hours.",
+      "lay": "Maybe every few hours.",
+      "source_quote": "maybe every few hours."
+    },
+    {
+      "id": "diarrhea_character",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea is mostly fluid and loose.",
+      "lay": "It's been pretty pretty loose.",
+      "source_quote": "it's been pretty pretty loose."
+    },
+    {
+      "id": "diarrhea_volume",
+      "category": "presenting complaint",
+      "clinical": "Initially a lot of stool, now relatively little.",
+      "lay": "At first it was a lot, but now it just hasn't been much.",
+      "source_quote": "at first it was a lot, but um now it it just hasn't been much."
+    },
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain started around the same time as diarrhea.",
+      "lay": "I think around the same time as the diarrhea.",
+      "source_quote": "I think around the same time as the diarrhea."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Experiencing abdominal pain.",
+      "lay": "Yeah, I have some abdominal pain.",
+      "source_quote": "yeah."
+    },
+    {
+      "id": "abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain is central or general.",
+      "lay": "It's pretty like central or general.",
+      "source_quote": "it's pretty like central or general."
+    },
+    {
+      "id": "abdominal_pain_quality",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain is achy.",
+      "lay": "I'd say it's pretty achy.",
+      "source_quote": "I'd say it's pretty achy."
+    },
+    {
+      "id": "abdominal_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain rated 4 out of 10.",
+      "lay": "Probably like 4.",
+      "source_quote": "Uh probably like 4."
+    },
+    {
+      "id": "abdominal_pain_stability",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain is staying the same.",
+      "lay": "About the same.",
+      "source_quote": "About the same."
+    },
+    {
+      "id": "no_memory_loss",
+      "category": "negatives",
+      "clinical": "No memory loss or confusion.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "normal_urine",
+      "category": "presenting complaint",
+      "clinical": "Urine is normal.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "no_longstanding_conditions",
+      "category": "negatives",
+      "clinical": "No longstanding medical conditions reported.",
+      "lay": "I haven't had anything, any reason to see a doctor for a while.",
+      "source_quote": "I haven't um had anything, any reason to see a doctor for a while."
+    },
+    {
+      "id": "no_chronic_conditions",
+      "category": "negatives",
+      "clinical": "No chronic conditions like high blood pressure or diabetes.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no, nothing like that."
+    },
+    {
+      "id": "past_surgery",
+      "category": "past medical history",
+      "clinical": "Had meniscus repair surgery 10 years ago.",
+      "lay": "I had my meniscus repaired, but that was it.",
+      "source_quote": "I did have a surgery, um yeah I had my meniscus repaired, but that was it."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not taking any medications.",
+      "lay": "I don't take anything.",
+      "source_quote": "No, I don't take anything."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No allergies reported.",
+      "lay": "Uh no allergies.",
+      "source_quote": "Uh no allergies."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "I am, yeah.",
+      "source_quote": "I am, yeah."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions.",
+      "lay": "Um no, nothing like that.",
+      "source_quote": "Um no, nothing like that."
+    },
+    {
+      "id": "no_family_history_gi_conditions",
+      "category": "family history",
+      "clinical": "No family history of GI conditions.",
+      "lay": "No, I haven't heard of any issues like that in my family.",
+      "source_quote": "No, I haven't heard of any issues like that in my family."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "family history",
+      "clinical": "No family history of cancer.",
+      "lay": "Uh no, no cancers.",
+      "source_quote": "Uh no, no cancers."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes about half a pack of cigarettes per day for the last 10 years.",
+      "lay": "I smoke maybe about a half a pack of cigarettes per day.",
+      "source_quote": "I do, um I smoke maybe about a half a pack of cigarettes per day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Smoking for the last 10 years.",
+      "lay": "I've been doing that for the last 10 years.",
+      "source_quote": "for the last uh 10 years."
+    },
+    {
+      "id": "thoughts_of_quitting_smoking",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Has thought about quitting smoking and is reducing intake.",
+      "lay": "I've been slowly cutting it down.",
+      "source_quote": "I've been slowly cutting it down."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_other_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No other recreational drug use reported.",
+      "lay": "Uh nope, nothing like that.",
+      "source_quote": "Uh nope, nothing like that."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks a glass of wine on Sundays.",
+      "lay": "I'll have a glass of um wine on Sundays, but that's about it.",
+      "source_quote": "I'll have a glass of um wine on Sundays, but that's about it."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives in a townhouse with wife and daughter.",
+      "lay": "I live in a townhouse with my wife and daughter.",
+      "source_quote": "I live in a townhouse um with my wife um and daughter."
+    },
+    {
+      "id": "wife_symptoms",
+      "category": "family history",
+      "clinical": "Wife has fatigue and a cough.",
+      "lay": "My wife was talking about being really fatigued and she did mention a cough coming on.",
+      "source_quote": "my my wife was talking about being really fatigued and uh she did mention a cough coming on."
+    },
+    {
+      "id": "no_recent_exposure_to_sick_people",
+      "category": "negatives",
+      "clinical": "No recent exposure to sick individuals.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

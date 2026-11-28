@@ -1,0 +1,155 @@
+{
+  "case_id": "RES0135",
+  "source_transcript": "data/fareez/transcripts/RES0135.txt",
+  "dropped_facts": [
+    "phlegm_color",
+    "no_blood_in_phlegm",
+    "no_chest_pain",
+    "no_fainting_spells",
+    "no_chills_night_sweats",
+    "wet_diapers",
+    "no_eye_redness_discharge",
+    "no_ear_pain_discharge",
+    "runny_nose_onset",
+    "no_skin_changes_rashes",
+    "no_changes_bowel_habits",
+    "no_changes_urinary_habits",
+    "no_bulging_forehead",
+    "no_nausea_vomiting",
+    "no_previous_conditions",
+    "no_previous_hospitalizations_surgeries",
+    "immunizations_up_to_date",
+    "no_complications_pregnancy",
+    "full_term_vaginal_delivery",
+    "no_birth_concerns",
+    "no_growth_development_concerns",
+    "no_recent_illness_in_home",
+    "no_recent_travel",
+    "no_smoking_in_home",
+    "no_pets_or_dust_allergens",
+    "no_other_exposures",
+    "no_family_history_lung_heart_problems",
+    "no_family_history_congenital_genetic_diseases",
+    "no_family_history_cancer"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "1 year",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I'm bringing my one year old daughter in because she's had this fever, runny nose and cough.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever present for 3-4 days.",
+      "lay": "She's had this fever for the past three, four days.",
+      "source_quote": "I'm bringing my one year old daughter in because she's had this fever um, this runny nose and this cough, for the past three, four days."
+    },
+    {
+      "id": "fever_highest_temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever reached up to 39 degrees Celsius.",
+      "lay": "Every time I checked her temperature, it would be pretty high, like 38 or 39.",
+      "source_quote": "every time I checked her temperature, I tried to check her twice a day, it would be pretty high, like 38 or uh, 39."
+    },
+    {
+      "id": "fever_today",
+      "category": "presenting complaint",
+      "clinical": "No fever today.",
+      "lay": "I checked today and she didn't have a fever today.",
+      "source_quote": "I checked today and she didn't have a fever today."
+    },
+    {
+      "id": "wheeze_onset",
+      "category": "presenting complaint",
+      "clinical": "Wheeze started today.",
+      "lay": "She sounds really wheezy now.",
+      "source_quote": "but she sounds really wheezy now."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 3-4 days ago.",
+      "lay": "Yeah, that's right.",
+      "source_quote": "And the cough, that started about three or four days ago as well?"
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough described as harsh.",
+      "lay": "It sounds pretty harsh.",
+      "source_quote": "Um, it sounds pretty harsh."
+    },
+    {
+      "id": "cough_timing",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant throughout the day.",
+      "lay": "It's just always there.",
+      "source_quote": "Uh no it's, it's just always there."
+    },
+    {
+      "id": "phlegm_initial",
+      "category": "presenting complaint",
+      "clinical": "Initially brought up phlegm, now dry.",
+      "lay": "She actually, she used to bring up some phlegm, but now it's, it's pretty dry.",
+      "source_quote": "she actually, she used to bring up some phlegm, but now it's, it's pretty dry."
+    },
+    {
+      "id": "mood_fussy",
+      "category": "presenting complaint",
+      "clinical": "Patient has been fussy.",
+      "lay": "She's been pretty fussy over the past few days.",
+      "source_quote": "she's been pretty fussy, um, yeah, she's been pretty fussy over the past few days."
+    },
+    {
+      "id": "eating_drinking_normal",
+      "category": "presenting complaint",
+      "clinical": "Eating and drinking normal.",
+      "lay": "We've managed to get her to drink and eat okay.",
+      "source_quote": "Yeah, we've managed to get her to drink and eat okay."
+    },
+    {
+      "id": "runny_nose_present",
+      "category": "presenting complaint",
+      "clinical": "Runny nose present, lessening now.",
+      "lay": "Yeah, now that you mention it, yeah, she did have a runny nose.",
+      "source_quote": "Um yeah, now that you mention it, yeah, she did have a runny nose."
+    },
+    {
+      "id": "throat_redness",
+      "category": "presenting complaint",
+      "clinical": "Some redness in the back of the throat noted.",
+      "lay": "I noticed some redness.",
+      "source_quote": "Um, I noticed some, um, yeah, I noticed some redness."
+    },
+    {
+      "id": "past_medical_history_similar_symptoms",
+      "category": "past medical history",
+      "clinical": "Had similar symptoms a few months ago, hospitalized for 1-2 days.",
+      "lay": "When she was a few months old she had similar symptoms, um, and she was like hospitalized for maybe a day or two.",
+      "source_quote": "I mean, when she was a few months old she had similar symptoms, um, and she was like hospitalized for maybe a day or two, but she became better."
+    },
+    {
+      "id": "home_environment",
+      "category": "social history",
+      "clinical": "Lives with parents and grandmother.",
+      "lay": "So it's her dad and I, as well as her um, her grandma.",
+      "source_quote": "Um, so it's her dad and I, as well as her um, her grandma."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "case_id": "RES0060",
+  "source_transcript": "data/fareez/transcripts/RES0060.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "upper respiratory viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "63 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've had a fever and a cough for several days.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "The fever started four days ago.",
+      "source_quote": "I've had a cough these last several days. Yeah, today is Friday so it started Monday."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "The cough started four days ago.",
+      "source_quote": "I've had a cough these last several days. Yeah, today is Friday so it started Monday."
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measured temperature indicating fever.",
+      "lay": "I checked my temperature this morning and it was 38.5.",
+      "source_quote": "I checked my temperature this morning and it was the first time I checked it and it was 38.5."
+    },
+    {
+      "id": "symptoms_worsening",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are worsening.",
+      "lay": "They are getting worse.",
+      "source_quote": "They are getting worse."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling fatigued.",
+      "lay": "I've been starting to feel really fatigued and tired as well.",
+      "source_quote": "I've been starting to feel really fatigued and, uh, tired as well."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "Yeah, it is a dry cough.",
+      "source_quote": "Yeah it is."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No sore throat."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "I haven't been as hungry.",
+      "source_quote": "No, but I haven't been as hungry."
+    },
+    {
+      "id": "taste_change",
+      "category": "negatives",
+      "clinical": "No changes in taste.",
+      "lay": "I feel like I've been tasting my food OK.",
+      "source_quote": "No, I feel like I've been tasting my food OK."
+    },
+    {
+      "id": "smell_change",
+      "category": "negatives",
+      "clinical": "No changes in smell.",
+      "lay": "I feel like I've been able to smell.",
+      "source_quote": "I feel like I've been able to smell."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Mild runny nose.",
+      "lay": "Maybe a little runny, but not too bad.",
+      "source_quote": "Maybe a little runny, but not too bad."
+    },
+    {
+      "id": "sputum_production",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "I am not producing any sputum.",
+      "source_quote": "No sputum."
+    },
+    {
+      "id": "blood_cough",
+      "category": "negatives",
+      "clinical": "No blood associated with cough.",
+      "lay": "I haven't seen any blood.",
+      "source_quote": "I haven't seen any blood."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "I haven't noticed any wheezing.",
+      "source_quote": "I haven't noticed any wheezing."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath after coughing fits.",
+      "lay": "After some of my coughing fits, I can be a little bit shorter in breath.",
+      "source_quote": "Usually well, after some of my coughing fits, I can be a little bit shorter in breath."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "No, I haven't had any chest pain."
+    },
+    {
+      "id": "heart_racing",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "I don't feel like my heart's racing.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "I haven't had any night sweats."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Experiencing chills at night.",
+      "lay": "I have felt a little chilly at night.",
+      "source_quote": "I have felt a little chilly at night."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss reported.",
+      "lay": "It's been about the same.",
+      "source_quote": "No, it's been about the same."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Experiencing nausea.",
+      "lay": "I have been a little nauseous.",
+      "source_quote": "I have been a little nauseous."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I haven't vomited.",
+      "source_quote": "No, I haven't vomited."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headaches have been on and off for several days.",
+      "lay": "It's been on and off these last several days.",
+      "source_quote": "Um, so it's been on and off these last several days."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headaches described as pressure or vice grip.",
+      "lay": "They feel about the same, kind of like a pressure or vice grip on my head.",
+      "source_quote": "Yeah, they they feel about the same, kind of like a pressure or vice grip on my head."
+    },
+    {
+      "id": "body_aches",
+      "category": "presenting complaint",
+      "clinical": "Mild body aches reported.",
+      "lay": "Maybe a little body aches.",
+      "source_quote": "Maybe a little."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I can't think of anybody I've been around who's been sick.",
+      "source_quote": "I can't think of anybody I've been around who's been sick."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "I've just been home.",
+      "source_quote": "Uh, no, I've just been home."
+    },
+    {
+      "id": "memory_loss",
+      "category": "negatives",
+      "clinical": "No memory loss reported.",
+      "lay": "No memory loss or confusion.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "Nothing like that, no.",
+      "source_quote": "Nothing like that, no."
+    },
+    {
+      "id": "overall_health",
+      "category": "presenting complaint",
+      "clinical": "Patient reports being otherwise healthy.",
+      "lay": "I've been told I had high cholesterol.",
+      "source_quote": "Um, yeah I've well, I've been told I had high cholesterol so I've been taking Rosuvastatin for that the past few years."
+    },
+    {
+      "id": "cholesterol_medication",
+      "category": "medication",
+      "clinical": "Patient is taking Rosuvastatin for high cholesterol.",
+      "lay": "I'm taking Rosuvastatin for that.",
+      "source_quote": "I've been told I had high cholesterol so I've been taking Rosuvastatin for that the past few years."
+    },
+    {
+      "id": "diabetes_status",
+      "category": "presenting complaint",
+      "clinical": "Patient is pre-diabetic.",
+      "lay": "I'm pre-diabetic as well.",
+      "source_quote": "I'm sorry I'm pre-diabetic as well."
+    },
+    {
+      "id": "last_blood_work",
+      "category": "past medical history",
+      "clinical": "Last blood work done six months ago.",
+      "lay": "I think, uh six months ago.",
+      "source_quote": "I think, uh six months ago."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of bladder cancer.",
+      "lay": "I think my grandfather had bladder cancer.",
+      "source_quote": "I think my grandfather had bladder cancer, but, uh, I'm not sure."
+    },
+    {
+      "id": "urinary_changes",
+      "category": "negatives",
+      "clinical": "No changes in urinary habits.",
+      "lay": "I haven't had any changes there.",
+      "source_quote": "No, I haven't had any changes there and I haven't noticed any like blood or color changes."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "I do not smoke.",
+      "source_quote": "Um, no I do not."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol on weekends.",
+      "lay": "I just have a few beers on the weekend.",
+      "source_quote": "I just have a few beers on the weekend. Like probably I don't know two or three on Saturday and Sunday."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in a duplex with girlfriend.",
+      "lay": "I live with my girlfriend.",
+      "source_quote": "Yeah, I live with my girlfriend."
+    },
+    {
+      "id": "carpets_mold_asbestos",
+      "category": "negatives",
+      "clinical": "No concerns about carpets, mold, or asbestos.",
+      "lay": "Not in our unit.",
+      "source_quote": "Not in our unit so I mean, maybe upstairs, but if it's anything like our place, then no."
+    },
+    {
+      "id": "immunizations",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I get the flu shot every year.",
+      "source_quote": "I am, yeah, I get the flu shot every year."
+    },
+    {
+      "id": "antibiotics_recently",
+      "category": "negatives",
+      "clinical": "No recent antibiotics taken.",
+      "lay": "I haven't had any antibiotics for a long time.",
+      "source_quote": "No, no, I haven't had any antibiotics for a long time."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergic to penicillin.",
+      "lay": "I'm allergic to penicillin.",
+      "source_quote": "Penicillin. I break out in hives."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "History of inguinal hernia repair.",
+      "lay": "I had an inguinal hernia repaired about five years ago.",
+      "source_quote": "Yeah I had an inguinal hernia repaired about five years ago."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "case_id": "RES0027",
+  "source_transcript": "data/fareez/transcripts/RES0027.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "27 years",
+    "gender": "female",
+    "occupation": "marketing"
+  },
+  "opening_line": "I've been coughing for the past three days and it I can't seem to stop.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough lasting for three days.",
+      "lay": "I've been coughing for the past three days.",
+      "source_quote": "I've been coughing for the past three days and it I can't seem to stop."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "No, it's it's dry."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough is worsening.",
+      "lay": "It seems to be getting worse.",
+      "source_quote": "you know, it seems to be getting worse."
+    },
+    {
+      "id": "cough_effect_on_sleep",
+      "category": "presenting complaint",
+      "clinical": "Cough is affecting sleep.",
+      "lay": "It's affecting my sleep.",
+      "source_quote": "It's affecting my sleep, so I just really like to get this fixed."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started today.",
+      "lay": "I even feel hot like I have a fever or something.",
+      "source_quote": "now I even feel hot like I have a fever or something."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever has been present for less than a day.",
+      "lay": "That was just today.",
+      "source_quote": "That was just today."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No, it's it's dry.",
+      "source_quote": "No, it's it's dry."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No no blood.",
+      "source_quote": "No no blood."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "negatives",
+      "clinical": "No identified triggers for cough.",
+      "lay": "Um, no, not that I noticed.",
+      "source_quote": "Um, no, not that I noticed."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other significant symptoms reported.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "cough_constant",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant throughout the day.",
+      "lay": "It's just all day.",
+      "source_quote": "It's just all day."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports fatigue.",
+      "lay": "I've been really tired.",
+      "source_quote": "I've been really tired but I don't know if that's because I can't get any seem to get any sleep."
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a slight headache.",
+      "lay": "Maybe a slight headache.",
+      "source_quote": "Maybe a slight headache, but also I'm not too sure if that's because I've been coughing and it's putting strain on my head."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose.",
+      "lay": "Mmmm, no no.",
+      "source_quote": "Mmmm, no no."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite is okay but affected by cough.",
+      "lay": "My appetite's been OK.",
+      "source_quote": "My appetite's been OK. I also it's just hard to eat because I'm coughing so much."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "Um no weight loss.",
+      "source_quote": "Um no weight loss."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced chills last night.",
+      "lay": "Maybe a little bit last night now that I think about it.",
+      "source_quote": "Maybe a little bit last night now that I think about it."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced night sweats last night.",
+      "lay": "A little bit last night.",
+      "source_quote": "A little bit last night."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Um no, no chest pain no.",
+      "source_quote": "Um no, no chest pain no."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "Um no, no dizziness.",
+      "source_quote": "Um no, no dizziness."
+    },
+    {
+      "id": "no_loss_of_taste_or_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No diarrhea.",
+      "source_quote": "No diarrhea."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Patient reports muscle aches.",
+      "lay": "A little bit of both, yeah.",
+      "source_quote": "A little bit of both, yeah."
+    },
+    {
+      "id": "hypothyroidism",
+      "category": "past medical history",
+      "clinical": "Patient has a history of hypothyroidism.",
+      "lay": "I have hypothyroidism.",
+      "source_quote": "I have hypothyroidism."
+    },
+    {
+      "id": "synthroid_medication",
+      "category": "medication",
+      "clinical": "Patient is taking Synthroid for hypothyroidism.",
+      "lay": "I'm on Synthroid.",
+      "source_quote": "I'm on Synthroid."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appendectomy",
+      "category": "past medical history",
+      "clinical": "Patient had an appendectomy in adolescence.",
+      "lay": "I had my appendix removed when I was a teenager.",
+      "source_quote": "I had my appendix removed when I was a teenager."
+    },
+    {
+      "id": "no_surgery_complications",
+      "category": "negatives",
+      "clinical": "No complications from appendectomy.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Patient lives with husband and two teenage children.",
+      "lay": "I live with my husband and two children who are both teenagers.",
+      "source_quote": "I live with my husband and two children who are both teenagers."
+    },
+    {
+      "id": "husband_sick",
+      "category": "social history",
+      "clinical": "Husband has been vomiting and feeling hot for two days.",
+      "lay": "My husband has been throwing up for the past two days and I think he was feeling a little hot too.",
+      "source_quote": "My husband has been throwing up for the past two days and I think he was feeling a little hot too."
+    },
+    {
+      "id": "no_husband_assessment",
+      "category": "negatives",
+      "clinical": "Husband has not been assessed by a physician.",
+      "lay": "No, I tried to bring him today, but he refused.",
+      "source_quote": "No, I tried to bring him today, but he refused."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I'll have a glass of wine with dinner once in awhile.",
+      "source_quote": "I'll have a glass of wine with dinner once in awhile."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Patient has smoked marijuana occasionally.",
+      "lay": "I have smoked marijuana. I don't regularly do it.",
+      "source_quote": "I have smoked marijuana. I don't regularly do it."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No other recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sister_heart_attack",
+      "category": "family history",
+      "clinical": "Patient's sister had a heart attack recently.",
+      "lay": "My sister, who's 15 years older than I am, she had a heart attack quite recently.",
+      "source_quote": "My sister, who's 15 years older than I am, she had a heart attack quite recently."
+    },
+    {
+      "id": "no_parent_heart_problems",
+      "category": "negatives",
+      "clinical": "No heart problems reported in parents.",
+      "lay": "No, they were both healthy and they passed away a few years ago, but they died of old age, I guess you can say.",
+      "source_quote": "No, they were both healthy and they passed away a few years ago, but they died of old age, I guess you can say."
+    },
+    {
+      "id": "no_family_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

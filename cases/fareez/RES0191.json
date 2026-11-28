@@ -1,0 +1,398 @@
+{
+  "case_id": "RES0191",
+  "source_transcript": "data/fareez/transcripts/RES0191.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral rhinosinusitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "38 years",
+    "gender": "female",
+    "occupation": "working from home"
+  },
+  "opening_line": "I've been having this nasal obstruction and discharge for the past week.",
+  "facts": [
+    {
+      "id": "nasal_obstruction_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal obstruction",
+      "lay": "I've been having this nasal obstruction for the past week.",
+      "source_quote": "I have been having this nasal obstruction and discharge for the past week and it doesn't seem to be going away and it's bothering me so I thought I would get it checked out by you."
+    },
+    {
+      "id": "nasal_discharge_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal discharge",
+      "lay": "I've been having this discharge for the past week.",
+      "source_quote": "I have been having this nasal obstruction and discharge for the past week and it doesn't seem to be going away and it's bothering me so I thought I would get it checked out by you."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge",
+      "lay": "It's mostly clear, it doesn't have a color to it.",
+      "source_quote": "Yeah, it's a. It's mostly clear, it doesn't, it doesn't have a color to it."
+    },
+    {
+      "id": "breathing_difficulties",
+      "category": "presenting complaint",
+      "clinical": "Difficulty breathing at night",
+      "lay": "I just need to shift to one side or the other to unblock my airways.",
+      "source_quote": "I just need to shift to one side or the other to like unblock my airways."
+    },
+    {
+      "id": "no_facial_pain",
+      "category": "negatives",
+      "clinical": "No facial pain reported",
+      "lay": "I haven't had any pain on my face.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_changes_smell",
+      "category": "negatives",
+      "clinical": "No significant changes to sense of smell",
+      "lay": "I can still smell like candles and things like that.",
+      "source_quote": "I can still eat. I can still smell like candles and things like that so, maybe go with no."
+    },
+    {
+      "id": "no_changes_taste",
+      "category": "negatives",
+      "clinical": "No changes to sense of taste",
+      "lay": "I haven't had any changes to my sense of taste.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or pain",
+      "lay": "I haven't had any eye redness or pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain or discharge",
+      "lay": "I haven't had any ear pain or discharge.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing",
+      "lay": "I haven't had any changes to my vision or hearing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported",
+      "lay": "I haven't had a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported",
+      "lay": "I haven't had a cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath",
+      "lay": "I haven't had any shortness of breath.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported",
+      "lay": "I haven't had any wheezing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported",
+      "lay": "I haven't coughed up any blood.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness",
+      "lay": "I haven't had any lightheadedness or dizziness.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported",
+      "lay": "I haven't felt like my heart's beating really fast.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills",
+      "lay": "I haven't had any fevers or chills.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss",
+      "lay": "I haven't had any unexpected weight loss.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_appetite",
+      "category": "negatives",
+      "clinical": "No loss of appetite",
+      "lay": "I haven't had any loss of appetite.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting",
+      "lay": "I haven't had any nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported",
+      "lay": "I haven't had any abdominal pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation",
+      "lay": "I haven't had any diarrhea or constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported",
+      "lay": "I haven't had any painful urination or urinary frequency.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported",
+      "lay": "I haven't had any skin rashes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_joint_pain",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains",
+      "lay": "I haven't had any muscle aches or joint pains.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_memory_loss_confusion",
+      "category": "negatives",
+      "clinical": "No memory loss or confusion",
+      "lay": "I haven't had any memory loss or confusion.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue_malaise",
+      "category": "negatives",
+      "clinical": "No fatigue or malaise",
+      "lay": "I haven't had any fatigue or malaise.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_sneezing",
+      "category": "negatives",
+      "clinical": "No sneezing reported",
+      "lay": "I haven't had any sneezing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_prior_medical_conditions",
+      "category": "negatives",
+      "clinical": "No prior medical conditions",
+      "lay": "I'm actually pretty healthy.",
+      "source_quote": "No, I'm actually pretty healthy."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "negatives",
+      "clinical": "No prior surgeries or hospitalizations",
+      "lay": "I haven't had any prior surgeries or hospitalizations.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported",
+      "lay": "I don't have any allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications taken regularly",
+      "lay": "I don't take any medications.",
+      "source_quote": "No, I don't take any medications."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Living situation",
+      "lay": "I live by myself right now.",
+      "source_quote": "I live by myself right now. I live in an apartment downtown."
+    },
+    {
+      "id": "working_from_home",
+      "category": "social history",
+      "clinical": "Employment status",
+      "lay": "I'm working right now, but I'm working from home.",
+      "source_quote": "I'm working right now, but I'm working from home."
+    },
+    {
+      "id": "no_contact_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals",
+      "lay": "I haven't been around anybody who's been sick.",
+      "source_quote": "No one personally, but I do go to the grocery store and the bank and all the essential things."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel",
+      "lay": "I haven't traveled anywhere recently.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "in_relationship",
+      "category": "social history",
+      "clinical": "Relationship status",
+      "lay": "I am in a relationship.",
+      "source_quote": "I am."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Sexual activity status",
+      "lay": "I am sexually active.",
+      "source_quote": "I am."
+    },
+    {
+      "id": "partner_duration",
+      "category": "social history",
+      "clinical": "Duration of relationship",
+      "lay": "We've been together for the past five years.",
+      "source_quote": "Uhm yeah, so we've been together for the past five years."
+    },
+    {
+      "id": "only_partner",
+      "category": "social history",
+      "clinical": "Only sexual partner",
+      "lay": "He's the only sexual partner I have.",
+      "source_quote": "Yeah, he's the only sexual partner I have."
+    },
+    {
+      "id": "birth_control_use",
+      "category": "social history",
+      "clinical": "Birth control method",
+      "lay": "I use birth control.",
+      "source_quote": "Birth control."
+    },
+    {
+      "id": "no_sti_concerns",
+      "category": "negatives",
+      "clinical": "No concerns for sexually transmitted infections",
+      "lay": "I don't have any concern for a sexually transmitted infection.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported",
+      "lay": "I don't smoke cigarettes.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "no_cannabis_use",
+      "category": "negatives",
+      "clinical": "No cannabis use reported",
+      "lay": "I don't smoke cannabis or use cannabis products.",
+      "source_quote": "Uh, nope."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use",
+      "lay": "I don't use any recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption",
+      "lay": "I drink a glass of wine every day.",
+      "source_quote": "I do, I'll have like a glass of wine every day."
+    },
+    {
+      "id": "no_family_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions",
+      "lay": "There are no heart conditions that run in my family.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_diabetes_high_blood_pressure",
+      "category": "negatives",
+      "clinical": "No family history of diabetes or high blood pressure",
+      "lay": "I don't think there are any diabetes or high blood pressure in my family.",
+      "source_quote": "Uhm, I don't think so."
+    },
+    {
+      "id": "family_colon_cancer",
+      "category": "family history",
+      "clinical": "Family history of colon cancer",
+      "lay": "There's colon cancer in my family.",
+      "source_quote": "Uhm, there's colon cancer in the family."
+    },
+    {
+      "id": "grandfather_colon_cancer_age",
+      "category": "family history",
+      "clinical": "Age of family member at diagnosis",
+      "lay": "My grandfather had colon cancer at 55.",
+      "source_quote": "Uhm, my grandfather, he was 55."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

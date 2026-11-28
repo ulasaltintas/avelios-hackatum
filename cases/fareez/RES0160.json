@@ -1,0 +1,251 @@
+{
+  "case_id": "RES0160",
+  "source_transcript": "data/fareez/transcripts/RES0160.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral gastroenteritis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "52 years",
+    "gender": "male",
+    "occupation": "car shop worker"
+  },
+  "opening_line": "I've been having this cough and recently also started noticing that I've been having some diarrhea.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 5 days ago.",
+      "lay": "The cough started around 5 days ago.",
+      "source_quote": "The cough started around 5 days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for 5 days.",
+      "lay": "I've been having this cough for the last week.",
+      "source_quote": "I've been having for the last week this cough."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry.",
+      "lay": "It's more of a dry cough.",
+      "source_quote": "It's uh, it's more of a dry cough."
+    },
+    {
+      "id": "cough_improvement",
+      "category": "presenting complaint",
+      "clinical": "Cough is getting better.",
+      "lay": "I think it's a little bit better.",
+      "source_quote": "but now I think it's a little bit better."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea started 2 days ago.",
+      "lay": "The diarrhea started just two days ago.",
+      "source_quote": "The diarrhea started just two days ago."
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea occurs 8 to 10 times in the last 2 days.",
+      "lay": "I'm having to go like almost 8 to 10 times in the last two days.",
+      "source_quote": "I'm having to go like almost 8 to 10 times in the last two days."
+    },
+    {
+      "id": "diarrhea_character",
+      "category": "presenting complaint",
+      "clinical": "Stool is mostly watery.",
+      "lay": "Yeah, it's mostly watery.",
+      "source_quote": "Yeah, it's mostly watery."
+    },
+    {
+      "id": "diarrhea_blood",
+      "category": "negatives",
+      "clinical": "No blood in stool.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present for a few days.",
+      "lay": "I've also been having like a little bit of a headache as well in the last few days.",
+      "source_quote": "But I, I have also been having like a little bit of a headache as well in the last few days."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is located in the forehead on both sides.",
+      "lay": "Just in the like on my forehead, on both sides.",
+      "source_quote": "Just in the like on my forehead, on both sides."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache has an aching sensation.",
+      "lay": "Aching sensation.",
+      "source_quote": "Aching sensation."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity is 5 out of 10 currently, was 7 out of 10 yesterday.",
+      "lay": "Right now, probably a 5, but it was probably like a 7 yesterday.",
+      "source_quote": "Right now, probably a 5, but it was probably like a 7 yesterday."
+    },
+    {
+      "id": "headache_improvement",
+      "category": "presenting complaint",
+      "clinical": "Headache may be improving due to medication.",
+      "lay": "I took Tylenol so I don't know if it's just better because of that.",
+      "source_quote": "Right now, like today I took Tylenol so I don't know if it's just better because of that."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever or chills.",
+      "lay": "I know I haven't felt any fever, chills.",
+      "source_quote": "I know I haven't felt any fever, chills."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or difficulty breathing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Mild discomfort in the abdomen due to frequent bowel movements.",
+      "lay": "Just like a little discomfort with going to the washroom so much.",
+      "source_quote": "Um just like a little discomfort with going to the washroom so much."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "numbness_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling in arms or feet.",
+      "lay": "Uh, no, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "smell_change",
+      "category": "presenting complaint",
+      "clinical": "Slight decrease in sense of smell.",
+      "lay": "I've been able to smell less.",
+      "source_quote": "I would say in the last few days, maybe a little like I've been able to smell less."
+    },
+    {
+      "id": "taste_change",
+      "category": "negatives",
+      "clinical": "No change in sense of taste.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "contact_with_sick",
+      "category": "negatives",
+      "clinical": "No known contact with sick individuals.",
+      "lay": "Uh, no, not that I know of.",
+      "source_quote": "Uh, no, not that I know of."
+    },
+    {
+      "id": "work_environment",
+      "category": "social history",
+      "clinical": "Works in a car shop and interacts with people.",
+      "lay": "So I work at like a car shop.",
+      "source_quote": "So I work at like a car shop."
+    },
+    {
+      "id": "mask_use",
+      "category": "social history",
+      "clinical": "Usually wears a mask and maintains social distancing at work.",
+      "lay": "Yeah, most of the times I would say we're pretty strict with that.",
+      "source_quote": "Yeah, most of the times I would say we're pretty strict, strict with that."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife.",
+      "lay": "I just live with my wife.",
+      "source_quote": "I just live with my wife."
+    },
+    {
+      "id": "wife_health",
+      "category": "negatives",
+      "clinical": "Wife has no symptoms and is healthy.",
+      "lay": "No, she's been fine and she doesn't have any symptoms.",
+      "source_quote": "No, she's been fine and she doesn't have any symptoms."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Used to smoke half a pack a day for 15 years, quit smoking.",
+      "lay": "I used to smoke in my 20s and 30s, but I quit smoking.",
+      "source_quote": "Oh yeah, I do, or I used to smoke in my 20s and 30s, but I quit smoking."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks a beer every day.",
+      "lay": "I probably have a beer every day.",
+      "source_quote": "Uh, I probably have a beer every day."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Takes Lipitor for high cholesterol and Ramipril for blood pressure.",
+      "lay": "I take this medication called, I think it's it's like a Lipitor. And then I take uh, Ramipril for the blood pressure.",
+      "source_quote": "Uhm, I take this medication called, I think it's it's like a Lipitor. And then I take uh, Ramipril for the blood pressure."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Not that I know of, no.",
+      "source_quote": "Not that I know of, no."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "I think, uh, diabetes, and for my family, but I I I don't have it.",
+      "source_quote": "Uhm so I think, uh, diabetes, and for my family, but I I I don't have it."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of ovarian cancer.",
+      "lay": "On my mom's side and there was someone, like my aunt did have ovarian cancer.",
+      "source_quote": "On my mom's side and there was someone, like my aunt did have ovarian cancer."
+    },
+    {
+      "id": "past_surgeries",
+      "category": "past medical history",
+      "clinical": "Had appendectomy in 20s, no other surgeries or hospitalizations.",
+      "lay": "I had a surgery to remove my appendix in my 20s and since then, no.",
+      "source_quote": "Uhm I had a surgery to remove my appendix in my 20s and since then, no."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

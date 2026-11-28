@@ -1,0 +1,193 @@
+{
+  "case_id": "RES0142",
+  "source_transcript": "data/fareez/transcripts/RES0142.txt",
+  "dropped_facts": [
+    "no_cough",
+    "pain_on_sides_of_neck",
+    "lumps_on_neck"
+  ],
+  "speaker": "patient",
+  "diagnosis": "strep throat",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "46 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've just been feeling like I have this really sore throat for the last week.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "My sore throat started a week ago.",
+      "source_quote": "I've just been feeling um, like I have this really sore throat for the last uh, week."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "I've had this sore throat for a week.",
+      "source_quote": "I've just been feeling um, like I have this really sore throat for the last uh, week."
+    },
+    {
+      "id": "chills_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chills symptoms.",
+      "lay": "I've been feeling chills over the last few nights.",
+      "source_quote": "I've been feeling them over the last few nights."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fatigue symptoms.",
+      "lay": "I've been feeling very tired over the last whole week.",
+      "source_quote": "I've also just been feeling very tired and um, over the last whole week as well."
+    },
+    {
+      "id": "pain_when_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Pain experienced when swallowing.",
+      "lay": "I do get some pain when swallowing.",
+      "source_quote": "I definitely feel like uh, I do get some pain ones following, but it may be just with the sore throat."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "Uh, no headaches."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "Absence of stuffy nose.",
+      "lay": "I don't have a stuffy nose.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_sinus_congestion",
+      "category": "negatives",
+      "clinical": "Absence of sinus congestion.",
+      "lay": "I don't have sinus congestion.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_difficulties_breathing",
+      "category": "negatives",
+      "clinical": "Absence of breathing difficulties.",
+      "lay": "I don't have any difficulties breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "Absence of heart racing.",
+      "lay": "I don't feel like my heart is racing.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_changes_in_bowel_movements",
+      "category": "negatives",
+      "clinical": "Absence of changes in bowel movements.",
+      "lay": "I haven't had any changes in my bowel movements.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "Absence of belly pain.",
+      "lay": "I don't have any belly pain.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No known medical conditions.",
+      "lay": "I've been pretty healthy all my life.",
+      "source_quote": "No, I've been pretty healthy all my life."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No current medications.",
+      "lay": "I'm not on any medications.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "My mom has diabetes.",
+      "source_quote": "I think um, my mom has diabetes, but that's about it."
+    },
+    {
+      "id": "living_with_mother",
+      "category": "social history",
+      "clinical": "Living situation with mother.",
+      "lay": "I live with my mom.",
+      "source_quote": "I live with uh, my mom."
+    },
+    {
+      "id": "no_other_household_members",
+      "category": "social history",
+      "clinical": "No other household members.",
+      "lay": "It's just us two.",
+      "source_quote": "No, it's just us two."
+    },
+    {
+      "id": "recent_exposure_to_sick_person",
+      "category": "social history",
+      "clinical": "Recent exposure to a person with similar symptoms.",
+      "lay": "My boyfriend had similar symptoms a few weeks ago.",
+      "source_quote": "Um my, my boyfriend, he kind of had similar symptoms, I would say a few weeks ago."
+    },
+    {
+      "id": "boyfriend_no_doctor_visit",
+      "category": "social history",
+      "clinical": "Boyfriend did not see a doctor for symptoms.",
+      "lay": "He didn't want to go to the doctor.",
+      "source_quote": "No, he didn't want to go to the doctor."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "I've been having all my immunizations.",
+      "source_quote": "Yeah, I've been having all my immunizations."
+    },
+    {
+      "id": "using_lozenges",
+      "category": "medication",
+      "clinical": "Using lozenges for sore throat relief.",
+      "lay": "I've been using some lozenges.",
+      "source_quote": "Um, just some lozenges."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

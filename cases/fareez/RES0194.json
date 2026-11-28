@@ -1,0 +1,328 @@
+{
+  "case_id": "RES0194",
+  "source_transcript": "data/fareez/transcripts/RES0194.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "30 years",
+    "gender": "null",
+    "occupation": "pharmacy worker"
+  },
+  "opening_line": "Hi, I’ve come in today because I had this cough.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started three days ago.",
+      "lay": "The cough started three days ago.",
+      "source_quote": "It started three days ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "It's dry.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "I'm not coughing up any sputum or blood.",
+      "source_quote": "No, I'm not coughing up any sputum or or blood."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches started three days ago.",
+      "lay": "I've also started to have these headaches and been feeling really kinda achy all over.",
+      "source_quote": "I've come in today because I had this cough. It started three days ago and since that time I've also started to have um these headaches and been feeling really kinda achy all over."
+    },
+    {
+      "id": "muscle_aches_character",
+      "category": "presenting complaint",
+      "clinical": "Generalized muscle aches.",
+      "lay": "It's like kind of all over the feel, just generally achy.",
+      "source_quote": "It's like kind of all over the feel, just generally achy."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headaches started three days ago.",
+      "lay": "I've had this headache as well. It's kind of come and gone a little bit over the last couple of days.",
+      "source_quote": "Yeah, I've had this headache as well. It's kind of come and gone a little bit over the last couple of days."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache located at the front of the forehead.",
+      "lay": "I feel it right at the front of my forehead, kind of on both sides of my head.",
+      "source_quote": "I feel it right at the front of my my forehead, kind of on both sides of my head."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Pressure-like headache.",
+      "lay": "It's more like pressure.",
+      "source_quote": "It's more like pressure."
+    },
+    {
+      "id": "headache_frequency",
+      "category": "presenting complaint",
+      "clinical": "Headaches occur intermittently.",
+      "lay": "I've had a little bit of a headache each day.",
+      "source_quote": "but had a little bit of a headache each day."
+    },
+    {
+      "id": "feverish",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling noted.",
+      "lay": "I have felt a little bit feverish.",
+      "source_quote": "Um I have I I have felt a little bit feverish."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling started two days ago.",
+      "lay": "Maybe within the last couple of days as well.",
+      "source_quote": "Um yeah, maybe within the last couple of days as well."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "I haven't had any chills though.",
+      "source_quote": "I haven't had any chills though."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I haven’t uh had any sore throat.",
+      "source_quote": "Um. No I haven’t uh had any any sore throat or chest pain, no runny nose either."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "Um. No I haven’t uh had any any sore throat or chest pain, no runny nose either."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No runny nose either.",
+      "source_quote": "Um. No I haven’t uh had any any sore throat or chest pain, no runny nose either."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea started one day ago.",
+      "lay": "I actually had um. You mentioned diarrhea for the past. A day as well.",
+      "source_quote": "Uh yeah, I have had I actually had um. You mentioned diarrhea for the past. A day as well."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported.",
+      "lay": "No blood in the stool.",
+      "source_quote": "No blood in the stool."
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite noted.",
+      "lay": "I've been less hungry for sure.",
+      "source_quote": "Uhm. I've been less hungry for sure."
+    },
+    {
+      "id": "stable_weight",
+      "category": "negatives",
+      "clinical": "No changes in weight reported.",
+      "lay": "My weight's been stable recently, so no changes in weight.",
+      "source_quote": "but my weights been stable recently, so no changes in weight."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "I haven't traveled anywhere.",
+      "source_quote": "I mean, I I haven't traveled anywhere."
+    },
+    {
+      "id": "no_contact_with_ill_person",
+      "category": "negatives",
+      "clinical": "No contact with ill persons reported.",
+      "lay": "I don't think so.",
+      "source_quote": "Um yeah, I don't. I don't think so."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_taste_or_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell reported.",
+      "lay": "No.",
+      "source_quote": "Um. Ah no."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No no no..",
+      "source_quote": "No no no.."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_exposure_to_fumes",
+      "category": "negatives",
+      "clinical": "No exposure to fumes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No known medical conditions reported.",
+      "lay": "I've been healthy.",
+      "source_quote": "No, I've been healthy."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Taking multivitamin and vitamin D.",
+      "lay": "I'm a multi vitamin and vitamin D.",
+      "source_quote": "No, just I. I'm a multi vitamin and vitamin D."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No medication allergies reported.",
+      "lay": "No no allergies.",
+      "source_quote": "No no allergies."
+    },
+    {
+      "id": "peanut_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to peanuts with EpiPen.",
+      "lay": "I do have an allergy to peanuts and so I carry an EpiPen for that.",
+      "source_quote": "I do have an allergy to peanuts and so I carry an EpiPen for that, but uh that's the only food."
+    },
+    {
+      "id": "past_surgery",
+      "category": "past medical history",
+      "clinical": "History of ACL repair surgery 10 years ago.",
+      "lay": "I did have surgery like an ACL repair and repaired knee and knee surgery about 10 years ago.",
+      "source_quote": "Um I did have surgery like an ACL repair and repaired knee and knee surgery about 10 years ago."
+    },
+    {
+      "id": "family_history_hypertension",
+      "category": "family history",
+      "clinical": "Family history of hypertension in father.",
+      "lay": "My dad had high high blood pressure.",
+      "source_quote": "Uh. My dad had high high blood pressure."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in grandfather.",
+      "lay": "My Grandfather I had had lung cancer actually when he was in his 80s when he passed away from that.",
+      "source_quote": "Yeah, my Grandfather I had had lung cancer actually when he was in his 80s when he passed away from that and he was a smoker's whole life."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Currently employed at a pharmacy company.",
+      "lay": "I work for a pharmacy company so I've been having to go into the office sometimes to help kind of prepare stuff.",
+      "source_quote": "Yeah, I I have been working. I work for a. A pharmacy company so I've been having to go into the office sometimes to help kind of prepare. Stuff."
+    },
+    {
+      "id": "no_symptoms_at_work",
+      "category": "negatives",
+      "clinical": "No symptoms reported at workplace.",
+      "lay": "I don't think I don’t, haven't noticed anybody been who's been sick.",
+      "source_quote": "Um. No, I don't think I don’t, haven't noticed anybody been who's been sick."
+    },
+    {
+      "id": "mask_usage",
+      "category": "social history",
+      "clinical": "Masks are worn at work.",
+      "lay": "Yeah, we've been wearing masks and and there are cleaning protocols and distancing protocols as well.",
+      "source_quote": "Yeah, we've been wearing masks and and there are cleaning protocols and distancing protocols as well."
+    },
+    {
+      "id": "no_work_since_symptoms",
+      "category": "negatives",
+      "clinical": "Has not gone into work since symptoms started.",
+      "lay": "I've actually. I've been off for the last couple of days.",
+      "source_quote": "No, no, I've actually. I've been off for the the last couple of days."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife in a townhouse.",
+      "lay": "I live with my wife and we live in a townhouse just right in the city here.",
+      "source_quote": "Yeah, so I live with my I live with my wife and we live in a townhouse just right in the city here."
+    },
+    {
+      "id": "wife_symptoms",
+      "category": "negatives",
+      "clinical": "Wife has no symptoms reported.",
+      "lay": "She hasn't. She's been been feeling good.",
+      "source_quote": "Uh no she hasn't. She's been been feeling good."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Currently not a smoker.",
+      "lay": "No, I'm not a smoker.",
+      "source_quote": "No, I'm not a smoker."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Occasional use of CBD oil.",
+      "lay": "I will sometimes use like the CBD or yeah like the oils, but that that's it.",
+      "source_quote": "I will sometimes use like the CBD or yeah like the oils, but that that's it."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption, about 3-4 beers a week.",
+      "lay": "I'll have a few beers on the weekend sometimes like, but that that's that's about it.",
+      "source_quote": "Yeah, I'll have a few beers on the weekend sometimes like, but that that's that's about it. Maybe like 3 or 4 beers a week."
+    },
+    {
+      "id": "concern_about_covid",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient is concerned about COVID-19.",
+      "lay": "I was just worried that it could be covid with how everything's going on.",
+      "source_quote": "Yeah, I was just worried that it could be covid with how everything's going on."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

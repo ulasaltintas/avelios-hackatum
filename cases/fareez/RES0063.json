@@ -1,0 +1,330 @@
+{
+  "case_id": "RES0063",
+  "source_transcript": "data/fareez/transcripts/RES0063.txt",
+  "dropped_facts": [
+    "family_history_cancer"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "64 years",
+    "gender": "null",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling just really down recently.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat.",
+      "lay": "I started off by having this sore throat which started around 5 days ago.",
+      "source_quote": "I started off by having this sore throat which started around 5 days ago."
+    },
+    {
+      "id": "chills_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chills.",
+      "lay": "I started having chills like 3 days ago.",
+      "source_quote": "I started having chills like 3 days ago."
+    },
+    {
+      "id": "muscle_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of muscle aches.",
+      "lay": "I've been getting muscle aches all over my body within the last three to four days.",
+      "source_quote": "within the last three to four days I've been getting muscle aches all over my body."
+    },
+    {
+      "id": "difficulty_swallowing_solids",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing solids due to sore throat.",
+      "lay": "I have a little bit of trouble with solids with a sore throat.",
+      "source_quote": "A little bit with solids with a sore throat."
+    },
+    {
+      "id": "difficulty_swallowing_liquids",
+      "category": "negatives",
+      "clinical": "No difficulty swallowing liquids.",
+      "lay": "I'm doing OK right now with liquids.",
+      "source_quote": "liquids, I'm doing OK right now."
+    },
+    {
+      "id": "voice_changes",
+      "category": "negatives",
+      "clinical": "No changes in voice.",
+      "lay": "I think my voice has been the same.",
+      "source_quote": "I think my voice has been the same."
+    },
+    {
+      "id": "taste_smell_changes",
+      "category": "negatives",
+      "clinical": "No changes in taste or smell.",
+      "lay": "I don't think so.",
+      "source_quote": "no, I don't think so."
+    },
+    {
+      "id": "hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes in hearing.",
+      "lay": "No, no changes.",
+      "source_quote": "No, no changes."
+    },
+    {
+      "id": "vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision.",
+      "lay": "No, no changes.",
+      "source_quote": "No, no changes."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss.",
+      "lay": "I probably have gained weight.",
+      "source_quote": "I probably have gained weight."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue over the last few days.",
+      "lay": "I do feel pretty tired over the last few days.",
+      "source_quote": "I do feel pretty tired over the last few days."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No changes in skin, hair, or nails.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough.",
+      "lay": "I haven't really noticed the cough.",
+      "source_quote": "No, I haven't really noticed the cough."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath or wheezing.",
+      "lay": "No, no shortness of breath or wheezing.",
+      "source_quote": "No, no shortness of breath or wheezing."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No, I haven't had any of those.",
+      "source_quote": "No, I haven't had any of those."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "I go regularly once a day and I haven't noticed any watery stool or diarrhea.",
+      "source_quote": "I go regularly once a day and I haven't noticed any watery stool or diarrhea."
+    },
+    {
+      "id": "appetite_changes",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite due to sore throat.",
+      "lay": "I can't really, I don't really feel like eating.",
+      "source_quote": "I can't really, I don't really feel like eating."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain.",
+      "lay": "I don't think it's specifically my joints.",
+      "source_quote": "I don't think it's specifically my joints."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I do have high blood pressure.",
+      "source_quote": "I do have high blood pressure."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes.",
+      "lay": "I have diabetes.",
+      "source_quote": "I have diabetes."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I also have like high cholesterol.",
+      "source_quote": "I also have like high cholesterol."
+    },
+    {
+      "id": "medication_ramipril",
+      "category": "medication",
+      "clinical": "Taking Ramipril for high blood pressure.",
+      "lay": "I take this medication called Ramipril for the blood pressure.",
+      "source_quote": "I take this medication called the Ramipril."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Taking Metformin for diabetes.",
+      "lay": "I'm taking Metformin for diabetes.",
+      "source_quote": "I'm taking Metformin."
+    },
+    {
+      "id": "medication_crestor",
+      "category": "medication",
+      "clinical": "Taking Crestor for high cholesterol.",
+      "lay": "I'm taking this medication called Crestor for the cholesterol.",
+      "source_quote": "I'm taking this medication called Crestor."
+    },
+    {
+      "id": "medication_vitamins",
+      "category": "medication",
+      "clinical": "Taking vitamin D and multivitamins.",
+      "lay": "Just like vitamin D and multi vitamins.",
+      "source_quote": "just like vitamin D and multi vitamins."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Up to date with immunizations.",
+      "lay": "Yup.",
+      "source_quote": "Yup."
+    },
+    {
+      "id": "shingles_vaccine",
+      "category": "negatives",
+      "clinical": "Received Shingrix vaccine.",
+      "lay": "I actually think I got them just this past season.",
+      "source_quote": "I actually think I got them just this past season."
+    },
+    {
+      "id": "pneumococcal_vaccine",
+      "category": "negatives",
+      "clinical": "Received Pneumovax vaccine.",
+      "lay": "I actually think I got them just this past season.",
+      "source_quote": "I actually think I got them just this past season."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "I don't have any allergies."
+    },
+    {
+      "id": "family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No lung conditions.",
+      "source_quote": "No lung conditions."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "presenting complaint",
+      "clinical": "Family history of heart conditions.",
+      "lay": "Both my mom and dad suffered from like high blood pressure.",
+      "source_quote": "both my mom and dad suffered from like high blood pressure."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "presenting complaint",
+      "clinical": "Father had a heart attack in his 60s.",
+      "lay": "My dad also had a heart attack when in his 60s.",
+      "source_quote": "My dad also had a heart attack when in his 60s."
+    },
+    {
+      "id": "colonoscopy",
+      "category": "negatives",
+      "clinical": "Normal colonoscopy results.",
+      "lay": "I had it done. Everything came back normal.",
+      "source_quote": "I had it done. Everything came back normal."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts recently.",
+      "lay": "No, no sick contacts that I know of.",
+      "source_quote": "No, no sick contacts that I know of."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I live alone now.",
+      "source_quote": "I live alone now."
+    },
+    {
+      "id": "location",
+      "category": "social history",
+      "clinical": "Resides in London.",
+      "lay": "I live in London in an apartment.",
+      "source_quote": "I live in London in an apartment."
+    },
+    {
+      "id": "old_carpets_mold_dust_asbestos",
+      "category": "negatives",
+      "clinical": "No old carpets, mold, dust, or asbestos.",
+      "lay": "It's a pretty safe building.",
+      "source_quote": "It's a pretty safe building."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit smoking.",
+      "lay": "I used to smoke, probably in my 20s to late 40s, but then I quit.",
+      "source_quote": "I used to smoke, probably in my 20s to late 40s, but then I quit."
+    },
+    {
+      "id": "smoking_amount",
+      "category": "social history",
+      "clinical": "Smoked 1-2 packs a day before quitting.",
+      "lay": "Probably one to two packs a day, I would say.",
+      "source_quote": "Probably one to two packs a day, I would say."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks red wine a couple of times a week.",
+      "lay": "I just stick to some red wine, maybe a couple times a week.",
+      "source_quote": "I just stick to some red wine, maybe a couple times a week."
+    },
+    {
+      "id": "alcohol_amount",
+      "category": "social history",
+      "clinical": "Drinks 1 bottle of wine every two weeks.",
+      "lay": "I probably go through maybe 1 bottle every two weeks.",
+      "source_quote": "I probably go through maybe 1 bottle every two weeks."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No history of marijuana or recreational drug use.",
+      "lay": "I've never had any marijuana or any recreational drugs, no, nothing else.",
+      "source_quote": "I've never had any marijuana or any recreational drugs, no, nothing else."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "case_id": "RES0201",
+  "source_transcript": "data/fareez/transcripts/RES0201.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "sore throat with difficulty breathing",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "62 years",
+    "gender": "null",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having a sore throat.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "The sore throat started about four days ago.",
+      "source_quote": "the sore throat it started about four days ago."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "It's been four days now.",
+      "source_quote": "Yes, four days ago."
+    },
+    {
+      "id": "sore_throat_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of sore throat symptoms.",
+      "lay": "It's very sore.",
+      "source_quote": "it's really it's it's very sore."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Presence of difficulty swallowing.",
+      "lay": "I'm having some issues swallowing food.",
+      "source_quote": "I'm even having some issues swallowing food."
+    },
+    {
+      "id": "sore_throat_progression",
+      "category": "presenting complaint",
+      "clinical": "Progression of sore throat symptoms.",
+      "lay": "The sore throat has gotten worse for sure.",
+      "source_quote": "the sore throat has it's got, it's getting worse for sure."
+    },
+    {
+      "id": "difficulty_breathing_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of difficulty breathing symptoms.",
+      "lay": "That actually started yesterday.",
+      "source_quote": "that actually started yesterday."
+    },
+    {
+      "id": "difficulty_breathing_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of difficulty breathing symptoms.",
+      "lay": "It's been there all the time.",
+      "source_quote": "It's it's just there all the time."
+    },
+    {
+      "id": "difficulty_breathing_progression",
+      "category": "presenting complaint",
+      "clinical": "Progression of difficulty breathing symptoms.",
+      "lay": "It's getting worse, yeah.",
+      "source_quote": "the, well, I guess it's getting worse, yeah."
+    },
+    {
+      "id": "reduced_taste_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of reduced sense of taste.",
+      "lay": "Maybe two days ago I noticed a change in my taste.",
+      "source_quote": "The taste ah. Maybe two days ago?"
+    },
+    {
+      "id": "reduced_taste_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of reduced sense of taste.",
+      "lay": "It's been pretty constant.",
+      "source_quote": "It's it's. It's been pretty constant."
+    },
+    {
+      "id": "muscle_ache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of muscle aches.",
+      "lay": "That started immediately after my sore throat.",
+      "source_quote": "That started. Like immediately after my sore throat."
+    },
+    {
+      "id": "mild_copd",
+      "category": "past medical history",
+      "clinical": "History of mild chronic obstructive pulmonary disease.",
+      "lay": "I have mild COPD.",
+      "source_quote": "Um I have mild COPD."
+    },
+    {
+      "id": "long_acting_beta_agonist",
+      "category": "medication",
+      "clinical": "Current medication being taken.",
+      "lay": "I'm on a long acting beta agonist.",
+      "source_quote": "Um I'm on a long acting beta agonist."
+    },
+    {
+      "id": "vitamins",
+      "category": "medication",
+      "clinical": "Additional supplements being taken.",
+      "lay": "I also take a couple of vitamins.",
+      "source_quote": "And I also take a couple of vitamins."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I have no allergies.",
+      "source_quote": "Um no, no allergies."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough present.",
+      "lay": "I haven't had a cough at all.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose present.",
+      "lay": "I haven't had a runny nose.",
+      "source_quote": "No runny nose."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches present.",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain present.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "Ah nope, no chest pain."
+    },
+    {
+      "id": "no_difficulty_breathing_past",
+      "category": "negatives",
+      "clinical": "No previous history of difficulty breathing.",
+      "lay": "I've never had difficulty breathing like this before.",
+      "source_quote": "Um no no, no, not like this."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I haven't been in contact with anyone sick.",
+      "source_quote": "I have, no."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside the city.",
+      "lay": "I haven't left the city for anything.",
+      "source_quote": "Um no, no, I haven't left the city for anything."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "I don't think I've had a fever.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_chills_night_sweats",
+      "category": "negatives",
+      "clinical": "No chills or night sweats present.",
+      "lay": "I haven't had any chills or night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_drugs",
+      "category": "negatives",
+      "clinical": "No use of other drugs.",
+      "lay": "I don't use any other drugs.",
+      "source_quote": "No, no other drugs."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "History of smoking.",
+      "lay": "I smoked for 40 years but I quit two years ago.",
+      "source_quote": "I did, I smoked for 40 years."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "I drink occasionally, maybe like on the weekends.",
+      "source_quote": "I drink occasionally, maybe like on the weekends."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "I live alone.",
+      "source_quote": "I live alone."
+    },
+    {
+      "id": "no_family_history_respiratory_problems",
+      "category": "family history",
+      "clinical": "No family history of respiratory problems.",
+      "lay": "There's no family history of respiratory problems.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

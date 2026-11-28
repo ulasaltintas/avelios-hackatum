@@ -1,0 +1,321 @@
+{
+  "case_id": "MSK0013",
+  "source_transcript": "data/fareez/transcripts/MSK0013.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "peripheral neuropathy",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "58 years",
+    "gender": "male",
+    "occupation": "null"
+  },
+  "opening_line": "I've had this numbness and tingling in my feet for awhile now.",
+  "facts": [
+    {
+      "id": "numbness_tingling_duration",
+      "category": "presenting complaint",
+      "clinical": "Ongoing numbness and tingling in feet for 2 years, worsening in the last 3 months.",
+      "lay": "It's been ongoing for the past like 2 years, but recently I've seen the past like 3 months it's gotten worse.",
+      "source_quote": "It's been on going for the past like 2 years, but recently I've seen the past like 3 months it's gotten worse."
+    },
+    {
+      "id": "numbness_tingling_location",
+      "category": "presenting complaint",
+      "clinical": "Numbness and tingling felt in both feet up to the ankles.",
+      "lay": "It goes right up until my ankles.",
+      "source_quote": "It it goes right up until my ankles."
+    },
+    {
+      "id": "open_wounds",
+      "category": "presenting complaint",
+      "clinical": "Presence of open wounds on feet that the patient cannot feel.",
+      "lay": "I've noticed these open wounds on my feet as well and I'm not feeling it, but it's there.",
+      "source_quote": "I've had this numbness and tingling in my feet for awhile now and I started to notice these open wounds on my feet as well and I'm not feeling it, but it's there."
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "presenting complaint",
+      "clinical": "Possible mild muscle weakness in legs.",
+      "lay": "Maybe a little bit of muscle weakness in my legs.",
+      "source_quote": "Hum, maybe a little bit of muscle weakness in my legs."
+    },
+    {
+      "id": "numbness_tingling_other_parts",
+      "category": "presenting complaint",
+      "clinical": "Numbness and tingling in fingertips noted.",
+      "lay": "Maybe a little bit in my fingertips as well.",
+      "source_quote": "Maybe a little bit in my fingertips as well."
+    },
+    {
+      "id": "numbness_tingling_onset_fingertips",
+      "category": "presenting complaint",
+      "clinical": "Onset of numbness and tingling in fingertips within the past year.",
+      "lay": "I first started noticing that in the past year.",
+      "source_quote": "Um in the past year."
+    },
+    {
+      "id": "clumsiness",
+      "category": "presenting complaint",
+      "clinical": "Experiencing clumsiness and difficulty gripping objects.",
+      "lay": "I'll find it hard to like open cans and bottles.",
+      "source_quote": "Um yeah, definitely some of that like I'll find it hard to like open cans and bottles."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Diagnosed with diabetes.",
+      "lay": "I've been diagnosed with diabetes.",
+      "source_quote": "Um yeah, so I've been diagnosed with diabetes."
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Diagnosed with hypertension.",
+      "lay": "I've been diagnosed with hypertension.",
+      "source_quote": "Um yeah, so I've been diagnosed with diabetes. Hypertension."
+    },
+    {
+      "id": "hypercholesterolemia",
+      "category": "past medical history",
+      "clinical": "Diagnosed with hypercholesterolemia.",
+      "lay": "I've been diagnosed with hypercholesterolemia.",
+      "source_quote": "Um yeah, so I've been diagnosed with diabetes. Hypertension. Hypercholesterolemia."
+    },
+    {
+      "id": "obesity",
+      "category": "past medical history",
+      "clinical": "Diagnosed with obesity.",
+      "lay": "I've been diagnosed with obesity.",
+      "source_quote": "Um yeah, so I've been diagnosed with diabetes. Hypertension. Hypercholesterolemia. Obesity."
+    },
+    {
+      "id": "insulin_use",
+      "category": "medication",
+      "clinical": "Currently using insulin (short acting and long acting).",
+      "lay": "I'm on insulin, short acting and long acting.",
+      "source_quote": "I do so. I'm on insulin, short acting and long acting."
+    },
+    {
+      "id": "ramipril_use",
+      "category": "medication",
+      "clinical": "Currently taking Ramipril.",
+      "lay": "I'm on Ramipril.",
+      "source_quote": "I'm on Ramipril."
+    },
+    {
+      "id": "atorvastatin_use",
+      "category": "medication",
+      "clinical": "Currently taking Atorvastatin.",
+      "lay": "I'm on Atorvastatin.",
+      "source_quote": "I'm on Atorvastatin."
+    },
+    {
+      "id": "high_a1c",
+      "category": "past medical history",
+      "clinical": "Recent A1C level of 8.1.",
+      "lay": "A1c has been pretty high. Especially recently I think it was eight point 8.1 or something.",
+      "source_quote": "A1c has been pretty high. Especially recently I think it was eight point 8.1 or something."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies to medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "past medical history",
+      "clinical": "No prior surgeries or hospitalizations.",
+      "lay": "No, I don't believe so.",
+      "source_quote": "No, I don't believe so."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives in a house downtown with wife.",
+      "lay": "I live in a house downtown with my wife.",
+      "source_quote": "I live in a house downtown with my wife."
+    },
+    {
+      "id": "working_status",
+      "category": "social history",
+      "clinical": "Currently working from home.",
+      "lay": "I work from home though.",
+      "source_quote": "I am, I work from home though."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks approximately 5 beers a day.",
+      "lay": "I'll have about 5 beers a day.",
+      "source_quote": "I'll have about 5 beers a day."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes half a pack of cigarettes a day for almost 20 years.",
+      "lay": "I talk about half a pack a day for the past almost 20 years.",
+      "source_quote": "Talk about half a pack a day."
+    },
+    {
+      "id": "no_family_history_conditions",
+      "category": "family history",
+      "clinical": "No family history of musculoskeletal, neurological conditions, cancers, heart or lung conditions.",
+      "lay": "No cancers that I know of.",
+      "source_quote": "No cancers that I know of."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel outside the province.",
+      "lay": "No, not outside the province.",
+      "source_quote": "No, not outside the province."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "social history",
+      "clinical": "No known exposure to sick individuals.",
+      "lay": "Oh no, I don't think so.",
+      "source_quote": "Oh no, I don't think so."
+    },
+    {
+      "id": "no_falls",
+      "category": "negatives",
+      "clinical": "No history of falls.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision, hearing, smell, or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat_cough",
+      "category": "negatives",
+      "clinical": "No sore throat or cough reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness_lightheadedness",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches_joint_pains",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

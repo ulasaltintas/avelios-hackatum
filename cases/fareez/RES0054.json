@@ -1,0 +1,339 @@
+{
+  "case_id": "RES0054",
+  "source_transcript": "data/fareez/transcripts/RES0054.txt",
+  "dropped_facts": [
+    "cough_duration",
+    "living_arrangement"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chronic obstructive pulmonary disease (COPD)",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "74 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've just been a little bit worried about being out of breath when I exercise.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath during exertion.",
+      "lay": "I've noticed that I've been getting more and more out of breath when I've been doing exercise.",
+      "source_quote": "I've just been a little bit worried, that last the couple of months I've noticed that I've been getting more and more out of breath when I've been doing exercise."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath for a couple of months.",
+      "lay": "It's been going on for a couple of months.",
+      "source_quote": "I've just been a little bit worried, that last the couple of months I've noticed that I've been getting more and more out of breath when I've been doing exercise."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs primarily on exertion.",
+      "lay": "It's mostly on exertion, it doesn't happen at rest.",
+      "source_quote": "Being out of breath? No, no."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces yellow or brown phlegm.",
+      "lay": "The gunk that I bring up is yellow, sometimes a little brown.",
+      "source_quote": "Uh, yellow, sometimes a little brown."
+    },
+    {
+      "id": "cough_morning",
+      "category": "presenting complaint",
+      "clinical": "Cough is worse in the morning.",
+      "lay": "Usually in the morning I just bring up a little bit of gunk.",
+      "source_quote": "Usually in the morning I just bring up a little bit of gunk."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing noted during exertion.",
+      "lay": "I noticed that when I was shovelling, it sounded wheezy.",
+      "source_quote": "Yeah yeah, I noticed that when I was showing, yeah when I was out of breath, it sound sounded different."
+    },
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Chest pain first noticed this winter.",
+      "lay": "First noticed it this winter on the driveway.",
+      "source_quote": "First noticed it this winter on the driveway."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain described as not typical for heart attack.",
+      "lay": "It's like my lungs, my throat. Like you're really, really out of breath, you know?",
+      "source_quote": "It's like my lungs, my throat. Like you're really, really out of breath, you know?"
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is across both sides of the chest.",
+      "lay": "It was kind of both sides.",
+      "source_quote": "It was kind of both sides."
+    },
+    {
+      "id": "no_chest_pain_at_rest",
+      "category": "negatives",
+      "clinical": "No chest pain at rest.",
+      "lay": "Nothing when I'm not moving.",
+      "source_quote": "Nothing when I'm not moving."
+    },
+    {
+      "id": "no_leg_pain",
+      "category": "negatives",
+      "clinical": "No pain in calves or legs after walking.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "No fainting spells.",
+      "lay": "No never fainted in my life.",
+      "source_quote": "No never fainted in my life."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "headaches",
+      "category": "presenting complaint",
+      "clinical": "Occasional headaches associated with stress.",
+      "lay": "I do get headaches from time to time.",
+      "source_quote": "Headaches, you know I do get headaches from time to time."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss.",
+      "lay": "No, I wish.",
+      "source_quote": "No, I wish."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Sore throat occurred after cough but resolved quickly.",
+      "lay": "I had a little bit of a sore throat but went away pretty quickly.",
+      "source_quote": "Yeah, a little bit after the cough. I had a little bit of a sore throat but went away pretty quickly."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits.",
+      "lay": "Nope, been regular all my life.",
+      "source_quote": "Nope, been regular all my life."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "joint_pain_history",
+      "category": "past medical history",
+      "clinical": "History of knee pain but nothing recent.",
+      "lay": "You know my knees been giving me trouble for awhile, but nothing recent, no.",
+      "source_quote": "You know my knees been giving me trouble for awhile, but nothing recent, no."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "No, got high blood pressure. See the doc about that.",
+      "source_quote": "No, got high blood pressure. See the doc about that."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "Uhm, high cholesterol, see the doc about that.",
+      "source_quote": "Uhm, high cholesterol, see the doc about that."
+    },
+    {
+      "id": "car_crash_history",
+      "category": "past medical history",
+      "clinical": "History of car crash with arm fracture.",
+      "lay": "Got into a car crash my 40s. Broke my arm one time.",
+      "source_quote": "Got into a car crash my 40s. Broke my arm one time."
+    },
+    {
+      "id": "appendectomy",
+      "category": "past medical history",
+      "clinical": "History of appendectomy at age 12.",
+      "lay": "I had my appendix out when I was like 12.",
+      "source_quote": "I had my appendix out when I was like 12."
+    },
+    {
+      "id": "blood_pressure_medications",
+      "category": "medication",
+      "clinical": "Taking two medications for high blood pressure.",
+      "lay": "Yeah doc's got me on two blood pressure medications and one cholesterol medication.",
+      "source_quote": "Yeah doc's got me on two blood pressure medications and one cholesterol medication."
+    },
+    {
+      "id": "cholesterol_medications",
+      "category": "medication",
+      "clinical": "Taking one medication for high cholesterol.",
+      "lay": "Yeah doc's got me on two blood pressure medications and one cholesterol medication.",
+      "source_quote": "Yeah doc's got me on two blood pressure medications and one cholesterol medication."
+    },
+    {
+      "id": "no_other_medications",
+      "category": "negatives",
+      "clinical": "No other medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_heart_disease",
+      "category": "family history",
+      "clinical": "Brother has a history of heart attacks.",
+      "lay": "I got a brother who had a heart issue.",
+      "source_quote": "I got a brother who had a heart issue."
+    },
+    {
+      "id": "brother_first_heart_attack_age",
+      "category": "family history",
+      "clinical": "Brother had first heart attack at age 62.",
+      "lay": "He had the first one when he was younger than I am now. Like 62 was the first one.",
+      "source_quote": "He had the first one when he was younger than I am now. Like 62 was the first one."
+    },
+    {
+      "id": "father_heart_attack_age",
+      "category": "family history",
+      "clinical": "Father died from a heart attack at age 66.",
+      "lay": "Dad died young from a heart attack. He passed away at 66.",
+      "source_quote": "Dad died young from a high heart attack. He was, he died younger than I am now. He passed away at 66."
+    },
+    {
+      "id": "no_lung_conditions_family",
+      "category": "family history",
+      "clinical": "No known lung conditions in the family.",
+      "lay": "None that come to mind.",
+      "source_quote": "None that come to mind."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes half a pack of cigarettes per day.",
+      "lay": "Yeah, yeah I smoke.",
+      "source_quote": "Yeah, yeah I smoke."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Smoking since age 17.",
+      "lay": "I've been smoking yeah, since about 17.",
+      "source_quote": "I've been smoking yeah, since about, when do they start working at the shop, like 17."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Previously smoked up to 2 packs a day.",
+      "lay": "I was pretty much a pack a day. Maybe, well, when it was bad, 2 packs a day.",
+      "source_quote": "I was pretty much a pack a day. Maybe, well, when it was bad, 2 packs a day."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional marijuana use.",
+      "lay": "I'll smoke weed at the shop every Friday, but I'm not huge fan of it to be honest.",
+      "source_quote": "I'll smoke weed at the shop every Friday, but I'm not huge fan of it to be honest."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional heavy drinking on weekends.",
+      "lay": "I'll drink maybe 20 beer.",
+      "source_quote": "I'll drink maybe 20 beer."
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Diet is mostly healthy due to wife's influence.",
+      "lay": "The wife's been on a health food craze last five years.",
+      "source_quote": "The wife's been on a, on a health food craze last five years."
+    },
+    {
+      "id": "exercise_history",
+      "category": "social history",
+      "clinical": "Previously active but less so due to Covid.",
+      "lay": "I used to be pretty active. I used to bike around, but 'cause of Covid I've just been indoors all this time.",
+      "source_quote": "I used to be pretty active. I used to bike around, but 'cause of Covid I've just been indoors all this time."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_contact_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick people.",
+      "lay": "No, we've been keeping entirely to ourselves.",
+      "source_quote": "No, we've been keeping entirely to ourselves."
+    },
+    {
+      "id": "no_copd_diagnosis",
+      "category": "negatives",
+      "clinical": "No previous diagnosis of COPD.",
+      "lay": "Doesn't ring a bell.",
+      "source_quote": "Doesn't ring a bell."
+    },
+    {
+      "id": "chest_xray_history",
+      "category": "past medical history",
+      "clinical": "Had a chest x-ray after a car crash.",
+      "lay": "I think they did a chest x-ray after the car crash.",
+      "source_quote": "I think they did a chest x-ray after the car crash."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

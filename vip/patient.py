@@ -237,7 +237,8 @@ class MockBrain:
         elif _GREETING.match(q) and len(q.split()) <= 6:
             text = "Hi, doctor."
         elif re.search(r"how old|your age", q):
-            text = f"I'm {patient['age']}."
+            age = patient.get("age_text") or patient["age"]
+            text = f"{age}." if str(case.get("speaker", "patient")).lower() != "patient" else f"I'm {age}."
         elif re.search(r"your name", q):
             text = f"I'm {patient['name']}."
         elif re.search(r"anything else|any other questions|anything you want", q):

@@ -1,0 +1,178 @@
+{
+  "case_id": "PM57_day1_consultation03",
+  "source_transcript": "data/primock57/transcripts/day1_consultation03.txt",
+  "dropped_facts": [
+    "no_migraines"
+  ],
+  "speaker": "patient",
+  "diagnosis": "migraine",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Emily",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "fashion industry"
+  },
+  "opening_line": "I've got a terrible headache since mid-day.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started at mid-day.",
+      "lay": "I just got a terrible headache since mid-day.",
+      "source_quote": "Ohh, I just got a terrible headache since mid-day."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is located on the left side.",
+      "lay": "It's on the left side.",
+      "source_quote": "it's on your left hand side."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is throbbing in nature.",
+      "lay": "I guess it's throbbing.",
+      "source_quote": "I guess it's throbbing."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache is severe, making the patient feel ill.",
+      "lay": "It's just making me feel so ill.",
+      "source_quote": "It's just making me feel so ill."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Patient feels nauseous and has vomited.",
+      "lay": "I just feel like I need to vomit.",
+      "source_quote": "I just feel like I need to vomit."
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Patient has vomited twice today.",
+      "lay": "Yeah. I vomited twice.",
+      "source_quote": "Yeah. I vomited twice."
+    },
+    {
+      "id": "visual_aura",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced zig-zag lines in vision before headache onset.",
+      "lay": "I noticed some zig-zag lines in my vision a few minutes before the headache started.",
+      "source_quote": "I noticed some zig-zag lines in my vision a few minutes before the headache started."
+    },
+    {
+      "id": "blurred_vision",
+      "category": "presenting complaint",
+      "clinical": "Patient has blurred vision.",
+      "lay": "My vision blurred.",
+      "source_quote": "My vision blurred."
+    },
+    {
+      "id": "photophobia",
+      "category": "presenting complaint",
+      "clinical": "Patient is sensitive to bright lights.",
+      "lay": "The light's really hurting my eyes.",
+      "source_quote": "the light's really hurting my eyes."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient does not feel feverish.",
+      "lay": "No, I don't feel feverish.",
+      "source_quote": "Um, no I don't feel feverish."
+    },
+    {
+      "id": "no_previous_headaches",
+      "category": "negatives",
+      "clinical": "Patient is not prone to headaches.",
+      "lay": "I'm not really prone to them, no.",
+      "source_quote": "Um, I'm not really prone to them, no."
+    },
+    {
+      "id": "previous_similar_headache",
+      "category": "past medical history",
+      "clinical": "Patient had a similar headache a few weeks ago.",
+      "lay": "I did have a similar headache a few weeks ago.",
+      "source_quote": "I did have a similar headache a few weeks ago."
+    },
+    {
+      "id": "previous_headache_duration",
+      "category": "past medical history",
+      "clinical": "Previous headache lasted a couple of days.",
+      "lay": "Just similar.",
+      "source_quote": "Just similar."
+    },
+    {
+      "id": "family_history_migraines",
+      "category": "family history",
+      "clinical": "Patient's mother has migraines.",
+      "lay": "My mum has migraines.",
+      "source_quote": "My mum has, has migraines."
+    },
+    {
+      "id": "family_history_thyroid",
+      "category": "family history",
+      "clinical": "Patient's mother has an underactive thyroid.",
+      "lay": "My mom has an underactive thyroid as well.",
+      "source_quote": "My mom has an underactive thyroid as well."
+    },
+    {
+      "id": "stressful_job",
+      "category": "social history",
+      "clinical": "Patient's job in the fashion industry is stressful.",
+      "lay": "Yeah it's really stressful, actually.",
+      "source_quote": "Yeah it's really stressful, actually."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "I live on my own.",
+      "source_quote": "Um, I live on my own."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "Patient does not drink alcohol.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "medication_pill",
+      "category": "medication",
+      "clinical": "Patient takes Microgynon for contraception.",
+      "lay": "Um I take the pill, Microgynon.",
+      "source_quote": "Um I take the pill, Microgynon."
+    },
+    {
+      "id": "medication_duration",
+      "category": "medication",
+      "clinical": "Patient has been on Microgynon for three months.",
+      "lay": "I've been on that for three months.",
+      "source_quote": "Three months, OK."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

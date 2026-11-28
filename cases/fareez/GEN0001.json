@@ -1,0 +1,220 @@
+{
+  "case_id": "GEN0001",
+  "source_transcript": "data/fareez/transcripts/GEN0001.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "urinary tract infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "bank employee"
+  },
+  "opening_line": "I feel like I might have a bladder infection.",
+  "facts": [
+    {
+      "id": "bladder_infection_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms suggestive of a urinary tract infection.",
+      "lay": "I feel like a little bit of burning when I go to the bathroom and I have to go like a lot right now.",
+      "source_quote": "I feel like a little bit of burning when I go to the bathroom and I have to go like a lot right now."
+    },
+    {
+      "id": "overactive_bladder_history",
+      "category": "past medical history",
+      "clinical": "History of overactive bladder.",
+      "lay": "I've had some issues with like an overactive bladder for awhile.",
+      "source_quote": "I've had some issues with like an overactive bladder for awhile."
+    },
+    {
+      "id": "previous_bladder_infections",
+      "category": "past medical history",
+      "clinical": "History of bladder infections.",
+      "lay": "I've had a few bladder infections in the past.",
+      "source_quote": "I've had a few bladder infections in the past."
+    },
+    {
+      "id": "last_period",
+      "category": "presenting complaint",
+      "clinical": "Last menstrual period was two weeks ago.",
+      "lay": "My last period was like 2 weeks ago.",
+      "source_quote": "Um, like 2 weeks ago."
+    },
+    {
+      "id": "menstrual_cycle_irregularity",
+      "category": "negatives",
+      "clinical": "Menstrual cycles are not consistently irregular.",
+      "lay": "I'm not super irregular, but I sometimes have like basically it's like I alternate sometimes.",
+      "source_quote": "Like yes and no, it's. I'm I'm not super irregular, but I I sometimes have like basically it's like I alternate sometimes."
+    },
+    {
+      "id": "last_uti",
+      "category": "past medical history",
+      "clinical": "Last urinary tract infection was three months ago.",
+      "lay": "I had one like 3 months ago maybe.",
+      "source_quote": "I had one like 3 months ago maybe."
+    },
+    {
+      "id": "uti_antibiotics_effectiveness",
+      "category": "past medical history",
+      "clinical": "Previous urinary tract infection treated with antibiotics.",
+      "lay": "Yeah yeah it went away like I always I always have an overactive bladder and I always have to go pretty frequently.",
+      "source_quote": "Yeah yeah it went away like I always I always have an overactive bladder and I always have to go pretty frequently."
+    },
+    {
+      "id": "urinary_urgency",
+      "category": "presenting complaint",
+      "clinical": "Experiencing urinary urgency.",
+      "lay": "I still have quite a bit of urgency to go.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "burning_urination_duration",
+      "category": "presenting complaint",
+      "clinical": "Burning sensation during urination for the past couple of days.",
+      "lay": "For the past couple days, it's felt like that.",
+      "source_quote": "Exactly like for the past couple days, it's felt like that."
+    },
+    {
+      "id": "burning_urination_progression",
+      "category": "negatives",
+      "clinical": "Burning sensation has not been progressively worsening.",
+      "lay": "Maybe a little bit I feel like now I can recognize it pretty early when it's not too bad to kind of get ahead of it.",
+      "source_quote": "Um, maybe a little bit I I feel like now I can recognize it pretty early when it's not too bad to kind of get ahead of it."
+    },
+    {
+      "id": "cloudy_urine",
+      "category": "presenting complaint",
+      "clinical": "Urine may appear cloudy.",
+      "lay": "It maybe looked like a little cloudy.",
+      "source_quote": "It maybe looked like a little cloudy."
+    },
+    {
+      "id": "no_blood_in_urine",
+      "category": "negatives",
+      "clinical": "No blood in urine.",
+      "lay": "I've never had blood in it or anything.",
+      "source_quote": "I've never had blood in it or anything."
+    },
+    {
+      "id": "no_sti_symptoms",
+      "category": "negatives",
+      "clinical": "No symptoms suggestive of sexually transmitted infections.",
+      "lay": "No, and like I haven't had like had a sexual partner in a few years.",
+      "source_quote": "No, and like I haven't had like had a sexual partner in a few years."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements are normal.",
+      "lay": "No, nothing, pretty normal.",
+      "source_quote": "No, nothing, pretty normal."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in the body.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_eye_puffiness",
+      "category": "negatives",
+      "clinical": "No puffiness around the eyes.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No rashes or changes on the face.",
+      "lay": "No? No markings across the bridge of your nose and your cheeks?",
+      "source_quote": "No."
+    },
+    {
+      "id": "feeling_flushed",
+      "category": "presenting complaint",
+      "clinical": "Feeling flushed and a little tired.",
+      "lay": "I feel a little tired, felt like a little hot yesterday.",
+      "source_quote": "I, I mean, I feel I feel a little tired, felt like a little hot yesterday."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known drug allergies.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma, currently using an inhaler.",
+      "lay": "Yeah, like I honestly don't feel like I have it very much now, but I still have like I still have the inhaler.",
+      "source_quote": "Yeah, like I honestly don't feel like I have it very much now, but I still have like I still have the inhaler."
+    },
+    {
+      "id": "appendectomy_history",
+      "category": "past medical history",
+      "clinical": "Appendectomy performed at age 24.",
+      "lay": "I had my appendix out when I was 24.",
+      "source_quote": "Um, I had my appendix out when I was 24."
+    },
+    {
+      "id": "living_location",
+      "category": "social history",
+      "clinical": "Patient lives in London.",
+      "lay": "Yeah yeah I do.",
+      "source_quote": "Yeah yeah I do."
+    },
+    {
+      "id": "employment",
+      "category": "social history",
+      "clinical": "Patient works at a bank.",
+      "lay": "I work at a bank.",
+      "source_quote": "I work at a bank."
+    },
+    {
+      "id": "no_children",
+      "category": "negatives",
+      "clinical": "No children.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "No sick contacts reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_medications_currently",
+      "category": "negatives",
+      "clinical": "Not currently on any medications aside from Botox injections.",
+      "lay": "No, nothing no nothing else.",
+      "source_quote": "No, nothing no nothing else."
+    },
+    {
+      "id": "botox_injections",
+      "category": "medication",
+      "clinical": "Receiving Botox injections for overactive bladder.",
+      "lay": "I get Botox injections into the bladder like maybe twice a year.",
+      "source_quote": "I get I get Botox injections into the bladder like maybe twice a year."
+    },
+    {
+      "id": "no_recent_medications",
+      "category": "negatives",
+      "clinical": "No recent medications aside from Botox.",
+      "lay": "No, nothing no nothing else.",
+      "source_quote": "No, nothing no nothing else."
+    }
+  ]
+}

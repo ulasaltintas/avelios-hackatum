@@ -1,0 +1,343 @@
+{
+  "case_id": "RES0056",
+  "source_transcript": "data/fareez/transcripts/RES0056.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "56 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've just been having a cough for the last week.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started a week ago.",
+      "lay": "The cough started around a week ago.",
+      "source_quote": "Yeah, around a week ago OK"
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started two to three days ago.",
+      "lay": "The fever started two to three days ago.",
+      "source_quote": "the fever started two to three days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been persistent for a week.",
+      "lay": "The cough is pretty persistent over the last week.",
+      "source_quote": "I think the cough is pretty persistent over the last week."
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Patient feels chills and has been using multiple blankets.",
+      "lay": "I've definitely been feeling chills. I've been wearing like multiple blankets over the last few days.",
+      "source_quote": "like I definitely have been feeling chills.I've been wearing like multiple blankets over the last few days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is described as a wet cough with sputum production.",
+      "lay": "It's more like a wet cough. I'm definitely bringing up some sputum.",
+      "source_quote": "It's more like a wet cough. I'm definitely bringing up some some sputum."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is white and sometimes yellow.",
+      "lay": "It's usually like a white and sometimes like a little bit yellow as well.",
+      "source_quote": "It's usually like a, uh like a white and sometimes like a little bit yellow as well."
+    },
+    {
+      "id": "no_green_sputum",
+      "category": "negatives",
+      "clinical": "No green sputum observed.",
+      "lay": "I haven't seen any of that.",
+      "source_quote": "No, I haven't seen any of that."
+    },
+    {
+      "id": "no_blood_in_sputum",
+      "category": "negatives",
+      "clinical": "No blood in sputum observed.",
+      "lay": "I haven't seen any of that.",
+      "source_quote": "No, I haven't seen any of that."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I don't have a sore throat.",
+      "source_quote": "No, I don't have a sore throat."
+    },
+    {
+      "id": "cough_progression",
+      "category": "presenting complaint",
+      "clinical": "Cough has not worsened.",
+      "lay": "It's, I think not really, it stayed around the same.",
+      "source_quote": "It's, I think not really, it stayed around the same."
+    },
+    {
+      "id": "no_changes_taste_smell",
+      "category": "negatives",
+      "clinical": "No changes in taste or smell reported.",
+      "lay": "No, no changes.",
+      "source_quote": "No, no changes."
+    },
+    {
+      "id": "no_changes_hearing_vision",
+      "category": "negatives",
+      "clinical": "No changes in hearing or vision reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_runny_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported over the past month.",
+      "lay": "No, not really.",
+      "source_quote": "Umm, no, not really."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes to skin reported.",
+      "lay": "No, no changes to the skin.",
+      "source_quote": "No, no changes to the skin."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, I don't think I've recently.",
+      "source_quote": "No, I don't think I've recently."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in limbs or abdomen reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "no_calf_pain",
+      "category": "negatives",
+      "clinical": "No calf pain reported.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_dizziness_fainting",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements are normal, three times a day.",
+      "lay": "I go three times a day and I don't have any diarrhea or anything.",
+      "source_quote": "Yeah, I like go three times a day and I don't have any diarrhea or anything."
+    },
+    {
+      "id": "normal_urination",
+      "category": "presenting complaint",
+      "clinical": "Normal urination reported.",
+      "lay": "Everything normal there. Yeah, no trouble.",
+      "source_quote": "Everything normal there. Yeah, no trouble."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pain_muscle_ache",
+      "category": "negatives",
+      "clinical": "No joint pain or muscle ache reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "contact_with_sick_person",
+      "category": "social history",
+      "clinical": "Patient's wife was sick last week with fever and cough.",
+      "lay": "My wife was actually just sick last week, but she recovered.",
+      "source_quote": "My wife was actually just sick last week, but she recovered."
+    },
+    {
+      "id": "wife_covid_test_negative",
+      "category": "negatives",
+      "clinical": "Wife's COVID test was negative.",
+      "lay": "She did get that COVID test done, but it came back negative.",
+      "source_quote": "She did get that COVID test done, but it came back negative."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appendix_removed",
+      "category": "past medical history",
+      "clinical": "Appendix removed in childhood.",
+      "lay": "I had my appendix removed.",
+      "source_quote": "I had, probably in my teens, had my appendix removed."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No, No.",
+      "source_quote": "No, No."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "Not on any medications except for multivitamins.",
+      "lay": "No, I just take some multi vitamins.",
+      "source_quote": "No, I just take some multi vitamins."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient believes immunizations are up to date.",
+      "lay": "Yeah, as far as I know.",
+      "source_quote": "Yeah, as far as I know."
+    },
+    {
+      "id": "pollen_allergy",
+      "category": "allergies",
+      "clinical": "Patient has a pollen allergy causing runny nose in spring.",
+      "lay": "I get some runny nose around spring time probably I think I'm allergic to pollen.",
+      "source_quote": "I get some runny nose around spring time probably I think I'm allergic to pollen."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "father_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Father has high blood pressure.",
+      "lay": "My father has high blood pressure if that's like a heart condition.",
+      "source_quote": "I think my father has high blood pressure if that's like a heart condition."
+    },
+    {
+      "id": "aunt_ovarian_cancer",
+      "category": "family history",
+      "clinical": "Aunt had ovarian cancer diagnosed in her 50s.",
+      "lay": "I do have an aunt on my mother's side who had ovarian cancer.",
+      "source_quote": "I do have an aunt on my mother's side who had ovarian cancer."
+    },
+    {
+      "id": "aunt_cancer_age",
+      "category": "family history",
+      "clinical": "Aunt diagnosed with ovarian cancer in her 50s.",
+      "lay": "I think probably in her 50s.",
+      "source_quote": "I think probably in her 50s."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No, I don't smoke."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Uses marijuana occasionally, about once a month.",
+      "lay": "Marijuana just maybe like one or two joints in a month.",
+      "source_quote": "Marijuana just maybe like one or two joints in a month, just when I'm feeling that I need to relax a little."
+    },
+    {
+      "id": "no_other_drugs",
+      "category": "negatives",
+      "clinical": "No other drugs used.",
+      "lay": "No, no other drugs.",
+      "source_quote": "No, no other drugs."
+    },
+    {
+      "id": "living_location",
+      "category": "social history",
+      "clinical": "Lives in London with wife in an apartment.",
+      "lay": "I live in London right now. I live with my wife in an apartment.",
+      "source_quote": "I live in London right now. I live with my wife in an apartment."
+    },
+    {
+      "id": "no_old_carpet_mold_asbestos",
+      "category": "negatives",
+      "clinical": "No concerns about old carpet mold or asbestos.",
+      "lay": "No, it's a fairly new apartment.",
+      "source_quote": "No, it's a fairly new apartment."
+    },
+    {
+      "id": "concerned_about_covid",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient is concerned about COVID due to overlapping symptoms.",
+      "lay": "You don't think it could be COVID right?",
+      "source_quote": "You don't think it could be COVID right?"
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

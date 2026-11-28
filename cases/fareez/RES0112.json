@@ -1,0 +1,229 @@
+{
+  "case_id": "RES0112",
+  "source_transcript": "data/fareez/transcripts/RES0112.txt",
+  "dropped_facts": [
+    "previous_infection"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Liam",
+    "age": "2 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I'm a little bit worried about him because he had a temperature of 38.5.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "He had this temperature of like 38.5.",
+      "source_quote": "he had this temperature of like 38.5"
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever is about one day.",
+      "lay": "This started about a day ago.",
+      "source_quote": "all of this started about a day ago"
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing food.",
+      "lay": "He's not swallowing his food.",
+      "source_quote": "he's not swallowing his food"
+    },
+    {
+      "id": "vomiting_food",
+      "category": "presenting complaint",
+      "clinical": "Vomiting food.",
+      "lay": "He's just kind of throwing it back out there.",
+      "source_quote": "he's just kind of throwing throwing it back out there"
+    },
+    {
+      "id": "drooling",
+      "category": "presenting complaint",
+      "clinical": "Drooling observed.",
+      "lay": "He's drooling now.",
+      "source_quote": "he's drooling now"
+    },
+    {
+      "id": "muffled_speech",
+      "category": "presenting complaint",
+      "clinical": "Muffled speech noted.",
+      "lay": "He sounds kind of muffled.",
+      "source_quote": "he sounds kind of muffled"
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath observed.",
+      "lay": "He's been very short of breath.",
+      "source_quote": "he's been very short of breath"
+    },
+    {
+      "id": "previous_infection_duration",
+      "category": "past medical history",
+      "clinical": "Duration of previous infection was about one week.",
+      "lay": "That went away about a week back.",
+      "source_quote": "like about a week back, he had like a runny nose and a cough, but that went away"
+    },
+    {
+      "id": "hydration_status",
+      "category": "presenting complaint",
+      "clinical": "Hydration status is poor, with reduced urine output.",
+      "lay": "Yesterday it was like 2 diapers.",
+      "source_quote": "yesterday it was like 2"
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability and fussiness.",
+      "lay": "He has been very irritable and fussy.",
+      "source_quote": "he has been very irritable and fussy"
+    },
+    {
+      "id": "sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Poor sleep quality noted.",
+      "lay": "Last night he didn't sleep well at all.",
+      "source_quote": "last night he didn't sleep well at all"
+    },
+    {
+      "id": "lethargy",
+      "category": "presenting complaint",
+      "clinical": "Lethargy observed.",
+      "lay": "I feel like he's been a little bit lethargic.",
+      "source_quote": "I feel like he's been a little bit lethargic"
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Poor appetite noted.",
+      "lay": "He's not taking anything else.",
+      "source_quote": "he's not taking. He's not he's not taking anything else"
+    },
+    {
+      "id": "no_previous_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No significant past medical conditions.",
+      "lay": "He's been healthy otherwise.",
+      "source_quote": "he's been healthy otherwise"
+    },
+    {
+      "id": "normal_pregnancy",
+      "category": "past medical history",
+      "clinical": "Normal pregnancy with no complications.",
+      "lay": "Normal, yeah no complications there.",
+      "source_quote": "Normal, yeah no complications there."
+    },
+    {
+      "id": "no_gbs",
+      "category": "past medical history",
+      "clinical": "No Group B Streptococcus during pregnancy.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_gestational_diabetes",
+      "category": "past medical history",
+      "clinical": "No gestational diabetes during pregnancy.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_viral_infections_during_pregnancy",
+      "category": "past medical history",
+      "clinical": "No viral infections during pregnancy.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "vaginal_birth",
+      "category": "past medical history",
+      "clinical": "Vaginal birth noted.",
+      "lay": "Vaginal.",
+      "source_quote": "Uh vaginal."
+    },
+    {
+      "id": "no_birth_complications",
+      "category": "past medical history",
+      "clinical": "No complications during birth.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nicu_stay",
+      "category": "past medical history",
+      "clinical": "No NICU stay after birth.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_jaundice",
+      "category": "past medical history",
+      "clinical": "No jaundice developed after birth.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "normal_growth",
+      "category": "past medical history",
+      "clinical": "Normal growth and weight gain.",
+      "lay": "He's been growing and gaining weight OK.",
+      "source_quote": "he's been growing and gaining weight OK."
+    },
+    {
+      "id": "no_developmental_issues",
+      "category": "past medical history",
+      "clinical": "No developmental issues noted.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_heart_issues",
+      "category": "family history",
+      "clinical": "Family history of heart issues.",
+      "lay": "Just like some heart issues.",
+      "source_quote": "just like some heart issues."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No previous hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "past medical history",
+      "clinical": "No surgeries performed.",
+      "lay": "No surgeries.",
+      "source_quote": "No surgeries."
+    },
+    {
+      "id": "no_recent_medications",
+      "category": "medication",
+      "clinical": "No recent medications or antibiotics taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vaccinations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Vaccinations are up to date.",
+      "lay": "They're all up to date so far.",
+      "source_quote": "they're all up to date so far."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "Oh, uh no allergies.",
+      "source_quote": "Oh, uh no allergies."
+    }
+  ]
+}

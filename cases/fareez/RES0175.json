@@ -1,0 +1,245 @@
+{
+  "case_id": "RES0175",
+  "source_transcript": "data/fareez/transcripts/RES0175.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "35 years",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've just been feeling kind of ill over the past two days.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever",
+      "lay": "I think yesterday night I developed a fever.",
+      "source_quote": "I think yesterday night I developed a fever."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough",
+      "lay": "The cough started two days ago.",
+      "source_quote": "Two days ago."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Dry cough",
+      "lay": "It's kind of dry cough nothing.",
+      "source_quote": "No, it's kind of dry cough nothing."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Chills experienced",
+      "lay": "I had chills last night.",
+      "source_quote": "I had chills last night."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches all over",
+      "lay": "It's all over.",
+      "source_quote": "It's all over."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste",
+      "lay": "Foods have just been tasting a little bland since yesterday.",
+      "source_quote": "I kind of just foods have just been tasting little bland, since yesterday."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing present",
+      "lay": "I can kind of like tell, when I'm breathing it just sounds different.",
+      "source_quote": "I can kind of like tell, when I'm breathing like it just, yeah. It sounds different."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_red_eyes",
+      "category": "negatives",
+      "clinical": "No red or itchy eyes reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No abdominal pain or diarrhea reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "frequent_urination",
+      "category": "presenting complaint",
+      "clinical": "Frequent urination due to enlarged prostate",
+      "lay": "I think my prostate's kind of large so it's hard for me to, like I pee very frequently.",
+      "source_quote": "I think my prostate's kind of large so it's it's hard for me to, like I pee very frequently."
+    },
+    {
+      "id": "tiredness",
+      "category": "presenting complaint",
+      "clinical": "Feeling tired",
+      "lay": "I've been feeling a little tired.",
+      "source_quote": "I've been feeling a little tired."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_bph",
+      "category": "past medical history",
+      "clinical": "Benign prostatic hyperplasia (BPH)",
+      "lay": "Just a large prostate. It's not cancer or anything, it's just kind of large.",
+      "source_quote": "Um, just a large prostate. It's not cancer or anything, it's just kind of large."
+    },
+    {
+      "id": "medication_tamsulosin",
+      "category": "medication",
+      "clinical": "Tamsulosin for BPH",
+      "lay": "I do take a medication for that. It's called tamsulosin.",
+      "source_quote": "Yeah, I do. I do take a I think a medication for that. Uhm? It's called tamsulosin."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries or hospitalizations reported",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "living_with_wife",
+      "category": "social history",
+      "clinical": "Lives with wife",
+      "lay": "I just live with my wife in an apartment.",
+      "source_quote": "I just live with wife in an apartment."
+    },
+    {
+      "id": "wife_symptoms",
+      "category": "negatives",
+      "clinical": "Wife has no symptoms",
+      "lay": "Oh no, she's feeling good.",
+      "source_quote": "Oh no, she's feeling good."
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "No sick contacts reported",
+      "lay": "I don't think so. I mean potentially. I was actually out with my friends, but no one was sick.",
+      "source_quote": "I don't, no I haven't. I don't think so. I mean potentially. I was. I was actually out with my friends, but no one was sick."
+    },
+    {
+      "id": "no_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Former smoker, quit 10 years ago",
+      "lay": "I used to smoke, I quit 10 years ago.",
+      "source_quote": "I used to, I quit. I quit 10 years ago."
+    },
+    {
+      "id": "no_cannabis",
+      "category": "negatives",
+      "clinical": "No cannabis use reported",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use",
+      "lay": "Yeah, maybe sometimes once or twice a month, maybe a glass or two at a time.",
+      "source_quote": "Yeah, maybe sometimes once or twice a month, maybe a glass or two at a time."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Family history of hypertrophic cardiomyopathy",
+      "lay": "Yeah, I think it's called Hypertrophic cardiomyopathy where people kind of die early.",
+      "source_quote": "Uhm? Yeah, I think it's called Hypertrophic cardiomyopathy where people kind of die early."
+    },
+    {
+      "id": "cardiology_checkups",
+      "category": "past medical history",
+      "clinical": "Regular cardiology checkups",
+      "lay": "Oh yeah, I see a cardiologist. I get regular checkups done.",
+      "source_quote": "Oh yeah, I see a cardiologist. I get regular checkups done."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

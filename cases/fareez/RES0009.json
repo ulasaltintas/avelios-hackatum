@@ -1,0 +1,225 @@
+{
+  "case_id": "RES0009",
+  "source_transcript": "data/fareez/transcripts/RES0009.txt",
+  "dropped_facts": [
+    "occupation_accountant"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pulmonary embolism",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "50 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I just don't feel quite right with this pain in my chest.",
+  "facts": [
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain is 5 days.",
+      "lay": "I've had this pain in my chest for five days now.",
+      "source_quote": "I've had this pain in my chest for five days now."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located on the left side of the chest.",
+      "lay": "It's on the left side of my chest.",
+      "source_quote": "it's kind of um. On the left side of my chest."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain is sharp and lingering.",
+      "lay": "It's like a lingering sharp pain.",
+      "source_quote": "It's like a lingering sharp pain."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity worsens with deep breaths and walking.",
+      "lay": "It's worse when I take a deep breath.",
+      "source_quote": "it's worse when I, when I take a deep breath then I really feel it."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences difficulty breathing.",
+      "lay": "I've been just feeling kind of out of breath.",
+      "source_quote": "I've been just feeling kind of out of breath."
+    },
+    {
+      "id": "chest_pain_worsening_with_activity",
+      "category": "presenting complaint",
+      "clinical": "Chest pain worsens with physical activity.",
+      "lay": "It's worse if I'm walking around.",
+      "source_quote": "it's worse if I'm walking around."
+    },
+    {
+      "id": "chest_pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Over-the-counter medications provide minimal relief.",
+      "lay": "I took some Tylenol and Advil, and they maybe take the edge off a little bit.",
+      "source_quote": "I took some Tylenol and Advil, and they maybe take the edge off a little bit."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No. Nothing like that."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No significant fatigue reported prior to symptoms.",
+      "lay": "Yeah, totally.",
+      "source_quote": "Yeah, totally."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No, no I haven't.",
+      "source_quote": "No, no I haven't."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No unusual headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No racing heart or palpitations reported.",
+      "lay": "No, no, it's just that like sharp that sharp pain.",
+      "source_quote": "No, no, it's just that like sharp that sharp pain."
+    },
+    {
+      "id": "no_lightheadedness",
+      "category": "negatives",
+      "clinical": "No episodes of lightheadedness reported.",
+      "lay": "No, no, just the difficulty breathing that scares to me, but it hasn't been like that.",
+      "source_quote": "No, no, just the difficulty breathing that scares to me, but it hasn't been like that."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No, no, that's the thing, that it seems weird, right?",
+      "source_quote": "No, no, that's the thing, that it seems weird, right?"
+    },
+    {
+      "id": "no_blood_sputum",
+      "category": "negatives",
+      "clinical": "No blood or sputum reported.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "I don't know. I don't think so.",
+      "source_quote": "I don't know. I don't think so."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No, I mean the pain is like, yeah, it's in my chest.",
+      "source_quote": "No, I mean the pain is like, yeah, it's in my chest."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hysterectomy",
+      "category": "past medical history",
+      "clinical": "Patient had a hysterectomy approximately one month ago.",
+      "lay": "I had a hysterectomy maybe like a month ago now.",
+      "source_quote": "I had a hysterectomy. Weeks ago, maybe like maybe like a month ago now."
+    },
+    {
+      "id": "no_other_surgeries",
+      "category": "past medical history",
+      "clinical": "No other significant surgeries reported.",
+      "lay": "I have my wisdom teeth out when I was like a teenager. That's it though.",
+      "source_quote": "I have my wisdom teeth out when I was like a teenager. That's it though."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "No regular medications reported.",
+      "lay": "I don't take any medications.",
+      "source_quote": "I don't like take any medications."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No allergies reported.",
+      "lay": "None.",
+      "source_quote": "None."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Family history of heart attack in mother.",
+      "lay": "My mom had a heart attack when she was like in her 70s.",
+      "source_quote": "My mom had a heart attack when she was like in her 70s."
+    },
+    {
+      "id": "family_history_blood_clot",
+      "category": "family history",
+      "clinical": "Family history of blood clot in distant relative.",
+      "lay": "I think my mom's like cousin, but not no one like not like my parents or anything.",
+      "source_quote": "I think my mom's like cousin, but not no one like not like my parents or anything."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Patient lives with husband and two teenage children.",
+      "lay": "I live with my husband and two kids. They're teenagers.",
+      "source_quote": "I live um, with them and my husband."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "Maybe a glass of wine on like the weekends.",
+      "source_quote": "Um maybe a glass of wine on like the weekends."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes approximately 5 cigarettes per day.",
+      "lay": "I smoke maybe like 5 per day or something at this point.",
+      "source_quote": "I do, I'm trying to stop. I smoke maybe like. I don't know like 5 per day or something at this point."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No recent use of recreational drugs reported.",
+      "lay": "I haven't really recently.",
+      "source_quote": "I haven't really recently."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

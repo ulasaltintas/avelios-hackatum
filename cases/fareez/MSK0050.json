@@ -1,0 +1,342 @@
+{
+  "case_id": "MSK0050",
+  "source_transcript": "data/fareez/transcripts/MSK0050.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "carpal tunnel syndrome",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "24 years",
+    "gender": "female",
+    "occupation": "grad student"
+  },
+  "opening_line": "I've had some numbness in my right hand that doesn't seem to be going away.",
+  "facts": [
+    {
+      "id": "right_hand_numbness_onset",
+      "category": "presenting complaint",
+      "clinical": "Gradual onset of numbness in the right hand.",
+      "lay": "It's been pretty gradual, I would say over the past month or two months.",
+      "source_quote": "Um so it's been pretty gradual, I would say over the past month or two months um is when I first noticed it, but the numbness is definitely worse now than it was at the start."
+    },
+    {
+      "id": "right_hand_numbness_location",
+      "category": "presenting complaint",
+      "clinical": "Numbness primarily in the thumb and index finger.",
+      "lay": "It's the worst on my thumb and index finger.",
+      "source_quote": "Um it's particular, it's the worst on my thumb and index finger."
+    },
+    {
+      "id": "right_hand_numbness_mild",
+      "category": "presenting complaint",
+      "clinical": "Mild numbness in the middle and ring fingers.",
+      "lay": "There is a little bit on my middle and ring finger, but it's like it's very very mild.",
+      "source_quote": "Um there is a little bit on my middle and ring finger, but it's like it's very very mild."
+    },
+    {
+      "id": "right_hand_numbness_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have worsened over time.",
+      "lay": "The numbness is definitely worse now than it was at the start.",
+      "source_quote": "but the numbness is definitely worse now than it was at the start."
+    },
+    {
+      "id": "right_hand_numbness_constancy",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are somewhat constant.",
+      "lay": "I would say it's somewhat constant.",
+      "source_quote": "Um I would say it's somewhat constant."
+    },
+    {
+      "id": "right_hand_numbness_triggers",
+      "category": "presenting complaint",
+      "clinical": "Symptoms worsen with specific activities such as holding a steering wheel or using a phone.",
+      "lay": "It's worse when I'm trying to like hold the steering wheel or using my phone, or you know, reading a book.",
+      "source_quote": "but it's worse when um when I'm trying to like hold the steering wheel or using my phone, or you know, reading a book."
+    },
+    {
+      "id": "right_hand_numbness_relief",
+      "category": "presenting complaint",
+      "clinical": "Patient shakes out hand or applies pressure to relieve symptoms.",
+      "lay": "I like shake out my hand or yeah, try to put pressure on those numb areas.",
+      "source_quote": "Um I guess I like shake out my hand um or yeah, try to put pressure on those numb, numb areas."
+    },
+    {
+      "id": "right_hand_numbness_character",
+      "category": "presenting complaint",
+      "clinical": "Described as a tingling sensation.",
+      "lay": "I would say the pain is more like a tingling sensation.",
+      "source_quote": "I would say the pain is more like a tingling sensation."
+    },
+    {
+      "id": "right_hand_dropping_items",
+      "category": "presenting complaint",
+      "clinical": "Difficulty holding items, leading to dropping them.",
+      "lay": "Recently I found it's hard for me to hold things in my right hand.",
+      "source_quote": "Recently I found it's hard for me to hold things um in my right hand, so like if I'm trying to open up a jar um like it's hard for me to hold it, and sometimes I find uh like it'll just fall out of my hand."
+    },
+    {
+      "id": "no_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of symptoms to forearm or upper arm.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Uh no, I don't think so. No."
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_trauma",
+      "category": "negatives",
+      "clinical": "No history of trauma or injuries to wrist or hand.",
+      "lay": "No, nothing that I can think of.",
+      "source_quote": "No, nothing that I can think of."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes to sense of smell or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose_congestion",
+      "category": "negatives",
+      "clinical": "No runny nose or congestion.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_sore_throat_cough",
+      "category": "negatives",
+      "clinical": "No sore throat or cough.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain_palpitations",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_lightheadedness_dizziness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_hair_nails",
+      "category": "negatives",
+      "clinical": "No changes to hair or nails.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pain_swelling",
+      "category": "negatives",
+      "clinical": "No joint pain or swelling.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_asthma",
+      "category": "past medical history",
+      "clinical": "History of childhood asthma.",
+      "lay": "When I was younger I had like childhood asthma but nothing since.",
+      "source_quote": "yeah no, when I was younger I had like childhood asthma but nothing since."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "medication",
+      "clinical": "No current medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_surgeries_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No history of surgeries or hospitalizations.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with boyfriend in a rented basement apartment.",
+      "lay": "I live with my boyfriend and we live in a rented basement apartment downtown.",
+      "source_quote": "So um I live with my boyfriend and we live in a rented basement apartment downtown."
+    },
+    {
+      "id": "occupation_grad_student",
+      "category": "social history",
+      "clinical": "Currently a graduate student.",
+      "lay": "I am a grad student.",
+      "source_quote": "Um I am a grad student."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes.",
+      "lay": "I don't.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks a glass of wine once a week.",
+      "lay": "I'll have a glass of wine once a week.",
+      "source_quote": "Um I'll have a glass of wine once a week."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Does not use recreational drugs.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "family_history_rheumatoid_arthritis",
+      "category": "family history",
+      "clinical": "Family history of rheumatoid arthritis.",
+      "lay": "There's rheumatoid arthritis in the family, but that's about it.",
+      "source_quote": "Um there's rheumatoid arthritis in the family, but that's about it."
+    },
+    {
+      "id": "muscle_atrophy",
+      "category": "presenting complaint",
+      "clinical": "Atrophy noted in the fleshy part of the thumb above the wrist.",
+      "lay": "The fleshy part of your thumb just above your wrist seems to be atrophied compared to my left hand.",
+      "source_quote": "Um so, in my right hand, um I guess the you know the fleshy part of your thumb just above your wrist, um that seems to be um I guess atrophied compared to my left hand."
+    },
+    {
+      "id": "no_temperature_changes",
+      "category": "negatives",
+      "clinical": "No temperature changes in the hand or wrist.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_pain_on_palpation",
+      "category": "negatives",
+      "clinical": "No pain on palpation of wrist or joints.",
+      "lay": "No pain. Um yeah, no pain.",
+      "source_quote": "No pain. Um yeah, no pain."
+    },
+    {
+      "id": "able_to_flex_extend_wrist",
+      "category": "presenting complaint",
+      "clinical": "Able to flex and extend wrist without issues.",
+      "lay": "Uh yeah I can do that.",
+      "source_quote": "Uh yeah I can do that."
+    },
+    {
+      "id": "tingling_with_fist",
+      "category": "presenting complaint",
+      "clinical": "Making a fist causes tingling sensation.",
+      "lay": "That hurts, or like that causes the tingling.",
+      "source_quote": "That hurts, or like that causes the tingling."
+    },
+    {
+      "id": "positive_tinels_test",
+      "category": "presenting complaint",
+      "clinical": "Positive Tinel's test indicating nerve irritation.",
+      "lay": "Yeah, that that causes the tingling.",
+      "source_quote": "Yeah, that that causes the tingling."
+    },
+    {
+      "id": "positive_phalens_test",
+      "category": "presenting complaint",
+      "clinical": "Positive Phalen's test indicating nerve irritation.",
+      "lay": "I guess a little bit of tingling.",
+      "source_quote": "Uh I guess a little bit of tingling."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

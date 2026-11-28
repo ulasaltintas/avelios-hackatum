@@ -1,0 +1,327 @@
+{
+  "case_id": "RES0189",
+  "source_transcript": "data/fareez/transcripts/RES0189.txt",
+  "dropped_facts": [
+    "no_weight_loss",
+    "living_alone",
+    "no_recent_sick_contacts",
+    "family_history_heart_disease"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "75 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having a lot of trouble with shortness of breath.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath for two weeks, worsening in the last week.",
+      "lay": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath.",
+      "source_quote": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Coughing for two weeks, worsening in the last week.",
+      "lay": "I'm getting a lot of coughing as well and producing a lot of material.",
+      "source_quote": "I'm getting a lot of coughing as well and producing a lot of material."
+    },
+    {
+      "id": "sputum_color_change",
+      "category": "presenting complaint",
+      "clinical": "Change in sputum color from clear to yellow.",
+      "lay": "Usually the color is like clear to whitish but right now it's a bit more yellow.",
+      "source_quote": "Usually the color is like clear to whitish but right now it's a bit more yellow."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started one week ago.",
+      "lay": "So I would say one week ago is when this all kind of started.",
+      "source_quote": "So I would say one week ago is when this all kind of started."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs mostly on exertion.",
+      "lay": "It's happening mostly on exertion.",
+      "source_quote": "I think it's happening mostly on exertion."
+    },
+    {
+      "id": "shortness_of_breath_limitations",
+      "category": "presenting complaint",
+      "clinical": "Limited ability to walk and go up stairs due to shortness of breath.",
+      "lay": "I can't really go up and down stairs without getting really short of breath.",
+      "source_quote": "I can't really go up and down stairs without getting really short of breath."
+    },
+    {
+      "id": "cough_sputum",
+      "category": "presenting complaint",
+      "clinical": "Coughing up sputum, increasing in amount.",
+      "lay": "I'm bringing up a lot of materials. I think every time I cough I'm bringing some sputum up.",
+      "source_quote": "I'm bringing up a lot of materials. I think every time I cough I'm bringing some sputum up."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Possible fever associated with chills.",
+      "lay": "I might have had a fever just from the chills that I'm expecting that I had a fever.",
+      "source_quote": "I might have had a fever just from the chills that I'm expecting that I had a fever."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing present during shortness of breath.",
+      "lay": "I do have some wheezing, but usually I don't.",
+      "source_quote": "I do but when I get short of breath I have some wheezing, but usually I don't."
+    },
+    {
+      "id": "chest_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Chest discomfort associated with coughing and shortness of breath.",
+      "lay": "I do have some discomfort in my chest.",
+      "source_quote": "Just when I'm coughing and getting short of breath, I do have some discomfort in my chest."
+    },
+    {
+      "id": "chest_discomfort_character",
+      "category": "presenting complaint",
+      "clinical": "Chest discomfort described as an ache.",
+      "lay": "It's more just an ache and it's kind of more of a discomfort than a pain.",
+      "source_quote": "It's more just an ache and it's kind of more of a discomfort than a pain."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Experiencing chills that come and go.",
+      "lay": "I've been noticing that I'm getting a lot more chills this past week.",
+      "source_quote": "I've been noticing that I'm getting a lot more chills this past week."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue associated with shortness of breath and chills.",
+      "lay": "Maybe a little bit more tired just with the shortness of breath and chills and everything like that.",
+      "source_quote": "Maybe a little bit more tired just with the shortness of breath and chills and everything like that."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_leg_swelling",
+      "category": "negatives",
+      "clinical": "No leg swelling reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_eye_symptoms",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_runny_nose_or_sore_throat",
+      "category": "negatives",
+      "clinical": "No runny nose or sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_taste_or_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No abdominal pain.",
+      "source_quote": "No abdominal pain."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches_or_joint_pains",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_fainting_or_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_heart_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "past_medical_history_copd",
+      "category": "past medical history",
+      "clinical": "Diagnosed with COPD approximately 10 years ago.",
+      "lay": "I was diagnosed with COPD in my 60s. Probably like 10 years ago.",
+      "source_quote": "I was diagnosed with COPD in my 60s. Probably like 10 years ago."
+    },
+    {
+      "id": "past_medical_history_high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I also do have some high blood pressure.",
+      "source_quote": "I also do have some high blood pressure."
+    },
+    {
+      "id": "medication_cholesterol",
+      "category": "medication",
+      "clinical": "Taking medication for cholesterol.",
+      "lay": "I take some medications for cholesterol as well.",
+      "source_quote": "I take some medications for cholesterol as well."
+    },
+    {
+      "id": "inhalers",
+      "category": "medication",
+      "clinical": "Uses two inhalers: Ventolin and Spiriva.",
+      "lay": "I use two different kinds of inhalers. One of them is just when I like need it, like I've been using a lot more recently, like the Ventolin. And then I also have another inhaler called Spiriva that I've been using as well.",
+      "source_quote": "I use, uh, two different kinds of inhalers. So one of them is just when I like need it, uh, like I've been using a lot more recently, like the Ventolin. And then I also have another inhaler called Spiriva that I've been using as well."
+    },
+    {
+      "id": "allergy_sulfa_drugs",
+      "category": "allergies",
+      "clinical": "Allergy to sulfa drugs causing hives.",
+      "lay": "I do have an allergy to sulfa drugs.",
+      "source_quote": "I do have an allergy to sulfa drugs."
+    },
+    {
+      "id": "allergy_reaction",
+      "category": "allergies",
+      "clinical": "Reaction to sulfa drugs is hives.",
+      "lay": "I usually break out into hives.",
+      "source_quote": "I usually break out into hives."
+    },
+    {
+      "id": "surgery_appendix",
+      "category": "past medical history",
+      "clinical": "Appendix removal surgery in childhood.",
+      "lay": "I've had a surgery to remove my appendix when I was really young.",
+      "source_quote": "I've had a surgery to remove my appendix when I was really young."
+    },
+    {
+      "id": "surgery_hips",
+      "category": "past medical history",
+      "clinical": "Hip surgery in the past.",
+      "lay": "Then I've had another surgery for my hips as well.",
+      "source_quote": "Then I've had another surgery for my hips as well."
+    },
+    {
+      "id": "living_alone_duration",
+      "category": "social history",
+      "clinical": "Has been living alone for five years.",
+      "lay": "I've been living alone for probably the last five years.",
+      "source_quote": "I've been living alone for probably the last five years."
+    },
+    {
+      "id": "no_travel",
+      "category": "social history",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks alcohol a couple of times a week.",
+      "lay": "Maybe a couple of years a week.",
+      "source_quote": "Maybe a couple of years a week."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes half a pack of cigarettes a day for 45 years.",
+      "lay": "I still smoke cigarettes. Even though I have COPD, I just yeah, I can't really quit. I smoke probably half a pack a day.",
+      "source_quote": "I still smoke cigarettes. Even though I have COPD, I just yeah, I can't really quit. I smoke probably half a pack a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Smoking for approximately 45 years.",
+      "lay": "Probably at least 45 years.",
+      "source_quote": "Probably at least 45 years."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "Not, I mean like no lung conditions.",
+      "source_quote": "Not, I mean like no lung conditions."
+    },
+    {
+      "id": "no_family_lung_cancer",
+      "category": "family history",
+      "clinical": "No family history of lung cancer reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "case_id": "RES0136",
+  "source_transcript": "data/fareez/transcripts/RES0136.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "aspiration pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "55 years",
+    "gender": "female",
+    "occupation": "banker"
+  },
+  "opening_line": "I've been having difficulty with breathing and developed a cough.",
+  "facts": [
+    {
+      "id": "breathing_difficulty_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "I just started having difficulty with breathing starting yesterday.",
+      "source_quote": "I just started having, um, difficulty with breathing um, starting yesterday."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "I also developed this cough yesterday morning.",
+      "source_quote": "And I also developed this cough um, yesterday morning."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough is dry.",
+      "lay": "It's just a dry cough.",
+      "source_quote": "Um, it's just um, it's just a dry cough."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "I'm not bringing up any sputum or any other material.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis.",
+      "lay": "I'm not coughing up any blood by any chance?",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath_character",
+      "category": "presenting complaint",
+      "clinical": "Character of shortness of breath includes getting out of breath easily.",
+      "lay": "I just feel like I'm getting out of breath really easily.",
+      "source_quote": "Yeah, I just feel like um, I'm getting out of breath really easily."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath is two days.",
+      "lay": "It just started yesterday morning.",
+      "source_quote": "it just started yesterday morning."
+    },
+    {
+      "id": "exertion_worsens_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Exertion worsens symptoms.",
+      "lay": "Exerting myself makes my symptoms worse.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "constant_symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been constant for two days.",
+      "lay": "They're constant for the past two days.",
+      "source_quote": "They're constant for the past two days."
+    },
+    {
+      "id": "bad_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of bad breath.",
+      "lay": "I've also noticed that my breath just smells really bad.",
+      "source_quote": "I've also noticed that I have, my breath just smells really bad."
+    },
+    {
+      "id": "bad_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of bad breath is since yesterday morning.",
+      "lay": "I would say since yesterday.",
+      "source_quote": "Actually, not even yesterday, this morning I would say."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "I checked my fever last night, it was 37.2.",
+      "source_quote": "Okay, so you didn't have a fever last night, okay."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "No, I don't.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in limbs.",
+      "lay": "No, I haven't noticed any of that.",
+      "source_quote": "No. No, I haven't noticed any of that."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Mild fatigue noted.",
+      "lay": "Maybe a little bit.",
+      "source_quote": "Maybe a little bit."
+    },
+    {
+      "id": "no_cold_symptoms",
+      "category": "negatives",
+      "clinical": "No cold-like symptoms in the past week.",
+      "lay": "No. I was absolutely fine.",
+      "source_quote": "No. I was, like, I was absolutely fine."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urination_trouble",
+      "category": "negatives",
+      "clinical": "No trouble with urinating.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sleep_appetite_issues",
+      "category": "negatives",
+      "clinical": "No sleep or appetite issues.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_significant_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss in the last few months.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_tb_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to tuberculosis.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "dog_ownership",
+      "category": "social history",
+      "clinical": "Patient owns a dog.",
+      "lay": "I have a dog.",
+      "source_quote": "Um, I have a dog."
+    },
+    {
+      "id": "no_pet_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to pets.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_exposure_to_fumes",
+      "category": "negatives",
+      "clinical": "No exposure to fumes or dust.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_osteoarthritis",
+      "category": "past medical history",
+      "clinical": "Patient has a history of osteoarthritis.",
+      "lay": "I just have the osteoarthritis.",
+      "source_quote": "I um, I just have the osteoarthritis."
+    },
+    {
+      "id": "medication_morphine",
+      "category": "medication",
+      "clinical": "Patient takes morphine for pain management.",
+      "lay": "I took the first dose um, yesterday night, um, I actually took an extra pill um, um, of the morphine.",
+      "source_quote": "I actually took an extra pill um, um, of the morphine."
+    },
+    {
+      "id": "medication_advil",
+      "category": "medication",
+      "clinical": "Patient takes Advil.",
+      "lay": "I take uh, Advil.",
+      "source_quote": "Advil, okay."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "no_previous_hospitalizations",
+      "category": "negatives",
+      "clinical": "No previous hospitalizations.",
+      "lay": "I wasn't, I wasn't hospitalized.",
+      "source_quote": "But no, I wasn't, I wasn't hospitalized."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "family_history_breast_cancer",
+      "category": "family history",
+      "clinical": "Family history of breast cancer.",
+      "lay": "My grandma had breast cancer.",
+      "source_quote": "Um, breast cancer, my grandma had it."
+    },
+    {
+      "id": "living_with_husband",
+      "category": "social history",
+      "clinical": "Patient lives with husband.",
+      "lay": "I live with my husband.",
+      "source_quote": "Um, I live with my husband."
+    },
+    {
+      "id": "husband_observed_drowsiness",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Husband noted increased drowsiness.",
+      "lay": "He just said that I was just extremely drowsy yesterday.",
+      "source_quote": "He just said that I was, I was just extremely drowsy yesterday."
+    },
+    {
+      "id": "no_smoking_history",
+      "category": "negatives",
+      "clinical": "No smoking history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drug_use_recently",
+      "category": "negatives",
+      "clinical": "No recent recreational drug use.",
+      "lay": "I haven't been doing that recently, for the past two months.",
+      "source_quote": "I um, no. Well sometimes I'll use marijuana for the pain, but I haven't been doing that recently, for the past two months."
+    },
+    {
+      "id": "recreational_drug_use_frequency",
+      "category": "social history",
+      "clinical": "Uses marijuana occasionally for pain.",
+      "lay": "Only when the pain gets too bad, so maybe three or four times a month.",
+      "source_quote": "Only when the pain gets uh, too bad, so maybe um, three or four times a month."
+    },
+    {
+      "id": "alcohol_use_frequency",
+      "category": "social history",
+      "clinical": "Drinks alcohol once a week.",
+      "lay": "I'll drink once a week, two glasses, two or three glasses of wine.",
+      "source_quote": "Um, yeah, I'll, uh, I'll drink once a week, two glasses, two or three glasses of wine."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

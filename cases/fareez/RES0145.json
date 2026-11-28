@@ -1,0 +1,241 @@
+{
+  "case_id": "RES0145",
+  "source_transcript": "data/fareez/transcripts/RES0145.txt",
+  "dropped_facts": [
+    "fatigue",
+    "allergy_peanuts"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "55 years",
+    "gender": "null",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "I've had a sore throat that's been really bugging me the past four days.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat is four days.",
+      "lay": "I've had a sore throat that's been really bugging me the past four days.",
+      "source_quote": "I've had a sore throat that's been really bugging me the past four days."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started last week.",
+      "lay": "The cough started last week.",
+      "source_quote": "the cough started last week actually."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's dry.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "cough_progression",
+      "category": "presenting complaint",
+      "clinical": "Cough has gotten a little better since last week.",
+      "lay": "It's gotten a little bit better.",
+      "source_quote": "it's gotten a little bit, little bit better."
+    },
+    {
+      "id": "sore_throat_progression",
+      "category": "presenting complaint",
+      "clinical": "Sore throat has gotten a little worse over the past few days.",
+      "lay": "It's gotten a little bit worse over the last few days.",
+      "source_quote": "it's gotten a little, it's gotten a little bit worse over the last few days."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Patient reports sore throat causing difficulty swallowing.",
+      "lay": "It's really sore.",
+      "source_quote": "it's, it's, it's really sore."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Patient has felt feverish for the last two days.",
+      "lay": "I've felt feverish these last two days.",
+      "source_quote": "I've felt feverish these last two days."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient has a runny nose.",
+      "lay": "I have had like some itchy eyes, that and a runny nose.",
+      "source_quote": "I have had like some itchy eyes, that and a runny nose."
+    },
+    {
+      "id": "itchy_eyes",
+      "category": "presenting complaint",
+      "clinical": "Patient has itchy eyes.",
+      "lay": "I have had like some itchy eyes.",
+      "source_quote": "I have had like some itchy eyes."
+    },
+    {
+      "id": "sneezing",
+      "category": "presenting complaint",
+      "clinical": "Patient was sneezing quite a bit last week.",
+      "lay": "I was sneezing quite a bit last week.",
+      "source_quote": "I was sneezing quite a bit last week."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Patient denies having chills.",
+      "lay": "No chills.",
+      "source_quote": "No chills."
+    },
+    {
+      "id": "no_changes_smell",
+      "category": "negatives",
+      "clinical": "Patient denies changes in sense of smell.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_changes_taste",
+      "category": "negatives",
+      "clinical": "Patient denies changes in sense of taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Patient denies having chest pain.",
+      "lay": "No, I haven't had any chest pain.",
+      "source_quote": "No, I haven't had any chest pain."
+    },
+    {
+      "id": "no_difficulty_breathing",
+      "category": "negatives",
+      "clinical": "Patient denies having difficulty breathing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Patient denies having headaches or pressure in cheeks or head.",
+      "lay": "No, I haven't felt anything like that.",
+      "source_quote": "No, I haven't felt anything like that."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "Patient denies having belly pain, nausea, vomiting, or changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "Patient denies ever being hospitalized.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "Patient denies having any surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_conditions",
+      "category": "negatives",
+      "clinical": "Patient denies having any other medical conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "tonsillitis_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of tonsillitis, four times in the last few years.",
+      "lay": "I've had tonsillitis four times in the last few years.",
+      "source_quote": "I've had uhm, like tonsillitis a few times in the, in the past. The last time happened about about six months ago."
+    },
+    {
+      "id": "ear_infections_history",
+      "category": "past medical history",
+      "clinical": "Patient had a couple of ear infections when younger.",
+      "lay": "I did have a couple of ear infections when I was younger, but I haven't had any since.",
+      "source_quote": "I did have a couple of ear infections when I was, when I was younger, but I haven't had any since."
+    },
+    {
+      "id": "no_family_conditions",
+      "category": "negatives",
+      "clinical": "Patient denies any family history of medical conditions related to lungs or otherwise.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient denies current or past smoking.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient denies trying recreational drugs.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "negatives",
+      "clinical": "Patient denies alcohol use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sexual_activity",
+      "category": "negatives",
+      "clinical": "Patient denies being sexually active.",
+      "lay": "No, I'm not.",
+      "source_quote": "No, I'm not."
+    },
+    {
+      "id": "no_contact_with_sick",
+      "category": "negatives",
+      "clinical": "Patient does not think they have had contact with anyone sick.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "anaphylaxis_reaction",
+      "category": "allergies",
+      "clinical": "Patient experiences anaphylaxis from peanut allergy.",
+      "lay": "I do get anaphylaxis from it.",
+      "source_quote": "I do get anaphylaxis from it."
+    },
+    {
+      "id": "epi_pen_use",
+      "category": "medication",
+      "clinical": "Patient carries an EpiPen for peanut allergy but hasn't had to use it.",
+      "lay": "I do carry an EpiPen, I haven't had to use it though.",
+      "source_quote": "I do carry an EpiPen, I haven't had to use it though."
+    },
+    {
+      "id": "temperature_check",
+      "category": "presenting complaint",
+      "clinical": "Patient checked temperature yesterday, which was 38.2.",
+      "lay": "I checked it yesterday and it was 38.2, I think.",
+      "source_quote": "I checked it yesterday and it was 38.2, I think."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "case_id": "MSK0031",
+  "source_transcript": "data/fareez/transcripts/MSK0031.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "hip fracture",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "53 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I had a fall just waking up coming down the stairs.",
+  "facts": [
+    {
+      "id": "fall_onset",
+      "category": "presenting complaint",
+      "clinical": "Fall occurred while descending stairs.",
+      "lay": "I had a fall just waking up coming down the stairs.",
+      "source_quote": "I had a fall just waking up coming down the stairs."
+    },
+    {
+      "id": "fall_time",
+      "category": "presenting complaint",
+      "clinical": "Fall occurred two hours ago.",
+      "lay": "This was two hours ago.",
+      "source_quote": "This was a so I guess now two hours ago."
+    },
+    {
+      "id": "right_hip_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the right hip.",
+      "lay": "It's the right hip.",
+      "source_quote": "It's the right hip."
+    },
+    {
+      "id": "pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated as 10 out of 10.",
+      "lay": "I would say 10, like I've never experienced pain like this.",
+      "source_quote": "I would say 10, like I've never experienced pain like this."
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as sharp and achy.",
+      "lay": "It's pretty sharp, like if I'm not putting any weight on it right now, it's like really achy.",
+      "source_quote": "It's uh, it's pretty sharp, like if I'm not putting any weight on it right now, it's like really achy."
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain primarily in the right hip and groin area.",
+      "lay": "The pain is kind of like, all over the right side of my groin.",
+      "source_quote": "But the pain is kind of like, all over the right side of my groin."
+    },
+    {
+      "id": "weight_bearing",
+      "category": "presenting complaint",
+      "clinical": "Patient unable to bear weight on the right leg.",
+      "lay": "I can't even put any weight on it.",
+      "source_quote": "I can't even put any weight on it."
+    },
+    {
+      "id": "swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling noted in the right hip area.",
+      "lay": "I feel like there's some swelling there as well.",
+      "source_quote": "I feel like there's some swelling there as well."
+    },
+    {
+      "id": "no_previous_falls",
+      "category": "negatives",
+      "clinical": "No history of previous falls.",
+      "lay": "No, this isn't this is the first time I've had a fall.",
+      "source_quote": "No, this isn't this is the first time I've had a fall."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No, not that I can tell, no.",
+      "source_quote": "Uhm, no, not that I can tell, no."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pains or muscle aches elsewhere.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision, hearing, smell or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough, shortness of breath or wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations reported.",
+      "lay": "No, not that I have experienced.",
+      "source_quote": "No, not that I have experienced."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_urine_changes",
+      "category": "negatives",
+      "clinical": "No changes to urine reported.",
+      "lay": "No, nothing.",
+      "source_quote": "No, nothing."
+    },
+    {
+      "id": "osteoarthritis",
+      "category": "past medical history",
+      "clinical": "Patient has a history of osteoarthritis.",
+      "lay": "I do have some osteoarthritis.",
+      "source_quote": "Yeah, so I just have a, uhm I do have some osteoarthritis."
+    },
+    {
+      "id": "medication_ramipril",
+      "category": "medication",
+      "clinical": "Patient takes Ramipril for blood pressure.",
+      "lay": "I take this medication for blood pressure. It's called uh, Ramipril.",
+      "source_quote": "I take this medication for blood pressure. It's called uh, Ramipril."
+    },
+    {
+      "id": "vitamins",
+      "category": "medication",
+      "clinical": "Patient takes vitamin D, calcium, and multivitamins.",
+      "lay": "I'm just on vitamins like vitamin D, calcium and just multivitamins.",
+      "source_quote": "I'm just on vitamins like vitamin D, calcium and just multivitamins."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "Uh, no, not that I know of.",
+      "source_quote": "Uh, no, not that I know of."
+    },
+    {
+      "id": "father_heart_attack",
+      "category": "family history",
+      "clinical": "Family history of heart attack in father.",
+      "lay": "My father, he died of a heart attack in his 60s.",
+      "source_quote": "Uhm, I think, uh my father, he died of a heart attack in his 60s."
+    },
+    {
+      "id": "mother_skin_cancer",
+      "category": "family history",
+      "clinical": "Family history of skin cancer in mother.",
+      "lay": "My mother had some skin cancer, but the ones that, she didn't need any surgery, they just zapped them off.",
+      "source_quote": "Uh, I think, my, my mother had some skin cancer, but the ones that, she didn't need any surgery, they just zapped them off."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient has never smoked.",
+      "lay": "No, I've never smoked?",
+      "source_quote": "No, I've never smoked?"
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "Just maybe like a wine, what every other day, a glass of of wine.",
+      "source_quote": "Just maybe like a wine, what every other day, a glass of of wine."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "social history",
+      "clinical": "Patient does not consume marijuana.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with husband in a small apartment.",
+      "lay": "I live with uhm, just my husband and and we just live in a small apartment.",
+      "source_quote": "I live with uhm, just my husband and and we just live in a small apartment."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "No, I've I've been like at home with my husband. We haven't really left.",
+      "source_quote": "Uh. No, I've I've been like at home with my husband. We haven't really left."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've just stayed at home.",
+      "source_quote": "Uhm, no, I've just stayed at home."
+    },
+    {
+      "id": "swelling_right_hip",
+      "category": "presenting complaint",
+      "clinical": "Swelling noted in the right hip area.",
+      "lay": "I do notice some swelling. It's a little bit red.",
+      "source_quote": "I do notice some swelling. It's a little bit red."
+    },
+    {
+      "id": "bruising_right_hip",
+      "category": "presenting complaint",
+      "clinical": "Bruising noted in the right hip area.",
+      "lay": "Uh, maybe some bruising, but I, I don't notice anything else.",
+      "source_quote": "Uh, maybe some bruising, but I, I don't notice anything else."
+    },
+    {
+      "id": "temperature_difference",
+      "category": "presenting complaint",
+      "clinical": "Right hip warmer than left hip.",
+      "lay": "It's a little bit warmer, the right side than the left.",
+      "source_quote": "It's a little bit warmer, the right side than the left."
+    },
+    {
+      "id": "outward_turning_leg",
+      "category": "presenting complaint",
+      "clinical": "Right leg appears to be outward turning.",
+      "lay": "I think it's a bit, but look at it a bit, like outward turning.",
+      "source_quote": "I think it's a bit, but look at it a bit, like outward turning."
+    },
+    {
+      "id": "difficulty_standing",
+      "category": "presenting complaint",
+      "clinical": "Patient has difficulty standing from a sitting position.",
+      "lay": "I can try, but it's very painful.",
+      "source_quote": "I can try, but it's very painful."
+    },
+    {
+      "id": "limited_movement",
+      "category": "presenting complaint",
+      "clinical": "Limited movement in the right hip.",
+      "lay": "No, I can barely move it.",
+      "source_quote": "No, I can barely move it."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "case_id": "RES0181",
+  "source_transcript": "data/fareez/transcripts/RES0181.txt",
+  "dropped_facts": [
+    "tonsils_soreness"
+  ],
+  "speaker": "patient",
+  "diagnosis": "strep throat",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "15 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had a sore throat for the past three days and a fever.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "My sore throat started three days ago.",
+      "source_quote": "I've had a sore throat for the past three days."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "It's been the same.",
+      "source_quote": "Neither, it's been the same."
+    },
+    {
+      "id": "sore_throat_pain_swallow_solids",
+      "category": "presenting complaint",
+      "clinical": "Pain when swallowing solids.",
+      "lay": "It's painful to swallow solids.",
+      "source_quote": "It's painful to swallow solids, yeah."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever symptoms.",
+      "lay": "That started two days ago.",
+      "source_quote": "That started two days ago."
+    },
+    {
+      "id": "fever_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measurement of fever.",
+      "lay": "It was 38.8.",
+      "source_quote": "It was 38.8."
+    },
+    {
+      "id": "no_voice_changes",
+      "category": "negatives",
+      "clinical": "No changes in voice quality.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really. No."
+    },
+    {
+      "id": "no_neck_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in the neck.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "Change in appetite due to sore throat.",
+      "lay": "I'm still hungry, I just don't eat as much 'cause my throat is sore.",
+      "source_quote": "I'm still hungry, I just don't eat as much 'cause my throat is sore."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose present.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_red_eyes",
+      "category": "negatives",
+      "clinical": "No red or itchy eyes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss or changes to sense of smell or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Um, no headaches, no.",
+      "source_quote": "Um, no headaches, no."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough present.",
+      "lay": "No cough.",
+      "source_quote": "No cough."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing present.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_fainting_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting or dizziness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_heart_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_sputum_blood",
+      "category": "negatives",
+      "clinical": "No sputum or blood production.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems.",
+      "lay": "Um, no, nothing like that.",
+      "source_quote": "Um, no, nothing like that."
+    },
+    {
+      "id": "no_skin_changes_rashes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches_body_pains",
+      "category": "negatives",
+      "clinical": "No muscle aches or body pains.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Reported fatigue.",
+      "lay": "I've been tired.",
+      "source_quote": "I have been, yeah, I've been tired."
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 1 diabetes.",
+      "lay": "I have type one diabetes.",
+      "source_quote": "Um, I have type one diabetes."
+    },
+    {
+      "id": "diabetes_management_insulin_pump",
+      "category": "medication",
+      "clinical": "Management of diabetes with an insulin pump.",
+      "lay": "I use an insulin pump, yeah.",
+      "source_quote": "I use an insulin pump, yeah."
+    },
+    {
+      "id": "diabetes_stability",
+      "category": "past medical history",
+      "clinical": "Diabetes has been stable with past episodes of hypoglycemia.",
+      "lay": "Things have been pretty stable.",
+      "source_quote": "Things have been pretty stable."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "Uhm, no allergies.",
+      "source_quote": "Uhm, no allergies."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "All immunizations are up to date.",
+      "lay": "Ah, yes.",
+      "source_quote": "Ah, yes."
+    },
+    {
+      "id": "no_hospitalizations_surgeries",
+      "category": "past medical history",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "school_status",
+      "category": "social history",
+      "clinical": "Currently in school, Grade 10.",
+      "lay": "I'm in school. I'm in Grade 10.",
+      "source_quote": "I'm in school. I'm in Grade 10."
+    },
+    {
+      "id": "school_schedule",
+      "category": "social history",
+      "clinical": "Attending half days in person and half online.",
+      "lay": "Yeah half in person and half online.",
+      "source_quote": "Yeah half in person and half online."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "social history",
+      "clinical": "No contact with sick individuals.",
+      "lay": "No, no one at schools been sick actually.",
+      "source_quote": "No, no one at schools been sick actually."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel since COVID.",
+      "lay": "Ah, nope, not not since COVID.",
+      "source_quote": "Ah, nope, not not since COVID."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with both parents and three siblings.",
+      "lay": "I live with both my parents and three of my siblings.",
+      "source_quote": "I live with both my parents and three of my siblings."
+    },
+    {
+      "id": "sibling_history_sore_throat",
+      "category": "family history",
+      "clinical": "Younger sister had a sore throat a week ago, no fever.",
+      "lay": "So my younger sister had a sore throat like a week back, but that's all she had.",
+      "source_quote": "Uhm, so my younger sister had a sore throat like a week back, but that's all she had."
+    },
+    {
+      "id": "no_substance_use",
+      "category": "social history",
+      "clinical": "No use of drugs or alcohol.",
+      "lay": "Oh no, no, nothing like that.",
+      "source_quote": "Oh no, no, nothing like that."
+    },
+    {
+      "id": "no_regular_smoking",
+      "category": "social history",
+      "clinical": "Tried smoking once but does not smoke regularly.",
+      "lay": "I tried once but I don't ever do it regularly.",
+      "source_quote": "Uhm, I tried once but I don't ever do it regularly."
+    },
+    {
+      "id": "no_cannabis_use",
+      "category": "social history",
+      "clinical": "Never tried cannabis or cannabis products.",
+      "lay": "Um, no, I never have tried.",
+      "source_quote": "Um, no, I never have tried."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in grandfather who smoked.",
+      "lay": "I know my grandfather had lung cancer, but he used to smoke.",
+      "source_quote": "Uhm, I know my grandfather had lung cancer, but he used to smoke."
+    },
+    {
+      "id": "grandfather_age_lung_cancer",
+      "category": "family history",
+      "clinical": "Grandfather was in his late 60s when he had lung cancer.",
+      "lay": "He was in his late 60s.",
+      "source_quote": "Uhm, he was in his late 60s."
+    },
+    {
+      "id": "no_sexual_activity",
+      "category": "social history",
+      "clinical": "Not currently sexually active and has never been.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_sexual_activity",
+      "category": "social history",
+      "clinical": "Has never been sexually active before.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "tonsils_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling of the tonsils noted by the patient.",
+      "lay": "I feel like inside the back of my throat, my tonsils feel a little bit swollen.",
+      "source_quote": "I feel like inside the back of my throat, my tonsils feel a little bit swollen."
+    },
+    {
+      "id": "tonsils_redness",
+      "category": "presenting complaint",
+      "clinical": "Redness in the back of the mouth noted by the patient.",
+      "lay": "Yeah, it looks pretty red and angry.",
+      "source_quote": "Yeah, it looks pretty red and angry."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "case_id": "MSK0046",
+  "source_transcript": "data/fareez/transcripts/MSK0046.txt",
+  "dropped_facts": [
+    "no_current_smoking"
+  ],
+  "speaker": "patient",
+  "diagnosis": "De Quervain's tenosynovitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "41 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "My left hand has been hurting for the past two days.",
+  "facts": [
+    {
+      "id": "left_hand_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain in the left hand at the base of the thumb for two days.",
+      "lay": "My left hand has been hurting for the past two days.",
+      "source_quote": "P: Um I'm here because my left hand, kind of just like at the base of my thumb, has been hurting for the past two days and it seems to be getting worse."
+    },
+    {
+      "id": "left_hand_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located at the base of the thumb.",
+      "lay": "It's just at the base of my thumb.",
+      "source_quote": "P: It's just at the base of my thumb."
+    },
+    {
+      "id": "left_hand_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Baseline achy pain that becomes sharp with movement.",
+      "lay": "At baseline it's an achy pain, but if I try to move it, it becomes sharp.",
+      "source_quote": "P: Uhm, it's it's like a um, at baseline it's an achy pain, but if I try to move it or um try to write or you know, use a computer or anything like that, it becomes sharp."
+    },
+    {
+      "id": "left_hand_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated as 6 out of 10.",
+      "lay": "I'd say like a 6.",
+      "source_quote": "P: I'd say like a 6."
+    },
+    {
+      "id": "left_hand_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Pain triggered by gripping or rotating the thumb.",
+      "lay": "Trying to touch my pinky with my thumb hurts.",
+      "source_quote": "P: I'd say like um you know, trying to touch my pinky with my thumb, that that hurts."
+    },
+    {
+      "id": "no_previous_injury_left_hand",
+      "category": "negatives",
+      "clinical": "No previous injuries to the left hand.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "P: No, no, nothing like that."
+    },
+    {
+      "id": "repetitive_work_computer",
+      "category": "social history",
+      "clinical": "Engages in repetitive work at the computer.",
+      "lay": "I do a lot of work at the computer.",
+      "source_quote": "P: So I do a lot of work at the computer."
+    },
+    {
+      "id": "left_hand_dominance",
+      "category": "social history",
+      "clinical": "Patient is left-handed.",
+      "lay": "Yes, I'm left handed.",
+      "source_quote": "P: Yes."
+    },
+    {
+      "id": "no_previous_medical_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions diagnosed.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "negatives",
+      "clinical": "Not taking any regular medications.",
+      "lay": "No, no.",
+      "source_quote": "P: Uh no, no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "Um no allergies.",
+      "source_quote": "P: Um no allergies."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries or hospitalizations.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_family_history_conditions",
+      "category": "negatives",
+      "clinical": "No family history of medical conditions.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "P: Uh no, nothing like that."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of various cancers (colon, breast, ovarian) in aunts and uncles.",
+      "lay": "There's colon cancer, breast cancer, ovarian cancer in the family.",
+      "source_quote": "P: Um I know there's, yeah there's a lot of cancer in the family. There's colon cancer, breast cancer, ovarian cancer."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I live in an apartment by myself.",
+      "source_quote": "P: Uh I live in an apartment by myself."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasionally consumes alcohol (beer on weekends).",
+      "lay": "I'll have like a beer on the weekend.",
+      "source_quote": "P: Um I'll have like a beer on the weekend."
+    },
+    {
+      "id": "occasional_recreational_drug_use",
+      "category": "social history",
+      "clinical": "Occasionally takes recreational drugs (edibles once a month).",
+      "lay": "I will take an edible like once a month.",
+      "source_quote": "P: Um I will take an edible like once a month."
+    },
+    {
+      "id": "pain_with_fist",
+      "category": "presenting complaint",
+      "clinical": "Pain experienced when making a fist.",
+      "lay": "I can make a fist, but it hurts.",
+      "source_quote": "P: Um I can, but it hurts."
+    },
+    {
+      "id": "pain_with_thumb_movement",
+      "category": "presenting complaint",
+      "clinical": "Pain occurs when moving the thumb.",
+      "lay": "It's just when I'm moving the thumb.",
+      "source_quote": "P: It's just when I'm moving the thumb."
+    },
+    {
+      "id": "no_pain_with_wrist_rotation",
+      "category": "negatives",
+      "clinical": "No pain when rotating the wrist.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "pain_with_ulnar_deviation",
+      "category": "presenting complaint",
+      "clinical": "Pain experienced during ulnar deviation of the wrist.",
+      "lay": "Yes, that is very painful.",
+      "source_quote": "P: Yes, that is very painful."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

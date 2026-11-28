@@ -1,0 +1,249 @@
+{
+  "case_id": "RES0098",
+  "source_transcript": "data/fareez/transcripts/RES0098.txt",
+  "dropped_facts": [
+    "chest_tightness",
+    "no_nausea",
+    "ventolin_frequency",
+    "no_hospitalizations"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "21 years",
+    "gender": "null",
+    "occupation": "college student"
+  },
+  "opening_line": "I've been getting shortness of breath for the last day.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of shortness of breath.",
+      "lay": "I've been getting shortness of breath for the last day.",
+      "source_quote": "I've been just getting shortness of breath."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of symptoms is 1 day.",
+      "lay": "It's continued until today.",
+      "source_quote": "It's continued until today."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with exertion.",
+      "lay": "More so when I'm like exerting myself.",
+      "source_quote": "More so when I'm like exerting myself."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath is present at rest but less severe.",
+      "lay": "If I'm sitting down it's better.",
+      "source_quote": "if I'm sitting down it's better."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing present.",
+      "lay": "I do still have a little bit of wheezing.",
+      "source_quote": "I do still have a little bit of wheezing."
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Cough present, primarily dry.",
+      "lay": "The cough has kind of gone away, but yesterday night I was coughing a lot and it was mostly dry.",
+      "source_quote": "I was coughing a lot and it was mostly dry."
+    },
+    {
+      "id": "cough_dry",
+      "category": "presenting complaint",
+      "clinical": "Cough is primarily dry.",
+      "lay": "It was mainly dry yesterday.",
+      "source_quote": "It was mainly dry yesterday."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, it's more so just the tightness.",
+      "source_quote": "No, it's more so just the tightness."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "Not a sore throat.",
+      "source_quote": "not a sore throat."
+    },
+    {
+      "id": "no_infectious_symptoms",
+      "category": "negatives",
+      "clinical": "No infectious symptoms reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No weight changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No significant skin changes reported, has eczema.",
+      "lay": "I do have just like the general, like, eczema, that I use a cream for, but that's just normal for me.",
+      "source_quote": "I do have just like the general, like, eczema, that I use a cream for, but that's just normal for me."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma diagnosed at age 11 or 12.",
+      "lay": "I do have asthma, like I was diagnosed ten years ago.",
+      "source_quote": "I do have asthma. Uh, like I was diagnosed ten years ago."
+    },
+    {
+      "id": "asthma_stable",
+      "category": "past medical history",
+      "clinical": "Asthma has been stable recently.",
+      "lay": "It's been pretty stable.",
+      "source_quote": "it's been pretty stable."
+    },
+    {
+      "id": "inhaler_use",
+      "category": "medication",
+      "clinical": "Uses two inhalers for asthma management.",
+      "lay": "I have two inhalers, one is like a blue one, one is like an orange one.",
+      "source_quote": "I have two inhalers, uh, like one, one is like a blue one, one is like an, like an orange one."
+    },
+    {
+      "id": "ventolin_use",
+      "category": "medication",
+      "clinical": "Uses Ventolin inhaler as needed.",
+      "lay": "I haven't been taking the one, uh, I think it's called Ventolin.",
+      "source_quote": "I haven't been taking the one, uh, I think it's called Ventolin."
+    },
+    {
+      "id": "allergy_triggers",
+      "category": "social history",
+      "clinical": "Has seasonal allergies to pollen.",
+      "lay": "I do have allergies in the spring. I think it's to pollen.",
+      "source_quote": "I do have allergies in the spring. I think it's to pollen."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use on weekends.",
+      "lay": "I would say probably on the weekends I might have four or five beers.",
+      "source_quote": "I would say probably on the weekends I might have four or five beers."
+    },
+    {
+      "id": "family_asthma",
+      "category": "family history",
+      "clinical": "Family history of asthma in sister and mother.",
+      "lay": "My older sister actually also was diagnosed with asthma. My mom was also diagnosed with asthma when she was a child.",
+      "source_quote": "my older sister actually also was diagnosed with asthma. She also has the eczema that I have and my mom was also diagnosed with asthma when she was a child."
+    },
+    {
+      "id": "family_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in grandfather.",
+      "lay": "My grandfather died of lung cancer.",
+      "source_quote": "My grandfather died of lung cancer."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Non-smoker, cannot tolerate cigarette smoke.",
+      "lay": "No, like I can't even stand cigarette smoke.",
+      "source_quote": "No, like I can't even stand cigarette smoke."
+    },
+    {
+      "id": "no_marijuana_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke marijuana, prefers edibles.",
+      "lay": "I can't take the smoke.",
+      "source_quote": "I can't take the smoke."
+    },
+    {
+      "id": "roommates",
+      "category": "social history",
+      "clinical": "Lives with roommates while attending college.",
+      "lay": "I'm just living with a couple roommates.",
+      "source_quote": "I'm just living with a couple roommates."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel except for visiting parents.",
+      "lay": "I went home like, to my parents house and helped my dad.",
+      "source_quote": "I decided, like, I, yesterday I went home like, to my parents house and helped my dad."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "past medical history",
+      "clinical": "No history of surgeries reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

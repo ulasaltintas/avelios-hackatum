@@ -1,0 +1,71 @@
+{
+  "case_id": "ACMQ002",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#2",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Progressive multifocal encephalopathy (PML)",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Emily",
+    "age": "35 years",
+    "gender": "female",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "I've been having trouble walking lately.",
+  "facts": [
+    {
+      "id": "difficulty_walking",
+      "category": "presenting complaint",
+      "clinical": "New-onset difficulty walking with ataxia.",
+      "lay": "I've been having difficulty walking.",
+      "source_quote": "new-onset difficulty walking, described by her peers as 'appearing drunk'"
+    },
+    {
+      "id": "gait_ataxia",
+      "category": "presenting complaint",
+      "clinical": "Gait ataxia observed.",
+      "lay": "I have gait ataxia.",
+      "source_quote": "Gait ataxia"
+    },
+    {
+      "id": "limb_ataxia",
+      "category": "presenting complaint",
+      "clinical": "Limb ataxia present.",
+      "lay": "I have limb ataxia.",
+      "source_quote": "Limb ataxia"
+    },
+    {
+      "id": "reduced_strength_right_upper_limb",
+      "category": "presenting complaint",
+      "clinical": "Reduced strength in the right upper limb.",
+      "lay": "I have reduced strength in my right arm.",
+      "source_quote": "Reduced strength in the right upper limb"
+    },
+    {
+      "id": "crohn_disease_history",
+      "category": "past medical history",
+      "clinical": "Significant history of Crohn disease diagnosed 2 years ago.",
+      "lay": "I was diagnosed with Crohn disease 2 years ago.",
+      "source_quote": "Crohn disease diagnosed 2 years ago"
+    },
+    {
+      "id": "natalizumab_treatment",
+      "category": "medication",
+      "clinical": "Current treatment includes natalizumab for Crohn disease.",
+      "lay": "I've been on natalizumab for the past year.",
+      "source_quote": "She has been on natalizumab for the past year."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

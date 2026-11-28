@@ -1,0 +1,188 @@
+{
+  "case_id": "RES0023",
+  "source_transcript": "data/fareez/transcripts/RES0023.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "26 years",
+    "gender": "male",
+    "occupation": "grocery store worker"
+  },
+  "opening_line": "I've had this cough that's really started to bug me.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 5 days.",
+      "lay": "I've had this cough for about five days.",
+      "source_quote": "Um about five days 5 days."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse.",
+      "lay": "It's been getting worse for sure.",
+      "source_quote": "It's been getting worse for sure."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's really dry.",
+      "source_quote": "It it's really dry."
+    },
+    {
+      "id": "cough_interfering_sleep",
+      "category": "presenting complaint",
+      "clinical": "Cough interrupts sleep.",
+      "lay": "It's been even interrupting sleep.",
+      "source_quote": "it's been even interrupting sleep."
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot and sweaty, suggesting fever.",
+      "lay": "I've been feeling pretty hot and sweaty.",
+      "source_quote": "I've been feeling pretty sweaty so that that's where I I feel like I have a fever."
+    },
+    {
+      "id": "exhaustion",
+      "category": "presenting complaint",
+      "clinical": "Patient feels exhausted.",
+      "lay": "Overall, I've been just exhausted.",
+      "source_quote": "Overall, I've been just exhausted."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient has a sore throat.",
+      "lay": "Yeah I guess so yeah I would, like now with the cough that's really kind of what I mean by what's been bugging me.",
+      "source_quote": "Yeah I guess so yeah I would, like now with the cough that's really kind of what I mean by what's been bugging me."
+    },
+    {
+      "id": "smell_change",
+      "category": "presenting complaint",
+      "clinical": "Change in sense of smell noted.",
+      "lay": "My smell is definitely been off.",
+      "source_quote": "Um yeah, my smell is definitely been off ahh, which is kind of weird."
+    },
+    {
+      "id": "smell_change_onset",
+      "category": "presenting complaint",
+      "clinical": "Change in sense of smell started this morning.",
+      "lay": "I mean, well I guess this morning.",
+      "source_quote": "Yeah, now that you say it, I mean, well I guess this morning."
+    },
+    {
+      "id": "taste_normal",
+      "category": "presenting complaint",
+      "clinical": "Taste is normal.",
+      "lay": "My taste has been fine though.",
+      "source_quote": "My taste has been fine though."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced night sweats last night.",
+      "lay": "Last night my shirt was soaked through when I got up.",
+      "source_quote": "Yeah last night my shirt was was soaked through when I when I got up."
+    },
+    {
+      "id": "weight_change",
+      "category": "negatives",
+      "clinical": "No recent weight loss; patient gained weight.",
+      "lay": "I've actually put on probably 5 or 10 pounds.",
+      "source_quote": "No, I've actually put on probably 5 or 10 pounds."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "No chills or shakes reported.",
+      "lay": "Nothing like that.",
+      "source_quote": "Mmmm nothing like that."
+    },
+    {
+      "id": "travel_recently",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "I've been well, just going to work and home.",
+      "source_quote": "Um, no. I've been been well, just going to work an an home."
+    },
+    {
+      "id": "contact_sick_people",
+      "category": "negatives",
+      "clinical": "Uncertain contact with sick individuals.",
+      "lay": "It's hard to say at the grocery store.",
+      "source_quote": "Um it's well, it's hard to say at the grocery store."
+    },
+    {
+      "id": "family_health_conditions",
+      "category": "past medical history",
+      "clinical": "Patient has high blood pressure and type 2 diabetes.",
+      "lay": "I have a high blood pressure and type 2 diabetes.",
+      "source_quote": "Yeah, so I have a high blood pressure and type 2 diabetes."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient takes Ramipril, Metformin, and Vitamin D.",
+      "lay": "I take a Ramipril and Metformin and vitamin D.",
+      "source_quote": "And so I I take a Ramipril and Metformin."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "Patient had gallbladder surgery 10 years ago.",
+      "lay": "I had my Gallbladder taken out about 10 years ago or so.",
+      "source_quote": "Um, yeah I had my Gallbladder taken out about 10 years ago or so."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Patient has environmental allergies, no medication allergies.",
+      "lay": "Just too like environmental stuff like um pollen I think.",
+      "source_quote": "Ahh just too like environmental stuff like um pollen I think."
+    },
+    {
+      "id": "family_history_respiratory",
+      "category": "family history",
+      "clinical": "Family history of asthma in brother and mother.",
+      "lay": "My brother has asthma. And I think my mom has asthma too.",
+      "source_quote": "Um, I think, um, my brother has asthma. And I think my mom has asthma too."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes 3-4 beers on weekends.",
+      "lay": "Maybe I'll have like 3 or 4 beers on the weekend.",
+      "source_quote": "Maybe I'll have like 3 or 4 beers on the weekend."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I do not.",
+      "source_quote": "No, I do not."
+    },
+    {
+      "id": "substance_use",
+      "category": "negatives",
+      "clinical": "Patient does not use cannabis or other substances.",
+      "lay": "No, I don't use anything like that.",
+      "source_quote": "No, I don't use anything like that."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

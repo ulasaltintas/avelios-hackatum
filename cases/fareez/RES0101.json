@@ -1,0 +1,314 @@
+{
+  "case_id": "RES0101",
+  "source_transcript": "data/fareez/transcripts/RES0101.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pulmonary embolism",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "52",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I'm really worried. I started coughing up blood this morning.",
+  "facts": [
+    {
+      "id": "coughing_up_blood_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of hemoptysis.",
+      "lay": "I started coughing up blood this morning.",
+      "source_quote": "I started coughing up blood this morning."
+    },
+    {
+      "id": "coughing_up_blood_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of hemoptysis episodes.",
+      "lay": "I've had three episodes of that where I've noticed blood on the tissue in the last couple hours.",
+      "source_quote": "Maybe like in the last couple hours, I've had three episodes of that where I've noticed blood on the tissue."
+    },
+    {
+      "id": "calf_swelling_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of calf swelling and tenderness.",
+      "lay": "For the last two days I've been having a lot of swelling and tenderness on my right calf.",
+      "source_quote": "for the last two days I've been having some, like on my right calf, just a lot of swelling and tenderness."
+    },
+    {
+      "id": "calf_swelling_location",
+      "category": "presenting complaint",
+      "clinical": "Location of swelling in the calf.",
+      "lay": "It's just the calf, I would say more like just the lower leg area.",
+      "source_quote": "It's just the calf, I would say more like just the lower leg area."
+    },
+    {
+      "id": "calf_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of calf pain.",
+      "lay": "I was having a lot of pain over it for the last two days.",
+      "source_quote": "I was having a lot of pain over it for the last two days."
+    },
+    {
+      "id": "calf_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of calf pain.",
+      "lay": "It's pretty tender when I press on it.",
+      "source_quote": "It's yeah, it's pretty tender when I press on it."
+    },
+    {
+      "id": "calf_pain_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Calf pain at rest.",
+      "lay": "It doesn't really hurt when I'm like, like I've been trying to keep myself rested.",
+      "source_quote": "but it doesn't really hurt when I'm like, like I've been trying to keep myself rested."
+    },
+    {
+      "id": "coughing_before",
+      "category": "negatives",
+      "clinical": "No prior history of coughing.",
+      "lay": "I haven't really coughed prior to this.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Presence of shortness of breath.",
+      "lay": "I do feel like I do have to take like a deeper breath.",
+      "source_quote": "I do feel like I do have to take like a deeper breath."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath at rest.",
+      "lay": "Even right now, just a little bit, like it's not anything that I'm too worried about, but it is there.",
+      "source_quote": "even right now, just a little bit, like it's it's not anything that I'm too worried about, but it is there."
+    },
+    {
+      "id": "heart_rate_increased",
+      "category": "presenting complaint",
+      "clinical": "Increased heart rate sensation.",
+      "lay": "I do feel like my heart is beating like faster, especially today.",
+      "source_quote": "I do feel like my heart is beating like faster, especially today."
+    },
+    {
+      "id": "lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No abdominal pain.",
+      "source_quote": "Uh no, no abdominal pain."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No diarrhea, no.",
+      "source_quote": "No diarrhea, no."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pains or muscle aches reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "dvt_history",
+      "category": "negatives",
+      "clinical": "No history of deep vein thrombosis.",
+      "lay": "No, I've never had anything like that.",
+      "source_quote": "No, I've never had anything like that."
+    },
+    {
+      "id": "pe_history",
+      "category": "negatives",
+      "clinical": "No history of pulmonary embolism.",
+      "lay": "No, I've never had anything like that before.",
+      "source_quote": "No, I've never had anything like that before."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure and diabetes.",
+      "lay": "I do have high blood pressure, I have diabetes.",
+      "source_quote": "I do have uh, so with my with my knee and then I do have high blood pressure, uh I have diabetes."
+    },
+    {
+      "id": "medication_blood_pressure",
+      "category": "medication",
+      "clinical": "Taking Ramipril for blood pressure.",
+      "lay": "For the blood pressure I'm taking medication called Ramipril.",
+      "source_quote": "for the blood pressure I'm taking medication called Ramipril."
+    },
+    {
+      "id": "medication_diabetes",
+      "category": "medication",
+      "clinical": "Taking Metformin for diabetes.",
+      "lay": "For diabetes I'm taking Metformin.",
+      "source_quote": "for diabetes I'm taking Metformin."
+    },
+    {
+      "id": "insulin_use",
+      "category": "negatives",
+      "clinical": "No history of insulin use for diabetes.",
+      "lay": "No, I've never had to use insulin.",
+      "source_quote": "No, I've never had to use insulin."
+    },
+    {
+      "id": "other_medications",
+      "category": "medication",
+      "clinical": "Taking multivitamins, no other medications.",
+      "lay": "I actually I do take some multivitamins, but besides that nothing.",
+      "source_quote": "I actually I do take some multivitamins, but besides that nothing."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "past medical history",
+      "clinical": "No prior hospitalizations or surgeries besides knee surgery.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "Weight has been stable.",
+      "lay": "Yeah, it's been pretty stable.",
+      "source_quote": "Yeah, it's been pretty stable."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living with wife and children off to college.",
+      "lay": "I'm living with my wife in a house. I do have two kids, but they're off to college right now so it's just us 2.",
+      "source_quote": "I'm living with my wife in a house. I do have two kids, but they're off to college right now so it's just us 2."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Works as a mechanic, currently off work.",
+      "lay": "I actually work as a mechanic, and right now I'm kind of off of work with, I just need to recover.",
+      "source_quote": "I actually work as a mechanic, and right now I'm kind of off of work with, I just need to recover."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Quit smoking 20 years ago, previously smoked a pack a day.",
+      "lay": "I used to smoke like probably a pack a day between my 20s and 30s.",
+      "source_quote": "I used to smoke like probably a pack a day between my 20s and 30s."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "No alcohol use reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No other drugs.",
+      "source_quote": "No other drugs."
+    },
+    {
+      "id": "family_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung conditions.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "family_bleeding_disorder",
+      "category": "negatives",
+      "clinical": "No family history of bleeding or clotting disorders.",
+      "lay": "No, not not that I'm aware of.",
+      "source_quote": "No, not not that I'm aware of."
+    },
+    {
+      "id": "family_dvt_pe_history",
+      "category": "negatives",
+      "clinical": "No family history of DVT or PE.",
+      "lay": "Not that I know, not really.",
+      "source_quote": "Not that I know, not really."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "case_id": "RES0087",
+  "source_transcript": "data/fareez/transcripts/RES0087.txt",
+  "dropped_facts": [
+    "no_bowel_changes"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "otitis media",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "James",
+    "age": "1 year",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My son has been complaining of pain in his right ear.",
+  "facts": [
+    {
+      "id": "ear_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of ear pain is 3-4 days.",
+      "lay": "He's been having pain in his right ear for the last three to four days.",
+      "source_quote": "he's been complaining of just, seems like pain in his right ear for the last I would say three to four days."
+    },
+    {
+      "id": "ear_pain_side",
+      "category": "presenting complaint",
+      "clinical": "Ear pain is localized to the right ear.",
+      "lay": "It's just his right ear.",
+      "source_quote": "It's just his right ear."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability noted.",
+      "lay": "He seems more irritable, just not himself right now.",
+      "source_quote": "he's just more irritable, just not himself right now."
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Runny nose started last week.",
+      "lay": "He was recovering from a cold and had a runny nose last week.",
+      "source_quote": "he was recovering from, I think it was just a cold and he had a runny nose."
+    },
+    {
+      "id": "runny_nose_resolution",
+      "category": "presenting complaint",
+      "clinical": "Runny nose resolved over the last week.",
+      "lay": "It kind of just resolved over the last week.",
+      "source_quote": "it kind of just resolved."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started yesterday.",
+      "lay": "He did start coughing like yesterday.",
+      "source_quote": "he did start coughing like yesterday."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It seems to be just dry.",
+      "source_quote": "it seems to be just dry."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs a few times a day.",
+      "lay": "I think I just noticed it like three or four times during the day yesterday.",
+      "source_quote": "I think I just noticed it like three or four times during the day yesterday."
+    },
+    {
+      "id": "no_hearing_loss",
+      "category": "negatives",
+      "clinical": "No hearing loss reported.",
+      "lay": "He still responds when I call his name.",
+      "source_quote": "he still responds when I call his name."
+    },
+    {
+      "id": "no_ear_fluid",
+      "category": "negatives",
+      "clinical": "No fluid coming from the ears.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_ear_swelling_redness",
+      "category": "negatives",
+      "clinical": "No swelling or redness in the ear.",
+      "lay": "I don't see any swelling or redness at all.",
+      "source_quote": "I don't see any swelling or redness at all."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "He hasn't mentioned any, like he hasn't felt cold or anything like that.",
+      "source_quote": "he hasn't mentioned any, like he hasn't felt cold or anything like that."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes in skin noted.",
+      "lay": "I haven't seen any changes in the skin.",
+      "source_quote": "I haven't seen any changes in the skin."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "Not that he's told me.",
+      "source_quote": "Not that he's told me."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No nausea or vomiting.",
+      "source_quote": "No nausea or vomiting."
+    },
+    {
+      "id": "normal_urine",
+      "category": "negatives",
+      "clinical": "Urine is normal.",
+      "lay": "No changes at all.",
+      "source_quote": "No changes at all."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Not that he's told me about.",
+      "source_quote": "Not that he's told me about."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_balance_issues",
+      "category": "negatives",
+      "clinical": "No balance or coordination issues reported.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_numbness_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent contacts with sick individuals.",
+      "lay": "I don't think anyone's been sick around him.",
+      "source_quote": "I don't think anyone's been sick around him."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "He's mainly just been inside his home.",
+      "source_quote": "he's mainly just been inside his home."
+    },
+    {
+      "id": "past_ear_infection",
+      "category": "past medical history",
+      "clinical": "Had a previous ear infection at age 3.",
+      "lay": "He did have a similar pain when he was around three years old.",
+      "source_quote": "He did have a similar pain, I think when he was like around three years old."
+    },
+    {
+      "id": "no_other_ear_infections",
+      "category": "past medical history",
+      "clinical": "No other ear infections reported.",
+      "lay": "I think that, only that one I can recall.",
+      "source_quote": "I think that, only that one I can recall."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "No current medications.",
+      "lay": "No medications.",
+      "source_quote": "No medications."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "All his immunizations are good.",
+      "source_quote": "all his immunizations are good."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "Not that we know of so far.",
+      "source_quote": "Not that we know of so far."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No lung or heart conditions.",
+      "source_quote": "No lung or heart conditions."
+    },
+    {
+      "id": "father_celiac_disease",
+      "category": "family history",
+      "clinical": "Father has celiac disease.",
+      "lay": "His father does have like celiac disease.",
+      "source_quote": "his father does have like celiac disease."
+    },
+    {
+      "id": "no_developmental_issues",
+      "category": "past medical history",
+      "clinical": "No developmental issues reported.",
+      "lay": "No issues from like when he was younger.",
+      "source_quote": "No issues from like when he was younger."
+    },
+    {
+      "id": "no_pregnancy_complications",
+      "category": "past medical history",
+      "clinical": "No complications during pregnancy or delivery.",
+      "lay": "No complications, it was just a vaginal birth at 39 weeks.",
+      "source_quote": "no complications, it was just a vaginal birth at 39 weeks."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "case_id": "RES0048",
+  "source_transcript": "data/fareez/transcripts/RES0048.txt",
+  "dropped_facts": [
+    "no_fever",
+    "no_weight_loss",
+    "ramipril",
+    "family_heart_attack",
+    "smoking_history",
+    "alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "28 years",
+    "gender": "male",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've been having this cough that's getting worse.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started approximately 10 days ago.",
+      "lay": "I think it started probably like around 10 days ago.",
+      "source_quote": "P: The cough, I think it started uh probably like around 10 days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been worsening over the last week and a half.",
+      "lay": "I've been having this cough that's getting worse over the last one and a half week.",
+      "source_quote": "P: Yeah, so I just came in because I've been having this cough that's getting worse over the last uh one and a half week."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry and getting harsher.",
+      "lay": "It's more just like, I'm not bringing anything up, it's more like a dry cough.",
+      "source_quote": "P: Um, yeah I would say it's getting a little bit harsh. It's more just like, I'm not bringing anything up, it's more like a dry cough."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough is irritating and persistent.",
+      "lay": "I've been just coughing nonstop, it's very irritating.",
+      "source_quote": "P: Yeah, I'd definitely say in the last um three to four days I've been just coughing nonstop, it's very irritating."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started approximately 3 days ago.",
+      "lay": "That just started in the last uh I think 3 days.",
+      "source_quote": "P: That just started in the last uh I think 3 days."
+    },
+    {
+      "id": "shortness_of_breath_severity",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath rated 5 out of 10.",
+      "lay": "Uh probably like a five.",
+      "source_quote": "P: Uh probably like a five."
+    },
+    {
+      "id": "bowel_changes_onset",
+      "category": "presenting complaint",
+      "clinical": "Bowel changes started approximately 3 days ago.",
+      "lay": "I think it also started in like, I would say, for the last three days I've been getting uh diarrhea.",
+      "source_quote": "P: Yes, I think it also started in like, I would say, for the last three days I've been getting uh diarrhea."
+    },
+    {
+      "id": "bowel_changes_frequency",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements increased to about 10 times a day.",
+      "lay": "I've been going, probably more than eight times a day, probably in the last few days like 10 times a day.",
+      "source_quote": "P: I would say uh like I've been going, probably more than eight times a day, probably in the last few days like 10 times a day."
+    },
+    {
+      "id": "bowel_changes_character",
+      "category": "presenting complaint",
+      "clinical": "Stool is mostly liquid with little solid content.",
+      "lay": "It's mostly liquid.",
+      "source_quote": "P: Like a little bit, but it's mostly liquidy."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, no, I haven't seen any blood at all.",
+      "source_quote": "P: No, no, I haven't seen any blood at all."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "P: No, I don't think so."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No significant chest pain reported.",
+      "lay": "It's not not anything that's too painful.",
+      "source_quote": "P: Um, maybe from all the coughing, sometimes I feel like there's some pain there, but it's not not anything that's too painful."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in limbs.",
+      "lay": "No, I didn't notice anything like that.",
+      "source_quote": "P: No, I didn't notice anything like that."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "Uh no, not really.",
+      "source_quote": "P: Uh no, not really."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes in skin, hair, or nails.",
+      "lay": "Uh, no, I haven't noticed anything like that.",
+      "source_quote": "P: Uh, no, I haven't noticed anything like that."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "Uh no, no, that that's all been fine.",
+      "source_quote": "P: Uh no, no, that that's all been fine."
+    },
+    {
+      "id": "no_loss_of_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss of smell or taste reported.",
+      "lay": "No, I haven't had uh, I think my taste and smell are still pretty good.",
+      "source_quote": "P: No, I haven't had uh, I think my taste and smell are still pretty good."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose reported.",
+      "lay": "No, no, no no congestion really.",
+      "source_quote": "P: No, no, no no congestion really."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No, no sore throat.",
+      "source_quote": "P: No, no sore throat."
+    },
+    {
+      "id": "no_swallowing_issues",
+      "category": "negatives",
+      "clinical": "No issues swallowing food.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of diabetes.",
+      "lay": "I do have diabetes.",
+      "source_quote": "P: Uh, so I do have diabetes and high blood pressure."
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I do have diabetes and high blood pressure.",
+      "source_quote": "P: Uh, so I do have diabetes and high blood pressure."
+    },
+    {
+      "id": "appendectomy",
+      "category": "past medical history",
+      "clinical": "Patient had an appendectomy in their 20s.",
+      "lay": "I did have my appendix removed, probably in my 20s.",
+      "source_quote": "P: I did have my appendix removed, probably in my 20s."
+    },
+    {
+      "id": "metformin",
+      "category": "medication",
+      "clinical": "Patient takes metformin for diabetes.",
+      "lay": "I'm taking this medication called uh like I think metformin.",
+      "source_quote": "P: Yeah, so for diabetes I'm taking this medication called uh like I think metformin."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "No, not not really.",
+      "source_quote": "P: No, not not really."
+    },
+    {
+      "id": "family_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "Diabetes is pretty big, it runs in the family.",
+      "source_quote": "P: Um yeah, so my family, like diabetes is pretty big, it runs in the family."
+    },
+    {
+      "id": "no_family_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer reported.",
+      "lay": "Uh no, I don't think so.",
+      "source_quote": "P: Uh no, I don't think so."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "No, no no no drugs.",
+      "source_quote": "P: No, no no no drugs."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment with their wife.",
+      "lay": "I just live in the city in London uh in an apartment with my, just wife, my wife.",
+      "source_quote": "P: Uh, so yeah, I just live in the city in London uh in an apartment with my, just wife, my wife."
+    },
+    {
+      "id": "wife_health",
+      "category": "social history",
+      "clinical": "Wife is healthy and not experiencing symptoms.",
+      "lay": "No, she's been completely fine.",
+      "source_quote": "P: No, she's been completely fine."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, uh we've been in Canada, Ontario, haven't left to go anywhere.",
+      "source_quote": "P: No, uh we've been in Canada, Ontario, haven't left to go anywhere."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

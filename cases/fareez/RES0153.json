@@ -1,0 +1,286 @@
+{
+  "case_id": "RES0153",
+  "source_transcript": "data/fareez/transcripts/RES0153.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "bacterial pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "21 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "Hi, I've been having this sore throat for the last three or four days.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat for several days.",
+      "lay": "I've been having this sore throat for the last three or four days.",
+      "source_quote": "I've been um just having this just sore throat for the last uh let's say three or four days."
+    },
+    {
+      "id": "pain_with_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Pain experienced while swallowing, especially solids.",
+      "lay": "I've noticed a little bit of pain with swallowing, especially solids.",
+      "source_quote": "I've noticed uh with swallowing especially solids as well."
+    },
+    {
+      "id": "hoarseness",
+      "category": "presenting complaint",
+      "clinical": "Mild hoarseness noted.",
+      "lay": "I definitely do maybe a little bit of hoarseness, but not too much.",
+      "source_quote": "I definitely do uh, maybe a little bit of hoarseness, but not not too much."
+    },
+    {
+      "id": "neck_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling noted in the neck region.",
+      "lay": "I've actually noticed a little bit of neck swelling just right at the front.",
+      "source_quote": "I have actually noticed like a little bit of neck swelling just right at the front on both."
+    },
+    {
+      "id": "neck_swelling_side",
+      "category": "presenting complaint",
+      "clinical": "Swelling is more pronounced on one side of the neck.",
+      "lay": "It's more so the swelling is just on one side.",
+      "source_quote": "it's more so the swelling is just on one side."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever experienced for the last two days.",
+      "lay": "I've had a fever in the last day.",
+      "source_quote": "I have had a fever in the last day like I've been feeling warm."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I haven't had a cough at all.",
+      "source_quote": "Uh no, I haven't had a cough at all."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, no headaches.",
+      "source_quote": "Um no, no headaches."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell_taste",
+      "category": "negatives",
+      "clinical": "No loss of smell or taste reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, no shortness of breath.",
+      "source_quote": "Uh no, no shortness of breath."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, no wheeze.",
+      "source_quote": "No, no wheeze."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_fast_breathing_heart_rate",
+      "category": "negatives",
+      "clinical": "No increased breathing or heart rate reported.",
+      "lay": "No, I haven't really felt that no.",
+      "source_quote": "Uh, no, I haven't really felt that no."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, I haven't felt that at all.",
+      "source_quote": "Um not, no, I haven't felt that at all."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "Uh, no, not that I've noticed."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches or body pains reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_previous_symptoms",
+      "category": "negatives",
+      "clinical": "No similar symptoms reported in the past.",
+      "lay": "No, not that I can recall.",
+      "source_quote": "Uh, no, not that I can recall."
+    },
+    {
+      "id": "no_previous_medical_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "tylenol_cold_use",
+      "category": "medication",
+      "clinical": "Patient has tried Tylenol cold.",
+      "lay": "I've tried like Tylenol cold, but it didn't really work.",
+      "source_quote": "Um I've tried like Tylenol cold, but it didn't really work."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yeah, they're all up to date.",
+      "source_quote": "Uh yeah, they're all up to date."
+    },
+    {
+      "id": "no_hospitalizations_surgeries",
+      "category": "negatives",
+      "clinical": "No hospitalizations or surgeries reported.",
+      "lay": "No, I've been pretty healthy.",
+      "source_quote": "Um no, I've been pretty healthy."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've mainly stayed at home.",
+      "source_quote": "No, I I've mainly stayed at home."
+    },
+    {
+      "id": "sister_sore_throat",
+      "category": "social history",
+      "clinical": "Sister had a sore throat two weeks ago.",
+      "lay": "My sister just got back from college and she was complaining of like a sore throat two weeks ago.",
+      "source_quote": "my my sister she she just got back from college and she she was complaining of like a sore throat uh two weeks ago."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Patient lives with parents and sister.",
+      "lay": "I'm living with my parents and my sister.",
+      "source_quote": "So I'm living with my parents and my sister at, in a in a house just outside of the city."
+    },
+    {
+      "id": "sister_improved",
+      "category": "social history",
+      "clinical": "Sister is doing better after seeing a doctor.",
+      "lay": "Yeah, I'm not sure, I think she did go to the doctor, now she's doing better.",
+      "source_quote": "Yeah, yeah, I'm not sure, I think she did go to the doctor, now she's doing better."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No, I haven't done that.",
+      "source_quote": "No, I haven't I haven't done that."
+    },
+    {
+      "id": "no_substance_use",
+      "category": "negatives",
+      "clinical": "No substance use reported.",
+      "lay": "No, not at all.",
+      "source_quote": "No, not at all."
+    },
+    {
+      "id": "not_sexually_active",
+      "category": "negatives",
+      "clinical": "Not currently sexually active.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "school_adjustment",
+      "category": "social history",
+      "clinical": "Patient is adjusting to online school.",
+      "lay": "School is going well, it was weird adjusting to all the online stuff.",
+      "source_quote": "Uh school is going well, like uh it was uh it was weird adjusting to all the online stuff."
+    },
+    {
+      "id": "no_family_health_conditions",
+      "category": "family history",
+      "clinical": "No family history of heart or lung conditions.",
+      "lay": "No, they're pretty healthy, my mom and dad.",
+      "source_quote": "Uh, no, they they're pretty healthy, my mom and dad."
+    },
+    {
+      "id": "no_other_family_conditions",
+      "category": "family history",
+      "clinical": "No other conditions reported in the family.",
+      "lay": "Uh no, I don't think so.",
+      "source_quote": "Uh no, I don't think so."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

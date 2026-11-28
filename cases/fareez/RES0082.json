@@ -1,0 +1,248 @@
+{
+  "case_id": "RES0082",
+  "source_transcript": "data/fareez/transcripts/RES0082.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "14 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having nasal congestion and sneezing a lot.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "The sore throat started like 2 days ago.",
+      "source_quote": "So the store throat started like 2 days ago."
+    },
+    {
+      "id": "nasal_congestion_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nasal congestion symptoms.",
+      "lay": "I've been having nasal congestion over these last couple of days.",
+      "source_quote": "I've been having, uhh, like, nasal congestion and I've been sneezing a lot, over these last couple of days."
+    },
+    {
+      "id": "sneezing",
+      "category": "presenting complaint",
+      "clinical": "Presence of sneezing symptoms.",
+      "lay": "I've been sneezing a lot.",
+      "source_quote": "I've been sneezing a lot."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "It started a bit afterwards or around the same time.",
+      "source_quote": "Yeah exactly, it started a bit afterwards or around the same time."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Presence of difficulty swallowing.",
+      "lay": "It has been a bit sore when eating food, but it hasn't been so painful to prevent me from eating.",
+      "source_quote": "Yeah, it has been a bit sore when eating food, but it hasn't been so painful to prevent me from eating."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of runny nose symptoms.",
+      "lay": "There's been a little bit of a like watery discharge, my nose has been running.",
+      "source_quote": "Yeah, there's been a little bit of a like watery discharge, my nose has been running."
+    },
+    {
+      "id": "facial_pressure",
+      "category": "presenting complaint",
+      "clinical": "Presence of facial pressure when bending over.",
+      "lay": "I felt just a bit of pressure on the front of my face.",
+      "source_quote": "when I was bending over to put my shoes on, I felt just a bit of pressure on the front of my face."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headache symptoms.",
+      "lay": "I've had a headache since this morning.",
+      "source_quote": "I've had a headache, since this morning."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache symptoms.",
+      "lay": "It feels like my head is squeezing.",
+      "source_quote": "It feels like my head is squeezing."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of headache symptoms.",
+      "lay": "It's pretty mild.",
+      "source_quote": "It's pretty mild."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever symptoms.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Uh, no, I don't think so."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough symptoms.",
+      "lay": "No, I haven't had a cough.",
+      "source_quote": "No, I haven't had a cough."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "Absence of ear pain symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "Absence of fatigue symptoms.",
+      "lay": "I felt OK, that way, yeah.",
+      "source_quote": "Uh. no, I felt OK, that way, yeah."
+    },
+    {
+      "id": "no_rash",
+      "category": "negatives",
+      "clinical": "Absence of rash symptoms.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_difficulties_breathing",
+      "category": "negatives",
+      "clinical": "Absence of breathing difficulties.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain symptoms.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "Absence of belly pain symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Absence of urinary symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_medical_conditions",
+      "category": "negatives",
+      "clinical": "Absence of recent medical conditions.",
+      "lay": "No, I had dermatitis when I was a kid but I haven't had any issues since.",
+      "source_quote": "Uh, no, I had dermatitis when I was a kid but I haven't had any issues since."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "negatives",
+      "clinical": "Absence of current medications.",
+      "lay": "I don't take anything currently.",
+      "source_quote": "I don't take anything currently."
+    },
+    {
+      "id": "advil_use",
+      "category": "medication",
+      "clinical": "Use of Advil for symptom relief.",
+      "lay": "I used some Advil this morning, I think it was 400 milligrams.",
+      "source_quote": "Oh sorry, yeah I used some Advil this morning. I think it was 400 milligrams."
+    },
+    {
+      "id": "cat_allergy",
+      "category": "allergies",
+      "clinical": "Presence of allergy to cats.",
+      "lay": "Um, yeah, to cats.",
+      "source_quote": "Um, yeah, to cats."
+    },
+    {
+      "id": "no_recent_cat_exposure",
+      "category": "negatives",
+      "clinical": "Absence of recent exposure to cats.",
+      "lay": "No, we used to have a cat, but unfortunately we were unable to keep it because allergies were so bad.",
+      "source_quote": "No, we used to have a cat, but unfortunately we were unable to keep it because allergies were so bad."
+    },
+    {
+      "id": "environmental_allergies",
+      "category": "allergies",
+      "clinical": "Presence of environmental allergies.",
+      "lay": "Sometimes in the spring or fall I can get like itchy eyes and a runny nose.",
+      "source_quote": "Uhm, yeah sometimes in the spring or fall I can get like itchy eyes and a runny nose."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living arrangement with family.",
+      "lay": "I live with my mom, dad and a younger brother.",
+      "source_quote": "Yeah, I live with my mom, dad and a younger brother."
+    },
+    {
+      "id": "school_status",
+      "category": "social history",
+      "clinical": "Current school status.",
+      "lay": "I'm finishing up Grade 8 and we're doing the courses online.",
+      "source_quote": "Yeah, I'm finishing up Grade 8 and we're doing the courses online."
+    },
+    {
+      "id": "recent_outdoor_activity",
+      "category": "social history",
+      "clinical": "Recent outdoor activity with neighbors.",
+      "lay": "I've played some basketball outside with one of the neighbors.",
+      "source_quote": "Well, I've played some, like, basketball outside with one of the neighbors."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Absence of recent travel.",
+      "lay": "No, I've been at home.",
+      "source_quote": "No, I've been at home."
+    },
+    {
+      "id": "no_recent_symptoms",
+      "category": "negatives",
+      "clinical": "Absence of recent similar symptoms.",
+      "lay": "No, not that I can think of.",
+      "source_quote": "No, not that I can think of."
+    },
+    {
+      "id": "no_recent_covid_test",
+      "category": "negatives",
+      "clinical": "Absence of recent COVID-19 testing.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_recent_antibiotics",
+      "category": "negatives",
+      "clinical": "Absence of recent antibiotic use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "symptoms_worsening",
+      "category": "presenting complaint",
+      "clinical": "Worsening of symptoms since onset.",
+      "lay": "They've gotten worse since it's started.",
+      "source_quote": "They've gotten worse since it's started."
+    }
+  ]
+}

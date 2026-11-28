@@ -1,0 +1,192 @@
+{
+  "case_id": "RES0072",
+  "source_transcript": "data/fareez/transcripts/RES0072.txt",
+  "dropped_facts": [
+    "sore_throat_triggers",
+    "vomiting_onset",
+    "mild_headache"
+  ],
+  "speaker": "patient",
+  "diagnosis": "strep throat",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "22 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this sore throat.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "It started, really, yesterday.",
+      "source_quote": "P: Yeah, I've had this sore throat. It started, really, yesterday and I've been having problems with eating and drinking."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "It's been pretty constant, yeah.",
+      "source_quote": "P: It's been pretty constant, yeah."
+    },
+    {
+      "id": "sore_throat_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of sore throat pain.",
+      "lay": "I would say, uh, a 6, it's pretty painful.",
+      "source_quote": "P: Uh, I would say, uh, a 6, it's pretty painful."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Character of sore throat pain.",
+      "lay": "It hurts to swallow both.",
+      "source_quote": "P: It hurts to swallow both."
+    },
+    {
+      "id": "nausea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nausea symptoms.",
+      "lay": "Yeah, this is over the last day.",
+      "source_quote": "P: Yeah, this is over the last day."
+    },
+    {
+      "id": "vomiting_character",
+      "category": "presenting complaint",
+      "clinical": "Character of vomit.",
+      "lay": "The first two times it was more of what, like, the food that I had eaten and then the last two times it's been more yellowish green.",
+      "source_quote": "P: Yeah, so the first two times it was more of what, like, the food that I had eaten and then the last two times it's been more yellowish green, cause I haven't really eaten much since yesterday afternoon."
+    },
+    {
+      "id": "no_blood_in_vomit",
+      "category": "negatives",
+      "clinical": "Absence of blood in vomit.",
+      "lay": "No blood.",
+      "source_quote": "P: No blood."
+    },
+    {
+      "id": "sore_stomach_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore stomach symptoms.",
+      "lay": "Yeah, it's just been, like, fairly generalized. Feels sore.",
+      "source_quote": "P: Yeah, it's just been, like, fairly generalized. Feels sore."
+    },
+    {
+      "id": "sore_stomach_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore stomach symptoms.",
+      "lay": "It kind of comes and goes.",
+      "source_quote": "P: It kind of comes and goes."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea.",
+      "lay": "No.",
+      "source_quote": "P: No, but I've had a sore stomach."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "Absence of constipation.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No, I haven't had a cough.",
+      "source_quote": "P: No, I haven't had a cough."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "Absence of sputum production.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "Yeah, I felt hot but no chills.",
+      "source_quote": "P: Yeah, I felt hot but no chills."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of allergies.",
+      "lay": "No, I don't.",
+      "source_quote": "P: No, I don't."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "Absence of regular medications.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_past_medical_conditions",
+      "category": "negatives",
+      "clinical": "Absence of past medical conditions.",
+      "lay": "Uh, no.",
+      "source_quote": "P: Uh, no."
+    },
+    {
+      "id": "no_family_history",
+      "category": "negatives",
+      "clinical": "Absence of family history of significant conditions.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living arrangement with family.",
+      "lay": "We live in a house with my parents and younger brother.",
+      "source_quote": "P: Yeah, so we live in a house with my parents and younger brother."
+    },
+    {
+      "id": "school_status",
+      "category": "social history",
+      "clinical": "Current status as a student.",
+      "lay": "I'm just going to school.",
+      "source_quote": "P: No, I'm just going to school."
+    },
+    {
+      "id": "no_substance_use",
+      "category": "negatives",
+      "clinical": "Absence of substance use.",
+      "lay": "Uh, no.",
+      "source_quote": "P: Uh, no."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

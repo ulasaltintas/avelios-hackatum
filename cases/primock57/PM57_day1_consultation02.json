@@ -1,0 +1,134 @@
+{
+  "case_id": "PM57_day1_consultation02",
+  "source_transcript": "data/primock57/transcripts/day1_consultation02.txt",
+  "dropped_facts": [
+    "work_impairment",
+    "steroid_cream_use",
+    "occupation"
+  ],
+  "speaker": "patient",
+  "diagnosis": "eczema",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Sarah",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "project manager"
+  },
+  "opening_line": "Hello. Can you hear me well?",
+  "facts": [
+    {
+      "id": "itchy_skin_duration",
+      "category": "presenting complaint",
+      "clinical": "4 days of itchy skin.",
+      "lay": "It's been a few days now.",
+      "source_quote": "it's been a few days now."
+    },
+    {
+      "id": "itchy_skin_location",
+      "category": "presenting complaint",
+      "clinical": "Itchy skin mainly on chest, hands, and arms.",
+      "lay": "It's mostly like my chest, my hands, my arms.",
+      "source_quote": "mostly like my chest, my, my hands, my arms."
+    },
+    {
+      "id": "itchy_skin_character",
+      "category": "presenting complaint",
+      "clinical": "Skin is very itchy and sore.",
+      "lay": "It's really itchy, and it's like super annoying.",
+      "source_quote": "it's really itchy, and it's like super annoying."
+    },
+    {
+      "id": "sleep_disturbance",
+      "category": "presenting complaint",
+      "clinical": "Patient cannot sleep due to itching.",
+      "lay": "I can't even sleep at night.",
+      "source_quote": "I can't even sleep at night."
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "Earlier I was like prescribed for my eczema.",
+      "source_quote": "I was like prescribed for my eczema."
+    },
+    {
+      "id": "eczema_symptoms_difference",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Current symptoms are itchier and more widespread than previous eczema.",
+      "lay": "It's much more like itchy.",
+      "source_quote": "it's much more like itchy."
+    },
+    {
+      "id": "cracked_skin",
+      "category": "presenting complaint",
+      "clinical": "Skin is cracked in some areas.",
+      "lay": "My skin is a bit cracked in some parts.",
+      "source_quote": "my skin is a bit cracked in some parts."
+    },
+    {
+      "id": "no_bleeding_or_discharge",
+      "category": "negatives",
+      "clinical": "No bleeding or discharge from the skin.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or temperature noted.",
+      "lay": "No, just very itchy. Nothing else.",
+      "source_quote": "No, just very itchy."
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other systemic symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "Not taking any regular medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma, resolved.",
+      "lay": "I just had asthma in the past. But not anymore.",
+      "source_quote": "I just had asthma in the past. But not anymore."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with flatmates.",
+      "lay": "I live with a few flatmates.",
+      "source_quote": "I live with a few flatmates."
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Social alcohol consumption, a few beers per week.",
+      "lay": "I like hanging out with people once in a while.",
+      "source_quote": "I like hanging out with people once in a while."
+    }
+  ]
+}

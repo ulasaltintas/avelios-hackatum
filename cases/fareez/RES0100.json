@@ -1,0 +1,340 @@
+{
+  "case_id": "RES0100",
+  "source_transcript": "data/fareez/transcripts/RES0100.txt",
+  "dropped_facts": [
+    "night_sweats_onset",
+    "living_situation",
+    "marijuana_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "infectious mononucleosis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having a few symptoms for the last 5 days.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "It started with a sore throat just five days ago.",
+      "source_quote": "I've been having a few symptoms for the last I would say 5 days. So I've had, it started with a sore throat just five days ago."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "It's been getting worse over the last few days.",
+      "source_quote": "that's kind of gotten worse over the last few days."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Character of sore throat symptoms.",
+      "lay": "It's a very irritating sore throat sensation.",
+      "source_quote": "kind of just very irritating sore throat sensation."
+    },
+    {
+      "id": "sore_throat_pain_with_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Pain with swallowing due to sore throat.",
+      "lay": "I have some pain with swallowing food.",
+      "source_quote": "I have some pain with swallowing food as well as, like now, even when I'm talking a little, I'm getting some pain as well."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever symptoms.",
+      "lay": "I started getting a fever four days ago.",
+      "source_quote": "And then I started getting a fever four days ago."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever symptoms.",
+      "lay": "It has been going on for the last couple of days.",
+      "source_quote": "it has been going on for the last couple of days as well."
+    },
+    {
+      "id": "fever_highest_temperature",
+      "category": "presenting complaint",
+      "clinical": "Highest measured temperature.",
+      "lay": "The highest temperature I measured was 38.8 degrees Celsius.",
+      "source_quote": "the highest temperature I measured on myself was 38.8 degrees Celsius."
+    },
+    {
+      "id": "appetite_loss_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of appetite loss.",
+      "lay": "I've lost a bit of my appetite over the last three to four days.",
+      "source_quote": "I do feel like I've lost a bit of my appetite over the last three to four days."
+    },
+    {
+      "id": "neck_swelling",
+      "category": "presenting complaint",
+      "clinical": "Presence of lumps in the neck.",
+      "lay": "I do have like these two lumps on the right side of my neck.",
+      "source_quote": "I do have like these two lumps on the right side of my neck, like kind of right below the jaw."
+    },
+    {
+      "id": "neck_lumps_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain associated with neck lumps.",
+      "lay": "They don't really hurt when I'm pressing on them.",
+      "source_quote": "Like when I'm pressing on them they don't really hurt."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I've been really tired over these last few days.",
+      "source_quote": "Yeah, I've, I haven't really had much of an appetite, kind of just, I've skipped work, just trying to take it easy like just napping the whole day, as much as I can."
+    },
+    {
+      "id": "body_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of body aches.",
+      "lay": "I think I was having some body aches just yesterday.",
+      "source_quote": "I think I was having some body aches just yesterday."
+    },
+    {
+      "id": "body_aches_character",
+      "category": "presenting complaint",
+      "clinical": "Character of body aches.",
+      "lay": "It's kind of just like a general pain throughout the body.",
+      "source_quote": "just kind of a general pain throughout the body."
+    },
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal pain.",
+      "lay": "I noticed a little bit of abdominal pain just yesterday.",
+      "source_quote": "I also noticed a little bit of abdominal pain just, like on the upper, I would say upper left side."
+    },
+    {
+      "id": "abdominal_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of abdominal pain.",
+      "lay": "It's more of a discomfort than a pain.",
+      "source_quote": "it's not really like, I would say it's more of a discomfort than a pain."
+    },
+    {
+      "id": "skin_changes",
+      "category": "presenting complaint",
+      "clinical": "Presence of skin changes.",
+      "lay": "I did notice some pink spots on my arm the other day.",
+      "source_quote": "I did notice some, like kind of just pink, pink spots on my arm the other day."
+    },
+    {
+      "id": "skin_changes_itchiness",
+      "category": "negatives",
+      "clinical": "Absence of itchiness associated with skin changes.",
+      "lay": "They weren't really itchy.",
+      "source_quote": "they weren't really itchy."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "Absence of joint pain.",
+      "lay": "No joint pains.",
+      "source_quote": "No join pains, no."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches, no."
+    },
+    {
+      "id": "runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "no runny nose."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "Absence of wheezing.",
+      "lay": "No wheezing.",
+      "source_quote": "No wheezing."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No, no, no chest pain.",
+      "source_quote": "No, no, no chest pain."
+    },
+    {
+      "id": "heart_palpitations",
+      "category": "negatives",
+      "clinical": "Absence of heart palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "lightheadedness",
+      "category": "negatives",
+      "clinical": "Absence of lightheadedness.",
+      "lay": "No, not really.",
+      "source_quote": "Uh, no, not really."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "Absence of nausea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "Absence of weight changes.",
+      "lay": "It's been pretty steady.",
+      "source_quote": "No, it's been pretty steady."
+    },
+    {
+      "id": "sexually_active",
+      "category": "presenting complaint",
+      "clinical": "Currently sexually active.",
+      "lay": "Yes, I'm currently sexually active.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "partners",
+      "category": "presenting complaint",
+      "clinical": "Number of sexual partners.",
+      "lay": "I just have one partner right now, my fiancé.",
+      "source_quote": "I just have one partner right now, my fiance."
+    },
+    {
+      "id": "condom_use",
+      "category": "presenting complaint",
+      "clinical": "Contraceptive method used.",
+      "lay": "We don't use condoms, but we're pretty honest and safe with each other.",
+      "source_quote": "we, we don't use condoms, but like we're pretty honest and safe with each other."
+    },
+    {
+      "id": "previous_sti",
+      "category": "negatives",
+      "clinical": "Absence of previous sexually transmitted infections.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "pregnancy_history",
+      "category": "negatives",
+      "clinical": "Absence of previous pregnancies.",
+      "lay": "No, I haven't no.",
+      "source_quote": "No, I haven't no."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "I have had just eczema in the past, but that's fairly stable.",
+      "source_quote": "I have had just eczema in the past, but that, that's fairly stable."
+    },
+    {
+      "id": "medications",
+      "category": "negatives",
+      "clinical": "Absence of regular medications.",
+      "lay": "Currently, no.",
+      "source_quote": "Currently, no, no."
+    },
+    {
+      "id": "medication_allergies",
+      "category": "negatives",
+      "clinical": "Absence of medication allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "Absence of past hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "social history",
+      "clinical": "Limited contact with sick individuals.",
+      "lay": "I didn't really come into contact with anyone.",
+      "source_quote": "didn't really come into contact with anyone."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "Absence of recent travel.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "Absence of cigarette smoking.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Regular alcohol consumption.",
+      "lay": "I probably have some red wine every other day.",
+      "source_quote": "I probably have some red wine every other day."
+    },
+    {
+      "id": "family_cancer_history",
+      "category": "negatives",
+      "clinical": "Absence of family history of cancer.",
+      "lay": "No, no, no cancer is in the family.",
+      "source_quote": "No, no, no cancer is in the family."
+    },
+    {
+      "id": "family_genetic_diseases",
+      "category": "negatives",
+      "clinical": "Absence of family history of genetic diseases.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "case_id": "RES0062",
+  "source_transcript": "data/fareez/transcripts/RES0062.txt",
+  "dropped_facts": [
+    "sputum_amount",
+    "cough_sound",
+    "wheezing",
+    "shortness_of_breath_severity",
+    "position_exertion_effect",
+    "dizziness",
+    "memory_concerns",
+    "muscle_aches",
+    "chest_pain",
+    "heart_racing",
+    "bowel_movements",
+    "stool_blood",
+    "sore_throat",
+    "taste_loss",
+    "runny_nose",
+    "vision_hearing_changes",
+    "eye_ear_symptoms",
+    "urine_changes",
+    "atrial_fibrillation",
+    "af_onset",
+    "ecg_last",
+    "ecg_normal",
+    "hernia_repair",
+    "hernia_complications",
+    "other_medications",
+    "immunizations",
+    "family_history_lung_conditions",
+    "contact_with_sick_people",
+    "covid_outbreaks",
+    "travel_history",
+    "smoking_history",
+    "marijuana_use",
+    "cbd_dosage",
+    "cbd_reason",
+    "recreational_drugs",
+    "alcohol_use",
+    "living_situation",
+    "home_environment",
+    "fever",
+    "night_sweats",
+    "weight_loss"
+  ],
+  "speaker": "patient",
+  "diagnosis": "upper respiratory viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "47 years",
+    "gender": "male",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've had this cough but the biggest issue is that I've been really short of breath.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 3 days ago.",
+      "lay": "The cough started about 3 days ago.",
+      "source_quote": "I would say about 3 days ago."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started 1 day after cough.",
+      "lay": "The shortness of breath has come on within the last day or so.",
+      "source_quote": "It's come on after that, the cough started first."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Wet cough with yellowish green sputum.",
+      "lay": "I guess it's a wet cough because I've been bringing up some yellowish green phlegm.",
+      "source_quote": "I've been bringing up some yellowish green, kind of like phlegm, so um I guess a wet cough."
+    },
+    {
+      "id": "sputum_blood",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "I haven't noticed any blood.",
+      "source_quote": "I haven't noticed any blood."
+    },
+    {
+      "id": "sleep_interruption",
+      "category": "presenting complaint",
+      "clinical": "Sleep interrupted by cough and shortness of breath.",
+      "lay": "It's been definitely interrupting my sleep.",
+      "source_quote": "I mean between those two things it's been definitely interrupting my sleep."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "negatives",
+      "clinical": "Cough occurs all day without specific triggers.",
+      "lay": "The cough has been kind of going on all day.",
+      "source_quote": "No the cough has been kind of going on all day."
+    },
+    {
+      "id": "past_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Patient feels tired and weak.",
+      "lay": "I just haven't felt good like, tired, kind of weakish.",
+      "source_quote": "As soon as I breath, well, I just haven't felt good like, tired, kind of weakish."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Mild abdominal ache reported.",
+      "lay": "My belly's been a bit achy maybe.",
+      "source_quote": "Oh yeah, I don't know why, yeah, my belly's been a bit achy maybe."
+    },
+    {
+      "id": "metoprolol",
+      "category": "medication",
+      "clinical": "Patient takes Metoprolol for atrial fibrillation.",
+      "lay": "I do take Metoprolol for that.",
+      "source_quote": "And I do take Metoprolol for that."
+    },
+    {
+      "id": "sulfa_allergy",
+      "category": "allergies",
+      "clinical": "Patient has a sulfa allergy.",
+      "lay": "I think it's like a sulfa allergy.",
+      "source_quote": "I think it's like a sulfa allergy."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

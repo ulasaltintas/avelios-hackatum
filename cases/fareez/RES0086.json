@@ -1,0 +1,286 @@
+{
+  "case_id": "RES0086",
+  "source_transcript": "data/fareez/transcripts/RES0086.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "20 years",
+    "gender": "null",
+    "occupation": "programmer"
+  },
+  "opening_line": "I've been having some asthma symptoms coming back.",
+  "facts": [
+    {
+      "id": "asthma_childhood",
+      "category": "past medical history",
+      "clinical": "History of asthma diagnosed in childhood.",
+      "lay": "I had asthma as a kid.",
+      "source_quote": "I actually had asthma as a kid."
+    },
+    {
+      "id": "asthma_diagnosis_age",
+      "category": "past medical history",
+      "clinical": "Diagnosed with asthma at age 13.",
+      "lay": "I was diagnosed when I was 13 years old.",
+      "source_quote": "So I was diagnosed when I was, I think it was like when I was 13 years old."
+    },
+    {
+      "id": "asthma_resolution_age",
+      "category": "past medical history",
+      "clinical": "Asthma symptoms resolved by age 18.",
+      "lay": "It pretty much resolved by the time I was around like 18 years old.",
+      "source_quote": "it pretty much resolved by the time I was around like 18 years old."
+    },
+    {
+      "id": "puffer_use_duration",
+      "category": "medication",
+      "clinical": "Used puffers regularly from age 13 to 18.",
+      "lay": "I was using puffers from then to like maybe when I was 18.",
+      "source_quote": "Yeah so from then to like maybe when I was 18 I was using Puffers."
+    },
+    {
+      "id": "puffer_use_last_five_years",
+      "category": "medication",
+      "clinical": "No use of puffers in the last five years.",
+      "lay": "I haven't even had to use any puffers at all for the last five years.",
+      "source_quote": "But for the last five years, I haven't even had to use any puffers at all."
+    },
+    {
+      "id": "symptoms_onset",
+      "category": "presenting complaint",
+      "clinical": "Symptoms of asthma have returned in the last two months.",
+      "lay": "I've noticed it in the last, I would say two months.",
+      "source_quote": "So yeah, in the last, I would say two months I've noticed it."
+    },
+    {
+      "id": "shortness_breath_exercise",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs during exercise.",
+      "lay": "Whenever I'm doing something like going to the gym or exercising, I do get that shortness of breath.",
+      "source_quote": "whenever I'm doing something like going to the gym or exercising, I do get that shortness of breath."
+    },
+    {
+      "id": "throat_closing",
+      "category": "presenting complaint",
+      "clinical": "Patient feels throat closing during exercise.",
+      "lay": "I feel my throat closing in again.",
+      "source_quote": "I feel my throat closing in again."
+    },
+    {
+      "id": "wheezing_duration",
+      "category": "presenting complaint",
+      "clinical": "Wheezing has been present for the last one to two weeks.",
+      "lay": "In the last one to two weeks I would say I'm also wheezing as well.",
+      "source_quote": "Yeah, in the last one to two weeks I would say I'm also wheezing as well."
+    },
+    {
+      "id": "wheezing_exercise",
+      "category": "presenting complaint",
+      "clinical": "Wheezing occurs during exercise.",
+      "lay": "Mainly during like, if I'm running or still, with exercise, I feel myself wheezing.",
+      "source_quote": "Mainly during like, if I'm running or still, with exercise, I feel myself wheezing."
+    },
+    {
+      "id": "symptoms_resolve_rest",
+      "category": "presenting complaint",
+      "clinical": "Symptoms resolve with rest after exercise.",
+      "lay": "I just have to kind of sit down and relax for a bit and then it goes away on its own.",
+      "source_quote": "Yeah, yeah, so I just have to kind of sit down and relax for a bit and then it goes away on its own."
+    },
+    {
+      "id": "symptoms_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms last approximately 10 to 15 minutes after exercise.",
+      "lay": "Probably, at least, like I would say 10 to 15 minutes.",
+      "source_quote": "Probably, at least, like I would say 10 to 15 minutes."
+    },
+    {
+      "id": "coughing_exercise",
+      "category": "presenting complaint",
+      "clinical": "Coughing occurs during exercise.",
+      "lay": "Yeah, when I'm exercising, that's when all of that happens.",
+      "source_quote": "Uhm, yeah, when I'm exercising, that's when all of that happens."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry.",
+      "lay": "It's mostly a dry cough.",
+      "source_quote": "It's mostly a dry cough."
+    },
+    {
+      "id": "clear_phlegm",
+      "category": "presenting complaint",
+      "clinical": "Occasional clear, whitish phlegm.",
+      "lay": "Sometimes I do bring up some clear, whitish material.",
+      "source_quote": "sometimes I do bring up some clear, whitish material."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_heart_racing",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "no_night_symptoms",
+      "category": "negatives",
+      "clinical": "No symptoms at night or when lying down.",
+      "lay": "No, just when I'm exercising, especially running.",
+      "source_quote": "No, just when I'm exercising, especially running."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_reflux",
+      "category": "negatives",
+      "clinical": "No reflux or heartburn reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "I have just, uh, eczema, I've had it for most of my life now.",
+      "source_quote": "I do, I have just, uh, eczeme, I've had it for most of my life now."
+    },
+    {
+      "id": "eczema_itching_winter",
+      "category": "presenting complaint",
+      "clinical": "Eczema irritation worsens in winter.",
+      "lay": "Especially during the winter I do get some irritation, especially on my hands.",
+      "source_quote": "especially during the winter I do get some irritation, especially on my hands."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "allergies",
+      "clinical": "Has seasonal allergies, possibly to pollen.",
+      "lay": "I do have, I think like, just seasonal allergies.",
+      "source_quote": "I do have, I think like, just seasonal allergies."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No known medication allergies.",
+      "lay": "None to any medications that I know of.",
+      "source_quote": "none to any medications that I know of."
+    },
+    {
+      "id": "family_asthma_history",
+      "category": "family history",
+      "clinical": "Family history of asthma.",
+      "lay": "Asthma is pretty big in my family.",
+      "source_quote": "asthma is pretty big in my family."
+    },
+    {
+      "id": "family_eczema_history",
+      "category": "family history",
+      "clinical": "Family history of eczema.",
+      "lay": "My mom has it, my sister has it.",
+      "source_quote": "my mom has it, my sister has it."
+    },
+    {
+      "id": "no_family_cancer_history",
+      "category": "family history",
+      "clinical": "No family history of cancer reported.",
+      "lay": "No, I don't think anyone in the family has any cancers.",
+      "source_quote": "Uhm, no, I don't think anyone in the family has any cancers."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Never smoked and avoids smoke.",
+      "lay": "I've never smoked.",
+      "source_quote": "No, I've never smoked."
+    },
+    {
+      "id": "no_alcohol",
+      "category": "social history",
+      "clinical": "Does not drink alcohol.",
+      "lay": "No, I don't drink alcohol.",
+      "source_quote": "No, I don't drink alcohol."
+    },
+    {
+      "id": "no_recent_contact_sick_people",
+      "category": "social history",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I haven't really seen anyone sick around me.",
+      "source_quote": "I haven't really seen anyone sick around me."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "I've mainly been at home.",
+      "source_quote": "I've mainly been at home."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I just live in an apartment by myself.",
+      "source_quote": "I just live in an apartment by myself."
+    },
+    {
+      "id": "no_old_carpets_pets_mold",
+      "category": "social history",
+      "clinical": "No old carpets, pets, mold, or asbestos in the home.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

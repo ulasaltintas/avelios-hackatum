@@ -1,0 +1,316 @@
+{
+  "case_id": "MSK0022",
+  "source_transcript": "data/fareez/transcripts/MSK0022.txt",
+  "dropped_facts": [
+    "vision_hearing_changes"
+  ],
+  "speaker": "patient",
+  "diagnosis": "rheumatoid arthritis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "administrator"
+  },
+  "opening_line": "I've been having pains in my joints for several months.",
+  "facts": [
+    {
+      "id": "joint_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Ongoing joint pain for several months.",
+      "lay": "I've been having this pain in my joints that's been ongoing now for the last several months.",
+      "source_quote": "I have been having this, pains in my in my joints that's been ongoing now for the last several months and it's been getting worse over this period of time."
+    },
+    {
+      "id": "joint_pain_location_hands",
+      "category": "presenting complaint",
+      "clinical": "Pain in the joints of the hands.",
+      "lay": "I get it in some of the joints in my hands.",
+      "source_quote": "So I get it in some of the joints in my hands."
+    },
+    {
+      "id": "joint_pain_location_feet",
+      "category": "presenting complaint",
+      "clinical": "Pain in the joints of the feet.",
+      "lay": "I also have pain in my feet as well.",
+      "source_quote": "And then also my feet as well."
+    },
+    {
+      "id": "joint_pain_character_ache",
+      "category": "presenting complaint",
+      "clinical": "Aching pain in the joints.",
+      "lay": "It'll be a bit achey when it's there.",
+      "source_quote": "It'll be a bit at achey when it's there."
+    },
+    {
+      "id": "joint_pain_character_sharp",
+      "category": "presenting complaint",
+      "clinical": "Sharp pain when moving the joints.",
+      "lay": "If I move the joints at all when it's really sore, I can get a sharp pain as well.",
+      "source_quote": "if I move the joints at all when it's really sore, I can get a sharp pain as well."
+    },
+    {
+      "id": "joint_pain_worse_morning",
+      "category": "presenting complaint",
+      "clinical": "Pain is worse in the morning.",
+      "lay": "Yeah, I would say in the morning time.",
+      "source_quote": "Yeah, I would say in the morning time."
+    },
+    {
+      "id": "joint_stiffness_duration",
+      "category": "presenting complaint",
+      "clinical": "Morning stiffness lasts more than 30 minutes.",
+      "lay": "The morning stiffness lasts more than 30 minutes.",
+      "source_quote": "Yeah, exactly, yeah there's morning stiffness and it does get a little bit better with with movement."
+    },
+    {
+      "id": "joint_symmetry",
+      "category": "presenting complaint",
+      "clinical": "Pain is symmetrical in both hands and feet.",
+      "lay": "It is symmetrical, it's the same joints on both sides of my body that I'm seeing that are affected.",
+      "source_quote": "Yeah it is actually now that you mentioned that, it is symmetrical."
+    },
+    {
+      "id": "joint_pain_location_knuckles",
+      "category": "presenting complaint",
+      "clinical": "Pain in the knuckles of the fingers.",
+      "lay": "Those are the worst I can notice, those kind of on my index finger, middle finger and ring finger on both sides they all look like they're swollen and hurt really bad.",
+      "source_quote": "Yeah, yeah those actually. Those are the worst I can notice, those kind of on the like on my index finger, middle finger and and ring finger on both sides they they all look like they're swollen and and those hurt hurt really bad."
+    },
+    {
+      "id": "joint_pain_location_big_toe",
+      "category": "presenting complaint",
+      "clinical": "Pain in the big toe joints.",
+      "lay": "I would say the big toe joint on both of my feet, those bother me.",
+      "source_quote": "I would say the like the big toe joint. On both of my feet, those bother me."
+    },
+    {
+      "id": "joint_pain_location_right_ankle",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right ankle.",
+      "lay": "My right ankle bugs me a little bit.",
+      "source_quote": "Um actually yeah my my right ankle bugs me a little bit."
+    },
+    {
+      "id": "joint_swelling",
+      "category": "presenting complaint",
+      "clinical": "More than 10 joints are swollen and painful.",
+      "lay": "I think I have like more than 10 joints that are swollen and painful.",
+      "source_quote": "I think I have like more than 10 joints that are swollen and painful."
+    },
+    {
+      "id": "joint_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 6 out of 10.",
+      "lay": "I would say it's probably a 6.",
+      "source_quote": "I would say it's probably a 6."
+    },
+    {
+      "id": "medication_tried",
+      "category": "medication",
+      "clinical": "Tried acetaminophen and anti-inflammatories.",
+      "lay": "I've been trying acetaminophen and different types of anti-inflammatories like ibuprofen or Advil.",
+      "source_quote": "Yeah, I've been trying. Um acetaminophen and different types of anti-inflammatories like ibuprofen or Advil."
+    },
+    {
+      "id": "fever_symptom",
+      "category": "presenting complaint",
+      "clinical": "Occasional feverish feelings.",
+      "lay": "I do have felt a bit warm.",
+      "source_quote": "Um I do. I have felt a bit warm."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Feverish feelings vary in duration.",
+      "lay": "Some days I'll feel like feverish for a little bit and it will kind of go away.",
+      "source_quote": "So it that varies as well, like some days I'll get. I'll feel like feverish for a little bit and it will kind of go away."
+    },
+    {
+      "id": "joint_movement_loss",
+      "category": "negatives",
+      "clinical": "No complete loss of movement in joints.",
+      "lay": "I can't fully close my fingers all the way down to make a fist.",
+      "source_quote": "Yeah I can't fully close my my fingers all the way down to make a fist."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "Slight weight loss due to decreased appetite.",
+      "lay": "I think a few pounds, I just haven't really been as hungry now.",
+      "source_quote": "Um, well I think a few pounds, I just haven't really been as as hungry now."
+    },
+    {
+      "id": "skin_changes",
+      "category": "presenting complaint",
+      "clinical": "Redness over some joints in the hands.",
+      "lay": "I do notice some redness over the joints on my hand.",
+      "source_quote": "I over a couple of the joints, I do notice some some redness, but just over the the joints on my hand."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath or chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_movements_changes",
+      "category": "negatives",
+      "clinical": "Bowel movements have been normal.",
+      "lay": "No, that's been normal.",
+      "source_quote": "Any changes in your bowel movements?"
+    },
+    {
+      "id": "urinary_patterns_changes",
+      "category": "negatives",
+      "clinical": "No changes in urinary patterns.",
+      "lay": "Nope, I haven't had any pain or anything like that.",
+      "source_quote": "Any changes in your urinary patterns?"
+    },
+    {
+      "id": "numbness_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling sensations.",
+      "lay": "Nope, I haven't had anything like that.",
+      "source_quote": "Any numbness or tingling sensation anywhere, anywhere in your body?"
+    },
+    {
+      "id": "recent_illness",
+      "category": "negatives",
+      "clinical": "No recent illness or viral symptoms.",
+      "lay": "No, I felt OK.",
+      "source_quote": "have you been sick at all recently, either with like cold symptoms of any viral symptoms?"
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No significant muscle weakness, but difficulty with grip.",
+      "lay": "I have had trouble like opening jars and various things.",
+      "source_quote": "I have had trouble like opening jars and various things."
+    },
+    {
+      "id": "past_medical_history_hypothyroidism",
+      "category": "past medical history",
+      "clinical": "Diagnosed with hypothyroidism.",
+      "lay": "I have a low thyroid or hypothyroidism.",
+      "source_quote": "Uh, yeah I have a low thyroid and or or hypothyroidism."
+    },
+    {
+      "id": "past_medical_history_high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Diagnosed with high blood pressure.",
+      "lay": "I also have high blood pressure.",
+      "source_quote": "I also have. Uh, high blood pressure."
+    },
+    {
+      "id": "medication_hypothyroidism",
+      "category": "medication",
+      "clinical": "Taking Synthroid for hypothyroidism.",
+      "lay": "I've been on the thyroid medication, Synthroid.",
+      "source_quote": "Yeah, I think it's like Synthroid or or something like that."
+    },
+    {
+      "id": "medication_high_blood_pressure",
+      "category": "medication",
+      "clinical": "Taking an ACE inhibitor for high blood pressure.",
+      "lay": "I'm taking an ACE inhibitor for the blood pressure.",
+      "source_quote": "Yeah, I think it, I'm taking an ACE inhibitor for the blood pressure."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known allergies to medications.",
+      "lay": "No.",
+      "source_quote": "Any allergies to any medications that you know?"
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations or surgeries in the past.",
+      "lay": "No.",
+      "source_quote": "Any hospitalizations or surgeries in the past?"
+    },
+    {
+      "id": "family_history_hypothyroidism",
+      "category": "family history",
+      "clinical": "Family history of hypothyroidism.",
+      "lay": "My mom had hypothyroidism as well.",
+      "source_quote": "My mom had hypothyroidism as well."
+    },
+    {
+      "id": "family_history_type_one_diabetes",
+      "category": "family history",
+      "clinical": "Family history of type one diabetes.",
+      "lay": "I think my cousin actually has type one diabetes.",
+      "source_quote": "I think my cousin actually has type one diabetes."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Works as an administrator.",
+      "lay": "I've been working as an administrator.",
+      "source_quote": "Yeah, I've been working as a administrator."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with husband and daughter.",
+      "lay": "I live with my husband as well as our daughter. She's 4.",
+      "source_quote": "So I live with my husband as well as our, uh, our daughter. She's 4."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Quit smoking four years ago.",
+      "lay": "I quit smoking four years ago when my daughter was born.",
+      "source_quote": "I quit smoking four years ago when my daughter was born."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No, I don't.",
+      "source_quote": "Uh, no, I don't."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, rarely drinks wine.",
+      "lay": "I'll have a glass of wine sometimes, but very rarely.",
+      "source_quote": "I'll have a glass of wine sometimes, but very rarely."
+    },
+    {
+      "id": "joint_swelling_redness",
+      "category": "presenting complaint",
+      "clinical": "Swelling, warmth, and redness in the affected joints.",
+      "lay": "I feel swelling, warmth and redness.",
+      "source_quote": "Yes I yeah I do. I feel swelling, warmth and redness."
+    },
+    {
+      "id": "joint_deformities",
+      "category": "negatives",
+      "clinical": "No deformities in the joints.",
+      "lay": "No, nothing like that, no deformity.",
+      "source_quote": "Uh, no, nothing like that, no deformity."
+    },
+    {
+      "id": "joint_nodules",
+      "category": "negatives",
+      "clinical": "No nodules or hard materials felt in the joints.",
+      "lay": "Not really, no. No, I don't notice anything like that.",
+      "source_quote": "When you go over your joints, do you notice any kind of like nodules or harder materials that don't seem to be your bones?"
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

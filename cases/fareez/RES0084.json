@@ -1,0 +1,298 @@
+{
+  "case_id": "RES0084",
+  "source_transcript": "data/fareez/transcripts/RES0084.txt",
+  "dropped_facts": [
+    "body_aches_duration",
+    "high_blood_pressure",
+    "high_cholesterol",
+    "fatty_liver"
+  ],
+  "speaker": "patient",
+  "diagnosis": "infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Faiha",
+    "age": "43 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've been very concerned lately.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headache.",
+      "lay": "The headache started first, so that was around four days ago.",
+      "source_quote": "So, the headache started first, so that was around four days ago."
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of headache.",
+      "lay": "It's been constant pretty much every day.",
+      "source_quote": "It's just been constant headache Pretty much every day."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache.",
+      "lay": "It's just achy and it's kind of all over the front of my forehead.",
+      "source_quote": "It's just achy and it's kind of all over the front of my forehead."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of headache.",
+      "lay": "When it was, just a few days ago, it was like probably an 8 or 9.",
+      "source_quote": "When it was, just a few days ago, it was like probably an 8 or 9."
+    },
+    {
+      "id": "headache_improvement",
+      "category": "presenting complaint",
+      "clinical": "Improvement of headache.",
+      "lay": "The headache has improved a bit.",
+      "source_quote": "Yeah, the headache has improved a bit."
+    },
+    {
+      "id": "body_aches_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of body aches.",
+      "lay": "Three days ago, my body just started aching all over the place.",
+      "source_quote": "And three days ago, like my body just started aching all over the place."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "Just two days ago I noticed that I had a fever.",
+      "source_quote": "Just two days ago I noticed that I had a fever."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever.",
+      "lay": "I've been getting a fever since then.",
+      "source_quote": "I've been getting a fever since then."
+    },
+    {
+      "id": "fever_highest_temperature",
+      "category": "presenting complaint",
+      "clinical": "Highest recorded temperature.",
+      "lay": "My highest recorded temperature was like 38 to 39.",
+      "source_quote": "Like 38 to 39."
+    },
+    {
+      "id": "chills_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chills.",
+      "lay": "I just started having a lot of chills.",
+      "source_quote": "I just started having a lot of chills."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I have been feeling pretty tired.",
+      "source_quote": "Yeah, I have been feeling pretty tired."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of stuffy nose.",
+      "lay": "I do feel a bit more stuffy like today.",
+      "source_quote": "I do feel a bit more stuffy like today."
+    },
+    {
+      "id": "taste_changes",
+      "category": "presenting complaint",
+      "clinical": "Changes in taste.",
+      "lay": "I think my taste buds are acting all weird too.",
+      "source_quote": "Yeah, I think my taste buds are acting all weird too."
+    },
+    {
+      "id": "no_fainting",
+      "category": "negatives",
+      "clinical": "Absence of fainting spells.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "Absence of confusion or memory loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "Absence of neck pain.",
+      "lay": "Not neck pain but like just below my neck, like my back, upper back hurts as well.",
+      "source_quote": "Uhm, not neck pain but like just below my neck, like my back, upper back hurts as well."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Uhm, no, I don't, I don't think so."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No, no nausea or vomiting.",
+      "source_quote": "uh no, no nausea or vomiting."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of coughing.",
+      "lay": "No, no, I haven't been coughing or no shortness of breath at all.",
+      "source_quote": "Uh, no, no, I haven't been coughing or no shortness of breath at all."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No, no, I haven't been coughing or no shortness of breath at all.",
+      "source_quote": "Uh, no, no, I haven't been coughing or no shortness of breath at all."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "Absence of heart racing.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "Absence of swelling in limbs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_issues",
+      "category": "negatives",
+      "clinical": "Absence of bowel movement issues.",
+      "lay": "No, nothing.",
+      "source_quote": "No, nothing."
+    },
+    {
+      "id": "no_urine_issues",
+      "category": "negatives",
+      "clinical": "Absence of urine issues.",
+      "lay": "No, nothing.",
+      "source_quote": "No, nothing."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of allergies.",
+      "lay": "No, no allergies.",
+      "source_quote": "No, no allergies."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Presence of diabetes.",
+      "lay": "I do have diabetes.",
+      "source_quote": "Yeah, I have a couple conditions that I see my family doctor for. I do have diabetes."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "List of medications taken.",
+      "lay": "I am on a statin medication for the cholesterol, then I'm on metformin, and then I'm on a blood pressure medication as well.",
+      "source_quote": "Yeah so I am on a statin medication for the cholesterol, then I'm on metformin, and then I'm on a blood pressure medication as well."
+    },
+    {
+      "id": "medication_adherence",
+      "category": "medication",
+      "clinical": "Adherence to medication regimen.",
+      "lay": "I don't miss any doses.",
+      "source_quote": "Yeah, I don't miss any doses."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Family history of heart conditions.",
+      "lay": "I have a pretty significant family history for heart conditions.",
+      "source_quote": "Yes, I have a pretty significant family history for heart conditions."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "Diabetes is also pretty big in my family as well.",
+      "source_quote": "Diabetes is also pretty big in my family as well."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "family history",
+      "clinical": "Absence of family history of cancer.",
+      "lay": "No, no cancers.",
+      "source_quote": "No, no cancers."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "History of smoking.",
+      "lay": "I used to when I was in my 30s. I quit a pretty long time ago.",
+      "source_quote": "I used to when I was in my 30s. I quit a pretty long time ago."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption habits.",
+      "lay": "I sometimes maybe have the rare red wine maybe once a month.",
+      "source_quote": "I've been told like, not to for my liver, but I sometimes maybe have the rare red wine maybe once a month."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Absence of recreational drug use.",
+      "lay": "No, no recreational drugs.",
+      "source_quote": "No, no recreational drugs."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "I just live with my wife in an apartment in the city.",
+      "source_quote": "I just live with my wife in an apartment in the city."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "social history",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    },
+    {
+      "id": "work_status",
+      "category": "social history",
+      "clinical": "Current work status.",
+      "lay": "I just have like a desk job.",
+      "source_quote": "I just have like a desk job."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel history.",
+      "lay": "No, we've been pretty homebound.",
+      "source_quote": "No, we've been pretty homebound."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

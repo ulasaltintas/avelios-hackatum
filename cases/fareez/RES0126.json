@@ -1,0 +1,199 @@
+{
+  "case_id": "RES0126",
+  "source_transcript": "data/fareez/transcripts/RES0126.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "75 years",
+    "gender": "male",
+    "occupation": "retired mechanic"
+  },
+  "opening_line": "Hi I am having difficulties breathing and I've just had this cough.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "Shortness of breath started about two months ago.",
+      "source_quote": "About two months ago."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath.",
+      "lay": "I've been having difficulty breathing for two months now.",
+      "source_quote": "It's been two months now."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough.",
+      "lay": "I've had a cough for a couple of years now.",
+      "source_quote": "I've had a cough for a couple years now."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Worsening of cough.",
+      "lay": "The cough has gotten worse.",
+      "source_quote": "the cough is gotten worse."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum.",
+      "lay": "The sputum is pink in color.",
+      "source_quote": "it's pink in color."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "presenting complaint",
+      "clinical": "Presence of blood in sputum.",
+      "lay": "Sometimes I cough up streaks of blood.",
+      "source_quote": "Streaks of blood here and there."
+    },
+    {
+      "id": "shortness_of_breath_constant",
+      "category": "presenting complaint",
+      "clinical": "Nature of shortness of breath.",
+      "lay": "The shortness of breath just kind of stays.",
+      "source_quote": "Shortness of breath just kind of stays."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for shortness of breath.",
+      "lay": "It's worse when I'm moving around.",
+      "source_quote": "I find that it's worse when I'm moving around."
+    },
+    {
+      "id": "inhaler_usage",
+      "category": "medication",
+      "clinical": "Usage of inhalers for COPD.",
+      "lay": "I've just been using my inhalers a bit more but they don't always help.",
+      "source_quote": "I've just been using my inhalers a bit more but they don't always help."
+    },
+    {
+      "id": "copd_diagnosis_duration",
+      "category": "past medical history",
+      "clinical": "Duration of COPD diagnosis.",
+      "lay": "I've had COPD for 15 years.",
+      "source_quote": "It's been 15 years now."
+    },
+    {
+      "id": "hospitalizations_copd",
+      "category": "past medical history",
+      "clinical": "Number of hospitalizations for COPD.",
+      "lay": "I had about four hospitalizations last year.",
+      "source_quote": "Yeah, yeah. About four hospitalizations last year."
+    },
+    {
+      "id": "oxygen_usage_hospital",
+      "category": "past medical history",
+      "clinical": "Usage of oxygen during hospitalizations.",
+      "lay": "I did use oxygen in the hospital.",
+      "source_quote": "Yeah yeah I did."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "Presence of severe headaches.",
+      "lay": "Sometimes I do get headaches, but it's not been severe.",
+      "source_quote": "Well, sometimes I do. But it's not been severe."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "I have a mild fever.",
+      "source_quote": "I have a mild fever."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "I noticed I had a fever about a month ago.",
+      "source_quote": "I was just checking my temperature about a month ago and noticed that I had a fever."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Presence of night sweats.",
+      "lay": "Sometimes I get night sweats.",
+      "source_quote": "Sometimes."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "Presence of significant weight loss.",
+      "lay": "No significant weight loss, my weight's been fine.",
+      "source_quote": "No."
+    },
+    {
+      "id": "tiredness",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I feel so tired, just trying to get to the bathroom.",
+      "source_quote": "Oh my God. So tired I can, you know, with the difficulty breathing I feel like all my energy spent just trying to, trying to get to the bathroom."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoking history.",
+      "lay": "I smoke a pack a day.",
+      "source_quote": "I smoke, I smoke a pack a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Duration of smoking habit.",
+      "lay": "I started smoking when I was a teenager.",
+      "source_quote": "Oh yeah, I was a teenager when I started."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "Use of recreational drugs.",
+      "lay": "I don't use any recreational drugs like marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "negatives",
+      "clinical": "Use of alcohol.",
+      "lay": "I don't drink.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergy to cats.",
+      "lay": "I'm allergic to cats.",
+      "source_quote": "I'm allergic to cats."
+    },
+    {
+      "id": "family_history_copd",
+      "category": "family history",
+      "clinical": "Family history of COPD.",
+      "lay": "My dad had COPD as well.",
+      "source_quote": "My dad had COPD as well."
+    },
+    {
+      "id": "knee_replacement",
+      "category": "past medical history",
+      "clinical": "History of knee replacement surgery.",
+      "lay": "I had a knee replacement on my right side 10 years ago.",
+      "source_quote": "I had a knee replacement on my right side."
+    },
+    {
+      "id": "exposure_to_fumes",
+      "category": "negatives",
+      "clinical": "Exposure to fumes or allergens.",
+      "lay": "I haven't been exposed to any chemicals or asbestos.",
+      "source_quote": "Not that I'm aware of."
+    }
+  ]
+}

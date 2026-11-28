@@ -1,0 +1,254 @@
+{
+  "case_id": "RES0042",
+  "source_transcript": "data/fareez/transcripts/RES0042.txt",
+  "dropped_facts": [
+    "crohns_disease"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "33 years",
+    "gender": "female",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been coughing for the past 3 days.",
+  "facts": [
+    {
+      "id": "dry_cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of dry cough.",
+      "lay": "I've been coughing for the past 3 days.",
+      "source_quote": "I've been coughing."
+    },
+    {
+      "id": "dry_cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough is dry.",
+      "lay": "It's always a dry cough.",
+      "source_quote": "Yeah, it's always a dry cough."
+    },
+    {
+      "id": "dry_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of dry cough is 3 days.",
+      "lay": "Like 3 days ago.",
+      "source_quote": "Uh, like 3 days ago."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever is this morning.",
+      "lay": "I took my temp this morning and it was pretty high.",
+      "source_quote": "I took my temp in it It's pretty high. It was like 99 point like 9."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "I took my temp and it was pretty high.",
+      "source_quote": "I took my temp in it It's pretty high. It was like 99 point like 9."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Absence of wheezing.",
+      "lay": "No, I don't feel wheezy at all.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No, I don't feel short of breath.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No, I don't have any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "Absence of heart racing.",
+      "lay": "No, I can't say that I do.",
+      "source_quote": "No, I can't say that I do."
+    },
+    {
+      "id": "no_swelling_limbs",
+      "category": "negatives",
+      "clinical": "Absence of swelling in limbs.",
+      "lay": "No, I don't have any swelling in my limbs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "No, I don't have a sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_issues_taste_smell",
+      "category": "negatives",
+      "clinical": "Absence of issues with taste or smell.",
+      "lay": "No, I don't have any issues with taste or smell.",
+      "source_quote": "No."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of runny nose.",
+      "lay": "Maybe a bit of a runny nose.",
+      "source_quote": "Maybe a bit of a runny nose."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills despite fever.",
+      "lay": "No, I didn't have chills.",
+      "source_quote": "No, no fever. I mean I I took my temp was high. I guess I felt hot but I didn't, there were no chills."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of weight loss.",
+      "lay": "No, nothing new with weight loss.",
+      "source_quote": "No, no, nothing, nothing new."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in skin, hair, or nails.",
+      "lay": "No, I don't have any changes in my skin or hair.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swallowing_issues",
+      "category": "negatives",
+      "clinical": "Absence of swallowing issues.",
+      "lay": "No, I don't have any issues swallowing food.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No, I don't have nausea or vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in bowel habits.",
+      "lay": "No, I'm not in a flare right now.",
+      "source_quote": "I'll say no, but like my baseline is not like totally normal."
+    },
+    {
+      "id": "no_urine_changes",
+      "category": "negatives",
+      "clinical": "Absence of changes in urine.",
+      "lay": "No changes in urine.",
+      "source_quote": "No changes in urine."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness or fainting spells.",
+      "lay": "No, I don't have dizziness.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "Absence of confusion or memory loss.",
+      "lay": "No, I don't have confusion or memory loss.",
+      "source_quote": "No."
+    },
+    {
+      "id": "eczema",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "I have eczema.",
+      "source_quote": "Oh, not really. Just that, and, uh, eczema."
+    },
+    {
+      "id": "hospitalization_crohns",
+      "category": "past medical history",
+      "clinical": "History of hospitalization due to Crohn's disease.",
+      "lay": "I was in the hospital for a little bit when I was first diagnosed with Crohn's.",
+      "source_quote": "I was in the hospital for a little bit 'cause I was really dehydrated."
+    },
+    {
+      "id": "hydrocortisone_use",
+      "category": "medication",
+      "clinical": "Use of hydrocortisone cream.",
+      "lay": "I always have hydrocortisone cream on hand just in case.",
+      "source_quote": "I always have like a hydrocortisone cream on hand just in case."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "allergies",
+      "clinical": "Presence of seasonal allergies.",
+      "lay": "I have some seasonal allergies, like ragweed.",
+      "source_quote": "I have some seasonal allergies, like ah, its ragweed."
+    },
+    {
+      "id": "no_smoking_history",
+      "category": "negatives",
+      "clinical": "No current smoking history.",
+      "lay": "I haven't smoked since I was 18.",
+      "source_quote": "I did for a couple years when I was like 18 and then I haven't ever since."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "Absence of marijuana use.",
+      "lay": "No, I don't use marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Absence of recreational drug use.",
+      "lay": "No, I don't use any recreational drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use.",
+      "lay": "I might have a couple beers on the weekend.",
+      "source_quote": "I might have like a couple beers on the weekend."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives alone with children visiting.",
+      "lay": "I live alone, but I have my kids every Wednesday and Thursday and every other weekend.",
+      "source_quote": "I live alone, but my I have my kids every, I have my kids like Wednesdays and Thursdays and then every other weekend."
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts.",
+      "lay": "My kids were fine over the weekend.",
+      "source_quote": "They were fine, over the weekend."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No, I haven't traveled anywhere recently.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

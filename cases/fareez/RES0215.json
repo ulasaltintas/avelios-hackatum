@@ -1,0 +1,309 @@
+{
+  "case_id": "RES0215",
+  "source_transcript": "data/fareez/transcripts/RES0215.txt",
+  "dropped_facts": [
+    "short_of_breath"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "8 years",
+    "gender": "female",
+    "occupation": "school pupil"
+  },
+  "opening_line": "I've noticed that she's been quite wheezy for the past four to five days.",
+  "facts": [
+    {
+      "id": "wheezy_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of wheezing episodes is 4-5 days.",
+      "lay": "She's been wheezy for the past four to five days.",
+      "source_quote": "I've noticed that she's been quite wheezy um for the past four five days."
+    },
+    {
+      "id": "cough_present",
+      "category": "presenting complaint",
+      "clinical": "Presence of cough.",
+      "lay": "Now she has a slight cough.",
+      "source_quote": "now she has a slight cough."
+    },
+    {
+      "id": "wheezy_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of wheezing episodes.",
+      "lay": "I noticed that she was wheezy.",
+      "source_quote": "I noticed that she was wheezy."
+    },
+    {
+      "id": "difficulty_breathing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty taking deep breaths.",
+      "lay": "It seemed like she was having some difficulty taking in deep breaths.",
+      "source_quote": "it seemed like she was having some difficulty taking in deep breaths."
+    },
+    {
+      "id": "wheezy_exercise",
+      "category": "presenting complaint",
+      "clinical": "Wheezing occurs during physical activity.",
+      "lay": "She was playing tag with one of her cousins and she was quite out of breath after.",
+      "source_quote": "she was playing tag with one of her cousins and she she was quite out of breath after."
+    },
+    {
+      "id": "symptoms_fluctuating",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been fluctuating.",
+      "lay": "It's been fluctuating.",
+      "source_quote": "It's been fluctuating."
+    },
+    {
+      "id": "episodes_resolve",
+      "category": "presenting complaint",
+      "clinical": "Wheezing episodes resolve on their own.",
+      "lay": "These usually recover on their own.",
+      "source_quote": "these usually recover on their own?"
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, she hasn't had any fevers at home.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No, she hasn't had a runny nose at all at home.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes reported.",
+      "lay": "Not that I've noticed, no.",
+      "source_quote": "Uh not that I've noticed, no."
+    },
+    {
+      "id": "no_pain_complaints",
+      "category": "negatives",
+      "clinical": "No complaints of pain.",
+      "lay": "No, she hasn't complained of any pain anywhere.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections requiring antibiotics.",
+      "lay": "No, nothing really needing antibiotics in the last couple of years.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "No sick contacts reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel due to COVID.",
+      "lay": "No, we didn't go anywhere because of covid.",
+      "source_quote": "No, no, we didn't go anywhere because of covid."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No significant allergies reported.",
+      "lay": "No, she doesn't have any allergies where her face swells up or she has trouble breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "seasonal_allergies",
+      "category": "presenting complaint",
+      "clinical": "Patient has seasonal allergies.",
+      "lay": "She has some seasonal allergies, but nothing that she's been tested for.",
+      "source_quote": "Um no, well she has some seasonal allergies, but nothing that she's been tested for."
+    },
+    {
+      "id": "reactine_use",
+      "category": "medication",
+      "clinical": "Occasional use of Reactine for allergies.",
+      "lay": "Sometimes she takes like Reactine or like over the counter stuff.",
+      "source_quote": "Sometimes she takes like Reactine or like over the counter stuff."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "No, no medications.",
+      "source_quote": "No, no medications."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No surgeries.",
+      "source_quote": "No surgeries."
+    },
+    {
+      "id": "healthy_otherwise",
+      "category": "negatives",
+      "clinical": "Patient is otherwise healthy.",
+      "lay": "She's otherwise pretty healthy.",
+      "source_quote": "Uh no, she's otherwise pretty healthy."
+    },
+    {
+      "id": "no_birth_complications",
+      "category": "negatives",
+      "clinical": "No complications during birth.",
+      "lay": "No, she was a vaginal delivery, full term, no complications.",
+      "source_quote": "No, she was a vaginal delivery, full term, no complications."
+    },
+    {
+      "id": "no_smoking_during_pregnancy",
+      "category": "negatives",
+      "clinical": "No smoking during pregnancy.",
+      "lay": "No, I didn't smoke at all when I was pregnant with her.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_alcohol_during_pregnancy",
+      "category": "negatives",
+      "clinical": "No alcohol consumption during pregnancy.",
+      "lay": "No, I didn't drink any alcohol when I was pregnant with her.",
+      "source_quote": "No."
+    },
+    {
+      "id": "healthy_growth",
+      "category": "negatives",
+      "clinical": "Patient's growth is normal for age.",
+      "lay": "Yeah, yeah, her weight and height have been good for her age.",
+      "source_quote": "Yeah, yeah."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yes, she's fully up to date.",
+      "source_quote": "Yes, she's fully up to date."
+    },
+    {
+      "id": "no_hospital_stay",
+      "category": "negatives",
+      "clinical": "No hospital stay after birth.",
+      "lay": "No, she didn't have to stay in the hospital at all.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "birth_weight",
+      "category": "past medical history",
+      "clinical": "Birth weight was 8 pounds.",
+      "lay": "I think she was about 8 pounds.",
+      "source_quote": "Uh, she was, how much was she? I think she was about 8 kilos."
+    },
+    {
+      "id": "regular_bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements are regular.",
+      "lay": "She's been pretty regular.",
+      "source_quote": "Uh no, she's been pretty regular."
+    },
+    {
+      "id": "frequent_urination",
+      "category": "negatives",
+      "clinical": "Frequent urination with no changes.",
+      "lay": "She's been going pretty frequently and she's, yeah no changes there.",
+      "source_quote": "Uh no, she's been going pretty frequently and she's, yeah no changes there."
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "No phlegm when coughing.",
+      "lay": "No, I haven't noticed any phlegm, no.",
+      "source_quote": "No, I haven't noticed any phlegm, no."
+    },
+    {
+      "id": "straining_to_breathe",
+      "category": "presenting complaint",
+      "clinical": "Patient shows signs of straining to breathe during episodes.",
+      "lay": "She just slightly has a hard time catching her breath.",
+      "source_quote": "she just slightly slightly has a hard time catching her breath."
+    },
+    {
+      "id": "episodes_at_home",
+      "category": "presenting complaint",
+      "clinical": "Wheezing episodes occur at home.",
+      "lay": "Yeah, it happens in our home too.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "episodes_outdoors",
+      "category": "presenting complaint",
+      "clinical": "Wheezing episodes occur outdoors.",
+      "lay": "It's been across different settings but it's worse when there's colder weather.",
+      "source_quote": "It's been across different settings but I will say it's worse when um when when there's colder weather."
+    },
+    {
+      "id": "no_symptoms_at_rest",
+      "category": "negatives",
+      "clinical": "No symptoms at rest.",
+      "lay": "Oh, no.",
+      "source_quote": "Oh, no."
+    },
+    {
+      "id": "no_symptoms_at_night",
+      "category": "negatives",
+      "clinical": "No symptoms at night except for one instance.",
+      "lay": "Just trouble falling asleep, I think yeah.",
+      "source_quote": "Just trouble falling asleep, I think yeah."
+    },
+    {
+      "id": "no_cc_cas_involvement",
+      "category": "negatives",
+      "clinical": "No Child Protective Services involvement.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking_in_household",
+      "category": "negatives",
+      "clinical": "No one smokes in the household.",
+      "lay": "No, no.",
+      "source_quote": "Uh, no no."
+    },
+    {
+      "id": "new_carpets",
+      "category": "social history",
+      "clinical": "Household has new carpets.",
+      "lay": "We have carpets, but they're new carpets.",
+      "source_quote": "We have carpets, but they're new carpets."
+    },
+    {
+      "id": "no_pets",
+      "category": "negatives",
+      "clinical": "No pets in the household.",
+      "lay": "No, we don't have any pets.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wood_burning_stoves",
+      "category": "negatives",
+      "clinical": "No wood burning fireplaces or stoves in the household.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "changed_air_filters",
+      "category": "social history",
+      "clinical": "Air filters have been changed.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

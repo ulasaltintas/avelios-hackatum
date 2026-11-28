@@ -1,0 +1,482 @@
+{
+  "case_id": "RES0026",
+  "source_transcript": "data/fareez/transcripts/RES0026.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "38 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've had this terrible headache for the past four days.",
+  "facts": [
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache lasting for four days.",
+      "lay": "I've had this terrible headache for the past four days.",
+      "source_quote": "I've had this terrible headache for the past four days."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started shortly after cough onset.",
+      "lay": "The headache started shortly after the coughing started.",
+      "source_quote": "the headache started shortly after so I would say later on during that day"
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough lasting for four days.",
+      "lay": "The cough has stayed the same for four days.",
+      "source_quote": "The cough has stayed the same."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever lasting for two days.",
+      "lay": "I feel hot like I have a fever, and I've had it for the past two days.",
+      "source_quote": "I think I've had for the past two days."
+    },
+    {
+      "id": "cough_blood",
+      "category": "presenting complaint",
+      "clinical": "Coughing up small amounts of blood.",
+      "lay": "Sometimes I cough up bits that look like blood.",
+      "source_quote": "sometimes I cough up, like bits of like. You know little bits that look like blood or something."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough present all day without specific triggers.",
+      "lay": "It just seems to be there all day.",
+      "source_quote": "It just seems to be there all day."
+    },
+    {
+      "id": "cough_night",
+      "category": "presenting complaint",
+      "clinical": "Cough present at night.",
+      "lay": "Yes, it is definitely there at night.",
+      "source_quote": "Yes, it is definitely there at night."
+    },
+    {
+      "id": "sleep_interference",
+      "category": "presenting complaint",
+      "clinical": "Cough interfering with sleep.",
+      "lay": "I haven't been sleeping well.",
+      "source_quote": "I haven't been sleeping well."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache not described as the worst headache of life or thunderclap.",
+      "lay": "It's not that bad, but it just seems to be there all day long.",
+      "source_quote": "it's not that bad, but it just seems to be there all day long."
+    },
+    {
+      "id": "headache_past",
+      "category": "past medical history",
+      "clinical": "No previous history of headaches.",
+      "lay": "I've never gotten headaches in the past.",
+      "source_quote": "I've never gotten headaches in the past."
+    },
+    {
+      "id": "headache_nausea",
+      "category": "negatives",
+      "clinical": "No nausea associated with headache.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headache_worse_morning",
+      "category": "negatives",
+      "clinical": "Headache not worse in the morning.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headache_position",
+      "category": "negatives",
+      "clinical": "Headache not worse when lying flat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headache_progression",
+      "category": "presenting complaint",
+      "clinical": "Headache has stayed the same.",
+      "lay": "It's about the same.",
+      "source_quote": "It's it's about the same."
+    },
+    {
+      "id": "temperature_checked",
+      "category": "negatives",
+      "clinical": "Temperature not checked.",
+      "lay": "I haven't actually taken my temperature though.",
+      "source_quote": "I haven't actually taken my temperature though."
+    },
+    {
+      "id": "eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "discharge_eyes",
+      "category": "negatives",
+      "clinical": "No discharge from eyes.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "discharge_ears",
+      "category": "negatives",
+      "clinical": "No discharge from ears.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "smell_changes",
+      "category": "negatives",
+      "clinical": "No changes to sense of smell.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "taste_changes",
+      "category": "negatives",
+      "clinical": "No changes to sense of taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose.",
+      "lay": "No.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "No chills.",
+      "lay": "Um no chills.",
+      "source_quote": "Um no chills."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "Um no nothing like that.",
+      "source_quote": "Um no nothing like that."
+    },
+    {
+      "id": "weight_change",
+      "category": "negatives",
+      "clinical": "No weight change noted.",
+      "lay": "No, not that I noticed.",
+      "source_quote": "Ah no, not that I noticed."
+    },
+    {
+      "id": "fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations.",
+      "lay": "None.",
+      "source_quote": "None."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fainting",
+      "category": "negatives",
+      "clinical": "No fainting spells.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain.",
+      "lay": "Um no, no abdominal pain.",
+      "source_quote": "Um no, no abdominal pain."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "constipation",
+      "category": "negatives",
+      "clinical": "No constipation.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "painful_urination",
+      "category": "negatives",
+      "clinical": "No painful urination.",
+      "lay": "Ah no nothing like that.",
+      "source_quote": "Ah no nothing like that."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches.",
+      "lay": "Mmm no, not that I've noticed, no.",
+      "source_quote": "Mmm no, not that I that not. Not that I've noticed, no."
+    },
+    {
+      "id": "joint_aches",
+      "category": "negatives",
+      "clinical": "No joint aches.",
+      "lay": "Mmm no, not that I've noticed, no.",
+      "source_quote": "Mmm no, not that I that not. Not that I've noticed, no."
+    },
+    {
+      "id": "overall_body_pain",
+      "category": "negatives",
+      "clinical": "No overall body pains.",
+      "lay": "Mmm no, not that I've noticed, no.",
+      "source_quote": "Mmm no, not that I that not. Not that I've noticed, no."
+    },
+    {
+      "id": "past_health_visits",
+      "category": "past medical history",
+      "clinical": "No regular physician visits except for familial hypercholesterolemia workup.",
+      "lay": "No, I think at one point, I was worked up for something called familial hypercholesterolemia.",
+      "source_quote": "I think at one point, um, I was worked up for something called familial hypercholesterolemia because it ran in the family."
+    },
+    {
+      "id": "statin_medication",
+      "category": "medication",
+      "clinical": "Patient takes a low dose statin.",
+      "lay": "Yeah I take a low dose statin.",
+      "source_quote": "Yeah I take a low dose statin."
+    },
+    {
+      "id": "last_lipid_panel",
+      "category": "past medical history",
+      "clinical": "Last lipid panel checked two years ago.",
+      "lay": "I think it was two years ago.",
+      "source_quote": "I think it was two years ago."
+    },
+    {
+      "id": "ldl_normal",
+      "category": "negatives",
+      "clinical": "LDL was normal at last check.",
+      "lay": "Ah yes it was normal.",
+      "source_quote": "Ah yes it was normal."
+    },
+    {
+      "id": "other_medical_conditions",
+      "category": "negatives",
+      "clinical": "No other medical conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "surgeries",
+      "category": "past medical history",
+      "clinical": "Patient had a C-section.",
+      "lay": "C-section.",
+      "source_quote": "C-section."
+    },
+    {
+      "id": "children",
+      "category": "family history",
+      "clinical": "Patient has one child.",
+      "lay": "Just the one.",
+      "source_quote": "Ah just the one."
+    },
+    {
+      "id": "c_section_complications",
+      "category": "negatives",
+      "clinical": "No complications with C-section.",
+      "lay": "Um no no complications.",
+      "source_quote": "Um no no complications."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No reasons for hospitalizations.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "medication_allergies",
+      "category": "negatives",
+      "clinical": "No allergies to medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "other_medications",
+      "category": "negatives",
+      "clinical": "No other medications besides statin.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "No family history of early heart attacks or strokes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "familial_hypercholesterolemia_family",
+      "category": "family history",
+      "clinical": "Family history of familial hypercholesterolemia.",
+      "lay": "Yes OK so my Aunts had it, as well as my mother.",
+      "source_quote": "Yes OK so my Aunts had it, as well as my mother."
+    },
+    {
+      "id": "lung_conditions_family",
+      "category": "negatives",
+      "clinical": "No lung conditions in family history.",
+      "lay": "Um, no lung conditions.",
+      "source_quote": "Um, no lung conditions."
+    },
+    {
+      "id": "cancer_family_history",
+      "category": "family history",
+      "clinical": "Colon cancer in paternal side of family.",
+      "lay": "There was colon cancer on my dad side of the family, but I'm not too sure who had it.",
+      "source_quote": "there was colon cancer on my dad side of the family, but I'm not too sure who had it."
+    },
+    {
+      "id": "breast_cancer_family",
+      "category": "negatives",
+      "clinical": "No family history of breast cancer.",
+      "lay": "No breast cancer.",
+      "source_quote": "Breast cancer no."
+    },
+    {
+      "id": "ovarian_cancer_family",
+      "category": "negatives",
+      "clinical": "No family history of ovarian cancer.",
+      "lay": "No ovarian cancer.",
+      "source_quote": "No ovarian cancer."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with husband and one son.",
+      "lay": "I live with my husband and my one son.",
+      "source_quote": "I live with my husband and my one son."
+    },
+    {
+      "id": "son_age",
+      "category": "family history",
+      "clinical": "Son is 10 years old.",
+      "lay": "He is 10.",
+      "source_quote": "He is 10."
+    },
+    {
+      "id": "recent_illness_home",
+      "category": "negatives",
+      "clinical": "No one at home has been sick recently.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_illness_work",
+      "category": "negatives",
+      "clinical": "No one at work has been sick recently.",
+      "lay": "At work no. No one's been sick.",
+      "source_quote": "At work no. No one's been sick."
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recently traveled to a hiking trail with many people.",
+      "lay": "We went on a hiking trail that was outside the city recently.",
+      "source_quote": "We went up to we just went to um like a, we went on a hiking trail that was outside the city recently."
+    },
+    {
+      "id": "mask_usage",
+      "category": "social history",
+      "clinical": "Did not wear masks during recent travel.",
+      "lay": "We weren't wearing masks.",
+      "source_quote": "we weren't wearing masks."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes or marijuana.",
+      "lay": "No, I don't smoke cigarettes or marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Does not drink alcohol.",
+      "lay": "I don't.",
+      "source_quote": "I don't."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Does not use recreational drugs.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "neck_stiffness",
+      "category": "negatives",
+      "clinical": "No neck stiffness.",
+      "lay": "No, not that I noticed.",
+      "source_quote": "No, not that I noticed."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

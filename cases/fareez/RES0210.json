@@ -1,0 +1,223 @@
+{
+  "case_id": "RES0210",
+  "source_transcript": "data/fareez/transcripts/RES0210.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "37 years",
+    "gender": "male",
+    "occupation": "consultant"
+  },
+  "opening_line": "I've had this pretty bad cough for like the last couple of days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough present for 3 days.",
+      "lay": "I've had this pretty bad cough for like the last couple of days.",
+      "source_quote": "I've noticed I've had this pretty bad cough for like the last couple of days."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started on Sunday.",
+      "lay": "It started on Sunday.",
+      "source_quote": "It started on Sunday."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is raspy and productive with sputum.",
+      "lay": "I had like a bit of like a raspy cough.",
+      "source_quote": "I think I had like a bit of like a raspy cough on like Friday."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is yellow with red spots.",
+      "lay": "It's like this yellow custard, it’s got like well spots are red on it on Sunday.",
+      "source_quote": "It's like this yellow custard, it’s got like well spots are red on it on Sunday."
+    },
+    {
+      "id": "sputum_onset",
+      "category": "presenting complaint",
+      "clinical": "Sputum production started on Sunday.",
+      "lay": "It all started at once to be honest.",
+      "source_quote": "It all started at once to be honest."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever started on Monday.",
+      "lay": "So that started, the Monday really is when I first started.",
+      "source_quote": "So that started, the Monday really is when I first started."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever has been ongoing since Monday.",
+      "lay": "That's been going on pretty much until today.",
+      "source_quote": "That's been going on pretty much until today."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Patient has experienced chills.",
+      "lay": "Yeah, I've been getting the chills, especially last two days.",
+      "source_quote": "Yeah, I've been getting the chills, especially last two days."
+    },
+    {
+      "id": "difficulty_breathing",
+      "category": "presenting complaint",
+      "clinical": "Patient feels a little winded with exertion.",
+      "lay": "I feel a little bit winded doing things.",
+      "source_quote": "I feel a little bit winded doing things."
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Patient has right-sided chest pain.",
+      "lay": "Yeah I got pain kinda on the right.",
+      "source_quote": "Yeah. Yeah I got pain kinda on the right."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is dull and worsens with deep breaths and coughing.",
+      "lay": "It's kind of always there. It gets a little bit worse with coughing and when I take a pretty big deep breath.",
+      "source_quote": "It's kind of always there. It gets a little bit worse with coughing and when I take a pretty big deep breath."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences a sore throat after coughing.",
+      "lay": "After an awful lot of coughing, yeah, it starts to feel a little raw.",
+      "source_quote": "After an awful lot of coughing, yeah, it starts to feel a little raw."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient had a runny nose about a week ago.",
+      "lay": "Yeah, bit of 1 back in the day, maybe a week ago, but that kind of gone away by now.",
+      "source_quote": "Yeah, bit of 1 back in the day, maybe a week ago, but that kind of gone away by now."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Patient traveled to Sarnia about a week ago for work.",
+      "lay": "Went to Sarnia. About a week back for work but.",
+      "source_quote": "Went to Sarnia. About a week back for work but."
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals reported.",
+      "lay": "Nope, just been keeping to myself mostly.",
+      "source_quote": "Nope, just been keeping to myself mostly."
+    },
+    {
+      "id": "chronic_conditions",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "Yeah, he’s given me a pill for a cholesterol.",
+      "source_quote": "Yeah, he’s given me a pill for a cholesterol."
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "Patient takes Lipitor for cholesterol.",
+      "lay": "Lipitor.",
+      "source_quote": "Lipitor."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "Patient had wisdom teeth removed at age 15.",
+      "lay": "My wisdom teeth out as a as a kid. 15 or so I think.",
+      "source_quote": "Uh, my wisdom teeth out as a as a kid. 15 or so I think."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with girlfriend in an apartment.",
+      "lay": "Yeah, I live here in town, got a girlfriend living in apartment.",
+      "source_quote": "Yeah, I live here in town, got a girlfriend living in apartment."
+    },
+    {
+      "id": "pets",
+      "category": "social history",
+      "clinical": "Patient has a cat as a pet.",
+      "lay": "Cat, yeah.",
+      "source_quote": "Cat, yeah."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Patient works as a consultant for a chemical plant.",
+      "lay": "Yeah, I still work a consultant for the chemical plant, so West.",
+      "source_quote": "Yeah, I still work a consultant for the chemical plant, so West."
+    },
+    {
+      "id": "chemical_exposure",
+      "category": "negatives",
+      "clinical": "Patient has not had significant exposure to chemicals.",
+      "lay": "Now they've always been pretty good for keeping us safe.",
+      "source_quote": "Now they've always been pretty good for keeping us safe."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "Once in a blue moon.",
+      "source_quote": "Once in a blue moon."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes approximately one pack of cigarettes per day.",
+      "lay": "Got a pack a day.",
+      "source_quote": "Got a pack a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Patient has been smoking since age 15.",
+      "lay": "Geez, must have picked it up when I was 15.",
+      "source_quote": "Geez, must have picked it up when I was 15."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient occasionally smoked cannabis in the past but not recently.",
+      "lay": "Smoke the odd joint from time to time, but haven't in years now.",
+      "source_quote": "Smoke the odd joint from time to time, but haven't in years now."
+    },
+    {
+      "id": "family_history_respiratory_illness",
+      "category": "family history",
+      "clinical": "Patient's grandfather died of lung cancer, was a smoker.",
+      "lay": "Think my grandpa died of lung cancer, actually he was a pretty big smoker too though.",
+      "source_quote": "Think my grandpa died of lung cancer, actually he was a pretty big smoker too though."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

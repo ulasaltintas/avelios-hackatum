@@ -1,0 +1,286 @@
+{
+  "case_id": "RES0214",
+  "source_transcript": "data/fareez/transcripts/RES0214.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "64 years",
+    "gender": "female",
+    "occupation": "digital marketing agent"
+  },
+  "opening_line": "I've had this terrible fever for the past three days.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever lasting for three days.",
+      "lay": "I've had this terrible fever for the past three days.",
+      "source_quote": "I've had this terrible fever for the past three days um and just before that I had a stuffy nose um and I had a sore throat, well I still do, um and it's just not going away, so I thought I should just come in and see if I have covid or what it is."
+    },
+    {
+      "id": "stuffy_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of stuffy nose before fever.",
+      "lay": "It started with a stuffy nose.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "fever_progression",
+      "category": "presenting complaint",
+      "clinical": "Fever progressed from initial stuffy nose.",
+      "lay": "That kinda progressed to a fever.",
+      "source_quote": "Yes, that's right."
+    },
+    {
+      "id": "sore_throat_present",
+      "category": "presenting complaint",
+      "clinical": "Sore throat present.",
+      "lay": "I still have a sore throat.",
+      "source_quote": "I had a sore throat, well I still do."
+    },
+    {
+      "id": "muscle_ache_duration",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches lasting for two to three days.",
+      "lay": "I've just had some muscle ache for the past two three days.",
+      "source_quote": "Oh, actually um not in my joints, but I've just, there there has been some muscle ache."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, I haven't had any nausea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, I haven't had any vomiting.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_pain_elsewhere",
+      "category": "negatives",
+      "clinical": "No pain reported elsewhere in the body.",
+      "lay": "No, I don't have any pain anywhere else.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_neck_stiffness",
+      "category": "negatives",
+      "clinical": "No neck stiffness reported.",
+      "lay": "No, I don't have neck stiffness.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, I don't have any headaches.",
+      "source_quote": "Um no, no headaches."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No cough.",
+      "source_quote": "No cough."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No, I don't have any abdominal pain.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported.",
+      "lay": "No, I don't have any pain in my joints.",
+      "source_quote": "Oh, actually um not in my joints."
+    },
+    {
+      "id": "eating_and_drinking",
+      "category": "presenting complaint",
+      "clinical": "Able to eat and drink during illness.",
+      "lay": "Yes, I've been able to eat and drink.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "no_swelling_neck",
+      "category": "negatives",
+      "clinical": "No swelling around the neck reported.",
+      "lay": "No, it doesn't feel swollen.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No, no changes to my bowel movements.",
+      "source_quote": "Uh no, no."
+    },
+    {
+      "id": "gallbladder_surgery",
+      "category": "past medical history",
+      "clinical": "Gallbladder removed five years ago.",
+      "lay": "I had my gallbladder taken out five years ago.",
+      "source_quote": "I had my gallbladder taken out five years ago."
+    },
+    {
+      "id": "pre_diabetic",
+      "category": "past medical history",
+      "clinical": "Patient is pre-diabetic.",
+      "lay": "I'm pre-diabetic, so I've been checking my glucose levels.",
+      "source_quote": "I'm pre diabetic, so I've been checking my glucose levels."
+    },
+    {
+      "id": "no_high_blood_pressure",
+      "category": "negatives",
+      "clinical": "No history of high blood pressure.",
+      "lay": "No, I don't have high blood pressure.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_cholesterol_issues",
+      "category": "negatives",
+      "clinical": "No history of cholesterol issues.",
+      "lay": "No, I don't have cholesterol issues.",
+      "source_quote": "No."
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to penicillin causing rash.",
+      "lay": "I get a rash when I take penicillin.",
+      "source_quote": "Um I get a rash."
+    },
+    {
+      "id": "no_trouble_breathing",
+      "category": "negatives",
+      "clinical": "No trouble breathing reported.",
+      "lay": "No, I don't have trouble breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "multivitamins_medication",
+      "category": "medication",
+      "clinical": "Patient takes multivitamins.",
+      "lay": "I just take multivitamins.",
+      "source_quote": "Um I'm, I just take multivitamins, that's it though."
+    },
+    {
+      "id": "living_with_husband",
+      "category": "social history",
+      "clinical": "Lives with husband in London.",
+      "lay": "I live with my husband in London.",
+      "source_quote": "Um yes, that's right."
+    },
+    {
+      "id": "work_from_home",
+      "category": "social history",
+      "clinical": "Works from home as a digital marketing agent.",
+      "lay": "I work from home as a digital marketing agent.",
+      "source_quote": "So I work from home as a digital marketing agent."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No."
+    },
+    {
+      "id": "occasional_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally.",
+      "lay": "I drink once in a while.",
+      "source_quote": "Uh I drink once once in a while."
+    },
+    {
+      "id": "one_or_two_glasses",
+      "category": "social history",
+      "clinical": "Drinks one or two glasses of wine when consuming alcohol.",
+      "lay": "I have about one or two glasses of wine.",
+      "source_quote": "Um about one or two glasses of wine."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No regular use of recreational drugs reported.",
+      "lay": "No, I don't use recreational drugs regularly.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "tried_marijuana",
+      "category": "social history",
+      "clinical": "Tried marijuana edibles but not regularly.",
+      "lay": "I've tried marijuana before, just like edibles, but not regularly.",
+      "source_quote": "I've tried marijuana before, just like edibles, but not, not regularly."
+    },
+    {
+      "id": "no_iv_drugs",
+      "category": "negatives",
+      "clinical": "No history of IV drug use.",
+      "lay": "No, I've never used IV drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "last_menstrual_period",
+      "category": "past medical history",
+      "clinical": "Last menstrual period was a year ago.",
+      "lay": "It was a year ago.",
+      "source_quote": "It was um a year ago."
+    },
+    {
+      "id": "recent_hiking",
+      "category": "social history",
+      "clinical": "Went hiking last weekend.",
+      "lay": "I went hiking last weekend.",
+      "source_quote": "I did go hiking um last weekend."
+    },
+    {
+      "id": "husband_symptoms",
+      "category": "family history",
+      "clinical": "Husband has similar symptoms for the past week.",
+      "lay": "My husband has also been experiencing similar symptoms for the past week.",
+      "source_quote": "Um my husband has also been experiencing similar symptoms for the past week."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside the province reported.",
+      "lay": "No, I haven't traveled outside the province recently.",
+      "source_quote": "No, I did go hiking um last weekend, um and it was about 2 hours away, um there were some people on the hiking trail that I passed by, but um other than that, no travel outside the province."
+    },
+    {
+      "id": "no_covid_swabs",
+      "category": "negatives",
+      "clinical": "No recent COVID swabs reported.",
+      "lay": "No, I haven't had any covid swabs recently.",
+      "source_quote": "No."
+    },
+    {
+      "id": "self_isolating",
+      "category": "social history",
+      "clinical": "Patient has been self-isolating with husband.",
+      "lay": "Yeah, just me and my husband at home.",
+      "source_quote": "Uh yeah, just me and my husband at home."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "case_id": "RES0076",
+  "source_transcript": "data/fareez/transcripts/RES0076.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "lung cancer",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "69 years",
+    "gender": "male",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've had this cough ongoing for a couple of months now, and recently I've started to notice some blood.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting six months.",
+      "lay": "I've had this cough ongoing for a couple of months now.",
+      "source_quote": "I've had this cough ongoing for a couple of months now, uhm, and recently I've started to notice some blood."
+    },
+    {
+      "id": "cough_type",
+      "category": "presenting complaint",
+      "clinical": "Dry cough with occasional blood.",
+      "lay": "It's usually a dry cough, but recently I've been bringing up a little bit of blood.",
+      "source_quote": "It's usually a dry cough, but recently I've been bringing up a little bit of blood."
+    },
+    {
+      "id": "blood_in_cough",
+      "category": "presenting complaint",
+      "clinical": "Coughing up blood, approximately two to three teaspoons daily.",
+      "lay": "I would say, maybe two or three teaspoons.",
+      "source_quote": "I would say, maybe two or three teaspoons."
+    },
+    {
+      "id": "cough_constant",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant throughout the day.",
+      "lay": "It's kind of like, constant throughout the day.",
+      "source_quote": "It's kind of like, constant throughout the day."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Ongoing shortness of breath for several years, worsened recently.",
+      "lay": "I have had difficulties breathing as well.",
+      "source_quote": "I have had difficulties breathing as well."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath has been ongoing for several years.",
+      "lay": "That's been an ongoing problem for the last several years now.",
+      "source_quote": "That's been an ongoing problem for the last several years now."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Intermittent nausea for the last two months.",
+      "lay": "I have been a bit more nauseous recently.",
+      "source_quote": "I have been a bit more nauseous recently, but I haven't had any vomiting."
+    },
+    {
+      "id": "nausea_duration",
+      "category": "presenting complaint",
+      "clinical": "Nausea has been present for the last two months.",
+      "lay": "I've had that problem for the last two months or so.",
+      "source_quote": "I've had that problem for the last two months or so."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue over the last couple of months.",
+      "lay": "Yeah, a little bit more tired recently, yeah.",
+      "source_quote": "Yeah, a little bit more tired recently, yeah."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of 10 to 15 pounds over the last two months.",
+      "lay": "I've lost some weight over the last few months.",
+      "source_quote": "I've lost some weight over the last few months."
+    },
+    {
+      "id": "weight_loss_amount",
+      "category": "presenting complaint",
+      "clinical": "Weight loss estimated at 10 to 15 pounds.",
+      "lay": "Maybe ten to fifteen pounds.",
+      "source_quote": "Maybe ten to fifteen pounds."
+    },
+    {
+      "id": "weight_current",
+      "category": "presenting complaint",
+      "clinical": "Current weight is approximately 160 pounds.",
+      "lay": "I think now I weigh about one hundred and sixty pounds.",
+      "source_quote": "I think now I weigh about one hundred and sixty pounds."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Current smoker, half a pack per day, history of heavy smoking.",
+      "lay": "I smoke about a half a pack per day now.",
+      "source_quote": "I smoke about a half a pack per day now."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smoked for approximately 40 years, started at age 15.",
+      "lay": "I started smoking when I was probably fifteen.",
+      "source_quote": "I started smoking when I was probably fifteen."
+    },
+    {
+      "id": "smoking_attempts_to_quit",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Has attempted to quit smoking using patches and gum.",
+      "lay": "I've tried nicotine patches and gum, but that's it.",
+      "source_quote": "I've tried nicotine patches and gum, but that's it."
+    },
+    {
+      "id": "allergy_sulfa",
+      "category": "allergies",
+      "clinical": "Allergic to sulfa, causing a rash.",
+      "lay": "I think sulfa, but that's it.",
+      "source_quote": "I think sulfa, but that's it."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of cataract surgery.",
+      "lay": "I had a cataract surgery, but that's about it.",
+      "source_quote": "I had a cataract surgery, but that's about it."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in great uncle.",
+      "lay": "I think my great uncle had lung cancer.",
+      "source_quote": "I think my great uncle had lung cancer."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Family history of type 2 diabetes in mother.",
+      "lay": "My mom had type 2 diabetes, but that's it.",
+      "source_quote": "my mom had type 2 diabetes, but that's it."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, no chest pain.",
+      "source_quote": "No, no chest pain."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting episodes reported.",
+      "lay": "Nothing like that.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel outside of the country.",
+      "lay": "No, I've been at home.",
+      "source_quote": "No, I've been at home."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, no fevers or chills, and I haven't had any headaches either.",
+      "source_quote": "No, no fevers or chills, and I haven't had any headaches either."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_blood_in_stools",
+      "category": "negatives",
+      "clinical": "No blood in stools reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in extremities reported.",
+      "lay": "No swelling.",
+      "source_quote": "No swelling."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, one or two beers on weekends.",
+      "lay": "Well I'll have one or two beers on the weekend.",
+      "source_quote": "Well I'll have one or two beers on the weekend."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

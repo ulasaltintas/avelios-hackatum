@@ -1,0 +1,280 @@
+{
+  "case_id": "MSK0039",
+  "source_transcript": "data/fareez/transcripts/MSK0039.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "tibial fracture",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "35 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I think I broke my leg or something.",
+  "facts": [
+    {
+      "id": "leg_injury_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute injury to the leg.",
+      "lay": "I think I broke my leg or something.",
+      "source_quote": "I think I broke my leg or something."
+    },
+    {
+      "id": "leg_injury_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of injury is 1 hour.",
+      "lay": "Just like an hour ago.",
+      "source_quote": "Just uh I would say like an hour ago."
+    },
+    {
+      "id": "leg_injury_mechanism",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred during a dance class due to slipping and twisting of the leg.",
+      "lay": "My foot slipped and got caught in my dress and I fell down and twisted my leg.",
+      "source_quote": "my foot uh slipped right onto, it got caught in my dress and it just kind of slipped and I I felt right on my, my leg kind of twisted and I fell down."
+    },
+    {
+      "id": "leg_injury_weight_bearing",
+      "category": "presenting complaint",
+      "clinical": "Patient is unable to bear weight on the injured leg.",
+      "lay": "No, not really. I had to come in the ambulance.",
+      "source_quote": "No, not really. I I had to come in the ambulance."
+    },
+    {
+      "id": "leg_injury_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the middle part of the lower leg.",
+      "lay": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg.",
+      "source_quote": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg."
+    },
+    {
+      "id": "leg_injury_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as sharp and throbbing.",
+      "lay": "It's like sharp and throbbing.",
+      "source_quote": "It's like sharp and throbbing."
+    },
+    {
+      "id": "leg_injury_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 10 out of 10.",
+      "lay": "At 10 for sure.",
+      "source_quote": "At 10 for sure."
+    },
+    {
+      "id": "leg_injury_pain_progression",
+      "category": "presenting complaint",
+      "clinical": "Pain has remained the same since the injury.",
+      "lay": "It's the same, it's like I'm in as much pain as I was earlier.",
+      "source_quote": "I would say it's the same, it's like I'm in as much pain as I was earlier."
+    },
+    {
+      "id": "leg_injury_numbness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports numbness and tingling below the injury site.",
+      "lay": "I do feel some numbness, tingling just below where it happened.",
+      "source_quote": "I do feel some numbness, tingling just below where it happened."
+    },
+    {
+      "id": "no_other_pain",
+      "category": "negatives",
+      "clinical": "No pain reported elsewhere in the body.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, no headaches.",
+      "source_quote": "No, no headaches."
+    },
+    {
+      "id": "no_fainting_or_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_or_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes to skin, hair, or nails reported.",
+      "lay": "No, nothing that I've noticed.",
+      "source_quote": "No, nothing that I've noticed."
+    },
+    {
+      "id": "no_changes_in_senses",
+      "category": "negatives",
+      "clinical": "No changes to vision, hearing, smell, or taste reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No coughing, shortness of breath, or wheezing reported.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements reported.",
+      "lay": "Uh no, not that I've noticed.",
+      "source_quote": "Uh no, not that I've noticed."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_changes",
+      "category": "negatives",
+      "clinical": "No changes to urinary habits reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "past medical history",
+      "clinical": "Patient does not take any medications regularly.",
+      "lay": "I don't take any medications regularly.",
+      "source_quote": "I um don't take any medications regularly."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "past medical history",
+      "clinical": "Patient has no known medical conditions.",
+      "lay": "I don't have any medical conditions.",
+      "source_quote": "I don't have any medical conditions."
+    },
+    {
+      "id": "no_previous_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No previous hospitalizations or surgeries reported, except for pregnancies.",
+      "lay": "No, um just just for like my pregnancies.",
+      "source_quote": "No, um just just for like my pregnancies."
+    },
+    {
+      "id": "pregnancies",
+      "category": "past medical history",
+      "clinical": "Patient has had two pregnancies, both delivered vaginally.",
+      "lay": "I had two pregnancies, both of them delivered vaginally.",
+      "source_quote": "I had two pregnancies, both of them delivered vaginally."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "Yep.",
+      "source_quote": "Yep."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "family_history_osteoporosis",
+      "category": "family history",
+      "clinical": "Family history of osteoporosis in mother.",
+      "lay": "My mother has something called osteoporosis.",
+      "source_quote": "my mother has something called osteoporosis."
+    },
+    {
+      "id": "family_history_osteoporosis_diagnosis_age",
+      "category": "family history",
+      "clinical": "Mother diagnosed with osteoporosis in her fifties.",
+      "lay": "Probably in her fifties.",
+      "source_quote": "Probably in her fifties."
+    },
+    {
+      "id": "no_family_history_lung_or_heart_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung or heart conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_history_autoimmune_conditions",
+      "category": "family history",
+      "clinical": "No family history of autoimmune conditions reported.",
+      "lay": "Uh no, not that I know of.",
+      "source_quote": "Uh no, not that I know of."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of ovarian cancer in aunt.",
+      "lay": "I think one of my aunts has uh ovarian cancer.",
+      "source_quote": "I think one of my aunts has uh ovarian cancer."
+    },
+    {
+      "id": "family_history_cancer_diagnosis_age",
+      "category": "family history",
+      "clinical": "Aunt diagnosed with ovarian cancer in her sixties.",
+      "lay": "Like pretty uh recently, so probably like in her sixties.",
+      "source_quote": "like pretty uh recently, so probably like in her sixties."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

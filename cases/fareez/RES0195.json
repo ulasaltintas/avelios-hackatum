@@ -1,0 +1,323 @@
+{
+  "case_id": "RES0195",
+  "source_transcript": "data/fareez/transcripts/RES0195.txt",
+  "dropped_facts": [
+    "no_joint_pain"
+  ],
+  "speaker": "patient",
+  "diagnosis": "sarcoidosis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "45 years",
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've noticed that I get short of breath sometimes.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "It started a couple months ago.",
+      "source_quote": "Ah it started a couple months ago like 2, 3 months ago."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath symptoms.",
+      "lay": "That's been on and off for the past two months as well.",
+      "source_quote": "That's been on and off for the past two months as well."
+    },
+    {
+      "id": "eye_irritation_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of eye irritation.",
+      "lay": "That started a month ago as well.",
+      "source_quote": "That started a month ago as well."
+    },
+    {
+      "id": "eye_irritation_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms of eye irritation.",
+      "lay": "My eyes do look a little bit red and sometimes things will look a little bit blurry when they're far away.",
+      "source_quote": "Yeah, my eyes do look a little bit red and. I don't know if my vision changed a lot, but sometimes things will look a little bit blurry when they're far away."
+    },
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of rash.",
+      "lay": "The rashes started like a month back.",
+      "source_quote": "The rashes started like a month back, but it looks worse now."
+    },
+    {
+      "id": "rash_location",
+      "category": "presenting complaint",
+      "clinical": "Location of rash.",
+      "lay": "It's just below my knees like on my shins.",
+      "source_quote": "It's just below my knees like on my shins."
+    },
+    {
+      "id": "rash_character",
+      "category": "presenting complaint",
+      "clinical": "Character of rash.",
+      "lay": "It's red or like a dark pink.",
+      "source_quote": "It's red or like a dark pink um."
+    },
+    {
+      "id": "rash_size",
+      "category": "presenting complaint",
+      "clinical": "Size of rash.",
+      "lay": "The one on my right side is a little bit bigger. It's about I'd say maybe like 10 centimeters in diameter.",
+      "source_quote": "The one on my right side is a little bit bigger. It's about I'd say maybe like 10 centimeters and diameter."
+    },
+    {
+      "id": "rash_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms associated with rash.",
+      "lay": "It's um painful, yeah.",
+      "source_quote": "It's um painful, yeah."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's a pretty dry cough.",
+      "source_quote": "It's a pretty dry cough."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough symptoms.",
+      "lay": "Yes, this also started like a few months ago.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "cough_constancy",
+      "category": "presenting complaint",
+      "clinical": "Constancy of cough.",
+      "lay": "It feels more constant now, but at first it just came in and went.",
+      "source_quote": "It feels more constant now, but at first it it just came in. Yeah, it came in went."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_pain",
+      "category": "negatives",
+      "clinical": "No muscle pain reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Sometimes the shortness of breath.",
+      "source_quote": "Sometimes the shortness of breath."
+    },
+    {
+      "id": "chest_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Description of chest discomfort.",
+      "lay": "It just feels like a discomfort.",
+      "source_quote": "Ah it just feels like a discomfort."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "Uh. No.",
+      "source_quote": "Uh. No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_urinary_changes",
+      "category": "negatives",
+      "clinical": "No changes in urinary pattern reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss reported.",
+      "lay": "I have had some weight loss over the past um six months. I've lost about 15 pounds.",
+      "source_quote": "Now that you mention it, I have had some weight loss over the past um six months. I've lost about 15 pounds."
+    },
+    {
+      "id": "no_appetite_change",
+      "category": "negatives",
+      "clinical": "No change in appetite reported.",
+      "lay": "Yeah, I've been eating the same.",
+      "source_quote": "Yeah, I've been eating the same."
+    },
+    {
+      "id": "no_exposure_to_fumes",
+      "category": "negatives",
+      "clinical": "No exposure to fumes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications reported.",
+      "lay": "Um nope.",
+      "source_quote": "Um nope."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "c_section_history",
+      "category": "past medical history",
+      "clinical": "History of C-section.",
+      "lay": "I had a C-section for my second child.",
+      "source_quote": "Uh I had a C-section for my second child."
+    },
+    {
+      "id": "no_complications",
+      "category": "negatives",
+      "clinical": "No complications from C-section reported.",
+      "lay": "No, it was it was a pretty standard.",
+      "source_quote": "No, it was it was a pretty standard."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions reported.",
+      "lay": "Um no lung or heart conditions.",
+      "source_quote": "Um no lung or heart conditions."
+    },
+    {
+      "id": "family_autoimmune_conditions",
+      "category": "family history",
+      "clinical": "Family history of autoimmune conditions.",
+      "lay": "There are some autoimmune conditions in my family though.",
+      "source_quote": "Um no lung or heart conditions. There are some autoimmune conditions in my family though."
+    },
+    {
+      "id": "autoimmune_conditions_list",
+      "category": "family history",
+      "clinical": "List of autoimmune conditions in family.",
+      "lay": "There is rheumatoid arthritis, lupus, and type one diabetes.",
+      "source_quote": "Uh, there is rheumatoid arthritis um . There is um uh lupus. Like type one diabetes."
+    },
+    {
+      "id": "family_history_relatives",
+      "category": "family history",
+      "clinical": "Family history of autoimmune conditions in direct relatives.",
+      "lay": "Yes, my parents.",
+      "source_quote": "Yes, my parents."
+    },
+    {
+      "id": "work_from_home",
+      "category": "social history",
+      "clinical": "Current occupation.",
+      "lay": "I work from home. Yeah, I teach online.",
+      "source_quote": "I work from home. Yeah, I teach I teach online."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "We live in a house. I live with my husband and two children.",
+      "source_quote": "We live in a house. I live with my husband and two children."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "No smoking reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol use reported.",
+      "lay": "I drink once in awhile like I'll have a glass of wine on Fridays.",
+      "source_quote": "I drink once in awhile like I'll have a glass of wine on Fridays."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

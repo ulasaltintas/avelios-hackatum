@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0165",
+  "source_transcript": "data/fareez/transcripts/RES0165.txt",
+  "dropped_facts": [
+    "cough_onset",
+    "runny_nose_onset",
+    "runny_nose_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "47 years",
+    "gender": "null",
+    "occupation": "custodian"
+  },
+  "opening_line": "I've had a cough and a sore throat for the past two days.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "I've had a sore throat for the past two days.",
+      "source_quote": "I've had a sore throat for the past two days."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough symptoms.",
+      "lay": "I developed the cough about a day ago.",
+      "source_quote": "I developed the cough, like about a day ago, a day and a half."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "Absence of hemoptysis.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "symptoms_constancy",
+      "category": "presenting complaint",
+      "clinical": "Constancy of symptoms.",
+      "lay": "They're not constant. They kind of come and go.",
+      "source_quote": "They're not constant. They kind of come and go."
+    },
+    {
+      "id": "symptoms_randomness",
+      "category": "presenting complaint",
+      "clinical": "Random occurrence of symptoms.",
+      "lay": "It's pretty random.",
+      "source_quote": "It's pretty random."
+    },
+    {
+      "id": "symptoms_worsening",
+      "category": "presenting complaint",
+      "clinical": "Worsening of symptoms.",
+      "lay": "Maybe a little worse.",
+      "source_quote": "Maybe a little worse."
+    },
+    {
+      "id": "no_recent_exposure",
+      "category": "negatives",
+      "clinical": "Absence of recent exposure to sick individuals.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_medications_tried",
+      "category": "negatives",
+      "clinical": "No over-the-counter medications tried.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Absence of dizziness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of sore throat.",
+      "lay": "It's just irritation in my throat.",
+      "source_quote": "It's just irritation in my throat."
+    },
+    {
+      "id": "no_hoarseness",
+      "category": "negatives",
+      "clinical": "Absence of hoarseness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_travel_recently",
+      "category": "negatives",
+      "clinical": "No recent travel outside the province.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea and vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "Absence of fever and chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "mild_fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of mild fatigue.",
+      "lay": "Maybe a little bit. It's not too bad.",
+      "source_quote": "Maybe a little bit. It's not too bad."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Presence of muscle aches.",
+      "lay": "Yeah, a little bit.",
+      "source_quote": "Yeah, little bit."
+    },
+    {
+      "id": "muscle_aches_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of muscle aches.",
+      "lay": "Maybe two days ago?",
+      "source_quote": "Maybe two days ago?"
+    },
+    {
+      "id": "muscle_aches_location",
+      "category": "presenting complaint",
+      "clinical": "Location of muscle aches.",
+      "lay": "It's all over.",
+      "source_quote": "It's all over."
+    },
+    {
+      "id": "no_changes_bowel_movement",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_appetite",
+      "category": "negatives",
+      "clinical": "No changes in appetite.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_significant_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions.",
+      "lay": "I'm pretty healthy.",
+      "source_quote": "I'm pretty healthy."
+    },
+    {
+      "id": "no_medication_allergies",
+      "category": "negatives",
+      "clinical": "No medication allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_environmental_allergies",
+      "category": "negatives",
+      "clinical": "No environmental allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "negatives",
+      "clinical": "No current medications.",
+      "lay": "I'm not, no.",
+      "source_quote": "I'm not, no."
+    },
+    {
+      "id": "no_past_hospitalizations",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure.",
+      "lay": "Just high blood pressure. My mom has it.",
+      "source_quote": "Just high blood pressure. My mom has it."
+    },
+    {
+      "id": "working_status",
+      "category": "social history",
+      "clinical": "Current working status.",
+      "lay": "I was working before the symptoms started.",
+      "source_quote": "I was working before the symptoms started."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Living situation.",
+      "lay": "I live alone.",
+      "source_quote": "I live alone."
+    },
+    {
+      "id": "living_apartment",
+      "category": "social history",
+      "clinical": "Type of residence.",
+      "lay": "Apartment.",
+      "source_quote": "Apartment."
+    },
+    {
+      "id": "no_new_exposures_home",
+      "category": "negatives",
+      "clinical": "No new exposures in the home.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No current smoking habits.",
+      "lay": "I used to, I don't anymore.",
+      "source_quote": "I used to, I don't anymore."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption habits.",
+      "lay": "Maybe one glass of wine at night.",
+      "source_quote": "Um, once once a day, maybe one class of wine at night."
+    },
+    {
+      "id": "no_questions_or_concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "No questions or concerns from the patient.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

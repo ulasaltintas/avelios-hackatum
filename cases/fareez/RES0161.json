@@ -1,0 +1,246 @@
+{
+  "case_id": "RES0161",
+  "source_transcript": "data/fareez/transcripts/RES0161.txt",
+  "dropped_facts": [
+    "high_blood_pressure"
+  ],
+  "speaker": "patient",
+  "diagnosis": "acute rhinosinusitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "63 years",
+    "gender": "male",
+    "occupation": "accounting clerk"
+  },
+  "opening_line": "I've been having congestion around my nose and face.",
+  "facts": [
+    {
+      "id": "congestion_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of nasal and facial congestion.",
+      "lay": "It just started around 5 days ago.",
+      "source_quote": "it's just something that just started an around 5 days ago."
+    },
+    {
+      "id": "congestion_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of nasal and facial congestion.",
+      "lay": "It's been getting worse.",
+      "source_quote": "it's just something that just started an around 5 days ago. And it's been getting worse."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headaches.",
+      "lay": "I started getting these headaches just two days ago.",
+      "source_quote": "I started getting these headaches just two days ago."
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Location of headaches.",
+      "lay": "It's mainly over the cheeks and then it goes just above the nose.",
+      "source_quote": "it's kind of mainly over the cheeks and then it goes and just above the nose."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headaches.",
+      "lay": "It's more than a headache.",
+      "source_quote": "it's more than a headache."
+    },
+    {
+      "id": "runny_nose_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of runny nose.",
+      "lay": "I sometimes get a runny nose though like every now and then.",
+      "source_quote": "I do sometimes get a runny nose though like every every now and then."
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose.",
+      "lay": "I probably had like, it's usually in the morning I sometimes get a runny nose.",
+      "source_quote": "I probably had like, it's usually in the morning I sometimes get a runny nose."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge.",
+      "lay": "It's kind of like almost like a yellowish discharge.",
+      "source_quote": "it's kind of like almost like a yellowish discharge."
+    },
+    {
+      "id": "ear_pressure",
+      "category": "presenting complaint",
+      "clinical": "Feeling of fullness and pressure in the ears.",
+      "lay": "I feel like a fullness and pressure going into my ears as well.",
+      "source_quote": "I also like I. I do also feel like a fullness and pressure going into my ears as well."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I didn't get a temperature but I don't know if I had a fever or not.",
+      "source_quote": "I didn't get a temperature but I don't know if I had a fever or not."
+    },
+    {
+      "id": "breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties breathing.",
+      "lay": "No, I don't.",
+      "source_quote": "Uhm no, I I don't, no."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Feeling of tiredness.",
+      "lay": "I have been feeling a bit tired over the last few days.",
+      "source_quote": "I have been feeling a bit tired over the last few days."
+    },
+    {
+      "id": "contact_with_sick_person",
+      "category": "social history",
+      "clinical": "Contact with a sick person.",
+      "lay": "My daughter actually had a sore throat last week.",
+      "source_quote": "my my daughter actually had a sore throat, just a, her last week."
+    },
+    {
+      "id": "daughter_covid_test",
+      "category": "negatives",
+      "clinical": "Daughter's COVID test was negative.",
+      "lay": "She did have a COVID test done, that was negative.",
+      "source_quote": "Oh yeah, she she did have a COVID test done, that was negative."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I just have a high cholesterol.",
+      "source_quote": "Uh, I just have a high cholesterol."
+    },
+    {
+      "id": "medication_blood_pressure",
+      "category": "medication",
+      "clinical": "Medication for high blood pressure.",
+      "lay": "I take a thiazide diuretic for blood pressure.",
+      "source_quote": "it's like a thiazide diuretic for blood pressure."
+    },
+    {
+      "id": "medication_cholesterol",
+      "category": "medication",
+      "clinical": "Medication for high cholesterol.",
+      "lay": "I take Atorvastatin for cholesterol.",
+      "source_quote": "just Atorvastatin for cholesterol."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Uh, no, no allergies.",
+      "source_quote": "Uh, no, no allergies."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Family history of heart conditions.",
+      "lay": "Both my dad and uncle have had heart attacks in their 50s.",
+      "source_quote": "both my dad and uncle have had heart attacks in their 50s."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of cancer.",
+      "lay": "We also have cancer on my mother's side.",
+      "source_quote": "we also have cancer on my mothers side."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Living arrangements.",
+      "lay": "I live with my two daughters and my wife.",
+      "source_quote": "I live with my two daughters and my wife."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Current smoking status.",
+      "lay": "I do smoke but I've cut down significantly in the past few years.",
+      "source_quote": "I do smoke but I've cut down significantly in the past few years."
+    },
+    {
+      "id": "smoking_frequency",
+      "category": "social history",
+      "clinical": "Frequency of smoking.",
+      "lay": "I currently only smoke probably two or three cigarettes a day.",
+      "source_quote": "I currently only smoke, uh, probably two or three cigarettes a day."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "History of smoking.",
+      "lay": "I was smoking like almost a pack a day a few years back.",
+      "source_quote": "I was, I was smoking like almost a pack a day a few years back."
+    },
+    {
+      "id": "smoking_intent",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Intent to reduce smoking further.",
+      "lay": "That's the plan. If I can do that, hopefully by the end of this year, that would be great.",
+      "source_quote": "that's that's the plan. If I can do that, hopefully by the end of this year, that would be great."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recreational_drugs_use",
+      "category": "negatives",
+      "clinical": "No recreational drug use.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption frequency.",
+      "lay": "I probably just have a couple of beers on the weekends.",
+      "source_quote": "Alcohol, just, uh, probably just on the weekends or have a couple of beers."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "case_id": "RES0159",
+  "source_transcript": "data/fareez/transcripts/RES0159.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "chronic obstructive pulmonary disease",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "68 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having this cough for the last five to six months.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting for several months.",
+      "lay": "I've been having this cough for the last five to six months.",
+      "source_quote": "I've been having this cough uh for the last five to six months."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened over time.",
+      "lay": "It's getting worse.",
+      "source_quote": "Um yeah it it's, both the shortness of breath and the cough are getting worse."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath lasting for one month.",
+      "lay": "I've been becoming more short of breath over the last month.",
+      "source_quote": "I've also been becoming more short of breath, so I just wanted to come and check if I need to do anything."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with exertion.",
+      "lay": "It's definitely worse when I'm exerting myself.",
+      "source_quote": "Um, yeah, it's definitely worse."
+    },
+    {
+      "id": "shortness_of_breath_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath experienced even at rest.",
+      "lay": "Even when I'm resting, I feel like I have to take in much deeper breaths.",
+      "source_quote": "I feel like I have to um take in like much deeper breaths."
+    },
+    {
+      "id": "chest_discomfort_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest discomfort associated with deep breaths lasting for a couple of weeks.",
+      "lay": "I've been having some discomfort and pain when taking those deep breaths now too.",
+      "source_quote": "I've been having some even some discomfort and pain when taking those deep breaths now too."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is primarily dry.",
+      "lay": "It's mainly just a dry cough.",
+      "source_quote": "Um it's mainly just a like a like a dry cough."
+    },
+    {
+      "id": "night_sweats_duration",
+      "category": "presenting complaint",
+      "clinical": "Night sweats occurring once or twice a week for the last month.",
+      "lay": "I've been getting night sweats for the last couple weeks to maybe even a month.",
+      "source_quote": "I have been getting night sweats um for the last couple weeks to maybe even a month."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Unintentional weight loss of 15 pounds over two months.",
+      "lay": "I've probably lost 15 pounds in the last two months.",
+      "source_quote": "Yeah, now that you mention it, I probably lost 15 pounds in the last two months."
+    },
+    {
+      "id": "muscle_aches_duration",
+      "category": "past medical history",
+      "clinical": "Chronic muscle aches for five years due to osteoarthritis.",
+      "lay": "I've probably felt like that for the last five years, um so I have uh osteoarthritis.",
+      "source_quote": "Yeah, but I've probably felt like that for the last five years, um so I have uh osteoarthritis."
+    },
+    {
+      "id": "osteoarthritis",
+      "category": "past medical history",
+      "clinical": "Diagnosed with osteoarthritis.",
+      "lay": "I have osteoarthritis.",
+      "source_quote": "Um, so I have osteoarthritis."
+    },
+    {
+      "id": "bph",
+      "category": "past medical history",
+      "clinical": "Diagnosed with benign prostatic hyperplasia (BPH).",
+      "lay": "I also have this condition with my prostate, uh BPH.",
+      "source_quote": "I also have um this condition with my prostate, uh BPH."
+    },
+    {
+      "id": "lisinopril",
+      "category": "medication",
+      "clinical": "Taking Lisinopril for blood pressure.",
+      "lay": "I take this medication called uh Lisinopril.",
+      "source_quote": "Um I take um this medication called uh Lisinopril."
+    },
+    {
+      "id": "advil",
+      "category": "medication",
+      "clinical": "Taking Advil for pain management.",
+      "lay": "I do take uh just pain medications like Advil.",
+      "source_quote": "Um I do take uh just pain medications like Advil."
+    },
+    {
+      "id": "tamsulosin",
+      "category": "medication",
+      "clinical": "Taking Tamsulosin for BPH.",
+      "lay": "I'm taking uh this medication called Tamsulosin.",
+      "source_quote": "So I'm taking uh this medication called Tamsulosin."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications or otherwise.",
+      "lay": "I don't know of any allergies.",
+      "source_quote": "Uh mot that I know of, no."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had any fevers.",
+      "source_quote": "Um not fevers."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "I haven't had any chills.",
+      "source_quote": "Um not fevers, but I I have been getting night sweats."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "I haven't noticed any abdominal pain.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "Um no, nothing like that."
+    },
+    {
+      "id": "no_falls",
+      "category": "negatives",
+      "clinical": "No falls reported.",
+      "lay": "I haven't had any falls.",
+      "source_quote": "No, no, I've been lucky."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion reported.",
+      "lay": "No, I haven't had any confusion.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_loss_of_consciousness",
+      "category": "negatives",
+      "clinical": "No loss of consciousness reported.",
+      "lay": "Not that I know of, no.",
+      "source_quote": "Not that I know of, no."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Lives alone but has support from children nearby.",
+      "lay": "I live alone right now in my apartment but I have pretty good support from my kids.",
+      "source_quote": "I live alone right now in my apartment I, um but I have pretty good support from my kids."
+    },
+    {
+      "id": "independent",
+      "category": "social history",
+      "clinical": "Independent in self-care activities.",
+      "lay": "I'm fairly independent in those matters.",
+      "source_quote": "No, I'm I'm fairly independent in those matters."
+    },
+    {
+      "id": "no_smoking_history",
+      "category": "negatives",
+      "clinical": "No history of smoking cessation or lung conditions diagnosed.",
+      "lay": "No, I haven't been diagnosed with any lung conditions.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoked for approximately 55 years, currently one pack per day.",
+      "lay": "I've been smoking for my whole life, probably for almost 50 years or maybe even more.",
+      "source_quote": "Yeah, I've been smoking for my whole life."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

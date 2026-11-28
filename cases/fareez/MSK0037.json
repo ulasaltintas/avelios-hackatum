@@ -1,0 +1,355 @@
+{
+  "case_id": "MSK0037",
+  "source_transcript": "data/fareez/transcripts/MSK0037.txt",
+  "dropped_facts": [
+    "symptom_onset",
+    "pain_character",
+    "pain_aggravation",
+    "pain_severity",
+    "discomfort_on_palpation"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Dupuytren's contracture",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "25 years",
+    "gender": "male",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been experiencing some difficulties with my right hand.",
+  "facts": [
+    {
+      "id": "right_hand_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms affecting the right hand, specifically the 4th and 5th digits.",
+      "lay": "I've been experiencing some difficulties with my right hand, especially at the bases of the 4th and 5th digits.",
+      "source_quote": "I've been experiencing some difficulties with my right hand, especially at the bases of the 4th and 5th digits."
+    },
+    {
+      "id": "symptom_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been worsening over the last few months.",
+      "lay": "It's been getting worse.",
+      "source_quote": "It's been getting worse."
+    },
+    {
+      "id": "difficulty_extending_fingers",
+      "category": "presenting complaint",
+      "clinical": "Difficulty extending the 4th and 5th fingers.",
+      "lay": "I've been having trouble just kind of extending those two fingers.",
+      "source_quote": "I've been having trouble just kind of extending those two fingers."
+    },
+    {
+      "id": "nodules_on_fingers",
+      "category": "presenting complaint",
+      "clinical": "Presence of nodules at the bases of the 4th and 5th fingers.",
+      "lay": "I kind of see like this little bump at the base of those two fingers.",
+      "source_quote": "I kind of see like this little bump at the base of those two fingers."
+    },
+    {
+      "id": "catching_when_extending",
+      "category": "presenting complaint",
+      "clinical": "Catching sensation when trying to extend the fingers.",
+      "lay": "There's some catching when I'm trying to extend.",
+      "source_quote": "Yeah there's some like catching I would say if when I'm trying to extend."
+    },
+    {
+      "id": "no_radiation_of_pain",
+      "category": "negatives",
+      "clinical": "No radiation of pain into the hand or forearm.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_numbness_or_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling in the hand or upper extremity.",
+      "lay": "No numbness or tingling.",
+      "source_quote": "No numbness or tingling."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision, hearing, taste, or smell.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No cough, shortness of breath, or wheezing.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_or_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_diarrhea_or_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_changes_to_nails_or_hair",
+      "category": "negatives",
+      "clinical": "No changes to nails or hair reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_joint_pains_elsewhere",
+      "category": "negatives",
+      "clinical": "No muscle aches or joint pains reported elsewhere.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_memory_loss",
+      "category": "negatives",
+      "clinical": "No memory loss or confusion reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_appetite_loss_or_fatigue",
+      "category": "negatives",
+      "clinical": "No appetite loss or fatigue reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_history_high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol, currently on statin medication.",
+      "lay": "They say I have like some high cholesterol. I'm taking this medication like a statin.",
+      "source_quote": "They say I have like some high cholesterol. I'm taking this medication like a statin."
+    },
+    {
+      "id": "current_medication_statin",
+      "category": "medication",
+      "clinical": "Currently taking a statin medication.",
+      "lay": "It's just a statin.",
+      "source_quote": "It's just a statin."
+    },
+    {
+      "id": "past_medical_history_acl_repair",
+      "category": "past medical history",
+      "clinical": "History of ACL repair surgery at age 18.",
+      "lay": "I did a have a ACL repair just when I was probably 18.",
+      "source_quote": "I did a have a ACL repair just when I was probably 18."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies reported.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yep.",
+      "source_quote": "Yep."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife in a small apartment.",
+      "lay": "I just lived with my wife, we live in small apartment.",
+      "source_quote": "I just lived with my wife, we live in small apartment."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Currently employed as a construction worker for the last 10 years.",
+      "lay": "Yeah, just as a construction worker. Been doing that for the last probably 10 years.",
+      "source_quote": "Yeah, just as a construction worker. Been doing that for the last probably 10 years."
+    },
+    {
+      "id": "no_recent_illness_exposure",
+      "category": "negatives",
+      "clinical": "No recent exposure to illness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_puncture_wounds",
+      "category": "negatives",
+      "clinical": "No puncture wounds reported on hands.",
+      "lay": "Not any puncture wounds.",
+      "source_quote": "Not any puncture wounds."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes approximately one pack of cigarettes per day for the last 10 years.",
+      "lay": "Yeah, I smoke probably a pack a day for the last. I don't know like 10 years.",
+      "source_quote": "Yeah, I smoke probably a pack a day for the last. I don't know like 10 years."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Occasional marijuana use, a couple of times a month.",
+      "lay": "Not that much, probably just a couple times a month.",
+      "source_quote": "Not that much, probably just a couple times a month."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks alcohol, approximately one to three drinks per day.",
+      "lay": "Yeah, probably one or two, sometimes 3.",
+      "source_quote": "Yeah, probably one or two, sometimes 3."
+    },
+    {
+      "id": "no_recreational_drug_use",
+      "category": "negatives",
+      "clinical": "No use of recreational or IV drugs reported.",
+      "lay": "No, I haven't tried anything beyond weed.",
+      "source_quote": "No, I haven't tried anything beyond weed."
+    },
+    {
+      "id": "no_family_history_musculoskeletal_conditions",
+      "category": "family history",
+      "clinical": "No known family history of musculoskeletal or neurological conditions.",
+      "lay": "Not that I know.",
+      "source_quote": "Not that I know."
+    },
+    {
+      "id": "no_family_history_autoimmune_conditions",
+      "category": "family history",
+      "clinical": "No known family history of autoimmune conditions.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_family_history_dupuytrens_contracture",
+      "category": "family history",
+      "clinical": "No known family history of Dupuytren's contracture.",
+      "lay": "Uhm no, I haven't I haven't heard it now.",
+      "source_quote": "Uhm no, I haven't I haven't heard it now."
+    },
+    {
+      "id": "no_swelling_or_redness",
+      "category": "negatives",
+      "clinical": "No swelling or redness observed in the hand.",
+      "lay": "Not swelling, I just yeah just those nodules.",
+      "source_quote": "Not swelling, I just yeah just those nodules."
+    },
+    {
+      "id": "no_muscle_atrophy_or_deformities",
+      "category": "negatives",
+      "clinical": "No muscle atrophy or deformities observed in the hand.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "pain_with_passive_extension",
+      "category": "presenting complaint",
+      "clinical": "Increased pain reported with passive extension of the fingers.",
+      "lay": "I would say more painful than if I try to extend it myself.",
+      "source_quote": "I would say more painful than if I try to extend it myself."
+    },
+    {
+      "id": "no_crepitations",
+      "category": "negatives",
+      "clinical": "No crepitations or crackling noted in the hand.",
+      "lay": "No, not that I have noticed.",
+      "source_quote": "No, not that I have noticed."
+    },
+    {
+      "id": "no_wrist_or_elbow_issues",
+      "category": "negatives",
+      "clinical": "No issues reported with the wrist or elbow.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

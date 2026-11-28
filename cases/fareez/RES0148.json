@@ -1,0 +1,303 @@
+{
+  "case_id": "RES0148",
+  "source_transcript": "data/fareez/transcripts/RES0148.txt",
+  "dropped_facts": [
+    "smoking"
+  ],
+  "speaker": "patient",
+  "diagnosis": "upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "44 years",
+    "gender": "female",
+    "occupation": "stay at home"
+  },
+  "opening_line": "Hi, I've had a cough for the past three days and I also developed a fever.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "New cough onset",
+      "lay": "I've had a cough for the past three days.",
+      "source_quote": "I've had um I've had a cough for the past um three days"
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever onset",
+      "lay": "I also developed a fever.",
+      "source_quote": "I also developed a fever, um I think, so I checked it yesterday night, it was um 38."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever duration",
+      "lay": "I checked it yesterday night, it was um 38.",
+      "source_quote": "I checked it yesterday night, it was um 38."
+    },
+    {
+      "id": "fever_chills",
+      "category": "presenting complaint",
+      "clinical": "Chills associated with fever",
+      "lay": "I had the chills yesterday.",
+      "source_quote": "Yeah I did. Um I had the chills yesterday."
+    },
+    {
+      "id": "cough_improvement",
+      "category": "presenting complaint",
+      "clinical": "Cough improvement",
+      "lay": "It's gotten a little bit better, I'd say.",
+      "source_quote": "It's gotten a little bit better, I'd say."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough",
+      "lay": "It's a new cough.",
+      "source_quote": "It's a new cough."
+    },
+    {
+      "id": "sputum",
+      "category": "negatives",
+      "clinical": "No sputum production",
+      "lay": "I'm not bringing up any sputum.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis",
+      "lay": "I'm not bringing up any blood.",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath",
+      "lay": "I haven't had any shortness of breath.",
+      "source_quote": "Uhm no, I haven't."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Mild wheezing",
+      "lay": "I guess a little bit of wheezing.",
+      "source_quote": "Yeah, I guess a little bit."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain",
+      "lay": "I'm not having any chest pain.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness",
+      "lay": "I haven't had any eye redness.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose",
+      "lay": "I haven't had a runny nose.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat",
+      "lay": "I haven't had a sore throat.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea",
+      "lay": "I haven't had any nausea.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting",
+      "lay": "I haven't had any vomiting.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "loss_of_taste",
+      "category": "negatives",
+      "clinical": "No loss of taste",
+      "lay": "I haven't had a loss of taste.",
+      "source_quote": "No."
+    },
+    {
+      "id": "loss_of_smell",
+      "category": "negatives",
+      "clinical": "No loss of smell",
+      "lay": "I haven't had a loss of smell.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain",
+      "lay": "I haven't had any abdominal pains.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea",
+      "lay": "I haven't had any diarrhea.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems",
+      "lay": "I haven't had any urinary problems.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes",
+      "lay": "I haven't had any skin changes or rashes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Mild fatigue",
+      "lay": "I've been feeling a little bit tired.",
+      "source_quote": "Um a little bit."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Mild muscle aches",
+      "lay": "I've been feeling a little bit achy.",
+      "source_quote": "I guess a little bit. I have been feeling achy."
+    },
+    {
+      "id": "fibromyalgia",
+      "category": "past medical history",
+      "clinical": "Fibromyalgia diagnosis",
+      "lay": "I have fibromyalgia.",
+      "source_quote": "I have fibromyalgia."
+    },
+    {
+      "id": "schizophrenia",
+      "category": "past medical history",
+      "clinical": "Schizophrenia diagnosis",
+      "lay": "I also have schizophrenia.",
+      "source_quote": "I um also have schizophrenia."
+    },
+    {
+      "id": "medication_quetiapine",
+      "category": "medication",
+      "clinical": "Quetiapine prescribed",
+      "lay": "I take quetiapine.",
+      "source_quote": "I take um quetiapine."
+    },
+    {
+      "id": "medication_advil",
+      "category": "medication",
+      "clinical": "Advil for joint pain",
+      "lay": "I take Advil when my joint pains are really bad.",
+      "source_quote": "I just I take Advil um when my uh joint pains are really bad."
+    },
+    {
+      "id": "hospitalization",
+      "category": "past medical history",
+      "clinical": "Hospitalization in psych unit",
+      "lay": "I've been hospitalized in the psych unit for a couple of days, um two years ago.",
+      "source_quote": "I uh I've been hospitalized. I I was kept in the psych unit for a couple of days, um two years ago."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living with husband in an apartment",
+      "lay": "I'm living with my husband in an apartment.",
+      "source_quote": "I'm living with my um I'm living with my husband and uh we live in an apartment."
+    },
+    {
+      "id": "husband_sick",
+      "category": "social history",
+      "clinical": "Husband had illness last week",
+      "lay": "He was sick last week but he got better on his own.",
+      "source_quote": "he was sick last week but he got better on his own."
+    },
+    {
+      "id": "husband_symptoms",
+      "category": "social history",
+      "clinical": "Husband's symptoms different from patient's",
+      "lay": "His symptoms were kind of different, he just had a sore throat.",
+      "source_quote": "Um they were kind of different, I would say. He just had a um he had a sore throat."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Stay-at-home status",
+      "lay": "I'm a stay at home, I don't work.",
+      "source_quote": "I'm a I'm a stay at home, I just stay at home, I don't work."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel",
+      "lay": "I haven't traveled anywhere.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Smoking for 30 years",
+      "lay": "I've been smoking since I was 20 years old, so about 30 years ago.",
+      "source_quote": "I've been uh smoking since I was uh 20 years old, so about 30 years ago."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use",
+      "lay": "I drink sometimes with my friends maybe once a month or once in two three months.",
+      "source_quote": "I'll drink um sometimes with my friends maybe uh once a month or once in two three months."
+    },
+    {
+      "id": "alcohol_use_duration",
+      "category": "negatives",
+      "clinical": "No alcohol consumption in the past year",
+      "lay": "I haven't had anything to drink um since the past year.",
+      "source_quote": "I haven't had anything to drink um since the past year."
+    },
+    {
+      "id": "family_history",
+      "category": "negatives",
+      "clinical": "No family history of heart or lung conditions",
+      "lay": "I don't have a history of heart or lung conditions in the family.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

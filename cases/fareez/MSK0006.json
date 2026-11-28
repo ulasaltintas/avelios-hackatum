@@ -1,0 +1,363 @@
+{
+  "case_id": "MSK0006",
+  "source_transcript": "data/fareez/transcripts/MSK0006.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "sciatica",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "40 years",
+    "gender": "male",
+    "occupation": "truck driver"
+  },
+  "opening_line": "I've had this pain in the right buttock area.",
+  "facts": [
+    {
+      "id": "buttock_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right buttock area.",
+      "lay": "I've had this pain in the right buttock area.",
+      "source_quote": "I've had this, uh pain in the right buttock area, it's been really intense, and more recently I'm feeling it like radiate just down my right leg as well."
+    },
+    {
+      "id": "buttock_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has been ongoing for 2 days.",
+      "lay": "It's been going on for about 2 days.",
+      "source_quote": "it's it's gotten really intense in the last uh like 2 days."
+    },
+    {
+      "id": "buttock_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is sharp and burning.",
+      "lay": "It's kind of like a sharp pain in the buttock and it's kind of like burning down the leg.",
+      "source_quote": "kind of like a sharp pain in the in the buttock and um it it um it's kind of like burning uh down the leg."
+    },
+    {
+      "id": "buttock_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated 8 out of 10.",
+      "lay": "I would rate it an 8.",
+      "source_quote": "8."
+    },
+    {
+      "id": "buttock_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain radiates down the right leg.",
+      "lay": "I feel it just in the buttock and down the leg.",
+      "source_quote": "I feel it just uh just in the buttock and down the leg."
+    },
+    {
+      "id": "buttock_pain_persistent",
+      "category": "presenting complaint",
+      "clinical": "Pain is persistent and worsens with activity.",
+      "lay": "It's persistent, but it does get worse depending on what I'm doing.",
+      "source_quote": "it's uh persistent, it's it it does get worse though, depending on what what I'm doing."
+    },
+    {
+      "id": "buttock_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with walking, sitting, and movement.",
+      "lay": "It gets worse with walking, with sitting, really any kinds of movements.",
+      "source_quote": "it gets worse with walking, with sitting, um really any like any kinds of movements."
+    },
+    {
+      "id": "pain_medications",
+      "category": "medication",
+      "clinical": "Patient takes over-the-counter pain medications.",
+      "lay": "I'm just taking some pain medications over the counter like Advil and Tylenol.",
+      "source_quote": "I'm just taking some pain medic medications over the counter for these last couple of days um like Advil and Tylenol, but that's it."
+    },
+    {
+      "id": "pain_medications_effectiveness",
+      "category": "presenting complaint",
+      "clinical": "Pain medications have not helped much.",
+      "lay": "It hasn't really helped much.",
+      "source_quote": "it hasn't really helped much."
+    },
+    {
+      "id": "leg_weakness",
+      "category": "negatives",
+      "clinical": "No significant leg weakness reported.",
+      "lay": "No, no weakness, just maybe a little bit of leg weakness.",
+      "source_quote": "no no weakness, just um well, yeah, maybe I guess, maybe yeah, maybe a little bit of uh, leg weakness."
+    },
+    {
+      "id": "numbness_tingling",
+      "category": "presenting complaint",
+      "clinical": "Numbness and tingling in the right leg.",
+      "lay": "I've had some numbness and tingling down the right leg.",
+      "source_quote": "I've I've had some numbness and tingling down the the right leg."
+    },
+    {
+      "id": "groin_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling in the groin area.",
+      "lay": "No, it's just kind of down the back of my leg.",
+      "source_quote": "No, it's just kind of down the back of my leg."
+    },
+    {
+      "id": "urinary_incontinence",
+      "category": "negatives",
+      "clinical": "No urinary incontinence reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "stool_incontinence",
+      "category": "negatives",
+      "clinical": "No stool incontinence reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sexual_dysfunction",
+      "category": "negatives",
+      "clinical": "No sexual dysfunction reported.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pains or muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No weight loss.",
+      "source_quote": "No weight loss."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No fevers or chills.",
+      "source_quote": "No fevers or chills."
+    },
+    {
+      "id": "rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "No rashes.",
+      "source_quote": "No rashes."
+    },
+    {
+      "id": "vision_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision, hearing, smell, or taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough_shortness_breath",
+      "category": "negatives",
+      "clinical": "No cough, shortness of breath, or wheezing reported.",
+      "lay": "No, I haven't been any, having any symptoms like that.",
+      "source_quote": "No, I haven't been any, having any symptoms like that."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain, palpitations, dizziness, or fainting spells reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements reported.",
+      "lay": "No diarrhea or constipation.",
+      "source_quote": "No diarrhea or constipation."
+    },
+    {
+      "id": "stool_bleeding",
+      "category": "negatives",
+      "clinical": "No blood in the stool reported.",
+      "lay": "No blood in the stool.",
+      "source_quote": "No blood in the stool."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, I haven't had any nausea or vomiting.",
+      "source_quote": "No, I haven't had any nausea or vomiting."
+    },
+    {
+      "id": "urine_changes",
+      "category": "negatives",
+      "clinical": "No changes to urine reported.",
+      "lay": "No, no changes to the urine.",
+      "source_quote": "No, no changes to the urine."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I do have high blood pressure.",
+      "source_quote": "I do have um high blood pressure."
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high cholesterol.",
+      "lay": "I have high cholesterol.",
+      "source_quote": "and uh high cholesterol."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient takes amlodipine and a statin.",
+      "lay": "I take amlodipine and a statin.",
+      "source_quote": "I take medications for those, I take amlodipine and um a statin."
+    },
+    {
+      "id": "multivitamin",
+      "category": "medication",
+      "clinical": "Patient takes a multivitamin.",
+      "lay": "Just a multivitamin.",
+      "source_quote": "Just a multivitamin."
+    },
+    {
+      "id": "immunizations",
+      "category": "negatives",
+      "clinical": "Patient is up to date with immunizations.",
+      "lay": "I am, yes.",
+      "source_quote": "I am, yes."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "No, I don't believe so.",
+      "source_quote": "Uh no, I don't believe so."
+    },
+    {
+      "id": "family_history",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal or neurological issues.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "Uh no, nothing like that."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack of cigarettes per day for 40 years.",
+      "lay": "I smoke about half a pack of cigarettes per day.",
+      "source_quote": "I smoke uh about um half a pack of cigarettes per day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Patient has been smoking for 40 years.",
+      "lay": "I've been doing that for about 40 years.",
+      "source_quote": "for uh yeah, about 40 years."
+    },
+    {
+      "id": "thought_of_quitting",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient has considered quitting smoking.",
+      "lay": "I have, yeah, I've cut down over the years.",
+      "source_quote": "I have, yeah, I've cut down over the years."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes a couple of beers on weekends.",
+      "lay": "I'll have a beer or two on the weekend.",
+      "source_quote": "I'll have a beer or two on the weekend, so maybe a couple of drinks per week."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "No, I haven't been around anybody who's been sick.",
+      "source_quote": "No, I haven't been around anybody who's been sick."
+    },
+    {
+      "id": "travel_recently",
+      "category": "social history",
+      "clinical": "Patient travels for work as a truck driver.",
+      "lay": "I do have to make some pretty long hauls back and forth.",
+      "source_quote": "I do have to make some pretty um long hauls uh back and forth."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with wife and son.",
+      "lay": "I live in a house with my wife and son.",
+      "source_quote": "So I live in a house with my um with my wife uh yeah and son."
+    },
+    {
+      "id": "limping",
+      "category": "presenting complaint",
+      "clinical": "Patient reports limping due to pain.",
+      "lay": "I feel like I've been limping a little bit.",
+      "source_quote": "I feel like I've been limping a little bit, uh yeah."
+    },
+    {
+      "id": "antalgic_gait",
+      "category": "presenting complaint",
+      "clinical": "Patient exhibits an antalgic gait.",
+      "lay": "I guess there's like an antalgic gait.",
+      "source_quote": "I guess there's like an antalgic gait."
+    },
+    {
+      "id": "buttock_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Tenderness over the buttock area.",
+      "lay": "There is a little bit of tenderness over the buttock area.",
+      "source_quote": "there is uh a little bit of tenderness um over the buttock area."
+    },
+    {
+      "id": "pain_with_hip_extension",
+      "category": "presenting complaint",
+      "clinical": "Pain reported with hip extension.",
+      "lay": "That causes pain.",
+      "source_quote": "that that that causes pain."
+    },
+    {
+      "id": "pain_with_hip_flexion",
+      "category": "presenting complaint",
+      "clinical": "Pain reported with hip flexion.",
+      "lay": "It does, yeah.",
+      "source_quote": "It does, yeah."
+    },
+    {
+      "id": "pain_with_plantar_flexion",
+      "category": "presenting complaint",
+      "clinical": "Pain reported with plantar flexion.",
+      "lay": "I do get some pain with my um, yeah when that's all straightened out, yeah.",
+      "source_quote": "I do get some pain with my um, yeah when that's all straightened out, yeah."
+    },
+    {
+      "id": "no_pain_with_knee_flexion",
+      "category": "presenting complaint",
+      "clinical": "No pain reported with knee flexion.",
+      "lay": "No pain there.",
+      "source_quote": "No pain there."
+    },
+    {
+      "id": "no_pain_with_abduction",
+      "category": "presenting complaint",
+      "clinical": "No pain reported with hip abduction.",
+      "lay": "No pain with abduction.",
+      "source_quote": "No pain with abduction."
+    },
+    {
+      "id": "no_pain_with_adduction",
+      "category": "presenting complaint",
+      "clinical": "No pain reported with hip adduction.",
+      "lay": "No pain on hip adduction.",
+      "source_quote": "No pain on hip adduction."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

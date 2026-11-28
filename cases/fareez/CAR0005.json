@@ -1,0 +1,209 @@
+{
+  "case_id": "CAR0005",
+  "source_transcript": "data/fareez/transcripts/CAR0005.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "chest pain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "45 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been having some chest pain lately.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain over the last two weeks.",
+      "lay": "This chest pain has just been coming on for the last couple of weeks now.",
+      "source_quote": "Yeah, so this chest pain has just been coming on for the last couple of weeks now."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain on the left side.",
+      "lay": "I'm just feeling this chest discomfort, sort of over on the left side.",
+      "source_quote": "Um yeah, I'm I'm just feeling this chest discomfort, sort of over on the left side."
+    },
+    {
+      "id": "chest_pain_spread",
+      "category": "presenting complaint",
+      "clinical": "Chest pain does not radiate to other areas.",
+      "lay": "I don't really feel it anywhere else.",
+      "source_quote": "No, I don't really feel it anywhere else."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain is sharp.",
+      "lay": "It feels pretty sharp.",
+      "source_quote": "It feels pretty sharp."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain episodes lasts 20-30 minutes.",
+      "lay": "It might last for 20-30 minutes at a time and then it goes away.",
+      "source_quote": "I would say I it might last for um 20-30 minutes at a time and then it goes away."
+    },
+    {
+      "id": "chest_pain_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of chest pain episodes is 2-3 times in two weeks.",
+      "lay": "It's happened about two or three times during the 2 weeks.",
+      "source_quote": "No, it's happened about two or three times during the 2 weeks."
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of chest pain rated 4 out of 10.",
+      "lay": "I would say a 4 out of 10.",
+      "source_quote": "I would say a 4 out of 10."
+    },
+    {
+      "id": "chest_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Chest pain episodes occur while at work or driving.",
+      "lay": "It happens most of the time when I'm either at work or or driving.",
+      "source_quote": "Oh, it actually I I feel like it happens most of the time when I'm either at work or or driving."
+    },
+    {
+      "id": "stress",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Increased stress over the last couple of years due to personal issues.",
+      "lay": "The last couple of years have been a lot more stressful because of those issues in my personal life.",
+      "source_quote": "Uh, yeah the last couple of years have been a lot more stressful because of those issues in my personal life."
+    },
+    {
+      "id": "medication_attempts",
+      "category": "medication",
+      "clinical": "Patient has tried Advil, Tylenol, and Tums for pain relief.",
+      "lay": "I've tried some Advil, some Tylenol and actually some Tums as well, and it hasn't really helped.",
+      "source_quote": "Uhm, I've tried some Advil, some Tylenol and actually some Tums as well, and it hasn't really helped."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea experienced during chest pain episodes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting experienced during chest pain episodes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_difficulty_breathing",
+      "category": "negatives",
+      "clinical": "No difficulty breathing during chest pain episodes.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "Uh, no, no fevers.",
+      "source_quote": "Uh, no, no fevers."
+    },
+    {
+      "id": "no_recent_contact_with_sick",
+      "category": "negatives",
+      "clinical": "No recent contact with anyone sick.",
+      "lay": "Uhm, no, I haven't.",
+      "source_quote": "Uhm, no, I haven't."
+    },
+    {
+      "id": "no_travel_outside_canada",
+      "category": "negatives",
+      "clinical": "No travel outside of Canada recently.",
+      "lay": "No, I've been home.",
+      "source_quote": "No, I've been home."
+    },
+    {
+      "id": "no_chronic_conditions",
+      "category": "past medical history",
+      "clinical": "Patient has no chronic conditions.",
+      "lay": "No, previously healthy.",
+      "source_quote": "No, previously healthy."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "family_history_heart_problems",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 60.",
+      "lay": "My father had a heart attack when he was 60 just last year.",
+      "source_quote": "Yeah, my father had a heart attack when he was 60 just last year."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack to a pack of cigarettes per day.",
+      "lay": "Yeah, I smoke about half a pack to a pack per day.",
+      "source_quote": "Yeah, I smoke about half a pack to a pack per day."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes one or two glasses of wine on weekends.",
+      "lay": "I'll have maybe one or two glasses of wine on the weekend.",
+      "source_quote": "Um, I do, but, uh, I'll have maybe one or two glasses of wine on the weekend."
+    },
+    {
+      "id": "no_other_substances",
+      "category": "negatives",
+      "clinical": "No use of other substances reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_high_blood_pressure",
+      "category": "negatives",
+      "clinical": "Patient has never been told they have high blood pressure.",
+      "lay": "No, I've never been told I've I've had high blood pressure.",
+      "source_quote": "No, I've never been told I've I've had high blood pressure."
+    },
+    {
+      "id": "no_high_cholesterol",
+      "category": "negatives",
+      "clinical": "Patient has never been tested for high cholesterol.",
+      "lay": "I haven't, but I've actually never been tested either.",
+      "source_quote": "I haven't, but I've actually never been tested either."
+    },
+    {
+      "id": "exercise_regularly",
+      "category": "social history",
+      "clinical": "Patient exercises three to four days per week.",
+      "lay": "Yeah, actually, I'll either do some running or cycling, probably three or four days per week.",
+      "source_quote": "Yeah, actually, I'll either do some running or cycling, probably three or four days per week."
+    },
+    {
+      "id": "no_chest_pain_with_exercise",
+      "category": "negatives",
+      "clinical": "No chest pain experienced during exercise.",
+      "lay": "I haven't had any chest pain or or problems exercising.",
+      "source_quote": "I haven't had any chest pain or or problems exercising."
+    },
+    {
+      "id": "no_heartburn",
+      "category": "negatives",
+      "clinical": "Patient does not think they have problems with heartburn.",
+      "lay": "Uh. I don't think so, no.",
+      "source_quote": "Uh. I don't think so, no."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "case_id": "MSK0024",
+  "source_transcript": "data/fareez/transcripts/MSK0024.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "mechanical back pain",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "50 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi, I've been having this back pain for the past month.",
+  "facts": [
+    {
+      "id": "back_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of back pain.",
+      "lay": "I've been having this back pain for the past month.",
+      "source_quote": "I've been having this back pain for the past month."
+    },
+    {
+      "id": "back_pain_first_time",
+      "category": "presenting complaint",
+      "clinical": "First occurrence of back pain.",
+      "lay": "Yes, this is the first time I'm having this back pain.",
+      "source_quote": "Yeah yes."
+    },
+    {
+      "id": "back_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of back pain.",
+      "lay": "It's in my lower back.",
+      "source_quote": "It's in my lower back."
+    },
+    {
+      "id": "back_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of back pain.",
+      "lay": "It's kind of dull and achy but sometimes I feel like I have little spasms in my back.",
+      "source_quote": "It's kind of dull and achy but sometimes I feel like I have little spasms in my back."
+    },
+    {
+      "id": "back_spasms_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of back spasms.",
+      "lay": "I'd say like two to three times a week.",
+      "source_quote": "I'd say like two to three times a week."
+    },
+    {
+      "id": "back_pain_constancy",
+      "category": "presenting complaint",
+      "clinical": "Constancy of back pain.",
+      "lay": "It's pretty constant, but it gets worse with certain things.",
+      "source_quote": "It's pretty constant, but it gets worse with certain things."
+    },
+    {
+      "id": "back_pain_worsening_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers that worsen back pain.",
+      "lay": "Bending down hurts more than if I straighten it out.",
+      "source_quote": "Yeah, bending down like it when I flex my back that hurts more than if I straighten it out."
+    },
+    {
+      "id": "back_pain_injury",
+      "category": "presenting complaint",
+      "clinical": "Injury related to back pain.",
+      "lay": "I think I may have lifted a really heavy box or lifted it in an improper position because that's when my back started hurting.",
+      "source_quote": "I think I may have like lifted a really heavy box or lifted it in an improper position because that's when, that night is when my back started hurting."
+    },
+    {
+      "id": "work_duration",
+      "category": "social history",
+      "clinical": "Duration of employment in current role.",
+      "lay": "I've worked in this role for the past 30 years.",
+      "source_quote": "For the past 30 years."
+    },
+    {
+      "id": "back_pain_progression",
+      "category": "presenting complaint",
+      "clinical": "Progression of back pain since onset.",
+      "lay": "It's been pretty similar to the start.",
+      "source_quote": "It's been pretty similar to the start."
+    },
+    {
+      "id": "pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain to legs.",
+      "lay": "No, it doesn't shoot down my legs at all.",
+      "source_quote": "No."
+    },
+    {
+      "id": "numbness_or_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling in extremities.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers_or_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_changes_or_rashes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_illness",
+      "category": "negatives",
+      "clinical": "No recent cough or cold symptoms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "other_pain",
+      "category": "negatives",
+      "clinical": "No pain in other muscles or joints.",
+      "lay": "No.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No recent changes to weight.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_movement_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urination_issues",
+      "category": "negatives",
+      "clinical": "No issues with urination.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_fecal_retention",
+      "category": "negatives",
+      "clinical": "No urinary or fecal retention or incontinence.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have high blood pressure which I take some Ramipril for.",
+      "source_quote": "I have a high blood pressure which I take some Ramipril for."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Currently taking Ramipril.",
+      "lay": "I take some Ramipril for my high blood pressure.",
+      "source_quote": "I take some Ramipril for."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies to medications.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "hospitalizations_or_surgeries",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_musculoskeletal_conditions",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal or rheumatologic conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancers.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "work_status",
+      "category": "social history",
+      "clinical": "Currently taking time off work.",
+      "lay": "I'm taking some time off work until I figure out what this back pain is.",
+      "source_quote": "I'm taking some time off work until I figure out what this back pain is."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives in an apartment with wife and teenage son.",
+      "lay": "I live in an apartment with my wife and our teenage son.",
+      "source_quote": "I live in an apartment with my wife and our teenage son."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit over 10 years ago.",
+      "lay": "I used to smoke. I haven't smoked in over 10 years.",
+      "source_quote": "I used to smoke. I haven't smoked in over 10 years."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "I drink occasionally, I'll have like a beer on the weekend.",
+      "source_quote": "I drink occasionally, I'll have like a beer on the weekend."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pain_with_palpation",
+      "category": "presenting complaint",
+      "clinical": "Pain with palpation in lower back.",
+      "lay": "It kinda hurts right in the middle, just above the buttocks area.",
+      "source_quote": "It kinda hurts right in the middle, uh, just above the buttocks area."
+    },
+    {
+      "id": "pain_with_leg_raising",
+      "category": "presenting complaint",
+      "clinical": "Pain in lower back when raising legs straight up.",
+      "lay": "That hurts in my lower back.",
+      "source_quote": "That hurts in my lower back."
+    },
+    {
+      "id": "gait",
+      "category": "presenting complaint",
+      "clinical": "Able to walk without a limp.",
+      "lay": "I'm able to walk without a limp.",
+      "source_quote": "I'm able to walk without a limp."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "case_id": "RES0125",
+  "source_transcript": "data/fareez/transcripts/RES0125.txt",
+  "dropped_facts": [
+    "cough_duration",
+    "work_status",
+    "family_history_cancer"
+  ],
+  "speaker": "patient",
+  "diagnosis": "cough",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "43 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi, I'm just here because I have this cough that I've had for the past week and a half.",
+  "facts": [
+    {
+      "id": "cough_type",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's a dry cough."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough severity is stable.",
+      "lay": "It's kind of the same.",
+      "source_quote": "it's kind of the same."
+    },
+    {
+      "id": "sputum_production",
+      "category": "presenting complaint",
+      "clinical": "No recent sputum production; initial days had watery sputum.",
+      "lay": "Um no, not, not, not recently. But yeah, in the first couple of days, the first two, three days.",
+      "source_quote": "Um no, not, not, not recently. But yeah, in the first couple of days, the first two, three days."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum was watery, no yellowish or greenish tinge.",
+      "lay": "No, it was watery.",
+      "source_quote": "No, it was watery."
+    },
+    {
+      "id": "hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "cough_pattern",
+      "category": "presenting complaint",
+      "clinical": "Cough comes and goes.",
+      "lay": "It kind of comes and goes.",
+      "source_quote": "Um, kind of comes and goes."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens with smoking.",
+      "lay": "It's worse when I'm smoking.",
+      "source_quote": "Um, it's worse when I'm smoking."
+    },
+    {
+      "id": "cough_duration_episodes",
+      "category": "presenting complaint",
+      "clinical": "Cough episodes last a couple of seconds.",
+      "lay": "Couple of seconds, maybe?",
+      "source_quote": "Couple of seconds, maybe?"
+    },
+    {
+      "id": "previous_cough",
+      "category": "past medical history",
+      "clinical": "Patient has experienced similar cough in the past.",
+      "lay": "Yeah, I usually don't pay much attention to it. You know, I think must have happened last year or the year before.",
+      "source_quote": "Yeah. I think, um, yeah, I usually don't pay much attention to it. You know, I think must have happened last year or the year before."
+    },
+    {
+      "id": "cough_meds",
+      "category": "medication",
+      "clinical": "Uses over-the-counter cough syrup.",
+      "lay": "I take this cough syrup, over the counter syrup, that helps.",
+      "source_quote": "Um, I um, I take this cough syrup, over the counter syrup, that helps."
+    },
+    {
+      "id": "cough_improvement",
+      "category": "presenting complaint",
+      "clinical": "Cough improves temporarily with syrup.",
+      "lay": "It goes away for a couple hours and then it comes back.",
+      "source_quote": "It goes away for a couple hours and then it comes back."
+    },
+    {
+      "id": "no_night_symptoms",
+      "category": "negatives",
+      "clinical": "No symptoms at night.",
+      "lay": "No, no, no.",
+      "source_quote": "No, no, no."
+    },
+    {
+      "id": "initial_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Had initial symptoms of shortness of breath, sore throat, and runny nose that resolved.",
+      "lay": "I kind of had those symptoms in those first two, three days, but then it went away, and then I only had this cough that stayed.",
+      "source_quote": "Uh, I kind of had those symptoms in those first two, three days, but then it went away, and then I only had this cough that stayed."
+    },
+    {
+      "id": "contact_with_sick",
+      "category": "social history",
+      "clinical": "Patient's daughter had sniffles two weeks ago.",
+      "lay": "My daughter had the sniffles.",
+      "source_quote": "Um, my daughter had the sniffles."
+    },
+    {
+      "id": "daughter_symptoms_resolution",
+      "category": "presenting complaint",
+      "clinical": "Daughter's symptoms resolved on their own.",
+      "lay": "Um, no, it kind of went away on its own.",
+      "source_quote": "Um, no, it kind of went away on its own."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel outside province or country.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills currently; had mild fever initially.",
+      "lay": "Not anymore.",
+      "source_quote": "Not anymore."
+    },
+    {
+      "id": "initial_fever",
+      "category": "presenting complaint",
+      "clinical": "Had mild fever of 37.4 in the first two to three days.",
+      "lay": "I think I had like a very, it must have been 37.4, um, in the first, two, three days.",
+      "source_quote": "I think I had like a very, it must have been 37.4, um, in the first, two, three days."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported currently.",
+      "lay": "Not anymore.",
+      "source_quote": "Not anymore."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "Um, no.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "urination_changes",
+      "category": "negatives",
+      "clinical": "No changes in urination reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sleep_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in sleep or appetite reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "taste_smell_changes",
+      "category": "presenting complaint",
+      "clinical": "Initial stuffy nose affected sense of smell; no loss of taste.",
+      "lay": "I guess the cough's first few days, my nose was a little stuffy, so yeah, I couldn't smell very well, but since then it's been fine.",
+      "source_quote": "Um, initially, I guess the cough's first few days, my nose was a little stuffy, so yeah, I couldn't smell very well, but since then it's been fine."
+    },
+    {
+      "id": "no_loss_of_taste",
+      "category": "negatives",
+      "clinical": "No loss of taste reported.",
+      "lay": "No loss of taste, no.",
+      "source_quote": "No loss of taste, no."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No significant weight changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "environmental_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to dust, fumes, or animals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No significant past medical conditions reported.",
+      "lay": "Uh no, I'm pretty healthy.",
+      "source_quote": "Uh no, I'm pretty healthy."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergic to penicillin with a history of rash.",
+      "lay": "Um, I'm allergic to penicillin.",
+      "source_quote": "Um, I'm allergic to penicillin."
+    },
+    {
+      "id": "appendectomy",
+      "category": "past medical history",
+      "clinical": "Appendix removed five years ago; no complications.",
+      "lay": "Um, I had my appendix removed about um, five years ago.",
+      "source_quote": "Um, I had my appendix removed about um, five years ago."
+    },
+    {
+      "id": "recent_scopes",
+      "category": "past medical history",
+      "clinical": "Had a scope done seven years ago with no findings.",
+      "lay": "Oh yeah, I had mine done uh, seven years ago.",
+      "source_quote": "Oh yeah, I had mine done uh, seven years ago."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives in an apartment with wife and daughter.",
+      "lay": "Uh, I live in an apartment with my wife and my daughter.",
+      "source_quote": "Uh, I live in an apartment with my wife and my daughter."
+    },
+    {
+      "id": "family_symptoms",
+      "category": "social history",
+      "clinical": "Daughter had flu-like symptoms two weeks ago; wife is healthy.",
+      "lay": "Well, my daughter doesn't have any symptoms anymore. My wife's been healthy.",
+      "source_quote": "Well, my daughter doesn't have any symptoms anymore. She did as I mentioned, have some flu like symptoms 2 weeks ago. My wife's been healthy."
+    },
+    {
+      "id": "daughter_school_status",
+      "category": "social history",
+      "clinical": "Daughter is doing school from home.",
+      "lay": "Uh, school from home.",
+      "source_quote": "Uh, school from home."
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Smokes 3-4 cigarettes a week; previously half a pack a day.",
+      "lay": "I've been trying to cut down, so I, I smoke about 3 or 4 cigarettes a week. I used to smoke a lot more before.",
+      "source_quote": "Um, I don't, I try, I've been trying to cut down, so I, I smoke about 3 or 4 cigarettes a week. I used to smoke a lot more before."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Has been smoking for 30 years; started at age 20.",
+      "lay": "I started smoking when I was 20, so it's been um, 30 years now.",
+      "source_quote": "I started smoking when I was 20, so it's been um, 30 years now."
+    },
+    {
+      "id": "smoking_aid",
+      "category": "social history",
+      "clinical": "No medications used to help quit smoking; trying to quit gradually.",
+      "lay": "I went to my doc and he said to try on my own first and if I'm struggling with it to come back, but I've been doing it very gradually so it's, it's going well.",
+      "source_quote": "Um, no I, I went to my doc and he said to try on my own first and if I'm struggling with it to come back, but I've been doing it very gradually so it's, it's going well."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol on weekends, about one or two glasses of wine.",
+      "lay": "Uh, I just drink on the weekends. Maybe a glass or two of wine.",
+      "source_quote": "Uh, I just drink on the weekends. Maybe a glass or two of wine."
+    },
+    {
+      "id": "concerns_about_cough",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned that cough could be COVID.",
+      "lay": "I was just worried that it could be COVID.",
+      "source_quote": "I was, I guess I was just worried about the cough um, it's just, I was worried that it could be COVID."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

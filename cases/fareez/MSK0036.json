@@ -1,0 +1,293 @@
+{
+  "case_id": "MSK0036",
+  "source_transcript": "data/fareez/transcripts/MSK0036.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "carpal tunnel syndrome",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Emily",
+    "age": "25 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've just been experiencing some pain and numbness in my wrist and fingers.",
+  "facts": [
+    {
+      "id": "wrist_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of wrist pain.",
+      "lay": "It started probably 2 weeks ago.",
+      "source_quote": "I would say probably 2 weeks ago."
+    },
+    {
+      "id": "wrist_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of pain in the wrist and fingers.",
+      "lay": "It's in just my wrist area and thumb, middle finger, and index finger.",
+      "source_quote": "I've just been experiencing a, some pain and numbness and tingling in in just my wrist area and thumb, middle finger, and index finger."
+    },
+    {
+      "id": "wrist_pain_hand",
+      "category": "presenting complaint",
+      "clinical": "Pain is primarily in the right hand.",
+      "lay": "It's the right hand, but I also find it starting to happen in the left hand as well, but more so on the right hand.",
+      "source_quote": "It's a the right hand, but I also find it so starting to happen in the left hand as well, but more so on the right hand."
+    },
+    {
+      "id": "wrist_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain described as aching and burning.",
+      "lay": "I would say it's more of kind of like an aching pain. It does sometimes turn into kind of like a burning sensation with the tingling.",
+      "source_quote": "I would say it's more of kind of like an aching, aching pain. Um it does sometimes turn into kind of like a burning sensation with the tingling."
+    },
+    {
+      "id": "wrist_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain rated on a scale.",
+      "lay": "The pain is probably like a 5.",
+      "source_quote": "The pain is probably like a, a 5."
+    },
+    {
+      "id": "wrist_pain_time_of_day",
+      "category": "presenting complaint",
+      "clinical": "Pain is worse at night and during work.",
+      "lay": "I feel it more during the night as well as like when I'm working.",
+      "source_quote": "I feel it more during the night as well as like when I'm working."
+    },
+    {
+      "id": "wrist_numbness",
+      "category": "presenting complaint",
+      "clinical": "Numbness in the thumb and first two digits.",
+      "lay": "The numbness and tingling is just like in thumb and the 1st 2 digits.",
+      "source_quote": "the numbness and tingling is just like in thumb an the 1st 2 digits."
+    },
+    {
+      "id": "wrist_symptoms_worsening",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been gradually worsening.",
+      "lay": "It's been gradually getting worse.",
+      "source_quote": "it's been, I think it's gradually been getting worse."
+    },
+    {
+      "id": "wrist_symptoms_affecting_daily_routine",
+      "category": "presenting complaint",
+      "clinical": "Symptoms affecting daily routine and work.",
+      "lay": "It's affecting my daily routine, my work.",
+      "source_quote": "it's yeah just affecting my daily routine, my work."
+    },
+    {
+      "id": "wrist_symptoms_waking_from_sleep",
+      "category": "presenting complaint",
+      "clinical": "Symptoms waking the patient from sleep.",
+      "lay": "It's also waking me up from sleep.",
+      "source_quote": "it's also waking me up from sleep."
+    },
+    {
+      "id": "wrist_symptoms_relief",
+      "category": "presenting complaint",
+      "clinical": "Symptoms improve with rest and shaking hands.",
+      "lay": "If I take a rest and kind of just shake my hands a little bit, then it gets better.",
+      "source_quote": "if I take a rest and kind of just shake my hands a little bit, then it gets better."
+    },
+    {
+      "id": "no_previous_injury",
+      "category": "negatives",
+      "clinical": "No history of trauma or injury to the wrist.",
+      "lay": "I haven't had any falls, no accidents, nothing like that.",
+      "source_quote": "No, I haven't had any falls, no accidents, nothing like that."
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "I don't think so.",
+      "source_quote": "Uhm no, I don't think so."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing reported.",
+      "lay": "No, no, nothing like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "no_loss_of_taste_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions reported.",
+      "lay": "I've been fairly healthy.",
+      "source_quote": "No, I've been fairly healthy."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "No, I I've been pretty healthy.",
+      "source_quote": "No, I I've been pretty healthy."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Nope.",
+      "source_quote": "Uhm, nope."
+    },
+    {
+      "id": "no_prior_hospitalizations",
+      "category": "negatives",
+      "clinical": "No prior hospitalizations or surgeries reported.",
+      "lay": "No, I haven't.",
+      "source_quote": "No, I haven't."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Living situation with family.",
+      "lay": "I'm living with my husband and two kids in a small townhouse.",
+      "source_quote": "I'm living with my husband and two kids in a small townhouse."
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "Just maybe some wine every other day.",
+      "source_quote": "Uh, just maybe some wine every other day."
+    },
+    {
+      "id": "family_diabetes_history",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "There's definitely some diabetes on my father's side.",
+      "source_quote": "There's definitely some diabetes on my father's side."
+    },
+    {
+      "id": "family_cancer_history",
+      "category": "family history",
+      "clinical": "Family history of cancer.",
+      "lay": "One of my aunts on my mother side had um a hysterectomy for cancer.",
+      "source_quote": "one of my aunts on my mother side had um a hysterectomy for cancer."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

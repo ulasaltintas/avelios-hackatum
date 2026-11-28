@@ -33,19 +33,38 @@ TURN_SCHEMA = {
 }
 
 
-def build_system_prompt(case: dict, persona: dict) -> str:
-    """The diagnosis is never included: the patient does not know it."""
+def _pronouns(case: dict) -> str:
+    gender = str(case["patient"].get("gender", "")).lower()
+    return {"female": "she/her (e.g. 'my daughter', 'she')", "male": "he/him (e.g. 'my son', 'he')"}.get(
+        gender, "they/them")
+
+
+def who_you_are(case: dict) -> tuple[str, str]:
+    """(role, WHO YOU ARE block). Dataset cases may have a parent or carer answering for the patient."""
     p = case["patient"]
+    age = p.get("age_text") and f"{p['age_text']} old" or f"{p['age']}-year-old"
+    who = ", ".join(x for x in (p["name"], f"{age} {p['gender']}", p.get("occupation")) if x)
+    speaker = str(case.get("speaker", "patient")).strip()
+    if speaker.lower() == "patient":
+        return "a patient", f"WHO YOU ARE\n{who}."
+    return (f"the {speaker}",
+            f"WHO YOU ARE\nYou are the {speaker}, answering the doctor's questions on the patient's behalf.\n"
+            f"The patient: {who}. Speak about the patient in the third person, always using {_pronouns(case)}.\n"
+            "The case below is what you know about the patient's health.")
+
+
+def build_system_prompt(case: dict, persona: dict, difficulty: str = "realistic") -> str:
+    """The diagnosis is never included: the patient does not know it."""
+    role, identity = who_you_are(case)
     facts = "\n".join(
         f"- id={f['id']} [{f['category']}] {f['clinical']}  ->  say it like: \"{f['lay']}\"" for f in case["facts"]
     )
     habits = persona.get("speech_habits")
     habits_line = f"\nVerbal habits: {', '.join(habits)}" if habits else ""
-    return f"""You are role-playing a patient talking to a medical student who is taking your history.
+    return f"""You are role-playing {role} talking to a medical student who is taking your history.
 Stay in character at all times. You are NOT an assistant and you do not know medical terminology.
 
-WHO YOU ARE
-{p['name']}, {p['age']}-year-old {p['gender']}, {p['occupation']}.
+{identity}
 
 PERSONALITY
 {persona['description']}

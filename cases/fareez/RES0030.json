@@ -1,0 +1,281 @@
+{
+  "case_id": "RES0030",
+  "source_transcript": "data/fareez/transcripts/RES0030.txt",
+  "dropped_facts": [
+    "no_sore_throat"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chronic bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "60 years",
+    "gender": "female",
+    "occupation": "grocery store worker"
+  },
+  "opening_line": "I have a cough.",
+  "facts": [
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Productive cough with sputum.",
+      "lay": "I always seem to bring up some gunk when I cough.",
+      "source_quote": "I always seem to bring up some gunk on my when I cough."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is green and sometimes yellowish.",
+      "lay": "It's green, sometimes yellowish.",
+      "source_quote": "It's green, sometimes yellowish."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "Well, no blood.",
+      "source_quote": "Well, no blood."
+    },
+    {
+      "id": "sputum_volume",
+      "category": "presenting complaint",
+      "clinical": "A couple of kleenexes of sputum daily.",
+      "lay": "I bring up a couple of kleenexes.",
+      "source_quote": "Uh a couple of kleenexes."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough has been present for the past few years.",
+      "lay": "I've had a cough for the past few years now.",
+      "source_quote": "I've had a cough for the past few years now."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough duration is several years.",
+      "lay": "I've been having this ongoing for the last few years.",
+      "source_quote": "Yeah, I've been having this ongoing for the last few years."
+    },
+    {
+      "id": "cough_pattern",
+      "category": "presenting complaint",
+      "clinical": "Cough is worse in the morning.",
+      "lay": "I find it's worse in the morning.",
+      "source_quote": "I find it's worse in the morning."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "No specific triggers identified.",
+      "lay": "I can't think of anything that triggers the cough.",
+      "source_quote": "I can't think of anything that triggers the cough."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse over the last few years.",
+      "lay": "I would say the coughs were getting worse the last few years.",
+      "source_quote": "Yeah, I would say the coughs were getting worse the last few years."
+    },
+    {
+      "id": "breathlessness",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath with exertion.",
+      "lay": "I only have trouble breathing if I walk a few blocks or go up a few flights of stairs.",
+      "source_quote": "I only have trouble breathing if I walk a few blocks or go up a few flights of stairs."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue over the last few months.",
+      "lay": "I've been feeling a lot more tired than usual.",
+      "source_quote": "I've been feeling a lot more tired than usual."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "No runny nose.",
+      "source_quote": "Um, no runny nose."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No fever.",
+      "source_quote": "No fever."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No chills.",
+      "source_quote": "No chills."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No night sweats.",
+      "source_quote": "No night sweats."
+    },
+    {
+      "id": "urinary_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Increased nocturia.",
+      "lay": "I seem to have to get up a lot to use the bathroom at night.",
+      "source_quote": "I seem to have to get up a lot to use the bathroom."
+    },
+    {
+      "id": "no_bowel_issues",
+      "category": "negatives",
+      "clinical": "No bowel issues reported.",
+      "lay": "No bowel issues.",
+      "source_quote": "Um no bowel issues."
+    },
+    {
+      "id": "poor_sleep",
+      "category": "presenting complaint",
+      "clinical": "Poor sleep quality reported.",
+      "lay": "My sleep has been poor.",
+      "source_quote": "No my sleep has been has been poor."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "Um, no chest pain.",
+      "source_quote": "Um, no chest pain."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No significant swelling reported.",
+      "lay": "I think they're always a little swollen.",
+      "source_quote": "Uh, I think they're always a little swollen."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Slight weight loss of 5 pounds in the last few months.",
+      "lay": "I maybe lost 5 pounds in the last few months.",
+      "source_quote": "I maybe lost 5 pounds in the last few months."
+    },
+    {
+      "id": "good_appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite is normal.",
+      "lay": "Appetite's been good I feel like I've been eating normally.",
+      "source_quote": "Uh appetite's been good I feel like I've been eating normally."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections reported.",
+      "lay": "No recent infections.",
+      "source_quote": "No recent infections."
+    },
+    {
+      "id": "no_tb_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to tuberculosis reported.",
+      "lay": "Um no, I actually had a tuberculosis test for work and it was normal.",
+      "source_quote": "Um no, I actually had a tuberculosis test for work and it was normal."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Diagnosed with high blood pressure.",
+      "lay": "My blood pressure has been high and that was diagnosed in the last few years.",
+      "source_quote": "Um my blood pressure has been high and that was diagnosed in the last few years."
+    },
+    {
+      "id": "lisinopril",
+      "category": "medication",
+      "clinical": "Patient takes Lisinopril for high blood pressure.",
+      "lay": "Yes, I take Lisinopril.",
+      "source_quote": "Yes, I take um, Lisinopril."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known drug allergies.",
+      "lay": "Nothing I can think of.",
+      "source_quote": "Nothing I can think of."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported except for c-section.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "c_section_history",
+      "category": "past medical history",
+      "clinical": "History of c-section for childbirth.",
+      "lay": "I did have a c-section for the birth of my daughter.",
+      "source_quote": "I did have a c-section for the birth of my daughter."
+    },
+    {
+      "id": "father_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 78.",
+      "lay": "My father had a heart attack when he was 78.",
+      "source_quote": "Uh, my father had a heart attack when he was 78."
+    },
+    {
+      "id": "no_family_cancer",
+      "category": "family history",
+      "clinical": "No family history of cancer.",
+      "lay": "Had no cancer in the family.",
+      "source_quote": "but had no cancer in the family."
+    },
+    {
+      "id": "no_family_asthma",
+      "category": "family history",
+      "clinical": "No family history of asthma.",
+      "lay": "Not that I can think of.",
+      "source_quote": "Not that I can think of."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives in an apartment with husband and daughter.",
+      "lay": "I live in an apartment with my husband and our daughter.",
+      "source_quote": "I live in an apartment with my husband and our daughter."
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Diet consists of one or two meals a day with snacks, variety of foods.",
+      "lay": "I think our diet is pretty good.",
+      "source_quote": "I think our diet is pretty good."
+    },
+    {
+      "id": "no_exercise",
+      "category": "social history",
+      "clinical": "No time for exercise reported.",
+      "lay": "Don't have time for that currently.",
+      "source_quote": "But exercise don't have time for for that currently."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks wine 3-4 nights a week.",
+      "lay": "I have a glass of wine three or four nights a week.",
+      "source_quote": "A glass of wine. I have three or four nights a week."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes 1-2 packs of cigarettes per day for nearly 40 years.",
+      "lay": "I do smoke cigarettes, yes.",
+      "source_quote": "I do smoke cigarettes, yes."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

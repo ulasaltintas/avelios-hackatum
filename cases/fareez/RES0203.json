@@ -1,0 +1,241 @@
+{
+  "case_id": "RES0203",
+  "source_transcript": "data/fareez/transcripts/RES0203.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "17 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've noticed that I can't smell things as well and I've lost my sense of taste.",
+  "facts": [
+    {
+      "id": "loss_of_smell_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of loss of smell is two days.",
+      "lay": "It's been two days since I noticed I can't smell things as well.",
+      "source_quote": "Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them."
+    },
+    {
+      "id": "loss_of_taste_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of loss of taste is two days.",
+      "lay": "I've lost my sense of taste for two days.",
+      "source_quote": "Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them and I seem to have lost my sense of taste as well."
+    },
+    {
+      "id": "dry_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of dry cough is two days.",
+      "lay": "I've had this mild dry cough for two days.",
+      "source_quote": "And I have this mild dry cough."
+    },
+    {
+      "id": "loss_of_smell_character",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell is not total; can smell strong odors.",
+      "lay": "The smell isn't totally gone; I can still smell something if it smells really really bad.",
+      "source_quote": "The smell isn't totally gone I can still smell something if it smells really really bad."
+    },
+    {
+      "id": "loss_of_taste_character",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste is partial; can taste salty foods but not normal foods.",
+      "lay": "I can taste really, really salty foods, but I can't taste normal things like a banana.",
+      "source_quote": "I can taste really, really salty foods, but I can taste normal things like I can't taste of banana."
+    },
+    {
+      "id": "dry_cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's dry."
+    },
+    {
+      "id": "dry_cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Dry cough started at the same time as other symptoms.",
+      "lay": "Yes, the dry cough started at the same time.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "loss_of_smell_consistency",
+      "category": "presenting complaint",
+      "clinical": "Loss of smell has been consistent over the last two days.",
+      "lay": "It's been pretty consistent.",
+      "source_quote": "It's been pretty consistent, yeah."
+    },
+    {
+      "id": "loss_of_taste_consistency",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste has been consistent over the last two days.",
+      "lay": "It's been pretty consistent.",
+      "source_quote": "It's been pretty consistent, yeah."
+    },
+    {
+      "id": "dry_cough_consistency",
+      "category": "presenting complaint",
+      "clinical": "Dry cough has been consistent over the last two days.",
+      "lay": "The dry cough has been pretty consistent as well.",
+      "source_quote": "It's been pretty consistent as well."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had any fevers.",
+      "source_quote": "Fevers, no fevers."
+    },
+    {
+      "id": "no_difficulty_breathing",
+      "category": "negatives",
+      "clinical": "No difficulty breathing reported.",
+      "lay": "I have no difficulty breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "I have no headaches.",
+      "source_quote": "Um no, no headaches."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "I have no sore throat.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills_night_sweats",
+      "category": "negatives",
+      "clinical": "No chills or night sweats reported.",
+      "lay": "I have no chills or night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_ache_general_weakness",
+      "category": "negatives",
+      "clinical": "No muscle aches or general weakness reported.",
+      "lay": "I have no muscle ache or general weakness.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I have no chest pain.",
+      "source_quote": "No no chest pain."
+    },
+    {
+      "id": "no_chronic_conditions",
+      "category": "negatives",
+      "clinical": "No chronic conditions reported.",
+      "lay": "I don't have any chronic conditions.",
+      "source_quote": "Um no no."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications taken.",
+      "lay": "I don't take any medications.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_surgeries_hospitalizations",
+      "category": "negatives",
+      "clinical": "No surgeries or hospitalizations reported.",
+      "lay": "I haven't had any surgery or been hospitalized.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "I have no allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "no_family_history_respiratory_problems",
+      "category": "negatives",
+      "clinical": "No family history of respiratory problems reported.",
+      "lay": "There's no family history of respiratory problems.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with parents and younger sibling.",
+      "lay": "I live with my parents and my younger sibling.",
+      "source_quote": "I live with my parents and my younger sibling."
+    },
+    {
+      "id": "healthy_diet_exercise",
+      "category": "social history",
+      "clinical": "Patient believes they eat a healthy diet and exercise.",
+      "lay": "I think I eat a healthy diet and exercise.",
+      "source_quote": "Yeah, I think so."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "I don't smoke.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I have drank alcohol before but not regularly.",
+      "source_quote": "Uh I I have drank alcohol before but not not regularly."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Patient uses marijuana occasionally.",
+      "lay": "I have taken edibles before but also not very regularly.",
+      "source_quote": "Um I have taken edibles before but also not very regularly."
+    },
+    {
+      "id": "no_other_drugs",
+      "category": "social history",
+      "clinical": "No other drugs reported.",
+      "lay": "I don't use any other drugs.",
+      "source_quote": "No."
+    },
+    {
+      "id": "high_school_student",
+      "category": "social history",
+      "clinical": "Patient is in their last year of high school.",
+      "lay": "I am in my last year of high school.",
+      "source_quote": "Uh yes, I am in my last year of high school."
+    },
+    {
+      "id": "recent_hiking",
+      "category": "social history",
+      "clinical": "Patient went hiking two weeks ago.",
+      "lay": "I went hiking with my partner two weeks ago.",
+      "source_quote": "Um I went hiking with my partner two weeks ago."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals reported.",
+      "lay": "I haven't been in contact with anyone that's been sick.",
+      "source_quote": "Um no not that I can remember or yeah, not that I can remember."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Patient's immunizations are up to date.",
+      "lay": "Yes, my immunizations are up to date.",
+      "source_quote": "Yes."
+    }
+  ]
+}

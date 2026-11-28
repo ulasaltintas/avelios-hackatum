@@ -1,0 +1,225 @@
+{
+  "case_id": "RES0079",
+  "source_transcript": "data/fareez/transcripts/RES0079.txt",
+  "dropped_facts": [
+    "medications"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "16 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've had a fever and a cough that started just like four days ago.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started four days ago.",
+      "lay": "The cough started four days ago.",
+      "source_quote": "I've had, a fever and a cough that started just like four days ago."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever onset was last night.",
+      "lay": "I think, like, last night was when I checked, it was high, like over thirty eight.",
+      "source_quote": "I think, like, last night was when I checked, it was high, like over thirty eight."
+    },
+    {
+      "id": "fever_high",
+      "category": "presenting complaint",
+      "clinical": "Fever was over 38 degrees Celsius.",
+      "lay": "It was high, like over thirty eight.",
+      "source_quote": "I think, like, last night was when I checked, it was high, like over thirty eight."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's been dry.",
+      "source_quote": "It's been dry."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has worsened a little over the past four days.",
+      "lay": "A little bit, yeah.",
+      "source_quote": "Uh, a little bit, yeah."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports fatigue.",
+      "lay": "Yes.",
+      "source_quote": "Uhm, yes."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "breathing_difficulties",
+      "category": "negatives",
+      "clinical": "No difficulties breathing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain or pressure reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient has a runny nose.",
+      "lay": "My nose has been a little bit runny.",
+      "source_quote": "Yeah, my nose has been a little bit runny."
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Runny nose started over the past four days.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "No pain.",
+      "source_quote": "No pain."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_symptoms",
+      "category": "negatives",
+      "clinical": "No urinary symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "rash",
+      "category": "negatives",
+      "clinical": "No rash reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "taste_smell_changes",
+      "category": "presenting complaint",
+      "clinical": "Changes in sense of smell reported.",
+      "lay": "I haven't been able to smell as well.",
+      "source_quote": "Uh, yeah, I haven't been able to smell as well."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of depression and anxiety.",
+      "lay": "I have depression and anxiety.",
+      "source_quote": "Uh, depression and anxiety."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No past surgeries or hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No allergies reported.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smoked briefly in high school but has not smoked in the last twenty years.",
+      "lay": "I smoked when I was in high school very briefly, but I haven't smoked anything in the last twenty years.",
+      "source_quote": "Uhm, I smoked when I was in high school very briefly, but I haven't smoked anything in the last twenty years."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Patient uses marijuana edibles occasionally.",
+      "lay": "We'll use edibles every once in a while.",
+      "source_quote": "Uh, we'll use edibles every once in a while."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with girlfriend and a dog.",
+      "lay": "I live with my girlfriend, and a dog.",
+      "source_quote": "I live with my girlfriend, and a dog."
+    },
+    {
+      "id": "contact_with_sick_person",
+      "category": "social history",
+      "clinical": "Girlfriend has been fatigued since returning from a work trip.",
+      "lay": "She's been fatigued since coming back.",
+      "source_quote": "She's been fatigued since coming back."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've been working from home.",
+      "source_quote": "No, I've been working from home."
+    },
+    {
+      "id": "lung_conditions",
+      "category": "negatives",
+      "clinical": "No asthma or COPD reported.",
+      "lay": "Right, I don't have anything like that.",
+      "source_quote": "Right, I don't have anything like that."
+    },
+    {
+      "id": "family_history",
+      "category": "negatives",
+      "clinical": "No family history of medical conditions reported.",
+      "lay": "No, nothing that runs in the family.",
+      "source_quote": "Uhm, no, nothing that runs in the family."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "case_id": "RES0116",
+  "source_transcript": "data/fareez/transcripts/RES0116.txt",
+  "dropped_facts": [
+    "family_history_heart_conditions"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "acute otitis media",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "James",
+    "age": "3 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I'm just bringing my son here to the clinic. He's been having an ear ache.",
+  "facts": [
+    {
+      "id": "ear_ache_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of ear pain is one week.",
+      "lay": "He's been complaining of ear ache for the last week.",
+      "source_quote": "he's been complaining of uh ear ache in his uh I think it's mainly in his left ear for the last, I'd say at least a week."
+    },
+    {
+      "id": "ear_ache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of ear pain includes discomfort and crying due to pain.",
+      "lay": "He's been having discomfort and started crying because of how much pain he is having.",
+      "source_quote": "he's been kind of just having discomfort um and over the last few days uh he also started crying because of how much pain he is having."
+    },
+    {
+      "id": "ear_ache_location",
+      "category": "presenting complaint",
+      "clinical": "Ear pain is localized to the left ear.",
+      "lay": "It's mainly in his left ear.",
+      "source_quote": "I think it's mainly in his left ear."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever was yesterday.",
+      "lay": "He actually had a fever just yesterday of like 39 degrees Celsius.",
+      "source_quote": "he actually had a fever just yesterday of like 39 degrees Celsius."
+    },
+    {
+      "id": "fever_temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever measured at 39 degrees Celsius.",
+      "lay": "He actually had a fever just yesterday of like 39 degrees Celsius.",
+      "source_quote": "he actually had a fever just yesterday of like 39 degrees Celsius."
+    },
+    {
+      "id": "ear_discharge",
+      "category": "presenting complaint",
+      "clinical": "Presence of clear to yellowish fluid from the left ear.",
+      "lay": "We did see some clear to almost clear to yellowish fluid from his affected ear.",
+      "source_quote": "I think we did uh see some um just kind of clear to almost uh clear to yellowish fluid from his affected ear."
+    },
+    {
+      "id": "ear_discharge_color",
+      "category": "presenting complaint",
+      "clinical": "Ear discharge has a yellow tinge.",
+      "lay": "It was a bit of a yellow tinge to it as well.",
+      "source_quote": "like it was a bit of a yellow tinge to to it as well."
+    },
+    {
+      "id": "ear_scratching_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of ear scratching is one week.",
+      "lay": "He was itching like pretty much this whole week.",
+      "source_quote": "he was he was itching like pretty much this whole week."
+    },
+    {
+      "id": "crying_onset",
+      "category": "presenting complaint",
+      "clinical": "Crying due to ear pain started four days ago.",
+      "lay": "The crying actually started just I would say four days ago.",
+      "source_quote": "the crying actually started just I would say four days ago."
+    },
+    {
+      "id": "right_ear_normal",
+      "category": "presenting complaint",
+      "clinical": "Right ear appears normal, no complaints.",
+      "lay": "The right ear looks normal.",
+      "source_quote": "the right ear looks normal?"
+    },
+    {
+      "id": "past_ear_infections",
+      "category": "past medical history",
+      "clinical": "History of ear infections at age 2.",
+      "lay": "He did have a couple ear infections when he was like 2 years old.",
+      "source_quote": "he did have uh like he used to, probably when he was uh like 2 years old, he did have a couple ear infections."
+    },
+    {
+      "id": "past_ear_infection_treatment",
+      "category": "past medical history",
+      "clinical": "One past ear infection treated with antibiotics.",
+      "lay": "I think one time they were treated with antibiotics.",
+      "source_quote": "I think one time they were, but I I'm pretty sure that was on, in his right ear."
+    },
+    {
+      "id": "ear_tubes",
+      "category": "negatives",
+      "clinical": "No history of ear tubes insertion.",
+      "lay": "He's never had to get like tubes inserted or anything like that.",
+      "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "stuffy_nose_history",
+      "category": "past medical history",
+      "clinical": "History of stuffy nose last week.",
+      "lay": "He was a bit stuffy like last week.",
+      "source_quote": "he was a bit like stuffy like last week I would say."
+    },
+    {
+      "id": "stuffy_nose_duration",
+      "category": "past medical history",
+      "clinical": "Stuffy nose lasted for two weeks.",
+      "lay": "Maybe even, maybe two weeks ago.",
+      "source_quote": "maybe even, maybe two weeks ago."
+    },
+    {
+      "id": "coughing",
+      "category": "negatives",
+      "clinical": "No coughing reported.",
+      "lay": "He hasn't been really coughing.",
+      "source_quote": "he hasn't been really coughing."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fainting_spells",
+      "category": "negatives",
+      "clinical": "No fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "confusion",
+      "category": "negatives",
+      "clinical": "No confusion reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Not that I know of.",
+      "source_quote": "Uh not that I know of."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No, no, no nausea or vomiting.",
+      "source_quote": "Uh no, no, no nausea or vomiting."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No, no, no nausea or vomiting.",
+      "source_quote": "Uh no, no, no nausea or vomiting."
+    },
+    {
+      "id": "appetite_change",
+      "category": "negatives",
+      "clinical": "No significant appetite change reported.",
+      "lay": "No, uh, maybe a little bit more fussy just, but I don't know if that's probably due to the pain.",
+      "source_quote": "Uh no, uh, maybe a little bit more fussy just, but I don't know if that's probably due to the pain."
+    },
+    {
+      "id": "urine_changes",
+      "category": "negatives",
+      "clinical": "No changes in urine reported.",
+      "lay": "His urine has been the same, like no changes.",
+      "source_quote": "Uh his urine has been the same, like no changes."
+    },
+    {
+      "id": "medications",
+      "category": "negatives",
+      "clinical": "No medications currently taken.",
+      "lay": "No, no medications.",
+      "source_quote": "Uh no, no medications."
+    },
+    {
+      "id": "immunizations",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yeah, he's all up to date.",
+      "source_quote": "Yeah, he's all up to date."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Not that we know of.",
+      "source_quote": "Um not that we know of."
+    },
+    {
+      "id": "family_history_ear_conditions",
+      "category": "family history",
+      "clinical": "No family history of ear conditions.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "family_history_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung conditions.",
+      "lay": "Um no, we've been pretty healthy as parents.",
+      "source_quote": "Um no, we've been pretty healthy as parents."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No one at home smokes.",
+      "lay": "No, no one smokes.",
+      "source_quote": "No, no one smokes."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with mother and father, no siblings.",
+      "lay": "He lives with me, his father, and his mother as well.",
+      "source_quote": "So he lives with um me, his father, and his mother as well."
+    },
+    {
+      "id": "sibling_status",
+      "category": "social history",
+      "clinical": "Only child, no siblings.",
+      "lay": "He's an only child.",
+      "source_quote": "No siblings, he's an only child."
+    },
+    {
+      "id": "home_environment",
+      "category": "social history",
+      "clinical": "Stable home environment with no financial issues.",
+      "lay": "We've been pretty fortunate like it's, no financial issues.",
+      "source_quote": "No, we've been pretty uh fortunate like it it's, no financial issues."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "I don't think so.",
+      "source_quote": "Um I don't think so."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

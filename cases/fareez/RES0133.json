@@ -1,0 +1,255 @@
+{
+  "case_id": "RES0133",
+  "source_transcript": "data/fareez/transcripts/RES0133.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral laryngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "12 years",
+    "gender": "null",
+    "occupation": "null"
+  },
+  "opening_line": "Hi, I'm here because I had this cough for a couple days and now my voice still hasn't recovered.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "That started three days ago.",
+      "source_quote": "That started three days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough.",
+      "lay": "I've had this cough for a couple days.",
+      "source_quote": "I'm here because I, I had this cough for a couple days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It's pretty dry.",
+      "source_quote": "No, it's pretty dry."
+    },
+    {
+      "id": "voice_change_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of voice change.",
+      "lay": "That started about yesterday.",
+      "source_quote": "Yeah, that, so, well no, actually that started about yesterday."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Presence of sore throat.",
+      "lay": "It hurts because I'm coughing, but it doesn't seem like it's my actual throat.",
+      "source_quote": "Um I have, so, it hurts because I'm coughing, but it doesn't seem like it's my actual throat."
+    },
+    {
+      "id": "runny_nose",
+      "category": "past medical history",
+      "clinical": "History of runny nose.",
+      "lay": "I have had a runny nose before, but no eye discharge.",
+      "source_quote": "I have had uh, I've had a runny nose before, but no eye discharge."
+    },
+    {
+      "id": "runny_nose_resolution",
+      "category": "past medical history",
+      "clinical": "Resolution of runny nose.",
+      "lay": "Yeah, that's gone, yeah that's gone. That went away but like, um, yeah, two days ago maybe.",
+      "source_quote": "Yeah, that's gone, yeah that's gone. That went away but like, um, yeah, two days ago maybe."
+    },
+    {
+      "id": "weight_change",
+      "category": "presenting complaint",
+      "clinical": "Recent weight change.",
+      "lay": "I've had some weight gain over the past like six months.",
+      "source_quote": "Um, I've had some weight gain over the past like six months."
+    },
+    {
+      "id": "weight_gain_amount",
+      "category": "presenting complaint",
+      "clinical": "Amount of weight gain.",
+      "lay": "Just maybe like 5, 10 pounds.",
+      "source_quote": "Uh just, maybe like 5, 10 pounds. 5 to 10 pounds, somewhere around there."
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "Absence of phlegm production.",
+      "lay": "No, I wasn't producing any phlegm.",
+      "source_quote": "No, it's pretty dry."
+    },
+    {
+      "id": "no_blood",
+      "category": "negatives",
+      "clinical": "Absence of hemoptysis.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "Absence of wheezing.",
+      "lay": "No, uh, no, nothing like that.",
+      "source_quote": "No, uh, no, nothing like that."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Absence of nausea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Absence of abdominal pain.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "Absence of urinary problems.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "Absence of muscle aches.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_joint_pains",
+      "category": "negatives",
+      "clinical": "Absence of joint pains.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_loss_of_taste",
+      "category": "negatives",
+      "clinical": "Absence of loss of taste.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell",
+      "category": "negatives",
+      "clinical": "Absence of loss of smell.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "Absence of skin changes or rashes.",
+      "lay": "Nope, nothing like that.",
+      "source_quote": "Nope, nothing like that."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Absence of known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "negatives",
+      "clinical": "No smoking in the home.",
+      "lay": "Uh no, no one smokes at home.",
+      "source_quote": "Uh no, no one smokes at home."
+    },
+    {
+      "id": "family_history_heart_disease",
+      "category": "family history",
+      "clinical": "Family history of heart disease.",
+      "lay": "Heart disease runs on my father's side of the family.",
+      "source_quote": "I know, um, like, heart disease, runs on my father's side of the family."
+    },
+    {
+      "id": "friends_experimented_with_drugs",
+      "category": "social history",
+      "clinical": "Friends have experimented with drugs or alcohol.",
+      "lay": "I know like some of my friends have uh, tried alcohol and try marijuana, but I haven't experimented yet.",
+      "source_quote": "I know like some of my friends have uh, tried alcohol and try marijuana, but I haven't experimented yet."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "social history",
+      "clinical": "Immunizations status.",
+      "lay": "I have everything except for that HPV vaccine.",
+      "source_quote": "Uh, so I have everything except for that HPV vaccine."
+    },
+    {
+      "id": "school_grade",
+      "category": "social history",
+      "clinical": "Current school grade.",
+      "lay": "I'm in grade 7 now.",
+      "source_quote": "I'm in grade 7 or, yeah grade 7 now."
+    }
+  ]
+}

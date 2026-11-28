@@ -1,0 +1,292 @@
+{
+  "case_id": "RES0003",
+  "source_transcript": "data/fareez/transcripts/RES0003.txt",
+  "dropped_facts": [
+    "normal_growth_and_development"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "strep throat",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Joey",
+    "age": "3 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My son Joey has had a sore throat for the last couple of days.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "He's had a sore throat now for the last couple of days.",
+      "source_quote": "who he's had a sore throat now for the last couple of days."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "It started about 3 days ago.",
+      "source_quote": "probably yeah about 3 days ago."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing solid food.",
+      "lay": "He says it's hard to swallow.",
+      "source_quote": "He does say it hurts to swallow as well."
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite for solid food.",
+      "lay": "He hasn't been eating as much like solid food.",
+      "source_quote": "he's definitely the last couple of days hasn't been eating as much like solid food."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "His temperature was pretty high, like 39.4.",
+      "source_quote": "it's pretty high actually, it was like 39.4."
+    },
+    {
+      "id": "no_swollen_lymph_nodes",
+      "category": "negatives",
+      "clinical": "Absence of swollen lymph nodes.",
+      "lay": "I haven't noticed anything on his neck.",
+      "source_quote": "No, not I haven't noticed anything on his neck."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "Absence of rashes.",
+      "lay": "No rashes.",
+      "source_quote": "No rashes."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Absence of chills or night sweats.",
+      "lay": "Nothing like that that we've noticed, no shaking or or sweaty bed.",
+      "source_quote": "nothing like that that we've noticed, no shaking or or sweaty bed."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "Absence of nasal congestion.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Uh, no, nothing like that."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No cough.",
+      "source_quote": "No cough."
+    },
+    {
+      "id": "no_body_aches",
+      "category": "negatives",
+      "clinical": "Absence of body aches.",
+      "lay": "No, it's mostly just been his throat that he's complaining about.",
+      "source_quote": "it's mostly just been is his throat his throat that he's complaining about."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "He hasn't mentioned anything with his head.",
+      "source_quote": "He hasn't mentioned anything with his head."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No vomiting.",
+      "source_quote": "Ah no vomiting."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "negatives",
+      "clinical": "Normal bowel movements.",
+      "lay": "His bowel movements have been normal.",
+      "source_quote": "his his bowel movements have been normal."
+    },
+    {
+      "id": "normal_urination",
+      "category": "negatives",
+      "clinical": "Normal urination.",
+      "lay": "His usual amount is as far as I know.",
+      "source_quote": "His usual amount is as, as far as I know."
+    },
+    {
+      "id": "no_eye_issues",
+      "category": "negatives",
+      "clinical": "Absence of eye issues.",
+      "lay": "His eyes have looked normal to me.",
+      "source_quote": "his eyes of have looked normal to me."
+    },
+    {
+      "id": "no_ear_issues",
+      "category": "negatives",
+      "clinical": "Absence of ear issues.",
+      "lay": "Those have also been normal.",
+      "source_quote": "Those have also been normal."
+    },
+    {
+      "id": "no_mouth_sores",
+      "category": "negatives",
+      "clinical": "Absence of mouth sores.",
+      "lay": "No, it does kinda look like there. It's pretty red in the back of his throat.",
+      "source_quote": "Um no, it does kinda look like there. It's pretty red in the back of his throat."
+    },
+    {
+      "id": "past_sore_throats",
+      "category": "past medical history",
+      "clinical": "History of past sore throats.",
+      "lay": "He's had sore throats before.",
+      "source_quote": "he's had sore throats before."
+    },
+    {
+      "id": "more_severe_sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Current sore throat is more severe than past episodes.",
+      "lay": "I think this one is a bit more severe.",
+      "source_quote": "I think this one is a bit more severe."
+    },
+    {
+      "id": "tylenol_used",
+      "category": "medication",
+      "clinical": "Use of Tylenol for fever and pain.",
+      "lay": "We did use some Tylenol and it brought the fever down.",
+      "source_quote": "we we did use some Tylenol and it brought the fever down."
+    },
+    {
+      "id": "otherwise_healthy",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "He's otherwise healthy, no medical conditions.",
+      "source_quote": "he's otherwise healthy no medical conditions."
+    },
+    {
+      "id": "no_previous_doctor_visits",
+      "category": "past medical history",
+      "clinical": "No previous doctor visits.",
+      "lay": "He hasn't been, had a reason to see a doctor before.",
+      "source_quote": "hasn't been, had a reason to see a doctor before."
+    },
+    {
+      "id": "gestational_diabetes",
+      "category": "past medical history",
+      "clinical": "History of gestational diabetes during pregnancy.",
+      "lay": "I had gestational diabetes, but it was treated with diet.",
+      "source_quote": "so had um gestational diabetes, but it was treated, it was treated with diet."
+    },
+    {
+      "id": "normal_pregnancy",
+      "category": "past medical history",
+      "clinical": "Normal pregnancy without complications.",
+      "lay": "No complications to the pregnancy from that regard as far as I know.",
+      "source_quote": "no complications to the pregnancy from that regard as far as I know."
+    },
+    {
+      "id": "no_substance_use_during_pregnancy",
+      "category": "negatives",
+      "clinical": "No alcohol or drug use during pregnancy.",
+      "lay": "No, nothing like that. No. No smoking either.",
+      "source_quote": "No, nothing like that. No. No smoking either."
+    },
+    {
+      "id": "vaginal_delivery",
+      "category": "past medical history",
+      "clinical": "Vaginal delivery at full term.",
+      "lay": "It was a vaginal delivery just after 38 weeks.",
+      "source_quote": "It was a vaginal delivery just after 38 weeks."
+    },
+    {
+      "id": "normal_birth_weight",
+      "category": "past medical history",
+      "clinical": "Normal birth weight.",
+      "lay": "He was just over 3 kilograms.",
+      "source_quote": "I think he was like just over 3 kilograms."
+    },
+    {
+      "id": "no_breathing_issues_after_birth",
+      "category": "past medical history",
+      "clinical": "No breathing issues or jaundice after birth.",
+      "lay": "No breathing issues or or jaundice. He came home with us right away.",
+      "source_quote": "no breathing issues or or jaundice. He came home with us right away."
+    },
+    {
+      "id": "up_to_date_immunizations",
+      "category": "past medical history",
+      "clinical": "Up to date with immunizations.",
+      "lay": "He is up to date with all his immunizations.",
+      "source_quote": "He is yes."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "Not that we're aware of.",
+      "source_quote": "Not that we're aware of."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No family history of any lung conditions.",
+      "source_quote": "no family history of any lung conditions."
+    },
+    {
+      "id": "lives_with_parents_and_sister",
+      "category": "social history",
+      "clinical": "Lives with parents and sister.",
+      "lay": "He lives with myself, and his father and then sister.",
+      "source_quote": "So he lives with my myself, and his father and then sister."
+    },
+    {
+      "id": "supportive_home_environment",
+      "category": "social history",
+      "clinical": "Supportive home environment.",
+      "lay": "Things are great at home. It's a really supportive environment.",
+      "source_quote": "Oh, things are are great at home. It's a really supportive environment."
+    },
+    {
+      "id": "no_smoking_at_home",
+      "category": "negatives",
+      "clinical": "No one smokes at home.",
+      "lay": "No one smokes at home.",
+      "source_quote": "No one smokes at home."
+    },
+    {
+      "id": "few_area_rugs",
+      "category": "social history",
+      "clinical": "Presence of area rugs at home.",
+      "lay": "I think there's a few area rugs around, but most of the carpets are gone.",
+      "source_quote": "I think there's there's a few area rugs around, but most of the carpets are gone."
+    },
+    {
+      "id": "no_breathing_issues",
+      "category": "negatives",
+      "clinical": "No breathing issues.",
+      "lay": "No problems breathing.",
+      "source_quote": "Um no problems breathing."
+    },
+    {
+      "id": "husky_voice",
+      "category": "presenting complaint",
+      "clinical": "Voice sounds husky.",
+      "lay": "His voice does sound a bit off. A bit husky.",
+      "source_quote": "his voice does sound a bit, a little bit off. A bit Husky."
+    },
+    {
+      "id": "no_febrile_seizures",
+      "category": "negatives",
+      "clinical": "No history of febrile seizures.",
+      "lay": "I haven't seen any like limb jerking or anything like that.",
+      "source_quote": "I haven't seen any like limb jerking or anything like that."
+    }
+  ]
+}

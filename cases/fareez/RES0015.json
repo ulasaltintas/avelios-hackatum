@@ -1,0 +1,300 @@
+{
+  "case_id": "RES0015",
+  "source_transcript": "data/fareez/transcripts/RES0015.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "tuberculosis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Amit",
+    "age": "20 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having just a worsening breathlessness.",
+  "facts": [
+    {
+      "id": "breathlessness_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of breathlessness.",
+      "lay": "The breathlessness started six weeks ago.",
+      "source_quote": "Yeah."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "The cough started around the same time the breathlessness started, so around six weeks.",
+      "source_quote": "I'd say around the same time the breathlessness started, so around six weeks."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever episodes.",
+      "lay": "I've kind of had a fever on and off in the last couple weeks.",
+      "source_quote": "The fever I've kind of had on and off in the last couple weeks."
+    },
+    {
+      "id": "breathlessness_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of breathlessness episodes.",
+      "lay": "It's pretty much there most of the time.",
+      "source_quote": "Um I would say it's pretty much there most of the time."
+    },
+    {
+      "id": "breathlessness_exertion",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness worsens with exertion.",
+      "lay": "It sometimes gets worse when I'm exerting myself.",
+      "source_quote": "It sometimes gets worse when I'm exerting myself."
+    },
+    {
+      "id": "breathlessness_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of breathlessness episodes when worsened.",
+      "lay": "When it gets worse, it lasts a couple minutes to 10 to 15 minutes.",
+      "source_quote": "when it's getting worse like it lasts a couple minutes to, I would say like 10 to 15 minutes."
+    },
+    {
+      "id": "breathlessness_quality",
+      "category": "presenting complaint",
+      "clinical": "Quality of breathlessness.",
+      "lay": "I just can't seem to take deep breaths.",
+      "source_quote": "I think it's more I just can't seem to take like deep breaths."
+    },
+    {
+      "id": "breathlessness_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for breathlessness.",
+      "lay": "Nothing really causes it.",
+      "source_quote": "nothing, nothing really causes it."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "presenting complaint",
+      "clinical": "Presence of sick contacts.",
+      "lay": "There are some people living in my house that have a bad cough over the last few weeks.",
+      "source_quote": "there are some people living in my house that have a bad cough over the last few weeks."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Color of sputum produced.",
+      "lay": "Sometimes it's like brownish in color and sometimes it's green.",
+      "source_quote": "sometimes it's like brownish in color and sometimes it's green."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Amount of sputum produced.",
+      "lay": "Maybe like a spoonful I would say.",
+      "source_quote": "Maybe like a like a spoonful I would say."
+    },
+    {
+      "id": "night_sweats_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of night sweats.",
+      "lay": "I've been getting it more frequently, like every other night.",
+      "source_quote": "I think in the last two weeks I've been getting it more frequently, like I would say every other night."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Perceived weight loss.",
+      "lay": "I think I'm losing a little bit of weight over the last couple weeks.",
+      "source_quote": "I would say I think I'm losing a little bit of weight over the last couple weeks."
+    },
+    {
+      "id": "pink_sputum",
+      "category": "presenting complaint",
+      "clinical": "Presence of pink-tinged sputum.",
+      "lay": "There is like a little bit of pink, pink tinged sputum as well.",
+      "source_quote": "there is like a little bit of pink, pink tinged sputum as well."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoking history.",
+      "lay": "I smoke like I would say like 5 cigarettes a day.",
+      "source_quote": "I smoke like I would say like 5 cigarettes a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Duration of smoking habit.",
+      "lay": "I've been smoking for around 10 years.",
+      "source_quote": "Around 10 years."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption.",
+      "lay": "I don't drink and I don't do any drugs either.",
+      "source_quote": "I don't drink and I don't do any drugs either."
+    },
+    {
+      "id": "unprotected_sex",
+      "category": "social history",
+      "clinical": "History of unprotected sex.",
+      "lay": "I've never had unprotected sex.",
+      "source_quote": "No."
+    },
+    {
+      "id": "previous_chest_infection",
+      "category": "past medical history",
+      "clinical": "History of chest infection.",
+      "lay": "A couple years ago, they did give me some antibiotics for a chest infection.",
+      "source_quote": "Um I think when I was back in India a couple years ago, they did give me some antibiotics for like a chest infection."
+    },
+    {
+      "id": "chest_infection_type",
+      "category": "past medical history",
+      "clinical": "Type of previous chest infection.",
+      "lay": "I think it was some kind of pneumonia.",
+      "source_quote": "I think it was some kind of pneumonia."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I'm not allergic to anything.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I have no chest pain at all.",
+      "source_quote": "No, no chest pain at all."
+    },
+    {
+      "id": "no_leg_swelling",
+      "category": "negatives",
+      "clinical": "No leg swelling reported.",
+      "lay": "I have no leg swelling.",
+      "source_quote": "No, no swell leg swelling."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart reported.",
+      "lay": "I don't feel like my heart's racing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I have no nausea or vomiting.",
+      "source_quote": "No, no nausea or vomitting."
+    },
+    {
+      "id": "no_changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No changes in my bowel movements.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_urinating",
+      "category": "negatives",
+      "clinical": "No changes in urination reported.",
+      "lay": "It's been fine.",
+      "source_quote": "No, it's been fine."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "I have no headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "I have nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "I have no confusion or memory loss.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "I have nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_eye_pain",
+      "category": "negatives",
+      "clinical": "No eye pain reported.",
+      "lay": "I have no eye pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_vision",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "I have no changes in my vision.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No ear pain reported.",
+      "lay": "I have no ear pain.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes in hearing reported.",
+      "lay": "I have no changes in hearing.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_discharge_ears",
+      "category": "negatives",
+      "clinical": "No ear discharge reported.",
+      "lay": "I have no discharge from my ears.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_discharge_eyes",
+      "category": "negatives",
+      "clinical": "No eye discharge reported.",
+      "lay": "I have no discharge from my eyes.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_cancers_family_history",
+      "category": "negatives",
+      "clinical": "No family history of cancers.",
+      "lay": "No cancers that run in the family.",
+      "source_quote": "No cancers that run in the family, no."
+    },
+    {
+      "id": "no_lung_conditions_family_history",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No.",
+      "source_quote": "No OK, how about cancers?"
+    },
+    {
+      "id": "no_heart_conditions_family_history",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions.",
+      "lay": "No.",
+      "source_quote": "No OK, how about cancers?"
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

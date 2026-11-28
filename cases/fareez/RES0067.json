@@ -1,0 +1,162 @@
+{
+  "case_id": "RES0067",
+  "source_transcript": "data/fareez/transcripts/RES0067.txt",
+  "dropped_facts": [
+    "appetite_sleep_status"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "epiglottitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "2 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "My daughter seems to be getting really sick.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "She was feeling hot two days ago.",
+      "source_quote": "two days ago she was feeling hot and her fever hasn't broken."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever.",
+      "lay": "Her fever hasn't broken since two days ago.",
+      "source_quote": "her fever hasn't broken."
+    },
+    {
+      "id": "fever_temperature",
+      "category": "presenting complaint",
+      "clinical": "Current temperature measurement.",
+      "lay": "The last time I checked her temperature was 38.5.",
+      "source_quote": "The last time I checked her temperature was 38.5."
+    },
+    {
+      "id": "difficulty_swallowing_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of difficulty swallowing.",
+      "lay": "The trouble swallowing started yesterday.",
+      "source_quote": "that started yesterday as well."
+    },
+    {
+      "id": "difficulty_swallowing_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of difficulty swallowing.",
+      "lay": "She's barely even drinking fluids now.",
+      "source_quote": "Now she's barely even drinking fluids."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "Shortness of breath started yesterday.",
+      "source_quote": "Shortness of breath started yesterday as well."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of shortness of breath.",
+      "lay": "It's worse today, which is why I brought her in.",
+      "source_quote": "moreso today which is why I brought her in."
+    },
+    {
+      "id": "drooling_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of drooling.",
+      "lay": "She's been drooling a little bit today.",
+      "source_quote": "Yeah, a little bit today."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Presence of irritability.",
+      "lay": "She's very irritable.",
+      "source_quote": "Yeah, she's very irritable."
+    },
+    {
+      "id": "paleness",
+      "category": "presenting complaint",
+      "clinical": "Presence of paleness.",
+      "lay": "She's looking a little pale though.",
+      "source_quote": "She's looking a little pale though."
+    },
+    {
+      "id": "cough_negatives",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "Not that I noticed.",
+      "source_quote": "Not hat I noticed."
+    },
+    {
+      "id": "nausea_vomiting_diarrhea_constipation_negatives",
+      "category": "negatives",
+      "clinical": "Absence of gastrointestinal symptoms.",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no nothing like that."
+    },
+    {
+      "id": "recent_cough_history",
+      "category": "past medical history",
+      "clinical": "Recent history of cough.",
+      "lay": "She did have a cough 2 weeks ago.",
+      "source_quote": "she did have a cough 2 weeks ago, yeah."
+    },
+    {
+      "id": "recent_cough_resolution",
+      "category": "past medical history",
+      "clinical": "Resolution of recent cough without antibiotics.",
+      "lay": "It kind of went away on its own.",
+      "source_quote": "It kind of went away on its own."
+    },
+    {
+      "id": "daycare_exposure",
+      "category": "social history",
+      "clinical": "Exposure to daycare environment.",
+      "lay": "She goes to daycare so she might have picked something up from there.",
+      "source_quote": "I mean, she goes to daycare so she might have picked something up from there."
+    },
+    {
+      "id": "immunization_status",
+      "category": "past medical history",
+      "clinical": "Immunization status regarding H. flu vaccine.",
+      "lay": "Her immunizations are up to date except for the H. flu vaccine.",
+      "source_quote": "Um, yes, she didn't get the H. flu vaccine though."
+    },
+    {
+      "id": "hospitalization_negatives",
+      "category": "negatives",
+      "clinical": "Absence of past hospitalizations.",
+      "lay": "No.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "family_history_negatives",
+      "category": "negatives",
+      "clinical": "Absence of family history of medical conditions.",
+      "lay": "No.",
+      "source_quote": "Um, no."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Living arrangement with family members.",
+      "lay": "She lives with myself and her older brother.",
+      "source_quote": "I'm she lives with myself as well as her older brother."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

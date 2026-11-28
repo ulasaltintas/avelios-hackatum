@@ -1,0 +1,388 @@
+{
+  "case_id": "MSK0020",
+  "source_transcript": "data/fareez/transcripts/MSK0020.txt",
+  "dropped_facts": [
+    "hip_knee_pain_worse_afternoon",
+    "knee_flexion_discomfort"
+  ],
+  "speaker": "patient",
+  "diagnosis": "osteoarthritis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "64 years",
+    "gender": "male",
+    "occupation": "shop assistant"
+  },
+  "opening_line": "I've been having some issues with my hips as well as my knees.",
+  "facts": [
+    {
+      "id": "hip_knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of hip and knee pain.",
+      "lay": "I've been having issues with my hips as well as my knees for about two months.",
+      "source_quote": "I've just come in today because I've been having some issues with my hips as well as my knees. Just over the last probably a month or two..."
+    },
+    {
+      "id": "hip_knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of hip and knee pain.",
+      "lay": "It's been going on for about two months.",
+      "source_quote": "Yeah, maybe up to two months actually."
+    },
+    {
+      "id": "hip_knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain in hips and knees.",
+      "lay": "It's kind of like this achy pain, kind of deep within the joints themselves.",
+      "source_quote": "It's kind of like this uh, achy pain, kind of deep within the joints themselves."
+    },
+    {
+      "id": "hip_knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain on a scale of 1 to 10.",
+      "lay": "I would say it's probably like a 7.",
+      "source_quote": "Probably like a 7."
+    },
+    {
+      "id": "hip_knee_pain_worse_morning",
+      "category": "presenting complaint",
+      "clinical": "Pain is worse in the morning.",
+      "lay": "It's more stiff in the morning first.",
+      "source_quote": "It's worse in the, so it's stiff, more stiff in the morning first."
+    },
+    {
+      "id": "hip_knee_pain_exertion",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with exertion.",
+      "lay": "It gets worse if I'm just exerting myself too much.",
+      "source_quote": "...if I'm just exerting myself too much."
+    },
+    {
+      "id": "hip_knee_pain_improvement_advil",
+      "category": "presenting complaint",
+      "clinical": "Pain improves with Advil.",
+      "lay": "I think I've taken some Advil that does help with the pain.",
+      "source_quote": "...I've taken some Advil that does help with the pain."
+    },
+    {
+      "id": "hip_knee_pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain is localized to hips and knees.",
+      "lay": "It's mainly in those areas.",
+      "source_quote": "It's mainly in those areas."
+    },
+    {
+      "id": "hip_knee_stiffness",
+      "category": "presenting complaint",
+      "clinical": "Stiffness in hips and knees.",
+      "lay": "I've been getting this stiffness and pain throughout the day.",
+      "source_quote": "...I've been just getting, this stiffness and pain especially, uh, throughout the day..."
+    },
+    {
+      "id": "hip_knee_pain_history",
+      "category": "negatives",
+      "clinical": "No previous history of similar pain.",
+      "lay": "I've never experienced this type of pain before.",
+      "source_quote": "Uh, no, not really."
+    },
+    {
+      "id": "numbness_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "memory_loss_confusion",
+      "category": "negatives",
+      "clinical": "No memory loss or confusion.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "joint_pain_elsewhere",
+      "category": "negatives",
+      "clinical": "No joint pains or muscle aches elsewhere.",
+      "lay": "I haven't really felt any other pain in any other joint so far.",
+      "source_quote": "Uhm, no, I haven't really felt any other pain in any other joint so far."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fevers_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills.",
+      "lay": "No fevers or chills.",
+      "source_quote": "Uh, no fevers or chills."
+    },
+    {
+      "id": "rashes",
+      "category": "negatives",
+      "clinical": "No rashes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "changes_vision_hearing_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in vision, hearing, smell, or taste.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "coughing_wheezing_shortness_breath",
+      "category": "negatives",
+      "clinical": "No coughing, wheezing, or shortness of breath.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "chest_pain_palpitations",
+      "category": "negatives",
+      "clinical": "No chest pain or heart palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "changes_bowel_movements",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "changes_urinating",
+      "category": "negatives",
+      "clinical": "No changes in urinating.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "past_medical_history_hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I do have a prior history of hypertension.",
+      "source_quote": "Uhm, so I do have a prior history of hypertension as well as high cholesterol, diabetes, type 2 diabetes and also a bit more on the overweight side."
+    },
+    {
+      "id": "past_medical_history_high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I do have a prior history of high cholesterol.",
+      "source_quote": "Uhm, so I do have a prior history of hypertension as well as high cholesterol, diabetes, type 2 diabetes and also a bit more on the overweight side."
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes.",
+      "lay": "I do have a prior history of diabetes, type 2 diabetes.",
+      "source_quote": "Uhm, so I do have a prior history of hypertension as well as high cholesterol, diabetes, type 2 diabetes and also a bit more on the overweight side."
+    },
+    {
+      "id": "overweight",
+      "category": "past medical history",
+      "clinical": "Patient is overweight.",
+      "lay": "I'm a bit more on the overweight side.",
+      "source_quote": "Uhm, so I do have a prior history of hypertension as well as high cholesterol, diabetes, type 2 diabetes and also a bit more on the overweight side."
+    },
+    {
+      "id": "medication_telmisartan",
+      "category": "medication",
+      "clinical": "Taking Telmisartan for hypertension.",
+      "lay": "I'm taking this medication called Telmisartan for blood pressure.",
+      "source_quote": "Yeah, so blood pressure, I'm taking this medication called Telmisartan."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Taking Metformin for diabetes.",
+      "lay": "For diabetes, I'm taking metformin.",
+      "source_quote": "And then for blood pressure, I'm taking uh, metformin."
+    },
+    {
+      "id": "medication_atorvastatin",
+      "category": "medication",
+      "clinical": "Taking Atorvastatin for cholesterol.",
+      "lay": "For cholesterol, I'm taking Atorvastatin.",
+      "source_quote": "And then for the cholesterol I'm taking, and this medication, called Atorvastatin."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "I have no allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Patient believes immunizations are up to date.",
+      "lay": "Yeah, as far as I know.",
+      "source_quote": "Yeah, as far as I know."
+    },
+    {
+      "id": "family_history_heart_conditions",
+      "category": "family history",
+      "clinical": "Family history of heart conditions.",
+      "lay": "My father had some heart issues; he did have a heart attack in his 70s.",
+      "source_quote": "I I think my father, maybe he had some heart issues. He did have a heart attack in his, let's see, like in the 70s."
+    },
+    {
+      "id": "no_family_history_musculoskeletal_issues",
+      "category": "family history",
+      "clinical": "No known family history of musculoskeletal issues.",
+      "lay": "Not that I know of, no.",
+      "source_quote": "Not that I know of, no."
+    },
+    {
+      "id": "no_family_history_autoimmune_conditions",
+      "category": "family history",
+      "clinical": "No known family history of autoimmune conditions.",
+      "lay": "I don't think so. I can't recall any autoimmune condition.",
+      "source_quote": "Uhm, I don't think so. Uh, I can't, I can't recall any autoimmune condition."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker for 40 years.",
+      "lay": "I used to smoke a pack a day for probably 40 years of my life.",
+      "source_quote": "Yeah, I used to smoke a probably up until when I was like 65 or something. So, probably for 40 years of my life."
+    },
+    {
+      "id": "no_marijuana_use",
+      "category": "social history",
+      "clinical": "No marijuana use.",
+      "lay": "No, I don't consume marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No other recreational drugs.",
+      "source_quote": "No. No other recreational drugs."
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "social history",
+      "clinical": "No alcohol use currently.",
+      "lay": "I don't drink alcohol anymore.",
+      "source_quote": "Uh, nope, not anymore."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with wife in a condominium.",
+      "lay": "I live with my wife in a small condominium.",
+      "source_quote": "Right now, I live with my wife and we live in a small condominium."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_redness_swelling_hips",
+      "category": "negatives",
+      "clinical": "No redness or swelling in hips.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "no_redness_swelling_knees",
+      "category": "negatives",
+      "clinical": "No redness or swelling in knees.",
+      "lay": "Not really, no.",
+      "source_quote": "Not really, no."
+    },
+    {
+      "id": "no_atrophy_deformities_skin_changes_hips",
+      "category": "negatives",
+      "clinical": "No atrophy, deformities, or skin changes in hips.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_atrophy_deformities_skin_changes_knees",
+      "category": "negatives",
+      "clinical": "No atrophy, deformities, or skin changes in knees.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_grating_sensation_hips",
+      "category": "negatives",
+      "clinical": "No grating sensation in hips.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "hip_stiffness",
+      "category": "presenting complaint",
+      "clinical": "Stiffness in hips.",
+      "lay": "There is still a little bit of stiffness in my hips.",
+      "source_quote": "...but there is still a little bit of stiffness."
+    },
+    {
+      "id": "knee_stiffness",
+      "category": "presenting complaint",
+      "clinical": "Stiffness in knees.",
+      "lay": "I feel like I feel more of the grating sound in my knees.",
+      "source_quote": "Uhm, yeah, a little stiffness in my knees."
+    },
+    {
+      "id": "knee_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Discomfort in knees during palpation.",
+      "lay": "I feel more of the grating sound in my knees.",
+      "source_quote": "I feel like I feel more of the grating sound in my knees."
+    },
+    {
+      "id": "hip_flexion_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Discomfort during hip flexion.",
+      "lay": "I can't really go down that far, but yeah, even bending, as much as I can, there is some discomfort there.",
+      "source_quote": "Yeah, that's a I can't really go down that far. But yeah, even bending, as much as I can, there is some discomfort there."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

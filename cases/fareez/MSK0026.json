@@ -1,0 +1,213 @@
+{
+  "case_id": "MSK0026",
+  "source_transcript": "data/fareez/transcripts/MSK0026.txt",
+  "dropped_facts": [
+    "pain_duration",
+    "pain_severity",
+    "pain_radiation",
+    "kneeling_makes_pain_worse",
+    "flexing_knee_makes_pain_worse",
+    "no_previous_knee_pain",
+    "no_fever",
+    "no_night_sweats",
+    "no_weight_loss",
+    "no_headaches",
+    "no_changes_to_senses",
+    "no_changes_to_smell_taste",
+    "no_sore_throat_cough",
+    "no_shortness_of_breath",
+    "no_wheezing",
+    "no_chest_pain",
+    "no_lightheadedness",
+    "no_palpitations",
+    "no_nausea_vomiting",
+    "no_abdominal_pain",
+    "no_diarrhea_constipation",
+    "no_urination_issues",
+    "no_joint_pains_elsewhere",
+    "no_neurological_symptoms",
+    "no_fatigue",
+    "no_medication_allergies",
+    "no_previous_surgeries",
+    "no_previous_hospitalizations",
+    "one_child",
+    "no_recent_sick_contacts",
+    "no_recent_travel",
+    "currently_employed",
+    "repetitive_kneeling_job",
+    "no_smoking",
+    "no_recreational_drugs",
+    "no_family_history_musculoskeletal_conditions",
+    "swelling_redness_warmth"
+  ],
+  "speaker": "patient",
+  "diagnosis": "knee bursitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "28 years",
+    "gender": "female",
+    "occupation": "gardener"
+  },
+  "opening_line": "I'm here because my right knee is very painful.",
+  "facts": [
+    {
+      "id": "right_knee_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right knee.",
+      "lay": "My right knee is very painful.",
+      "source_quote": "I'm I'm here because my right knee is very painful."
+    },
+    {
+      "id": "right_knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling in the right knee.",
+      "lay": "It looks kind of swollen.",
+      "source_quote": "It looks kind of swollen."
+    },
+    {
+      "id": "right_knee_warmth",
+      "category": "presenting complaint",
+      "clinical": "Warmth in the right knee.",
+      "lay": "It's also a little bit warm.",
+      "source_quote": "it's it's also a little bit warm."
+    },
+    {
+      "id": "pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain started two weeks ago.",
+      "lay": "It started about two weeks ago.",
+      "source_quote": "It started about two weeks ago."
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located just below the kneecap.",
+      "lay": "It's right in the middle of my knee, just below the bone that, the big knee bone.",
+      "source_quote": "So it's where, so right in the middle of my knee. So just below the bone that, the big knee bone."
+    },
+    {
+      "id": "pain_character_achy",
+      "category": "presenting complaint",
+      "clinical": "Pain is mostly achy.",
+      "lay": "I would say mostly achy.",
+      "source_quote": "I would say mostly achy."
+    },
+    {
+      "id": "pain_character_sharp",
+      "category": "presenting complaint",
+      "clinical": "Pain can be sharp.",
+      "lay": "But it can be sharp.",
+      "source_quote": "but it can be sharp."
+    },
+    {
+      "id": "touching_makes_pain_worse",
+      "category": "presenting complaint",
+      "clinical": "Touching the knee increases pain.",
+      "lay": "If I touch it or palpate it, I guess painful.",
+      "source_quote": "I guess like when I kneel down on it, it gets painful or If I touch it or palpate it, I guess painful."
+    },
+    {
+      "id": "keeping_knee_straight_makes_pain_better",
+      "category": "presenting complaint",
+      "clinical": "Keeping the knee straight alleviates pain.",
+      "lay": "Kind of keeping it straight and not touching it makes it feel better.",
+      "source_quote": "Kind of keeping it straight and not touching it makes it feel better."
+    },
+    {
+      "id": "class_2_obesity",
+      "category": "past medical history",
+      "clinical": "Patient has Class 2 obesity.",
+      "lay": "I have Class 2 obesity.",
+      "source_quote": "Uhm I have Class 2 obesity."
+    },
+    {
+      "id": "left_knee_arthritis",
+      "category": "past medical history",
+      "clinical": "Patient has arthritis in the left knee.",
+      "lay": "I have arthritis in my left knee.",
+      "source_quote": "And then also arthritis in my left knee."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "as well as high blood pressure."
+    },
+    {
+      "id": "ramipril_medication",
+      "category": "medication",
+      "clinical": "Patient takes Ramipril.",
+      "lay": "Currently I'm on Ramipril.",
+      "source_quote": "Currently I'm on Ramipril."
+    },
+    {
+      "id": "ibuprofen_medication",
+      "category": "medication",
+      "clinical": "Patient takes ibuprofen occasionally for osteoarthritis.",
+      "lay": "I take some ibuprofen sometimes for the osteoarthritis in my left knee.",
+      "source_quote": "and I take some ibuprofen sometimes for the osteoarthritis in my left knee."
+    },
+    {
+      "id": "married_for_10_years",
+      "category": "social history",
+      "clinical": "Patient has been married for 10 years.",
+      "lay": "I've been married to my husband for 10 years.",
+      "source_quote": "Yeah, so just with my husband of 10 years."
+    },
+    {
+      "id": "lives_with_husband_daughter",
+      "category": "social history",
+      "clinical": "Patient lives with husband and daughter.",
+      "lay": "I live in a house with my husband and my daughter.",
+      "source_quote": "I live in a house with my husband and my daughter."
+    },
+    {
+      "id": "gardener_occupation",
+      "category": "social history",
+      "clinical": "Patient works as a gardener.",
+      "lay": "I work as a full time gardener for a landscaping company.",
+      "source_quote": "I work as a full time gardener for a landscaping company."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I'll have a glass of wine every other night.",
+      "source_quote": "I'll have a glass of wine every other night."
+    },
+    {
+      "id": "pain_with_palpation",
+      "category": "presenting complaint",
+      "clinical": "Pain with palpation of the knee.",
+      "lay": "When I press down on that swollen area, it causes a bit of pain.",
+      "source_quote": "when I press down on that swollen area, it causes a bit of pain."
+    },
+    {
+      "id": "able_to_bend_knee",
+      "category": "presenting complaint",
+      "clinical": "Patient can bend the knee but experiences pain.",
+      "lay": "I can do that, but when I bend my knee it really hurts.",
+      "source_quote": "I can do that, but when I bend my knee it really hurts."
+    },
+    {
+      "id": "able_to_walk_normally",
+      "category": "presenting complaint",
+      "clinical": "Patient can walk normally but experiences pain.",
+      "lay": "I can walk normally, it just hurts.",
+      "source_quote": "I can walk normally, it just hurts."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

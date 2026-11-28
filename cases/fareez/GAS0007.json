@@ -1,0 +1,191 @@
+{
+  "case_id": "GAS0007",
+  "source_transcript": "data/fareez/transcripts/GAS0007.txt",
+  "dropped_facts": [
+    "family_history_gastrointestinal",
+    "alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "acute appendicitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "26 years",
+    "gender": "male",
+    "occupation": "production manager"
+  },
+  "opening_line": "I've been having some stomach pain.",
+  "facts": [
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal pain.",
+      "lay": "It started hurting more last couple of days, maybe 3 days ago.",
+      "source_quote": "started hurting more last couple of days, maybe 3 days ago I think."
+    },
+    {
+      "id": "abdominal_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of abdominal pain described as crampy.",
+      "lay": "It felt weird, like crampy.",
+      "source_quote": "It felt weird, like crampy."
+    },
+    {
+      "id": "abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of abdominal pain is in the right lower quadrant.",
+      "lay": "Kinda like near my right hip, mainly just in that right lower side.",
+      "source_quote": "kinda like near my right hip like lower where my stomach is that kind of right and below my belly button."
+    },
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of abdominal pain is three days.",
+      "lay": "It's been hurting more for the last three days.",
+      "source_quote": "for the last three days you said it's been hurting more."
+    },
+    {
+      "id": "abdominal_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of abdominal pain is worsening.",
+      "lay": "I feel it's been getting worse to be honest.",
+      "source_quote": "I feel it's been getting worse to be honest."
+    },
+    {
+      "id": "abdominal_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Touching the abdomen and vomiting worsens the pain.",
+      "lay": "Touching it makes it worse, and I puked the other day and that made it definitely feel worse.",
+      "source_quote": "Touching it. Also I puked the the other day and that made it definitely feel worse."
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea associated with abdominal pain.",
+      "lay": "I had nausea associated with the pain.",
+      "source_quote": "Mhm, mhm."
+    },
+    {
+      "id": "abdominal_pain_constancy",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain is constant.",
+      "lay": "It has pretty much stayed in that one spot.",
+      "source_quote": "It has pretty much stayed in that one spot, yeah."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient felt hot but did not take temperature.",
+      "lay": "Felt a bit hot the other day, didn't take a temperature though.",
+      "source_quote": "Felt a bit hot the other day, didn't take a temperature though."
+    },
+    {
+      "id": "bowel_habits_change",
+      "category": "presenting complaint",
+      "clinical": "Change in bowel habits with constipation.",
+      "lay": "Before it was fairly regular, about once a day. Five days ago, I started getting constipated.",
+      "source_quote": "Before it was fairly regular, about once a day. Five days ago, I started getting constipated."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I got diabetes, type 2.",
+      "source_quote": "I got diabetes, type 2."
+    },
+    {
+      "id": "diabetes_control",
+      "category": "past medical history",
+      "clinical": "Diabetes has been mostly well controlled.",
+      "lay": "Most part, doctor checks my sugars.",
+      "source_quote": "Most part, doctor checks my sugars."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient is taking Metformin for diabetes.",
+      "lay": "I'm taking Metformin.",
+      "source_quote": "Metformin? Metformin."
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "No significant surgical history.",
+      "lay": "I had my teeth pulled as a kid, but no.",
+      "source_quote": "I had my teeth pulled as a kid, but no."
+    },
+    {
+      "id": "appendix_status",
+      "category": "past medical history",
+      "clinical": "Appendix is intact.",
+      "lay": "Yeah, yeah, I never had that problem as a kid.",
+      "source_quote": "Yeah, yeah, I never had that problem as a kid."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies.",
+      "lay": "No, sometimes get a little bit congested during the fall, but that's it.",
+      "source_quote": "No, sometimes get a little bit congested during the fall, but that's it."
+    },
+    {
+      "id": "social_history_residence",
+      "category": "social history",
+      "clinical": "Patient lives with family.",
+      "lay": "I got family. Me, the wife, got two kids.",
+      "source_quote": "No, no, I got family. Me, the wife, got two kids."
+    },
+    {
+      "id": "social_history_occupation",
+      "category": "social history",
+      "clinical": "Patient is a production manager.",
+      "lay": "I am a production overseer, production manager over at Fairbanks.",
+      "source_quote": "I am a production overseer, production manager over at Fairbanks."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "No, I don't smoke cigarettes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cannabis_use",
+      "category": "social history",
+      "clinical": "Patient does not use cannabis.",
+      "lay": "No, I don't do cannabis.",
+      "source_quote": "No."
+    },
+    {
+      "id": "substance_use",
+      "category": "social history",
+      "clinical": "No use of other substances.",
+      "lay": "No, I don't use any other substances.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_previous_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No previous history of similar abdominal pain.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "Not off the top of my head, no.",
+      "source_quote": "Not off the top of my head, no."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "case_id": "RES0202",
+  "source_transcript": "data/fareez/transcripts/RES0202.txt",
+  "dropped_facts": [
+    "fever_duration"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "James",
+    "age": "5 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi. So I just brought in my son he's 5.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "He started to have a bit of like a cough.",
+      "source_quote": "he started to have a bit of like a cough."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 3 days.",
+      "lay": "It's been more like 3 days.",
+      "source_quote": "Its been more like like 3 days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "I think it's dry.",
+      "source_quote": "I think it's dry."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough severity is worsening.",
+      "lay": "I think so 'cause yeah, the first day he just seemed like a little dry and then yesterday is coughing and today he actually has a fever.",
+      "source_quote": "I think so 'cause yeah, the first day he just seemed like a little dry and then yesterday is coughing and today he actually has a fever."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever.",
+      "lay": "He was like having a bit of a cough. Then yesterday it seemed to get a little bit worse and he was really tired.",
+      "source_quote": "Then yesterday it seemed to get a little bit worse and he was really tired."
+    },
+    {
+      "id": "fever_max_temp",
+      "category": "presenting complaint",
+      "clinical": "Maximum temperature recorded is over 100°F.",
+      "lay": "It was like over 100 though.",
+      "source_quote": "It was like over 100 though."
+    },
+    {
+      "id": "no_productive_cough",
+      "category": "negatives",
+      "clinical": "No productive cough.",
+      "lay": "I haven't noticed him like spitting up anything.",
+      "source_quote": "I haven't noticed him like spitting up anything."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing noted.",
+      "lay": "No, no, not that I've noticed.",
+      "source_quote": "No, no, not that I've noticed."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "No changes in urine.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "No, just like fatigue.",
+      "source_quote": "No, just like fatigue."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "No everyone is really healthy.",
+      "source_quote": "No everyone is really healthy."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts outside of school.",
+      "lay": "Not, not like outside of school.",
+      "source_quote": "Not, not like outside of school."
+    },
+    {
+      "id": "no_environmental_issues",
+      "category": "negatives",
+      "clinical": "No environmental issues reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history except for a broken arm.",
+      "lay": "He hasn't had to go to the doctor like ever like. I mean, he broke his arm once, but that was it.",
+      "source_quote": "I mean, he broke his arm once, but that was it."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No hospitalizations reported.",
+      "lay": "Exactly, like nothing.",
+      "source_quote": "Exactly, like nothing."
+    },
+    {
+      "id": "normal_pregnancy",
+      "category": "past medical history",
+      "clinical": "Normal pregnancy reported.",
+      "lay": "Yeah totally.",
+      "source_quote": "Yeah totally."
+    },
+    {
+      "id": "no_birth_complications",
+      "category": "past medical history",
+      "clinical": "No complications after birth.",
+      "lay": "No, no, like everything is things really good.",
+      "source_quote": "No, no, like everything is things really good."
+    },
+    {
+      "id": "milestones_met",
+      "category": "past medical history",
+      "clinical": "All developmental milestones met.",
+      "lay": "Yeah totally.",
+      "source_quote": "Yeah totally."
+    },
+    {
+      "id": "living_with_parents",
+      "category": "social history",
+      "clinical": "Lives with mother, father, and younger sister.",
+      "lay": "He lives with just me and my husband, and he has a little sister.",
+      "source_quote": "He lives with just me and my husband, and he has a little sister."
+    },
+    {
+      "id": "sister_health",
+      "category": "social history",
+      "clinical": "Younger sister is healthy.",
+      "lay": "Yeah, I think she, yeah she's healthy.",
+      "source_quote": "Yeah, I think she, yeah she's healthy."
+    },
+    {
+      "id": "up_to_date_immunizations",
+      "category": "social history",
+      "clinical": "Up to date with immunizations.",
+      "lay": "Yeah.",
+      "source_quote": "Yeah."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "case_id": "RES0169",
+  "source_transcript": "data/fareez/transcripts/RES0169.txt",
+  "dropped_facts": [
+    "no_breathing_difficulties",
+    "no_chest_pain",
+    "no_smell_change",
+    "no_taste_change",
+    "no_abdominal_pain",
+    "no_medications",
+    "no_recent_travel",
+    "no_alcohol_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "26 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having this fever, the last couple of days and I've had a cough as well and my nose is keeps running.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever",
+      "lay": "The fever started two days ago.",
+      "source_quote": "I think the fever started two days ago."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever",
+      "lay": "I've had the fever for the last couple of days.",
+      "source_quote": "I've been having uh, this fever, the last couple of days."
+    },
+    {
+      "id": "fever_severity",
+      "category": "presenting complaint",
+      "clinical": "Measured temperature",
+      "lay": "It was 38.5 when I checked it.",
+      "source_quote": "Yeah, it was 38 point .5 when I when I checked it."
+    },
+    {
+      "id": "fever_progression",
+      "category": "presenting complaint",
+      "clinical": "Progression of fever",
+      "lay": "It's been about the same both days.",
+      "source_quote": "It's been about the same both both days."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough",
+      "lay": "The cough started four days ago.",
+      "source_quote": "Cough started four days ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough",
+      "lay": "It's been dry.",
+      "source_quote": "It's been dry."
+    },
+    {
+      "id": "no_cough_blood",
+      "category": "negatives",
+      "clinical": "No hemoptysis",
+      "lay": "No, I haven't been bringing up any blood or any mucus or anything like that.",
+      "source_quote": "No, and I haven't had a cough before either. This is new."
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose",
+      "lay": "That started about four days ago as well, so about the same time as the cough.",
+      "source_quote": "Yeah, yeah, sorry that started about four days ago as well, so about the same time as the cough."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Character of nasal discharge",
+      "lay": "It's pretty watery and clear.",
+      "source_quote": "It's pretty pretty watery and clear."
+    },
+    {
+      "id": "no_stuffy_nose",
+      "category": "negatives",
+      "clinical": "No nasal congestion",
+      "lay": "No, nothing like that.",
+      "source_quote": "Um, no nothing like that."
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of headache",
+      "lay": "I have had a bit of a headache, actually. Well, just just this morning.",
+      "source_quote": "Uh yeah I have had a bit of a headache, actually. Well, just just this morning."
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of headache",
+      "lay": "It's pretty mild.",
+      "source_quote": "It's pretty mild."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fatigue",
+      "lay": "I have been fatigued the last couple of days.",
+      "source_quote": "but yeah, I have been fatigued last a couple of days. Two or three days."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No myalgia",
+      "lay": "No muscle aches.",
+      "source_quote": "No muscle aches, but yeah, I have been fatigued last a couple of days."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No known medical conditions",
+      "lay": "I've been healthy.",
+      "source_quote": "Uh. No, I I've been, I've been healthy."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "past medical history",
+      "clinical": "No surgeries or hospitalizations",
+      "lay": "I haven't had anything like that before.",
+      "source_quote": "No, I haven't had anything like that before."
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "Allergy to penicillin",
+      "lay": "I think I have an allergy to penicillin.",
+      "source_quote": "I think I have an allergy to penicillin."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with mother",
+      "lay": "I just live with my mom.",
+      "source_quote": "Yeah, so I I just live with my with my mom."
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "No pets at home",
+      "lay": "No, it's just us two.",
+      "source_quote": "No, it's just us two, uh, we live in a in a townhouse in in the city."
+    },
+    {
+      "id": "school_attendance",
+      "category": "social history",
+      "clinical": "Attends school",
+      "lay": "I've been going to school.",
+      "source_quote": "Uh yeah, I've been going been going to school."
+    },
+    {
+      "id": "no_drug_use",
+      "category": "negatives",
+      "clinical": "No drug use",
+      "lay": "No, I've heard of other people doing stuff like that, but I haven't been around anything like that.",
+      "source_quote": "No, I've heard of other people. I mean in high school doing stuff like that, but I haven't been around anything like that."
+    },
+    {
+      "id": "no_sexual_activity",
+      "category": "negatives",
+      "clinical": "Not sexually active",
+      "lay": "No.",
+      "source_quote": "Alright. And uh, let's see so.. uh, you've had a fever, a cough, and a runny nose for the past few days."
+    },
+    {
+      "id": "school_absence",
+      "category": "presenting complaint",
+      "clinical": "Took days off school due to illness",
+      "lay": "I've taken the last couple of days off, just been so tired and not feeling good.",
+      "source_quote": "I know I've taken the last couple of days off, just been so tired and not feeling good so, yeah well."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "case_id": "RES0010",
+  "source_transcript": "data/fareez/transcripts/RES0010.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "40 years",
+    "gender": "null",
+    "occupation": "cleaner"
+  },
+  "opening_line": "I have a really sore throat, started last night.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "It started last night.",
+      "source_quote": "Yeah, so I have like a really sore throat, started last night."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "I've had it for one night.",
+      "source_quote": "Yeah, I just I think it's getting worse."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Character of sore throat symptoms.",
+      "lay": "It's at the back of my throat and it's kind of burning.",
+      "source_quote": "It's at the back of my throat and it's kind of burning."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing due to sore throat.",
+      "lay": "It hurts when I swallow.",
+      "source_quote": "I said it hurts when I swallow, right."
+    },
+    {
+      "id": "hoarse_voice",
+      "category": "presenting complaint",
+      "clinical": "Hoarseness of voice.",
+      "lay": "I think my voice is kind of like raspy.",
+      "source_quote": "I think my voice is kind of like raspy."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Absence of runny nose.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "Absence of ear pain.",
+      "lay": "I haven't noticed any pain in my ears.",
+      "source_quote": "Uh. I haven't noticed no."
+    },
+    {
+      "id": "no_sinus_headaches",
+      "category": "negatives",
+      "clinical": "Absence of sinus headaches.",
+      "lay": "No, no headache.",
+      "source_quote": "Uh, no. No headache."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No, I haven't had any pain in my chest.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_breathing_difficulties",
+      "category": "negatives",
+      "clinical": "Absence of breathing difficulties.",
+      "lay": "No, that's OK.",
+      "source_quote": "No, no, that's OK."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough.",
+      "lay": "No, I haven't had a cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Feeling tired.",
+      "lay": "I definitely feel like really tired.",
+      "source_quote": "I definitely feel like really tired."
+    },
+    {
+      "id": "chills_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chills.",
+      "lay": "I think I had chills like yesterday.",
+      "source_quote": "I think I had chills like yesterday."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever indicated by high temperature.",
+      "lay": "I think when I first got here, they took my temperature and said it was like pretty high.",
+      "source_quote": "I think when I first got here, they took my temperature and said it was like it was like pretty high."
+    },
+    {
+      "id": "mild_belly_soreness",
+      "category": "presenting complaint",
+      "clinical": "Mild soreness in the belly.",
+      "lay": "My whole belly's been like a little sore.",
+      "source_quote": "it's like my whole belly's been like a little like sore or but it's it's pretty much like mild."
+    },
+    {
+      "id": "belly_soreness_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of belly soreness.",
+      "lay": "It started just like this morning.",
+      "source_quote": "Yeah, just like this morning."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea.",
+      "lay": "No, I haven't had any changes in my bowel movements.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting.",
+      "lay": "No vomiting.",
+      "source_quote": "Uh, no vomiting."
+    },
+    {
+      "id": "throat_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling sensation in the throat.",
+      "lay": "My throat feels swollen.",
+      "source_quote": "Your throat feels swollen."
+    },
+    {
+      "id": "no_slurred_speech",
+      "category": "negatives",
+      "clinical": "Absence of slurred speech.",
+      "lay": "No, it's not slurred.",
+      "source_quote": "Uh, no, it's not slurred."
+    },
+    {
+      "id": "no_changes_in_smell",
+      "category": "negatives",
+      "clinical": "No changes in sense of smell.",
+      "lay": "I think that's pretty normal.",
+      "source_quote": "I think that's pretty normal."
+    },
+    {
+      "id": "no_changes_in_taste",
+      "category": "negatives",
+      "clinical": "No changes in sense of taste.",
+      "lay": "I think, I mean mostly eating like really cold stuff, but I can taste it all.",
+      "source_quote": "Uh, uh, no. I think that's good."
+    },
+    {
+      "id": "no_previous_similar_episodes",
+      "category": "past medical history",
+      "clinical": "No previous similar episodes of sore throat.",
+      "lay": "No, it hasn't happened to me before.",
+      "source_quote": "Uh, no. Like I I had a cold like 2 weeks ago, but it wasn't like this though."
+    },
+    {
+      "id": "contact_with_sick_person",
+      "category": "social history",
+      "clinical": "Contact with a person who had a sore throat.",
+      "lay": "My girlfriend said that her throat was feeling a little sore.",
+      "source_quote": "Uh, my my girlfriend said that she was kind of, that her throat was feeling a little sore."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel history.",
+      "lay": "No, I haven't traveled anywhere.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_contact_with_covid_positive",
+      "category": "negatives",
+      "clinical": "No known contact with COVID-positive individuals.",
+      "lay": "I don't think so.",
+      "source_quote": "Oh, I don't. I don't think so."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No known medical conditions.",
+      "lay": "I'm like pretty healthy.",
+      "source_quote": "Oh no, no, I'm like pretty healthy."
+    },
+    {
+      "id": "no_respiratory_conditions",
+      "category": "past medical history",
+      "clinical": "No known respiratory conditions.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not taking any medications.",
+      "lay": "I'm not taking any medications.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No significant allergies.",
+      "lay": "That's it.",
+      "source_quote": "Oh, again, a little bit of a runny nose, like in the spring, but that's it."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use.",
+      "lay": "I drink like a couple beers on the weekends.",
+      "source_quote": "I drink like a couple beers on the weekends."
+    },
+    {
+      "id": "no_other_drug_use",
+      "category": "social history",
+      "clinical": "No use of other drugs.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

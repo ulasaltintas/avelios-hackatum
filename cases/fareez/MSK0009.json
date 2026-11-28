@@ -1,0 +1,336 @@
+{
+  "case_id": "MSK0009",
+  "source_transcript": "data/fareez/transcripts/MSK0009.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "deep vein thrombosis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "37 years",
+    "gender": "female",
+    "occupation": "accounting clerk"
+  },
+  "opening_line": "I've just been having this pain in my knee since I fell three days ago.",
+  "facts": [
+    {
+      "id": "knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain in the knee started after a fall.",
+      "lay": "I've been having a lot of pain in my knee since I fell.",
+      "source_quote": "I've just been having this pain in my knee since I um just fell, uh, just three days ago slipping on the stairs."
+    },
+    {
+      "id": "knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain has been present for three days.",
+      "lay": "And that was three days ago.",
+      "source_quote": "And that was three days ago."
+    },
+    {
+      "id": "knee_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain is located in the right knee.",
+      "lay": "Yeah, in my right knee.",
+      "source_quote": "Yeah, in my right knee."
+    },
+    {
+      "id": "knee_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is described as dull and aching.",
+      "lay": "It's kind of like a dull aching pain.",
+      "source_quote": "It's kind of like a dull aching pain."
+    },
+    {
+      "id": "knee_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 6 out of 10.",
+      "lay": "Probably around 6.",
+      "source_quote": "Probably around 6."
+    },
+    {
+      "id": "knee_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain has been getting worse.",
+      "lay": "It's kind of getting worse actually just in my right knee as well as my whole right calf as well.",
+      "source_quote": "Uhm, it's kind of getting worse actually just in my right knee as well as my whole right calf as well."
+    },
+    {
+      "id": "calf_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain is also present in the right calf.",
+      "lay": "In my calf I'm getting a lot of pain as well. In my right calf.",
+      "source_quote": "In my calf I'm getting a lot of pain as well. In my right calf."
+    },
+    {
+      "id": "knee_pain_aggravating_factors",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with walking or putting weight on the leg.",
+      "lay": "It's definitely worse if I just stay seated and stay resting.",
+      "source_quote": "it's definitely like better if I just stay seated and stay resting."
+    },
+    {
+      "id": "medication_taken",
+      "category": "medication",
+      "clinical": "Patient took Advil for pain relief.",
+      "lay": "I did take some Advil which did help for a few hours.",
+      "source_quote": "I did take some Advil which did help for a few hours, but then it just kind of went back to the same."
+    },
+    {
+      "id": "calf_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling noted in the right calf.",
+      "lay": "I also think there's some swelling in my right calf as well. Since yesterday.",
+      "source_quote": "Yes, I also think there's some swelling in my right calf as well. Since yesterday."
+    },
+    {
+      "id": "calf_pain_on_touch",
+      "category": "presenting complaint",
+      "clinical": "Pain in the calf upon palpation.",
+      "lay": "Yeah if I touch my right calf it's painful.",
+      "source_quote": "Yeah if I touch my right calf it's painful and then if I press down on it's really painful."
+    },
+    {
+      "id": "knee_pain_on_touch",
+      "category": "presenting complaint",
+      "clinical": "Pain in the knee upon palpation.",
+      "lay": "if I touch or press down it really hurts as well.",
+      "source_quote": "if I touch or press down it really hurts as well."
+    },
+    {
+      "id": "homan_test_positive",
+      "category": "presenting complaint",
+      "clinical": "Positive Homan's sign indicating possible DVT.",
+      "lay": "Yeah, I think it definitely hurts. When I when I move my or point my toes towards my nose.",
+      "source_quote": "Yeah, yeah I'll try that. And yeah, I think it definitely hurts. When I when I move my or point my toes towards my nose."
+    },
+    {
+      "id": "previous_knee_injury",
+      "category": "negatives",
+      "clinical": "No previous knee pain or trauma before the fall.",
+      "lay": "No, no before 3 days ago before my slip I was fine.",
+      "source_quote": "No, no before 3 days ago before my slip I was fine."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No cough.",
+      "source_quote": "No cough."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "infectious_symptoms",
+      "category": "negatives",
+      "clinical": "No infectious symptoms reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No recent weight changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "rashes",
+      "category": "negatives",
+      "clinical": "No rashes noted on the body.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "numbness",
+      "category": "negatives",
+      "clinical": "No numbness reported.",
+      "lay": "Not that I've noted, no.",
+      "source_quote": "Not that I've noted, no."
+    },
+    {
+      "id": "tingling",
+      "category": "negatives",
+      "clinical": "No tingling reported.",
+      "lay": "No. OK.",
+      "source_quote": "No. OK."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Patient has high cholesterol and high blood pressure.",
+      "lay": "I do have some high cholesterol and high blood pressure.",
+      "source_quote": "I do have some high cholesterol and high blood pressure."
+    },
+    {
+      "id": "cholesterol_medication",
+      "category": "medication",
+      "clinical": "Patient takes Crestor for high cholesterol.",
+      "lay": "I'm taking a like a Crestor medication.",
+      "source_quote": "I'm taking a like a Crestor medication."
+    },
+    {
+      "id": "blood_pressure_medication",
+      "category": "medication",
+      "clinical": "Patient takes Ramipril for high blood pressure.",
+      "lay": "I'm taking a Ramipril.",
+      "source_quote": "and then for high blood pressure I'm taking a Ramipril."
+    },
+    {
+      "id": "previous_surgeries",
+      "category": "past medical history",
+      "clinical": "Patient had a C-section for childbirth.",
+      "lay": "Just besides a c-section for one of my children.",
+      "source_quote": "Just a. No, I I don't, um just besides a c-section for one of my children."
+    },
+    {
+      "id": "thrombosis_history",
+      "category": "negatives",
+      "clinical": "No history of thrombosis or blood clots.",
+      "lay": "No, I've never had anything like that.",
+      "source_quote": "No, I've never had anything like that."
+    },
+    {
+      "id": "family_stroke_history",
+      "category": "family history",
+      "clinical": "Mother had a stroke in her late 60s.",
+      "lay": "My Mother had a stroke in her late 60s.",
+      "source_quote": "Um so I don't know about heart or lung conditions, but uh my Mother had a stroke in her late 60s and my Father is pretty healthy."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Patient lives with husband and daughter in a townhouse.",
+      "lay": "I live with my husband and our daughter. And it's just in a small townhouse, just in the city.",
+      "source_quote": "Yeah, I live with my husband and our daughter. And it's just in a small townhouse, just in the city."
+    },
+    {
+      "id": "employment_status",
+      "category": "social history",
+      "clinical": "Patient works from home as an accounting clerk.",
+      "lay": "I do work from home, I'm actually just an accounting clerk, but I most of my work is from home right now.",
+      "source_quote": "I I do work from home, I'm actually just an accounting clerk, but I most of my work is from home right now."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol socially.",
+      "lay": "Just socially, sometimes when I'm with friends or relatives like a glass of wine.",
+      "source_quote": "Just socially, sometimes when I'm with friends or relatives like a glass of wine."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No, I've never tried that.",
+      "source_quote": "No, I've never tried that."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No smoking reported.",
+      "lay": "No, I don't.",
+      "source_quote": "Uhm, No, I don't."
+    },
+    {
+      "id": "sick_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Um nope.",
+      "source_quote": "Um nope."
+    },
+    {
+      "id": "immobilization",
+      "category": "presenting complaint",
+      "clinical": "Patient has been trying to stay immobilized due to pain.",
+      "lay": "I've been trying to just like stay rested, just stay seated otherwise it hurts a lot.",
+      "source_quote": "Yeah, I've been trying to just like stay rested, just stay seated otherwise it hurts a lot, especially after my fall so."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

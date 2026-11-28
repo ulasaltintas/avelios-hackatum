@@ -1,0 +1,314 @@
+{
+  "case_id": "RES0128",
+  "source_transcript": "data/fareez/transcripts/RES0128.txt",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "James",
+    "age": "6 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "Hi, I brought my 6 year old son in today because he developed a severe cough yesterday.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough during soccer practice.",
+      "lay": "He developed this pretty severe cough during soccer practice yesterday.",
+      "source_quote": "he developed this pretty severe cough and he couldn't catch his breath."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough started yesterday.",
+      "lay": "It happened yesterday afternoon.",
+      "source_quote": "Yeah, it happened yesterday afternoon."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is muffled.",
+      "lay": "I would say it's more muffled.",
+      "source_quote": "I would say it's more muffled."
+    },
+    {
+      "id": "cough_type",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "Dry.",
+      "source_quote": "Dry."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in cough.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Patient sounds wheezy.",
+      "lay": "He does sound a little bit wheezy now.",
+      "source_quote": "he's still sounding a little bit wheezy now."
+    },
+    {
+      "id": "wheezing_improvement",
+      "category": "presenting complaint",
+      "clinical": "Wheezing improved since last night.",
+      "lay": "It's better than last night.",
+      "source_quote": "It's it's better than last night."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurred yesterday.",
+      "lay": "He was short of breath yesterday.",
+      "source_quote": "he was, he was short of breath yesterday."
+    },
+    {
+      "id": "shortness_of_breath_resolution",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath resolved after playing.",
+      "lay": "That resolved about an hour after he stopped playing.",
+      "source_quote": "that resolved about an hour. Like after he stopped playing."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "He doesn't mention anything about feeling hot or having chills either.",
+      "source_quote": "No, he doesn't mention anything about feeling hot or or or having chills either."
+    },
+    {
+      "id": "no_rash",
+      "category": "negatives",
+      "clinical": "No rashes observed.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss noted.",
+      "lay": "He's been gaining weight well.",
+      "source_quote": "he's been gaining weight well."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Occasional runny nose due to allergies.",
+      "lay": "Sometimes he will get a runny nose.",
+      "source_quote": "Well, sometimes he will get a runny nose."
+    },
+    {
+      "id": "allergy_medication",
+      "category": "medication",
+      "clinical": "Patient takes allergy medication occasionally.",
+      "lay": "He takes like Reactin or Claritin or some sort of allergy pill for that sometimes.",
+      "source_quote": "He takes like Reactin or Claritin or some sort of allergy pill for that sometimes."
+    },
+    {
+      "id": "environmental_allergies",
+      "category": "presenting complaint",
+      "clinical": "Patient has environmental allergies.",
+      "lay": "Yeah, to mostly environmental triggers.",
+      "source_quote": "Yeah, to mostly environmental triggers."
+    },
+    {
+      "id": "no_asthma_diagnosis",
+      "category": "negatives",
+      "clinical": "Patient has never been diagnosed with asthma.",
+      "lay": "He's never been diagnosed.",
+      "source_quote": "He's never been diagnosed."
+    },
+    {
+      "id": "sister_asthma",
+      "category": "family history",
+      "clinical": "Sister has asthma.",
+      "lay": "His sister has asthma.",
+      "source_quote": "his sister has asthma."
+    },
+    {
+      "id": "no_changes_in_vision_hearing",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_smell_taste",
+      "category": "negatives",
+      "clinical": "No changes in smell or taste reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "He hasn't mentioned anything like that.",
+      "source_quote": "No, he hasn't mentioned anything like that."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "no_joint_pain_muscle_aches",
+      "category": "negatives",
+      "clinical": "No joint pains or muscle aches reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "normal_bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements are normal.",
+      "lay": "Everything's been normal there.",
+      "source_quote": "No, everything's been normal there."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Nothing like that.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "healthy_child",
+      "category": "past medical history",
+      "clinical": "Child has been healthy with no longstanding medical conditions.",
+      "lay": "He's been healthy.",
+      "source_quote": "He's been healthy."
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema as a baby.",
+      "lay": "He would get some itchy skin when he was a bit when he was like a baby.",
+      "source_quote": "he would get some itchy skin when he was a bit when he was like a baby."
+    },
+    {
+      "id": "no_current_medications",
+      "category": "medication",
+      "clinical": "Patient is not on any medications currently.",
+      "lay": "He doesn't take anything right now.",
+      "source_quote": "No, he doesn't take anything right now."
+    },
+    {
+      "id": "no_complications_pregnancy",
+      "category": "past medical history",
+      "clinical": "No complications during mother's pregnancy.",
+      "lay": "She was healthy and he was born at term with a normal weight.",
+      "source_quote": "she was uhm healthy and he was born at term with a normal weight."
+    },
+    {
+      "id": "healthy_after_birth",
+      "category": "past medical history",
+      "clinical": "Child was healthy after birth with no concerns.",
+      "lay": "There weren't really any concerns with development or or growth.",
+      "source_quote": "There weren't really any concerns with development or or growth."
+    },
+    {
+      "id": "full_term_baby",
+      "category": "past medical history",
+      "clinical": "Child was a full-term baby.",
+      "lay": "Yes, yes for both.",
+      "source_quote": "Yes. Yes for both."
+    },
+    {
+      "id": "no_delivery_complications",
+      "category": "negatives",
+      "clinical": "No complications during delivery.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hospitalizations_newborn",
+      "category": "negatives",
+      "clinical": "No hospitalizations after birth.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "up_to_date_immunizations",
+      "category": "past medical history",
+      "clinical": "Child is up to date with immunizations.",
+      "lay": "He is, yeah.",
+      "source_quote": "He is, yeah."
+    },
+    {
+      "id": "no_family_lung_conditions",
+      "category": "family history",
+      "clinical": "No family history of lung or heart conditions.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "social history",
+      "clinical": "No one at home smokes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_old_carpets_mold",
+      "category": "social history",
+      "clinical": "No old carpets or mold in the home.",
+      "lay": "We took out the carpets and stuff when his sister was diagnosed with asthma.",
+      "source_quote": "We we took out the carpets and stuff when his sister was diagnosed with asthma."
+    },
+    {
+      "id": "household_members",
+      "category": "social history",
+      "clinical": "Lives with mother and sister.",
+      "lay": "It's myself, his mom and then his sister.",
+      "source_quote": "So it's myself, his mom and then his sister."
+    },
+    {
+      "id": "pet_fish",
+      "category": "social history",
+      "clinical": "Has a pet fish at home.",
+      "lay": "He's got a fish.",
+      "source_quote": "He's got a fish."
+    },
+    {
+      "id": "no_recent_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

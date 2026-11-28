@@ -1,0 +1,294 @@
+{
+  "case_id": "RES0111",
+  "source_transcript": "data/fareez/transcripts/RES0111.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "25 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this awful sore throat for the past four days.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat is four days.",
+      "lay": "I've had this awful sore throat for the past four days.",
+      "source_quote": "I've had this awful sore throat for the past four days."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Character of sore throat is painful.",
+      "lay": "It just hurts.",
+      "source_quote": "Oh it just hurts."
+    },
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty swallowing solid foods.",
+      "lay": "It's really hard for me to eat solid foods right now.",
+      "source_quote": "it's really hard for me to eat solid foods right now."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient thinks they are developing a fever.",
+      "lay": "I think I'm developing a fever now.",
+      "source_quote": "I think I'm developing a fever now."
+    },
+    {
+      "id": "hoarseness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports slight hoarseness.",
+      "lay": "I think that's just because I try not to talk as much since my throat is so sore.",
+      "source_quote": "I think that's just because I try not to talk as much since my throat is so sore."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "I don't have a runny nose.",
+      "source_quote": "No, no runny nose."
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I don't have a cough.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_difficulty_breathing",
+      "category": "negatives",
+      "clinical": "No difficulty breathing reported.",
+      "lay": "I don't have any difficulties breathing.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "No headache reported.",
+      "lay": "I don't have headaches.",
+      "source_quote": "Um no headaches."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion reported.",
+      "lay": "I don't feel confused or not myself.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_changes_hearing_vision",
+      "category": "negatives",
+      "clinical": "No changes in hearing or vision reported.",
+      "lay": "I don't have any changes in my hearing or vision.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fast_heart_rate",
+      "category": "negatives",
+      "clinical": "No fast heart rate reported.",
+      "lay": "I don't feel like my heart's beating very fast.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "I don't feel short of breath.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_belly_pain",
+      "category": "negatives",
+      "clinical": "No belly pain reported.",
+      "lay": "I don't have any belly pain.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "I don't have any nausea or vomiting.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "No diarrhea or constipation reported.",
+      "lay": "I don't have any diarrhea or constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "I don't feel fatigued.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No unintentional weight loss reported.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "No weight loss, no."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No medical conditions reported.",
+      "lay": "I don't think I have any medical conditions.",
+      "source_quote": "Uhm no, I don't think so."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "presenting complaint",
+      "clinical": "Patient is up to date with immunizations except for HPV.",
+      "lay": "I'm up to date with my immunizations except for the HPV vaccine.",
+      "source_quote": "Uh yeah the only one that I haven't gotten is um that HPV vaccine."
+    },
+    {
+      "id": "no_flu_shot",
+      "category": "negatives",
+      "clinical": "No flu shot received this year.",
+      "lay": "I didn't get the flu shot this year.",
+      "source_quote": "Oh, I didn't get that this year."
+    },
+    {
+      "id": "appendix_removal",
+      "category": "past medical history",
+      "clinical": "Appendix removed at age 13.",
+      "lay": "I got my appendix removed when I was 13.",
+      "source_quote": "Uhm, I got my appendix removed when I was 13."
+    },
+    {
+      "id": "multivitamins",
+      "category": "medication",
+      "clinical": "Patient takes multivitamins.",
+      "lay": "I just take my multivitamins.",
+      "source_quote": "No, I just take my multivitamins."
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "Patient lives with parents and two siblings.",
+      "lay": "I live with my parents and my two siblings.",
+      "source_quote": "I live with my parents and my two siblings."
+    },
+    {
+      "id": "feeling_safe_at_home",
+      "category": "social history",
+      "clinical": "Patient feels safe at home.",
+      "lay": "I feel safe at home.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "not_sexually_active",
+      "category": "social history",
+      "clinical": "Patient is not currently sexually active.",
+      "lay": "I'm not sexually active.",
+      "source_quote": "No."
+    },
+    {
+      "id": "not_drinking_alcohol",
+      "category": "social history",
+      "clinical": "Patient does not drink alcohol.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "No."
+    },
+    {
+      "id": "not_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "I don't smoke.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient has not tried recreational drugs.",
+      "lay": "I haven't tried marijuana or any recreational drugs.",
+      "source_quote": "I haven't."
+    },
+    {
+      "id": "in_school",
+      "category": "social history",
+      "clinical": "Patient is in grade 10.",
+      "lay": "I'm in grade 10.",
+      "source_quote": "Um yep, I'm in grade 10."
+    },
+    {
+      "id": "school_bullying",
+      "category": "negatives",
+      "clinical": "No bullying reported at school.",
+      "lay": "I don't have any bullying at school.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_depression_anxiety",
+      "category": "negatives",
+      "clinical": "No concerns about depression or anxiety.",
+      "lay": "I don't have any concerns about depression or anxiety.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "I haven't traveled anywhere recently.",
+      "source_quote": "No, I've been um just at school and home."
+    },
+    {
+      "id": "social_distancing_mask",
+      "category": "social history",
+      "clinical": "Patient maintains social distancing and wears a mask at school.",
+      "lay": "We maintain social distancing and wear a mask at school.",
+      "source_quote": "Yeah we do, except sometimes I guess like I don't know if you have to drink water or something, we take it off."
+    },
+    {
+      "id": "no_contact_with_sick_person",
+      "category": "negatives",
+      "clinical": "Patient does not think they have been in contact with someone sick.",
+      "lay": "I don't think I've been in contact with someone who might be sick.",
+      "source_quote": "Uh I don't think so."
+    },
+    {
+      "id": "throat_swelling_redness",
+      "category": "presenting complaint",
+      "clinical": "Patient's throat looks swollen and red.",
+      "lay": "It looks pretty swollen and red.",
+      "source_quote": "Yeah, it looks pretty swollen and red."
+    },
+    {
+      "id": "no_family_medical_conditions",
+      "category": "negatives",
+      "clinical": "No significant family medical conditions reported.",
+      "lay": "I don't think there are any medical conditions that run in my family.",
+      "source_quote": "Um no, I don't think so. Maybe like high blood pressure."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

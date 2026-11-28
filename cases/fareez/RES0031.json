@@ -1,0 +1,277 @@
+{
+  "case_id": "RES0031",
+  "source_transcript": "data/fareez/transcripts/RES0031.txt",
+  "dropped_facts": [
+    "pain_relief",
+    "throat_swelling",
+    "no_cough",
+    "recent_infection_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "21 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having a sore throat.",
+  "facts": [
+    {
+      "id": "sore_throat_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the back of the throat.",
+      "lay": "It's mostly at the back of my throat.",
+      "source_quote": "I would say it's mostly at the back of my throat."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Symptoms started last night.",
+      "lay": "I think it started last night.",
+      "source_quote": "I think it started last night."
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Burning pain in the throat.",
+      "lay": "I would describe it as like a burning pain.",
+      "source_quote": "I would describe it as like a burning pain."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have worsened since onset.",
+      "lay": "I think it's getting worse since last night.",
+      "source_quote": "I think it's getting worse since last night."
+    },
+    {
+      "id": "pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain does not radiate beyond the throat.",
+      "lay": "I think it's just staying at the back of my throat.",
+      "source_quote": "I think it's just staying at the back of my throat."
+    },
+    {
+      "id": "pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Eating and swallowing exacerbate the pain.",
+      "lay": "Especially when I'm eating when I'm swallowing, it hurts a lot.",
+      "source_quote": "I would say when I, uh, especially when I'm eating when I'm swallowing, it hurts a lot."
+    },
+    {
+      "id": "hoarseness",
+      "category": "presenting complaint",
+      "clinical": "Voice is rough and hoarse.",
+      "lay": "My voice is kind of rough and like just a little bit hoarse.",
+      "source_quote": "I do find that like my mom told me, that I have my voice is kind of rough and like just a little bit hoarse."
+    },
+    {
+      "id": "difficulty_swallowing_solids",
+      "category": "presenting complaint",
+      "clinical": "Pain while swallowing solids, liquids are tolerated.",
+      "lay": "I'm still able to swallow liquids but it's just the solids that cause some pain.",
+      "source_quote": "I'm still able to swallow liquids but it's just the solids that causes some pain."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Felt chilly yesterday morning.",
+      "lay": "I definitely felt a bit chilly yesterday in the morning.",
+      "source_quote": "I definitely felt a bit chilly yesterday in the morning."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient had a fever upon arrival.",
+      "lay": "I didn't take any temperatures. I think you guys did take a temperature when I came in today.",
+      "source_quote": "I didn't take any temperatures. I think you guys did take a temperature when I came in today."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No, no headaches.",
+      "source_quote": "No no headaches."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting, some gagging sensation due to throat pain.",
+      "lay": "I haven't really thrown up at all though.",
+      "source_quote": "I haven't really thrown up at all though."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient feels exhausted over the last few days.",
+      "lay": "I just felt exhausted, didn't really want to do anything.",
+      "source_quote": "I just felt exhausted, didn't really want to do anything."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "No, no skin skin rashes.",
+      "source_quote": "No, no skin skin rashes."
+    },
+    {
+      "id": "no_breathing_difficulty",
+      "category": "negatives",
+      "clinical": "No difficulty breathing reported.",
+      "lay": "No, I think my breathing has been fine.",
+      "source_quote": "No, I think my breathing has been fine."
+    },
+    {
+      "id": "poor_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite due to throat pain.",
+      "lay": "I just feel like with the pain I don't really feel like eating at all.",
+      "source_quote": "I just feel like with the pain I don't really feel like eating at all."
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No recent weight changes reported.",
+      "lay": "I weigh around 150 and that hasn't really changed at all.",
+      "source_quote": "I weigh around 150 and that hasn't really changed at all."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications taken for past infections.",
+      "lay": "No, I didn't have any medications or anything.",
+      "source_quote": "No, I didn't have any medications or anything."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No hospitalizations reported.",
+      "lay": "Nope. Never.",
+      "source_quote": "Nope. Never."
+    },
+    {
+      "id": "no_lumps",
+      "category": "negatives",
+      "clinical": "No lumps in neck or under chin reported.",
+      "lay": "I haven't really checked, but I haven't noticed anything like remarkable.",
+      "source_quote": "I haven't really checked, but I haven't noticed anything like remarkable."
+    },
+    {
+      "id": "gross_taste",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a gross taste in the mouth.",
+      "lay": "I do feel like I have like this gross taste in my mouth.",
+      "source_quote": "I do feel like I have like this gross taste in my mouth."
+    },
+    {
+      "id": "abdominal_soreness",
+      "category": "presenting complaint",
+      "clinical": "Mild abdominal soreness reported.",
+      "lay": "I do feel that like my stomach is a bit sore, especially today.",
+      "source_quote": "I do feel that like my stomach is a bit sore, especially today."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No allergies.",
+      "source_quote": "No allergies."
+    },
+    {
+      "id": "no_prior_conditions",
+      "category": "negatives",
+      "clinical": "No prior medical conditions reported.",
+      "lay": "I've been fortunate. I'm completely healthy.",
+      "source_quote": "I've been fortunate. I'm completely healthy."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "No, no surgeries.",
+      "source_quote": "No, no surgeries."
+    },
+    {
+      "id": "family_diabetes",
+      "category": "family history",
+      "clinical": "Father has type 2 diabetes.",
+      "lay": "My dad does have type 2 diabetes.",
+      "source_quote": "my dad does have type 2 diabetes."
+    },
+    {
+      "id": "no_cancer_family_history",
+      "category": "negatives",
+      "clinical": "No family history of cancer reported.",
+      "lay": "No cancers or no like heart attacks or anything like that.",
+      "source_quote": "no cancers or no like heart attacks or anything like that."
+    },
+    {
+      "id": "student_status",
+      "category": "social history",
+      "clinical": "Currently a college student living in dorms.",
+      "lay": "I'm going to college right now, majoring in the arts.",
+      "source_quote": "I'm going to college right now, majoring in the arts."
+    },
+    {
+      "id": "financial_support",
+      "category": "social history",
+      "clinical": "Patient is financially supported by parents.",
+      "lay": "My parents support me financially.",
+      "source_quote": "my parents support me financially."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use on weekends.",
+      "lay": "Just on the weekends when there's get togethers and parties.",
+      "source_quote": "Just just on the weekends when there's a like get togethers and parties."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No history of smoking reported.",
+      "lay": "I've never tried cigarettes.",
+      "source_quote": "I've never tried cigarettes."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "I try to stay away from all drugs.",
+      "source_quote": "I try to stay away from all drugs."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Currently sexually active with one partner.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "current_partner",
+      "category": "social history",
+      "clinical": "Currently in a relationship with girlfriend.",
+      "lay": "I just have one partner for the last couple months, my girlfriend.",
+      "source_quote": "I just have one partner for the last couple months, my girlfriend."
+    },
+    {
+      "id": "sexual_orientation",
+      "category": "social history",
+      "clinical": "Identifies as straight.",
+      "lay": "I'm straight. Like I've only been with women.",
+      "source_quote": "I'm straight. Like I I've only been with women."
+    },
+    {
+      "id": "condom_use",
+      "category": "social history",
+      "clinical": "Always uses condoms during sexual activity.",
+      "lay": "I always try to use a condom.",
+      "source_quote": "I always try to use a condom."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

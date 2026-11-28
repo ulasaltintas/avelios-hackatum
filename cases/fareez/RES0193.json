@@ -1,0 +1,220 @@
+{
+  "case_id": "RES0193",
+  "source_transcript": "data/fareez/transcripts/RES0193.txt",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "asthma",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "James",
+    "age": "6 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hi, I bring you my son today because I've noticed he's had this cough.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started several months ago.",
+      "lay": "I've been noticing it over the last several months.",
+      "source_quote": "So I I've been noticing it over the last several months."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs a couple of times per week.",
+      "lay": "It's been happening a couple of times per week.",
+      "source_quote": "It's been happening um a couple of times per week."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "It's it's a dry cough."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Wheezing is present during exhalation.",
+      "lay": "I'll hear a wheeze.",
+      "source_quote": "Yeah, I'll hear a wheeze."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs with cough.",
+      "lay": "He'll have some wheezing and difficulties breathing as well.",
+      "source_quote": "...he'll have some wheezing and difficulties breathing as well."
+    },
+    {
+      "id": "cough_triggers",
+      "category": "presenting complaint",
+      "clinical": "Cough is triggered by physical activity.",
+      "lay": "I noticed that after those times for sure.",
+      "source_quote": "Yeah, that definitely. I noticed that after those times for for sure."
+    },
+    {
+      "id": "cough_time",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs at night.",
+      "lay": "He just gets it at night time.",
+      "source_quote": "he just get it at night time."
+    },
+    {
+      "id": "cough_exposure",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs after visiting friends' houses.",
+      "lay": "Sometimes he would come home and afterwards he would have a cough and wheeze.",
+      "source_quote": "...sometimes he would come home and or afterwards he would have a cough and wheeze."
+    },
+    {
+      "id": "past_bronchiolitis",
+      "category": "past medical history",
+      "clinical": "Patient had bronchiolitis at age 2.",
+      "lay": "He had like bronchiolitis or something like that when he was really young.",
+      "source_quote": "Um like when he was really younG I think like two he had like bronchiolitis or something like that."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No recent sore throat reported.",
+      "lay": "No, he hasn't had anything like that.",
+      "source_quote": "No, he hasn't had anything like that."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No recent runny nose reported.",
+      "lay": "No, he hasn't had anything like that.",
+      "source_quote": "No, he hasn't had anything like that."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No recent fever reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No recent nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No recent vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No recent diarrhea reported.",
+      "lay": "No, he hasn't had any diarrhea.",
+      "source_quote": "No, he hasn't had any diarrhea."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No recent constipation reported.",
+      "lay": "No, he hasn't had any diarrhea, so no diarrhea, no constipation.",
+      "source_quote": "No, he hasn't had any diarrhea, so no diarrhea, no constipation."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in appetite reported.",
+      "lay": "Um no he's been eating and growing well.",
+      "source_quote": "Um no he's been eating and growing well."
+    },
+    {
+      "id": "weight_gain",
+      "category": "presenting complaint",
+      "clinical": "Patient has been gaining weight appropriately.",
+      "lay": "Yeah yeah, he's been gaining weight appropriately.",
+      "source_quote": "I think he's been gaining weight appropriately."
+    },
+    {
+      "id": "seasonal_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms worsen in fall with itchy eyes and runny nose.",
+      "lay": "I guess like in the in the fall or when the seasons change he does get like itchy eyes and like a runny nose.",
+      "source_quote": "I guess like in the in the fall or when the seasons change she does get like itchy eyes and like a runny nose."
+    },
+    {
+      "id": "no_smoking_in_household",
+      "category": "negatives",
+      "clinical": "No one smokes in the household.",
+      "lay": "No, there aren't any smokers in the home.",
+      "source_quote": "No, there aren't any smokers in the home."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies reported.",
+      "lay": "Uhm, no, I don't think so.",
+      "source_quote": "Uhm, no, I don't think so."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations reported.",
+      "lay": "Uh nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "family_asthma_history",
+      "category": "family history",
+      "clinical": "Mother has a history of asthma.",
+      "lay": "Um yeah, his mom has asthma.",
+      "source_quote": "Um yeah, his mom has a has asthma."
+    },
+    {
+      "id": "school_attendance_issues",
+      "category": "presenting complaint",
+      "clinical": "Patient has missed school days due to symptoms.",
+      "lay": "Yeah, he has missed a couple of days in the past month.",
+      "source_quote": "Yeah um. He's missed a couple of days in the past month because uh he just didn't sleep well and then not feeling good the next day."
+    },
+    {
+      "id": "milestones_met",
+      "category": "past medical history",
+      "clinical": "Patient has met all developmental milestones.",
+      "lay": "He has, yeah yeah. He's been meeting all of his milestones and growing well.",
+      "source_quote": "He has, yeah yeah. He's been meeting all of his milestones and growing well."
+    },
+    {
+      "id": "only_child",
+      "category": "social history",
+      "clinical": "Patient is an only child.",
+      "lay": "Um no, he's our only child.",
+      "source_quote": "Um no, he's a it it's just him. He's our only child."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Patient lives with both parents in a house.",
+      "lay": "So it's myself and my wife, which his mom, and so it's just us three and we live in a um in a house.",
+      "source_quote": "So it's myself and my wife, which his mom, and so it's just us three and we live in a um in a house."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No contact with sick individuals reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

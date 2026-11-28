@@ -1,0 +1,299 @@
+{
+  "case_id": "MSK0015",
+  "source_transcript": "data/fareez/transcripts/MSK0015.txt",
+  "dropped_facts": [
+    "pain_duration"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "transient synovitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "George",
+    "age": "5 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "My daughter is walking funny and has a limp.",
+  "facts": [
+    {
+      "id": "right_leg_limp_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of limp in the right leg.",
+      "lay": "She was walking a little bit funny and kind of having a limp when she came back from school.",
+      "source_quote": "I noticed just a few days ago that she was walking a little bit funny and kind of having a limp when she came back from school."
+    },
+    {
+      "id": "right_leg_pain_weight_bearing",
+      "category": "presenting complaint",
+      "clinical": "Pain in the right leg when weight is applied.",
+      "lay": "It hurts too much to put any weight on that leg.",
+      "source_quote": "she's been saying that it just hurts too much to put any weight on on that leg, on the right leg."
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain in the right leg.",
+      "lay": "She starts kind of hopping and saying that there's a lot of pain near the top of her leg and by her hips.",
+      "source_quote": "As soon as I had like ask her to walk she starts kind of a hopping and saying that there's a lot of pain near the top of her leg and by your hips whenever she puts her foot like a foot down."
+    },
+    {
+      "id": "pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain in the right leg.",
+      "lay": "She's in pain crying.",
+      "source_quote": "she's in pain crying."
+    },
+    {
+      "id": "anxiety_about_pain",
+      "category": "presenting complaint",
+      "clinical": "Increased anxiety related to pain.",
+      "lay": "She's definitely been more just a bit anxious about the pain.",
+      "source_quote": "She's definitely been more just, a bit anxious about the pain."
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability due to pain.",
+      "lay": "She's been crying more because of the pain.",
+      "source_quote": "just overall, I think also more irritable crying more because of the pain."
+    },
+    {
+      "id": "recent_fever",
+      "category": "presenting complaint",
+      "clinical": "Recent fever episode.",
+      "lay": "I did notice a couple of days ago she felt a bit warm.",
+      "source_quote": "I did notice a couple of days ago she felt a bit warm."
+    },
+    {
+      "id": "runny_nose_cough",
+      "category": "presenting complaint",
+      "clinical": "Recent upper respiratory symptoms.",
+      "lay": "Over the last few weeks, though, she has had a kind of a runny nose and a cough.",
+      "source_quote": "Over the last few weeks, though, she has had a. kind of a runny nose and a cough."
+    },
+    {
+      "id": "runny_nose_cough_resolution",
+      "category": "presenting complaint",
+      "clinical": "Resolution of upper respiratory symptoms.",
+      "lay": "Yeah, the runny nose and cough are gone.",
+      "source_quote": "Yeah, the runny nose and cough are gone."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "No, no headaches.",
+      "source_quote": "No, no headaches."
+    },
+    {
+      "id": "no_sensory_changes",
+      "category": "negatives",
+      "clinical": "Absence of sensory changes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Absence of sore throat.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Absence of shortness of breath.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_appetite",
+      "category": "negatives",
+      "clinical": "Absence of loss of appetite.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Absence of unexpected weight loss.",
+      "lay": "Oh no, nothing like that.",
+      "source_quote": "Oh no, nothing like that."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Absence of abdominal pain.",
+      "lay": "No abdominal pain.",
+      "source_quote": "No abdominal pain."
+    },
+    {
+      "id": "no_diarrhea_constipation",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea or constipation.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_urination_problems",
+      "category": "negatives",
+      "clinical": "Absence of urination problems.",
+      "lay": "No, not that she's mentioned, no.",
+      "source_quote": "No, not that she's mentioned, no."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "Absence of skin rashes or changes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_other_pains",
+      "category": "negatives",
+      "clinical": "Absence of other pains.",
+      "lay": "No, it's mainly just her upper right leg and hip.",
+      "source_quote": "No, it's mainly just her upper right leg and hip."
+    },
+    {
+      "id": "no_numbness_tingling",
+      "category": "negatives",
+      "clinical": "Absence of numbness or tingling.",
+      "lay": "No, not that she's mentioned no.",
+      "source_quote": "No, not that she's mentioned no."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "Absence of muscle weakness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion_memory_loss",
+      "category": "negatives",
+      "clinical": "Absence of confusion or memory loss.",
+      "lay": "Um no.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "past_medical_history_hip_dysplasia",
+      "category": "past medical history",
+      "clinical": "History of developmental dysplasia of the hip.",
+      "lay": "She did have this condition with her hips, dysplasia, like developmental dysplasia of the hip.",
+      "source_quote": "She did have this condition with her hips. Dysplasia, like developmental dysplasia of the hip."
+    },
+    {
+      "id": "hip_dysplasia_management",
+      "category": "past medical history",
+      "clinical": "Management of hip dysplasia with splinting.",
+      "lay": "She was in this splint for probably almost two months at the start, like after she was born.",
+      "source_quote": "she was in this splint for probably almost two months at the start, like after she was born."
+    },
+    {
+      "id": "hip_dysplasia_resolution",
+      "category": "past medical history",
+      "clinical": "Resolution of hip dysplasia with normal walking.",
+      "lay": "Yeah, yeah. And we were seeing a specialist, an orthopedic surgeon and they were managing her and after one year they stopped following her.",
+      "source_quote": "Yeah, yeah. And we were seeing a specialist, an orthopedic surgeon and they were managing her and after one year they stopped following her."
+    },
+    {
+      "id": "no_other_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history.",
+      "lay": "Um no other than that she's been healthy.",
+      "source_quote": "Um no other than that she's been healthy."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "No regular medications taken.",
+      "lay": "No no, no medications.",
+      "source_quote": "No no, no medications."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No, not that I know.",
+      "source_quote": "No, not that I know."
+    },
+    {
+      "id": "no_prior_surgeries",
+      "category": "past medical history",
+      "clinical": "No prior surgeries or hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Living with parents and sibling.",
+      "lay": "She's currently living at home with me, my wife, and she has an older brother.",
+      "source_quote": "Yeah, so she's currently living at home with me, my wife, and she has an older brother."
+    },
+    {
+      "id": "father_occupation",
+      "category": "social history",
+      "clinical": "Father is a lawyer.",
+      "lay": "I'm a lawyer.",
+      "source_quote": "Yeah, so I'm a lawyer."
+    },
+    {
+      "id": "mother_occupation",
+      "category": "social history",
+      "clinical": "Mother is a music teacher.",
+      "lay": "My wife is a music teacher.",
+      "source_quote": "my wife is a music teacher."
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "social history",
+      "clinical": "No one smokes in the home.",
+      "lay": "No, none of us smoke.",
+      "source_quote": "No, none of us smoke."
+    },
+    {
+      "id": "no_family_history_conditions",
+      "category": "family history",
+      "clinical": "No family history of heart or lung conditions.",
+      "lay": "No, no family history our family is pretty healthy.",
+      "source_quote": "Uhm, no, no family history our family is pretty healthy."
+    },
+    {
+      "id": "no_family_history_autoimmune_conditions",
+      "category": "family history",
+      "clinical": "No family history of autoimmune conditions.",
+      "lay": "No nothing like that.",
+      "source_quote": "No nothing like that."
+    },
+    {
+      "id": "no_family_history_musculoskeletal_conditions",
+      "category": "family history",
+      "clinical": "No family history of musculoskeletal or neurological conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    }
+  ]
+}

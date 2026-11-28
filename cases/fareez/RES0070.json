@@ -1,0 +1,200 @@
+{
+  "case_id": "RES0070",
+  "source_transcript": "data/fareez/transcripts/RES0070.txt",
+  "dropped_facts": [
+    "headache_duration",
+    "cough_onset"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "38 years",
+    "gender": "female",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've had this awful headache for the past two days.",
+  "facts": [
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache described as awful.",
+      "lay": "It's horrible.",
+      "source_quote": "its horrible."
+    },
+    {
+      "id": "headache_worsening",
+      "category": "presenting complaint",
+      "clinical": "Headache has worsened over the past two days.",
+      "lay": "It's only gotten worse over the past two days.",
+      "source_quote": "It's only gotten worse over the past two days."
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache described as pressure in the front of the head.",
+      "lay": "It feels like a band, just like this pressure in the front of my head.",
+      "source_quote": "Just kind of feels like a band, just like this pressure in the front of my head."
+    },
+    {
+      "id": "headache_no_thunder_clap",
+      "category": "negatives",
+      "clinical": "Headache did not start with a thunderclap.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "headache_no_trigger",
+      "category": "negatives",
+      "clinical": "No head trauma or specific trigger identified.",
+      "lay": "No, I just went out for dinner, the night before.",
+      "source_quote": "No, I just, uhm, I just went out for dinner, the night before."
+    },
+    {
+      "id": "headache_no_light_sound_trigger",
+      "category": "negatives",
+      "clinical": "No light or sound sensitivity reported.",
+      "lay": "No, no, like I said it's like nothing like my usual migraine headaches.",
+      "source_quote": "No, no, like I said it's like nothing like my usual migraine headaches."
+    },
+    {
+      "id": "headache_no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea associated with headache.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "headache_no_visual_changes",
+      "category": "negatives",
+      "clinical": "No visual changes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sore_throat_present",
+      "category": "presenting complaint",
+      "clinical": "Sore throat present.",
+      "lay": "I've had a bit of a sore throat.",
+      "source_quote": "I've had a bit of a sore throat."
+    },
+    {
+      "id": "cough_present",
+      "category": "presenting complaint",
+      "clinical": "Cough present.",
+      "lay": "Yeah, but honestly the headache's been bothering me the most.",
+      "source_quote": "Yeah, but honestly the headache's been bothering me the most."
+    },
+    {
+      "id": "fatigue_present",
+      "category": "presenting complaint",
+      "clinical": "Fatigue present.",
+      "lay": "I've been feeling really tired.",
+      "source_quote": "I've been feeling really tired."
+    },
+    {
+      "id": "fatigue_onset",
+      "category": "presenting complaint",
+      "clinical": "Fatigue started yesterday morning.",
+      "lay": "I think that started yesterday morning.",
+      "source_quote": "I think that started yesterday morning."
+    },
+    {
+      "id": "muscle_aches_present",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches present.",
+      "lay": "A little bit.",
+      "source_quote": "A little bit."
+    },
+    {
+      "id": "shortness_of_breath_present",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath reported.",
+      "lay": "Maybe a little bit.",
+      "source_quote": "Maybe a little bit."
+    },
+    {
+      "id": "headache_no_medication_effect",
+      "category": "negatives",
+      "clinical": "No significant relief from headache medications.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really."
+    },
+    {
+      "id": "headache_no_time_variation",
+      "category": "negatives",
+      "clinical": "No specific time of day when headache is worse.",
+      "lay": "I don't think so.",
+      "source_quote": "I don't think so."
+    },
+    {
+      "id": "neck_stiffness_no",
+      "category": "negatives",
+      "clinical": "No neck stiffness reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "hospitalizations_no",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "surgeries_no",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "smoking_no",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No.",
+      "source_quote": "no."
+    },
+    {
+      "id": "alcohol_no",
+      "category": "negatives",
+      "clinical": "Patient does not drink alcohol.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recreational_drugs_no",
+      "category": "negatives",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_migraines",
+      "category": "family history",
+      "clinical": "Family history of migraines.",
+      "lay": "Migraines kinda run in the family.",
+      "source_quote": "Well, migraines kinda run in the family."
+    },
+    {
+      "id": "family_history_no_other_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions or cancers.",
+      "lay": "No no no.",
+      "source_quote": "No no no."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

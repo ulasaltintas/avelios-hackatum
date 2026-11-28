@@ -1,0 +1,285 @@
+{
+  "case_id": "RES0011",
+  "source_transcript": "data/fareez/transcripts/RES0011.txt",
+  "dropped_facts": [
+    "fatigue_onset",
+    "lightheadedness",
+    "bowel_problems",
+    "alcohol_use",
+    "relationship_status"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "29 years",
+    "gender": "male",
+    "occupation": "truck driver"
+  },
+  "opening_line": "Hi, I've just been so weak and tired.",
+  "facts": [
+    {
+      "id": "general_weakness",
+      "category": "presenting complaint",
+      "clinical": "Generalized weakness experienced by the patient.",
+      "lay": "It's just everywhere. It's not like I can't move. I'm just really, really tired.",
+      "source_quote": "It's just everywhere. It's it's not like I can't move. I'm just really, really tired."
+    },
+    {
+      "id": "sleeping_pattern",
+      "category": "presenting complaint",
+      "clinical": "Increased sleep duration and daytime sleepiness.",
+      "lay": "I've just been sleeping like all the time.",
+      "source_quote": "I've just been sleeping like all the time."
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "Probably about a week ago.",
+      "source_quote": "Probably probably about a week ago."
+    },
+    {
+      "id": "sore_throat_severity",
+      "category": "presenting complaint",
+      "clinical": "Mild sore throat symptoms.",
+      "lay": "It's not really bad, it's just kinda there.",
+      "source_quote": "It's not really bad, it's just kinda there."
+    },
+    {
+      "id": "pain_with_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Mild tenderness in the throat when swallowing.",
+      "lay": "It just feels like it's like my throat's kinda tired.",
+      "source_quote": "It just feels like it's like my throat's kinda tired."
+    },
+    {
+      "id": "feeling_cold",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling cold.",
+      "lay": "I've been feeling really cold.",
+      "source_quote": "I've been feeling really cold."
+    },
+    {
+      "id": "shivering",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences shivering.",
+      "lay": "I've been like kind of kind of shivering.",
+      "source_quote": "I've been like kind of kind of shivering."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Episodes of night sweats reported by the patient.",
+      "lay": "I was... I had to change my clothes in the night. They were just like so drenched in sweat.",
+      "source_quote": "I had to change my clothes in the night. They were just like so drenched in sweat."
+    },
+    {
+      "id": "night_sweats_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of night sweats episodes.",
+      "lay": "I've been feeling pretty sweaty at night in general.",
+      "source_quote": "I've been feeling pretty sweaty at night in general."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No significant shortness of breath reported.",
+      "lay": "Not really, just like kind of tired, but it's not like hard to breathe.",
+      "source_quote": "Not really, just like kind of tired, but it's not like hard to breathe."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Mild runny nose symptoms.",
+      "lay": "Maybe a little bit, but not like too noticeable.",
+      "source_quote": "Maybe maybe a little bit, but not like too noticeable."
+    },
+    {
+      "id": "headaches",
+      "category": "presenting complaint",
+      "clinical": "Mild headaches reported.",
+      "lay": "A little.",
+      "source_quote": "A little."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No no. No chest pain.",
+      "source_quote": "No no. No chest pain."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, no, I don't think so.",
+      "source_quote": "No, no, I don't think so."
+    },
+    {
+      "id": "heart_palpitations",
+      "category": "negatives",
+      "clinical": "No heart palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No significant abdominal pain reported.",
+      "lay": "I'm not really eating a lot, so it's kind of like gurgling.",
+      "source_quote": "I'm not really eating a lot, so it's kind of like gurgling."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "No, not that I've noticed.",
+      "source_quote": "No, not that I've noticed."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Generalized muscle aches reported.",
+      "lay": "I feel kind of achy all over but not in like one particular spot.",
+      "source_quote": "I feel kind of achy all over but not in like one particular spot."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure and diabetes.",
+      "lay": "I have high blood pressure and diabetes.",
+      "source_quote": "I have high blood pressure and diabetes."
+    },
+    {
+      "id": "medication_ramipril",
+      "category": "medication",
+      "clinical": "Patient takes ramipril for high blood pressure.",
+      "lay": "I take ramipril.",
+      "source_quote": "I take ramipril."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient takes metformin for diabetes.",
+      "lay": "I take Metformin.",
+      "source_quote": "I take Metformin."
+    },
+    {
+      "id": "medication_tamsulosin",
+      "category": "medication",
+      "clinical": "Patient takes tamsulosin for prostate issues.",
+      "lay": "I take a medication for my prostate.",
+      "source_quote": "I take a medication for my prostate."
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_hospitalizations",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations reported.",
+      "lay": "No, no, I've been pretty good.",
+      "source_quote": "No, no, I've been pretty good."
+    },
+    {
+      "id": "surgeries",
+      "category": "past medical history",
+      "clinical": "Patient had gallbladder surgery 20 years ago.",
+      "lay": "I had my gallbladder out like 20 years ago.",
+      "source_quote": "I had my gallbladder out like 20 years ago."
+    },
+    {
+      "id": "family_history_high_blood_pressure",
+      "category": "family history",
+      "clinical": "Family history of high blood pressure.",
+      "lay": "My dad had high blood pressure, that's it.",
+      "source_quote": "My dad had high blood pressure, that's it."
+    },
+    {
+      "id": "family_history_cancer",
+      "category": "family history",
+      "clinical": "Family history of breast cancer.",
+      "lay": "My mom had breast cancer.",
+      "source_quote": "My mom had breast cancer."
+    },
+    {
+      "id": "travel_history",
+      "category": "social history",
+      "clinical": "Patient travels frequently to the United States for work.",
+      "lay": "I probably got back five or six days ago.",
+      "source_quote": "I probably got back five or six days ago."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Patient quit smoking 10 years ago.",
+      "lay": "I quit um 10 years ago.",
+      "source_quote": "I quit um 10 years ago."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "negatives",
+      "clinical": "No marijuana use reported.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "negatives",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "sexual_activity",
+      "category": "negatives",
+      "clinical": "Patient is not currently sexually active.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    },
+    {
+      "id": "sti_history",
+      "category": "negatives",
+      "clinical": "No history of sexually transmitted infections reported.",
+      "lay": "No no.",
+      "source_quote": "No no."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

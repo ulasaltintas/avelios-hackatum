@@ -1,0 +1,211 @@
+{
+  "case_id": "RES0109",
+  "source_transcript": "data/fareez/transcripts/RES0109.txt",
+  "dropped_facts": [
+    "chest_pain",
+    "heart_racing",
+    "bowel_changes",
+    "dizziness",
+    "joint_pain",
+    "immunizations",
+    "smoking"
+  ],
+  "speaker": "patient",
+  "diagnosis": "common cold",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "46 years",
+    "gender": "null",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "Hi, I've just had a runny nose and a cough for the past week.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is one week.",
+      "lay": "I've just had a cough for the past week.",
+      "source_quote": "I've just had a runny nose and a cough for the past uh week."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started before runny nose.",
+      "lay": "It started with the cough.",
+      "source_quote": "Uh it started with the cough."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry.",
+      "lay": "It's mostly a dry cough.",
+      "source_quote": "Um it's mostly a dry cough."
+    },
+    {
+      "id": "cough_persistence",
+      "category": "presenting complaint",
+      "clinical": "Cough comes and goes.",
+      "lay": "It comes and goes.",
+      "source_quote": "It comes and goes."
+    },
+    {
+      "id": "cough_triggers_cold_air",
+      "category": "presenting complaint",
+      "clinical": "Cold air worsens cough.",
+      "lay": "The cold air does make it a little bit worse.",
+      "source_quote": "Um the cold air does make it a little bit uh worse."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient has a stuffy nose.",
+      "lay": "Yeah, I do have a stuffy nose.",
+      "source_quote": "Yeah, I do have a stuffy nose."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose is one week.",
+      "lay": "I've just had a runny nose for the past week.",
+      "source_quote": "I've just had a runny nose and a cough for the past uh week."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Runny nose is clear.",
+      "lay": "It's clear.",
+      "source_quote": "It's clear, yeah."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "Um no, no I don't think so."
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No.",
+      "source_quote": "Um no."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient feels tired but not excessively.",
+      "lay": "I am tired but not, I guess it's not too bad.",
+      "source_quote": "I am tired but not, I guess it's not too bad."
+    },
+    {
+      "id": "rash",
+      "category": "negatives",
+      "clinical": "No rash reported.",
+      "lay": "No, I haven't noticed any.",
+      "source_quote": "No, I haven't noticed any."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "body_aches",
+      "category": "presenting complaint",
+      "clinical": "Patient feels achy but no specific joint pain.",
+      "lay": "Just my body feels a little achy, but.",
+      "source_quote": "Just my body feels a little achy, but."
+    },
+    {
+      "id": "past_medical_history_depression",
+      "category": "past medical history",
+      "clinical": "Patient has a history of depression diagnosed at age 15.",
+      "lay": "I do have depression.",
+      "source_quote": "Um I don't know does depression count? I do have depression."
+    },
+    {
+      "id": "depression_diagnosis_age",
+      "category": "past medical history",
+      "clinical": "Depression diagnosed at age 15.",
+      "lay": "Uh when I was 15 years old.",
+      "source_quote": "Uh when I was 15 years old."
+    },
+    {
+      "id": "medication_prozac",
+      "category": "medication",
+      "clinical": "Patient is on Prozac.",
+      "lay": "I'm on Prozac.",
+      "source_quote": "I'm I'm on Prozac."
+    },
+    {
+      "id": "medication_duration_prozac",
+      "category": "medication",
+      "clinical": "Patient has been on Prozac for about a year.",
+      "lay": "I started this about a year ago.",
+      "source_quote": "I started this about a year ago."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "Uhm, no.",
+      "source_quote": "Uhm, no."
+    },
+    {
+      "id": "family_history_high_cholesterol",
+      "category": "family history",
+      "clinical": "Family history of high cholesterol.",
+      "lay": "Just um high cholesterol.",
+      "source_quote": "Uh, just um high cholesterol."
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient uses recreational marijuana occasionally.",
+      "lay": "I'll just have a joint um maybe um two or three times a week.",
+      "source_quote": "Um yeah, sometimes. I'll just have a joint um maybe um two or three times a week."
+    },
+    {
+      "id": "alcohol",
+      "category": "negatives",
+      "clinical": "Patient does not consume alcohol.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "exposure_to_sick_people",
+      "category": "social history",
+      "clinical": "Patient was near someone coughing while grocery shopping.",
+      "lay": "I went grocery shopping and someone near me was coughing.",
+      "source_quote": "Um I went to I went grocery shopping and and someone near me was coughing."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I haven't traveled anywhere.",
+      "source_quote": "No, I haven't traveled anywhere."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

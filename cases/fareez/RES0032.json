@@ -1,0 +1,191 @@
+{
+  "case_id": "RES0032",
+  "source_transcript": "data/fareez/transcripts/RES0032.txt",
+  "dropped_facts": [
+    "fever",
+    "family_history_lung_cancer"
+  ],
+  "speaker": "patient",
+  "diagnosis": "chronic bronchitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "60 years",
+    "gender": "male",
+    "occupation": "housing worker"
+  },
+  "opening_line": "I've had this cough and it's just not going away.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is one month.",
+      "lay": "I think it started about a month ago.",
+      "source_quote": "P: I think it started about a month ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is productive with phlegm.",
+      "lay": "I'm bringing up some phlegm if that's what you mean.",
+      "source_quote": "P: I I'm bringing up some phlegm if that's what you mean."
+    },
+    {
+      "id": "phlegm_color",
+      "category": "presenting complaint",
+      "clinical": "Phlegm is dark and sometimes red.",
+      "lay": "It looks pretty dark and sometimes red.",
+      "source_quote": "P: I it looks pretty dark and and sometimes red."
+    },
+    {
+      "id": "blood_in_phlegm",
+      "category": "presenting complaint",
+      "clinical": "Patient reports blood-like appearance in phlegm.",
+      "lay": "The dark it does kind of look like blood, so that's what scared me and wanted me to come in today.",
+      "source_quote": "P: Yeah, the dark it does kind of look like blood, so that's what scared me and wanted me to come in today."
+    },
+    {
+      "id": "phlegm_amount",
+      "category": "presenting complaint",
+      "clinical": "Amount of phlegm produced is approximately one teaspoon per cough.",
+      "lay": "I'd say every time I cough, I'm bringing up at least a teaspoon of the dark sputum.",
+      "source_quote": "P: I'd say every time I cough, I'm bringing up at least a teaspoon of of the dark sputum."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough occurs daily.",
+      "lay": "I'm coughing daily.",
+      "source_quote": "P: Uh daily."
+    },
+    {
+      "id": "cough_worsening",
+      "category": "presenting complaint",
+      "clinical": "Cough has been getting worse.",
+      "lay": "Yeah, the cough has been getting worse.",
+      "source_quote": "P: Yeah, the cough has been getting worse."
+    },
+    {
+      "id": "cough_constant",
+      "category": "presenting complaint",
+      "clinical": "Cough is constant, especially worse in the morning.",
+      "lay": "It's there pretty much all the time, but especially bad in the morning.",
+      "source_quote": "P: I it it's there pretty much all the time, but especially bad in the morning."
+    },
+    {
+      "id": "previous_cold",
+      "category": "past medical history",
+      "clinical": "Patient had a cold a few weeks ago.",
+      "lay": "I had a cold a few weeks back.",
+      "source_quote": "P: Uh, I had a cold a few weeks back."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences night sweats a couple of times per week.",
+      "lay": "I have been sweating more at night too.",
+      "source_quote": "P: I have been sweating more at night too."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports feeling fatigued.",
+      "lay": "My energy has just been really down. I've been really fatigued.",
+      "source_quote": "P: Yeah, my energy has just been really down. I've been really fatigued."
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences stabbing pain on the right side of the chest.",
+      "lay": "I sometimes I do have some pain over on the right side of my chest.",
+      "source_quote": "P: I sometimes I do have some pain over on the right side of my chest."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is described as stabbing and occurs with deep breaths.",
+      "lay": "It's a stabbing kind of pain and I only really notice it when I take a deep breath.",
+      "source_quote": "P: I'd say it's kind of like a, uh it's a stabbing kind of, uh, uh pain and I only really notice it when I take a deep breath."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs during physical exertion.",
+      "lay": "I only really get short of breath when I'm going for a hike or up to my 4th floor apartment.",
+      "source_quote": "P: I only really get short of breath when I'm going for a hike or up to my 4th floor apartment."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a weight loss of 15 pounds over the last few months.",
+      "lay": "I'm down like 15 pounds over the last few months.",
+      "source_quote": "P: Uh yeah I'm down like 15 pounds over the last few months."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes 1 to 2 packs of cigarettes per day.",
+      "lay": "I do smoke cigarettes, I've smoked most of my life.",
+      "source_quote": "P: Yes, I I do smoke cigarettes, I I've smoked most of my life, similar to my my father, probably 1 to 2 packs per day."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications or environmental exposures.",
+      "lay": "No allergies.",
+      "source_quote": "P: No allergies."
+    },
+    {
+      "id": "no_previous_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_previous_surgeries",
+      "category": "negatives",
+      "clinical": "No history of surgeries.",
+      "lay": "No surgeries.",
+      "source_quote": "P: No surgeries."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes noted.",
+      "lay": "No rashes.",
+      "source_quote": "P: No rashes."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections other than a cold.",
+      "lay": "Just the cold that I was talking about it a few weeks ago.",
+      "source_quote": "P: Just the cold that I was talking about it a few weeks ago."
+    },
+    {
+      "id": "no_exposure_tb_recent",
+      "category": "negatives",
+      "clinical": "No recent exposure to tuberculosis since returning from the Philippines.",
+      "lay": "Not that I can think everybody's been healthy.",
+      "source_quote": "P: Not that I can think everybody's been healthy."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Patient lives with girlfriend in an apartment.",
+      "lay": "I live with my girlfriend in an apartment.",
+      "source_quote": "P: Yeah, I live with my girlfriend in an apartment."
+    },
+    {
+      "id": "work_history",
+      "category": "social history",
+      "clinical": "Patient has been working in housing in the Philippines for the last three years.",
+      "lay": "I've been doing some housing work in the Philippines, the last seven, several years.",
+      "source_quote": "P: Yeah, I've been doing some housing work in the Philippines, the last seven, several years."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

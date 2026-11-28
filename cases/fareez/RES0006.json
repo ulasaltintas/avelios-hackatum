@@ -1,0 +1,346 @@
+{
+  "case_id": "RES0006",
+  "source_transcript": "data/fareez/transcripts/RES0006.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "chronic bronchitis",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "John",
+    "age": "60 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've just been having this cough that I feel has just been getting worse.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started two months ago.",
+      "lay": "My cough started around two months ago.",
+      "source_quote": "So I would say it started around two months ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces sputum that is white or yellowish.",
+      "lay": "It's usually always produces like the sputum, and it's usually white or yellowish in colour.",
+      "source_quote": "Uh, it's usually always, uh, produces like the sputum, and it's usually white or yellowish in colour."
+    },
+    {
+      "id": "sputum_amount",
+      "category": "presenting complaint",
+      "clinical": "Produces 5 to 10 teaspoons of sputum daily.",
+      "lay": "I probably have like 5 to 10 teaspoons a day.",
+      "source_quote": "I don't know. Maybe 5 to 10 teaspoons a day."
+    },
+    {
+      "id": "cough_worse_time",
+      "category": "presenting complaint",
+      "clinical": "Cough is sometimes worse in the morning.",
+      "lay": "Sometimes it is worse in the morning.",
+      "source_quote": "Sometimes it is worse in the morning."
+    },
+    {
+      "id": "cough_improvement_smoking",
+      "category": "presenting complaint",
+      "clinical": "Cough improves when smoking.",
+      "lay": "Sometimes it gets better when I go out for a smoke.",
+      "source_quote": "Sometimes it gets better when I go out for a smoke."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started two months ago.",
+      "lay": "I've been feeling a bit short of breath for the last few months.",
+      "source_quote": "I've also been feeling a bit short of breath for the last few months."
+    },
+    {
+      "id": "shortness_of_breath_character",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs at rest and worsens with exertion.",
+      "lay": "It can happen like at anytime, but worse when I am exerting myself.",
+      "source_quote": "Uh, it's it can happen like at anytime, but worse when I am exerting myself."
+    },
+    {
+      "id": "previous_cough_frequency",
+      "category": "past medical history",
+      "clinical": "Patient has had coughs before but not as frequent.",
+      "lay": "Not as frequently. I would say not really, it just started in the last two to three months.",
+      "source_quote": "Uh. Not as frequently. I would say not really, it just started in the last two to three months."
+    },
+    {
+      "id": "previous_shortness_of_breath",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma causing shortness of breath with exertion.",
+      "lay": "I've had asthma so when I am exercising too much or get exposed to like dust, sometimes get shortness of breath.",
+      "source_quote": "Just throughout my life I've had asthma so when I am exercising too much or get exposed to like dust, sometimes get shortness of breath."
+    },
+    {
+      "id": "chest_infections_history",
+      "category": "past medical history",
+      "clinical": "Patient has had a couple of chest infections in the last year.",
+      "lay": "I've had a couple of chest infections.",
+      "source_quote": "Over the last year like I've had a couple of chest infections."
+    },
+    {
+      "id": "symptoms_worse_with_infections",
+      "category": "presenting complaint",
+      "clinical": "Cough and shortness of breath worsen with chest infections.",
+      "lay": "When that happens it usually gets worse. The shortness of breath and the cough.",
+      "source_quote": "But yeah, when that happens it usually gets worse. The shortness of breath and the cough."
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't feel like I have a fever.",
+      "source_quote": "No, I I don't feel like I have a fever."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Energy is generally good but decreases when symptoms are bad.",
+      "lay": "When it gets really bad then I can't really step out of the house, but other than that I feel like my energy's still there.",
+      "source_quote": "Um, when it gets really bad then I can't really step out of the house, but other than that I feel like my energy's still there."
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No, I haven't had chills.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_smell",
+      "category": "negatives",
+      "clinical": "No loss of smell reported.",
+      "lay": "No, not really.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_loss_of_taste",
+      "category": "negatives",
+      "clinical": "No loss of taste reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported, only discomfort when coughing.",
+      "lay": "No, just sometimes when I'm like coughing a lot it gets a little bit uncomfortable.",
+      "source_quote": "No, just sometimes when I'm like coughing a lot it gets a little bit uncomfortable."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_lightheadedness",
+      "category": "negatives",
+      "clinical": "No lightheadedness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny nose reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No headaches."
+    },
+    {
+      "id": "wheezing_history",
+      "category": "presenting complaint",
+      "clinical": "Occasional wheezing noted, related to asthma.",
+      "lay": "Sometimes I've noticed it, but I had it before. Like with asthma as well, but not not that much.",
+      "source_quote": "Um, sometimes I've noticed it, but I had it before. Like with asthma as well, but not not that much."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No abdominal pain.",
+      "source_quote": "No abdominal pain."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma.",
+      "lay": "No, just asthma.",
+      "source_quote": "No, just asthma."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Uses salbutamol and steroid inhaler.",
+      "lay": "Just the salbutamol and like the steroid inhaler.",
+      "source_quote": "Oh no, just the salbutamol and like the steroid inhaler."
+    },
+    {
+      "id": "steroid_inhaler_usage",
+      "category": "medication",
+      "clinical": "Uses steroid inhaler daily.",
+      "lay": "I am using pretty much every day.",
+      "source_quote": "So the steroid one I am using pretty much every day."
+    },
+    {
+      "id": "salbutamol_usage",
+      "category": "medication",
+      "clinical": "Uses salbutamol 6 to 10 times a week.",
+      "lay": "I've been using a lot more recently. I would say probably at least six to 10 times in a week.",
+      "source_quote": "I found I've been using a lot more recently. I would say probably at least six to 10 times in a week."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known medication allergies.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_recent_hospitalization",
+      "category": "negatives",
+      "clinical": "No recent hospitalizations reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "last_antibiotics",
+      "category": "past medical history",
+      "clinical": "Last antibiotics taken six months ago.",
+      "lay": "I would say like six months ago.",
+      "source_quote": "I would say like six months ago."
+    },
+    {
+      "id": "no_surgeries",
+      "category": "negatives",
+      "clinical": "No surgeries reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "flu_shot",
+      "category": "past medical history",
+      "clinical": "Received flu shot this year.",
+      "lay": "Yep.",
+      "source_quote": "Yep."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives in a small apartment with wife in London.",
+      "lay": "I live in London in a small apartment with my wife.",
+      "source_quote": "So I live in London um in a small apartment with my wife."
+    },
+    {
+      "id": "no_pets",
+      "category": "negatives",
+      "clinical": "No pets in the household.",
+      "lay": "No, no pets.",
+      "source_quote": "No, no pets."
+    },
+    {
+      "id": "no_dust_exposure",
+      "category": "negatives",
+      "clinical": "No exposure to dust or chemicals at work.",
+      "lay": "My work is pretty much a desk job, so nothing like that.",
+      "source_quote": "My work is pretty much a desk job, so nothing like that."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes 30 cigarettes a day for 25 years.",
+      "lay": "I smoke a lot of cigarettes just like I would say 30 cigarettes a day.",
+      "source_quote": "Yeah yeah, I smoke a lot of cigarettes just like I would say 30 cigarettes a day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Has been smoking for 25 years.",
+      "lay": "I'd say, probably at least 25 years.",
+      "source_quote": "I'd say, probably at least 25 years."
+    },
+    {
+      "id": "quit_attempts",
+      "category": "social history",
+      "clinical": "Has attempted to quit smoking multiple times.",
+      "lay": "I've even quite a couple times but then just got back onto it.",
+      "source_quote": "I've even quite a couple times but then just got back onto it."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, 1-2 beers on weekends.",
+      "lay": "Not much, just out say one or two beers on the weekend.",
+      "source_quote": "Not much, just out say one or two beers on the weekend."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "family_history_copd",
+      "category": "family history",
+      "clinical": "Sister has COPD and is a smoker.",
+      "lay": "I think my sister has a COPD, like she smokes a lot too.",
+      "source_quote": "Uh, I think my um sister has a COPD, like she smokes a lot too."
+    },
+    {
+      "id": "no_family_cancer",
+      "category": "family history",
+      "clinical": "No family history of cancer reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "Um no, not that I know of."
+    }
+  ]
+}

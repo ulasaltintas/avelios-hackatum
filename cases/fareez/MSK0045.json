@@ -1,0 +1,195 @@
+{
+  "case_id": "MSK0045",
+  "source_transcript": "data/fareez/transcripts/MSK0045.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "adhesive capsulitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "28 years",
+    "gender": "null",
+    "occupation": "construction worker"
+  },
+  "opening_line": "My shoulder has been really painful for the past week.",
+  "facts": [
+    {
+      "id": "shoulder_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain in the shoulder for one week.",
+      "lay": "I've been having pain in my shoulder for the past week.",
+      "source_quote": "For the past week,"
+    },
+    {
+      "id": "shoulder_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located at the shoulder joint.",
+      "lay": "It's just in my shoulder, like at the joint between my upper arm and shoulder.",
+      "source_quote": "Um it's it's just like in my shoulder, like at the joint between my upper arm and um shoulder."
+    },
+    {
+      "id": "shoulder_pain_character_rest",
+      "category": "presenting complaint",
+      "clinical": "Aching and stiff pain at rest.",
+      "lay": "At rest, it seems to be achy and stiff.",
+      "source_quote": "So at rest it seems to be like achy and stiff,"
+    },
+    {
+      "id": "shoulder_pain_character_movement",
+      "category": "presenting complaint",
+      "clinical": "Sharp pain with movement.",
+      "lay": "When I move my shoulder, it causes more of a sharp pain.",
+      "source_quote": "but um but when I move my shoulder, when I try to move it, it it causes more of a sharp pain."
+    },
+    {
+      "id": "shoulder_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated at 7 out of 10.",
+      "lay": "I'd give it about a 7.",
+      "source_quote": "I'd give it about a 7."
+    },
+    {
+      "id": "pain_with_any_movement",
+      "category": "presenting complaint",
+      "clinical": "Pain occurs with any movement of the shoulder.",
+      "lay": "Any movement hurts.",
+      "source_quote": "Um I think um, like no, anything hurts."
+    },
+    {
+      "id": "no_pain_radiation",
+      "category": "negatives",
+      "clinical": "No pain radiating to other joints or body parts.",
+      "lay": "No, just in the area that you described.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swelling_redness",
+      "category": "negatives",
+      "clinical": "No swelling or redness observed.",
+      "lay": "No, I don't see anything like that.",
+      "source_quote": "No, I don't see anything like that."
+    },
+    {
+      "id": "tried_ibuprofen_ice",
+      "category": "presenting complaint",
+      "clinical": "Patient has tried ibuprofen and ice for pain relief.",
+      "lay": "I've tried some ibuprofen, some ice. It seems to help temporarily.",
+      "source_quote": "Um I've tried some ibuprofen, some ice. It seems to help temporarily."
+    },
+    {
+      "id": "previous_rotator_cuff_injury",
+      "category": "past medical history",
+      "clinical": "History of rotator cuff injury treated previously.",
+      "lay": "I was moving around some heavy objects and I guess like the repetitive motions caused some sort of rotator cuff injury.",
+      "source_quote": "I um was do, I I work in construction so um I was moving around some heavy objects and um I guess like the repetitive motions caused some sort of rotator cuff injury."
+    },
+    {
+      "id": "physiotherapy_for_rotator_cuff",
+      "category": "past medical history",
+      "clinical": "Patient received physiotherapy for previous rotator cuff injury but did not complete the course.",
+      "lay": "I did [get physiotherapy], but I didn't finish the full course.",
+      "source_quote": "Um I did. But not, but I didn't finish the full course."
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of diabetes.",
+      "lay": "I have diabetes, but that's about it.",
+      "source_quote": "Uh, I have um, I have diabetes, but that's about it."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient is taking metformin.",
+      "lay": "I'm on metformin.",
+      "source_quote": "I'm on metformin."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications.",
+      "lay": "No, no allergies to medications.",
+      "source_quote": "No, no allergies to medications."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_history_musculoskeletal_conditions",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal or rheumatological conditions.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "I live by myself right now.",
+      "source_quote": "Um I live by myself right now."
+    },
+    {
+      "id": "living_in_apartment",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment.",
+      "lay": "I live in an apartment.",
+      "source_quote": "Um I live in an apartment."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke currently.",
+      "lay": "I don't smoke. I used to smoke before, but that was like 20 years ago.",
+      "source_quote": "Um I don't smoke. I used to smoke before, but that was like 20 years ago."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "No, no.",
+      "source_quote": "Uh no, no."
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally.",
+      "lay": "I'll drink like a glass of wine here and there.",
+      "source_quote": "I'll drink like a glass of wine here and there."
+    },
+    {
+      "id": "pain_with_pressure",
+      "category": "negatives",
+      "clinical": "Pain only occurs with significant pressure.",
+      "lay": "I have to press pretty hard for it to hurt.",
+      "source_quote": "I have to press pretty hard for it to hurt."
+    },
+    {
+      "id": "no_tenderness",
+      "category": "negatives",
+      "clinical": "No tenderness observed on examination.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pain_with_passive_movement",
+      "category": "presenting complaint",
+      "clinical": "Pain occurs with passive movement of the shoulder.",
+      "lay": "It's, oh, it still hurts, any any moving of the shoulder hurts.",
+      "source_quote": "It's, oh, it still hurts, any any moving of the shoulder hurts."
+    },
+    {
+      "id": "modified_work_duties",
+      "category": "social history",
+      "clinical": "Patient is currently working with modified duties.",
+      "lay": "I'm still working, but modified, um so I am not uh lifting any heavy objects or anything like that.",
+      "source_quote": "I'm still working, but modified, um so I am not uh lifting any heavy objects or anything like that."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

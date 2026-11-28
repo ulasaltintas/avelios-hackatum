@@ -1,0 +1,345 @@
+{
+  "case_id": "RES0058",
+  "source_transcript": "data/fareez/transcripts/RES0058.txt",
+  "dropped_facts": [
+    "no_dark_stool",
+    "dizziness"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COVID-19",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "17 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've noticed I just can't taste my food.",
+  "facts": [
+    {
+      "id": "loss_of_taste_duration",
+      "category": "presenting complaint",
+      "clinical": "Loss of taste for two days.",
+      "lay": "I've noticed I just can't taste it for the last two days.",
+      "source_quote": "these last couple of days I've noticed I just can't taste it."
+    },
+    {
+      "id": "loss_of_taste_character",
+      "category": "presenting complaint",
+      "clinical": "Diminished taste perception, food tastes bland.",
+      "lay": "It just really tastes plain, it doesn't really have any flavor.",
+      "source_quote": "it's just a yeah, really plain, it doesn't really have any flavor with the food that I'm eating."
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started three to four days ago.",
+      "lay": "I've had a cough for maybe three or four days.",
+      "source_quote": "that's when the cough started, maybe three or four days ago."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Dry cough.",
+      "lay": "Yeah, it's a dry cough.",
+      "source_quote": "Yeah, it's a dry cough."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No sputum.",
+      "source_quote": "No sputum and and no blood."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No blood.",
+      "source_quote": "No sputum and and no blood."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing.",
+      "lay": "No wheeziness.",
+      "source_quote": "No wheeziness."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath after coughing.",
+      "lay": "I've had a hard time catching my breath after coughing.",
+      "source_quote": "I've had a hard time catching my breath."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue over the past few days.",
+      "lay": "I have definitely felt more tired these past few days.",
+      "source_quote": "Yeah, these past few days I have definitely."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Normal appetite.",
+      "lay": "I think appetite's been OK. I've been hungry.",
+      "source_quote": "I think appetite's been OK. I've been hungry."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches.",
+      "lay": "No muscle aches.",
+      "source_quote": "Umm, no muscle aches."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No racing heart.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea occurred this morning.",
+      "lay": "I had diarrhea this morning actually.",
+      "source_quote": "I had diarrhea this morning actually."
+    },
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea occurred once or twice this morning.",
+      "lay": "It was just the one or kind of two times, but it hasn't happened since then.",
+      "source_quote": "It was just the one or kind of two times, but it hasn't happened since then."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "No constipation.",
+      "lay": "No constipation.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool.",
+      "lay": "I know I didn't see anything red.",
+      "source_quote": "I know I didn't see anything red."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_swallowing_issues",
+      "category": "negatives",
+      "clinical": "No issues swallowing food.",
+      "lay": "No issues swallowing food.",
+      "source_quote": "Umm, no issues swallowing food."
+    },
+    {
+      "id": "throat_itchiness",
+      "category": "presenting complaint",
+      "clinical": "Itchy throat.",
+      "lay": "My throat has felt a bit itchy.",
+      "source_quote": "My throat has felt a bit itchy."
+    },
+    {
+      "id": "throat_soreness",
+      "category": "presenting complaint",
+      "clinical": "Slightly scratchy throat.",
+      "lay": "It's just kind of scratchy.",
+      "source_quote": "just kind of yeah, kind of scratchy."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or blocked nose.",
+      "lay": "Not really.",
+      "source_quote": "Umm, not really."
+    },
+    {
+      "id": "no_rashes",
+      "category": "negatives",
+      "clinical": "No rashes.",
+      "lay": "I haven't noticed any rashes.",
+      "source_quote": "Umm, no. I haven't noticed any rashes."
+    },
+    {
+      "id": "normal_urine",
+      "category": "presenting complaint",
+      "clinical": "Normal urine output.",
+      "lay": "Yeah they are.",
+      "source_quote": "Yeah they are."
+    },
+    {
+      "id": "dehydration_possibility",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Possible dehydration due to decreased food intake.",
+      "lay": "I probably didn't eat as much yesterday or the last couple of days.",
+      "source_quote": "I probably didn't eat as much yesterday or the last couple of days."
+    },
+    {
+      "id": "weakness",
+      "category": "presenting complaint",
+      "clinical": "Possible weakness.",
+      "lay": "Maybe a little weak, but just way more tired.",
+      "source_quote": "I don't know, maybe. Maybe a little weak, but umm, just way more tired."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "I have been able to do some of my school work.",
+      "source_quote": "I have been able to do some of my school work."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss or change.",
+      "lay": "Nothing like that. No weight change, it's been the same.",
+      "source_quote": "Nothing like that. No weight change, it's been the same."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats.",
+      "lay": "I felt a bit hot but not sweaty, just hot.",
+      "source_quote": "I felt a bit, umm, hot but not sweaty, just hot."
+    },
+    {
+      "id": "no_recent_sickness_contact",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_sick_contact",
+      "category": "social history",
+      "clinical": "Contact with a classmate who had cough and fever.",
+      "lay": "Yeah there is this guy in my class who was sick in class last week.",
+      "source_quote": "Yeah there is this guy in my class who was sick in class last week."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel.",
+      "lay": "Oh no, I've been at home.",
+      "source_quote": "Oh no, I've been at home."
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "past medical history",
+      "clinical": "No known medical conditions.",
+      "lay": "Yeah, I haven't been diagnosed with any medical conditions in the past.",
+      "source_quote": "Yeah, I haven't been diagnosed with any medical conditions in the past."
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not on any medications.",
+      "lay": "I'm not.",
+      "source_quote": "Umm, I'm not."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke tobacco.",
+      "lay": "I don't.",
+      "source_quote": "Umm, I don't."
+    },
+    {
+      "id": "vaping_frequency",
+      "category": "social history",
+      "clinical": "Vapes a few times a day.",
+      "lay": "It's like a few times a day.",
+      "source_quote": "It's like a few times a day."
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "negatives",
+      "clinical": "Does not drink alcohol.",
+      "lay": "Umm, no.",
+      "source_quote": "Umm, no."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Lives with mother, stepfather, and younger sister.",
+      "lay": "I live with my mom, my step dad, and then my younger sister.",
+      "source_quote": "I live with my mom, my step dad, and then my younger sister."
+    },
+    {
+      "id": "housing_type",
+      "category": "social history",
+      "clinical": "Lives in a townhouse.",
+      "lay": "We live in a townhouse.",
+      "source_quote": "We live in a townhouse."
+    },
+    {
+      "id": "no_housing_issues",
+      "category": "negatives",
+      "clinical": "No concerns about living conditions.",
+      "lay": "No, I live in a nice place. It's usually like really clean.",
+      "source_quote": "No, I live in a nice place. It's usually like really clean."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recent_cat_contact",
+      "category": "negatives",
+      "clinical": "No recent contact with cats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "appendectomy_history",
+      "category": "past medical history",
+      "clinical": "Appendectomy four years ago.",
+      "lay": "I did have my appendix taken out like four years ago.",
+      "source_quote": "I did have my appendix taken out like 4 four years ago."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Up to date with immunizations.",
+      "lay": "I am, yeah.",
+      "source_quote": "I am, yeah."
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer.",
+      "lay": "I know my grandfather had lung cancer.",
+      "source_quote": "I know my grandfather had lung cancer, but he smoked his whole life also."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes.",
+      "lay": "Also diabetes but don't know if he had any heart problems though.",
+      "source_quote": "Also diabetes but don't know if he had any heart problems though."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

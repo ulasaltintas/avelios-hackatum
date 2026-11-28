@@ -1,0 +1,222 @@
+{
+  "case_id": "RES0017",
+  "source_transcript": "data/fareez/transcripts/RES0017.txt",
+  "dropped_facts": [
+    "retired"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pulmonary fibrosis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "almost 75 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having this cough for around half a year now.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting six months.",
+      "lay": "I've been having this cough for around, I would say half a year now.",
+      "source_quote": "I've been having this cough for around, I would say half a year now and I just can't seem to get rid of it."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry without phlegm.",
+      "lay": "No, it's completely dry. I can't bring anything up.",
+      "source_quote": "No, it's completely dry. I can't bring anything up."
+    },
+    {
+      "id": "cough_increased_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough has increased in frequency over the last couple of months.",
+      "lay": "I've noticed it getting more frequent over the last couple of months.",
+      "source_quote": "but then I've noticed it getting more frequent over the last couple of months."
+    },
+    {
+      "id": "cough_worse_with_exercise",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens with increased physical activity.",
+      "lay": "Sometimes when I'm exercising a lot more but not too much, it's kind of just always been there.",
+      "source_quote": "Sometimes when, I'm exercising a lot more but not not too much, it's kind of just always been there."
+    },
+    {
+      "id": "cough_interferes_with_sleep",
+      "category": "presenting complaint",
+      "clinical": "Cough causes disrupted sleep.",
+      "lay": "I do have coughing fits at night that wake me up.",
+      "source_quote": "I sometimes I I do have coughing fits at night that wake me up."
+    },
+    {
+      "id": "joint_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Joint pain has been present for over a year.",
+      "lay": "I've noticed some joint pain as well, like in my hands and feet.",
+      "source_quote": "but like I've noticed some joint pain as well, like in my hands and feet."
+    },
+    {
+      "id": "joint_stiffness_morning",
+      "category": "presenting complaint",
+      "clinical": "Joint stiffness is worse in the morning.",
+      "lay": "It does get a little bit more stiff in the morning.",
+      "source_quote": "It does get a little bit more stiff in the morning, but it's kind of just there throughout the day."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue noted.",
+      "lay": "Yeah, I definitely have been more tired.",
+      "source_quote": "Yeah, I definitely have been more tired."
+    },
+    {
+      "id": "fatigue_exercise_limitations",
+      "category": "presenting complaint",
+      "clinical": "Fatigue limits physical activity.",
+      "lay": "I can't really even go outside for a walk sometimes or I get really tired working in the garden.",
+      "source_quote": "I can't really even go outside for a walk sometimes or I get really tired working in the garden."
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of a few pounds over the last three to four months.",
+      "lay": "I've actually, I think, lost a couple pounds but not too much.",
+      "source_quote": "I've actually, I think, lost a couple pounds but not not too much."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No, I've never brought up any blood.",
+      "source_quote": "No, I've never brought up any blood."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No significant shortness of breath noted.",
+      "lay": "Not that I've noticed, but I do find that I get a little bit more tired with exercise than I used to, but not really any shortness of breath.",
+      "source_quote": "Not that I've noticed, but I do find that I get a little bit more tired with exercise than I used to, but not really any shortness of breath."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "Not really. Not that I know of.",
+      "source_quote": "Not really. Not that I know of."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat or runny nose reported.",
+      "lay": "No, I haven't had a cold for more than two or three years I think.",
+      "source_quote": "No, I haven't had a cold for more than two or three years I think."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_joint_swelling",
+      "category": "negatives",
+      "clinical": "No swollen joints reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes reported.",
+      "lay": "Uh, nope.",
+      "source_quote": "Uh, nope."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Nope.",
+      "source_quote": "Nope."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits reported.",
+      "lay": "No, not that I know of.",
+      "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "no_cancers_family_history",
+      "category": "negatives",
+      "clinical": "No family history of cancers reported.",
+      "lay": "No, no cancers.",
+      "source_quote": "No, no cancers."
+    },
+    {
+      "id": "no_autoimmune_diseases_family_history",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune diseases reported.",
+      "lay": "Uh I don't really, I can't really think of nothing my mom and dad were completely healthy.",
+      "source_quote": "Uh I don't really, I can't really think of nothing my mom and dad were completely healthy."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit over 10 years ago.",
+      "lay": "I quit long time ago, more than like 10 years ago, but I used to smoke like 5 to 10 cigarettes for around 20 years.",
+      "source_quote": "I quit long time ago, more than like 10 years ago, but I used to smoke like 5 to 10 cigarettes for around 20 years."
+    },
+    {
+      "id": "no_cannabis_use",
+      "category": "social history",
+      "clinical": "No cannabis use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "social history",
+      "clinical": "No alcohol use reported.",
+      "lay": "No, not anymore.",
+      "source_quote": "No, not anymore."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "No recreational drug use reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "not_sexually_active",
+      "category": "social history",
+      "clinical": "Not currently sexually active.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_sti_history",
+      "category": "social history",
+      "clinical": "No history of sexually transmitted infections.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Lives alone in a small townhouse.",
+      "lay": "Yeah, so right now I live alone in a small townhouse and yeah, that's I have a pet dog, but that's that's about it.",
+      "source_quote": "Yeah, so right now I live alone in a small townhouse and yeah, that's I have a pet dog, but that's that's about it."
+    },
+    {
+      "id": "asbestos_exposure",
+      "category": "social history",
+      "clinical": "Possible long-term exposure to asbestos.",
+      "lay": "I do think like the old building that we lived in might have had asbestos.",
+      "source_quote": "I do think like the old building that we lived in might have had asbestos."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "case_id": "RES0105",
+  "source_transcript": "data/fareez/transcripts/RES0105.txt",
+  "dropped_facts": [
+    "shortness_of_breath_duration",
+    "no_recent_exacerbations",
+    "no_swelling"
+  ],
+  "speaker": "patient",
+  "diagnosis": "COPD exacerbation",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "75 years",
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've had a cough for a number of years now, but it's gotten a lot worse.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting several years.",
+      "lay": "I've had a cough for a number of years now.",
+      "source_quote": "I've had, I've had a cough for a number of years now."
+    },
+    {
+      "id": "cough_worsening_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough worsened over the past day.",
+      "lay": "It's been worse over this last day.",
+      "source_quote": "it's been worse over this last day."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started less than a day ago.",
+      "lay": "It just really kind of started last night.",
+      "source_quote": "maybe just really kind of started last night."
+    },
+    {
+      "id": "chest_pressure",
+      "category": "presenting complaint",
+      "clinical": "Patient reports chest pressure.",
+      "lay": "I do have some chest pressure for sure.",
+      "source_quote": "I do have some chest pressure for sure."
+    },
+    {
+      "id": "chest_pressure_constant",
+      "category": "presenting complaint",
+      "clinical": "Chest pressure is constant.",
+      "lay": "They've been constant and they've got been getting worse since since last night.",
+      "source_quote": "They've been constant and they've got been getting worse since since last night."
+    },
+    {
+      "id": "sputum_color",
+      "category": "presenting complaint",
+      "clinical": "Sputum is greenish-yellow.",
+      "lay": "It's usually like white or clear and it's a lot more greenish, yellow.",
+      "source_quote": "it's a lot more like, uh it's a lot more greenish, yellow."
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced chills last night.",
+      "lay": "I did have some chills last night.",
+      "source_quote": "I did have some chills last night."
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Patient reports wheezing.",
+      "lay": "Yeah I have noticed some wheezing.",
+      "source_quote": "Yeah I I have noticed some wheezing."
+    },
+    {
+      "id": "copd_exacerbation_history",
+      "category": "past medical history",
+      "clinical": "Patient was hospitalized for COPD exacerbation last winter.",
+      "lay": "Last winter I was hospitalized for a COPD exacerbation.",
+      "source_quote": "last last winter I was hospitalized for a COPD exacerbation."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient smokes half a pack to a pack per day.",
+      "lay": "I do, yeah. Currently, yeah, maybe half a pack to a pack per day.",
+      "source_quote": "I do, yeah. Currently, yeah, maybe half a pack to a pack per day."
+    },
+    {
+      "id": "smoking_duration",
+      "category": "social history",
+      "clinical": "Patient has smoked for most of her life since her teens.",
+      "lay": "I started in my teens, so most of my life I've smoked.",
+      "source_quote": "I started in my teens, so most of my life I've I've smoked."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient denies having a fever.",
+      "lay": "I'm not sure about a fever though.",
+      "source_quote": "I'm not sure about a fever though."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Patient denies having a runny nose.",
+      "lay": "No, I don't, I don't think so.",
+      "source_quote": "No, no, I I I don't."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "Patient denies having a sore throat.",
+      "lay": "No, I don't, I don't think so.",
+      "source_quote": "No, no, I I I don't."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Patient denies having diarrhea.",
+      "lay": "No, I'm not.",
+      "source_quote": "No, I'm not."
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "Patient denies having constipation.",
+      "lay": "No, I'm not.",
+      "source_quote": "No, I'm not."
+    },
+    {
+      "id": "no_urinary_issues",
+      "category": "negatives",
+      "clinical": "Patient denies having urinary troubles.",
+      "lay": "No, I'm not.",
+      "source_quote": "No, I'm not."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Patient denies having dizziness or fainting episodes.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "Patient denies feeling confused.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_increased_sweating",
+      "category": "negatives",
+      "clinical": "Patient denies increased sweating associated with chest pressure.",
+      "lay": "No, no, I haven't been sweaty.",
+      "source_quote": "No, no, I haven't been sweaty."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Patient denies recent travel to sick individuals.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Patient denies anyone sick around her recently.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_home_oxygen",
+      "category": "negatives",
+      "clinical": "Patient does not use oxygen at home.",
+      "lay": "No, I was told I didn't need any any yet.",
+      "source_quote": "No, I was told I didn't need any any yet."
+    },
+    {
+      "id": "no_sleep_changes",
+      "category": "negatives",
+      "clinical": "Patient denies changes in sleep.",
+      "lay": "That's been normal. Been eating well.",
+      "source_quote": "That's been that's been normal. Been eating well."
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "Patient denies changes in appetite.",
+      "lay": "That's been normal. Been eating well.",
+      "source_quote": "That's been that's been normal. Been eating well."
+    },
+    {
+      "id": "no_recent_surgeries",
+      "category": "negatives",
+      "clinical": "Patient denies recent surgeries.",
+      "lay": "No, I haven't had anything like that.",
+      "source_quote": "No, I haven't had anything like that."
+    },
+    {
+      "id": "no_recent_medications",
+      "category": "negatives",
+      "clinical": "Patient denies taking new medications recently.",
+      "lay": "No, nothing today.",
+      "source_quote": "No, nothing today."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "Patient denies having allergies.",
+      "lay": "No, I don't believe so.",
+      "source_quote": "No, I don't believe so."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "Patient denies using recreational drugs.",
+      "lay": "No, I don't.",
+      "source_quote": "No, I don't."
+    },
+    {
+      "id": "no_recent_alcohol_use",
+      "category": "negatives",
+      "clinical": "Patient drinks alcohol very rarely.",
+      "lay": "Very rarely, don't really drink it anymore.",
+      "source_quote": "Very rarely, don't really drink it anymore."
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "I do, yeah. I have a high blood pressure."
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of type 2 diabetes.",
+      "lay": "I have type two diabetes.",
+      "source_quote": "I do, yeah. I have a high blood pressure, type two diabetes."
+    },
+    {
+      "id": "kidney_issues",
+      "category": "past medical history",
+      "clinical": "Patient has low eGFR indicating kidney issues.",
+      "lay": "There's something wrong with my kidneys as well.",
+      "source_quote": "there's something wrong with my, with my kidneys as well."
+    },
+    {
+      "id": "medication_spiriva",
+      "category": "medication",
+      "clinical": "Patient uses Spiriva daily.",
+      "lay": "I use I think it's called like Spiriva or something like that. I use that every day.",
+      "source_quote": "I use I think it's called like Spiriva or something like that. I use that every day."
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Patient takes Metformin for diabetes.",
+      "lay": "I take on an ACE inhibitor, Metformin, SGLT2 inhibitor and I'm also taking a, uh, a water pill as well.",
+      "source_quote": "I take on an ACE inhibitor, Metformin, SGLT2 inhibitor and I'm also taking a, uh, a water pill as well."
+    },
+    {
+      "id": "medication_ace_inhibitor",
+      "category": "medication",
+      "clinical": "Patient takes an ACE inhibitor.",
+      "lay": "I take on an ACE inhibitor, Metformin, SGLT2 inhibitor and I'm also taking a, uh, a water pill as well.",
+      "source_quote": "I take on an ACE inhibitor, Metformin, SGLT2 inhibitor and I'm also taking a, uh, a water pill as well."
+    },
+    {
+      "id": "medication_sglt2_inhibitor",
+      "category": "medication",
+      "clinical": "Patient takes an SGLT2 inhibitor.",
+      "lay": "I take on an ACE inhibitor, Metformin, SGLT2 inhibitor and I'm also taking a, uh, a water pill as well.",
+      "source_quote": "I take on an ACE inhibitor, Metformin, SGLT2 inhibitor and I'm also taking a, uh, a water pill as well."
+    },
+    {
+      "id": "medication_water_pill",
+      "category": "medication",
+      "clinical": "Patient takes a water pill for swelling.",
+      "lay": "I'm also taking a, uh, a water pill as well 'cause I, over these last couple of years I've had some more swelling in my in my feet.",
+      "source_quote": "I'm also taking a, uh, a water pill as well 'cause I, over these last couple of years I've had some more swelling in my in my feet."
+    },
+    {
+      "id": "uterine_prolapse_surgery",
+      "category": "past medical history",
+      "clinical": "Patient had surgery for uterine prolapse.",
+      "lay": "I had a Uterine prolapse, so I had surgery for that.",
+      "source_quote": "I, yeah I had a Uterine prolapse, so I had surgery for that."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

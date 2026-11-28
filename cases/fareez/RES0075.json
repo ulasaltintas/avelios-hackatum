@@ -1,0 +1,300 @@
+{
+  "case_id": "RES0075",
+  "source_transcript": "data/fareez/transcripts/RES0075.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pneumothorax",
+  "diagnosis_source": "stated",
+  "patient": {
+    "name": "Alex",
+    "age": "24 years",
+    "gender": "null",
+    "occupation": "University student"
+  },
+  "opening_line": "I've been having this chest pain when I'm breathing.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest pain.",
+      "lay": "I just started having this chest pain when I'm breathing.",
+      "source_quote": "just randomly like 2 days ago I just started having this chest pain when I'm breathing"
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of chest pain.",
+      "lay": "It's just been getting worse.",
+      "source_quote": "it's just been getting worse"
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of chest pain.",
+      "lay": "It feels like a stabbing pain.",
+      "source_quote": "it feels like a stabbing pain"
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of chest pain.",
+      "lay": "It's kind of like in my right side of the chest.",
+      "source_quote": "it's kind of like in my right side of the chest"
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of chest pain.",
+      "lay": "It started getting very painful when I was breathing.",
+      "source_quote": "just yesterday it started getting very painful when I was breathing"
+    },
+    {
+      "id": "chest_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Triggers for chest pain.",
+      "lay": "I feel the sharp pain when I breathe in.",
+      "source_quote": "I feel the sharp pain when I breathe in"
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of shortness of breath.",
+      "lay": "Since yesterday it's been pretty constant.",
+      "source_quote": "Since yesterday it's been pretty constant"
+    },
+    {
+      "id": "shortness_of_breath_character",
+      "category": "presenting complaint",
+      "clinical": "Character of shortness of breath.",
+      "lay": "I'm really having trouble getting any deep breaths in.",
+      "source_quote": "I'm really having trouble getting any deep breaths in"
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough.",
+      "lay": "I have been having a little bit of a cough, but that's it, like, it kind of started today.",
+      "source_quote": "I have been having a little bit of a cough, but that's it, like, it kind of started today"
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Character of cough.",
+      "lay": "It is dry.",
+      "source_quote": "It is dry."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite status.",
+      "lay": "My appetite's been pretty good.",
+      "source_quote": "My appetite's been pretty good."
+    },
+    {
+      "id": "weight_stability",
+      "category": "presenting complaint",
+      "clinical": "Weight stability.",
+      "lay": "Yeah, weight has been stable.",
+      "source_quote": "Yeah, weight has been stable."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No history of headaches.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_viral_symptoms",
+      "category": "negatives",
+      "clinical": "No viral symptoms reported.",
+      "lay": "No, we've been all pretty healthy.",
+      "source_quote": "No, we've been all pretty healthy."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_loss_of_taste_or_smell",
+      "category": "negatives",
+      "clinical": "No loss of taste or smell.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever_chills_night_sweats",
+      "category": "negatives",
+      "clinical": "No fever, chills, or night sweats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_racing_heart",
+      "category": "negatives",
+      "clinical": "No episodes of racing heart.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_dizziness_lightheadedness",
+      "category": "negatives",
+      "clinical": "No dizziness or lightheadedness.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "No, I don't think so."
+    },
+    {
+      "id": "no_blood_in_cough",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_problems",
+      "category": "negatives",
+      "clinical": "No bowel problems reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_muscle_joint_skin_changes",
+      "category": "negatives",
+      "clinical": "No muscle aches, joint pains, or skin changes.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_past_medical_conditions",
+      "category": "negatives",
+      "clinical": "No past medical conditions reported.",
+      "lay": "No, I've been pretty healthy.",
+      "source_quote": "No, I've been pretty healthy."
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "No, nothing at all.",
+      "source_quote": "No, nothing at all."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No, no allergies.",
+      "source_quote": "No, no allergies."
+    },
+    {
+      "id": "no_hospitalizations_or_surgeries",
+      "category": "negatives",
+      "clinical": "No past hospitalizations or surgeries.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Living situation description.",
+      "lay": "I just live with a couple of my roommates.",
+      "source_quote": "Yeah, so I just live with uh, a couple of my roommates."
+    },
+    {
+      "id": "no_recent_sickness_in_household",
+      "category": "negatives",
+      "clinical": "No recent sickness in household.",
+      "lay": "No, we've been all pretty healthy.",
+      "source_quote": "No, we've been all pretty healthy."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "No cigarette smoking reported.",
+      "lay": "No, I haven't ever smoked.",
+      "source_quote": "No, I haven't ever smoked."
+    },
+    {
+      "id": "cannabis_use",
+      "category": "social history",
+      "clinical": "Cannabis use frequency.",
+      "lay": "I do smoke weed like, I would say, once or twice a week.",
+      "source_quote": "I do smoke weed like, I would say, once or twice a week."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Alcohol consumption frequency.",
+      "lay": "Yeah, just a couple of beers maybe on the weekend.",
+      "source_quote": "Yeah, just a couple of beers maybe on the weekend."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Sexual activity status.",
+      "lay": "Yeah, just one partner, my girlfriend.",
+      "source_quote": "Yeah, just one partner, my girlfriend."
+    },
+    {
+      "id": "condom_use",
+      "category": "social history",
+      "clinical": "Condom use during sexual activity.",
+      "lay": "Yeah, we use condoms, we're pretty safe.",
+      "source_quote": "Yeah, we use condoms, we're pretty safe."
+    },
+    {
+      "id": "no_sti_history",
+      "category": "negatives",
+      "clinical": "No history of sexually transmitted infections.",
+      "lay": "No, never.",
+      "source_quote": "No, never."
+    },
+    {
+      "id": "no_family_history_lung_or_heart_problems",
+      "category": "negatives",
+      "clinical": "No family history of lung or heart problems except for asthma.",
+      "lay": "No, I think my sister, she has asthma, but that's about it.",
+      "source_quote": "No, I think my sister, she has asthma, but that's about it."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "negatives",
+      "clinical": "No family history of cancer reported.",
+      "lay": "Not that I know of.",
+      "source_quote": "Not that I know of."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

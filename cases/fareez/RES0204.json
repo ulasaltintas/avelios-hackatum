@@ -1,0 +1,210 @@
+{
+  "case_id": "RES0204",
+  "source_transcript": "data/fareez/transcripts/RES0204.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "40 years",
+    "gender": "null",
+    "occupation": null
+  },
+  "opening_line": "I've had this cough for the past four or five days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cough is 4-5 days.",
+      "lay": "I've had this cough for the past four or five days.",
+      "source_quote": "I've had this cough for the past four or five days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry.",
+      "lay": "It's a dry cough.",
+      "source_quote": "Yeah, that's right."
+    },
+    {
+      "id": "cough_progression",
+      "category": "presenting complaint",
+      "clinical": "Cough has stayed the same since onset.",
+      "lay": "It's kind of stayed the same.",
+      "source_quote": "It's kind of stayed the same."
+    },
+    {
+      "id": "runny_nose_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of runny nose is a couple of days.",
+      "lay": "I've had a runny nose for the past couple of days as well.",
+      "source_quote": "Oh yes, I have had that for the past couple of days as well."
+    },
+    {
+      "id": "runny_nose_character",
+      "category": "presenting complaint",
+      "clinical": "Runny nose is clear.",
+      "lay": "It's pretty clear.",
+      "source_quote": "It's pretty clear."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "He didn't seem hot.",
+      "source_quote": "He didn't seem hot."
+    },
+    {
+      "id": "no_back_pain",
+      "category": "negatives",
+      "clinical": "No back pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "Uh no, no chest pain."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No nausea or vomiting.",
+      "source_quote": "Uh no, no nausea or vomiting."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No pain in my belly.",
+      "source_quote": "No, nope that no pain in my belly."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No headaches.",
+      "source_quote": "No, no headaches."
+    },
+    {
+      "id": "no_recent_illness_exposure",
+      "category": "negatives",
+      "clinical": "No known exposure to illness.",
+      "lay": "No, not that I can remember.",
+      "source_quote": "No, not that not that I can remember."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Nope.",
+      "source_quote": "Uh nope."
+    },
+    {
+      "id": "no_previous_similar_illness",
+      "category": "negatives",
+      "clinical": "No previous similar illness reported.",
+      "lay": "I've never had like a dry cough like this.",
+      "source_quote": "No. I've been pretty healthy otherwise. I've never had like I've never had like a dry cough like this."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalization.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_family_doctor_visits",
+      "category": "negatives",
+      "clinical": "No visits to family doctor for health problems.",
+      "lay": "No, no.",
+      "source_quote": "No, no."
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "No medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "family history",
+      "clinical": "Family history of asthma.",
+      "lay": "His grandparents had asthma.",
+      "source_quote": "Um uh his grandparents had um asthma."
+    },
+    {
+      "id": "lives_with_mother",
+      "category": "social history",
+      "clinical": "Lives with mother.",
+      "lay": "I live with my mom.",
+      "source_quote": "I have a four year old sister."
+    },
+    {
+      "id": "lives_with_father",
+      "category": "social history",
+      "clinical": "Lives with father.",
+      "lay": "I live with my dad too.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "No pets in the household.",
+      "lay": "No pets.",
+      "source_quote": "Um no, no pets."
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "social history",
+      "clinical": "No smoking in the home.",
+      "lay": "No.",
+      "source_quote": "Nope, no."
+    },
+    {
+      "id": "school_attendance",
+      "category": "social history",
+      "clinical": "Currently attending school.",
+      "lay": "I’m going to school.",
+      "source_quote": "I’m going to school and they're doing these half days."
+    },
+    {
+      "id": "no_recent_illness_in_school",
+      "category": "negatives",
+      "clinical": "No recent illness reported in school.",
+      "lay": "No, not recently.",
+      "source_quote": "Ah, Nope, not recently."
+    },
+    {
+      "id": "hobbies",
+      "category": "social history",
+      "clinical": "Enjoys playing video games and spending time with friends.",
+      "lay": "I like playing with my friends, I like playing video games.",
+      "source_quote": "Um I like playing with my friends, I like playing video games."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

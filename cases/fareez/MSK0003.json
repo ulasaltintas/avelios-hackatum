@@ -1,0 +1,208 @@
+{
+  "case_id": "MSK0003",
+  "source_transcript": "data/fareez/transcripts/MSK0003.txt",
+  "dropped_facts": [
+    "malaise"
+  ],
+  "speaker": "patient",
+  "diagnosis": "ankylosing spondylitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "26",
+    "gender": "male",
+    "occupation": "bank employee"
+  },
+  "opening_line": "My back, it just really hurts.",
+  "facts": [
+    {
+      "id": "back_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of back pain is several months.",
+      "lay": "It's just been going on for a few months now.",
+      "source_quote": "I feel really stiff in the morning and um yeah, it's just been going on for a few months now."
+    },
+    {
+      "id": "back_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of back pain is dull.",
+      "lay": "It's a dull pain.",
+      "source_quote": "It's a dull pain."
+    },
+    {
+      "id": "back_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of back pain is rated 4 to 5 out of 10.",
+      "lay": "It's about a four or five.",
+      "source_quote": "It's about a four or five."
+    },
+    {
+      "id": "back_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of back pain was approximately 4 to 5 months ago.",
+      "lay": "I think this started about like four or five months ago.",
+      "source_quote": "I think this started about like four or five months ago."
+    },
+    {
+      "id": "back_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of back pain is middle to lower back.",
+      "lay": "Kind of hurts like all down my back.",
+      "source_quote": "I can't really pinpoint any specific locations that hurts most, kind of hurts like all down my my back."
+    },
+    {
+      "id": "morning_stiffness",
+      "category": "presenting complaint",
+      "clinical": "Stiffness is worse in the morning.",
+      "lay": "It's worse in the morning.",
+      "source_quote": "It's worse in the morning."
+    },
+    {
+      "id": "stiffness_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of stiffness after waking is 30 to 60 minutes.",
+      "lay": "I would say maybe 30 to 60 minutes.",
+      "source_quote": "I would say maybe 30 to 60 minutes."
+    },
+    {
+      "id": "no_radiation",
+      "category": "negatives",
+      "clinical": "Back pain does not radiate to other parts of the body.",
+      "lay": "No, I don't feel it anywhere else.",
+      "source_quote": "No, I don't feel it anywhere else."
+    },
+    {
+      "id": "no_previous_episodes",
+      "category": "negatives",
+      "clinical": "No previous episodes of similar back pain.",
+      "lay": "Not not in my back pain.",
+      "source_quote": "Uh, not not in my back pain."
+    },
+    {
+      "id": "no_trauma",
+      "category": "negatives",
+      "clinical": "No history of trauma or injury related to back pain.",
+      "lay": "No trauma or injuries.",
+      "source_quote": "No trauma or injuries."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever or chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Patient reports increased fatigue.",
+      "lay": "I have been a bit more fatigued than usual.",
+      "source_quote": "Yeah, I have been a bit more fatigued than usual."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No rashes or skin changes reported.",
+      "lay": "No, I haven't noticed any any rashes or any nail changes.",
+      "source_quote": "Uhm, no, I haven't noticed any any rashes or any nail changes."
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel movements reported.",
+      "lay": "No, I haven't had any diarrhea or any any urinary problems.",
+      "source_quote": "No, I haven't had any diarrhea or any any urinary problems."
+    },
+    {
+      "id": "normal_appetite",
+      "category": "negatives",
+      "clinical": "Normal appetite reported.",
+      "lay": "No, my appetite's been normal and my weight's been stable.",
+      "source_quote": "No, my appetite's been normal and my weight's been stable."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "No, I haven't noticed anything like that.",
+      "source_quote": "No, I haven't noticed anything like that."
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No, no tingling or numbness.",
+      "source_quote": "No, no tingling or numbness."
+    },
+    {
+      "id": "no_muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "Nope, I haven't noticed any muscle weakness.",
+      "source_quote": "Nope, I haven't noticed any muscle weakness."
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma.",
+      "lay": "I do have asthma actually.",
+      "source_quote": "Uhm, yeah, I'm I'm generally alright. I do have asthma actually."
+    },
+    {
+      "id": "environmental_allergies",
+      "category": "allergies",
+      "clinical": "Patient has environmental allergies.",
+      "lay": "I do have environmental allergies.",
+      "source_quote": "I do have environmental allergies."
+    },
+    {
+      "id": "family_history_psoriasis",
+      "category": "family history",
+      "clinical": "Family history of psoriasis in mother.",
+      "lay": "Yeah my mother has a uh psoriasis.",
+      "source_quote": "Yeah my mother has a uh psoriasis."
+    },
+    {
+      "id": "living_with_partner",
+      "category": "social history",
+      "clinical": "Patient lives with girlfriend.",
+      "lay": "Yeah, so I live with my girlfriend in a condo in the city here.",
+      "source_quote": "Yeah, so I live with my girlfriend in a condo in the city here."
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "social history",
+      "clinical": "Patient uses recreational drugs occasionally.",
+      "lay": "Yes, sometimes yeah, I'll smoke like once or twice per week.",
+      "source_quote": "Yes, sometimes yeah, I'll smoke like once or twice per week."
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke cigarettes.",
+      "lay": "No cigarettes, no never.",
+      "source_quote": "No cigarettes, no never."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "Sometimes, yeah, I'll have a beer or two on weekends or or a cocktail with friends.",
+      "source_quote": "Sometimes, yeah, I'll have a beer or two on weekends or or a cocktail with friends."
+    }
+  ]
+}

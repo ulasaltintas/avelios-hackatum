@@ -1,0 +1,294 @@
+{
+  "case_id": "RES0012",
+  "source_transcript": "data/fareez/transcripts/RES0012.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Jessica",
+    "age": "71 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I can't breathe and I've been coughing for two days.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath for 2 days.",
+      "lay": "I've been having trouble breathing for like 2 days now.",
+      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Coughing for 2 days, possibly starting earlier.",
+      "lay": "I've been coughing for like 2 days now.",
+      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest pain for 2 days, worsening with cough and deep breaths.",
+      "lay": "I've been having like a little bit of pain in my chest.",
+      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain described as hurting in the middle.",
+      "lay": "It just kind of hurts just in the middle.",
+      "source_quote": "It's more like it just kind of hurts just in the middle."
+    },
+    {
+      "id": "chest_pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Chest pain worsens with coughing and deep breaths.",
+      "lay": "It gets worse like when I cough and when I take a really deep breath, it will hurt.",
+      "source_quote": "It gets worse like when I cough and when I if I take like a really deep breath, it will hurt."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is productive with creamy yellow mucus.",
+      "lay": "It feels like there's some mucus, kind of like spit looking, but maybe like thicker than that.",
+      "source_quote": "I guess it feels like there's some like mucus, I don't know kind, kind of like spit looking, but maybe like thicker than that."
+    },
+    {
+      "id": "cough_color",
+      "category": "presenting complaint",
+      "clinical": "Mucus is creamy yellow.",
+      "lay": "It's creamy yellow.",
+      "source_quote": "Yeah, yeah. Yeah well yeah, it's creamy yellow."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing occurs frequently, especially at night.",
+      "lay": "I probably don't go more than like 2 hours without coughing.",
+      "source_quote": "It's a lot, like probably, yeah, I probably don't go more than like 2 hours without."
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with exertion, but patient has been inactive.",
+      "lay": "I haven't been doing much really 'cause I've just been so wiped out.",
+      "source_quote": "I haven't been doing much really 'cause I've just been so wiped out."
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath present at rest.",
+      "lay": "I've mostly been laying down lately, so yeah, like I kinda have it all the time.",
+      "source_quote": "I mean, I've mostly been laying down lately, um, so yeah, like I kinda have it all the time."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No coughing up blood.",
+      "lay": "I haven't noticed any blood.",
+      "source_quote": "Uh, no, I haven't noticed any blood."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing with cough.",
+      "lay": "I don't think so.",
+      "source_quote": "I I don't think so."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No measured fever, but feels hot and sweaty at night.",
+      "lay": "I don't actually have a thermometer at home that works, but I feel hot, yeah.",
+      "source_quote": "I don't actually have a thermometer at home that works, but I like I said, when I've been getting up in the night coughing, I've been like really hot and sweaty."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss.",
+      "lay": "No, I mean I'd like to, but no, no.",
+      "source_quote": "No, I mean I'd like to, but no, no."
+    },
+    {
+      "id": "no_changes_in_vision",
+      "category": "negatives",
+      "clinical": "No changes in vision.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_changes_in_hearing",
+      "category": "negatives",
+      "clinical": "No changes in hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_changes_in_smell",
+      "category": "negatives",
+      "clinical": "No changes in smell.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "stuffy_nose",
+      "category": "presenting complaint",
+      "clinical": "Slightly stuffy nose.",
+      "lay": "So it's a little stuffy, maybe a little.",
+      "source_quote": "So it's a little stuffy, maybe a little."
+    },
+    {
+      "id": "no_pressure_behind_eyes",
+      "category": "negatives",
+      "clinical": "No pressure behind the eyes or headaches.",
+      "lay": "No no no.",
+      "source_quote": "No no no."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness or fainting spells.",
+      "lay": "I haven't like fainted.",
+      "source_quote": "I haven't like fainted."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling noted.",
+      "lay": "Um, I don't think so, no.",
+      "source_quote": "Um, I don't think so, no."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain.",
+      "lay": "Oh no, nothing.",
+      "source_quote": "Oh no, nothing."
+    },
+    {
+      "id": "normal_stools",
+      "category": "presenting complaint",
+      "clinical": "Stools are normal.",
+      "lay": "Yeah yeah.",
+      "source_quote": "Yeah yeah."
+    },
+    {
+      "id": "normal_urine",
+      "category": "presenting complaint",
+      "clinical": "Urine is normal.",
+      "lay": "Yeah yeah.",
+      "source_quote": "Yeah yeah."
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "Type 1 diabetes.",
+      "lay": "I got like I am a type 1 diabetic.",
+      "source_quote": "Uh, I got like I am a type 1 diabetic."
+    },
+    {
+      "id": "no_past_breathing_issues",
+      "category": "negatives",
+      "clinical": "No past issues with breathing or coughing.",
+      "lay": "I haven't had any problems before.",
+      "source_quote": "I mean, I like I said I'm really active. I do a lot of like right, I've been like training for a triathlon, like I haven't had any problems before."
+    },
+    {
+      "id": "no_recent_investigations",
+      "category": "negatives",
+      "clinical": "No recent chest X-rays or ECGs.",
+      "lay": "No, like I have been, I've been really healthy.",
+      "source_quote": "No, like I have been, I've been really healthy."
+    },
+    {
+      "id": "medication_insulin",
+      "category": "medication",
+      "clinical": "Patient takes insulin.",
+      "lay": "I take my insulin.",
+      "source_quote": "Um, like I take a, my insulin."
+    },
+    {
+      "id": "medication_statin",
+      "category": "medication",
+      "clinical": "Patient takes a statin.",
+      "lay": "I take I take a statin.",
+      "source_quote": "And like I take I take a statin."
+    },
+    {
+      "id": "family_history_diabetes",
+      "category": "family history",
+      "clinical": "Family history of diabetes and heart problems.",
+      "lay": "My dad has diabetes and he had heart problems.",
+      "source_quote": "I think my my dad has diabetes and he he he had heart problems."
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack in his 60s.",
+      "lay": "My dad had a heart attack.",
+      "source_quote": "Just I mean the heart like my dad had a heart attack."
+    },
+    {
+      "id": "no_family_history_lung_issues",
+      "category": "negatives",
+      "clinical": "No known lung issues in the family.",
+      "lay": "Uh, not that I know of like.",
+      "source_quote": "Uh, not that I know of like."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient does not smoke.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "Ah, no.",
+      "source_quote": "Ah, no."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use on weekends.",
+      "lay": "Oh like if I'm like with friends, maybe on a weekend.",
+      "source_quote": "Oh like if I'm like with friends, maybe on a weekend."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel.",
+      "lay": "I haven't been anywhere.",
+      "source_quote": "I wish I wish, but you know I haven't been anywhere."
+    },
+    {
+      "id": "contact_with_sick_person",
+      "category": "social history",
+      "clinical": "Possible contact with sick individuals through sister.",
+      "lay": "I saw my sister and like she, I guess she works she works in like a retirement home.",
+      "source_quote": "I saw my sister and like she, I guess she works she works in like a retirement home."
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

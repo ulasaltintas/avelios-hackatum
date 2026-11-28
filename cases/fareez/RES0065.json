@@ -1,0 +1,329 @@
+{
+  "case_id": "RES0065",
+  "source_transcript": "data/fareez/transcripts/RES0065.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral pharyngitis",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "29 years",
+    "gender": "null",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've had this sore throat for the past three days.",
+  "facts": [
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of sore throat symptoms.",
+      "lay": "I’ve had this sore throat for the past three days.",
+      "source_quote": "Yeah, I've had this sore throat for the past three days and it doesn't seem to be getting any better at all."
+    },
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat symptoms.",
+      "lay": "It's been three days since I started having this sore throat.",
+      "source_quote": "Three days ago."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of fever symptoms.",
+      "lay": "I noticed the fever maybe a day back.",
+      "source_quote": "The fever I noticed maybe a day back."
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of fever symptoms.",
+      "lay": "The fever started a day back.",
+      "source_quote": "The fever started a day back."
+    },
+    {
+      "id": "sore_throat_worsening",
+      "category": "presenting complaint",
+      "clinical": "Worsening of sore throat symptoms.",
+      "lay": "I think it's getting worse, yeah.",
+      "source_quote": "I think it's getting worse, yeah."
+    },
+    {
+      "id": "sore_throat_pattern",
+      "category": "presenting complaint",
+      "clinical": "Pattern of sore throat symptoms.",
+      "lay": "It doesn't really have a pattern; the sore throat is always there.",
+      "source_quote": "I would say that it doesn't really have a pattern. The sore throat is always there."
+    },
+    {
+      "id": "fever_pattern",
+      "category": "presenting complaint",
+      "clinical": "Pattern of fever symptoms.",
+      "lay": "The fever seems to break sometimes, but right now there is no real pattern to it.",
+      "source_quote": "the fever started a day back and it seems to break sometimes, but right now there is no real pattern to it."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "Absence of cough symptoms.",
+      "lay": "I don't have a cough.",
+      "source_quote": "No, no cough."
+    },
+    {
+      "id": "lozenges_use",
+      "category": "presenting complaint",
+      "clinical": "Use of lozenges for symptom relief.",
+      "lay": "I tried lozenges and they seem to help soothe my throat.",
+      "source_quote": "I tried just like those Lozenges and seems to be helping just soothe my throat, but it's a temporary relief."
+    },
+    {
+      "id": "previous_sore_throat",
+      "category": "negatives",
+      "clinical": "No previous similar sore throat episodes.",
+      "lay": "I haven't had anything like this happen to me before.",
+      "source_quote": "No, nothing like this."
+    },
+    {
+      "id": "sore_throat_constancy",
+      "category": "presenting complaint",
+      "clinical": "Constancy of sore throat symptoms.",
+      "lay": "It's pretty constant now.",
+      "source_quote": "I would say it's pretty constant now."
+    },
+    {
+      "id": "exacerbating_factors",
+      "category": "presenting complaint",
+      "clinical": "Factors that worsen sore throat symptoms.",
+      "lay": "Swallowing foods makes it worse, or at least it's painful.",
+      "source_quote": "I guess swallowing foods makes it worse, or at least it's painful."
+    },
+    {
+      "id": "neck_lumps",
+      "category": "presenting complaint",
+      "clinical": "Presence of lumps in the neck region.",
+      "lay": "I have felt some lumps in my neck.",
+      "source_quote": "I have felt some lumps in my neck."
+    },
+    {
+      "id": "swelling_elsewhere",
+      "category": "negatives",
+      "clinical": "Absence of swelling elsewhere on the body.",
+      "lay": "I don't have swelling anywhere else.",
+      "source_quote": "Nowhere else."
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "Absence of skin changes or rashes.",
+      "lay": "I don't have any rashes or skin changes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "I haven't traveled anywhere recently.",
+      "source_quote": "No, nowhere."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "Absence of headaches.",
+      "lay": "I don't have any headaches.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of nausea or vomiting.",
+      "lay": "I don't have nausea or vomiting.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "Absence of night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue or increased tiredness.",
+      "lay": "I've been feeling really tired.",
+      "source_quote": "I've been feeling really tired."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "Absence of chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "bowel_movements",
+      "category": "negatives",
+      "clinical": "Normal bowel movements.",
+      "lay": "My bowel movements have been normal.",
+      "source_quote": "No, no, that's been normal."
+    },
+    {
+      "id": "urination_changes",
+      "category": "negatives",
+      "clinical": "No changes in urination.",
+      "lay": "I haven't noticed any changes in my urination.",
+      "source_quote": "No, no changes."
+    },
+    {
+      "id": "sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Quality of sleep.",
+      "lay": "I've been sleeping about 7 to 8 hours.",
+      "source_quote": "I've been sleeping about 7 to 8 hours."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite status.",
+      "lay": "My appetite has been OK, but it's hard to eat a lot of food because of this sore throat.",
+      "source_quote": "I would say that's been OK as well, it's just hard to eat a lot of food because of this sore throat."
+    },
+    {
+      "id": "solids_liquids_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain with solids and liquids.",
+      "lay": "I mostly feel soreness with solids, sometimes with liquids if they're really cold.",
+      "source_quote": "I would say mostly with solids, sometimes with liquid. If it's like really cold or something."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "No."
+    },
+    {
+      "id": "recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections.",
+      "lay": "I haven't had any recent infections like a cold.",
+      "source_quote": "No."
+    },
+    {
+      "id": "past_medical_conditions",
+      "category": "presenting complaint",
+      "clinical": "History of Crohn's disease.",
+      "lay": "I have Crohn's disease.",
+      "source_quote": "Um, I have Crohn's disease."
+    },
+    {
+      "id": "crohns_diagnosis_year",
+      "category": "past medical history",
+      "clinical": "Year of Crohn's disease diagnosis.",
+      "lay": "I was diagnosed with Crohn's disease last year.",
+      "source_quote": "That would have been last year."
+    },
+    {
+      "id": "crohns_medication",
+      "category": "medication",
+      "clinical": "Medication for Crohn's disease.",
+      "lay": "I'm on Sulfasalazine for my Crohn's disease.",
+      "source_quote": "I am on something for it, I think it's Sulfasalazine or something like that."
+    },
+    {
+      "id": "other_medications",
+      "category": "negatives",
+      "clinical": "No other medications taken.",
+      "lay": "I don't think I'm taking any other medications.",
+      "source_quote": "Uhm, no, I don't think so."
+    },
+    {
+      "id": "hospitalizations",
+      "category": "past medical history",
+      "clinical": "Previous hospitalization for colonoscopy.",
+      "lay": "I had a colonoscopy done and needed hospitalization for just the day.",
+      "source_quote": "Um, I had a colonoscopy done. I just needed hospitalization for just the day I guess."
+    },
+    {
+      "id": "colonoscopy_year",
+      "category": "past medical history",
+      "clinical": "Year of colonoscopy.",
+      "lay": "That was also last year.",
+      "source_quote": "That was also last year."
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of Crohn's disease and Ulcerative Colitis.",
+      "lay": "Both Crohn's disease and Ulcerative Colitis run in my family.",
+      "source_quote": "Yeah, both do."
+    },
+    {
+      "id": "other_family_conditions",
+      "category": "family history",
+      "clinical": "Family history of asthma and eczema.",
+      "lay": "There's some asthma and eczema that run in my family too.",
+      "source_quote": "Uhm, I know there's some asthma and eczema that run in the family too."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No known sick contacts.",
+      "lay": "I haven't been around anyone that has been sick recently.",
+      "source_quote": "Not that I know of."
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Living situation with family.",
+      "lay": "I live in an apartment with my parents and my younger brother.",
+      "source_quote": "I live in an apartment by myself. Sorry, not by myself, with my parents and my younger brother."
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Limited alcohol use.",
+      "lay": "I drank once or twice in the past, but I didn't like it.",
+      "source_quote": "No, I drank once or twice in the past, but I didn't like it."
+    },
+    {
+      "id": "alcohol_effects",
+      "category": "social history",
+      "clinical": "Alcohol makes Crohn's disease worse.",
+      "lay": "It makes my Crohn's worse so I stay away from it.",
+      "source_quote": "It makes my Crohn's worse so I stay away from it."
+    },
+    {
+      "id": "smoking",
+      "category": "negatives",
+      "clinical": "No smoking history.",
+      "lay": "I don't smoke cigarettes.",
+      "source_quote": "No."
+    },
+    {
+      "id": "drug_use",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs.",
+      "lay": "I don't use any other drugs like marijuana.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sports_activity",
+      "category": "social history",
+      "clinical": "Engagement in swimming as an activity.",
+      "lay": "I swim.",
+      "source_quote": "Um, I swim."
+    },
+    {
+      "id": "contact_sports",
+      "category": "negatives",
+      "clinical": "No participation in contact sports.",
+      "lay": "I don't play any contact sports.",
+      "source_quote": "No."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

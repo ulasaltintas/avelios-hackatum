@@ -1,0 +1,257 @@
+{
+  "case_id": "RES0134",
+  "source_transcript": "data/fareez/transcripts/RES0134.txt",
+  "dropped_facts": [
+    "gallbladder_surgery",
+    "no_headaches",
+    "no_sore_throat",
+    "no_nausea_vomiting",
+    "no_urinary_changes",
+    "no_weight_loss",
+    "no_smell_taste_changes",
+    "no_skin_changes",
+    "no_dvt_pe_family",
+    "no_recent_sick_contacts",
+    "no_recent_travel"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pneumonia",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "58 years",
+    "gender": "female",
+    "occupation": "graphic designer"
+  },
+  "opening_line": "I haven't been feeling very well over the past two days.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "New cough started 1.5 days ago.",
+      "lay": "I have had this cough, it started about a day and a half ago.",
+      "source_quote": "I have had this cough, I'm feeling very short of breath and I'm feeling very feverish as well."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "New shortness of breath started 1.5 days ago.",
+      "lay": "I'm feeling very short of breath, it started about a day and a half ago.",
+      "source_quote": "I have had this cough, I'm feeling very short of breath and I'm feeling very feverish as well."
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Feverish feeling started 1.5 days ago.",
+      "lay": "I'm feeling very feverish as well, maybe around the same time like right after the cough and shortness of breath started.",
+      "source_quote": "Feverish, maybe around the same time like right after the cough and shortness of breath started, maybe like a day and a half ago."
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Experiencing night sweats.",
+      "lay": "Last night I did get sweaty.",
+      "source_quote": "Um, yeah, last night I did get sweaty."
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry with occasional yellow phlegm.",
+      "lay": "It's dry most of the time, but once in a while I'll see some like yellow phlegm.",
+      "source_quote": "Um, it's uh yeah, it's um, it's dry most of the time, but once in a while I'll see some like yellow phlegm."
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Sharp chest pain when taking a deep breath.",
+      "lay": "It hurts, my chest hurts when I try to take a really deep breath in.",
+      "source_quote": "well actually, when I try to take a really deep breath in, it, it hurts, my chest hurts."
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain is central in the chest.",
+      "lay": "It seems to be central on my chest.",
+      "source_quote": "Uh, it seems to be central on my chest."
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is sharp.",
+      "lay": "It's pretty sharp when I take a deep breath in.",
+      "source_quote": "Um, it's pretty sharp when I take a deep breath in."
+    },
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain lasts less than a minute.",
+      "lay": "It was like less than a minute.",
+      "source_quote": "It was like less than a minute um, and, and it goes away when I like, if I try not to take a deep breath in."
+    },
+    {
+      "id": "wheeze",
+      "category": "presenting complaint",
+      "clinical": "Experiencing wheezing.",
+      "lay": "Uh, a little bit, yes.",
+      "source_quote": "Uh, a little bit, yes."
+    },
+    {
+      "id": "wheeze_onset",
+      "category": "presenting complaint",
+      "clinical": "Wheezing started after cough and shortness of breath.",
+      "lay": "Um yes, that also started after the coughing and the shortness of breath.",
+      "source_quote": "Um yes, that also started after the coughing and the shortness of breath."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsens with physical activity.",
+      "lay": "The shortness of breath gets worse when I'm walking or doing something physical.",
+      "source_quote": "I guess the shortness of breath gets worse when I'm walking or doing something physical."
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath is new.",
+      "lay": "It's new.",
+      "source_quote": "It's new."
+    },
+    {
+      "id": "congestion",
+      "category": "presenting complaint",
+      "clinical": "Feeling a little congested.",
+      "lay": "I've been feeling a little congested.",
+      "source_quote": "Um, yeah a little bit. Yeah, I've been, yeah, I've been feeling a little congested."
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Experiencing dull muscle aches.",
+      "lay": "I guess my muscle aches a little bit, it's very dull though, it's not sharp.",
+      "source_quote": "Um I, yeah, I guess my muscle aches a little bit um, it's very dull though, it's not sharp."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Low energy and fatigue.",
+      "lay": "My energy's been pretty low. I've been feeling very tired.",
+      "source_quote": "Yeah, my energy's been pretty low. Um, I've been feeling very tired."
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Fatigue has been ongoing for about three days.",
+      "lay": "For about the same amount of time. Like three days, yeah.",
+      "source_quote": "Um, for about the same amount of time. Like three days, yeah."
+    },
+    {
+      "id": "appetite",
+      "category": "presenting complaint",
+      "clinical": "Appetite has decreased due to feeling unwell.",
+      "lay": "It hasn't been the greatest because I haven't been feeling well, but I've still been eating.",
+      "source_quote": "Um, it hasn't been the greatest because I haven't been feeling well, but I've still been eating."
+    },
+    {
+      "id": "osteoporosis",
+      "category": "past medical history",
+      "clinical": "History of osteoporosis.",
+      "lay": "I have osteoporosis, for which I'm taking calcium and vitamin D, as well as like um, alendronate.",
+      "source_quote": "Um, well actually, I have, I had, I have osteoporosis, for which I'm taking calcium and vitamin D, as well as like um, alendronate, alendronate, some sort of bisphosphonate."
+    },
+    {
+      "id": "hip_fracture",
+      "category": "past medical history",
+      "clinical": "History of hip fracture two years ago.",
+      "lay": "I had um, a hip fracture, like uh, two years ago.",
+      "source_quote": "Um, I had um, a hip fracture, like uh, two years ago."
+    },
+    {
+      "id": "pulmonary_embolism",
+      "category": "past medical history",
+      "clinical": "History of pulmonary embolism.",
+      "lay": "I had a PE um, a long time ago.",
+      "source_quote": "Um, I had a PE um, a long time ago."
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "negatives",
+      "clinical": "No previous medical conditions other than osteoporosis.",
+      "lay": "No, not that I know.",
+      "source_quote": "Um, no, not um, well actually, I have, I had, I have osteoporosis, for which I'm taking calcium and vitamin D, as well as like um, alendronate, alendronate, some sort of bisphosphonate."
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "No.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain except when taking a deep breath.",
+      "lay": "No chest, well actually, when I try to take a really deep breath in, it, it hurts, my chest hurts.",
+      "source_quote": "No chest, well actually, when I try to take a really deep breath in, it, it hurts, my chest hurts."
+    },
+    {
+      "id": "living_alone",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment.",
+      "lay": "I live in an apartment by myself and um, it's in London.",
+      "source_quote": "Um, I live in an apartment by myself and um, it's in London."
+    },
+    {
+      "id": "independent_living",
+      "category": "social history",
+      "clinical": "Independent for most activities of daily living.",
+      "lay": "I am pretty independent for most things.",
+      "source_quote": "So I am pretty independent for most things."
+    },
+    {
+      "id": "care_worker_support",
+      "category": "social history",
+      "clinical": "Receives support from a care worker every two weeks.",
+      "lay": "There will be like a CCAC care worker who comes in, uh, once in a while just to help me clean the house.",
+      "source_quote": "So I am pretty independent for most things. Um, there will be like a CCAC care worker who comes in, uh, once in a while just to help me clean the house."
+    },
+    {
+      "id": "family_support",
+      "category": "social history",
+      "clinical": "Has family nearby for support.",
+      "lay": "I have some family close by um, my son lives close by, uh, and my daughter lives about 2 hours away.",
+      "source_quote": "Um, I have some family close by um, my son lives close by, uh, and my daughter lives about 2 hours away."
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, quit five years ago after 25 years of smoking.",
+      "lay": "I used to smoke, but I stopped about five years back.",
+      "source_quote": "Um, yeah, I used to smoke, but I stopped about five years back."
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption, about three glasses of wine per week.",
+      "lay": "I'll have like a glass of wine once in a while, maybe like three per week.",
+      "source_quote": "Um, I'll have like a glass of wine once in a while."
+    },
+    {
+      "id": "family_history_lung_conditions",
+      "category": "family history",
+      "clinical": "Family history of lung cancer, asthma, and COPD.",
+      "lay": "There is um, like lung cancer, there's asthma, there's uh, COPD.",
+      "source_quote": "Um, yeah so, there is um, like lung cancer, there's asthma, there's uh, COPD."
+    },
+    {
+      "id": "no_bleeding_disorder_family",
+      "category": "family history",
+      "clinical": "No family history of bleeding disorders.",
+      "lay": "A bleeding disorder, no.",
+      "source_quote": "Um, yeah so, there is um, like lung cancer, there's asthma, there's uh, COPD."
+    }
+  ],
+  "generated": {
+    "age": true,
+    "occupation": true
+  }
+}

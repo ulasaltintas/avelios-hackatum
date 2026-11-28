@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import os
 import random
+import re
 import time
 
 from .config import Settings, stt_cost, tts_cost
@@ -41,7 +42,18 @@ STT_PROMPT = ("A doctor is taking a medical history: chest pain, shortness of br
               "palpitations, fever, medications, allergies, smoking, alcohol, family history.")
 
 
+def _speaker_is_carer(case: dict) -> bool:
+    return str(case.get("speaker", "patient")).strip().lower() != "patient"
+
+
 def _gender(case: dict) -> str:
+    """Gender of whoever speaks: the patient, or the carer answering for them (a baby's mother)."""
+    if _speaker_is_carer(case):
+        speaker = str(case.get("speaker", "")).lower()
+        if re.search(r"\b(mother|mum|mom|daughter|wife|grandmother|aunt|sister)\b", speaker):
+            return "female"
+        if re.search(r"\b(father|dad|son|husband|grandfather|uncle|brother)\b", speaker):
+            return "male"
     g = str(case["patient"].get("gender", "")).lower()
     return "female" if g.startswith("f") else "male" if g.startswith("m") else "other"
 
@@ -60,7 +72,7 @@ def pick_voice(case: dict, persona: dict) -> str:
 
 
 def describe_voice(case: dict) -> str:
-    age = case["patient"].get("age", 40)
+    age = 35 if _speaker_is_carer(case) else (case["patient"].get("age") or 40)  # a carer is an adult
     if age < 18:
         sound = "a teenager: young, quick, a little unsure of themselves"
     elif age < 30:
@@ -78,7 +90,9 @@ def voice_instructions(case: dict, persona: dict, emotion: str, delivery: str = 
     p = case["patient"]
     character = persona.get("voice_instructions") or PERSONA_DELIVERY.get(persona["persona_id"], "")
     this_line = f" For this line: {delivery.rstrip('.')}." if delivery else ""
-    return (f"You are {p['name']}, a {p['age']}-year-old {p['gender']} patient talking to a doctor. "
+    who = (f"the {case['speaker']}, talking to a doctor about {p['name']}" if _speaker_is_carer(case)
+           else f"{p['name']}, a {p.get('age_text') or str(p['age']) + '-year-old'} {p['gender']} patient talking to a doctor")
+    return (f"You are {who}. "
             f"{describe_voice(case)} Personality: {character} "
             f"Right now you sound {EMOTION_DELIVERY.get(emotion, 'natural')}.{this_line} "
             "Speak like a real person in a consultation, not a narrator or announcer: natural rhythm, real "

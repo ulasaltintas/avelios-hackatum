@@ -1,0 +1,321 @@
+{
+  "case_id": "RES0151",
+  "source_transcript": "data/fareez/transcripts/RES0151.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Emily",
+    "age": "27 years",
+    "gender": "female",
+    "occupation": "grocery store worker"
+  },
+  "opening_line": "I've been having a cough, runny nose and a lot of congestion.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started approximately 5-6 days ago.",
+      "lay": "It's been probably like five or six days since my cough started.",
+      "source_quote": "P: A bit less than that, I would say it's been probably like five or six days."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "The cough is primarily dry.",
+      "lay": "It's mainly like a dry cough.",
+      "source_quote": "P: No, it's mainly like a dry cough."
+    },
+    {
+      "id": "nasal_discharge_character",
+      "category": "presenting complaint",
+      "clinical": "Nasal discharge is clear to whitish.",
+      "lay": "It's more like kind of a clear to maybe whitish discharge.",
+      "source_quote": "P: Yeah, it's more like kind of a clear to maybe whitish discharge."
+    },
+    {
+      "id": "congestion_duration",
+      "category": "presenting complaint",
+      "clinical": "Congestion has been present for about a week.",
+      "lay": "I've been congested for about a week.",
+      "source_quote": "P: Uh yeah, sometimes I feel like that over the last week."
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a tickle in the throat but not a sore throat.",
+      "lay": "Maybe a little bit of a tickle in my throat, but not sore.",
+      "source_quote": "P: Uhm, maybe a little bit of a tickle in my throat, but not sore."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production with the cough.",
+      "lay": "I haven't been bringing up any sputum.",
+      "source_quote": "P: No, it's mainly like a dry cough."
+    },
+    {
+      "id": "no_blood",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "No, no blood.",
+      "source_quote": "P: Uh no, no blood."
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing reported.",
+      "lay": "No, no wheezing.",
+      "source_quote": "P: No, no wheezing."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "Um no chest pain.",
+      "source_quote": "P: Um no chest pain."
+    },
+    {
+      "id": "no_facial_pain",
+      "category": "negatives",
+      "clinical": "No facial pain reported.",
+      "lay": "Uh no, nothing like that.",
+      "source_quote": "P: Uh no, nothing like that."
+    },
+    {
+      "id": "no_loss_smell",
+      "category": "negatives",
+      "clinical": "No loss or change in sense of smell except when congested.",
+      "lay": "Um just when I'm congested like I feel like I can't really smell.",
+      "source_quote": "P: Um just when I'm congested like I feel like I can't really smell."
+    },
+    {
+      "id": "no_loss_taste",
+      "category": "negatives",
+      "clinical": "No loss or change in sense of taste reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_shortness_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "Uh no.",
+      "source_quote": "P: Uh no."
+    },
+    {
+      "id": "no_eye_redness",
+      "category": "negatives",
+      "clinical": "No eye redness or discharge reported.",
+      "lay": "No, I don't think so.",
+      "source_quote": "P: No, I don't think so."
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fevers or chills reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "P: No, nothing like that."
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_changes_weight",
+      "category": "negatives",
+      "clinical": "No changes in weight reported.",
+      "lay": "No, no changes.",
+      "source_quote": "P: No, no changes."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Uhm no, nothing like that.",
+      "source_quote": "P: Uhm no, nothing like that."
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "Uh no, no diarrhea.",
+      "source_quote": "P: Uh no, no diarrhea."
+    },
+    {
+      "id": "no_urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported.",
+      "lay": "Nope.",
+      "source_quote": "P: Nope."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes reported.",
+      "lay": "Uh nope, nothing like that.",
+      "source_quote": "P: Uh nope, nothing like that."
+    },
+    {
+      "id": "no_muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches or body pains reported.",
+      "lay": "Uhm no, nothing like that.",
+      "source_quote": "P: Uhm no, nothing like that."
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported.",
+      "lay": "Uh no, I've been, I haven't been tired.",
+      "source_quote": "P: Uh no, I've been, I haven't been tired."
+    },
+    {
+      "id": "no_voice_changes",
+      "category": "negatives",
+      "clinical": "No changes to voice reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_neck_swelling",
+      "category": "negatives",
+      "clinical": "No neck swelling reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    },
+    {
+      "id": "no_prior_conditions",
+      "category": "past medical history",
+      "clinical": "No prior medical conditions reported.",
+      "lay": "I've been pretty healthy.",
+      "source_quote": "P: Uh no, I've been pretty healthy."
+    },
+    {
+      "id": "no_prior_hospitalizations",
+      "category": "past medical history",
+      "clinical": "No prior hospitalizations or surgeries reported.",
+      "lay": "Uhm no, nothing like that.",
+      "source_quote": "P: Uhm no, nothing like that."
+    },
+    {
+      "id": "tylenol_cold_medication",
+      "category": "medication",
+      "clinical": "Patient takes Tylenol Cold for symptoms.",
+      "lay": "I've just been taking like Tylenol cold, but it's not really been helping too much.",
+      "source_quote": "P: Um I've just been taking like Tylenol cold, but it's not really been helping too much."
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies reported.",
+      "lay": "Uh no.",
+      "source_quote": "P: Uh no."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Patient lives in an apartment with boyfriend in the city.",
+      "lay": "I just live in an apartment with my boyfriend and uh live like just within the city.",
+      "source_quote": "P: Um yeah, so I just live in an apartment with my boyfriend and uh live like just within the city."
+    },
+    {
+      "id": "working",
+      "category": "social history",
+      "clinical": "Patient is currently working at a grocery store.",
+      "lay": "Yeah, I'm working uh currently um just at a grocery store.",
+      "source_quote": "P: Yeah, I'm working uh currently um just at a grocery store."
+    },
+    {
+      "id": "no_contact_sick_people",
+      "category": "social history",
+      "clinical": "No known contact with sick individuals.",
+      "lay": "Uh not that I know of, yeah, I haven't seen anyone like have symptoms or anything.",
+      "source_quote": "P: Uh not that I know of, yeah, I haven't seen anyone like have symptoms or anything."
+    },
+    {
+      "id": "no_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "No, I've been in the province.",
+      "source_quote": "P: No, I've been in the province."
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Patient is sexually active.",
+      "lay": "Yep.",
+      "source_quote": "P: Yep."
+    },
+    {
+      "id": "condom_use",
+      "category": "social history",
+      "clinical": "Patient uses condoms for birth control.",
+      "lay": "Uh yeah, usually like just condoms.",
+      "source_quote": "P: Uh yeah, usually like just condoms."
+    },
+    {
+      "id": "no_pregnancy",
+      "category": "negatives",
+      "clinical": "No chance of current pregnancy reported.",
+      "lay": "Uh, no, I don't think so.",
+      "source_quote": "P: Uh, no, I don't think so."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient has never smoked.",
+      "lay": "Uh no, I have haven't, haven't smoked ever.",
+      "source_quote": "P: Uh no, I have haven't, haven't smoked ever."
+    },
+    {
+      "id": "no_alcohol_abuse",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol occasionally, once or twice a week.",
+      "lay": "Uh just like once or twice in a week.",
+      "source_quote": "P: Uh just like once or twice in a week."
+    },
+    {
+      "id": "wine_consumption",
+      "category": "social history",
+      "clinical": "Patient usually drinks wine.",
+      "lay": "Yeah, so I would say, like it would usually be wine.",
+      "source_quote": "P: Yeah, so I would say, like it would usually be wine."
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "negatives",
+      "clinical": "No use of recreational drugs reported.",
+      "lay": "Uh no, nothing else.",
+      "source_quote": "P: Uh no, nothing else."
+    },
+    {
+      "id": "no_family_history_heart_lung",
+      "category": "family history",
+      "clinical": "No family history of heart or lung problems reported.",
+      "lay": "Um not that I know of, no.",
+      "source_quote": "P: Um not that I know of, no."
+    },
+    {
+      "id": "no_family_history_cancer",
+      "category": "family history",
+      "clinical": "No family history of cancer reported.",
+      "lay": "No.",
+      "source_quote": "P: No."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}

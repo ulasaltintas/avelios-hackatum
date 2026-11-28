@@ -1,0 +1,486 @@
+{
+  "case_id": "MSK0040",
+  "source_transcript": "data/fareez/transcripts/MSK0040.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "ankle sprain",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "Alex",
+    "age": "16 years",
+    "gender": "null",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this ankle pain for the past day.",
+  "facts": [
+    {
+      "id": "ankle_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Ankle pain started 1 day ago.",
+      "lay": "I've had this ankle pain for the past day.",
+      "source_quote": "I've had this ankle pain for the past day."
+    },
+    {
+      "id": "ankle_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of ankle pain is 1 day.",
+      "lay": "I've had this ankle pain for the past day.",
+      "source_quote": "I've had this ankle pain for the past day."
+    },
+    {
+      "id": "ankle_swelling",
+      "category": "presenting complaint",
+      "clinical": "Right ankle is swollen.",
+      "lay": "My right ankle looks swollen.",
+      "source_quote": "My right ankle looks swollen."
+    },
+    {
+      "id": "ankle_bruising",
+      "category": "presenting complaint",
+      "clinical": "Right ankle has bruising.",
+      "lay": "It's bruised.",
+      "source_quote": "It's bruised."
+    },
+    {
+      "id": "ankle_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated 7-8 out of 10.",
+      "lay": "I would say it's like a 7 or 8.",
+      "source_quote": "I would say it's like a 7 or 8."
+    },
+    {
+      "id": "ankle_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain is sharp in character.",
+      "lay": "It feels sharp.",
+      "source_quote": "It feels sharp."
+    },
+    {
+      "id": "ankle_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located at the lateral malleolus area.",
+      "lay": "It's on the like lateral malleolus area.",
+      "source_quote": "it's on the like lateral malleolus area."
+    },
+    {
+      "id": "ankle_injury_trauma",
+      "category": "presenting complaint",
+      "clinical": "Injury occurred during a rugby tackle.",
+      "lay": "I fell during a tackle motion type thing.",
+      "source_quote": "I fell during a tackle motion type thing."
+    },
+    {
+      "id": "ankle_injury_mechanism",
+      "category": "presenting complaint",
+      "clinical": "Foot turned inwards during the fall.",
+      "lay": "My foot kind of pointed inwards as I fell.",
+      "source_quote": "my foot kind of in, pointed inwards as I fell."
+    },
+    {
+      "id": "ankle_pain_immediate",
+      "category": "presenting complaint",
+      "clinical": "Pain was immediate after the injury.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    },
+    {
+      "id": "weight_bearing_pain",
+      "category": "presenting complaint",
+      "clinical": "Weight bearing on the ankle increases pain.",
+      "lay": "Putting weight on that ankle has made it worse.",
+      "source_quote": "just putting weight or like trying to bear any weight on that ankle has made it worse."
+    },
+    {
+      "id": "walking_ability",
+      "category": "presenting complaint",
+      "clinical": "Patient can walk but with significant pain.",
+      "lay": "I can walk, but it is very painful.",
+      "source_quote": "I can walk um, but. It is very painful."
+    },
+    {
+      "id": "walking_hopping",
+      "category": "presenting complaint",
+      "clinical": "Patient is hopping on the left foot to avoid weight on the right ankle.",
+      "lay": "I'm putting a lot of weight on my left foot so it's almost like I'm hopping on my left foot.",
+      "source_quote": "I'm putting a lot of weight on my left foot so it's almost like I'm hopping on my left foot."
+    },
+    {
+      "id": "pain_radiation",
+      "category": "negatives",
+      "clinical": "No radiation of pain beyond the ankle.",
+      "lay": "Oh no, it's pretty much in that area just in the ankle area.",
+      "source_quote": "Oh no, it's pretty much in that area just in the ankle area."
+    },
+    {
+      "id": "pain_relief_attempts",
+      "category": "presenting complaint",
+      "clinical": "Patient has tried ibuprofen and ice for pain relief.",
+      "lay": "I've tried some ibuprofen and some ice that seems to help temporarily.",
+      "source_quote": "I've tried some ibuprofen and some ice that seems to help temporarily."
+    },
+    {
+      "id": "pain_relief_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain relief from ibuprofen and ice is temporary.",
+      "lay": "It doesn't help with like it's not permanent.",
+      "source_quote": "it doesn't help with like like it's not permanent."
+    },
+    {
+      "id": "previous_injuries",
+      "category": "negatives",
+      "clinical": "No previous ankle injuries reported.",
+      "lay": "No, nothing like this.",
+      "source_quote": "No, nothing like this."
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uh no headaches.",
+      "source_quote": "Uh no headaches."
+    },
+    {
+      "id": "fevers",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chills",
+      "category": "negatives",
+      "clinical": "No chills reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No unexpected weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sensory_changes",
+      "category": "negatives",
+      "clinical": "No sensory changes reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "neurological_symptoms",
+      "category": "negatives",
+      "clinical": "No neurological symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "infectious_symptoms",
+      "category": "negatives",
+      "clinical": "No infectious symptoms reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "No cough.",
+      "source_quote": "No cough."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No dizziness reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "loss_of_appetite",
+      "category": "negatives",
+      "clinical": "No loss of appetite reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "constipation",
+      "category": "negatives",
+      "clinical": "No constipation reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "urinary_changes",
+      "category": "negatives",
+      "clinical": "No changes to urinary patterns reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "energy_changes",
+      "category": "negatives",
+      "clinical": "No changes to energy reported.",
+      "lay": "No, no changes to my energy.",
+      "source_quote": "No, no changes to my energy."
+    },
+    {
+      "id": "past_medical_history",
+      "category": "negatives",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I've been pretty healthy otherwise.",
+      "source_quote": "I've been pretty healthy otherwise."
+    },
+    {
+      "id": "regular_medications",
+      "category": "negatives",
+      "clinical": "No regular medications taken.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No allergies reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "immunizations",
+      "category": "presenting complaint",
+      "clinical": "Immunizations are up to date as of high school.",
+      "lay": "I think so. I gave them the most recent ones I've received in high school.",
+      "source_quote": "I think so. I gave them the most recent ones I've received in high school."
+    },
+    {
+      "id": "surgeries",
+      "category": "negatives",
+      "clinical": "No previous surgeries or hospitalizations reported.",
+      "lay": "I've never been hospitalized.",
+      "source_quote": "I've never been hospitalized."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with both parents and two younger siblings in a house downtown.",
+      "lay": "I live with both my parents as well as two of my siblings. We live in a house downtown.",
+      "source_quote": "I live with both my parents as well as two of my siblings. They are younger. We live in a house downtown."
+    },
+    {
+      "id": "school_status",
+      "category": "social history",
+      "clinical": "Currently in grade 11.",
+      "lay": "I'm in grade 11.",
+      "source_quote": "I'm in grade 11."
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No recent sick contacts reported.",
+      "lay": "No, no one's been sick.",
+      "source_quote": "No, no one's been sick."
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "No, we haven't been doing any of that since COVID.",
+      "source_quote": "No, we haven't been doing any of that so since COVID."
+    },
+    {
+      "id": "substance_use",
+      "category": "negatives",
+      "clinical": "No use of tobacco, alcohol, or marijuana reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "sexual_activity",
+      "category": "presenting complaint",
+      "clinical": "Patient is currently sexually active with a girlfriend.",
+      "lay": "I am.",
+      "source_quote": "I am."
+    },
+    {
+      "id": "partner_relationship",
+      "category": "presenting complaint",
+      "clinical": "In a relationship with girlfriend for the past two years, uses protection.",
+      "lay": "She's been my girlfriend for the past two years. And we use protection.",
+      "source_quote": "She's been my girlfriend for the past two years. And we use protection."
+    },
+    {
+      "id": "sti_concerns",
+      "category": "negatives",
+      "clinical": "No concerns for sexually transmitted infections reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "family_history_musculoskeletal",
+      "category": "negatives",
+      "clinical": "No family history of musculoskeletal problems reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "family_history_neurological",
+      "category": "negatives",
+      "clinical": "No family history of neurological problems reported.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "family_history_autoimmune",
+      "category": "negatives",
+      "clinical": "No family history of autoimmune conditions reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "ankle_bruise_size",
+      "category": "presenting complaint",
+      "clinical": "Bruise on the right ankle is approximately 4 centimeters wide.",
+      "lay": "There's a bruise about 4 centimeters wide.",
+      "source_quote": "there's a. Like there's a bruise about 4 centimeters wide."
+    },
+    {
+      "id": "ankle_temperature",
+      "category": "presenting complaint",
+      "clinical": "Ankle is slightly warm to the touch.",
+      "lay": "Slightly warm yeah.",
+      "source_quote": "slightly warm yeah."
+    },
+    {
+      "id": "muscle_atrophy",
+      "category": "negatives",
+      "clinical": "No muscle atrophy observed.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "pain_lateral_malleolus",
+      "category": "presenting complaint",
+      "clinical": "Significant pain on palpation of the lateral malleolus.",
+      "lay": "There's a lot of pain on the lateral malleolus.",
+      "source_quote": "there's a lot of pain on the lateral malleolus."
+    },
+    {
+      "id": "pain_medial_malleolus",
+      "category": "negatives",
+      "clinical": "No pain on palpation of the medial malleolus.",
+      "lay": "No, no pain there.",
+      "source_quote": "No, no pain there."
+    },
+    {
+      "id": "pain_top_of_foot",
+      "category": "negatives",
+      "clinical": "No pain on palpation of the top of the foot.",
+      "lay": "No pain at the top of my foot.",
+      "source_quote": "No pain at the top of my foot."
+    },
+    {
+      "id": "pain_bony_prominence",
+      "category": "negatives",
+      "clinical": "No pain on palpation of the bony prominence at the base of the 5th metatarsal.",
+      "lay": "No, no pain there.",
+      "source_quote": "No, no pain there."
+    },
+    {
+      "id": "pain_medial_side_foot",
+      "category": "negatives",
+      "clinical": "No pain on the medial side of the foot.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "dorsiflexion_ability",
+      "category": "presenting complaint",
+      "clinical": "Dorsiflexion is limited and painful.",
+      "lay": "Up towards my face that's hard.",
+      "source_quote": "Up towards my face that's hard."
+    },
+    {
+      "id": "plantar_flexion_ability",
+      "category": "presenting complaint",
+      "clinical": "Plantar flexion is painful.",
+      "lay": "I can do that, but it's still painful just to move the ankle.",
+      "source_quote": "I can do that, but it's still painful just to move the ankle."
+    },
+    {
+      "id": "toe_movement",
+      "category": "negatives",
+      "clinical": "No issues with moving toes reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "limp",
+      "category": "presenting complaint",
+      "clinical": "Patient has an antalgic gait and is limping.",
+      "lay": "Yes.",
+      "source_quote": "Yes."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "case_id": "ACMQ003",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#3",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Hirschsprung disease",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Liam",
+    "age": "8 months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been really fussy lately.",
+  "facts": [
+    {
+      "id": "fussy_duration",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability in an infant.",
+      "lay": "He's been very fussy for the past few days.",
+      "source_quote": "very fussy"
+    },
+    {
+      "id": "decreased_feeding",
+      "category": "presenting complaint",
+      "clinical": "Reduced interest in feeding in an infant.",
+      "lay": "He's shown decreased interest in feeding.",
+      "source_quote": "decreased interest in feeding"
+    },
+    {
+      "id": "weight_gain",
+      "category": "presenting complaint",
+      "clinical": "Weight gain despite decreased feeding can indicate underlying issues.",
+      "lay": "I believe he's been gaining weight despite the feeding difficulties.",
+      "source_quote": "gaining weight"
+    },
+    {
+      "id": "crying_with_palpation",
+      "category": "presenting complaint",
+      "clinical": "Crying in response to abdominal palpation suggests abdominal discomfort.",
+      "lay": "He cries, especially intensely with abdominal palpation.",
+      "source_quote": "Crying, especially intense with abdominal palpation"
+    },
+    {
+      "id": "distended_abdomen",
+      "category": "presenting complaint",
+      "clinical": "Abdominal distension can indicate gastrointestinal issues.",
+      "lay": "His abdomen seems distended.",
+      "source_quote": "Distended abdomen"
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever can help rule out infections.",
+      "lay": "He hasn't had any fever.",
+      "source_quote": "No episodes of fever"
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Absence of vomiting can help rule out gastrointestinal obstruction.",
+      "lay": "He hasn't vomited.",
+      "source_quote": "no vomiting"
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Absence of diarrhea can help rule out gastrointestinal infections.",
+      "lay": "He hasn't had any diarrhea.",
+      "source_quote": "no diarrhea"
+    },
+    {
+      "id": "no_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or surgical history.",
+      "lay": "He has no significant past medical history.",
+      "source_quote": "No significant past medical or surgical history"
+    },
+    {
+      "id": "first_child",
+      "category": "social history",
+      "clinical": "First child to young parents may indicate lack of experience with infant care.",
+      "lay": "He's my first child.",
+      "source_quote": "First child to young parents"
+    },
+    {
+      "id": "no_family_history",
+      "category": "family history",
+      "clinical": "No history of similar illness in the family can be relevant for genetic conditions.",
+      "lay": "There's no history of similar illness in the family.",
+      "source_quote": "no history of similar illness in the family"
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

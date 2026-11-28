@@ -1,0 +1,391 @@
+{
+  "case_id": "RES0045",
+  "source_transcript": "data/fareez/transcripts/RES0045.txt",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral illness",
+  "diagnosis_source": "inferred",
+  "patient": {
+    "name": "John",
+    "age": "38 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've had a cough that started like 4 days ago.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started 4 days ago.",
+      "lay": "My cough started about 4 days ago.",
+      "source_quote": "I've had a cough that started like 4 days ago."
+    },
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough has been worsening since onset.",
+      "lay": "It's just been getting worse.",
+      "source_quote": "and it's just been getting worse, so I I wanted to come in."
+    },
+    {
+      "id": "cough_constancy",
+      "category": "presenting complaint",
+      "clinical": "Cough has been constant since onset.",
+      "lay": "Yes it has.",
+      "source_quote": "Yes it has."
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Coughing a few times an hour.",
+      "lay": "I'd say a few times an hour now.",
+      "source_quote": "I'd say a few times an hour now."
+    },
+    {
+      "id": "cough_interruption_sleep",
+      "category": "presenting complaint",
+      "clinical": "Cough interrupted sleep last night.",
+      "lay": "It interrupted my sleep last night.",
+      "source_quote": "it interrupted my sleep last night."
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mostly dry.",
+      "lay": "It's mostly dry.",
+      "source_quote": "It's it's mostly dry."
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No blood in sputum.",
+      "lay": "No blood.",
+      "source_quote": "No blood."
+    },
+    {
+      "id": "no_triggers_cough",
+      "category": "negatives",
+      "clinical": "No environmental triggers for cough.",
+      "lay": "No, interestingly, nothing like that seems to really make it worse.",
+      "source_quote": "No, interestingly, nothing like that seems to really make it worse."
+    },
+    {
+      "id": "no_improvement_cough",
+      "category": "negatives",
+      "clinical": "No improvement with home remedies.",
+      "lay": "I tried drinking some tea and some other cough syrups and it didn't help.",
+      "source_quote": "Uh I tried um drinking some uh like tea and some other cough syrups and it didn't didn't help."
+    },
+    {
+      "id": "cough_quality",
+      "category": "presenting complaint",
+      "clinical": "Cough is described as harsh.",
+      "lay": "Harsh.",
+      "source_quote": "Uh harsh."
+    },
+    {
+      "id": "cough_severity",
+      "category": "presenting complaint",
+      "clinical": "Cough severity rated 6 out of 10.",
+      "lay": "Uh, 6.",
+      "source_quote": "Uh, 6."
+    },
+    {
+      "id": "cough_progression",
+      "category": "presenting complaint",
+      "clinical": "Cough symptoms are getting worse.",
+      "lay": "Getting worse.",
+      "source_quote": "Getting worse."
+    },
+    {
+      "id": "no_previous_cough",
+      "category": "negatives",
+      "clinical": "No previous similar cough episodes.",
+      "lay": "Uh no.",
+      "source_quote": "Uh no."
+    },
+    {
+      "id": "no_wheeze",
+      "category": "negatives",
+      "clinical": "No wheezing noted.",
+      "lay": "No, I haven't heard any any wheezes.",
+      "source_quote": "No, I haven't heard any any wheezes."
+    },
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath started shortly after cough onset.",
+      "lay": "Right around the same time as the cough or maybe shortly after.",
+      "source_quote": "Right around the same time as the cough or maybe shortly after."
+    },
+    {
+      "id": "shortness_of_breath_triggers",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath triggered by exertion and coughing.",
+      "lay": "Yeah, yeah exertion.",
+      "source_quote": "Yeah, yeah exertion."
+    },
+    {
+      "id": "difficulty_breathing",
+      "category": "presenting complaint",
+      "clinical": "Patient reports difficulty breathing.",
+      "lay": "Yeah, I've definitely noticed some difficulty breathing.",
+      "source_quote": "Yeah, I've definitely noticed some difficulty breathing, um yeah."
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain."
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No racing heart or palpitations.",
+      "lay": "No, nothing like that.",
+      "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "no_swelling",
+      "category": "negatives",
+      "clinical": "No swelling in legs or arms.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_claudication",
+      "category": "negatives",
+      "clinical": "No pain in calves after walking.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "No fainting spells or dizziness.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_sore_throat",
+      "category": "negatives",
+      "clinical": "No sore throat reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "No changes in vision or hearing.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "No runny or stuffy nose.",
+      "lay": "Not, no.",
+      "source_quote": "Not, no."
+    },
+    {
+      "id": "change_in_smell",
+      "category": "presenting complaint",
+      "clinical": "Noticed a change in smell over the last 2 days.",
+      "lay": "I feel like I haven't been able to smell as well.",
+      "source_quote": "I just uh, I feel like I haven't been able to smell as well."
+    },
+    {
+      "id": "change_in_taste",
+      "category": "presenting complaint",
+      "clinical": "Noticed a change in taste, possibly related to smell.",
+      "lay": "I wasn't really able to taste my food, but I thought that was because I couldn't, I wasn't smelling.",
+      "source_quote": "I wasn't really able to taste my food, but I thought that was because I couldn't, I wasn't smelling."
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever or feeling hot reported.",
+      "lay": "I've had a fever um or I felt hot anyway.",
+      "source_quote": "I've had a fever um or I felt hot anyway."
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue noted over the past couple of days.",
+      "lay": "Maybe these past couple of days, yeah.",
+      "source_quote": "Uh maybe these past couple of days, yeah."
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes to hair, nails, or skin.",
+      "lay": "No, I haven't noticed anything like that.",
+      "source_quote": "No, I haven't noticed anything like that."
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel habits.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "Um, no, no.",
+      "source_quote": "Um, no, no."
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_urine_changes",
+      "category": "negatives",
+      "clinical": "No changes to urine.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "no_confusion",
+      "category": "negatives",
+      "clinical": "No confusion or memory loss.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "otherwise_healthy",
+      "category": "presenting complaint",
+      "clinical": "Patient considers themselves otherwise healthy.",
+      "lay": "Yeah, yeah, that's why, these symptoms um really surprised me.",
+      "source_quote": "Yeah, yeah, that's why, these symptoms um really surprised me."
+    },
+    {
+      "id": "no_hospitalizations",
+      "category": "negatives",
+      "clinical": "No history of hospitalization or surgery.",
+      "lay": "No, I haven't needed to, I haven't seen a doctor in a few years.",
+      "source_quote": "No, I haven't needed to, I haven't seen a doctor in a few years."
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient takes a multivitamin.",
+      "lay": "Just uh take a multivitamin and uh, and that's about it.",
+      "source_quote": "Uh nope, just uh take a multivitamin and uh, and that's about it."
+    },
+    {
+      "id": "cat_allergy",
+      "category": "allergies",
+      "clinical": "Allergic to cats.",
+      "lay": "Uh yeah, I'm allergic to um cats.",
+      "source_quote": "Uh yeah, I'm allergic to um cats."
+    },
+    {
+      "id": "no_recent_cat_exposure",
+      "category": "negatives",
+      "clinical": "No recent exposure to cats.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "negatives",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Yeah I am.",
+      "source_quote": "Yeah I am."
+    },
+    {
+      "id": "no_family_history_lung_conditions",
+      "category": "negatives",
+      "clinical": "No family history of lung conditions.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_family_history_heart_conditions",
+      "category": "negatives",
+      "clinical": "No family history of heart conditions.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "no_family_history_cancers",
+      "category": "negatives",
+      "clinical": "No family history of cancers.",
+      "lay": "Nothing like that.",
+      "source_quote": "Nothing like that."
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Does not smoke.",
+      "lay": "No.",
+      "source_quote": "No."
+    },
+    {
+      "id": "marijuana_use",
+      "category": "social history",
+      "clinical": "Uses marijuana occasionally, about once a week.",
+      "lay": "Sometimes I'll have a joint with friends or something like that on the weekend, but um yeah, so maybe once a week.",
+      "source_quote": "Uh, sometimes I'll have a joint with friends or something like that on the weekend, but um yeah, so maybe once a week."
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "negatives",
+      "clinical": "Does not drink alcohol.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no."
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives in a house with wife and three kids.",
+      "lay": "I live in a house um with my wife and uh 3 kids.",
+      "source_quote": "I live in a house um with my wife and uh 3 kids."
+    },
+    {
+      "id": "no_other_sick_contacts",
+      "category": "negatives",
+      "clinical": "No one else at home is sick.",
+      "lay": "Uh everybody's been well.",
+      "source_quote": "Uh everybody's been well."
+    },
+    {
+      "id": "possible_sick_contacts",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Possible exposure to sick contacts through work.",
+      "lay": "I'm in sales, so meeting with clients all day, um maybe one of them were sick.",
+      "source_quote": "I'm in sales, so meeting with clients all day, um maybe one of them were sick."
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel reported.",
+      "lay": "Uh no travel, all the meetings have been in the city.",
+      "source_quote": "Uh no travel, all the meetings have been in the city."
+    }
+  ],
+  "generated": {
+    "age": true
+  }
+}
