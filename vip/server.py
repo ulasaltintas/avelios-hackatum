@@ -11,6 +11,7 @@ import json
 import mimetypes
 import queue
 import random
+import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -47,6 +48,19 @@ def _traced(session: PatientSession):
     """Calls for this consultation are logged to logs/traces.jsonl with its session, case and personality."""
     return trace_context(session.id, app="vip", case=session.case["case_id"], persona=session.persona["persona_id"],
                          difficulty=session.difficulty)
+
+
+def complete_profile(case: dict) -> None:
+    """Give a generated patient the same fields as the real-interview cases (height, weight, handedness, every
+    history area...) with scripts/fill_missing.py's rules. Never fatal: the patient works without it."""
+    try:
+        scripts = str(ROOT / "scripts")
+        if scripts not in sys.path:
+            sys.path.insert(0, scripts)
+        from fill_missing import fill_case  # noqa: PLC0415 - a script module, loaded on first use
+        fill_case(case, {})
+    except Exception as err:  # noqa: BLE001
+        print(f"[generate] could not complete the profile: {_msg(err)}", file=sys.stderr)
 
 
 def _msg(err: BaseException) -> str:
@@ -99,6 +113,7 @@ class App:
             raise
         except Exception as err:  # noqa: BLE001
             raise OpenAIError(f"Could not create a patient: {_msg(err)}") from None
+        complete_profile(case)
         PATIENT_DIR.mkdir(parents=True, exist_ok=True)
         (PATIENT_DIR / f"{case['case_id']}.json").write_text(
             json.dumps(case, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -238,6 +253,11 @@ class App:
         persona = self.personas.get(persona_id)
         if body.get("case_id"):  # a fixed, bundled case (used by tests and replay)
             case = self.cases.get(body["case_id"])
+        elif isinstance(body.get("specialties"), list) and body.get("source") == "generate":
+            # the React app's "Generate patient": a brand-new patient in one of the chosen areas (10-30 s)
+            areas = [SPECIALTY_MAP.get(str(x), str(x)) for x in body["specialties"]]
+            areas = [a for a in areas if a in SPECIALTIES] or ["any"]
+            case = self.new_patient(self.rng.choice(areas), None)
         elif isinstance(body.get("specialties"), list):  # the React onboarding: several areas, real interviews
             case, note = self.real_case_for([str(x) for x in body["specialties"]])
             if case is None:

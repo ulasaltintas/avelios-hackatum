@@ -227,6 +227,19 @@ class ReactOnboardingTests(unittest.TestCase):
         _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
         self.assertLess(kid["patient"]["age"], 16)  # a chosen area still decides
 
+    def test_generate_button_makes_a_complete_new_patient(self):
+        code, s = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": [], "source": "generate"})
+        self.assertEqual(200, code, s)
+        self.assertFalse(s["real"])  # written for the student, not a recorded interview
+        app = make_server.__globals__["Handler"].app
+        case = app.sessions[s["session_id"]].case
+        for key in ("height_cm", "weight_kg", "handedness", "occupation"):
+            self.assertTrue(case["patient"].get(key), key)  # same fields as the real cases
+        for area in ("medication", "allergies", "family history", "social history"):
+            self.assertTrue(any(f["category"] == area for f in case["facts"]), area)
+        _, real = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": []})
+        self.assertTrue(real["real"])  # the plain "New patient" stays a real interview
+
     def test_reply_text_streams_when_asked(self):
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
         settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
