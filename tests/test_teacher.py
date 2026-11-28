@@ -91,33 +91,34 @@ class ConstructorTests(unittest.TestCase):
         self.assertIn("says both 'comes and goes' and 'constant'", warnings)
         self.assertIn("ordinary, lifelike values", teacher.INSTRUCTIONS)  # unspecified details: no drama
 
-    def test_known_diagnosis_reaches_the_patient_and_is_checked(self):
-        from vip.cases import diagnosis_known
+    def test_the_diagnosis_is_never_given_away(self):
         prompt = "48-year-old man diagnosed with type 2 diabetes, very thirsty for weeks. Takes ramipril."
 
-        class Known(FakeClient):
-            def __init__(self, known):
+        class Writer(FakeClient):
+            def __init__(self, extra):
                 super().__init__()
-                self.known = known
+                self.extra = extra
 
             def chat_json(self, *a, **k):
                 r, u = super().chat_json(*a, **k)
-                r.update(diagnosis="type 2 diabetes", diagnosis_known=self.known, teacher_details=[])
-                r["facts"] = [fact("thirst", "presenting complaint", "Very thirsty for weeks", "I'm thirsty all the time."),
-                              fact("worry", "ideas, concerns, expectations", "Worried diabetes is worse",
-                                   "I'm worried my diabetes is getting worse.", mine=False)]
-                if self.known:
-                    r["facts"].append(fact("t2dm", "past medical history", "Type 2 diabetes", "I have type 2 diabetes."))
+                r.update(diagnosis="type 2 diabetes", diagnosis_known=True, teacher_details=[])
+                r["facts"] = [fact("thirst", "presenting complaint", "Very thirsty for weeks", "I'm thirsty all the time.")]
+                r["facts"] += self.extra
                 return r, u
-        good, checks, _ = teacher.draft(Known(True), "gpt-4o-mini", prompt)
-        self.assertTrue(diagnosis_known(good))
-        system = build_system_prompt(good, list_personas()["anxious"])
-        self.assertIn("You already know your diagnosis (type 2 diabetes)", system)
-        self.assertNotIn("You do not know your diagnosis", system)
-        bad, checks, _ = teacher.draft(Known(False), "gpt-4o-mini", prompt)  # Michael Weber's bug
-        warnings = " ".join(c["text"] for c in checks if not c["ok"])
-        self.assertIn("You said the patient already has type 2 diabetes", warnings)
-        self.assertIn("says the patient has type 2 diabetes, but the case never tells them so", warnings)
+        clean, checks, _ = teacher.draft(Writer([]), "gpt-4o-mini", prompt)
+        self.assertFalse(clean["diagnosis_known"])  # never known, whatever the model says
+        self.assertTrue(all(c["ok"] for c in checks if "diagnosis" in c["text"]), checks)
+        self.assertIn("The patient never names type 2 diabetes", " ".join(c["text"] for c in checks))
+        system = build_system_prompt(clean, list_personas()["anxious"])
+        self.assertIn("You do not know your\n   diagnosis and never guess one.", system)
+        # a draft that gives it away is flagged, either as a past illness or as "my diabetes" (Michael Weber's bug)
+        _, checks, _ = teacher.draft(Writer([fact("t2dm", "past medical history", "Type 2 diabetes",
+                                                  "I have type 2 diabetes.")]), "gpt-4o-mini", prompt)
+        self.assertIn("A past illness gives away the diagnosis", " ".join(c["text"] for c in checks if not c["ok"]))
+        _, checks, _ = teacher.draft(Writer([fact("worry", "ideas, concerns, expectations", "Worried diabetes is worse",
+                                                  "I'm worried my diabetes is getting worse.", mine=False)]),
+                                     "gpt-4o-mini", prompt)
+        self.assertIn("says the patient has type 2 diabetes", " ".join(c["text"] for c in checks if not c["ok"]))
 
     def test_source_labels_are_decided_in_code(self):
         self.assertTrue(teacher.from_teacher({"clinical": "Smokes daily", "lay": "I smoke every day."}, PROMPT.replace("20 a day for 30 years", "daily")))

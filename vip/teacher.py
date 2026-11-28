@@ -90,11 +90,9 @@ practising history-taking with a virtual patient.
   jargon, containing every detail of the clinical wording.
 - importance: 'key' for the 6-10 facts most useful for reaching the diagnosis, else 'supporting'.
 - hidden: true only for things the teacher says the patient hides, denies, downplays or is embarrassed about.
-- KNOWN or HIDDEN diagnosis. If the teacher says the patient is already diagnosed with it ("diagnosed with",
-  "known", "has", "history of"), set diagnosis_known true and add it as a past medical history fact ("I have type 2
-  diabetes, diagnosed three years ago"), plus its usual treatment as a medication fact unless the teacher gives
-  the treatment or says diet-controlled. Otherwise diagnosis_known is false and NO fact may name the diagnosis or
-  speak as if the patient has it (no "my diabetes"): the student must find it.
+- The diagnosis is ALWAYS hidden: the student must find it. Even if the teacher writes "diagnosed with X", NO fact
+  may name the diagnosis or speak as if the patient has it (no "I have diabetes", no "my diabetes"). Describe only
+  what the patient feels and notices, their other illnesses, medicines and life. Set diagnosis_known false.
 - If the patient is under 16, still write the facts in the first person; a parent will speak for them.
 - teacher_details: split the teacher's description into its separate details, each copied word for word,
   with the ids of the facts that contain it.
@@ -167,14 +165,12 @@ def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list
                 f"May not be realistic: {realism.get('note') or 'please check the timeline and severity'}"})
     out.append({"ok": not issues, "text": "No contradictions found." if not issues else
                 "Possible contradictions: " + "; ".join(issues)})
-    said_known = re.search(r"\b(diagnosed with|known|history of|has had|suffers from|lives with)\b", prompt, re.I) \
-        and mentions_diagnosis(prompt, case.get("diagnosis") or "")
-    if said_known and not diagnosis_known(case):
-        out.append({"ok": False, "text": f"You said the patient already has {case.get('diagnosis')}, but the case "
-                                          "doesn't tell them so. Regenerate, or add it as a past illness."})
-    elif diagnosis_known(case):
-        out.append({"ok": True, "text": f"The patient knows their diagnosis ({case.get('diagnosis')}): they can talk "
-                                         "about it, and the student practises a follow-up rather than a diagnosis."})
+    if mentions_diagnosis(prompt, case.get("diagnosis") or ""):
+        out.append({"ok": True, "text": f"The patient never names {case.get('diagnosis')}: it's what the student "
+                                         "has to find."})
+    if diagnosis_known(case):
+        out.append({"ok": False, "text": f"A past illness gives away the diagnosis ({case.get('diagnosis')}). "
+                                          "Regenerate: the patient must not know it."})
     hidden = [f["clinical"] for f in case["facts"] if f.get("hidden")]
     if hidden:
         out.append({"ok": True, "text": "Hidden until asked well: " + "; ".join(hidden)})
@@ -225,7 +221,7 @@ def draft(client, model: str, prompt: str, form: dict | None = None, previous: d
         "case_id": (previous or {}).get("case_id") or f"T{uuid.uuid4().hex[:6].upper()}",
         "source": "teacher", "teacher_prompt": prompt.strip(), "speaker": "patient",
         "diagnosis": result["diagnosis"], "specialty": result["specialty"] if result["specialty"] != "other" else None,
-        "diagnosis_known": bool(result.get("diagnosis_known")),
+        "diagnosis_known": False,  # never: the student must find the diagnosis
         "patient": p, "facts": facts, "opening_line": "Hello, doctor.",
     }
     persona = form.get("personality") or (result["personality"] if result["personality"] != "none" else None)
