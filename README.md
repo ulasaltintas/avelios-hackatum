@@ -126,6 +126,19 @@ certain; **See your feedback** (or **End consultation and get feedback** at any 
 the facts you uncovered, checked against the transcript, the key ones you missed, the diagnosis (hidden until
 you reveal it) and written feedback. Feedback costs one short call, so it only runs when you ask for it.
 
+### Patient Constructor (teachers)
+
+Open **Teacher? Create a patient** on the start page (or `#teacher`). Describe the patient in your own words,
+e.g. *"58-year-old bus driver, crushing chest pain on the stairs since this morning, smokes 20 a day, father had
+a heart attack at 55, hides that he stopped his statins, downplays everything"*. The AI writes the full history
+around it (`vip/teacher.py`, one gpt-4o-mini call, about $0.003); everything you left out is filled with the
+same rules as the real cases (`scripts/fill_missing.py`). You see an overview: which facts came from your text
+and which the AI added, what the patient hides (they dodge it until asked well), the hidden diagnosis, and
+automatic checks (every detail you wrote is in the case, the history fits the diagnosis, no contradictions).
+**Regenerate with changes** ("make him 65, and he doesn't drink") or **Approve and publish**: the case is saved
+to `cases/teacher/` and gets a link (`/?case=T1A2B3C`) that starts it for a student; it also appears under
+"Teacher's patients" in the practice setup.
+
 ### Using the one-page UI (`python run.py`)
 
 Choose **Real interview** (the default: an instant patient from a recorded consultation, every fact checked

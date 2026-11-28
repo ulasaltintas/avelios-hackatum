@@ -154,6 +154,9 @@ function Welcome({ onStart }: { onStart: () => void }) {
               Get started
             </PrimaryButton>
             <span className="text-sm text-white/50">Takes about a minute</span>
+            <a href="#teacher" className="text-sm font-medium text-mint/80 hover:text-mint">
+              Teacher? Create a patient →
+            </a>
           </div>
         </div>
 

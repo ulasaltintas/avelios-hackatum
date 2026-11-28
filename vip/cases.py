@@ -20,7 +20,7 @@ from .config import ROOT
 
 CASE_DIRS = [ROOT / "cases", ROOT / "cases" / "generated"]
 # Real-interview cases, one folder per dataset (see scripts/extract_cases.py).
-DATASETS = ["fareez", "primock57", "agentclinic"]
+DATASETS = ["fareez", "primock57", "agentclinic", "teacher"]  # teacher: the Patient Constructor
 DATASET_DIRS = [ROOT / "cases" / d for d in DATASETS]
 PERSONA_DIR = ROOT / "personas"
 
@@ -155,7 +155,8 @@ def normalize_dataset_case(case: dict, dataset: str) -> dict:
             p["age_text"] = text
     p["occupation"] = p.get("occupation") or ""
     tag = case.get("specialty")
-    case["specialty"] = SPECIALTY_MAP.get(tag) or PREFIX_SPECIALTY.get(case.get("case_id", "")[:3])
+    case["specialty"] = (SPECIALTY_MAP.get(tag) or (tag if tag in set(SPECIALTY_MAP.values()) | {"genitourinary"} else None)
+                         or PREFIX_SPECIALTY.get(case.get("case_id", "")[:3]))
     case.setdefault("opening_line", "Hi, doctor.")  # unused (the doctor speaks first) but required
     case["_dataset"] = dataset
     return case

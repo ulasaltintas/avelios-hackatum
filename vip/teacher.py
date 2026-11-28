@@ -1,0 +1,176 @@
+"""Patient Constructor: a teacher describes a patient in their own words, the AI writes the case.
+
+Flow: prompt -> draft (overview + automatic checks) -> optional "regenerate with changes" -> publish.
+The teacher's text is the ground truth: every fact says whether it came from the teacher's description or
+was added by the AI, every detail the teacher wrote is checked to be in the case, and facts the teacher says
+the patient hides are marked hidden (the patient dodges them at first, see vip/prompts.py). Defaults for
+everything the teacher left out come from scripts/fill_missing.py; contradictions are checked by
+scripts/check_cases.py. Published cases go to cases/teacher/ and work like every other case.
+One model call per draft (gpt-4o-mini, about $0.002-0.004).
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import uuid
+
+from .cases import CATEGORIES
+from .config import ROOT, chat_cost
+
+TEACHER_DIR = ROOT / "cases" / "teacher"
+AREAS = ["respiratory", "cardiovascular", "gastrointestinal", "musculoskeletal", "neurological", "genitourinary",
+         "endocrine", "infection_ent", "mental_health", "other"]
+
+_S = {"type": "string"}
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "patient": {"type": "object", "properties": {
+            "name": {"type": "string", "description": "First and last name; the teacher's if given."},
+            "age": {"type": "integer"}, "gender": {"type": "string", "enum": ["female", "male"]},
+            "occupation": _S}, "required": ["name", "age", "gender", "occupation"], "additionalProperties": False},
+        "diagnosis": {"type": "string", "description": "The teacher's diagnosis if given, else the most likely one."},
+        "specialty": {"type": "string", "enum": AREAS},
+        "personality": {"type": "string", "enum": ["anxious", "chatty", "downplayer", "matter_of_fact", "reserved",
+                                                   "frustrated", "sceptical", "none"],
+                        "description": "The personality the teacher describes, or none."},
+        "facts": {"type": "array", "items": {"type": "object", "properties": {
+            "id": {"type": "string", "description": "short snake_case id, unique"},
+            "category": {"type": "string", "enum": CATEGORIES},
+            "clinical": {"type": "string", "description": "short clinical wording"},
+            "lay": {"type": "string", "description": "what the patient says, first person, everyday words, every "
+                                                     "detail of the clinical wording including numbers"},
+            "importance": {"type": "string", "enum": ["key", "supporting"]},
+            "hidden": {"type": "boolean", "description": "true only if the teacher says the patient hides, denies, "
+                                                         "is embarrassed about or won't admit it"},
+            "from_teacher": {"type": "boolean", "description": "true if the teacher's description states it"}},
+            "required": ["id", "category", "clinical", "lay", "importance", "hidden", "from_teacher"],
+            "additionalProperties": False}},
+        "teacher_details": {"type": "array", "description": "Every separate detail in the teacher's description, "
+                            "copied word for word, with the ids of the facts that contain it.",
+                            "items": {"type": "object", "properties": {
+                                "detail": _S, "fact_ids": {"type": "array", "items": _S}},
+                                "required": ["detail", "fact_ids"], "additionalProperties": False}},
+        "diagnosis_fit": {"type": "object", "properties": {
+            "ok": {"type": "boolean"}, "note": {"type": "string", "description": "empty if ok, else why not"}},
+            "required": ["ok", "note"], "additionalProperties": False},
+    },
+    "required": ["patient", "diagnosis", "specialty", "personality", "facts", "teacher_details", "diagnosis_fit"],
+    "additionalProperties": False,
+}
+
+INSTRUCTIONS = """You turn a medical teacher's short description of a patient into a complete case for students
+practising history-taking with a virtual patient.
+
+- The teacher's description is the ground truth. Keep EVERY detail exactly (numbers, timings, people, habits).
+  Never contradict it, never leave a detail out. Mark those facts from_teacher: true.
+- Add what a complete history needs and the teacher did not give, consistent with the diagnosis and the
+  description: the main symptom in detail (onset, site, character, radiation, timing, what makes it better or
+  worse, severity), 2-4 relevant negatives, past medical history, medication, allergies, family history, social
+  history (smoking, alcohol, work, home), and the patient's ideas, concerns and expectations. Mark those
+  from_teacher: false. Aim for 20-28 facts in total. Typical, textbook-consistent, no red herrings unless asked.
+- One piece of information per fact. clinical: short clinical wording. lay: first person, everyday words, no
+  jargon, containing every detail of the clinical wording.
+- importance: 'key' for the 6-10 facts most useful for reaching the diagnosis, else 'supporting'.
+- hidden: true only for things the teacher says the patient hides, denies, downplays or is embarrassed about.
+- The patient doesn't know their diagnosis unless the teacher says so: no fact names it.
+- If the patient is under 16, still write the facts in the first person; a parent will speak for them.
+- teacher_details: split the teacher's description into its separate details, each copied word for word,
+  with the ids of the facts that contain it.
+- diagnosis_fit: ok false if the description doesn't fit the diagnosis (say why in note), else true.
+"""
+
+
+def _fill_and_check(case: dict) -> list[str]:
+    """Defaults for what's missing (fill_missing.py) and contradictions (check_cases.py): returns problems."""
+    scripts = str(ROOT / "scripts")
+    if scripts not in sys.path:
+        sys.path.insert(0, scripts)
+    from check_cases import problems  # noqa: PLC0415
+    from fill_missing import fill_case  # noqa: PLC0415
+    fill_case(case, {})
+    return problems(case)
+
+
+def _norm(text: str) -> str:
+    return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
+
+
+def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list[str]) -> list[dict]:
+    """What the teacher sees before publishing: {"ok": bool, "text": str} per check."""
+    ids = {f["id"] for f in case["facts"]}
+    out, missing = [], []
+    for d in details:
+        if _norm(d["detail"]) and _norm(d["detail"]) in _norm(prompt) and not (set(d["fact_ids"]) & ids):
+            missing.append(d["detail"])
+    out.append({"ok": not missing, "text": "Every detail you wrote is in the case." if not missing else
+                "Not found in the case: " + "; ".join(missing)})
+    out.append({"ok": bool(fit.get("ok")), "text": "The history fits the diagnosis." if fit.get("ok") else
+                f"The history may not fit the diagnosis: {fit.get('note') or 'please check'}"})
+    out.append({"ok": not issues, "text": "No contradictions found." if not issues else
+                "Possible contradictions: " + "; ".join(issues)})
+    hidden = [f["clinical"] for f in case["facts"] if f.get("hidden")]
+    if hidden:
+        out.append({"ok": True, "text": "Hidden until asked well: " + "; ".join(hidden)})
+    return out
+
+
+def draft(client, model: str, prompt: str, form: dict | None = None, previous: dict | None = None,
+          changes: str = "") -> tuple[dict, list[dict], float]:
+    """A case from the teacher's description (or the previous draft revised with the requested changes).
+    Returns (case, checks, cost)."""
+    form = {k: v for k, v in (form or {}).items() if v not in (None, "")}
+    ask = f"TEACHER'S DESCRIPTION:\n{prompt.strip()}"
+    if form:
+        ask += "\n\nFIXED BY THE TEACHER (use exactly): " + json.dumps(form)
+    if previous:
+        ask += ("\n\nYOUR PREVIOUS CASE (keep everything that the changes don't touch):\n"
+                + json.dumps({k: previous[k] for k in ("patient", "diagnosis", "facts") if k in previous})
+                + f"\n\nCHANGES THE TEACHER WANTS:\n{changes.strip()}")
+    messages = [{"role": "system", "content": INSTRUCTIONS}, {"role": "user", "content": ask}]
+    result, usage = client.chat_json(model, messages, "teacher_case", SCHEMA, temperature=0.4)
+    cost = chat_cost(model, usage)
+
+    p = result["patient"]
+    for key in ("name", "gender", "occupation"):
+        if form.get(key):
+            p[key] = str(form[key])
+    if str(form.get("age", "")).isdigit():
+        p["age"] = int(form["age"])
+    seen, facts = set(), []
+    for f in result["facts"]:  # unique ids, and the AI's own additions marked for the teacher
+        fid = re.sub(r"[^a-z0-9_]+", "_", f["id"].lower()).strip("_") or "fact"
+        n = 2
+        while fid in seen:
+            fid, n = f"{fid.rsplit('_', 1)[0] if n > 2 else fid}_{n}", n + 1
+        seen.add(fid)
+        fact = {"id": fid, "category": f["category"], "clinical": f["clinical"], "lay": f["lay"],
+                "importance": f["importance"]}
+        if f["hidden"]:
+            fact["hidden"] = True
+        if not f["from_teacher"]:
+            fact["added_by_ai"] = True
+        facts.append(fact)
+    case = {
+        "case_id": (previous or {}).get("case_id") or f"T{uuid.uuid4().hex[:6].upper()}",
+        "source": "teacher", "teacher_prompt": prompt.strip(), "speaker": "patient",
+        "diagnosis": result["diagnosis"], "specialty": result["specialty"] if result["specialty"] != "other" else None,
+        "patient": p, "facts": facts, "opening_line": "Hello, doctor.",
+    }
+    persona = form.get("personality") or (result["personality"] if result["personality"] != "none" else None)
+    if persona:
+        case["personality"] = persona
+    if form.get("difficulty"):
+        case["difficulty"] = form["difficulty"]
+    issues = _fill_and_check(case)
+    return case, checks(case, prompt, result["teacher_details"], result["diagnosis_fit"], issues), cost
+
+
+def publish(case: dict) -> str:
+    """Save an approved case to cases/teacher/ (a later publish of the same draft replaces it)."""
+    TEACHER_DIR.mkdir(parents=True, exist_ok=True)
+    clean = {k: v for k, v in case.items() if not k.startswith("_")}
+    (TEACHER_DIR / f"{case['case_id']}.json").write_text(json.dumps(clean, indent=2, ensure_ascii=False) + "\n",
+                                                         encoding="utf-8")
+    return case["case_id"]
