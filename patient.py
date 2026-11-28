@@ -1,6 +1,12 @@
-"""Text-only virtual patient. Run: python3 patient.py [case.json] [persona.json]"""
+"""Text-only virtual patient.
+
+Run: python patient.py                          # random real case (from a Fareez transcript), starts instantly
+     python patient.py case.json [persona.json]  # a specific case
+     python patient.py --new                     # invent a new patient first (slower, not transcript-checked)
+"""
 import json
 import os
+import random
 import sys
 from pathlib import Path
 
@@ -19,19 +25,36 @@ def load_env(path=ROOT / ".env"):
                 os.environ.setdefault(key.strip(), value.strip())
 
 
-def build_system_prompt(case, persona):
+DIFFICULTY = {
+    "gentle": "DIFFICULTY: gentle. You are open and forthcoming: when asked about a topic, share the related details.",
+    "realistic": "",
+    "challenging": "DIFFICULTY: challenging. Be vague and a little emotional at first. Hold back personal or "
+                   "embarrassing details until the doctor asks specifically or shows empathy.",
+}
+
+
+def build_system_prompt(case, persona, difficulty="realistic"):
     p = case["patient"]
     facts = "\n".join(
         f"- [{f['category']}] {f['clinical']}  (example wording: \"{f['lay']}\")" for f in case["facts"]
     )
     who = ", ".join(
-        x for x in [p["name"], p.get("age") and f"{p['age']} years old", p.get("gender"), p.get("occupation")] if x
+        x for x in [p["name"], p.get("age") and (f"{p['age']} years old" if str(p["age"]).isdigit() else f"{p['age']} old"), p.get("gender"), p.get("occupation")] if x
     )
-    return f"""You are role-playing a patient in a GP consultation. A medical student is the doctor.
+    speaker = case.get("speaker", "patient")
+    if speaker.lower() == "patient":
+        role, identity = "a patient", f"WHO YOU ARE\n{who}."
+    else:
+        role = f"the {speaker}"
+        gender = (p.get("gender") or "").lower()
+        pronoun = {"female": "she/her (e.g. 'my daughter', 'she')", "male": "he/him (e.g. 'my son', 'he')"}.get(
+            gender, "they/them")
+        identity = (f"WHO YOU ARE\nYou are the {speaker}, answering the doctor's questions on their behalf.\n"
+                    f"The patient: {who}. Speak about the patient in the third person, always using {pronoun}.")
+    return f"""You are role-playing {role} in a GP consultation. A medical student is the doctor.
 Stay in character at all times. You are NOT an assistant and you do not know medical terminology.
 
-WHO YOU ARE
-{who}.
+{identity}
 
 PERSONALITY
 {persona['description']}
@@ -57,17 +80,36 @@ RULES
    only when the doctor really repeats a question.
 5. Speak like a real person out loud: 1-3 short sentences, no lists, no stage directions, no emojis.
 6. If the doctor uses jargon, ask what they mean. If the doctor gives a diagnosis or advice, react as the patient would.
+{DIFFICULTY.get(difficulty, "")}
 """
+
+
+def random_real_case():
+    """A random transcript-based case (every fact quote-checked); falls back to the hand-written case."""
+    paths = list((ROOT / "cases" / "fareez").glob("*.json"))
+    path = random.choice(paths) if paths else ROOT / "cases" / "asthma_daniel.json"
+    return json.loads(path.read_text())
 
 
 def main():
     load_env()
-    case_path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "cases/asthma_daniel.json"
-    persona_path = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "personas/downplayer.json"
-    case = json.loads(case_path.read_text())
-    persona = json.loads(persona_path.read_text())
-
     client = OpenAI()
+    args = sys.argv[1:]
+    if args and args[0] == "--new":
+        from generate_case import generate_case  # local import: generate_case imports this module
+
+        print("Generating a new patient...")
+        case, path = generate_case(client)
+        print(f"Saved to {path.relative_to(ROOT)} (replay it with: python patient.py {path.relative_to(ROOT)})")
+    elif args:
+        case = json.loads(Path(args[0]).read_text())
+    else:
+        case = random_real_case()
+    if len(args) > 1:
+        persona = json.loads(Path(args[1]).read_text())
+    else:
+        persona = case.get("persona") or json.loads((ROOT / "personas/downplayer.json").read_text())
+
     model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
     messages = [{"role": "system", "content": build_system_prompt(case, persona)}]
     session_id = new_session_id()

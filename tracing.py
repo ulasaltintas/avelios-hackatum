@@ -11,6 +11,7 @@ Run `python tracing.py` for a spend / latency summary.
 """
 import json
 import sys
+import threading
 import time
 import uuid
 from datetime import datetime, timezone
@@ -101,10 +102,13 @@ def traced_chat(client, *, model, messages, session_id=None, tags=None, on_token
         })
 
 
+_write_lock = threading.Lock()  # parallel calls (e.g. extract_cases --workers) must not interleave lines
+
+
 def _write(record: dict):
     try:
         LOG_PATH.parent.mkdir(exist_ok=True)
-        with LOG_PATH.open("a", encoding="utf-8") as f:
+        with _write_lock, LOG_PATH.open("a", encoding="utf-8") as f:
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
     except OSError as e:  # never let logging break the conversation
         print(f"[tracing] could not write trace: {e}", file=sys.stderr)

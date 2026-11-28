@@ -5,4 +5,8 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  server: {
+    // Python patient API (server.py). Keeps the OpenAI key on the server.
+    proxy: { '/api': 'http://localhost:8000' },
+  },
 })
