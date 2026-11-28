@@ -141,6 +141,22 @@ ELEVENLABS_NEUTRAL_VOICE = "SAz9YHcvj6GT2YYXdXww"  # River: gender unknown
 # Audio tags are free text; for some sounds a fuller wording is performed more reliably (tested: plain
 # "groans" often comes out as a sigh, "groans in pain" as a groan).
 ELEVENLABS_TAGS = {"groans": "groans in pain", "panting": "breathing heavily"}
+# The reply's emotion as an audio tag before the words, so the voice itself changes (ElevenLabs has no
+# per-line instructions like OpenAI's). Neutral gets no tag. Only these fixed words are ever sent as a tag:
+# the free-text delivery could be read aloud.
+ELEVENLABS_EMOTION_TAGS = {
+    "anxious": "nervously", "worried": "worried", "in_pain": "in pain", "tired": "tired",
+    "embarrassed": "embarrassed", "irritated": "annoyed", "sad": "sad", "relieved": "relieved",
+    "amused": "amused",
+}
+
+
+def elevenlabs_text(text: str, emotion: str = "", sound: str = "") -> str:
+    """The words with their audio tags: the sound first, then the emotion ("[coughs] [nervously] Yes...")."""
+    tags = [ELEVENLABS_TAGS.get(sound, sound)] if sound else []
+    if emotion in ELEVENLABS_EMOTION_TAGS:
+        tags.append(ELEVENLABS_EMOTION_TAGS[emotion])
+    return "".join(f"[{tag}] " for tag in tags) + text
 
 
 def age_group(case: dict) -> str:
@@ -172,11 +188,10 @@ class ElevenLabsVoice:
                 "cost_usd": 0.0}  # billed by audio length; not estimated (see config.py)
 
     def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "", sound: str = "") -> dict:
-        """sound (e.g. "coughs") is performed before the words, as an ElevenLabs audio tag."""
+        """sound (e.g. "coughs") and the emotion are performed before the words, as ElevenLabs audio tags."""
         started = time.perf_counter()
         model = self.settings.elevenlabs_tts_model
-        tagged = f"[{ELEVENLABS_TAGS.get(sound, sound)}] {text}" if sound else text
-        audio = self.client.speech(tagged, model, pick_elevenlabs_voice(case))
+        audio = self.client.speech(elevenlabs_text(text, emotion, sound), model, pick_elevenlabs_voice(case))
         return {"audio": audio, "mime": "audio/mpeg", "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": elevenlabs_tts_cost(model, text)}
 
