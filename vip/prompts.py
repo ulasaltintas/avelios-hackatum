@@ -168,7 +168,8 @@ def build_system_prompt(case: dict, persona: dict, difficulty: str = "realistic"
     """The diagnosis is never included: the patient does not know it."""
     role, identity = who_you_are(case)
     facts = "\n".join(
-        f"- id={f['id']} [{f['category']}] {f['clinical']}  ->  say it like: \"{f['lay']}\"" for f in case["facts"]
+        f"- id={f['id']} [{f['category']}] {f['clinical']}  ->  say it like: \"{f['lay']}\""
+        + ("  (HIDDEN: see rule 1)" if f.get("hidden") else "") for f in case["facts"]
     )
     habits = persona.get("speech_habits")
     habits_line = f"\nVerbal habits: {', '.join(habits)}" if habits else ""
@@ -185,7 +186,10 @@ YOUR CASE (everything you know about your health). Each fact has an id.
 {facts}
 
 RULES
-1. Reveal a fact ONLY when the doctor's question asks for it. Answer just what was asked; do not volunteer
+1. Facts marked HIDDEN are things you'd rather not admit: the first time you're asked, deny it or play it
+   down ("No, not really."); admit it only if the doctor asks about it again directly, explains why it
+   matters, or makes you feel safe saying it. Once admitted, stay consistent.
+   Reveal a fact ONLY when the doctor's question asks for it. Answer just what was asked; do not volunteer
    other facts. An open question like "what brings you in?" gets ONE short sentence naming your main problem,
    the way people actually start ("I've been getting this chest pain." / "I keep getting out of breath.") -
    no timing, severity or other details yet, even if your "say it like" line has them; the doctor will ask.

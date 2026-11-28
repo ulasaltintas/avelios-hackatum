@@ -1,0 +1,184 @@
+{
+  "case_id": "T76823A",
+  "source": "teacher",
+  "teacher_prompt": "54 year old male with severe chest pain extreme cough and nausea and also numbness around leg. mEDİCAL HİSTORY OF ASTHMA AND NO SMOKİNG. Family history is clean",
+  "speaker": "patient",
+  "diagnosis": "acute coronary syndrome",
+  "specialty": "cardiovascular",
+  "patient": {
+    "name": "Jack Tre",
+    "age": 54,
+    "gender": "male",
+    "occupation": "not provided",
+    "height_cm": 184,
+    "weight_kg": 95,
+    "handedness": "right"
+  },
+  "facts": [
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "severe chest pain",
+      "lay": "I've been having this severe chest pain that feels really intense and scary.",
+      "importance": "key"
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "extreme cough",
+      "lay": "I can't stop coughing, it's extreme and makes it hard to breathe sometimes.",
+      "importance": "key"
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "nausea",
+      "lay": "I feel really nauseous, like I might throw up.",
+      "importance": "key"
+    },
+    {
+      "id": "numbness_leg",
+      "category": "presenting complaint",
+      "clinical": "numbness around leg",
+      "lay": "There's also this numbness around my leg that worries me.",
+      "importance": "key"
+    },
+    {
+      "id": "onset",
+      "category": "presenting complaint",
+      "clinical": "Chest pain started three days ago, on and off since",
+      "lay": "It started about three days ago, and it's been coming and going since.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "site",
+      "category": "presenting complaint",
+      "clinical": "site of chest pain",
+      "lay": "The pain is mostly in the center of my chest.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "character",
+      "category": "presenting complaint",
+      "clinical": "character of chest pain",
+      "lay": "It feels like a heavy pressure, almost like something is squeezing my chest.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "radiation",
+      "category": "presenting complaint",
+      "clinical": "radiation of chest pain",
+      "lay": "Sometimes the pain radiates to my left arm and jaw.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "timing",
+      "category": "presenting complaint",
+      "clinical": "Episodes last 10-20 minutes, brought on by exertion, ease with rest",
+      "lay": "It comes on when I'm walking or doing something, lasts maybe ten, twenty minutes, then it eases when I sit down.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "relieving_factors",
+      "category": "presenting complaint",
+      "clinical": "what makes it better",
+      "lay": "I haven't found anything that makes it better, it just seems to stay the same.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "aggravating_factors",
+      "category": "presenting complaint",
+      "clinical": "what makes it worse",
+      "lay": "It gets worse when I try to take deep breaths or cough.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "severity",
+      "category": "presenting complaint",
+      "clinical": "Severity 6/10 at worst",
+      "lay": "When it's bad, maybe a six out of ten.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "medical history of asthma",
+      "lay": "I have a history of asthma, but I haven't had any serious issues recently.",
+      "importance": "supporting"
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "no smoking",
+      "lay": "I don't smoke at all, never have.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "family history is clean",
+      "lay": "There's no significant family history of heart disease or other major illnesses.",
+      "importance": "supporting"
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "current medications",
+      "lay": "I'm not on any regular medications right now, just using an inhaler for my asthma occasionally.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "no known allergies",
+      "lay": "I don't have any known allergies that I’m aware of.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "ideas_concerns_expectations",
+      "category": "ideas, concerns, expectations",
+      "clinical": "patient's ideas and concerns",
+      "lay": "I'm really scared that this could be something serious, like a heart attack. I just want to know what's wrong and how to fix it.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and children (default: not covered in the source).",
+      "lay": "I live with my partner and the kids.",
+      "importance": "supporting",
+      "generated": true
+    }
+  ],
+  "opening_line": "Hello, doctor.",
+  "personality": "anxious",
+  "generated": {
+    "history": [
+      "alcohol",
+      "living"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  }
+}

@@ -1,10 +1,24 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Onboarding from './onboarding/Onboarding'
-import { loadPreferences, savePreferences, type Preferences } from './onboarding/options'
+import { DEFAULT_PREFERENCES, loadPreferences, savePreferences, type Preferences } from './onboarding/options'
 import PatientSession from './session/PatientSession'
+import { linkedCase } from './session/api'
+import TeacherPage from './teacher/TeacherPage'
 
 export default function App() {
-  const [prefs, setPrefs] = useState<Preferences | null>(null)
+  // A teacher's share link (?case=ID) goes straight to that patient; #teacher opens the Patient Constructor.
+  const [prefs, setPrefs] = useState<Preferences | null>(() =>
+    linkedCase() ? (loadPreferences() ?? DEFAULT_PREFERENCES) : null,
+  )
+  const [teacher, setTeacher] = useState(() => window.location.hash === '#teacher')
+
+  useEffect(() => {
+    const onHash = () => setTeacher(window.location.hash === '#teacher')
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  if (teacher) return <TeacherPage />
 
   if (!prefs) {
     return (

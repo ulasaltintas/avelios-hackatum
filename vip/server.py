@@ -14,6 +14,7 @@ import random
 import sys
 import threading
 import time
+import uuid
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from http import HTTPStatus
@@ -32,6 +33,8 @@ from .openai_api import OpenAIClient, OpenAIError, trace_context
 from .patient import DOCTOR_QUESTIONS, PatientSession, make_brain
 from .prompts import EMOTIONS
 from .hints import HINT_LIMIT, limit_message, next_hint
+from . import teacher as constructor
+from .cases import normalize_dataset_case
 from .streaming import first_sentence, partial_field
 from .voice import Voice
 
@@ -88,6 +91,7 @@ class App:
         self.lock = threading.Lock()
         self.rng = random.Random()
         self.served: dict[str, int] = {}   # age groups and areas handed out so far (balanced picking)
+        self.teacher_drafts: dict[str, dict] = {}  # Patient Constructor drafts awaiting approval
         self.seen: set[str] = set()        # patients already shown: every case comes once before any repeats
         self.turn_pool = ThreadPoolExecutor(max_workers=8)   # streamed turns: thinking + voice pieces
 
@@ -253,8 +257,12 @@ class App:
         if persona_id == "random":
             persona_id = self.rng.choice(sorted(self.personas))
         persona = self.personas.get(persona_id)
-        if body.get("case_id"):  # a fixed, bundled case (used by tests and replay)
-            case = self.cases.get(body["case_id"])
+        if body.get("case_id"):  # a fixed case: bundled (tests, replay) or any dataset / teacher case (share links)
+            case = self.cases.get(body["case_id"]) or self.dataset_cases.get(body["case_id"])
+            if case and case.get("personality") in self.personas and not body.get("persona_id"):
+                persona = self.personas[case["personality"]]  # the teacher's choice for this patient
+            if case and case.get("difficulty") in DIFFICULTY and not body.get("difficulty"):
+                difficulty = case["difficulty"]
         elif isinstance(body.get("specialties"), list) and body.get("source") == "generate":
             # the React app's "Generate patient": a brand-new patient in one of the chosen areas (10-30 s)
             areas = [SPECIALTY_MAP.get(str(x), str(x)) for x in body["specialties"]]
@@ -483,6 +491,49 @@ class App:
         {"id": "feedback", "label": "Writing your teacher's feedback"},
     ]
 
+    # -- Patient Constructor (teachers) ------------------------------------
+    def teacher_draft(self, body: dict) -> dict:
+        """A case from the teacher's description, or the last draft revised with the requested changes."""
+        if self.client is None:
+            raise ApiError("Creating patients needs an OpenAI API key (mock mode can't write cases).")
+        prompt = str(body.get("prompt") or "").strip()
+        if not 10 <= len(prompt) <= 4000:
+            raise ApiError("Describe the patient in a few words (10 to 4000 characters).")
+        form = {k: body.get(k) for k in ("name", "age", "gender", "personality", "difficulty")}
+        if form.get("personality") and form["personality"] not in self.personas:
+            raise ApiError("Unknown personality.")
+        if form.get("difficulty") and form["difficulty"] not in DIFFICULTY:
+            raise ApiError("Unknown difficulty.")
+        with self.lock:
+            drafts = self.teacher_drafts
+            previous = drafts.get(body.get("draft_id")) if body.get("changes") else None
+        with trace_context(None, app="vip", step="teacher_draft"):
+            case, found, cost = constructor.draft(self.client, self.settings.gen_model, prompt, form, previous,
+                                                  str(body.get("changes") or ""))
+        draft_id = body.get("draft_id") if previous else uuid.uuid4().hex
+        with self.lock:
+            drafts[draft_id] = case
+        return {"draft_id": draft_id, "case": case, "checks": found, "cost_usd": round(cost, 5)}
+
+    def teacher_publish(self, body: dict) -> dict:
+        """Publish an approved draft: saved to cases/teacher/ and available to students at once."""
+        with self.lock:
+            case = self.teacher_drafts.get(body.get("draft_id"))
+        if not case:
+            raise ApiError("Unknown draft. Create the patient again.", 404)
+        case_id = constructor.publish(case)
+        ready = normalize_dataset_case(json.loads(json.dumps(case)), "teacher")
+        with self.lock:
+            self.dataset_cases[case_id] = ready
+        return {"case_id": case_id, "link": f"/?case={case_id}"}
+
+    def teacher_cases(self) -> dict:
+        found = [c for c in self.dataset_cases.values() if c.get("_dataset") == "teacher"]
+        return {"cases": [{"case_id": c["case_id"], "name": c["patient"]["name"], "age": c["patient"]["age"],
+                           "gender": c["patient"]["gender"], "diagnosis": c.get("diagnosis"),
+                           "personality": c.get("personality"), "link": f"/?case={c['case_id']}"}
+                          for c in sorted(found, key=lambda c: c["case_id"])]}
+
     def hint(self, body: dict) -> dict:
         """A nudge for a stuck student (vip/hints.py, free). After HINT_LIMIT, a warning with what they missed,
         how to approach the history, and the condition to study."""
@@ -616,7 +667,8 @@ class App:
 
 class Handler(BaseHTTPRequestHandler):
     app: App = None  # set in serve()
-    routes_post = {"/api/session": "create_session", "/api/turn": "turn", "/api/end": "end", "/api/hint": "hint"}
+    routes_post = {"/api/session": "create_session", "/api/turn": "turn", "/api/end": "end", "/api/hint": "hint",
+                   "/api/teacher/draft": "teacher_draft", "/api/teacher/publish": "teacher_publish"}
 
     def log_message(self, fmt, *args):  # quieter console
         if "/api/" in (args[0] if args else ""):
@@ -652,6 +704,8 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(200, self.app.status())
         if path == "/api/cases":
             return self._json(200, self.app.list_cases())
+        if path == "/api/teacher/cases":
+            return self._json(200, self.app.teacher_cases())
         if path == "/api/identity":  # the next patient's name, age and sex: code only, costs nothing
             specialty = parse_qs(urlsplit(self.path).query).get("specialty", ["any"])[0]
             return self._json(200, self.app.identity(specialty if specialty in SPECIALTIES else "any"))

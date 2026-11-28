@@ -163,6 +163,9 @@ INSTRUCTIONS = "\n".join([
     "- Each filled slot holds exactly ONE piece of information (only negatives_* group 2-4 related negatives).",
     "- Slots marked REQUIRED must be filled. Fill the others whenever they apply to this condition; use null "
     "only if a slot truly does not apply (e.g. radiation for a cough). Aim for 22-30 filled slots.",
+    "- SETTING: an ordinary GP or outpatient consultation; the patient came in themselves and can talk calmly.",
+    "  Timings and severity must be ordinary and lifelike (symptoms over days to weeks, or since this morning but",
+    "  eased; moderate severity, usually 4-7/10), never an ongoing emergency (crushing pain that began an hour ago).",
     "- A typical, textbook-consistent presentation for an exam, plus 1-2 realistic personal details. Every slot",
     "  must fit the condition and each other: no contradictions (if a negative rules a symptom out, no other slot",
     "  may contain it), no red-flag features unless typical of this condition, nothing pointing to another diagnosis.",

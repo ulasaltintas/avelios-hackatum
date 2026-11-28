@@ -103,7 +103,20 @@ export async function getStatus(): Promise<Status> {
 }
 
 /** A patient from a real recorded interview, or (generate) a brand-new one written for you in 10-30 s. */
+// A teacher's share link (?case=ID): the first patient of this visit is that case, then normal practice.
+let pendingCase: string | null = new URLSearchParams(window.location.search).get('case')
+
+export function linkedCase(): string | null {
+  return pendingCase
+}
+
 export function createSession(prefs: Preferences, generate = false): Promise<SessionInfo> {
+  if (pendingCase && !generate) {
+    const case_id = pendingCase
+    pendingCase = null
+    window.history.replaceState(null, '', window.location.pathname) // "New patient" is a normal one again
+    return post('/api/session', { ...prefs, case_id, personalities: undefined })
+  }
   return post('/api/session', generate ? { ...prefs, source: 'generate' } : prefs)
 }
 

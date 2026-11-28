@@ -27,7 +27,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CASE_DIRS = ["fareez", "primock57", "agentclinic"]
+CASE_DIRS = ["fareez", "primock57", "agentclinic", "teacher"]
 
 # Typical age range (years) by diagnosis keyword, used when no similar case has an age.
 TYPICAL_AGE = [
