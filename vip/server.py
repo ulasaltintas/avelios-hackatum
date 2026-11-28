@@ -11,6 +11,7 @@ import json
 import mimetypes
 import queue
 import random
+import sys
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -49,6 +50,19 @@ def _traced(session: PatientSession):
                          difficulty=session.difficulty)
 
 
+def complete_profile(case: dict) -> None:
+    """Give a generated patient the same fields as the real-interview cases (height, weight, handedness, every
+    history area...) with scripts/fill_missing.py's rules. Never fatal: the patient works without it."""
+    try:
+        scripts = str(ROOT / "scripts")
+        if scripts not in sys.path:
+            sys.path.insert(0, scripts)
+        from fill_missing import fill_case  # noqa: PLC0415 - a script module, loaded on first use
+        fill_case(case, {})
+    except Exception as err:  # noqa: BLE001
+        print(f"[generate] could not complete the profile: {_msg(err)}", file=sys.stderr)
+
+
 def _msg(err: BaseException) -> str:
     return str(err) or type(err).__name__
 
@@ -71,6 +85,8 @@ class App:
         self.sessions: dict[str, PatientSession] = {}
         self.lock = threading.Lock()
         self.rng = random.Random()
+        self.served: dict[str, int] = {}   # age groups and areas handed out so far (balanced picking)
+        self.seen: set[str] = set()        # patients already shown: every case comes once before any repeats
         self.turn_pool = ThreadPoolExecutor(max_workers=8)   # streamed turns: thinking + voice pieces
 
     # -- patient generation ----------------------------------------------
@@ -97,6 +113,7 @@ class App:
             raise
         except Exception as err:  # noqa: BLE001
             raise OpenAIError(f"Could not create a patient: {_msg(err)}") from None
+        complete_profile(case)
         PATIENT_DIR.mkdir(parents=True, exist_ok=True)
         (PATIENT_DIR / f"{case['case_id']}.json").write_text(
             json.dumps(case, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -159,11 +176,43 @@ class App:
                 "specialties": [{"id": "any", "label": "Surprise me"}]
                 + [{"id": k, "label": v} for k, v in SPECIALTIES.items()]}
 
+    # Share of patients per age group: adults (16+) about 70%, children about 30%.
+    AGE_SHARE = {"child": 0.30, "adult": 0.45, "older": 0.25}
+
+    @staticmethod
+    def age_group(case: dict) -> str:
+        age = age_years(case["patient"].get("age_text") or case["patient"].get("age"))
+        return "child" if age is not None and age < 16 else "older" if age is not None and age >= 65 else "adult"
+
+    def pick_balanced(self, pool: list[dict]) -> dict:
+        """Not plain random (the data is mostly respiratory): the age group furthest below its share in AGE_SHARE
+        (children 30%, adults 16-64 45%, 65+ 25%), then the area served least within it, then a case not among
+        the ones already shown (all cases in the chosen areas come once before any repeats). Chosen areas still
+        decide what is in the pool; this only spreads the picks evenly across it."""
+        with self.lock:
+            fresh = [c for c in pool if c["case_id"] not in self.seen]
+            if not fresh:  # every case in these areas has been shown: start the round again
+                self.seen -= {c["case_id"] for c in pool}
+                fresh = pool
+            groups = {self.age_group(c) for c in fresh}
+            total = sum(self.served.get(g, 0) for g in self.AGE_SHARE) + 1
+            share = {g: self.AGE_SHARE[g] for g in groups}
+            norm = sum(share.values())
+            group = max(sorted(groups), key=lambda g: (share[g] / norm * total - self.served.get(g, 0), self.rng.random()))
+            in_group = [c for c in fresh if self.age_group(c) == group]
+            areas = {c.get("specialty") or "other" for c in in_group}
+            area = min(sorted(areas), key=lambda a: (self.served.get("area:" + a, 0), self.rng.random()))
+            case = self.rng.choice([c for c in in_group if (c.get("specialty") or "other") == area])
+            self.served[group] = self.served.get(group, 0) + 1
+            self.served["area:" + area] = self.served.get("area:" + area, 0) + 1
+            self.seen.add(case["case_id"])
+            return case
+
     def real_case(self, specialty: str) -> tuple[dict | None, str | None]:
         """A random real-interview case for this area (instant). Returns (case, note for the student)."""
         pool = [c for c in self.dataset_cases.values() if specialty == "any" or c.get("specialty") == specialty]
         if pool:
-            return self.rng.choice(pool), None
+            return self.pick_balanced(pool), None
         if not self.dataset_cases:
             return None, None
         note = f"No real interviews for {SPECIALTIES.get(specialty, specialty)} yet, so here is one from another area."
@@ -184,7 +233,7 @@ class App:
 
         pool = [c for c in self.dataset_cases.values() if not areas or fits(c)]
         if pool:
-            return self.rng.choice(pool), None
+            return self.pick_balanced(pool), None
         if not self.dataset_cases:
             return None, None
         return (self.rng.choice(list(self.dataset_cases.values())),
@@ -204,6 +253,11 @@ class App:
         persona = self.personas.get(persona_id)
         if body.get("case_id"):  # a fixed, bundled case (used by tests and replay)
             case = self.cases.get(body["case_id"])
+        elif isinstance(body.get("specialties"), list) and body.get("source") == "generate":
+            # the React app's "Generate patient": a brand-new patient in one of the chosen areas (10-30 s)
+            areas = [SPECIALTY_MAP.get(str(x), str(x)) for x in body["specialties"]]
+            areas = [a for a in areas if a in SPECIALTIES] or ["any"]
+            case = self.new_patient(self.rng.choice(areas), None)
         elif isinstance(body.get("specialties"), list):  # the React onboarding: several areas, real interviews
             case, note = self.real_case_for([str(x) for x in body["specialties"]])
             if case is None:
@@ -645,7 +699,7 @@ def make_server(settings: Settings, port: int | None = None) -> ThreadingHTTPSer
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="VIP virtual patient server")
+    parser = argparse.ArgumentParser(description="Anamnesis virtual patient server")
     parser.add_argument("--port", type=int)
     parser.add_argument("--mock", action="store_true", help="ignore the API key and run offline")
     args = parser.parse_args()
@@ -655,7 +709,7 @@ def main() -> None:
     server = make_server(settings, args.port)
     host, port = server.server_address[:2]
     mode = "MOCK (offline, no API key used)" if settings.mock else f"OpenAI ({settings.chat_model})"
-    print(f"VIP virtual patient running at http://{host}:{port}  [{mode}]  Ctrl+C to stop")
+    print(f"Anamnesis virtual patient running at http://{host}:{port}  [{mode}]  Ctrl+C to stop")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

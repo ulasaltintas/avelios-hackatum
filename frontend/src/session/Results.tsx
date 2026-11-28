@@ -120,6 +120,11 @@ export default function ResultsView({
               <p className="mt-2 text-sm text-white/50">Key facts haven't been defined for this case yet, so the history isn't scored.</p>
             )}
           </section>
+
+          <p className="px-1 text-xs leading-relaxed text-white/45">
+            Practice feedback written by an AI, not a formal assessment of clinical skills. The patient was simulated
+            and may contain errors.
+          </p>
         </main>
       </div>
     </div>

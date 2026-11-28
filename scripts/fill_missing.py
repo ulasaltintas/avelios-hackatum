@@ -162,12 +162,36 @@ NAMES = {
     "female": ["Olivia", "Sophie", "Hannah", "Chloe", "Grace", "Megan", "Laura", "Rachel", "Amira", "Priya",
                "Fatima", "Zeynep", "Elif", "Anna", "Maria", "Sofia", "Lucy", "Charlotte", "Emma", "Jasmine",
                "Aisha", "Mei", "Yuki", "Ines", "Leah", "Natalie", "Rebecca", "Claire", "Helen", "Margaret",
-               "Susan", "Linda", "Patricia", "Joanne", "Nicole", "Kate", "Ruth", "Ayesha", "Chiara", "Freya"],
+               "Susan", "Linda", "Patricia", "Joanne", "Nicole", "Kate", "Ruth", "Ayesha", "Chiara", "Freya",
+               "Amelia", "Isla", "Ava", "Mia", "Poppy", "Ella", "Evie", "Ruby", "Daisy", "Lily", "Holly", "Abigail",
+               "Bethany", "Caitlin", "Danielle", "Eleanor", "Fiona", "Georgia", "Harriet", "Imogen", "Jade", "Kirsty",
+               "Lauren", "Molly", "Naomi", "Orla", "Phoebe", "Rosie", "Siobhan", "Tara", "Victoria", "Zoe",
+               "Alicia", "Bianca", "Camila", "Dana", "Esra", "Hana", "Ingrid", "Jana", "Keisha", "Leila", "Maya",
+               "Nadia", "Oksana", "Paula", "Rania", "Samira", "Teresa", "Ursula", "Valentina", "Wendy", "Yasmin",
+               "Agnieszka", "Beatriz", "Carmen", "Deborah", "Eileen", "Gillian", "Janet", "Maureen", "Pauline",
+               "Sandra", "Barbara", "Carol", "Dorothy", "Irene", "Jean", "Sheila", "Valerie"],
     "male": ["Oliver", "Thomas", "Daniel", "Michael", "James", "Ryan", "Adam", "Samuel", "Omar", "Arjun",
              "Mehmet", "Emre", "Lukas", "Mateo", "Ahmed", "Kwame", "David", "Robert", "Peter", "George",
              "Hassan", "Wei", "Kenji", "Marco", "Noah", "Ethan", "Ben", "Chris", "Paul", "Richard",
-             "Steven", "Andrew", "Mark", "Gareth", "Patrick", "Ravi", "Tariq", "Ivan", "Nikos", "Callum"],
+             "Steven", "Andrew", "Mark", "Gareth", "Patrick", "Ravi", "Tariq", "Ivan", "Nikos", "Callum",
+             "Harry", "Jack", "Charlie", "Leo", "Alfie", "Freddie", "Archie", "Joshua", "Liam", "Mason", "Dylan",
+             "Aaron", "Bradley", "Connor", "Declan", "Elliot", "Finn", "Grant", "Hugo", "Isaac", "Jamie", "Kieran",
+             "Lewis", "Matthew", "Nathan", "Owen", "Rhys", "Sean", "Toby", "Victor", "William", "Zach",
+             "Ali", "Bilal", "Carlos", "Dmitri", "Emeka", "Farid", "Giorgos", "Hamza", "Ibrahim", "Javier", "Karim",
+             "Luca", "Mustafa", "Nikolai", "Pavel", "Rashid", "Sanjay", "Tomasz", "Yusuf", "Anthony", "Brian",
+             "Colin", "Dennis", "Edward", "Frank", "Gordon", "Henry", "Keith", "Malcolm", "Neil", "Raymond",
+             "Stuart", "Trevor", "Walter", "Arthur", "Derek", "Kenneth"],
 }
+SURNAMES = ["Smith", "Jones", "Taylor", "Brown", "Williams", "Wilson", "Johnson", "Davies", "Patel", "Robinson",
+            "Wright", "Thompson", "Evans", "Walker", "White", "Roberts", "Green", "Hall", "Wood", "Jackson",
+            "Clarke", "Hughes", "Edwards", "Turner", "Hill", "Moore", "Cooper", "Ward", "Morris", "King",
+            "Watson", "Harrison", "Morgan", "Baker", "Young", "Allen", "Bennett", "Carter", "Mitchell", "Kelly",
+            "Murphy", "O'Brien", "Walsh", "Byrne", "Campbell", "Stewart", "Macdonald", "Reid", "Fraser", "Grant",
+            "Khan", "Ahmed", "Ali", "Hussain", "Shah", "Singh", "Kaur", "Gupta", "Sharma", "Begum",
+            "Okafor", "Mensah", "Adeyemi", "Nwosu", "Boateng", "Chen", "Wang", "Li", "Nguyen", "Kim",
+            "Tanaka", "Sato", "Fischer", "Schmidt", "Weber", "Becker", "Novak", "Kowalski", "Nowak", "Horvat",
+            "Rossi", "Russo", "Bianchi", "Garcia", "Martinez", "Lopez", "Silva", "Santos", "Pereira", "Costa",
+            "Yilmaz", "Kaya", "Demir", "Celik", "Papadopoulos", "Ivanova", "Petrov", "Haddad", "Mansour", "Cohen"]
 
 _MISSING = {"", "null", "none", "unknown", "n/a", "not stated", "not mentioned"}
 FEMALE_CLUES = re.compile(r"\b(pregnan\w*|period|periods|menstrua\w*|hysterectomy|miscarriage|my husband|"
@@ -215,9 +239,9 @@ def pick_name(case, rng):
         return None  # can't check without the source: keep a real-looking name
     gender = "female" if str(case["patient"].get("gender", "")).lower().startswith("f") else "male"
     other = NAMES["male" if gender == "female" else "female"]
-    if real and name not in other and re.search(rf"\b{re.escape(name)}\b", text, re.IGNORECASE):
+    if real and name.split(" ")[0] not in other and re.search(rf"\b{re.escape(name)}\b", text, re.IGNORECASE):
         return None  # said in the source and fits: a real name (a name of the other gender is someone else's)
-    return rng.choice([n for n in NAMES[gender] if n != name])
+    return f"{rng.choice([n for n in NAMES[gender] if n != name])} {rng.choice(SURNAMES)}"
 
 
 def _replace_name(case, old, new):
@@ -254,6 +278,15 @@ def tidy(case):
     gender = str(p.get("gender") or "").strip().lower()
     if gender in GENDER_WORDS and p.get("gender") != GENDER_WORDS[gender]:
         p["gender"] = GENDER_WORDS[gender]
+    if str(case.get("speaker", "patient")).strip().lower() == "patient":  # "my wife" / "my husband"
+        own = " ".join(f["lay"] for f in case["facts"] if not f.get("generated"))
+        wife, husband = re.search(r"\bmy wife\b", own, re.I), re.search(r"\bmy husband\b", own, re.I)
+        if wife and not husband and p.get("gender") == "female" and not FEMALE_CLUES.search(own.lower()):
+            p["gender"] = "male"
+            p.pop("height_cm", None); p.pop("weight_kg", None)  # re-picked for the right gender
+        elif husband and not wife and p.get("gender") == "male" and not MALE_CLUES.search(own.lower()):
+            p["gender"] = "female"
+            p.pop("height_cm", None); p.pop("weight_kg", None)
     if NEWBORN.match(str(p.get("age") or "")):
         p["age"] = "2 weeks"
     lay = " ".join(f["lay"] for f in case["facts"] if f["category"] != "family history")
@@ -479,6 +512,28 @@ def _age_months(p):
     return (n or 0) * 12
 
 
+def body_from_text(text):
+    """A weight or height the case states ("I weigh about 130 pounds", "5 foot 6"), in kg / cm."""
+    out = {}
+    m = re.search(r"\bweigh(?:s|ing)?\s+(?:about |around |approximately |roughly )?(\d+(?:\.\d+)?)\s*(kg|kilo\w*|pounds|lbs?|stone)", text, re.I) \
+        or re.search(r"\bweight (?:is|of) (?:about |around |approximately )?(\d+(?:\.\d+)?)\s*(kg|kilo\w*|pounds|lbs?|stone)", text, re.I)
+    if m:
+        n, unit = float(m.group(1)), m.group(2).lower()
+        kg = n if unit.startswith("k") else n * 0.4536 if unit.startswith(("p", "l")) else n * 6.35
+        if 30 <= kg <= 250:
+            out["weight_kg"] = round(kg)
+    for sentence in re.split(r"[.!?]", text):
+        if not re.search(r"\btall\b|\bheight\b", sentence, re.I):
+            continue  # a height only counts when the sentence is about height ("my right foot" is not)
+        ft = re.search(r"(\d)\s*(?:foot|feet|ft|')\s*(\d{1,2})?", sentence, re.I)
+        cm = re.search(r"(\d{3})\s*(?:cm|centimet)", sentence, re.I)
+        value = int(cm.group(1)) if cm else round(int(ft.group(1)) * 30.48 + int(ft.group(2) or 0) * 2.54) if ft else None
+        if value and 140 <= value <= 210:
+            out["height_cm"] = value
+            break
+    return out
+
+
 def pick_body(case, rng):
     """Height (cm), weight (kg) and handedness that fit gender, age and the condition."""
     p = case["patient"]
@@ -499,11 +554,32 @@ def pick_body(case, rng):
             height -= rng.randint(2, 4)
         height = max(145 if female else 155, min(185 if female else 200, height))
         dx = str(case.get("diagnosis") or "")
-        lay = " ".join(f"{f['clinical']}" for f in case["facts"] if not f.get("generated"))
-        losing = re.search(r"weight loss|lost (some |a lot of )?weight|losing weight", lay, re.I) and \
-            not re.search(r"no (unintentional )?weight loss|denies weight loss", lay, re.I)
-        if UNDERWEIGHT_DX.search(dx) or losing:
-            bmi = rng.uniform(18.0, 21.5)
+        own = " ".join(f"{f['clinical']} {f['lay']}" for f in case["facts"]  # what the case says about THIS person
+                       if not f.get("generated") and f["category"] != "family history"
+                       and not re.search(r"birth weight|born|at birth", f["clinical"], re.I))
+        stated = body_from_text(own)
+        if stated.get("height_cm"):
+            height = stated["height_cm"]
+        losing = re.search(r"weight loss|lost (about |around |some |a lot of |\d+ ?\w+ (of )?)?weight|losing weight|"
+                           r"\blost \d", own, re.I) and not re.search(r"no (recent |unintentional )?weight loss|denies weight loss", own, re.I)
+        gaining = re.search(r"weight gain|gained (about |some )?(weight|\d)|put on (some |probably )?weight", own, re.I) \
+            and not re.search(r"no (recent )?weight gain", own, re.I)
+        if stated.get("weight_kg"):
+            bmi = stated["weight_kg"] / (height / 100) ** 2
+        elif re.search(r"morbid(ly)? obes|class (3|iii) obes|severe obes", own, re.I):
+            bmi = rng.uniform(40.0, 45.0)
+        elif re.search(r"class (2|ii) obes", own, re.I):
+            bmi = rng.uniform(35.0, 39.5)
+        elif re.search(r"\bobes(e|ity)\b", own, re.I) and not re.search(r"\b(not|no) obes", own, re.I):
+            bmi = rng.uniform(30.5, 36.0)
+        elif re.search(r"overweight|high bmi|heavy\b|carrying (a bit of |some )?(extra )?weight", own, re.I):
+            bmi = rng.uniform(26.5, 29.8)
+        elif re.search(r"underweight|\bthin\b|skinny|malnourish|cachex", own, re.I):
+            bmi = rng.uniform(16.5, 18.4)
+        elif gaining:
+            bmi = rng.uniform(25.0, 30.0)
+        elif UNDERWEIGHT_DX.search(dx) or losing:
+            bmi = rng.uniform(18.5, 21.5)
         elif OVERWEIGHT_DX.search(dx):
             bmi = rng.uniform(27.5, 34.0)
         else:
@@ -511,6 +587,10 @@ def pick_body(case, rng):
     weight = round(bmi * (height / 100) ** 2, 1 if age < 16 else None)
     weight = int(weight) if age >= 16 else weight
     hand = "not yet clear" if age < 4 else "left" if rng.random() < 0.1 else "right"
+    if age >= 4 and re.search(r"left[- ]handed", " ".join(f["lay"] + " " + f["clinical"] for f in case["facts"]), re.I):
+        hand = "left"
+    elif age >= 4 and re.search(r"right[- ]handed", " ".join(f["lay"] + " " + f["clinical"] for f in case["facts"]), re.I):
+        hand = "right"
     return {"height_cm": int(height), "weight_kg": weight, "handedness": hand}
 
 
@@ -687,6 +767,29 @@ def fill_child_history(case, rng):
     return filled
 
 
+LONG_TERM = re.compile(r"\b(diabet\w*|hypertension|high blood pressure|high cholesterol|asthma|copd|epilep\w*|"
+                       r"heart failure|angina|atrial fibrillation|hypothyroid\w*|arthritis|kidney disease|cancer)\b", re.I)
+
+
+def soften_defaults(case):
+    """'Always healthy' / 'no regular medication' added by us must not deny an illness the case mentions anywhere:
+    then they say 'nothing else, apart from what I've mentioned'."""
+    if is_child(case):
+        return
+    positive = " ".join(f["clinical"] for f in case["facts"] if not f.get("generated")
+                        and f["category"] not in ("family history", "negatives")
+                        and not re.match(r"\s*(no|not|never|denies|nil|none|without)\b", f["clinical"], re.I))
+    if not LONG_TERM.search(positive):
+        return
+    for f in case["facts"]:
+        if f.get("id") == "pmh_none_known":
+            f["clinical"] = "No other significant past medical history (default: not covered in the source)."
+            f["lay"] = "Nothing else major, apart from what I've mentioned."
+        if f.get("id") == "regular_medication" and f["clinical"].startswith("No regular"):
+            f["clinical"] = "No other regular medication besides any mentioned (added: not covered in the source)."
+            f["lay"] = "Nothing else regularly, apart from what I've said."
+
+
 def fill_case(case, ages_by_dx=None):
     """Fill missing age / occupation / allergies in place. Returns the list of fields filled."""
     tidy(case)
@@ -698,7 +801,7 @@ def fill_case(case, ages_by_dx=None):
         p["gender"] = pick_gender(case, rng)
         generated["gender"] = True
         filled.append("gender")
-    wrong_gender = str(p.get("name") or "") in NAMES["male" if str(p.get("gender", "")).lower().startswith("f") else "female"]
+    wrong_gender = str(p.get("name") or "").split(" ")[0] in NAMES["male" if str(p.get("gender", "")).lower().startswith("f") else "female"]
     if not generated.get("name") or wrong_gender:  # once picked, a name stays (idempotent) unless it can't fit
         new = pick_name(case, random.Random(f"name:{case['case_id']}"))
         if new:
@@ -752,7 +855,9 @@ def fill_case(case, ages_by_dx=None):
         generated["clinical_background"] = fill_clinical(case, random.Random(f"clinical:{case['case_id']}"))
         if generated["clinical_background"]:
             filled.append("clinical")
+    soften_defaults(case)
     profile = fill_profile(case, random.Random(f"profile:{case['case_id']}"))
+    soften_defaults(case)  # also covers a medication fact added just now
     if profile:
         generated["profile"] = sorted(set(generated.get("profile", []) + profile))
         filled.append("profile")

@@ -49,7 +49,11 @@ class DatasetCaseTests(unittest.TestCase):
 
     def test_children_have_a_parent_and_adults_speak_for_themselves(self):
         kids = [c for c in DATASET.values() if c["patient"]["age"] < 16]
-        self.assertGreater(len(kids), 50)
+        self.assertGreater(len(kids), 30)
+        from vip.cases import age_months
+        self.assertTrue(all(age_months(c["patient"]) >= 18 for c in kids))  # no babies under 1.5 years
+        self.assertEqual(3, age_months({"age": 0, "age_text": "3 months"}))
+        self.assertEqual(18, age_months({"age": 1, "age_text": "1 and a half years"}))
         for c in kids:
             self.assertNotEqual("patient", c["speaker"], c["case_id"])
             self.assertTrue(c["carer"]["name"] and c["carer"]["age"] >= 20, c["case_id"])
@@ -200,6 +204,42 @@ class ReactOnboardingTests(unittest.TestCase):
         self.assertTrue(none["real"])
         self.assertIn("No real interviews", none["note"])
 
+    def test_patients_spread_evenly_over_age_groups(self):
+        from collections import Counter
+        groups, ids = Counter(), []
+        for _ in range(100):
+            _, s = post(self.base, "/api/session", {"specialties": [], "personalities": []})
+            age = s["patient"]["age"]
+            groups["child" if age < 16 else "older" if age >= 65 else "adult"] += 1
+            ids.append(s["session_id"])
+        self.assertEqual({"child": 30, "adult": 45, "older": 25}, dict(groups))  # adults (16+) 70%, children 30%
+        fresh = start(make_server(replace(get_settings(), api_key="", port=0)))
+        base = f"http://127.0.0.1:{fresh.server_address[1]}"
+        try:
+            n = sum(1 for c in DATASET.values() if c.get("specialty") == "cardiovascular")
+            cardio = []
+            for _ in range(n):  # every cardiology case once before any comes back
+                _, s = post(base, "/api/session", {"specialties": ["cardiology"], "personalities": []})
+                cardio.append((s["patient"]["name"], s["patient"]["age"]))
+            self.assertEqual(n, len(set(cardio)))
+        finally:
+            fresh.shutdown(); fresh.server_close()
+        _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
+        self.assertLess(kid["patient"]["age"], 16)  # a chosen area still decides
+
+    def test_generate_button_makes_a_complete_new_patient(self):
+        code, s = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": [], "source": "generate"})
+        self.assertEqual(200, code, s)
+        self.assertFalse(s["real"])  # written for the student, not a recorded interview
+        app = make_server.__globals__["Handler"].app
+        case = app.sessions[s["session_id"]].case
+        for key in ("height_cm", "weight_kg", "handedness", "occupation"):
+            self.assertTrue(case["patient"].get(key), key)  # same fields as the real cases
+        for area in ("medication", "allergies", "family history", "social history"):
+            self.assertTrue(any(f["category"] == area for f in case["facts"]), area)
+        _, real = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": []})
+        self.assertTrue(real["real"])  # the plain "New patient" stays a real interview
+
     def test_reply_text_streams_when_asked(self):
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
         settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
@@ -320,7 +360,8 @@ class PipelineTests(unittest.TestCase):
                        "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "Emily has no allergies."}]}
             self.assertIn("name", fill_missing.fill_case(made_up))
             new = made_up["patient"]["name"]
-            self.assertIn(new, fill_missing.NAMES["male"])
+            self.assertIn(new.split()[0], fill_missing.NAMES["male"])
+            self.assertIn(new.split()[1], fill_missing.SURNAMES)
             self.assertEqual(f"{new} has no allergies.", made_up["facts"][0]["lay"])
             self.assertEqual([], fill_missing.fill_case(made_up))  # idempotent
         gone = {"case_id": "X8", "source_transcript": "data/missing.txt",
@@ -330,7 +371,7 @@ class PipelineTests(unittest.TestCase):
                 "patient": {"name": "daughter", "age": "40", "gender": "female", "occupation": "x"},
                 "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "My daughter has none."}]}
         fill_missing.fill_case(role)
-        self.assertIn(role["patient"]["name"], fill_missing.NAMES["female"])  # a role word is not a name
+        self.assertIn(role["patient"]["name"].split()[0], fill_missing.NAMES["female"])  # a role word is not a name
         self.assertEqual("My daughter has none.", role["facts"][0]["lay"])     # and the facts keep the word
 
     def test_committed_cases_are_consistent(self):  # scripts/check_cases.py over every case the app uses
@@ -348,10 +389,24 @@ class PipelineTests(unittest.TestCase):
             for key in ("name", "age", "gender", "occupation", "height_cm", "weight_kg", "handedness"):
                 self.assertTrue(p.get(key) is not None and p.get(key) != "", (cid, key))
             bmi = p["weight_kg"] / (p["height_cm"] / 100) ** 2
-            self.assertTrue((16 <= bmi <= 36) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
+            self.assertTrue((16 <= bmi <= 46) if p["age"] >= 16 else (10 <= bmi <= 21), (cid, bmi))  # plausible
             for area in areas:
                 self.assertTrue(any(f["category"] == area for f in c["facts"]), (cid, area))
         self.assertIn("kg (give it roughly", build_system_prompt(DATASET["RES0001"], PERSONAS["anxious"]))
+
+    def test_body_follows_what_the_case_says(self):
+        def body(*lines):
+            case = {"case_id": "B1", "diagnosis": "neuropathy", "facts": [
+                {"category": "past medical history", "clinical": l, "lay": l} for l in lines],
+                "patient": {"name": "Omar", "age": 58, "gender": "male"}}
+            b = fill_missing.pick_body(case, random.Random(1))
+            return b["weight_kg"] / (b["height_cm"] / 100) ** 2, b
+        self.assertGreaterEqual(body("Diagnosed with obesity.")[0], 30)        # the 63 kg at 173 cm "obese" patient
+        self.assertGreaterEqual(body("History of morbid obesity.")[0], 40)
+        self.assertTrue(25 <= body("Patient is overweight.")[0] < 30)
+        self.assertEqual(59, body("I weigh about 130 pounds.")[1]["weight_kg"])
+        self.assertEqual(142, body("I'm about 4'8\" tall.")[1]["height_cm"])
+        self.assertEqual({}, fill_missing.body_from_text("Pain in my right foot for 2 days."))
 
     def test_tidy_fixes_extraction_slips(self):
         baby = {"case_id": "Z3", "speaker": "parent or carer of the patient", "facts": [],

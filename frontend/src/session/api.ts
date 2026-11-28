@@ -93,8 +93,9 @@ export async function getStatus(): Promise<Status> {
   return res.json()
 }
 
-export function createSession(prefs: Preferences): Promise<SessionInfo> {
-  return post('/api/session', prefs)
+/** A patient from a real recorded interview, or (generate) a brand-new one written for you in 10-30 s. */
+export function createSession(prefs: Preferences, generate = false): Promise<SessionInfo> {
+  return post('/api/session', generate ? { ...prefs, source: 'generate' } : prefs)
 }
 
 /** One slow step of the report (fact check, written feedback, communication checklist). */

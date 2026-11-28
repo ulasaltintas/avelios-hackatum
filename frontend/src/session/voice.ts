@@ -1,5 +1,6 @@
 // Push-to-talk and the patient's voice. With an API key the server hears and speaks (OpenAI);
 // in mock mode the browser does both, so nothing is spent.
+import type { AudioMeter } from './meter'
 
 /** Plays the reply's audio pieces one after another. */
 export class Player {
@@ -8,6 +9,7 @@ export class Player {
   private waiters: (() => void)[] = []
   private utterance: SpeechSynthesisUtterance | null = null
   onSpeaking: (on: boolean) => void = () => {}
+  meter: AudioMeter | null = null // set in orb view: measures how loud the patient is speaking
 
   enqueue(src: string, onStart?: () => void) {
     this.queue.push({ src, onStart })
@@ -67,6 +69,7 @@ export class Player {
       return
     }
     const audio = new Audio(item.src)
+    this.meter?.attachElement(audio)
     this.playing = audio
     item.onStart?.()
     this.onSpeaking(true)
@@ -101,12 +104,14 @@ type SpeechRecognitionLike = {
   stop: () => void
 }
 
-/** Hold to talk: start() when the button goes down, stop() when it comes up. */
+/** Records a spoken turn and sends it when stopped. */
 export class Recorder {
   private stream: MediaStream | null = null
+  private microphoneRequest: Promise<MediaStream> | null = null
   private recorder: MediaRecorder | null = null
   private recognition: SpeechRecognitionLike | null = null
   private listening = false
+  meter: AudioMeter | null = null // set in orb view: measures the microphone
 
   private serverVoice: boolean
   private onHeard: (heard: Heard) => void
@@ -127,18 +132,32 @@ export class Recorder {
 
   async start() {
     if (this.listening) return
-    this.listening = true // before any await: a quick release during the permission prompt is seen
+    this.listening = true // before any await: a quick stop during the permission prompt is seen
     try {
       if (this.serverVoice) {
-        if (!this.stream) this.stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-        if (!this.listening) return this.onError('Microphone ready. Hold the button while you speak.')
+        if (!this.stream) {
+          const request = this.microphoneRequest ?? navigator.mediaDevices.getUserMedia({ audio: true })
+          this.microphoneRequest = request
+          try {
+            const stream = await request
+            if (this.microphoneRequest !== request) {
+              if (this.stream !== stream) stream.getTracks().forEach((track) => track.stop())
+              return
+            }
+            this.stream = stream
+          } finally {
+            if (this.microphoneRequest === request) this.microphoneRequest = null
+          }
+        }
+        if (!this.listening || this.recorder) return
+        this.meter?.attachStream(this.stream)
         const mime = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4'].find((m) => MediaRecorder.isTypeSupported(m))
         const recorder = new MediaRecorder(this.stream, mime ? { mimeType: mime } : undefined)
         const chunks: Blob[] = []
         recorder.ondataavailable = (e) => e.data.size && chunks.push(e.data)
         recorder.onstop = async () => {
           const blob = new Blob(chunks, { type: recorder.mimeType })
-          if (blob.size < 1500) return this.onError('That was too short. Hold the mic while you speak.')
+          if (blob.size < 1500) return this.onError('That was too short. Press to talk and try again.')
           const b64 = await new Promise<string>((resolve) => {
             const reader = new FileReader()
             reader.onload = () => resolve(String(reader.result).split(',')[1])
@@ -202,7 +221,10 @@ export class Recorder {
 
   /** Microphone off (after the consultation). */
   release() {
+    if (this.recorder) this.recorder.onstop = null
     this.stop()
+    this.recognition = null
+    this.microphoneRequest = null
     this.stream?.getTracks().forEach((t) => t.stop())
     this.stream = null
   }
