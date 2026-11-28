@@ -40,6 +40,12 @@ function remember(key: string, value: string) {
   }
 }
 
+// The patient's mood at a glance in the header (the word is in the tooltip).
+const MOOD_EMOJI: Record<string, string> = {
+  neutral: '😐', anxious: '😰', worried: '😟', in_pain: '😣', tired: '😴', embarrassed: '😳',
+  irritated: '😠', sad: '😢', relieved: '😌', amused: '😄',
+}
+
 export default function PatientSession({
   prefs,
   onEditPreferences,
@@ -384,15 +390,22 @@ export default function PatientSession({
       {scoring && <ReportProgress progress={reportProgress} />}
       <header className="border-b border-white/10">
         {/* Wraps instead of cutting off: on narrow screens the buttons move below the patient's details. */}
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8">
-          <div className="min-w-0 flex-1 basis-64">
-            <h1 className="text-lg font-semibold">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-4 sm:px-8">
+          <div className="shrink-0">
+            <h1 className="text-lg font-semibold whitespace-nowrap [text-wrap:nowrap]">
               {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : generating ? 'Writing a new patient… (10-30 s)' : 'Finding your patient…'}
             </h1>
             {session && (
-              <p className="text-sm text-white/65">
+              <p className="text-sm whitespace-nowrap text-white/65">
                 {carer ? `You are talking to the ${session.speaker}` : 'You are talking to the patient'} ·{' '}
-                {session.persona.label} · <span className={speaking ? 'text-mint' : ''}>{(emotion || 'neutral').replace('_', ' ')}</span>
+                {session.persona.label} ·{' '}
+                <span
+                  title={(emotion || 'neutral').replace('_', ' ')}
+                  aria-label={`Mood: ${(emotion || 'neutral').replace('_', ' ')}`}
+                  className={speaking ? 'text-mint' : ''}
+                >
+                  {MOOD_EMOJI[emotion] ?? MOOD_EMOJI.neutral}
+                </span>
               </p>
             )}
           </div>
