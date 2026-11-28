@@ -100,7 +100,7 @@ export default function ResultsView({
               label="Key points found"
               value={keyPoints.length ? `${formatScore(keyFound)}/${keyPoints.length}` : '–'}
               hint={!keyPoints.length ? 'Not defined for this case yet'
-                : keyPartly ? `incl. ${keyPartly} partly found (½ each)` : 'what matters for the diagnosis'}
+                : keyPartly ? `incl. ${keyPartly} partly found (0.5 each)` : 'what matters for the diagnosis'}
             />
             {comm && (
               <Stat
@@ -348,15 +348,14 @@ function TrySaying({ text }: { text: string }) {
   )
 }
 
-/** Key-point score: a point found in full counts 1, partly found ½, missed 0. */
+/** Key-point score: a point found in full counts 1, partly found 0.5, missed 0. */
 function keyScore(points: { status: FactStatus }[]): number {
   return points.reduce((sum, k) => sum + (k.status === 'covered' ? 1 : k.status === 'partial' ? 0.5 : 0), 0)
 }
 
-/** 2.5 -> "2½", 3 -> "3" */
+/** 2.5 -> "2.5", 3 -> "3" */
 function formatScore(n: number): string {
-  const whole = Math.floor(n)
-  return n - whole >= 0.5 ? (whole ? `${whole}½` : '½') : `${whole}`
+  return Number.isInteger(n) ? `${n}` : n.toFixed(1)
 }
 
 // "Try again": what changed since the last attempt with this patient.
