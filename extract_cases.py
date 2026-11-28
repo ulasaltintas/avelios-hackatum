@@ -157,6 +157,8 @@ def main():
             flag = f"  (dropped {len(bad)} fact(s) with unverifiable quotes: {bad})" if bad else ""
             print(f"{case['case_id']}: {len(case['facts'])} facts, dx={case['diagnosis']} "
                   f"({case['diagnosis_source']}), speaker={case['speaker']}{flag}")
+    if todo:
+        print("\nSpend so far: python tracing.py")
 
 
 if __name__ == "__main__":
