@@ -1,0 +1,200 @@
+{
+  "case_id": "ACMQ149",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#149",
+  "reviewed": false,
+  "source": "ACMQ149 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Molluscum contagiosum",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "James",
+    "age": "44 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've noticed some small bumps on my thigh.",
+  "facts": [
+    {
+      "id": "bump_onset",
+      "category": "presenting complaint",
+      "clinical": "Appearance of small non-pruritic bumps on the left thigh.",
+      "lay": "I've had small bumps on my left thigh for the last 3 weeks.",
+      "source_quote": "the appearance of small bumps on his left thigh for the last 3 weeks",
+      "importance": "key",
+      "keywords": [
+        "bumps",
+        "thigh",
+        "appearance",
+        "duration"
+      ]
+    },
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Fatigue lasting for a few months.",
+      "lay": "I've been feeling fatigued for a few months.",
+      "source_quote": "feeling fatigued and a general sense of malaise for a few months",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "energy",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "malaise_duration",
+      "category": "presenting complaint",
+      "clinical": "General malaise lasting for a few months.",
+      "lay": "I've had a general sense of malaise for a few months.",
+      "source_quote": "a general sense of malaise for a few months",
+      "importance": "supporting",
+      "keywords": [
+        "malaise",
+        "duration",
+        "well-being",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_known_medical_problems",
+      "category": "negatives",
+      "clinical": "No known medical problems.",
+      "lay": "I don't have any known medical problems.",
+      "source_quote": "Denies any known medical problems",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "problems",
+        "conditions",
+        "health"
+      ]
+    },
+    {
+      "id": "no_medication",
+      "category": "negatives",
+      "clinical": "No regular medications used.",
+      "lay": "I don't take any regular medications.",
+      "source_quote": "No regular medications",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "drugs",
+        "treatment",
+        "prescriptions"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes one pack of cigarettes per day.",
+      "lay": "I smoke one pack of cigarettes per day.",
+      "source_quote": "Smokes one pack of cigarettes per day",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "iv_drug_use",
+      "category": "social history",
+      "clinical": "Uses intravenous street drugs.",
+      "lay": "I use intravenous street drugs.",
+      "source_quote": "Uses intravenous street drugs",
+      "importance": "supporting",
+      "keywords": [
+        "drug use",
+        "intravenous",
+        "substance",
+        "addiction"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition",
+        "health"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "Denies night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "sweating",
+        "symptoms",
+        "sleep"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "I don't have a cough.",
+      "source_quote": "Denies cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "respiratory",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Denies shortness of breath.",
+      "lay": "I don't have shortness of breath.",
+      "source_quote": "Denies shortness of breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

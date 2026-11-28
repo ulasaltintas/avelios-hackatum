@@ -1,0 +1,139 @@
+{
+  "case_id": "ACMQ198",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#198",
+  "reviewed": false,
+  "source": "ACMQ198 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_nausea_vomiting",
+    "no_change_in_urinary_habits"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Autosomal dominant polycystic kidney disease",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Laura",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "IT management"
+  },
+  "opening_line": "I've been having some flank pain for a while now.",
+  "facts": [
+    {
+      "id": "flank_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Intermittent flank pain for 5 months.",
+      "lay": "I've been having intermittent flank pain for 5 months.",
+      "source_quote": "a 5-month history of intermittent flank pain.",
+      "importance": "key",
+      "keywords": [
+        "flank pain",
+        "duration",
+        "intermittent",
+        "history"
+      ]
+    },
+    {
+      "id": "uti_history",
+      "category": "presenting complaint",
+      "clinical": "History of five urinary tract infections over the past 2 years.",
+      "lay": "I've had five urinary tract infections over the past 2 years.",
+      "source_quote": "having experienced five urinary tract infections over the past 2 years.",
+      "importance": "key",
+      "keywords": [
+        "urinary tract infections",
+        "history",
+        "frequency"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "No recent fever reported.",
+      "lay": "I haven't had any fever recently.",
+      "source_quote": "does not report any recent fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "recent",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant medical history reported.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No significant medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "significant",
+        "past"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social",
+        "drinking"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travels reported.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "No recent travels",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent",
+        "history"
+      ]
+    },
+    {
+      "id": "no_significant_weight_change",
+      "category": "negatives",
+      "clinical": "No significant weight loss or gain reported.",
+      "lay": "I haven't had any significant weight changes.",
+      "source_quote": "No significant weight loss or gain.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "weight gain",
+        "changes"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

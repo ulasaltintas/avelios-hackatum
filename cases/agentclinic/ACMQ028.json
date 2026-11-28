@@ -1,0 +1,149 @@
+{
+  "case_id": "ACMQ028",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#28",
+  "reviewed": false,
+  "source": "ACMQ028 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Adhesive capsulitis",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Claire",
+    "age": "55 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been having pain in my left shoulder for a while now.",
+  "facts": [
+    {
+      "id": "left_shoulder_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic left shoulder pain with a duration of 2 months.",
+      "lay": "I've had left shoulder pain for 2 months.",
+      "source_quote": "a 2-month history of insidious onset left shoulder pain",
+      "importance": "key",
+      "keywords": [
+        "shoulder pain",
+        "duration",
+        "chronic",
+        "insidious onset"
+      ]
+    },
+    {
+      "id": "pain_worsens_with_motion",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with extreme ranges of motion and activity.",
+      "lay": "The pain gets worse when I move my shoulder a lot.",
+      "source_quote": "worsening with extreme ranges of motion and activity",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "worsening",
+        "motion",
+        "activity"
+      ]
+    },
+    {
+      "id": "pain_disrupts_sleep",
+      "category": "presenting complaint",
+      "clinical": "Pain disrupts sleep.",
+      "lay": "The pain keeps me from sleeping well.",
+      "source_quote": "Pain disrupts sleep",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "sleep",
+        "disruption"
+      ]
+    },
+    {
+      "id": "difficulty_with_daily_activities",
+      "category": "presenting complaint",
+      "clinical": "Difficulty with activities of daily living such as brushing hair and dressing.",
+      "lay": "I have trouble brushing my hair and getting dressed.",
+      "source_quote": "difficulty with activities of daily living like brushing hair and dressing",
+      "importance": "key",
+      "keywords": [
+        "daily activities",
+        "difficulty",
+        "brushing hair",
+        "dressing"
+      ]
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "Denies neck pain.",
+      "lay": "I don't have any neck pain.",
+      "source_quote": "Denies neck pain",
+      "importance": "supporting",
+      "keywords": [
+        "neck pain",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_arm_hand_weakness",
+      "category": "negatives",
+      "clinical": "Denies arm/hand weakness.",
+      "lay": "I don't have any weakness in my arms or hands.",
+      "source_quote": "Denies arm/hand weakness",
+      "importance": "supporting",
+      "keywords": [
+        "arm weakness",
+        "hand weakness",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "Denies numbness.",
+      "lay": "I don't feel any numbness.",
+      "source_quote": "Denies numbness",
+      "importance": "supporting",
+      "keywords": [
+        "numbness",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_paresthesias",
+      "category": "negatives",
+      "clinical": "Denies paresthesias.",
+      "lay": "I don't have any tingling or weird sensations.",
+      "source_quote": "Denies paresthesias",
+      "importance": "supporting",
+      "keywords": [
+        "paresthesias",
+        "denial"
+      ]
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "Past medical history includes type 2 diabetes mellitus.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "Type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "type 2"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

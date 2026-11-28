@@ -1,0 +1,162 @@
+{
+  "case_id": "ACMQ123",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#123",
+  "reviewed": false,
+  "source": "ACMQ123 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Pseudomonas keratitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Andrew",
+    "age": "45 years",
+    "gender": "male",
+    "occupation": "kindergarten teacher"
+  },
+  "opening_line": "I've been having pain and blurry vision in my right eye.",
+  "facts": [
+    {
+      "id": "right_eye_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing pain in the right eye for 1 day.",
+      "lay": "I've had increasing pain in my right eye for a day.",
+      "source_quote": "a 1-day history of increasing pain and blurry vision in his right eye",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "right eye",
+        "duration",
+        "blurry vision"
+      ]
+    },
+    {
+      "id": "right_eye_blurry_vision",
+      "category": "presenting complaint",
+      "clinical": "Blurry vision in the right eye.",
+      "lay": "I've been seeing blurry in my right eye.",
+      "source_quote": "increasing pain and blurry vision in his right eye",
+      "importance": "key",
+      "keywords": [
+        "blurry vision",
+        "right eye",
+        "vision changes"
+      ]
+    },
+    {
+      "id": "difficulty_opening_eye",
+      "category": "presenting complaint",
+      "clinical": "Difficulty opening the right eye due to pain.",
+      "lay": "It's hard to open my right eye because of the pain.",
+      "source_quote": "finding it difficult to open the eye due to the pain",
+      "importance": "key",
+      "keywords": [
+        "difficulty opening",
+        "right eye",
+        "pain"
+      ]
+    },
+    {
+      "id": "left_eye_unaffected",
+      "category": "presenting complaint",
+      "clinical": "No symptoms in the left eye.",
+      "lay": "My left eye is fine.",
+      "source_quote": "The left eye is unaffected",
+      "importance": "supporting",
+      "keywords": [
+        "left eye",
+        "no symptoms",
+        "unaffected"
+      ]
+    },
+    {
+      "id": "contact_lens_use",
+      "category": "presenting complaint",
+      "clinical": "Regular use of contact lenses.",
+      "lay": "I use contact lenses regularly.",
+      "source_quote": "He uses contact lenses regularly",
+      "importance": "supporting",
+      "keywords": [
+        "contact lenses",
+        "eye care",
+        "vision correction"
+      ]
+    },
+    {
+      "id": "no_recent_changes",
+      "category": "presenting complaint",
+      "clinical": "No recent changes in vision or eye care routine.",
+      "lay": "There haven't been any changes in my vision or eye care routine.",
+      "source_quote": "no recent changes in his vision or eye care routine until this episode",
+      "importance": "supporting",
+      "keywords": [
+        "no changes",
+        "vision",
+        "eye care routine"
+      ]
+    },
+    {
+      "id": "bronchial_asthma",
+      "category": "past medical history",
+      "clinical": "History of bronchial asthma treated with inhaled salbutamol.",
+      "lay": "I have bronchial asthma and use inhaled salbutamol.",
+      "source_quote": "history of bronchial asthma for which he uses inhaled salbutamol",
+      "importance": "supporting",
+      "keywords": [
+        "bronchial asthma",
+        "salbutamol",
+        "past medical history"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "No reported smoking.",
+      "lay": "I don't smoke.",
+      "source_quote": "no reported smoking",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_significant_alcohol_use",
+      "category": "social history",
+      "clinical": "No significant alcohol use reported.",
+      "lay": "I don't drink much alcohol.",
+      "source_quote": "no significant alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Denies fever, nausea, or any other systemic symptoms.",
+      "lay": "I don't have fever or nausea.",
+      "source_quote": "Denies fever, nausea, or any other systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "nausea",
+        "systemic symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "PM57_day4_consultation02",
+  "source_transcript": "data/primock57/transcripts/day4_consultation02.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation02 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "tingling"
+  ],
+  "speaker": "patient",
+  "diagnosis": "hyperthyroidism",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Patrick",
+    "age": "35 years",
+    "gender": "male",
+    "occupation": "lawyer"
+  },
+  "opening_line": "Hello.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headaches started after changing jobs.",
+      "lay": "It started roughly when I changed jobs.",
+      "source_quote": "But it , it started roughly when I changed jobs.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "onset",
+        "job change"
+      ]
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headaches are frontal and do not radiate.",
+      "lay": "It's mostly in the front, and then yeah, it just kind of stays there.",
+      "source_quote": "it's mostly in the front, and then yeah, it just kind of stays there.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "location",
+        "frontal"
+      ]
+    },
+    {
+      "id": "headache_nausea",
+      "category": "presenting complaint",
+      "clinical": "Headaches are associated with mild nausea.",
+      "lay": "I kind of feel a little bit nauseous maybe.",
+      "source_quote": "I kind of feel a little bit nauseous maybe.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "appetite_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient has a reduced appetite.",
+      "lay": "I don't want to eat as much.",
+      "source_quote": "So, you mentioned your headaches. You also mentioned your reduced appetite. So, you don't want to eat as much.",
+      "importance": "key",
+      "keywords": [
+        "appetite",
+        "loss",
+        "eating"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient has lost 5 pounds unintentionally.",
+      "lay": "I've lost five pounds.",
+      "source_quote": "Can you remember how much you've lost? P: Five pounds.",
+      "importance": "key",
+      "keywords": [
+        "weight",
+        "loss",
+        "unintentional"
+      ]
+    },
+    {
+      "id": "palpitations",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences palpitations.",
+      "lay": "I noticed my heart beating.",
+      "source_quote": "You mentioned that you noticed your heart beating? P: Yeah.",
+      "importance": "key",
+      "keywords": [
+        "palpitations",
+        "heart",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "short_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences shortness of breath occasionally.",
+      "lay": "I get this feeling of shortness of breath sometimes.",
+      "source_quote": "I would say like, I get this like, feeling of, short, like, , short of breath, sometimes.",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "stress_level",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient rates current stress level as 7 or 8 out of 10.",
+      "lay": "I think it's seven, or eight.",
+      "source_quote": "If, uh, ten out of ten is, extremely stressful, and one out of ten is being on vacation. Where would moment? P: Think it's, seven, or eight.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "level",
+        "work"
+      ]
+    },
+    {
+      "id": "hyperthyroidism",
+      "category": "past medical history",
+      "clinical": "Patient has a history of hyperthyroidism.",
+      "lay": "I have hyperthyroidism.",
+      "source_quote": "Well I have, hyperthyroidism.",
+      "importance": "supporting",
+      "keywords": [
+        "hyperthyroidism",
+        "medical history",
+        "condition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

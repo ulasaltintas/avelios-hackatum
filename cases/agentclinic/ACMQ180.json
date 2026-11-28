@@ -1,0 +1,161 @@
+{
+  "case_id": "ACMQ180",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#180",
+  "reviewed": false,
+  "source": "ACMQ180 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Neuroleptic Malignant Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Patrick",
+    "age": "22 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I don't feel right and I can't explain it.",
+  "facts": [
+    {
+      "id": "altered_mental_status",
+      "category": "presenting complaint",
+      "clinical": "Altered mental status indicative of severe neurological disturbance.",
+      "lay": "I've been feeling really out of it.",
+      "source_quote": "Altered mental status",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "disorientation",
+        "awareness"
+      ]
+    },
+    {
+      "id": "paranoia",
+      "category": "presenting complaint",
+      "clinical": "Paranoia suggesting possible psychotic features or substance-induced effects.",
+      "lay": "I think people are watching me.",
+      "source_quote": "Paranoia",
+      "importance": "key",
+      "keywords": [
+        "fear",
+        "suspicion",
+        "delusions"
+      ]
+    },
+    {
+      "id": "attempted_assault",
+      "category": "presenting complaint",
+      "clinical": "Behavioral disturbance with potential for aggression.",
+      "lay": "I got really angry and tried to hit someone.",
+      "source_quote": "Attempted assault",
+      "importance": "key",
+      "keywords": [
+        "aggression",
+        "violence",
+        "behavior"
+      ]
+    },
+    {
+      "id": "somnolence",
+      "category": "presenting complaint",
+      "clinical": "Somnolence indicating decreased alertness and responsiveness.",
+      "lay": "I just want to sleep all the time.",
+      "source_quote": "Somnolence",
+      "importance": "key",
+      "keywords": [
+        "drowsiness",
+        "sleepiness",
+        "alertness"
+      ]
+    },
+    {
+      "id": "non_responsive",
+      "category": "presenting complaint",
+      "clinical": "Non-responsive state suggesting severe impairment of consciousness.",
+      "lay": "I can't respond to anyone right now.",
+      "source_quote": "Non-responsive",
+      "importance": "key",
+      "keywords": [
+        "unresponsive",
+        "awareness",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "autonomic_dysregulation",
+      "category": "presenting complaint",
+      "clinical": "Autonomic dysregulation indicating potential severe physiological disturbance.",
+      "lay": "My body feels really weird and out of control.",
+      "source_quote": "Autonomic dysregulation",
+      "importance": "supporting",
+      "keywords": [
+        "autonomic",
+        "physiological",
+        "dysfunction"
+      ]
+    },
+    {
+      "id": "muscle_rigidity",
+      "category": "presenting complaint",
+      "clinical": "Muscle rigidity indicating possible neurological or muscular disorder.",
+      "lay": "My muscles feel really stiff.",
+      "source_quote": "Muscle rigidity",
+      "importance": "supporting",
+      "keywords": [
+        "stiffness",
+        "muscle tone",
+        "rigidity"
+      ]
+    },
+    {
+      "id": "polysubstance_abuse_history",
+      "category": "past medical history",
+      "clinical": "History of polysubstance abuse contributing to current condition.",
+      "lay": "I've used different drugs before.",
+      "source_quote": "history of polysubstance abuse",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "drug history",
+        "intoxication"
+      ]
+    },
+    {
+      "id": "recent_intoxication",
+      "category": "past medical history",
+      "clinical": "Recent admission for intoxication indicating potential substance-related issues.",
+      "lay": "I was in the hospital recently for using too much.",
+      "source_quote": "Recent admission for polysubstance intoxication",
+      "importance": "supporting",
+      "keywords": [
+        "intoxication",
+        "hospitalization",
+        "substance use"
+      ]
+    },
+    {
+      "id": "college_student",
+      "category": "social history",
+      "clinical": "Recent transition to college life may impact mental health and substance use.",
+      "lay": "I just started college.",
+      "source_quote": "Recently started college",
+      "importance": "supporting",
+      "keywords": [
+        "college",
+        "student life",
+        "transition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

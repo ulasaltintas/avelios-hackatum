@@ -1,0 +1,102 @@
+{
+  "case_id": "ACMQ162",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#162",
+  "reviewed": false,
+  "source": "ACMQ162 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Plummer-Vinson syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Yuki",
+    "age": "61 years",
+    "gender": "female",
+    "occupation": "librarian"
+  },
+  "opening_line": "I've been having trouble swallowing lately.",
+  "facts": [
+    {
+      "id": "difficulty_swallowing",
+      "category": "presenting complaint",
+      "clinical": "Dysphagia",
+      "lay": "I've been having trouble swallowing.",
+      "source_quote": "difficulty swallowing",
+      "importance": "key",
+      "keywords": [
+        "swallowing",
+        "dysphagia",
+        "difficulty",
+        "eating",
+        "drinking"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue",
+      "lay": "I've been feeling really tired lately.",
+      "source_quote": "fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "energy",
+        "exhaustion"
+      ]
+    },
+    {
+      "id": "neck_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Cervical pain",
+      "lay": "I've had mild neck pain for around a month.",
+      "source_quote": "mild neck pain for around a month",
+      "importance": "supporting",
+      "keywords": [
+        "neck pain",
+        "cervical",
+        "duration",
+        "pain"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Unintentional weight loss",
+      "lay": "I've lost about 5-10 pounds over the past few months.",
+      "source_quote": "unintentional weight loss of 5-10 pounds over the past few months",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "unintentional",
+        "pounds",
+        "months"
+      ]
+    },
+    {
+      "id": "no_breathing_difficulties",
+      "category": "negatives",
+      "clinical": "Absence of respiratory distress",
+      "lay": "I don't have any breathing difficulties.",
+      "source_quote": "denies any breathing difficulties",
+      "importance": "supporting",
+      "keywords": [
+        "breathing",
+        "difficulty",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

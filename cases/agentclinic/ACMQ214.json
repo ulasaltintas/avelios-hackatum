@@ -1,0 +1,161 @@
+{
+  "case_id": "ACMQ214",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#214",
+  "reviewed": false,
+  "source": "ACMQ214 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Seborrheic keratosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Emre",
+    "age": "77 years",
+    "gender": "male",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "I've noticed some brown spots on my forehead.",
+  "facts": [
+    {
+      "id": "lesions_on_forehead",
+      "category": "presenting complaint",
+      "clinical": "Superficial lesions on the forehead.",
+      "lay": "I've got several brown, greasy lesions on my forehead.",
+      "source_quote": "several brown, greasy, seemingly superficial lesions on his forehead.",
+      "importance": "key",
+      "keywords": [
+        "lesions",
+        "forehead",
+        "brown",
+        "greasy"
+      ]
+    },
+    {
+      "id": "lesions_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent appearance of lesions.",
+      "lay": "They appeared a few weeks ago.",
+      "source_quote": "they appeared a few weeks ago",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "appearance",
+        "weeks"
+      ]
+    },
+    {
+      "id": "no_change_in_size_color",
+      "category": "presenting complaint",
+      "clinical": "No changes in size or color of lesions.",
+      "lay": "I haven't noticed any recent changes in size or color.",
+      "source_quote": "has not noticed any recent changes in size or color.",
+      "importance": "supporting",
+      "keywords": [
+        "size",
+        "color",
+        "changes"
+      ]
+    },
+    {
+      "id": "attempts_to_remove_lesions",
+      "category": "presenting complaint",
+      "clinical": "Unsuccessful attempts to remove lesions.",
+      "lay": "I tried to scrape them off, but they didn't come off.",
+      "source_quote": "He attempted to scrape them off, assuming they were dirt or a smear, but they persisted.",
+      "importance": "key",
+      "keywords": [
+        "remove",
+        "scrape",
+        "unsuccessful"
+      ]
+    },
+    {
+      "id": "no_pain_or_itching",
+      "category": "presenting complaint",
+      "clinical": "Lesions are not associated with pain or itching.",
+      "lay": "There's no pain or itching with the lesions.",
+      "source_quote": "No itching or pain is associated with the lesions.",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "itching",
+        "lesions"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension, controlled with medication.",
+      "lay": "I have hypertension, but it's controlled with medication.",
+      "source_quote": "Hypertension, controlled with medication.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "controlled",
+        "medication"
+      ]
+    },
+    {
+      "id": "no_skin_cancer_history",
+      "category": "past medical history",
+      "clinical": "No history of skin cancer.",
+      "lay": "I don't have a history of skin cancer.",
+      "source_quote": "No history of skin cancer.",
+      "importance": "supporting",
+      "keywords": [
+        "skin cancer",
+        "history",
+        "none"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies recent illnesses.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "Denies weight loss, fever, night sweats, or any recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent",
+        "illnesses",
+        "none"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "non-smoker"
+      ]
+    },
+    {
+      "id": "enjoys_gardening",
+      "category": "social history",
+      "clinical": "Enjoys gardening and outdoor activities.",
+      "lay": "I enjoy gardening and spending time outdoors.",
+      "source_quote": "Enjoys gardening and spends time outdoors.",
+      "importance": "supporting",
+      "keywords": [
+        "gardening",
+        "outdoors",
+        "hobbies"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "case_id": "PM57_day3_consultation09",
+  "source_transcript": "data/primock57/transcripts/day3_consultation09.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation09 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "jaw_pain",
+    "no_seizures"
+  ],
+  "speaker": "patient",
+  "diagnosis": "multiple sclerosis",
+  "diagnosis_source": "inferred",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Mary Smith",
+    "age": "47 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "Hi.",
+  "facts": [
+    {
+      "id": "left_arm_numbness",
+      "category": "presenting complaint",
+      "clinical": "Numbness in the left arm.",
+      "lay": "I can't quite move my left arm; it's numb.",
+      "source_quote": "I can't quite move my left arm. I mean, I can move it but it's it's numb.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "left arm",
+        "movement difficulty"
+      ]
+    },
+    {
+      "id": "numbness_duration",
+      "category": "presenting complaint",
+      "clinical": "Numbness has been present for at least two weeks.",
+      "lay": "It's probably been, I'd say, for at least two weeks.",
+      "source_quote": "I'd say, for at least two weeks.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "numbness",
+        "time frame"
+      ]
+    },
+    {
+      "id": "tingling_fingers",
+      "category": "presenting complaint",
+      "clinical": "Tingling sensation in the fingertips.",
+      "lay": "I feel some tingling in my fingertips.",
+      "source_quote": "I also feel some, like tingling in my fingertips.",
+      "importance": "key",
+      "keywords": [
+        "tingling",
+        "fingertips",
+        "sensation"
+      ]
+    },
+    {
+      "id": "numbness_fingers",
+      "category": "presenting complaint",
+      "clinical": "Numbness in the second, third, and fourth fingers of the left hand.",
+      "lay": "It's my second, third, and fourth finger that feel numb.",
+      "source_quote": "it's my second, third, and fourth finger.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "fingers",
+        "left hand"
+      ]
+    },
+    {
+      "id": "weakness_grasping",
+      "category": "presenting complaint",
+      "clinical": "Weakness in grasping objects, particularly noted while playing piano.",
+      "lay": "It's been kind of harder to get the notes when I play piano.",
+      "source_quote": "I just noticed it's been kind of harder to get the notes.",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "grasping",
+        "piano playing"
+      ]
+    },
+    {
+      "id": "visual_disturbance",
+      "category": "past medical history",
+      "clinical": "Visual disturbance in the left peripheral field lasting 20 minutes.",
+      "lay": "I all of a sudden just couldn't see from my left eye.",
+      "source_quote": "I all of a sudden just couldn't see from the, uh, from my left eye.",
+      "importance": "key",
+      "keywords": [
+        "visual disturbance",
+        "left eye",
+        "peripheral vision"
+      ]
+    },
+    {
+      "id": "recent_cold",
+      "category": "past medical history",
+      "clinical": "Had a cold lasting about two weeks a month ago.",
+      "lay": "I also had a really bad cold, like a month ago.",
+      "source_quote": "I also had a really bad cold, like a month ago.",
+      "importance": "supporting",
+      "keywords": [
+        "cold",
+        "illness",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain reported.",
+      "lay": "I have no neck pain at all.",
+      "source_quote": "No, not, no, nothing.",
+      "importance": "supporting",
+      "keywords": [
+        "neck pain",
+        "symptoms",
+        "pain location"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

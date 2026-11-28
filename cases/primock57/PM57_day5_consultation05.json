@@ -1,0 +1,132 @@
+{
+  "case_id": "PM57_day5_consultation05",
+  "source_transcript": "data/primock57/transcripts/day5_consultation05.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation05 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "lower_abdominal_pain_duration",
+    "thirst"
+  ],
+  "speaker": "patient",
+  "diagnosis": "urinary tract infection",
+  "diagnosis_source": "inferred",
+  "specialty": "other",
+  "patient": {
+    "name": "Chiara",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've had a pain in my lower tummy the last two days.",
+  "facts": [
+    {
+      "id": "lower_abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain located in the central lower abdomen.",
+      "lay": "It's my lower tummy.",
+      "source_quote": "It's my lower tummy.",
+      "importance": "key",
+      "keywords": [
+        "pain location",
+        "abdomen",
+        "central"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Mild nausea without vomiting.",
+      "lay": "I'm just a bit nauseous but no vomiting.",
+      "source_quote": "I'm just a bit nausea but no vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "blood_in_urine",
+      "category": "presenting complaint",
+      "clinical": "Slight blood in urine, described as a little bit pink.",
+      "lay": "There was some slight blood in the urine, but it was a little bit pink.",
+      "source_quote": "there was some, like, slight, uh, blood in the urine, but, like, it was a little bit pink.",
+      "importance": "key",
+      "keywords": [
+        "hematuria",
+        "urine",
+        "blood"
+      ]
+    },
+    {
+      "id": "constipation_history",
+      "category": "past medical history",
+      "clinical": "History of constipation last week, now normal bowel movements.",
+      "lay": "I had been constipated last week, but now it's fine.",
+      "source_quote": "I had been constipated in, like, in the last, um, last week, but now it's fine.",
+      "importance": "supporting",
+      "keywords": [
+        "constipation",
+        "bowel habits",
+        "history"
+      ]
+    },
+    {
+      "id": "temperature_measurement",
+      "category": "presenting complaint",
+      "clinical": "Measured temperature at 37 degrees Celsius.",
+      "lay": "I measured it but it's fine, like, around thirty seven.",
+      "source_quote": "it's fine, like, around thirty seven.",
+      "importance": "supporting",
+      "keywords": [
+        "temperature",
+        "fever",
+        "measurement"
+      ]
+    },
+    {
+      "id": "no_back_pain",
+      "category": "negatives",
+      "clinical": "No back pain reported.",
+      "lay": "I typically don't suffer from back pain, so, no.",
+      "source_quote": "I typically don't suffer from back pain, so, no.",
+      "importance": "supporting",
+      "keywords": [
+        "back pain",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_previous_medical_problems",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "Nothing significant, just normal stuff like cold, flu.",
+      "source_quote": "nothing sore. I mean, depends what, like, normal stuff like cold, flu.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past problems",
+        "negatives"
+      ]
+    },
+    {
+      "id": "allergy_amoxicillin",
+      "category": "allergies",
+      "clinical": "Allergic to amoxicillin.",
+      "lay": "Yes, amoxicillin.",
+      "source_quote": "yes, amoxycillin.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "medications",
+        "amoxicillin"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true,
+    "age": true,
+    "occupation": true
+  }
+}

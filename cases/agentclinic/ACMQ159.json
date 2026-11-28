@@ -1,0 +1,148 @@
+{
+  "case_id": "ACMQ159",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#159",
+  "reviewed": false,
+  "source": "ACMQ159 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic kidney failure",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Priya",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been feeling weaker lately and losing weight.",
+  "facts": [
+    {
+      "id": "generalized_weakness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports generalized weakness.",
+      "lay": "I've been feeling weaker over the past few months.",
+      "source_quote": "The patient reports feeling weaker over the past few months",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "fatigue",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "unintentional_weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient reports unintentional weight loss.",
+      "lay": "I've noticed unintentional weight loss.",
+      "source_quote": "notices unintentional weight loss",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Patient denies recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "denies any recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "fever",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_bleeding",
+      "category": "negatives",
+      "clinical": "Patient denies any bleeding.",
+      "lay": "I haven't had any bleeding.",
+      "source_quote": "denies... bleeding",
+      "importance": "supporting",
+      "keywords": [
+        "bleeding",
+        "hemorrhage",
+        "blood loss"
+      ]
+    },
+    {
+      "id": "no_changes_in_urination",
+      "category": "negatives",
+      "clinical": "Patient denies changes in urination.",
+      "lay": "I haven't noticed any changes in my urination.",
+      "source_quote": "denies... changes in urination",
+      "importance": "supporting",
+      "keywords": [
+        "urination",
+        "frequency",
+        "dysuria"
+      ]
+    },
+    {
+      "id": "hypertension_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of hypertension treated with medication.",
+      "lay": "I have a history of hypertension that I'm treating with medication.",
+      "source_quote": "Hypertension treated with medication",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medication"
+      ]
+    },
+    {
+      "id": "family_history_kidney_stones",
+      "category": "family history",
+      "clinical": "Patient's father had kidney stones.",
+      "lay": "My father had kidney stones.",
+      "source_quote": "Father had kidney stones",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "kidney stones",
+        "genetics"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient is a non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "health"
+      ]
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "occasional alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "social habits"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

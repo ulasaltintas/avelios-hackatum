@@ -1,0 +1,97 @@
+{
+  "case_id": "ACMQ121",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#121",
+  "reviewed": false,
+  "source": "ACMQ121 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Acalculous cholecystitis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Yuki",
+    "age": "67 years",
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling really confused lately.",
+  "facts": [
+    {
+      "id": "altered_mental_status",
+      "category": "presenting complaint",
+      "clinical": "Confusion and altered mental status.",
+      "lay": "I've been confused and can't communicate well.",
+      "source_quote": "recent change in mental status, showing signs of confusion and an inability to communicate her symptoms effectively.",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "communication",
+        "mental status"
+      ]
+    },
+    {
+      "id": "elevated_temperature",
+      "category": "presenting complaint",
+      "clinical": "Fever or elevated body temperature.",
+      "lay": "I've had a fever recently.",
+      "source_quote": "Elevated temperature",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "elevation"
+      ]
+    },
+    {
+      "id": "abdominal_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Discomfort in the right upper quadrant of the abdomen.",
+      "lay": "I've been feeling discomfort in my right upper abdomen.",
+      "source_quote": "Discomfort in the right upper quadrant of the abdomen",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "discomfort",
+        "right upper quadrant"
+      ]
+    },
+    {
+      "id": "hospice_care",
+      "category": "past medical history",
+      "clinical": "Patient is in home hospice care indicating significant chronic illness.",
+      "lay": "I'm in home hospice care.",
+      "source_quote": "The patient has been in home hospice care",
+      "importance": "key",
+      "keywords": [
+        "hospice",
+        "chronic illness",
+        "care"
+      ]
+    },
+    {
+      "id": "no_gallbladder_history",
+      "category": "negatives",
+      "clinical": "No explicit history of gallbladder disease.",
+      "lay": "I don't have a history of gallbladder disease.",
+      "source_quote": "No explicit history of gallbladder disease mentioned.",
+      "importance": "supporting",
+      "keywords": [
+        "gallbladder",
+        "history",
+        "disease"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

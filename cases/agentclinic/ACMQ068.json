@@ -1,0 +1,148 @@
+{
+  "case_id": "ACMQ068",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#68",
+  "reviewed": false,
+  "source": "ACMQ068 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Acute lymphoblastic leukemia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Sofia",
+    "age": "4 years",
+    "gender": "female",
+    "occupation": "preschooler"
+  },
+  "opening_line": "She's been feeling really tired and has some bruises.",
+  "facts": [
+    {
+      "id": "generalized_fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Generalized fatigue lasting for 3 weeks.",
+      "lay": "She's been feeling tired for 3 weeks.",
+      "source_quote": "experiencing generalized fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "duration"
+      ]
+    },
+    {
+      "id": "easy_bruising_duration",
+      "category": "presenting complaint",
+      "clinical": "Easy bruising lasting for 3 weeks.",
+      "lay": "She has been getting bruises easily for 3 weeks.",
+      "source_quote": "easy bruising for 3 weeks",
+      "importance": "key",
+      "keywords": [
+        "bruising",
+        "easy bruising",
+        "duration"
+      ]
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever developed over the past week.",
+      "lay": "She developed a fever over the past week.",
+      "source_quote": "has developed a fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "severe_leg_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Severe leg pain that disturbs sleep for 1 week.",
+      "lay": "She has severe leg pain that wakes her up at night for a week.",
+      "source_quote": "severe leg pain that wakes her up at night",
+      "importance": "key",
+      "keywords": [
+        "leg pain",
+        "sleep disturbance",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "She hasn't had a cough.",
+      "source_quote": "Denies cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "She hasn't been vomiting.",
+      "source_quote": "Denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "She hasn't had diarrhea.",
+      "source_quote": "Denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_rash",
+      "category": "negatives",
+      "clinical": "Denies rash.",
+      "lay": "She hasn't had a rash.",
+      "source_quote": "Denies rash",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary symptoms.",
+      "lay": "She hasn't had any urinary symptoms.",
+      "source_quote": "Denies urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

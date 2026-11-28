@@ -1,0 +1,184 @@
+{
+  "case_id": "ACMQ102",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#102",
+  "reviewed": false,
+  "source": "ACMQ102 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "asthma_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "testicular torsion",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Michael",
+    "age": "16 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "I've got this sudden pain in my abdomen.",
+  "facts": [
+    {
+      "id": "abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset of abdominal pain.",
+      "lay": "The pain started suddenly while I was playing football.",
+      "source_quote": "The patient reports the sudden onset of abdominal pain while playing football two hours ago.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "sudden onset",
+        "football",
+        "acute",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_previous_episodes",
+      "category": "negatives",
+      "clinical": "No history of similar episodes.",
+      "lay": "I've never had anything like this before.",
+      "source_quote": "No history of similar episodes.",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "history",
+        "similar pain",
+        "abdominal",
+        "pain"
+      ]
+    },
+    {
+      "id": "unprotected_sex",
+      "category": "social history",
+      "clinical": "Social history notable for unprotected sex with multiple partners.",
+      "lay": "I've had unprotected sex with four partners in the past month.",
+      "source_quote": "unprotected sex with four partners in the past month.",
+      "importance": "supporting",
+      "keywords": [
+        "unprotected sex",
+        "multiple partners",
+        "sexual history",
+        "risk factors",
+        "recent activity"
+      ]
+    },
+    {
+      "id": "no_tobacco_alcohol_drugs",
+      "category": "social history",
+      "clinical": "No use of tobacco, alcohol, or illicit drugs reported.",
+      "lay": "I don't use tobacco, alcohol, or drugs.",
+      "source_quote": "No use of tobacco, alcohol, or illicit drugs reported.",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "alcohol",
+        "drugs",
+        "substance use",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "infection",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "Denies vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms",
+        "gastrointestinal",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "Denies diarrhea.",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel movements",
+        "gastrointestinal",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_dysuria",
+      "category": "negatives",
+      "clinical": "Denies dysuria.",
+      "lay": "I don't have any pain while urinating.",
+      "source_quote": "Denies dysuria.",
+      "importance": "supporting",
+      "keywords": [
+        "dysuria",
+        "urination",
+        "pain",
+        "symptoms",
+        "urinary"
+      ]
+    },
+    {
+      "id": "no_hematuria",
+      "category": "negatives",
+      "clinical": "Denies hematuria.",
+      "lay": "I haven't seen any blood in my urine.",
+      "source_quote": "Denies hematuria.",
+      "importance": "supporting",
+      "keywords": [
+        "hematuria",
+        "blood in urine",
+        "urinary symptoms",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_back_pain",
+      "category": "negatives",
+      "clinical": "Denies back pain.",
+      "lay": "I don't have any back pain.",
+      "source_quote": "Denies back pain.",
+      "importance": "supporting",
+      "keywords": [
+        "back pain",
+        "symptoms",
+        "musculoskeletal",
+        "illness",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

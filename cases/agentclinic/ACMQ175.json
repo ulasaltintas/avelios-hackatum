@@ -1,0 +1,187 @@
+{
+  "case_id": "ACMQ175",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#175",
+  "reviewed": false,
+  "source": "ACMQ175 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "past_medical_history_depression",
+    "past_medical_history_anxiety"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Syringomyelia",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Tariq",
+    "age": "17 years",
+    "gender": "male",
+    "occupation": "high school student"
+  },
+  "opening_line": "I've been feeling weak in my arms.",
+  "facts": [
+    {
+      "id": "upper_extremity_weakness",
+      "category": "presenting complaint",
+      "clinical": "Progressive weakness in the upper extremities.",
+      "lay": "I've been feeling weakness in my upper extremities that has been progressively worsening.",
+      "source_quote": "weakness in his upper extremities that has been progressively worsening.",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "upper extremities",
+        "progressive"
+      ]
+    },
+    {
+      "id": "motor_vehicle_accident",
+      "category": "past medical history",
+      "clinical": "Involved in a motor vehicle accident 4 months ago.",
+      "lay": "I was involved in a motor vehicle accident 4 months ago.",
+      "source_quote": "he was involved in a motor vehicle accident 4 months ago",
+      "importance": "supporting",
+      "keywords": [
+        "motor vehicle accident",
+        "4 months ago"
+      ]
+    },
+    {
+      "id": "no_significant_injuries",
+      "category": "past medical history",
+      "clinical": "Discharged the same day after evaluation showed no significant injuries.",
+      "lay": "I was discharged the same day after extensive evaluation showed no significant fractures or injuries.",
+      "source_quote": "discharged the same day after extensive evaluation showed no significant fractures or injuries.",
+      "importance": "supporting",
+      "keywords": [
+        "discharged",
+        "evaluation",
+        "no injuries"
+      ]
+    },
+    {
+      "id": "reduced_sensation",
+      "category": "presenting complaint",
+      "clinical": "Reduced sensation in the upper extremities.",
+      "lay": "I've noticed reduced sensation in my upper extremities.",
+      "source_quote": "Reduced sensation in the upper extremities",
+      "importance": "key",
+      "keywords": [
+        "reduced sensation",
+        "upper extremities"
+      ]
+    },
+    {
+      "id": "normal_lower_extremities",
+      "category": "presenting complaint",
+      "clinical": "Normal strength and sensation in the lower extremities.",
+      "lay": "I have normal strength and sensation in my lower extremities.",
+      "source_quote": "Normal strength and sensation in the lower extremities",
+      "importance": "supporting",
+      "keywords": [
+        "normal strength",
+        "lower extremities"
+      ]
+    },
+    {
+      "id": "past_medical_history_asthma",
+      "category": "past medical history",
+      "clinical": "Past medical history includes asthma.",
+      "lay": "I have a past medical history of asthma.",
+      "source_quote": "past medical history of asthma",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not currently on any medications.",
+      "lay": "I'm not currently on any medications.",
+      "source_quote": "Not currently on any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "no medications",
+        "current medications"
+      ]
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "Denies recent illness.",
+      "lay": "I haven't had any recent illness.",
+      "source_quote": "Denies recent illness",
+      "importance": "supporting",
+      "keywords": [
+        "recent illness"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever"
+      ]
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Denies headaches.",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "denies headaches",
+      "importance": "supporting",
+      "keywords": [
+        "headaches"
+      ]
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "Denies vision changes.",
+      "lay": "I haven't noticed any vision changes.",
+      "source_quote": "denies vision changes",
+      "importance": "supporting",
+      "keywords": [
+        "vision changes"
+      ]
+    },
+    {
+      "id": "no_difficulty_breathing",
+      "category": "negatives",
+      "clinical": "Denies difficulty breathing.",
+      "lay": "I haven't had any difficulty breathing.",
+      "source_quote": "denies difficulty breathing",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty breathing"
+      ]
+    },
+    {
+      "id": "no_bowel_bladder_incontinence",
+      "category": "negatives",
+      "clinical": "Denies bowel or bladder incontinence.",
+      "lay": "I haven't had any bowel or bladder incontinence.",
+      "source_quote": "No bowel or bladder incontinence",
+      "importance": "supporting",
+      "keywords": [
+        "bowel incontinence",
+        "bladder incontinence"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

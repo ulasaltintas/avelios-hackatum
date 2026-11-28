@@ -1,0 +1,173 @@
+{
+  "case_id": "PM57_day5_consultation10",
+  "source_transcript": "data/primock57/transcripts/day5_consultation10.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation10 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "migraine",
+  "diagnosis_source": "inferred",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Patricia",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "office administrator"
+  },
+  "opening_line": "I've been having this blinding headache for a few days.",
+  "facts": [
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "3 days of headache",
+      "lay": "I've been having this headache for a few days.",
+      "source_quote": "I've been having this, blinding headache for a few days.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "duration",
+        "days",
+        "persistent"
+      ]
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset upon waking",
+      "lay": "It just started all of a sudden.",
+      "source_quote": "It just started all of a sudden. I woke up one morning with a headache.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "sudden",
+        "waking",
+        "morning"
+      ]
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Pain primarily over the right eye",
+      "lay": "I feel like over my right eye, it's a bit stronger.",
+      "source_quote": "I feel like over my right eye, it's um bit, stronger.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "pain",
+        "right eye",
+        "headache"
+      ]
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity rated 5-8/10",
+      "lay": "I guess it's mostly, eight, and then it kinda comes down to maybe a five.",
+      "source_quote": "I guess it's mostly, eight, and then it kinda comes down to maybe a five.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "pain scale",
+        "headache",
+        "intensity"
+      ]
+    },
+    {
+      "id": "light_sensitivity",
+      "category": "presenting complaint",
+      "clinical": "Increased sensitivity to light",
+      "lay": "Lights definitely make me more sensitive.",
+      "source_quote": "Lights definitely make me more sensitive.",
+      "importance": "key",
+      "keywords": [
+        "light sensitivity",
+        "photophobia",
+        "vision",
+        "headache"
+      ]
+    },
+    {
+      "id": "visual_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Experiencing shooting lights in vision",
+      "lay": "I get this, shooting light sometimes.",
+      "source_quote": "I get this, shooting light sometimes.",
+      "importance": "key",
+      "keywords": [
+        "visual symptoms",
+        "flashing lights",
+        "headache",
+        "vision"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "No vomiting, slight nausea",
+      "lay": "Feeling a bit sick, but no vomiting.",
+      "source_quote": "Feeling a bit sick, but no vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms",
+        "headache"
+      ]
+    },
+    {
+      "id": "no_weakness",
+      "category": "negatives",
+      "clinical": "No tingling, numbness, or weakness",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "numbness",
+        "tingling",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_cold_symptoms",
+      "category": "negatives",
+      "clinical": "No cold symptoms or cough",
+      "lay": "No, no.",
+      "source_quote": "No, no.",
+      "importance": "supporting",
+      "keywords": [
+        "cold symptoms",
+        "cough",
+        "sore throat",
+        "sinus pain"
+      ]
+    },
+    {
+      "id": "family_history_migraine",
+      "category": "family history",
+      "clinical": "Mother has a history of migraines",
+      "lay": "My mum suffers from, like she has migraines.",
+      "source_quote": "my mum, suffers from, like she has migraines.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "migraine",
+        "mother",
+        "headache"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "age": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

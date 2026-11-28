@@ -1,0 +1,33 @@
+# Sample practice session for cases/asthma_daniel.json (persona: downplayer).
+# Run: python -m feedback --simulate < feedback/samples/asthma_daniel_session.txt
+# One turn per line: "S:" = student, "P:" = patient, "P(worried):" = patient with an emotion
+# (any of vip/prompts.py EMOTIONS). Blank lines and # comments are ignored.
+
+S: Hello, I'm Peter, one of the medical students. What brings you in today?
+P(embarrassed): Ah, it's probably nothing. I just get a bit out of breath sometimes, and there's a kind of whistly sound.
+S: How long has that been happening?
+P: About three weeks? It started maybe a week after I had a cold.
+S: Is there anything that makes it worse?
+P: Cycling, mostly. I've had to pull over a couple of times. Cold mornings aren't great either.
+S: Have you had any nocturnal dyspnoea?
+P: Sorry, any what?
+S: Do you get breathless or cough at night?
+P: Yeah, I wake up coughing two or three nights a week. It's fine though, I'm mostly fine.
+S: Do you smoke?
+P: No. Some of my mates do, so I'm around it a bit.
+S: How is this affecting your work?
+P(worried): I'm a courier, paid per delivery, so stopping costs me. Honestly, I can't afford to be off the bike.
+S: Okay. Any fever?
+P: Not now. I had a bit of a temperature with the cold, but that's gone.
+S: Does anyone in your family have breathing problems?
+P: My mum has asthma.
+S: Alright, thanks, I think that's everything for now.
+
+# What a working pipeline should show (with an API key):
+# - coverage: onset, exercise and cold-air triggers, night symptoms, smoking, occupation impact, concern,
+#   no fever and family history found; the cat trigger, medication (the borrowed inhaler), childhood
+#   history, eczema, hay fever, drug allergies, alcohol and expectation missed
+# - emotional moments: turn 2 (embarrassed, "it's probably nothing") and turn 14 (worried, "can't afford
+#   to be off the bike") both NOT handled: the student moves straight on each time
+# - greets_patient / introduces_self_role done; understandable_language capped at partly ("nocturnal",
+#   "dyspnoea"); closing_summary, next_steps and summarises_inquiry not done

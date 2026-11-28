@@ -1,0 +1,149 @@
+{
+  "case_id": "PM57_day5_consultation03",
+  "source_transcript": "data/primock57/transcripts/day5_consultation03.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation03 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "palpitations"
+  ],
+  "speaker": "patient",
+  "diagnosis": "generalized anxiety disorder",
+  "diagnosis_source": "inferred",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Valerie",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "fashion retailer"
+  },
+  "opening_line": "I've been feeling really anxious over the past few months.",
+  "facts": [
+    {
+      "id": "anxiety_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of anxiety symptoms for two months.",
+      "lay": "I've been feeling anxious for about two months.",
+      "source_quote": "I've been feeling really anxious over the past few months.",
+      "importance": "key",
+      "keywords": [
+        "anxiety",
+        "duration",
+        "time frame"
+      ]
+    },
+    {
+      "id": "new_job_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of anxiety symptoms coincided with starting a new job.",
+      "lay": "I think it started when I began my new job.",
+      "source_quote": "that probably coincides with, me starting a new job",
+      "importance": "key",
+      "keywords": [
+        "new job",
+        "onset",
+        "trigger"
+      ]
+    },
+    {
+      "id": "sleep_disturbance",
+      "category": "presenting complaint",
+      "clinical": "Experiencing insomnia with 3-4 hours of sleep per night.",
+      "lay": "I'm only getting about three or four hours of sleep at night.",
+      "source_quote": "maybe, three, four hours, I'm getting now.",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "hours of sleep"
+      ]
+    },
+    {
+      "id": "low_energy",
+      "category": "presenting complaint",
+      "clinical": "Experiencing low energy levels during the day.",
+      "lay": "My energy level is really low during the day.",
+      "source_quote": "It's just, really, really low",
+      "importance": "supporting",
+      "keywords": [
+        "energy",
+        "fatigue",
+        "daytime"
+      ]
+    },
+    {
+      "id": "avoidance_of_friends",
+      "category": "presenting complaint",
+      "clinical": "Avoiding social interactions due to anxiety.",
+      "lay": "I avoid friends because I don't think I'll have fun.",
+      "source_quote": "I avoid them insomuch that I, feel like I'm.",
+      "importance": "supporting",
+      "keywords": [
+        "social avoidance",
+        "friends",
+        "interaction"
+      ]
+    },
+    {
+      "id": "irregular_heartbeat",
+      "category": "presenting complaint",
+      "clinical": "Describes palpitations as irregular.",
+      "lay": "It feels like an irregular heartbeat.",
+      "source_quote": "Irregular, I think.",
+      "importance": "supporting",
+      "keywords": [
+        "heartbeat",
+        "irregular",
+        "palpitations"
+      ]
+    },
+    {
+      "id": "no_panic_attacks",
+      "category": "negatives",
+      "clinical": "Denies having panic attacks.",
+      "lay": "I've never had a panic attack.",
+      "source_quote": "No, 'cause I think that would just add to the tension",
+      "importance": "supporting",
+      "keywords": [
+        "panic attack",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_suicidal_ideation",
+      "category": "negatives",
+      "clinical": "Denies any suicidal thoughts.",
+      "lay": "I haven't had any suicidal thoughts.",
+      "source_quote": "I haven't had any suicidal thoughts or any, thoughts that have been that extreme",
+      "importance": "supporting",
+      "keywords": [
+        "suicidal thoughts",
+        "denial",
+        "mood"
+      ]
+    },
+    {
+      "id": "family_history_depression",
+      "category": "family history",
+      "clinical": "Family history of depression in mother.",
+      "lay": "My mum has suffered from depression in the past.",
+      "source_quote": "she also suffers from, well she's , suffered from like depression in the past",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "depression",
+        "mother"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "case_id": "ACMQ032",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#32",
+  "reviewed": false,
+  "source": "ACMQ032 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "hypertension_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Chronic lymphocytic leukemia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Arjun",
+    "age": "71 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling really tired and unwell lately.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Patient reports fatigue lasting several months.",
+      "lay": "I've been feeling fatigued for the last few months.",
+      "source_quote": "fatigue and malaise over the last few months.",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "malaise"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient reports significant unintentional weight loss of 18.1 kg over 6 months.",
+      "lay": "I've lost 18.1 kg over the past 6 months without trying.",
+      "source_quote": "unintentional weight loss of 18.1 kg over the past 6 months.",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "unintentional",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_diet_change",
+      "category": "presenting complaint",
+      "clinical": "Patient denies changes in diet that could explain weight loss.",
+      "lay": "I haven't changed my diet or exercise routines.",
+      "source_quote": "does not recall any changes in diet or exercise routines that could explain the weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "exercise",
+        "weight loss"
+      ]
+    },
+    {
+      "id": "diabetes_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of type II diabetes mellitus.",
+      "lay": "I have a history of diabetes.",
+      "source_quote": "history of diabetes mellitus type II",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "chronic condition"
+      ]
+    },
+    {
+      "id": "cancer_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of non-seminomatous testicular cancer treated in the past.",
+      "lay": "I had testicular cancer in the past.",
+      "source_quote": "non-seminomatous testicular cancer treated in the past",
+      "importance": "supporting",
+      "keywords": [
+        "cancer",
+        "medical history",
+        "treatment"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient currently smokes 1 pack of cigarettes per day.",
+      "lay": "I smoke a pack of cigarettes every day.",
+      "source_quote": "Currently smokes 1 pack of cigarettes per day",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "daily use"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Patient drinks a glass of wine daily.",
+      "lay": "I drink a glass of wine every day.",
+      "source_quote": "drinks a glass of wine daily",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "daily",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_illicit_drugs",
+      "category": "negatives",
+      "clinical": "Patient denies any illicit drug use.",
+      "lay": "I don't use any illicit drugs.",
+      "source_quote": "Denies any illicit drug use.",
+      "importance": "supporting",
+      "keywords": [
+        "illicit drugs",
+        "substance use",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient denies having fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Patient denies having night sweats.",
+      "lay": "I haven't experienced night sweats.",
+      "source_quote": "No night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "Patient denies significant changes in bowel habits.",
+      "lay": "My bowel habits haven't changed significantly.",
+      "source_quote": "No significant changes in bowel habits.",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "changes",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

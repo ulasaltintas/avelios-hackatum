@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ070",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#70",
+  "reviewed": false,
+  "source": "ACMQ070 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Dumping Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Helen",
+    "age": "44 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been feeling really confused today.",
+  "facts": [
+    {
+      "id": "confusion_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of confusion.",
+      "lay": "My confusion started this morning.",
+      "source_quote": "confusion that started this morning.",
+      "importance": "key",
+      "keywords": [
+        "confusion",
+        "onset",
+        "acute"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain reported.",
+      "lay": "I've had abdominal pain.",
+      "source_quote": "complained of abdominal pain.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "symptom",
+        "complaint"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea reported.",
+      "lay": "I've had diarrhea.",
+      "source_quote": "diarrhea",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "symptom",
+        "complaint"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue reported.",
+      "lay": "I've been feeling really fatigued.",
+      "source_quote": "fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "symptom",
+        "complaint"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Vomiting reported.",
+      "lay": "I've vomited 3 times.",
+      "source_quote": "has vomited 3 times.",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "symptom",
+        "complaint"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies any fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial",
+        "symptom"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of morbid obesity, diabetes, hypertension, dyslipidemia, and depression.",
+      "lay": "I have a history of morbid obesity and diabetes.",
+      "source_quote": "morbid obesity, diabetes, hypertension, dyslipidemia, a sleeve gastrectomy 1 month ago, and depression with multiple suicide attempts.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "obesity",
+        "diabetes"
+      ]
+    },
+    {
+      "id": "sleeve_gastrectomy",
+      "category": "past medical history",
+      "clinical": "Sleeve gastrectomy performed 1 month ago.",
+      "lay": "I had a sleeve gastrectomy a month ago.",
+      "source_quote": "sleeve gastrectomy 1 month ago",
+      "importance": "supporting",
+      "keywords": [
+        "surgery",
+        "sleeve gastrectomy",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

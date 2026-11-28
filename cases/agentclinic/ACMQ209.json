@@ -1,0 +1,127 @@
+{
+  "case_id": "ACMQ209",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#209",
+  "reviewed": false,
+  "source": "ACMQ209 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Central retinal artery occlusion",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mei",
+    "age": "60 years",
+    "gender": "female",
+    "occupation": "chef"
+  },
+  "opening_line": "I've suddenly lost vision in my right eye.",
+  "facts": [
+    {
+      "id": "sudden_loss_of_vision",
+      "category": "presenting complaint",
+      "clinical": "Acute vision loss in one eye.",
+      "lay": "I've had a sudden, painless loss of vision in my right eye.",
+      "source_quote": "sudden, painless loss of vision in her right eye that occurred 30 minutes ago while watching TV.",
+      "importance": "key",
+      "keywords": [
+        "vision loss",
+        "sudden",
+        "painless",
+        "right eye",
+        "TV"
+      ]
+    },
+    {
+      "id": "vision_loss_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of vision loss was acute.",
+      "lay": "It happened 30 minutes ago.",
+      "source_quote": "that occurred 30 minutes ago",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "30 minutes",
+        "acute",
+        "sudden"
+      ]
+    },
+    {
+      "id": "coronary_artery_disease",
+      "category": "past medical history",
+      "clinical": "History of coronary artery disease.",
+      "lay": "I have a history of coronary artery disease.",
+      "source_quote": "history of coronary artery disease",
+      "importance": "supporting",
+      "keywords": [
+        "coronary artery disease",
+        "history",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I also have hypertension.",
+      "source_quote": "hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "medical history"
+      ]
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes mellitus.",
+      "lay": "I have type 2 diabetes mellitus.",
+      "source_quote": "type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "type 2 diabetes",
+        "diabetes",
+        "medical history"
+      ]
+    },
+    {
+      "id": "medication_adherence_issue",
+      "category": "social history",
+      "clinical": "Difficulty adhering to medication regimen.",
+      "lay": "I have trouble adhering to my medication regimen.",
+      "source_quote": "has had trouble adhering to her medication regimen",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "adherence",
+        "regimen",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other systemic symptoms reported.",
+      "lay": "I haven't had any other symptoms.",
+      "source_quote": "No other systemic symptoms reported",
+      "importance": "supporting",
+      "keywords": [
+        "no other symptoms",
+        "systemic",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

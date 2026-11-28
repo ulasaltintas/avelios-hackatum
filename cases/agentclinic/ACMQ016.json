@@ -1,0 +1,132 @@
+{
+  "case_id": "ACMQ016",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#16",
+  "reviewed": false,
+  "source": "ACMQ016 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_discharge"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Epidermoid cyst",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Marco",
+    "age": "50 years",
+    "gender": "male",
+    "occupation": "traffic warden"
+  },
+  "opening_line": "I've noticed a swelling on the back of my neck that keeps getting bigger.",
+  "facts": [
+    {
+      "id": "swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressively increasing swelling on the nape of the neck for 2 months.",
+      "lay": "I've had a swelling on the nape of my neck for 2 months that keeps getting bigger.",
+      "source_quote": "progressively increasing swelling on the nape of his neck for 2 months",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "nape of neck",
+        "duration",
+        "progressive",
+        "size"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies having a fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies having a fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_pain",
+      "category": "negatives",
+      "clinical": "Denies pain associated with the swelling.",
+      "lay": "It doesn't hurt at all.",
+      "source_quote": "denies...pain, or any discharge from the swelling",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "swelling",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "past_colon_cancer",
+      "category": "past medical history",
+      "clinical": "History of colon cancer for which he underwent colectomy at the age of 43.",
+      "lay": "I had colon cancer and had surgery when I was 43.",
+      "source_quote": "history of colon cancer for which he underwent colectomy at the age of 43",
+      "importance": "supporting",
+      "keywords": [
+        "colon cancer",
+        "surgery",
+        "medical history",
+        "colectomy"
+      ]
+    },
+    {
+      "id": "type_2_diabetes",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes mellitus.",
+      "lay": "I have type 2 diabetes.",
+      "source_quote": "type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "type 2",
+        "insulin"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medical history",
+        "health"
+      ]
+    },
+    {
+      "id": "osteoarthritis_left_knee",
+      "category": "past medical history",
+      "clinical": "History of osteoarthritis of the left knee.",
+      "lay": "I have osteoarthritis in my left knee.",
+      "source_quote": "osteoarthritis of the left knee",
+      "importance": "supporting",
+      "keywords": [
+        "osteoarthritis",
+        "knee",
+        "medical history",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

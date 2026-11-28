@@ -1,0 +1,131 @@
+{
+  "case_id": "ACMQ187",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#187",
+  "reviewed": false,
+  "source": "ACMQ187 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Brief Psychotic Disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Anna",
+    "age": "20 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've been hearing voices lately that really worry me.",
+  "facts": [
+    {
+      "id": "hearing_voices",
+      "category": "presenting complaint",
+      "clinical": "Auditory hallucinations with negative content.",
+      "lay": "I've been hearing voices discussing me negatively and urging me to harm myself.",
+      "source_quote": "hearing voices discussing her negatively and encouraging self-harm",
+      "importance": "key",
+      "keywords": [
+        "auditory hallucinations",
+        "negative voices",
+        "self-harm",
+        "psychosis"
+      ]
+    },
+    {
+      "id": "intrusive_thoughts",
+      "category": "presenting complaint",
+      "clinical": "Presence of intrusive thoughts.",
+      "lay": "I've been having intrusive thoughts that I can't shake off.",
+      "source_quote": "Intrusive thoughts",
+      "importance": "supporting",
+      "keywords": [
+        "intrusive thoughts",
+        "cognitive disturbances"
+      ]
+    },
+    {
+      "id": "difficulty_concentrating",
+      "category": "presenting complaint",
+      "clinical": "Impaired concentration due to psychological distress.",
+      "lay": "I'm finding it difficult to concentrate at work and in my studies.",
+      "source_quote": "Difficulty concentrating at work and school",
+      "importance": "supporting",
+      "keywords": [
+        "concentration",
+        "focus",
+        "cognitive impairment"
+      ]
+    },
+    {
+      "id": "recent_bereavement",
+      "category": "presenting complaint",
+      "clinical": "Recent significant bereavement as a stressor.",
+      "lay": "My father passed away from lung cancer just a week ago.",
+      "source_quote": "The patient's father passed away from lung cancer 1 week ago",
+      "importance": "supporting",
+      "keywords": [
+        "bereavement",
+        "loss",
+        "stress"
+      ]
+    },
+    {
+      "id": "no_past_medical_history",
+      "category": "negatives",
+      "clinical": "No previous psychiatric or medical history.",
+      "lay": "I don't have any known history of medical or psychiatric illnesses.",
+      "source_quote": "No known history of medical or psychiatric illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "psychiatric history"
+      ]
+    },
+    {
+      "id": "no_recent_medication",
+      "category": "negatives",
+      "clinical": "Denial of recent medication use.",
+      "lay": "I haven't taken any medication recently.",
+      "source_quote": "Denies recent medication use",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "treatment history"
+      ]
+    },
+    {
+      "id": "no_substance_use",
+      "category": "negatives",
+      "clinical": "No reported substance use.",
+      "lay": "I don't use any substances.",
+      "source_quote": "No reported substance use",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "drug history"
+      ]
+    },
+    {
+      "id": "no_similar_episodes",
+      "category": "negatives",
+      "clinical": "Denial of previous similar episodes.",
+      "lay": "I've never had episodes like this before.",
+      "source_quote": "Denies any history of similar episodes",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "psychotic episodes"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

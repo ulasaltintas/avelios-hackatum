@@ -1,0 +1,98 @@
+{
+  "case_id": "ACMQ174",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#174",
+  "reviewed": false,
+  "source": "ACMQ174 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Actinic Keratosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Omar",
+    "age": "68 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've come in for a routine checkup.",
+  "facts": [
+    {
+      "id": "scalp_lesion",
+      "category": "presenting complaint",
+      "clinical": "Presence of a lesion on the scalp.",
+      "lay": "I have a lesion on my scalp.",
+      "source_quote": "Presence of a lesion on the scalp",
+      "importance": "key",
+      "keywords": [
+        "lesion",
+        "scalp",
+        "skin",
+        "checkup"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant medical history.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No significant medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "No history of smoking.",
+      "lay": "I don't smoke.",
+      "source_quote": "No history of smoking.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "Drinks alcohol occasionally.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any symptoms of fatigue, weight loss, fever, or other systemic symptoms.",
+      "lay": "I don't have any symptoms of fatigue, weight loss, or fever.",
+      "source_quote": "Denies any symptoms of fatigue, weight loss, fever, or other systemic symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "weight loss",
+        "fever",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

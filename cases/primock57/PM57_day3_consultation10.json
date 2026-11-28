@@ -1,0 +1,150 @@
+{
+  "case_id": "PM57_day3_consultation10",
+  "source_transcript": "data/primock57/transcripts/day3_consultation10.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation10 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "abdominal_pain"
+  ],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Michael",
+    "age": "40 years",
+    "gender": "male",
+    "occupation": "electrician"
+  },
+  "opening_line": "Hello, I've been suffering from bad diarrhea.",
+  "facts": [
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea lasting for three days.",
+      "lay": "It's been happening for about three days now.",
+      "source_quote": "it's been happening for about, three days now?",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "diarrhea",
+        "three days"
+      ]
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea occurring four to five times a day.",
+      "lay": "I'm going to the toilet four to five times a day.",
+      "source_quote": "Four to five times, yeah.",
+      "importance": "key",
+      "keywords": [
+        "frequency",
+        "diarrhea",
+        "toilet visits"
+      ]
+    },
+    {
+      "id": "diarrhea_character",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea described as both watery and loose stools.",
+      "lay": "It probably depends on the time of day to be honest.",
+      "source_quote": "It probably depends on the time of day to be honest.",
+      "importance": "supporting",
+      "keywords": [
+        "character",
+        "watery",
+        "loose stools"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Patient experienced vomiting once.",
+      "lay": "I threw up once, yeah.",
+      "source_quote": "I threw up once, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "throwing up"
+      ]
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood present in stool.",
+      "lay": "No, there's no blood.",
+      "source_quote": "No blood.",
+      "importance": "key",
+      "keywords": [
+        "blood",
+        "stool",
+        "hemorrhage"
+      ]
+    },
+    {
+      "id": "no_mucus_in_stool",
+      "category": "negatives",
+      "clinical": "No mucus present in stool.",
+      "lay": "No, there's no mucus.",
+      "source_quote": "No mucus.",
+      "importance": "supporting",
+      "keywords": [
+        "mucus",
+        "stool",
+        "hemorrhage"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No significant fever reported.",
+      "lay": "Maybe a little bit, but it hasn't been too worrying.",
+      "source_quote": "maybe a little bit, but.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "appetite_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient reports loss of appetite.",
+      "lay": "I've had a little bit of appetite loss, I guess worse than normal.",
+      "source_quote": "a little bit of appetite loss I guess worse than normal.",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "loss",
+        "eating"
+      ]
+    },
+    {
+      "id": "past_medical_history_asthma",
+      "category": "past medical history",
+      "clinical": "Patient has a history of asthma.",
+      "lay": "I probably had asthma, or I guess I still have it.",
+      "source_quote": "Probably I I had asthma.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "medical history",
+        "respiratory condition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "case_id": "ACMQ156",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#156",
+  "reviewed": false,
+  "source": "ACMQ156 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Pneumonia",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Grace",
+    "age": "57 years",
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've been feeling really unwell since my surgery.",
+  "facts": [
+    {
+      "id": "right_chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Right-sided chest pain that increases on inspiration.",
+      "lay": "I've got right-sided chest pain that gets worse when I breathe in.",
+      "source_quote": "Right-sided chest pain that increases on inspiration",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "inspiration",
+        "right side",
+        "respiratory",
+        "pleuritic"
+      ]
+    },
+    {
+      "id": "productive_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Productive cough for the last 12 hours.",
+      "lay": "I've had a productive cough for the last 12 hours.",
+      "source_quote": "Productive cough for the last 12 hours",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "productive",
+        "duration",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Fever starting three days after surgery.",
+      "lay": "I've had a fever since three days after my surgery.",
+      "source_quote": "fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "onset",
+        "surgery",
+        "infection",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "chills_onset",
+      "category": "presenting complaint",
+      "clinical": "Chills starting three days after surgery.",
+      "lay": "I've been having chills since three days after my surgery.",
+      "source_quote": "chills",
+      "importance": "supporting",
+      "keywords": [
+        "chills",
+        "onset",
+        "surgery",
+        "infection",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache starting three days after surgery.",
+      "lay": "I've had a headache since three days after my surgery.",
+      "source_quote": "headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "onset",
+        "surgery",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "surgery_recent",
+      "category": "past medical history",
+      "clinical": "Open cholecystectomy three days prior.",
+      "lay": "I had an open cholecystectomy three days ago.",
+      "source_quote": "Open cholecystectomy three days prior",
+      "importance": "supporting",
+      "keywords": [
+        "surgery",
+        "cholecystectomy",
+        "recent",
+        "medical history",
+        "procedure"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Current smoker, one pack daily for 17 years.",
+      "lay": "I've been smoking one pack of cigarettes daily for 17 years.",
+      "source_quote": "Current smoker, one pack daily for 17 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history",
+        "social",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_chronic_conditions",
+      "category": "past medical history",
+      "clinical": "No chronic conditions reported.",
+      "lay": "I don't have any chronic conditions.",
+      "source_quote": "None reported",
+      "importance": "supporting",
+      "keywords": [
+        "chronic conditions",
+        "medical history",
+        "health",
+        "past",
+        "none"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "past medical history",
+      "clinical": "No medications reported.",
+      "lay": "I'm not on any medications.",
+      "source_quote": "None reported",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "history",
+        "none",
+        "treatment",
+        "drugs"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

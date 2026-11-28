@@ -1,0 +1,171 @@
+{
+  "case_id": "ACMQ064",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#64",
+  "reviewed": false,
+  "source": "ACMQ064 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Schizoaffective disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Lucy",
+    "age": "23 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really sad for the past few months.",
+  "facts": [
+    {
+      "id": "persistent_sadness_duration",
+      "category": "presenting complaint",
+      "clinical": "4-month history of persistent sadness.",
+      "lay": "I've been feeling persistently sad for 4 months.",
+      "source_quote": "4-month history of feeling persistently sad.",
+      "importance": "key",
+      "keywords": [
+        "sadness",
+        "duration",
+        "mood",
+        "depression"
+      ]
+    },
+    {
+      "id": "sleep_trouble",
+      "category": "presenting complaint",
+      "clinical": "Significant trouble sleeping.",
+      "lay": "I've had significant trouble sleeping.",
+      "source_quote": "significant trouble sleeping",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "difficulty",
+        "rest"
+      ]
+    },
+    {
+      "id": "appetite_decrease",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "I've had a decreased appetite.",
+      "source_quote": "decreased appetite",
+      "importance": "key",
+      "keywords": [
+        "appetite",
+        "eating",
+        "nutrition",
+        "weight"
+      ]
+    },
+    {
+      "id": "concentration_difficulty",
+      "category": "presenting complaint",
+      "clinical": "Difficulty concentrating at work.",
+      "lay": "I've had difficulty concentrating at work.",
+      "source_quote": "difficulty concentrating",
+      "importance": "key",
+      "keywords": [
+        "concentration",
+        "focus",
+        "work",
+        "attention"
+      ]
+    },
+    {
+      "id": "auditory_hallucinations_onset",
+      "category": "presenting complaint",
+      "clinical": "Auditory hallucinations began 7 months ago.",
+      "lay": "I've been hearing voices for 7 months.",
+      "source_quote": "These hallucinations began 7 months ago",
+      "importance": "key",
+      "keywords": [
+        "hallucinations",
+        "auditory",
+        "voices",
+        "perception"
+      ]
+    },
+    {
+      "id": "worthlessness_feelings",
+      "category": "presenting complaint",
+      "clinical": "Experiences feelings of worthlessness.",
+      "lay": "I feel worthless.",
+      "source_quote": "voices telling her she is worthless",
+      "importance": "key",
+      "keywords": [
+        "worthlessness",
+        "self-esteem",
+        "negative thoughts",
+        "emotions"
+      ]
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "negatives",
+      "clinical": "Denies using alcohol.",
+      "lay": "I don't use alcohol.",
+      "source_quote": "denies alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "substance use",
+        "drugs",
+        "history"
+      ]
+    },
+    {
+      "id": "no_illicit_drug_use",
+      "category": "negatives",
+      "clinical": "Denies using illicit substances.",
+      "lay": "I don't use illicit drugs.",
+      "source_quote": "denies illicit substances",
+      "importance": "supporting",
+      "keywords": [
+        "illicit drugs",
+        "substance use",
+        "history",
+        "drugs"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past",
+        "health",
+        "conditions"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any other systemic symptoms.",
+      "lay": "I don't have any other systemic symptoms.",
+      "source_quote": "denies any other systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms",
+        "health",
+        "issues",
+        "concerns"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

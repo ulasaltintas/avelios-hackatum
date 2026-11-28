@@ -1,0 +1,191 @@
+{
+  "case_id": "ACMQ093",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#93",
+  "reviewed": false,
+  "source": "ACMQ093 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Tuberculosis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Omar",
+    "age": "68 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling really unwell for the past six months.",
+  "facts": [
+    {
+      "id": "chronic_cough",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting for 6 months.",
+      "lay": "I've had a cough for six months.",
+      "source_quote": "The patient reports having a fever, cough, weakness, night sweats, and poor appetite persisting for 6 months.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "chronic",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever persisting for 6 months.",
+      "lay": "I've had a fever for six months.",
+      "source_quote": "The patient reports having a fever, cough, weakness, night sweats, and poor appetite persisting for 6 months.",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "duration",
+        "chronic",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of 7.5 kg over 6 months.",
+      "lay": "I've lost 7.5 kg over the past six months.",
+      "source_quote": "He has lost 7.5 kg (16.5 lb) over this period.",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "duration",
+        "amount",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Night sweats persisting for 6 months.",
+      "lay": "I've been having night sweats for six months.",
+      "source_quote": "The patient reports having a fever, cough, weakness, night sweats, and poor appetite persisting for 6 months.",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "generalized_weakness",
+      "category": "presenting complaint",
+      "clinical": "Generalized weakness persisting for 6 months.",
+      "lay": "I've felt weak for six months.",
+      "source_quote": "The patient reports having a fever, cough, weakness, night sweats, and poor appetite persisting for 6 months.",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "poor_appetite",
+      "category": "presenting complaint",
+      "clinical": "Poor appetite persisting for 6 months.",
+      "lay": "I haven't had much of an appetite for six months.",
+      "source_quote": "The patient reports having a fever, cough, weakness, night sweats, and poor appetite persisting for 6 months.",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_breathlessness",
+      "category": "negatives",
+      "clinical": "Denies breathlessness.",
+      "lay": "I haven't had any breathlessness.",
+      "source_quote": "Denies breathlessness.",
+      "importance": "supporting",
+      "keywords": [
+        "breathlessness",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_nasal_discharge",
+      "category": "negatives",
+      "clinical": "Denies nasal discharge.",
+      "lay": "I haven't had any nasal discharge.",
+      "source_quote": "Denies nasal discharge.",
+      "importance": "supporting",
+      "keywords": [
+        "nasal discharge",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_nasal_obstruction",
+      "category": "negatives",
+      "clinical": "Denies nasal obstruction.",
+      "lay": "I haven't had any nasal obstruction.",
+      "source_quote": "Denies nasal obstruction.",
+      "importance": "supporting",
+      "keywords": [
+        "nasal obstruction",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Denies palpitations.",
+      "lay": "I haven't had any palpitations.",
+      "source_quote": "Denies palpitations.",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I haven't had any chest pain.",
+      "source_quote": "Denies chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_digestive_symptoms",
+      "category": "negatives",
+      "clinical": "Denies digestive symptoms.",
+      "lay": "I haven't had any digestive symptoms.",
+      "source_quote": "Denies digestive symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "digestive symptoms",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

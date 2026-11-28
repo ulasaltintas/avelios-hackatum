@@ -1,0 +1,127 @@
+{
+  "case_id": "ACMQ035",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#35",
+  "reviewed": false,
+  "source": "ACMQ035 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "rhinorrhea_onset",
+    "headache_onset"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Erythema Infectiosum",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Charlotte",
+    "age": "11 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've had this rash for a couple of days.",
+  "facts": [
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Mildly pruritic rash on trunk and extremities for 2 days.",
+      "lay": "I've been experiencing a mildly pruritic rash on my trunk and extremities for 2 days.",
+      "source_quote": "The patient has been experiencing a mildly pruritic rash on her trunk and extremities for 2 days.",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "pruritus",
+        "trunk",
+        "extremities"
+      ]
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Low-grade fever developed one week ago.",
+      "lay": "I had a low-grade fever that started a week ago.",
+      "source_quote": "One week ago, she developed symptoms of low-grade fever.",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "low-grade",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "facial_rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Facial rash appeared 4 days after initial symptoms.",
+      "lay": "A facial rash showed up 4 days after I got sick.",
+      "source_quote": "A facial rash appeared 4 days later, sparing the perioral area.",
+      "importance": "supporting",
+      "keywords": [
+        "facial rash",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_respiratory_distress",
+      "category": "negatives",
+      "clinical": "Denies respiratory distress.",
+      "lay": "I don't have any trouble breathing.",
+      "source_quote": "Denies any respiratory distress.",
+      "importance": "supporting",
+      "keywords": [
+        "respiratory distress",
+        "breathing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_joint_pains",
+      "category": "negatives",
+      "clinical": "Denies joint pains.",
+      "lay": "I don't have any joint pains.",
+      "source_quote": "Denies any joint pains.",
+      "importance": "supporting",
+      "keywords": [
+        "joint pains",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_changes_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "Denies changes in bowel habits.",
+      "lay": "I haven't had any changes in my bowel habits.",
+      "source_quote": "Denies any changes in bowel or urinary habits.",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "changes",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_changes_in_urinary_habits",
+      "category": "negatives",
+      "clinical": "Denies changes in urinary habits.",
+      "lay": "I haven't noticed any changes in my urinary habits.",
+      "source_quote": "Denies any changes in bowel or urinary habits.",
+      "importance": "supporting",
+      "keywords": [
+        "urinary habits",
+        "changes",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

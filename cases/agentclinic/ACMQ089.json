@@ -1,0 +1,149 @@
+{
+  "case_id": "ACMQ089",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#89",
+  "reviewed": false,
+  "source": "ACMQ089 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Normal behavior",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Elif",
+    "age": "15 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "She's been struggling in school lately.",
+  "facts": [
+    {
+      "id": "academic_performance",
+      "category": "presenting complaint",
+      "clinical": "Poor academic performance since starting high school.",
+      "lay": "She's been performing poorly academically since starting high school.",
+      "source_quote": "has been performing poorly academically since starting high school.",
+      "importance": "key",
+      "keywords": [
+        "academic performance",
+        "grades",
+        "school",
+        "attention issues"
+      ]
+    },
+    {
+      "id": "communication_issues",
+      "category": "presenting complaint",
+      "clinical": "Lack of communication perceived by mother.",
+      "lay": "I don't talk as much as I used to.",
+      "source_quote": "lack of communication and perceives her daughter as having attention issues.",
+      "importance": "key",
+      "keywords": [
+        "communication",
+        "attention issues",
+        "social interaction"
+      ]
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Irritability towards mother.",
+      "lay": "I've been irritable with my mom.",
+      "source_quote": "shows irritability towards mother",
+      "importance": "supporting",
+      "keywords": [
+        "irritability",
+        "mood",
+        "behavior"
+      ]
+    },
+    {
+      "id": "social_withdrawal",
+      "category": "presenting complaint",
+      "clinical": "Withdrawal from previously enjoyed activities.",
+      "lay": "I don't hang out with my friends anymore.",
+      "source_quote": "Social withdrawal from previously enjoyed activities",
+      "importance": "supporting",
+      "keywords": [
+        "social withdrawal",
+        "activities",
+        "friends"
+      ]
+    },
+    {
+      "id": "disinterest_in_activities",
+      "category": "presenting complaint",
+      "clinical": "Disinterest in previously enjoyed social activities.",
+      "lay": "I used to love cheerleading, but now I don't care about it.",
+      "source_quote": "disinterest in previously enjoyed social activities like hanging out with peers from the cheerleading squad.",
+      "importance": "supporting",
+      "keywords": [
+        "disinterest",
+        "cheerleading",
+        "social activities"
+      ]
+    },
+    {
+      "id": "no_physical_abuse",
+      "category": "negatives",
+      "clinical": "Denies experiencing physical abuse.",
+      "lay": "I haven't been hurt by anyone.",
+      "source_quote": "Denies experiencing physical abuse",
+      "importance": "supporting",
+      "keywords": [
+        "physical abuse",
+        "safety",
+        "well-being"
+      ]
+    },
+    {
+      "id": "no_substance_abuse",
+      "category": "negatives",
+      "clinical": "Denies substance abuse.",
+      "lay": "I don't use drugs or alcohol.",
+      "source_quote": "Denies substance abuse",
+      "importance": "supporting",
+      "keywords": [
+        "substance abuse",
+        "drugs",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "no_suicidal_ideation",
+      "category": "negatives",
+      "clinical": "Denies suicidal ideation or intention to harm others.",
+      "lay": "I'm not thinking about hurting myself or anyone else.",
+      "source_quote": "Denies suicidal ideation or intention to harm others",
+      "importance": "supporting",
+      "keywords": [
+        "suicidal ideation",
+        "self-harm",
+        "safety"
+      ]
+    },
+    {
+      "id": "no_signs_of_depression_or_anxiety",
+      "category": "negatives",
+      "clinical": "Negative for signs of depression or anxiety.",
+      "lay": "I haven't been feeling depressed or anxious.",
+      "source_quote": "Negative for signs of depression or anxiety such as sleep disturbances, significant weight change, or excessive worries.",
+      "importance": "supporting",
+      "keywords": [
+        "depression",
+        "anxiety",
+        "mood"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

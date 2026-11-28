@@ -1,0 +1,149 @@
+{
+  "case_id": "ACMQ059",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#59",
+  "reviewed": false,
+  "source": "ACMQ059 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Lisdexamfetamine intoxication",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "James",
+    "age": "24 years",
+    "gender": "male",
+    "occupation": "chef"
+  },
+  "opening_line": "I've been feeling really on edge lately.",
+  "facts": [
+    {
+      "id": "aggressive_behavior",
+      "category": "presenting complaint",
+      "clinical": "Increased aggression and irritability.",
+      "lay": "I've been displaying increasingly aggressive and unusual behavior.",
+      "source_quote": "displaying increasingly aggressive and unusual behavior.",
+      "importance": "key",
+      "keywords": [
+        "aggression",
+        "irritability",
+        "behavior"
+      ]
+    },
+    {
+      "id": "stress_due_to_exams",
+      "category": "social history",
+      "clinical": "Significant stress related to academic performance.",
+      "lay": "I've been under significant stress due to final exams.",
+      "source_quote": "under significant stress due to final exams",
+      "importance": "key",
+      "keywords": [
+        "stress",
+        "exams",
+        "academic pressure"
+      ]
+    },
+    {
+      "id": "yelling",
+      "category": "presenting complaint",
+      "clinical": "Yelling as a symptom of irritability.",
+      "lay": "I yelled at my computer earlier this evening.",
+      "source_quote": "yelled at his computer",
+      "importance": "supporting",
+      "keywords": [
+        "yelling",
+        "irritability",
+        "anger"
+      ]
+    },
+    {
+      "id": "breaking_objects",
+      "category": "presenting complaint",
+      "clinical": "Destruction of property indicative of aggressive behavior.",
+      "lay": "I broke my computer in frustration.",
+      "source_quote": "broke it",
+      "importance": "supporting",
+      "keywords": [
+        "breaking objects",
+        "destruction",
+        "frustration"
+      ]
+    },
+    {
+      "id": "prolonged_physical_activity",
+      "category": "presenting complaint",
+      "clinical": "Engagement in prolonged physical activity as a coping mechanism.",
+      "lay": "I spent several hours at the gym.",
+      "source_quote": "spent several hours at the gym",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "gym",
+        "physical activity"
+      ]
+    },
+    {
+      "id": "rapid_speech",
+      "category": "presenting complaint",
+      "clinical": "Rapid speech during stressful situations.",
+      "lay": "I was speaking really fast during my exam.",
+      "source_quote": "Rapid speech during exam",
+      "importance": "supporting",
+      "keywords": [
+        "rapid speech",
+        "exam",
+        "stress"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history reported by the roommates.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health"
+      ]
+    },
+    {
+      "id": "no_fever_or_gastrointestinal_symptoms",
+      "category": "negatives",
+      "clinical": "Absence of fever, vomiting, diarrhea, dysuria, or flank pain.",
+      "lay": "I haven't had any fever, vomiting, or diarrhea.",
+      "source_quote": "did not report any fever, vomiting, diarrhea, dysuria, or flank pain prior to the event.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "vomiting",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "diaphoresis",
+      "category": "presenting complaint",
+      "clinical": "Diaphoresis noted during physical examination.",
+      "lay": "I was sweating a lot during the exam.",
+      "source_quote": "the patient is noted to be diaphoretic.",
+      "importance": "supporting",
+      "keywords": [
+        "sweating",
+        "diaphoresis",
+        "physical exam"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "case_id": "ACMQ055",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#55",
+  "reviewed": false,
+  "source": "ACMQ055 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Schizotypal personality disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Mateo",
+    "age": "25 years",
+    "gender": "male",
+    "occupation": "works at a health food store"
+  },
+  "opening_line": "I've been feeling like my health is failing.",
+  "facts": [
+    {
+      "id": "failing_health_duration",
+      "category": "presenting complaint",
+      "clinical": "Ongoing symptoms for eight months.",
+      "lay": "The symptoms have been ongoing for the past eight months.",
+      "source_quote": "The symptoms have been ongoing for the past eight months.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "ongoing",
+        "symptoms",
+        "eight months"
+      ]
+    },
+    {
+      "id": "telepathic_communication_belief",
+      "category": "presenting complaint",
+      "clinical": "Belief in telepathic communication with animals.",
+      "lay": "I believe I could communicate telepathically with animals.",
+      "source_quote": "He reports an inability to communicate telepathically with animals, which he believes he could previously do.",
+      "importance": "key",
+      "keywords": [
+        "telepathy",
+        "communication",
+        "animals",
+        "belief"
+      ]
+    },
+    {
+      "id": "no_improvement_self_medication",
+      "category": "presenting complaint",
+      "clinical": "No improvement with self-medication using herbs.",
+      "lay": "I've started taking assorted Peruvian herbs without any improvement.",
+      "source_quote": "He has started taking assorted Peruvian herbs without any improvement.",
+      "importance": "key",
+      "keywords": [
+        "self-medication",
+        "herbs",
+        "no improvement"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "negatives",
+      "clinical": "Denies taking any medications.",
+      "lay": "I don't take any medications.",
+      "source_quote": "He denies taking any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "denies",
+        "none"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any other physical complaints or symptoms.",
+      "lay": "I don't have any other physical complaints or symptoms.",
+      "source_quote": "Denies any other physical complaints or symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "other symptoms",
+        "denies",
+        "physical complaints"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

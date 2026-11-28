@@ -1,0 +1,162 @@
+{
+  "case_id": "ACMQ072",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#72",
+  "reviewed": false,
+  "source": "ACMQ072 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Labyrinthitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ben",
+    "age": "27 years",
+    "gender": "male",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been feeling like the room is spinning since this morning.",
+  "facts": [
+    {
+      "id": "room_spinning_onset",
+      "category": "presenting complaint",
+      "clinical": "Sustained sensation of vertigo.",
+      "lay": "I've been feeling a sustained sensation of the room spinning since this morning.",
+      "source_quote": "a sustained sensation of the room spinning since this morning",
+      "importance": "key",
+      "keywords": [
+        "vertigo",
+        "dizziness",
+        "spinning sensation"
+      ]
+    },
+    {
+      "id": "nausea_occurrence",
+      "category": "presenting complaint",
+      "clinical": "Occasional nausea associated with vertigo.",
+      "lay": "I occasionally feel nauseous.",
+      "source_quote": "occasionally feels nauseous",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "diphenhydramine_use",
+      "category": "presenting complaint",
+      "clinical": "Use of diphenhydramine for symptom relief.",
+      "lay": "I've taken diphenhydramine to help me sleep and it helps a bit with my symptoms.",
+      "source_quote": "has taken diphenhydramine to help him sleep, which also alleviates his symptoms slightly",
+      "importance": "supporting",
+      "keywords": [
+        "diphenhydramine",
+        "sleep aid",
+        "symptom relief"
+      ]
+    },
+    {
+      "id": "recent_cold",
+      "category": "past medical history",
+      "clinical": "Recent upper respiratory infection.",
+      "lay": "I had a cold a few days ago.",
+      "source_quote": "trying to recover from a cold a few days ago",
+      "importance": "supporting",
+      "keywords": [
+        "cold",
+        "upper respiratory",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "Denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies significant headache.",
+      "lay": "I don't have a significant headache.",
+      "source_quote": "Denies significant headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "Denies ear pain.",
+      "lay": "I don't have any ear pain.",
+      "source_quote": "Denies ear pain",
+      "importance": "supporting",
+      "keywords": [
+        "ear pain",
+        "otologic",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent foreign travel.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies recent foreign travel",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "exposure",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_new_medications",
+      "category": "negatives",
+      "clinical": "Denies use of new medications.",
+      "lay": "I haven't started any new medications.",
+      "source_quote": "Denies use of new medications",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "drugs",
+        "treatment"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

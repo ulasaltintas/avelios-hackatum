@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ116",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#116",
+  "reviewed": false,
+  "source": "ACMQ116 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Somatization disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Laura",
+    "age": "21 years",
+    "gender": "female",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "I've been having pain in my right arm and some other issues.",
+  "facts": [
+    {
+      "id": "right_arm_pain",
+      "category": "presenting complaint",
+      "clinical": "Right arm pain with limited range of motion.",
+      "lay": "I've been having pain in my right arm.",
+      "source_quote": "The patient presents to the emergency room with complaints of right arm pain, limited range of motion.",
+      "importance": "key",
+      "keywords": [
+        "arm pain",
+        "range of motion",
+        "pain severity"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea.",
+      "lay": "I've also been having diarrhea.",
+      "source_quote": "diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel habits",
+        "stool consistency"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "appetite changes"
+      ]
+    },
+    {
+      "id": "pain_during_intercourse",
+      "category": "presenting complaint",
+      "clinical": "Pain during intercourse.",
+      "lay": "I experience pain during intercourse.",
+      "source_quote": "She also experiences pain during intercourse.",
+      "importance": "supporting",
+      "keywords": [
+        "pain during intercourse",
+        "sexual health",
+        "gynecological issues"
+      ]
+    },
+    {
+      "id": "no_recent_trauma",
+      "category": "negatives",
+      "clinical": "No recent trauma to the arm.",
+      "lay": "I haven't had any recent trauma to my arm.",
+      "source_quote": "She reports no recent trauma to the arm.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "accident"
+      ]
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "Denies recent illness, fever, vomiting.",
+      "lay": "I haven't been sick recently.",
+      "source_quote": "Denies recent illness, fever, vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illness",
+        "fever",
+        "vomiting"
+      ]
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "No significant weight changes.",
+      "lay": "I haven't had any significant weight changes.",
+      "source_quote": "No significant weight changes or chronic illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "weight changes",
+        "weight loss",
+        "weight gain"
+      ]
+    },
+    {
+      "id": "frequent_er_visits",
+      "category": "past medical history",
+      "clinical": "Frequent ER visits with similar presentation.",
+      "lay": "I've been to the ER multiple times for similar issues.",
+      "source_quote": "The patient has a significant history of being in the ER multiple times in the past year with similar symptoms.",
+      "importance": "key",
+      "keywords": [
+        "ER visits",
+        "medical history",
+        "symptom recurrence"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "case_id": "PM57_day2_consultation05",
+  "source_transcript": "data/primock57/transcripts/day2_consultation05.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation05 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "TIA",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "John",
+    "age": "32 years",
+    "gender": "male",
+    "occupation": "doctor"
+  },
+  "opening_line": "I've been experiencing very weird symptoms, over the past month or so.",
+  "facts": [
+    {
+      "id": "symptoms_onset",
+      "category": "presenting complaint",
+      "clinical": "Symptoms started about a month and a half to two months ago.",
+      "lay": "It started with feeling very tired, but for a couple of days, and then I get back to normal.",
+      "source_quote": "it started with, feeling very tired, but for a couple of days, and then I get back to normal.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "duration",
+        "symptoms",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "numbness_pins_and_needles",
+      "category": "presenting complaint",
+      "clinical": "Episodes of numbness and pins and needles in the right hand.",
+      "lay": "I started losing feeling in my hands and arms. I get a weird sensation like, uh, I guess, pins and needles.",
+      "source_quote": "I started losing feeling, in my hands and arms. I get a weird sensation like, uh, I guess, pins and needles.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "pins and needles",
+        "right hand",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "right_hand_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are localized to the right hand and arm.",
+      "lay": "The pins and needles are in the hand, but I feel like my arm is getting weaker.",
+      "source_quote": "the pins and needles are in the hand, but I feel like my arm is getting weaker.",
+      "importance": "key",
+      "keywords": [
+        "right hand",
+        "symptoms",
+        "weakness",
+        "numbness"
+      ]
+    },
+    {
+      "id": "episodes_frequency",
+      "category": "presenting complaint",
+      "clinical": "Episodes have increased in frequency from once a week to a couple of times a day.",
+      "lay": "They have been getting more regular. So at the start, it would be maybe once a week, but now it's getting a couple of times a day.",
+      "source_quote": "They have been getting more regular. So at the start, it would be maybe once a week, uh, to every once , once a month, but now it's getting uh, uh, a couple of times a day.",
+      "importance": "key",
+      "keywords": [
+        "frequency",
+        "episodes",
+        "symptoms",
+        "daily"
+      ]
+    },
+    {
+      "id": "weakness_leg",
+      "category": "presenting complaint",
+      "clinical": "Episodes of weakness in the right leg associated with gait disturbances.",
+      "lay": "My colleague said, I'm walking slightly differently to normal.",
+      "source_quote": "my colleague said, I'm walking slightly differently to normal.",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "leg",
+        "gait",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "difficulty_holding_objects",
+      "category": "presenting complaint",
+      "clinical": "Difficulty holding objects during episodes.",
+      "lay": "Recently I've noticed, I can't hold my cup of coffee.",
+      "source_quote": "recently I've noticed, I can't hold my cup of coffee.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty",
+        "holding",
+        "objects",
+        "coffee"
+      ]
+    },
+    {
+      "id": "no_dysphagia",
+      "category": "negatives",
+      "clinical": "No difficulty swallowing reported.",
+      "lay": "Not currently, no.",
+      "source_quote": "Not currently, no.",
+      "importance": "supporting",
+      "keywords": [
+        "swallowing",
+        "difficulty",
+        "symptoms",
+        "episodes"
+      ]
+    },
+    {
+      "id": "no_dysphasia",
+      "category": "negatives",
+      "clinical": "No difficulty speaking reported.",
+      "lay": "No, I can speak fine.",
+      "source_quote": "No, I can speak fine.",
+      "importance": "supporting",
+      "keywords": [
+        "speaking",
+        "difficulty",
+        "symptoms",
+        "episodes"
+      ]
+    },
+    {
+      "id": "family_history_stroke",
+      "category": "family history",
+      "clinical": "Family history of stroke; father had carotid endarterectomy.",
+      "lay": "My father has had an operation to the side of his neck, to reduce the risk of stroke.",
+      "source_quote": "My father has had a, operation to the side of his neck, to reduce the risk of stroke.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "stroke",
+        "father",
+        "operation"
+      ]
+    },
+    {
+      "id": "aspirin_use",
+      "category": "medication",
+      "clinical": "Patient takes aspirin daily on his own accord.",
+      "lay": "I take an aspirin, seventy five milligrams, once a day.",
+      "source_quote": "I take an aspirin, seventy five milligrams, once a day.",
+      "importance": "supporting",
+      "keywords": [
+        "aspirin",
+        "medication",
+        "daily",
+        "self-prescribed"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

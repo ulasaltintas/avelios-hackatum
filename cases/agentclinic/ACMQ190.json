@@ -1,0 +1,127 @@
+{
+  "case_id": "ACMQ190",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#190",
+  "reviewed": false,
+  "source": "ACMQ190 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "abdominal_pain",
+    "history_of_constipation",
+    "history_of_anxiety",
+    "history_of_substance_abuse"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Borderline personality disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Chiara",
+    "age": "22 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having some abdominal pain and contractions.",
+  "facts": [
+    {
+      "id": "bloody_vaginal_discharge",
+      "category": "presenting complaint",
+      "clinical": "Presence of bloody vaginal discharge.",
+      "lay": "I've noticed some bloody vaginal discharge.",
+      "source_quote": "Bloody vaginal discharge",
+      "importance": "key",
+      "keywords": [
+        "vaginal discharge",
+        "bleeding",
+        "spotting",
+        "menstrual",
+        "pregnancy complications"
+      ]
+    },
+    {
+      "id": "positive_pregnancy_test",
+      "category": "presenting complaint",
+      "clinical": "Recent positive pregnancy test indicating pregnancy.",
+      "lay": "I had a recent positive pregnancy test.",
+      "source_quote": "Recent positive pregnancy test",
+      "importance": "key",
+      "keywords": [
+        "pregnancy test",
+        "positive",
+        "confirmation",
+        "gestation",
+        "hormones"
+      ]
+    },
+    {
+      "id": "emotional_distress",
+      "category": "presenting complaint",
+      "clinical": "Emotional distress related to the news of a spontaneous abortion.",
+      "lay": "I've been feeling really emotional since I learned about the miscarriage.",
+      "source_quote": "Emotional distress upon learning of a spontaneous abortion",
+      "importance": "key",
+      "keywords": [
+        "emotional distress",
+        "miscarriage",
+        "grief",
+        "loss",
+        "mental health"
+      ]
+    },
+    {
+      "id": "anger_post_news",
+      "category": "presenting complaint",
+      "clinical": "Anger and aggression following distressing news.",
+      "lay": "I've been feeling angry and aggressive since I got the news.",
+      "source_quote": "Anger and aggression post-news",
+      "importance": "supporting",
+      "keywords": [
+        "anger",
+        "aggression",
+        "emotional response",
+        "stress",
+        "reaction"
+      ]
+    },
+    {
+      "id": "new_lacerations",
+      "category": "presenting complaint",
+      "clinical": "New lacerations on wrists indicating possible self-harm.",
+      "lay": "I've got some new lacerations on my wrists.",
+      "source_quote": "New lacerations over her wrists",
+      "importance": "supporting",
+      "keywords": [
+        "self-harm",
+        "lacerations",
+        "injury",
+        "mental health",
+        "coping mechanisms"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Patient is not currently on any medications.",
+      "lay": "I'm not taking any medications right now.",
+      "source_quote": "The patient is not currently on any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "prescriptions",
+        "therapy",
+        "health management"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "case_id": "ACMQ150",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#150",
+  "reviewed": false,
+  "source": "ACMQ150 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Brief Psychotic Disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Rachel",
+    "age": "20 years",
+    "gender": "female",
+    "occupation": "office administrator"
+  },
+  "opening_line": "She's been acting really strange since her dad passed away.",
+  "facts": [
+    {
+      "id": "bizarre_behavior_duration",
+      "category": "presenting complaint",
+      "clinical": "Behavioral changes following a significant loss.",
+      "lay": "She's been experiencing bizarre behavior for the past week.",
+      "source_quote": "bizarre behavior for the past week",
+      "importance": "key",
+      "keywords": [
+        "bizarre behavior",
+        "changes",
+        "emotional response",
+        "grief"
+      ]
+    },
+    {
+      "id": "auditory_hallucinations",
+      "category": "presenting complaint",
+      "clinical": "Presence of auditory hallucinations without external stimuli.",
+      "lay": "I've been hearing voices that aren't there.",
+      "source_quote": "hearing voices that are not present",
+      "importance": "key",
+      "keywords": [
+        "auditory hallucinations",
+        "voices",
+        "hearing",
+        "psychosis"
+      ]
+    },
+    {
+      "id": "intrusive_thoughts",
+      "category": "presenting complaint",
+      "clinical": "Presence of intrusive thoughts that disrupt normal cognitive processes.",
+      "lay": "I've been having intrusive thoughts.",
+      "source_quote": "experiencing intrusive thoughts",
+      "importance": "key",
+      "keywords": [
+        "intrusive thoughts",
+        "cognitive disruption",
+        "thoughts",
+        "psychological symptoms"
+      ]
+    },
+    {
+      "id": "no_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No previous medical or psychiatric conditions reported.",
+      "lay": "She has no history of medical or psychiatric illness.",
+      "source_quote": "No history of medical or psychiatric illness",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "psychiatric history",
+        "previous conditions",
+        "health background"
+      ]
+    },
+    {
+      "id": "no_substance_use",
+      "category": "social history",
+      "clinical": "Denial of substance use or medication history.",
+      "lay": "She doesn't use any medications or substances.",
+      "source_quote": "denies the use of medications or substances",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "medications",
+        "drug history",
+        "alcohol"
+      ]
+    },
+    {
+      "id": "no_sensory_disturbances",
+      "category": "negatives",
+      "clinical": "Denial of other sensory disturbances aside from auditory hallucinations.",
+      "lay": "She doesn't have any sensory disturbances other than hearing voices.",
+      "source_quote": "any sensory disturbances other than auditory hallucinations",
+      "importance": "supporting",
+      "keywords": [
+        "sensory disturbances",
+        "auditory",
+        "visual",
+        "tactile"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denial of fever as a symptom.",
+      "lay": "She doesn't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "infection",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denial of vomiting as a symptom.",
+      "lay": "She hasn't been vomiting.",
+      "source_quote": "vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "gastrointestinal",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denial of headache as a symptom.",
+      "lay": "She doesn't have a headache.",
+      "source_quote": "Denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptoms",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

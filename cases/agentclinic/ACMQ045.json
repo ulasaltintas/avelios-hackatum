@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ045",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#45",
+  "reviewed": false,
+  "source": "ACMQ045 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "cough_triggers"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Asthma",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Helen",
+    "age": "59 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been having some trouble breathing and coughing lately.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Episodic cough lasting for one month.",
+      "lay": "I've had a cough for a month.",
+      "source_quote": "1-month history of episodic cough",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "episodic"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath lasting for one month.",
+      "lay": "I've been short of breath for a month.",
+      "source_quote": "1-month history of episodic cough and shortness of breath",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "duration",
+        "episodic"
+      ]
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is nonproductive.",
+      "lay": "My cough is dry and doesn't bring anything up.",
+      "source_quote": "The cough is nonproductive",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "character",
+        "nonproductive"
+      ]
+    },
+    {
+      "id": "recent_upper_respiratory_infection",
+      "category": "past medical history",
+      "clinical": "History of recent upper respiratory tract infection symptoms.",
+      "lay": "I had a fever, sore throat, and nasal congestion 8 weeks ago.",
+      "source_quote": "experienced fever, sore throat, and nasal congestion 8 weeks ago",
+      "importance": "supporting",
+      "keywords": [
+        "upper respiratory infection",
+        "fever",
+        "sore throat"
+      ]
+    },
+    {
+      "id": "hypertension_history",
+      "category": "past medical history",
+      "clinical": "10-year history of hypertension managed with enalapril.",
+      "lay": "I've had high blood pressure for 10 years and take medication for it.",
+      "source_quote": "10-year history of hypertension, currently managed with enalapril",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medication",
+        "history"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "History of smoking half a pack of cigarettes daily for 16 years.",
+      "lay": "I've been smoking half a pack of cigarettes a day for 16 years.",
+      "source_quote": "smoking half a pack of cigarettes daily for 16 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "Denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Denies palpitations.",
+      "lay": "I haven't felt any palpitations.",
+      "source_quote": "Denies palpitations",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

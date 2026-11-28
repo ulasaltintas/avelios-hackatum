@@ -1,0 +1,177 @@
+{
+  "case_id": "ACMQ213",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#213",
+  "reviewed": false,
+  "source": "ACMQ213 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_alcohol_use",
+    "no_recreational_drugs"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Crohn’s disease",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Charlotte",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "caretaker"
+  },
+  "opening_line": "I've been having diarrhea for a month.",
+  "facts": [
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Intermittent diarrhea for one month.",
+      "lay": "I've had diarrhea for the past month.",
+      "source_quote": "the diarrhea has been intermittently present for the past month",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "duration",
+        "intermittent"
+      ]
+    },
+    {
+      "id": "blood_in_stool",
+      "category": "presenting complaint",
+      "clinical": "Stool often loose and associated with blood.",
+      "lay": "My stool is often loose and has blood in it.",
+      "source_quote": "the stool often being loose and associated with blood",
+      "importance": "key",
+      "keywords": [
+        "blood",
+        "stool",
+        "loose"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Lower abdominal pain associated with diarrhea.",
+      "lay": "I've been experiencing lower abdominal pain.",
+      "source_quote": "experiencing lower abdominal pain along with the diarrhea",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "lower",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "denies any recent travel history",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "history",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "social history",
+      "clinical": "Not currently on any medications.",
+      "lay": "I'm not on any medications right now.",
+      "source_quote": "is not currently on any medications",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "current",
+        "none"
+      ]
+    },
+    {
+      "id": "no_tobacco_use",
+      "category": "social history",
+      "clinical": "Denies use of tobacco.",
+      "lay": "I don't use tobacco.",
+      "source_quote": "denies use of tobacco",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "use",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denies",
+        "none"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "denies",
+        "none"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "denies",
+        "none"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I haven't had night sweats.",
+      "source_quote": "denies night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "denies",
+        "none"
+      ]
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "Denies recent sick contacts.",
+      "lay": "I haven't been around anyone sick recently.",
+      "source_quote": "denies recent travel, or sick contacts",
+      "importance": "supporting",
+      "keywords": [
+        "sick contacts",
+        "denies",
+        "none"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

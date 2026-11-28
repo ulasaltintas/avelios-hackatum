@@ -1,0 +1,123 @@
+{
+  "case_id": "ACMQ097",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#97",
+  "reviewed": false,
+  "source": "ACMQ097 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Neonatal Respiratory Distress Syndrome (NRDS)",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Fatima",
+    "age": "2 weeks",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "My baby is having trouble breathing.",
+  "facts": [
+    {
+      "id": "respiratory_distress",
+      "category": "presenting complaint",
+      "clinical": "Respiratory distress in a newborn.",
+      "lay": "My baby is having trouble breathing.",
+      "source_quote": "Respiratory distress",
+      "importance": "key",
+      "keywords": [
+        "breathing",
+        "distress",
+        "newborn"
+      ]
+    },
+    {
+      "id": "tachypnea",
+      "category": "presenting complaint",
+      "clinical": "Tachypnea observed in the newborn.",
+      "lay": "My baby is breathing fast.",
+      "source_quote": "Tachypnea",
+      "importance": "key",
+      "keywords": [
+        "breathing rate",
+        "fast breathing",
+        "newborn"
+      ]
+    },
+    {
+      "id": "retractions",
+      "category": "presenting complaint",
+      "clinical": "Subcostal and intercostal retractions noted.",
+      "lay": "I can see my baby's ribs when they breathe.",
+      "source_quote": "Subcostal and intercostal retractions",
+      "importance": "key",
+      "keywords": [
+        "retractions",
+        "breathing effort",
+        "newborn"
+      ]
+    },
+    {
+      "id": "nasal_flaring",
+      "category": "presenting complaint",
+      "clinical": "Nasal flaring observed in the newborn.",
+      "lay": "My baby's nose is flaring when they breathe.",
+      "source_quote": "Nasal flaring",
+      "importance": "key",
+      "keywords": [
+        "nasal flaring",
+        "breathing",
+        "newborn"
+      ]
+    },
+    {
+      "id": "cyanosis",
+      "category": "presenting complaint",
+      "clinical": "Cyanosis present in the newborn.",
+      "lay": "My baby looks a bit blue.",
+      "source_quote": "Cyanosis",
+      "importance": "key",
+      "keywords": [
+        "cyanosis",
+        "blue",
+        "newborn"
+      ]
+    },
+    {
+      "id": "cyanosis_improves_with_oxygen",
+      "category": "presenting complaint",
+      "clinical": "Cyanosis improves with oxygen administration.",
+      "lay": "The blue color gets better when they get oxygen.",
+      "source_quote": "The cyanosis improves with oxygen administration.",
+      "importance": "supporting",
+      "keywords": [
+        "oxygen",
+        "cyanosis",
+        "improvement"
+      ]
+    },
+    {
+      "id": "no_feeding_difficulties",
+      "category": "negatives",
+      "clinical": "No feeding difficulties reported prior to onset of symptoms.",
+      "lay": "My baby hasn't had any trouble feeding.",
+      "source_quote": "No feeding difficulties were noted prior to onset of symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "feeding",
+        "difficulties",
+        "newborn"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "gender": true,
+    "name": true,
+    "allergies": true
+  }
+}

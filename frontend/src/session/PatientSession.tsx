@@ -1,6 +1,16 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import type { Preferences } from '../onboarding/options'
-import { createSession, endSession, getStatus, sendTurn, type Results, type SessionInfo, type Status } from './api'
+import {
+  createSession,
+  endSession,
+  getStatus,
+  sendTurn,
+  type ReportProgress as Progress,
+  type Results,
+  type SessionInfo,
+  type Status,
+} from './api'
+import ReportProgress from './ReportProgress'
 import ResultsView from './Results'
 import { Player, Recorder, type Heard } from './voice'
 
@@ -25,6 +35,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [speaking, setSpeaking] = useState(false)
   const [results, setResults] = useState<Results | null>(null)
   const [scoring, setScoring] = useState(false)
+  const [reportProgress, setReportProgress] = useState<Progress | null>(null) // steps of the report being written
   const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
   const bottom = useRef<HTMLDivElement>(null)
   const player = useRef(new Player())
@@ -157,14 +168,16 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     player.current.stop()
     recorder.current?.release()
     setScoring(true)
+    setReportProgress(null)
     setError(null)
     try {
-      setResults(await endSession(session.session_id))
+      setResults(await endSession(session.session_id, setReportProgress))
       setEnded(true)
     } catch (err) {
       setError(`Couldn't write your feedback: ${err instanceof Error ? err.message : String(err)}`)
     } finally {
       setScoring(false)
+      setReportProgress(null)
     }
   }
 
@@ -190,6 +203,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
 
   return (
     <div className="bg-aurora flex h-screen flex-col">
+      {scoring && <ReportProgress progress={reportProgress} />}
       <header className="border-b border-white/10">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
           <div className="min-w-0">

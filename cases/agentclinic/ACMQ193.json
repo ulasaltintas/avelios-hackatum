@@ -1,0 +1,110 @@
+{
+  "case_id": "ACMQ193",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#193",
+  "reviewed": false,
+  "source": "ACMQ193 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Lambert-Eaton Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Oliver",
+    "age": "53 years",
+    "gender": "male",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been having trouble walking up stairs lately.",
+  "facts": [
+    {
+      "id": "chronic_cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting 3 months.",
+      "lay": "I've had a chronic cough for 3 months.",
+      "source_quote": "3-month history of chronic cough",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "chronic"
+      ]
+    },
+    {
+      "id": "difficulty_walking_stairs",
+      "category": "presenting complaint",
+      "clinical": "Difficulty walking up stairs, progressively worsening.",
+      "lay": "I've been having difficulty walking up stairs.",
+      "source_quote": "progressively worsening difficulty in walking up stairs",
+      "importance": "key",
+      "keywords": [
+        "difficulty",
+        "stairs",
+        "walking"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of 4.6 kg over 6 months.",
+      "lay": "I've lost 4.6 kg over the last 6 months.",
+      "source_quote": "weight loss of 4.6 kg (10.1 lb)",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "duration",
+        "amount"
+      ]
+    },
+    {
+      "id": "improvement_post_exercise",
+      "category": "presenting complaint",
+      "clinical": "Improvement in muscle strength after exercise.",
+      "lay": "My ability to climb stairs improves after I have exercised.",
+      "source_quote": "his ability to climb stairs improves after he has exercised",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "improvement",
+        "muscle strength"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes one pack of cigarettes daily for 35 years.",
+      "lay": "I've been smoking one pack of cigarettes daily for 35 years.",
+      "source_quote": "smoking one pack of cigarettes daily for 35 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant previous medical or surgical history.",
+      "lay": "I don't have any significant previous medical history.",
+      "source_quote": "No significant previous medical or surgical history reported.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "surgical history",
+        "previous conditions"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

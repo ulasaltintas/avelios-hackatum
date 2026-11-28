@@ -1,0 +1,153 @@
+{
+  "case_id": "PM57_day1_consultation06",
+  "source_transcript": "data/primock57/transcripts/day1_consultation06.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation06 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "medications"
+  ],
+  "speaker": "patient",
+  "diagnosis": "exacerbation of heart failure",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Oscar",
+    "age": "73 years",
+    "gender": "male",
+    "occupation": "lorry driver"
+  },
+  "opening_line": "I've been quite short of breath lately.",
+  "facts": [
+    {
+      "id": "short_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath worsening over the past two weeks, particularly in the last few days.",
+      "lay": "I've been short of breath for the last couple of weeks, but it's gotten worse in the last few days.",
+      "source_quote": "I've been, quite short of breath lately.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "duration",
+        "worsening",
+        "exertion"
+      ]
+    },
+    {
+      "id": "breathlessness_on_exertion",
+      "category": "presenting complaint",
+      "clinical": "Increased breathlessness with minimal exertion.",
+      "lay": "Now I'm having to sort of sit down and catch my breath.",
+      "source_quote": "now I'm having to sort of sit down and catch my breath.",
+      "importance": "key",
+      "keywords": [
+        "breathlessness",
+        "exertion",
+        "minimal",
+        "troublesome"
+      ]
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Presence of a dry cough.",
+      "lay": "I've got a bit of a dry cough, but it's not too troublesome.",
+      "source_quote": "I've got a bit of a dry cough, but it's not too troublesome.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "dry",
+        "troublesome"
+      ]
+    },
+    {
+      "id": "ankle_swelling",
+      "category": "presenting complaint",
+      "clinical": "Bilateral ankle swelling noted over the past few days.",
+      "lay": "I've noticed my ankles have got a bit bigger.",
+      "source_quote": "I've noticed my ankles have got a bit bigger.",
+      "importance": "key",
+      "keywords": [
+        "ankle swelling",
+        "bilateral",
+        "duration",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No pain in my chest.",
+      "source_quote": "No pain in my chest.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations reported.",
+      "lay": "No, not really.",
+      "source_quote": "No, not really.",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "heart",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "heart_failure_history",
+      "category": "past medical history",
+      "clinical": "History of heart failure diagnosed previously.",
+      "lay": "I've got heart failure.",
+      "source_quote": "I've got um, heart failure.",
+      "importance": "key",
+      "keywords": [
+        "heart failure",
+        "medical history",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "previous_small_heart_attack",
+      "category": "past medical history",
+      "clinical": "History of a small heart attack approximately five years ago.",
+      "lay": "I was told I had like a, they called it like a small heart attack.",
+      "source_quote": "they called it like a small heart attack.",
+      "importance": "supporting",
+      "keywords": [
+        "heart attack",
+        "medical history",
+        "five years"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "case_id": "ACMQ154",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#154",
+  "reviewed": false,
+  "source": "ACMQ154 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Varicella",
+  "diagnosis_source": "stated",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Wei",
+    "age": "18 months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's had a fever and a rash for a couple of days.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever lasting for 2 days.",
+      "lay": "He's had a fever for 2 days.",
+      "source_quote": "2-day history of fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "duration",
+        "history"
+      ]
+    },
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Rash initially appeared on the trunk.",
+      "lay": "The rash started on his trunk.",
+      "source_quote": "The rash initially appeared on his trunk",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "onset",
+        "trunk"
+      ]
+    },
+    {
+      "id": "rash_spread",
+      "category": "presenting complaint",
+      "clinical": "Rash spread to face and extremities.",
+      "lay": "The rash spread to his face and arms.",
+      "source_quote": "subsequently spread to his face and extremities",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "spread",
+        "face",
+        "extremities"
+      ]
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Increased irritability noted by mother.",
+      "lay": "He seems more irritable than usual.",
+      "source_quote": "the child seems more irritable than usual",
+      "importance": "supporting",
+      "keywords": [
+        "irritability",
+        "behavior",
+        "mood"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "He hasn't had a cough.",
+      "source_quote": "Denies any cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_runny_nose",
+      "category": "negatives",
+      "clinical": "Denies runny nose.",
+      "lay": "He hasn't had a runny nose.",
+      "source_quote": "Denies any runny nose",
+      "importance": "supporting",
+      "keywords": [
+        "runny nose",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "He hasn't vomited.",
+      "source_quote": "Denies any vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "He hasn't had diarrhea.",
+      "source_quote": "Denies any diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Eating and drinking less than usual.",
+      "lay": "He's been eating and drinking less than usual.",
+      "source_quote": "has been eating and drinking less than usual",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating",
+        "drinking"
+      ]
+    },
+    {
+      "id": "unvaccinated",
+      "category": "past medical history",
+      "clinical": "Unvaccinated child.",
+      "lay": "He hasn't received any vaccinations.",
+      "source_quote": "has not received any childhood vaccinations",
+      "importance": "supporting",
+      "keywords": [
+        "vaccination",
+        "history",
+        "childhood"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

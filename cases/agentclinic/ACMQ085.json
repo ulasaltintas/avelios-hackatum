@@ -1,0 +1,163 @@
+{
+  "case_id": "ACMQ085",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#85",
+  "reviewed": false,
+  "source": "ACMQ085 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Nightmare disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Jasmine",
+    "age": "8 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been having trouble sleeping lately.",
+  "facts": [
+    {
+      "id": "difficulty_sleeping_duration",
+      "category": "presenting complaint",
+      "clinical": "Difficulty sleeping for 2 months with episodes of waking up frightened.",
+      "lay": "I've been experiencing difficulty sleeping for the past 2 months.",
+      "source_quote": "The patient has been experiencing difficulty sleeping for the past 2 months.",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "difficulty",
+        "episodes",
+        "waking",
+        "frightened"
+      ]
+    },
+    {
+      "id": "waking_up_frightened_frequency",
+      "category": "presenting complaint",
+      "clinical": "Episodes of waking up frightened occurring 1-2 times per week.",
+      "lay": "I wake up frightened one to two times a week.",
+      "source_quote": "with episodes of waking up frightened occurring one to two times per week.",
+      "importance": "key",
+      "keywords": [
+        "waking",
+        "frightened",
+        "episodes",
+        "frequency"
+      ]
+    },
+    {
+      "id": "yelling_crying",
+      "category": "presenting complaint",
+      "clinical": "Yelling and crying during sleep episodes.",
+      "lay": "I yell and cry during those episodes.",
+      "source_quote": "During these episodes, she yells and cries",
+      "importance": "key",
+      "keywords": [
+        "yelling",
+        "crying",
+        "sleep",
+        "episodes"
+      ]
+    },
+    {
+      "id": "post_episode_tiredness",
+      "category": "presenting complaint",
+      "clinical": "Temporary tiredness the following day after episodes.",
+      "lay": "The next day, I feel more tired than usual.",
+      "source_quote": "the following day, she appears more tired than usual.",
+      "importance": "supporting",
+      "keywords": [
+        "tired",
+        "next day",
+        "after episodes"
+      ]
+    },
+    {
+      "id": "recollection_bad_dreams",
+      "category": "presenting complaint",
+      "clinical": "Recollection of bad dreams associated with sleep episodes.",
+      "lay": "I remember having bad dreams.",
+      "source_quote": "Recollection of bad dreams",
+      "importance": "supporting",
+      "keywords": [
+        "bad dreams",
+        "recollection",
+        "sleep"
+      ]
+    },
+    {
+      "id": "bedtime_procrastination",
+      "category": "presenting complaint",
+      "clinical": "Bedtime procrastination noted.",
+      "lay": "I sometimes don't want to go to bed.",
+      "source_quote": "Bedtime procrastination",
+      "importance": "supporting",
+      "keywords": [
+        "bedtime",
+        "procrastination",
+        "sleep"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "Met all developmental milestones with no significant medical history.",
+      "lay": "I've met all my developmental milestones and have no significant medical history.",
+      "source_quote": "Met all developmental milestones with no significant medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "developmental milestones",
+        "medical history"
+      ]
+    },
+    {
+      "id": "attends_school_regularly",
+      "category": "social history",
+      "clinical": "Attends school regularly with usual playing habits and interactions.",
+      "lay": "I go to school regularly and play with my friends.",
+      "source_quote": "Attends school regularly, with usual playing habits and interactions with peers.",
+      "importance": "supporting",
+      "keywords": [
+        "school",
+        "playing",
+        "friends"
+      ]
+    },
+    {
+      "id": "lives_with_both_parents",
+      "category": "social history",
+      "clinical": "Lives with both parents.",
+      "lay": "I live with both my parents.",
+      "source_quote": "Lives with both parents.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "parents"
+      ]
+    },
+    {
+      "id": "no_significant_stress",
+      "category": "negatives",
+      "clinical": "No history of trauma or significant stress identified.",
+      "lay": "I haven't had any significant stress or trauma.",
+      "source_quote": "No history of trauma or significant stress identified.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "trauma",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

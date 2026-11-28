@@ -1,0 +1,126 @@
+{
+  "case_id": "ACMQ058",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#58",
+  "reviewed": false,
+  "source": "ACMQ058 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_abdominal_pain",
+    "no_changes_in_bowel_habits"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pancreatic adenocarcinoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Robert",
+    "age": "65 years",
+    "gender": "male",
+    "occupation": "cleaner"
+  },
+  "opening_line": "I've been feeling really tired lately.",
+  "facts": [
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Persistent fatigue is a common symptom in various conditions.",
+      "lay": "I've been feeling really tired lately.",
+      "source_quote": "The patient complains of persistent fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "energy",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "poor_sleep_quality",
+      "category": "presenting complaint",
+      "clinical": "Poor sleep quality can contribute to fatigue and may indicate underlying health issues.",
+      "lay": "I have poor sleep quality.",
+      "source_quote": "reports poor sleep quality",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "rest"
+      ]
+    },
+    {
+      "id": "unintentional_weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Unintentional weight loss can be a sign of serious underlying conditions, including malignancies.",
+      "lay": "I've lost weight without trying over the last month.",
+      "source_quote": "reports losing weight without trying over the last month",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "unintentional",
+        "diet"
+      ]
+    },
+    {
+      "id": "jaundice",
+      "category": "presenting complaint",
+      "clinical": "Jaundice can indicate liver dysfunction or biliary obstruction, often associated with pancreatic cancer.",
+      "lay": "I've noticed some jaundice.",
+      "source_quote": "Jaundice",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "skin color",
+        "yellow"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever can help narrow down differential diagnoses.",
+      "lay": "I don't have a fever.",
+      "source_quote": "The patient does not report any fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "infection"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoking is a significant risk factor for various cancers, including pancreatic cancer.",
+      "lay": "I smoke 1 pack of cigarettes per day.",
+      "source_quote": "Smokes 1 pack of cigarettes per day",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "High alcohol consumption can contribute to various health issues, including liver disease.",
+      "lay": "I consume 5 alcoholic beverages per day.",
+      "source_quote": "consumes 5 alcoholic beverages per day",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "beverages"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

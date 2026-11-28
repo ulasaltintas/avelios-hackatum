@@ -1,0 +1,143 @@
+{
+  "case_id": "PM57_day3_consultation04",
+  "source_transcript": "data/primock57/transcripts/day3_consultation04.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation04 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "asthma_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "inferred",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Ruth",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "graphic designer"
+  },
+  "opening_line": "I've been feeling tightness in my chest.",
+  "facts": [
+    {
+      "id": "tightness_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of tightness in the chest.",
+      "lay": "About two to three days ago, I was running and felt tightness in my chest.",
+      "source_quote": "about two to three days ago, I was running with a friend. And usually I can talk to her whilst I run, but I found myself actually short of breath.",
+      "importance": "key",
+      "keywords": [
+        "tightness",
+        "chest",
+        "onset"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiencing shortness of breath during physical activity.",
+      "lay": "I'm short of breath when I'm walking briskly now.",
+      "source_quote": "I'm not really sure of that when I'm walking. Um, but definitely um, if I'm walking briskly now.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "walking",
+        "briskly"
+      ]
+    },
+    {
+      "id": "wheezing",
+      "category": "presenting complaint",
+      "clinical": "Presence of wheezing.",
+      "lay": "I'm just wheezing a bit.",
+      "source_quote": "I'm just wheezing a bit, and coughing and just generally a bit short of breath",
+      "importance": "key",
+      "keywords": [
+        "wheezing",
+        "coughing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "coughing",
+      "category": "presenting complaint",
+      "clinical": "Presence of cough.",
+      "lay": "I'm coughing a bit.",
+      "source_quote": "I'm just wheezing a bit, and coughing and just generally a bit short of breath",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "wheezing"
+      ]
+    },
+    {
+      "id": "no_sputum",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "I'm not bringing up much phlegm.",
+      "source_quote": "Um, no I don't, um, I'm not covering up much .",
+      "importance": "supporting",
+      "keywords": [
+        "sputum",
+        "phlegm",
+        "cough"
+      ]
+    },
+    {
+      "id": "last_asthma_attack",
+      "category": "past medical history",
+      "clinical": "Last asthma attack occurred 3-4 years ago.",
+      "lay": "The last time I had an asthma attack was about three to four years ago.",
+      "source_quote": "Um, about three to four years ago.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma attack",
+        "last",
+        "history"
+      ]
+    },
+    {
+      "id": "no_hospitalization",
+      "category": "negatives",
+      "clinical": "No history of hospitalization due to asthma.",
+      "lay": "I haven't been admitted to the hospital because my asthma was so bad.",
+      "source_quote": "Um, no, I haven't.",
+      "importance": "supporting",
+      "keywords": [
+        "hospitalization",
+        "asthma",
+        "history"
+      ]
+    },
+    {
+      "id": "medication_use",
+      "category": "medication",
+      "clinical": "Using Salbutamol as needed and Clenil regularly.",
+      "lay": "I'm using my blue inhaler as and when I have symptoms and the brown inhaler twice a day.",
+      "source_quote": "Um, I think I'm just using that as and when I have symptoms.",
+      "importance": "key",
+      "keywords": [
+        "medication",
+        "inhaler",
+        "asthma"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies to medications or other substances.",
+      "lay": "I don't have any allergies.",
+      "source_quote": "Ohh no",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medication",
+        "history"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true
+  }
+}

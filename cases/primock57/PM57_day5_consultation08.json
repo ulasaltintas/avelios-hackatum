@@ -1,0 +1,162 @@
+{
+  "case_id": "PM57_day5_consultation08",
+  "source_transcript": "data/primock57/transcripts/day5_consultation08.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation08 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "asthma exacerbation",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Ethan",
+    "age": "33 years",
+    "gender": "male",
+    "occupation": "engineer"
+  },
+  "opening_line": "I've been feeling wheezy and short of breath recently.",
+  "facts": [
+    {
+      "id": "wheeze_duration",
+      "category": "presenting complaint",
+      "clinical": "2-3 days history of wheezing.",
+      "lay": "I've been wheezy for two or three days.",
+      "source_quote": "two, three days.",
+      "importance": "key",
+      "keywords": [
+        "wheeze",
+        "duration",
+        "recent",
+        "history"
+      ]
+    },
+    {
+      "id": "short_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Experiencing shortness of breath.",
+      "lay": "I feel kind of short of breath.",
+      "source_quote": "I have feel like kind of short of breath.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing difficulty",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Cough present.",
+      "lay": "I have a cough and cough a lot.",
+      "source_quote": "I have cough and cough a lot.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "frequency"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever present with a temperature of 37°C.",
+      "lay": "I have a fever.",
+      "source_quote": "I checked, I have fever.",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma as a child, with significant symptoms.",
+      "lay": "I had asthma when I was a child.",
+      "source_quote": "Uh, yes, I had asthma.",
+      "importance": "key",
+      "keywords": [
+        "asthma",
+        "history",
+        "childhood"
+      ]
+    },
+    {
+      "id": "asthma_medication",
+      "category": "medication",
+      "clinical": "Uses salbutamol inhaler occasionally.",
+      "lay": "I took salbutamol.",
+      "source_quote": "Um, I took salbutamol? Salbutamol? Yeah.",
+      "importance": "key",
+      "keywords": [
+        "salbutamol",
+        "inhaler",
+        "medication"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No chest pain.",
+      "source_quote": "No chest pain, no.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_hemoptysis",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "I don't think so.",
+      "source_quote": "No, I don't think so.",
+      "importance": "supporting",
+      "keywords": [
+        "hemoptysis",
+        "cough",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_exercise",
+      "category": "negatives",
+      "clinical": "Unable to exercise due to shortness of breath.",
+      "lay": "I can't do any exercise.",
+      "source_quote": "No, I can't.",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "shortness of breath",
+        "limitations"
+      ]
+    },
+    {
+      "id": "living_with_partner",
+      "category": "social history",
+      "clinical": "Lives with partner.",
+      "lay": "I live with my partner.",
+      "source_quote": "I live with my partner.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "partner",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

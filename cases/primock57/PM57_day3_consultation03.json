@@ -1,0 +1,113 @@
+{
+  "case_id": "PM57_day3_consultation03",
+  "source_transcript": "data/primock57/transcripts/day3_consultation03.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation03 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "low_mood",
+    "loss_of_appetite_duration",
+    "weight_loss",
+    "palpitations"
+  ],
+  "speaker": "patient",
+  "diagnosis": "depression",
+  "diagnosis_source": "inferred",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Peter",
+    "age": "35 years",
+    "gender": "male",
+    "occupation": "lawyer"
+  },
+  "opening_line": "I'm doing OK, I guess.",
+  "facts": [
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences shortness of breath, particularly in enclosed spaces.",
+      "lay": "I feel short of breath, especially in the lift.",
+      "source_quote": "I feel like I can't breathe and, and, uh, it's, it's very difficult too.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing difficulties",
+        "enclosed spaces"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences nausea but no vomiting.",
+      "lay": "I feel nauseous every now and again.",
+      "source_quote": "I feel nauseous every now and again.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "gastrointestinal symptoms"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Patient denies experiencing chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "Not really, no. It's just that",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Patient denies having diarrhea.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "Uh, no. No diarrhoea.",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel habits",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_acid_reflux",
+      "category": "negatives",
+      "clinical": "Patient denies suffering from acid reflux.",
+      "lay": "I do not have acid reflux.",
+      "source_quote": "I do not, no.",
+      "importance": "supporting",
+      "keywords": [
+        "acid reflux",
+        "gastrointestinal",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "thyroid_history",
+      "category": "past medical history",
+      "clinical": "Patient has a history of underactive thyroid and has not been taking thyroxine recently.",
+      "lay": "I had too little activity of my thyroid.",
+      "source_quote": "I had too little activity of my thyroid.",
+      "importance": "supporting",
+      "keywords": [
+        "thyroid",
+        "medication",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

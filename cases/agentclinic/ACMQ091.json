@@ -1,0 +1,159 @@
+{
+  "case_id": "ACMQ091",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#91",
+  "reviewed": false,
+  "source": "ACMQ091 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Waldenstrom macroglobulinemia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Susan",
+    "age": "69 years",
+    "gender": "female",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "I've been having headaches and my vision is getting worse.",
+  "facts": [
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "3-week history of headache.",
+      "lay": "I've had headaches for 3 weeks.",
+      "source_quote": "a 3-week history of headache",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "duration",
+        "history"
+      ]
+    },
+    {
+      "id": "vision_worsening",
+      "category": "presenting complaint",
+      "clinical": "Progressively worsening vision over the past 3 weeks.",
+      "lay": "My vision has been getting worse over the past 3 weeks.",
+      "source_quote": "progressively worsening vision",
+      "importance": "key",
+      "keywords": [
+        "vision",
+        "worsening",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "Denies recent weight changes.",
+      "lay": "I haven't noticed any weight changes.",
+      "source_quote": "no weight changes",
+      "importance": "supporting",
+      "keywords": [
+        "weight",
+        "changes",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fevers.",
+      "lay": "I haven't had any fevers.",
+      "source_quote": "no fevers",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I haven't had any night sweats.",
+      "source_quote": "no night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_other_pain",
+      "category": "negatives",
+      "clinical": "Denies pain elsewhere in the body.",
+      "lay": "I don't have pain anywhere else in my body.",
+      "source_quote": "no other pain",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "elsewhere",
+        "denies"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension controlled with medication.",
+      "lay": "I have hypertension, but it's controlled with medication.",
+      "source_quote": "hypertension, which is controlled with medication",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medical history",
+        "controlled"
+      ]
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "History of high cholesterol.",
+      "lay": "I also have a history of high cholesterol.",
+      "source_quote": "history of high cholesterol",
+      "importance": "supporting",
+      "keywords": [
+        "cholesterol",
+        "medical history",
+        "high"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "non-smoker"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social",
+        "drinking"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

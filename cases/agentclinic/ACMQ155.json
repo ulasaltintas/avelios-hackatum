@@ -1,0 +1,98 @@
+{
+  "case_id": "ACMQ155",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#155",
+  "reviewed": false,
+  "source": "ACMQ155 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Squamous cell carcinoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Adam",
+    "age": "58 years",
+    "gender": "male",
+    "occupation": "fruit picker"
+  },
+  "opening_line": "I've noticed a sore on my lip that doesn't hurt.",
+  "facts": [
+    {
+      "id": "lip_lesion_duration",
+      "category": "presenting complaint",
+      "clinical": "Painless lesion on the lower lip for 3 months.",
+      "lay": "I've had a painless lesion on my lower lip for 3 months.",
+      "source_quote": "a 3-month history of a painless lesion on his lower lip.",
+      "importance": "key",
+      "keywords": [
+        "lesion",
+        "lip",
+        "painless",
+        "duration"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoker with a one pack per day habit for 20 years.",
+      "lay": "I smoke one pack of cigarettes every day.",
+      "source_quote": "smokes one pack of cigarettes daily for 20 years.",
+      "importance": "key",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "habit",
+        "duration"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have hypertension.",
+      "source_quote": "Hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medical history"
+      ]
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "History of Type 2 Diabetes Mellitus.",
+      "lay": "I have Type 2 Diabetes.",
+      "source_quote": "Type 2 Diabetes Mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type 2",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No other complaints or symptoms reported.",
+      "lay": "I don't have any other symptoms.",
+      "source_quote": "No other complaints or symptoms reported.",
+      "importance": "supporting",
+      "keywords": [
+        "no symptoms",
+        "review of systems",
+        "complaints"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

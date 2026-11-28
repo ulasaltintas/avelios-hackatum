@@ -1,0 +1,87 @@
+{
+  "case_id": "ACMQ200",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#200",
+  "reviewed": false,
+  "source": "ACMQ200 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_recent_illnesses"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Bullous pemphigoid",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Daniel",
+    "age": "81 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having itchy blisters in my armpits.",
+  "facts": [
+    {
+      "id": "itchy_blasters_location",
+      "category": "presenting complaint",
+      "clinical": "Itchy blisters located in the axilla.",
+      "lay": "I've got itchy blisters in my armpits.",
+      "source_quote": "itchy blisters that have developed in his axilla.",
+      "importance": "key",
+      "keywords": [
+        "itchy",
+        "blisters",
+        "axilla",
+        "skin"
+      ]
+    },
+    {
+      "id": "poor_diet_belief",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient believes the condition is due to poor diet.",
+      "lay": "I think these blisters are because of my poor diet.",
+      "source_quote": "He believes these blisters are due to a poor diet.",
+      "importance": "supporting",
+      "keywords": [
+        "poor diet",
+        "belief",
+        "cause"
+      ]
+    },
+    {
+      "id": "new_medications_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient has concerns about new medications started at the facility.",
+      "lay": "I'm worried about the new medications I've been given.",
+      "source_quote": "he mentions that since arriving at the facility, a nurse practitioner has started him on four new medications.",
+      "importance": "supporting",
+      "keywords": [
+        "new medications",
+        "concerns",
+        "nurse practitioner"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Negative for fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "negative for fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "negative"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

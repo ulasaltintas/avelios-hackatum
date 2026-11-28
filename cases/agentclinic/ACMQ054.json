@@ -1,0 +1,133 @@
+{
+  "case_id": "ACMQ054",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#54",
+  "reviewed": false,
+  "source": "ACMQ054 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Benign Paroxysmal Positional Vertigo (BPPV)",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Margaret",
+    "age": "70 years",
+    "gender": "female",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "I've been feeling dizzy lately.",
+  "facts": [
+    {
+      "id": "dizziness_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden episodes of dizziness that are position dependent.",
+      "lay": "I've been having sudden episodes of dizziness that depend on my position.",
+      "source_quote": "sudden episodes of dizziness that are position dependent.",
+      "importance": "key",
+      "keywords": [
+        "dizziness",
+        "position",
+        "episodes",
+        "sudden"
+      ]
+    },
+    {
+      "id": "spinning_sensation",
+      "category": "presenting complaint",
+      "clinical": "False sensation of motion and occasional spinning, indicative of vertigo.",
+      "lay": "I sometimes feel like I'm spinning.",
+      "source_quote": "occasional spinning, indicative of vertigo.",
+      "importance": "key",
+      "keywords": [
+        "spinning",
+        "sensation",
+        "vertigo"
+      ]
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "Denies any recent illnesses.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "denies any recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent",
+        "illness",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have any headaches.",
+      "source_quote": "Denies headache.",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_tinnitus",
+      "category": "negatives",
+      "clinical": "Denies tinnitus.",
+      "lay": "I don't have any ringing in my ears.",
+      "source_quote": "Denies tinnitus.",
+      "importance": "supporting",
+      "keywords": [
+        "tinnitus",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_hearing_loss",
+      "category": "negatives",
+      "clinical": "Denies hearing loss besides presbycusis.",
+      "lay": "I don't have any hearing loss besides my age-related hearing loss.",
+      "source_quote": "No hearing loss besides presbycusis.",
+      "importance": "supporting",
+      "keywords": [
+        "hearing loss",
+        "presbycusis",
+        "denies"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or surgical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical or surgical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "surgical history"
+      ]
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "Retired school teacher, lives alone, non-smoker, occasional wine.",
+      "lay": "I'm a retired school teacher and I live alone.",
+      "source_quote": "Retired school teacher. Lives alone.",
+      "importance": "supporting",
+      "keywords": [
+        "retired",
+        "teacher",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "case_id": "ACMQ124",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#124",
+  "reviewed": false,
+  "source": "ACMQ124 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "MEN1",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Paul",
+    "age": "26 years",
+    "gender": "male",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've been having this stomach pain for a while now.",
+  "facts": [
+    {
+      "id": "epigastric_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Persistent epigastric pain for 2 months.",
+      "lay": "I've had persistent epigastric pain for the past 2 months.",
+      "source_quote": "persistent epigastric pain for the past 2 months",
+      "importance": "key",
+      "keywords": [
+        "epigastric pain",
+        "duration",
+        "persistent",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "pain_worsens_after_eating",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens a few hours after eating.",
+      "lay": "The pain gets worse a few hours after I eat.",
+      "source_quote": "worsening a few hours after eating",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "eating",
+        "worsening",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "negatives",
+      "clinical": "Denies any significant past medical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "denies any significant past medical history",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "denies",
+        "significant"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Does not drink alcohol.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "does not consume alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Denies nausea.",
+      "lay": "I haven't felt nauseous.",
+      "source_quote": "denies nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I haven't had diarrhea.",
+      "source_quote": "denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_constipation",
+      "category": "negatives",
+      "clinical": "Denies constipation.",
+      "lay": "I haven't been constipated.",
+      "source_quote": "denies constipation",
+      "importance": "supporting",
+      "keywords": [
+        "constipation",
+        "symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "Denies blood in stool.",
+      "lay": "I haven't seen any blood in my stool.",
+      "source_quote": "denies blood in stool",
+      "importance": "supporting",
+      "keywords": [
+        "blood in stool",
+        "symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

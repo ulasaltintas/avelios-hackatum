@@ -1,0 +1,142 @@
+{
+  "case_id": "ACMQ179",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#179",
+  "reviewed": false,
+  "source": "ACMQ179 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "nausea_onset"
+  ],
+  "speaker": "patient",
+  "diagnosis": "toxic exposure",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Gareth",
+    "age": "52 years",
+    "gender": "male",
+    "occupation": "shop assistant"
+  },
+  "opening_line": "I've been having this nagging headache for a month.",
+  "facts": [
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Continuous headache for one month.",
+      "lay": "I've had a continuous 'nagging' headache for the past month.",
+      "source_quote": "a continuous 'nagging' headache for the past month",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "duration",
+        "continuous",
+        "nagging"
+      ]
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Character of headache described as nagging.",
+      "lay": "It's a nagging headache.",
+      "source_quote": "'nagging' headache",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "character",
+        "nagging"
+      ]
+    },
+    {
+      "id": "headache_relief",
+      "category": "presenting complaint",
+      "clinical": "Mild and temporary relief from ibuprofen.",
+      "lay": "Ibuprofen only gives me mild and temporary relief.",
+      "source_quote": "Over-the-counter ibuprofen provided only mild and temporary relief.",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "relief",
+        "ibuprofen",
+        "temporary"
+      ]
+    },
+    {
+      "id": "dizziness_onset",
+      "category": "presenting complaint",
+      "clinical": "Dizziness experienced recently.",
+      "lay": "I've been feeling dizzy recently.",
+      "source_quote": "Recently, has experienced dizziness",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "onset",
+        "recent"
+      ]
+    },
+    {
+      "id": "cold_air_relief",
+      "category": "presenting complaint",
+      "clinical": "Symptoms improve with exposure to cold air.",
+      "lay": "I feel better when I'm outside in the cold air.",
+      "source_quote": "notably improving when outside in cold air",
+      "importance": "supporting",
+      "keywords": [
+        "cold air",
+        "relief",
+        "symptoms",
+        "improvement"
+      ]
+    },
+    {
+      "id": "no_tobacco_use",
+      "category": "social history",
+      "clinical": "Denies tobacco use.",
+      "lay": "I don't use tobacco.",
+      "source_quote": "Denies tobacco",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "use",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_drug_use",
+      "category": "social history",
+      "clinical": "Denies illicit drug use.",
+      "lay": "I don't use any illicit drugs.",
+      "source_quote": "Denies illicit drug use",
+      "importance": "supporting",
+      "keywords": [
+        "illicit drugs",
+        "use",
+        "denies"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of hypertension, type II diabetes mellitus, and asthma.",
+      "lay": "I have hypertension, type II diabetes, and asthma.",
+      "source_quote": "Hypertension, type II diabetes mellitus, and asthma",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "diabetes",
+        "asthma",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

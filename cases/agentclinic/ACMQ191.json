@@ -1,0 +1,129 @@
+{
+  "case_id": "ACMQ191",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#191",
+  "reviewed": false,
+  "source": "ACMQ191 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Factitious disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Chloe",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "nurse"
+  },
+  "opening_line": "I've been feeling really tired and worried about my health.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic fatigue lasting 2 months.",
+      "lay": "I've been feeling fatigued for 2 months.",
+      "source_quote": "2-month history of fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "chronic",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Episodes of lower abdominal pain.",
+      "lay": "I've had several episodes of lower abdominal pain.",
+      "source_quote": "several episodes of lower abdominal pain",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "location",
+        "episodes",
+        "severity"
+      ]
+    },
+    {
+      "id": "stress_at_work",
+      "category": "presenting complaint",
+      "clinical": "Stress related to work environment.",
+      "lay": "I've been off work for 2 weeks due to stress at work.",
+      "source_quote": "off work for 2 weeks on sick leave due to stress at work",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "sick leave",
+        "mental health"
+      ]
+    },
+    {
+      "id": "cancer_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Strong belief in having cancer.",
+      "lay": "I really believe I have cancer and want a diagnostic laparoscopy.",
+      "source_quote": "expresses a strong belief that she has cancer and desires a diagnostic laparoscopy",
+      "importance": "key",
+      "keywords": [
+        "cancer",
+        "diagnostic laparoscopy",
+        "concern",
+        "belief"
+      ]
+    },
+    {
+      "id": "peptic_ulcer_history",
+      "category": "past medical history",
+      "clinical": "History of peptic ulcer disease diagnosed 6 months ago.",
+      "lay": "I was diagnosed with peptic ulcer disease 6 months ago.",
+      "source_quote": "diagnosed with peptic ulcer disease 6 months ago",
+      "importance": "supporting",
+      "keywords": [
+        "peptic ulcer",
+        "medical history",
+        "diagnosis",
+        "treatment"
+      ]
+    },
+    {
+      "id": "medication_omeprazole",
+      "category": "medication",
+      "clinical": "Currently taking omeprazole.",
+      "lay": "I'm taking omeprazole.",
+      "source_quote": "Omeprazole",
+      "importance": "supporting",
+      "keywords": [
+        "omeprazole",
+        "medication",
+        "treatment",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "depressed_mood",
+      "category": "presenting complaint",
+      "clinical": "Reports depressed mood.",
+      "lay": "I've been feeling a bit down lately.",
+      "source_quote": "tiredness and depressed mood",
+      "importance": "supporting",
+      "keywords": [
+        "depression",
+        "mood",
+        "emotional state",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "case_id": "ACMQ207",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#207",
+  "reviewed": false,
+  "source": "ACMQ207 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Ewing sarcoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mateo",
+    "age": "13 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having pain in my left leg.",
+  "facts": [
+    {
+      "id": "left_leg_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressive left leg pain for 2 months.",
+      "lay": "I've been experiencing left leg pain progressively getting worse over 2 months.",
+      "source_quote": "The patient has been experiencing left leg pain progressively getting worse over 2 months.",
+      "importance": "key",
+      "keywords": [
+        "leg pain",
+        "duration",
+        "progressive",
+        "worsening"
+      ]
+    },
+    {
+      "id": "leg_pain_interference_sleep",
+      "category": "presenting complaint",
+      "clinical": "Pain interferes with sleep.",
+      "lay": "It's been interfering with my sleep.",
+      "source_quote": "now interfering with sleep.",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "interference",
+        "pain"
+      ]
+    },
+    {
+      "id": "ibuprofen_no_improvement",
+      "category": "presenting complaint",
+      "clinical": "Symptoms did not improve with ibuprofen.",
+      "lay": "It didn't get better with ibuprofen.",
+      "source_quote": "Symptoms did not improve with ibuprofen.",
+      "importance": "key",
+      "keywords": [
+        "ibuprofen",
+        "no improvement",
+        "pain relief"
+      ]
+    },
+    {
+      "id": "trauma_to_leg",
+      "category": "presenting complaint",
+      "clinical": "Noted trauma to the leg with a baseball.",
+      "lay": "I got hit by a baseball on my leg.",
+      "source_quote": "Noted trauma to the leg with a baseball hit one week before the onset of symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "baseball",
+        "injury"
+      ]
+    },
+    {
+      "id": "redness_and_swelling",
+      "category": "presenting complaint",
+      "clinical": "Redness and swelling following trauma.",
+      "lay": "There was redness and swelling after that.",
+      "source_quote": "which caused redness and swelling.",
+      "importance": "supporting",
+      "keywords": [
+        "redness",
+        "swelling",
+        "trauma"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies any recent illnesses.",
+      "lay": "I haven't been sick recently.",
+      "source_quote": "Denies any recent illnesses.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

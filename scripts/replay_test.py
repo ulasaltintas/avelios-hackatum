@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from vip.cases import list_cases, list_personas  # noqa: E402
 from vip.config import ROOT, chat_cost, get_settings  # noqa: E402
-from vip.feedback import assess_coverage, coverage  # noqa: E402
+from feedback import assess_coverage, coverage  # noqa: E402
 from vip.openai_api import OpenAIClient, OpenAIError  # noqa: E402
 from vip.patient import PatientSession, make_brain  # noqa: E402
 from vip.transcripts import load_pairs  # noqa: E402

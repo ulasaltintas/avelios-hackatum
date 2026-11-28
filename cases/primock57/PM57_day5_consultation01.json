@@ -1,0 +1,181 @@
+{
+  "case_id": "PM57_day5_consultation01",
+  "source_transcript": "data/primock57/transcripts/day5_consultation01.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation01 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "migraine",
+  "diagnosis_source": "inferred",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Chloe",
+    "age": "33 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've got a really bad headache, had it for about a day now.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started yesterday morning.",
+      "lay": "It started yesterday morning.",
+      "source_quote": "just ever since yesterday morning, since I woke up really.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "when",
+        "started",
+        "time",
+        "began"
+      ]
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has lasted for about one day.",
+      "lay": "I've had it for about a day now.",
+      "source_quote": "had it for about a day now.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "how long",
+        "time",
+        "length",
+        "period"
+      ]
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Pain is mainly on the left side of the head.",
+      "lay": "It's mainly on the left side.",
+      "source_quote": "mainly on the left side.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "where",
+        "pain",
+        "head",
+        "side"
+      ]
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is throbbing and intense.",
+      "lay": "It feels like it's throbbing, it's quite intense.",
+      "source_quote": "kind of feels like it's throbbing, it's quite intense.",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "type",
+        "feel",
+        "throbbing",
+        "intensity"
+      ]
+    },
+    {
+      "id": "light_sensitivity",
+      "category": "presenting complaint",
+      "clinical": "Patient is sensitive to light.",
+      "lay": "I'm quite sensitive to light.",
+      "source_quote": "quite sensitive to light.",
+      "importance": "key",
+      "keywords": [
+        "light",
+        "sensitivity",
+        "photophobia",
+        "bright",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_previous_headaches",
+      "category": "negatives",
+      "clinical": "Patient has no history of headaches.",
+      "lay": "I don't really get any headaches.",
+      "source_quote": "it's not something I've, ever had before.",
+      "importance": "key",
+      "keywords": [
+        "history",
+        "previous",
+        "headaches",
+        "past",
+        "never"
+      ]
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "Patient has not experienced nausea or vomiting.",
+      "lay": "I've been feeling fine actually.",
+      "source_quote": "been feeling fine actually.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "sick",
+        "feeling",
+        "ill"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Patient does not have a cough.",
+      "lay": "I haven't really got a cough or anything.",
+      "source_quote": "I haven't really got a cough or anything.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "respiratory",
+        "cold",
+        "sore throat"
+      ]
+    },
+    {
+      "id": "no_weakness_tingling",
+      "category": "negatives",
+      "clinical": "Patient has no weakness, tingling, or numbness.",
+      "lay": "No, not at all.",
+      "source_quote": "No, not at all.",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "tingling",
+        "numbness",
+        "arms",
+        "legs"
+      ]
+    },
+    {
+      "id": "stress_at_work",
+      "category": "social history",
+      "clinical": "Patient reports some stress at work recently.",
+      "lay": "I may have been a bit stressed out at work.",
+      "source_quote": "may have been a bit stressed out at work.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "pressure",
+        "anxiety",
+        "job"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

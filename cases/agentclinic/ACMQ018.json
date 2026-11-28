@@ -1,0 +1,188 @@
+{
+  "case_id": "ACMQ018",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#18",
+  "reviewed": false,
+  "source": "ACMQ018 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Pyoderma gangrenosum",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Zeynep",
+    "age": "54 years",
+    "gender": "female",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've got a painful ulcer on my leg.",
+  "facts": [
+    {
+      "id": "skin_lesion_onset",
+      "category": "presenting complaint",
+      "clinical": "Skin lesion present for 1 month.",
+      "lay": "I've had a skin lesion on my right leg for 1 month.",
+      "source_quote": "a skin lesion on her right leg that has been present for 1 month.",
+      "importance": "key",
+      "keywords": [
+        "skin lesion",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "skin_lesion_character",
+      "category": "presenting complaint",
+      "clinical": "Lesion began as a small red spot and increased in size.",
+      "lay": "The lesion started as a small red spot and has gotten bigger.",
+      "source_quote": "The lesion began as a small red spot and has increased in size.",
+      "importance": "key",
+      "keywords": [
+        "lesion character",
+        "size",
+        "progression"
+      ]
+    },
+    {
+      "id": "ant_bite_history",
+      "category": "presenting complaint",
+      "clinical": "History of ant bite at the site of the lesion.",
+      "lay": "I remember getting an ant bite at the site before the lesion appeared.",
+      "source_quote": "She recalls an ant bite at the site before the lesion developed.",
+      "importance": "supporting",
+      "keywords": [
+        "ant bite",
+        "history",
+        "lesion"
+      ]
+    },
+    {
+      "id": "painful_ulcer",
+      "category": "presenting complaint",
+      "clinical": "Painful ulcerative lesion on the right leg.",
+      "lay": "The ulcer on my leg is really painful.",
+      "source_quote": "Painful ulcerative lesion on the right leg",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "ulcer",
+        "lesion"
+      ]
+    },
+    {
+      "id": "central_necrotic_base",
+      "category": "presenting complaint",
+      "clinical": "Lesion has a central necrotic base and purplish irregular borders.",
+      "lay": "The lesion has a necrotic center and irregular purple borders.",
+      "source_quote": "Lesion has a central necrotic base and purplish irregular borders",
+      "importance": "supporting",
+      "keywords": [
+        "necrotic",
+        "borders",
+        "lesion"
+      ]
+    },
+    {
+      "id": "pitting_edema",
+      "category": "presenting complaint",
+      "clinical": "Pitting pedal edema of the lower extremities.",
+      "lay": "I've noticed some swelling in my legs.",
+      "source_quote": "Pitting pedal edema of the lower extremities",
+      "importance": "supporting",
+      "keywords": [
+        "edema",
+        "swelling",
+        "legs"
+      ]
+    },
+    {
+      "id": "dilated_veins",
+      "category": "presenting complaint",
+      "clinical": "Dilated tortuous veins in both lower legs.",
+      "lay": "I can see that my veins in both legs are swollen and twisted.",
+      "source_quote": "Dilated tortuous veins in both lower legs",
+      "importance": "supporting",
+      "keywords": [
+        "veins",
+        "dilated",
+        "lower legs"
+      ]
+    },
+    {
+      "id": "crohns_disease",
+      "category": "past medical history",
+      "clinical": "History of Crohn's disease.",
+      "lay": "I have Crohn's disease.",
+      "source_quote": "Crohn's disease",
+      "importance": "supporting",
+      "keywords": [
+        "Crohn's disease",
+        "history",
+        "medical"
+      ]
+    },
+    {
+      "id": "diabetes_mellitus",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes mellitus.",
+      "lay": "I also have type 2 diabetes.",
+      "source_quote": "Type 2 diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type 2",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "Hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "medical history"
+      ]
+    },
+    {
+      "id": "anterior_uveitis_treatment",
+      "category": "past medical history",
+      "clinical": "Treated for anterior uveitis 8 months ago.",
+      "lay": "I was treated for anterior uveitis 8 months ago.",
+      "source_quote": "Treated for anterior uveitis 8 months ago",
+      "importance": "supporting",
+      "keywords": [
+        "uveitis",
+        "treatment",
+        "history"
+      ]
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recently returned from a visit to Wisconsin 2 months ago.",
+      "lay": "I just got back from Wisconsin 2 months ago.",
+      "source_quote": "Recently returned from a visit to Wisconsin 2 months ago",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "Wisconsin",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

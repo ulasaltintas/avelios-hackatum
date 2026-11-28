@@ -1,0 +1,160 @@
+{
+  "case_id": "PM57_day5_consultation06",
+  "source_transcript": "data/primock57/transcripts/day5_consultation06.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation06 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Barbara",
+    "age": "39 years",
+    "gender": "female",
+    "occupation": "graphics designer"
+  },
+  "opening_line": "I've just been having this serious diarrhoea and this really, giving me trouble.",
+  "facts": [
+    {
+      "id": "diarrhoea_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of diarrhoea.",
+      "lay": "It started three days ago.",
+      "source_quote": "It was three days ago. Now.",
+      "importance": "key",
+      "keywords": [
+        "diarrhoea",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "diarrhoea_character",
+      "category": "presenting complaint",
+      "clinical": "Character of diarrhoea.",
+      "lay": "It's very loose but it started as being very watery.",
+      "source_quote": "It's, it's, it's very loose but it started as being very watery.",
+      "importance": "key",
+      "keywords": [
+        "diarrhoea",
+        "character",
+        "watery"
+      ]
+    },
+    {
+      "id": "diarrhoea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequency of bowel movements.",
+      "lay": "Today alone, I've been at least four times.",
+      "source_quote": "I've been at least four time.",
+      "importance": "key",
+      "keywords": [
+        "diarrhoea",
+        "frequency",
+        "toilet visits"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "I've been running a serious temperature. I'm literally boiling.",
+      "source_quote": "I've been running a serious temperature. I'm literally boiling.",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "feeling hot"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Presence of vomiting.",
+      "lay": "I've been throwing up. I can't keep anything in me.",
+      "source_quote": "I've been throwing up. I can't keep to, uh, I can't seem to be able to keep anything in me.",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "unable to keep food down"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Location and nature of abdominal pain.",
+      "lay": "It's kind of like towards my navel area, like I can't touch my navel area. It's just so sore.",
+      "source_quote": "it's kind of like towards my navel area, like I can't touch my navel area. It's just so sore.",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "location",
+        "navel"
+      ]
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "Absence of blood in stool.",
+      "lay": "No blood in the stool.",
+      "source_quote": "No blood.",
+      "importance": "supporting",
+      "keywords": [
+        "blood",
+        "stool",
+        "hemorrhage"
+      ]
+    },
+    {
+      "id": "no_previous_diarrhoea",
+      "category": "negatives",
+      "clinical": "No history of previous diarrhoea.",
+      "lay": "My bowels are normally fine. I would normally go to the toilet every day.",
+      "source_quote": "My bowels is normally fine. I would normally go to the toilet every day.",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "diarrhoea",
+        "bowel habits"
+      ]
+    },
+    {
+      "id": "contact_with_sick_person",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Contact with someone with similar symptoms.",
+      "lay": "My brother has actually been having similar symptoms.",
+      "source_quote": "my brother, um, has actually been having similar symptoms, um, for the past, um, few days as well.",
+      "importance": "supporting",
+      "keywords": [
+        "contact",
+        "sick",
+        "brother"
+      ]
+    },
+    {
+      "id": "hydration_status",
+      "category": "presenting complaint",
+      "clinical": "Hydration status and urine output.",
+      "lay": "I've been urinating OK.",
+      "source_quote": "Yeah, I've been, I've been, yeah, urinating OK.",
+      "importance": "supporting",
+      "keywords": [
+        "urination",
+        "hydration",
+        "fluid intake"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

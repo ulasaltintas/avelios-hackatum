@@ -1,0 +1,190 @@
+{
+  "case_id": "ACMQ184",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#184",
+  "reviewed": false,
+  "source": "ACMQ184 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Ruptured ovarian cyst",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Leah",
+    "age": "32 years",
+    "gender": "female",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been having some sharp pain in my lower abdomen.",
+  "facts": [
+    {
+      "id": "left_abdominal_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset of left-sided abdominal pain.",
+      "lay": "I've had sudden pain on the left side of my abdomen.",
+      "source_quote": "sudden onset of left-sided abdominal pain during a kickboxing class.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "sudden onset",
+        "kickboxing",
+        "left side",
+        "acute"
+      ]
+    },
+    {
+      "id": "guarding",
+      "category": "presenting complaint",
+      "clinical": "Physical examination reveals guarding.",
+      "lay": "I feel like my abdomen is tender when I touch it.",
+      "source_quote": "guarding",
+      "importance": "key",
+      "keywords": [
+        "guarding",
+        "tenderness",
+        "abdominal exam"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "No recent fever reported.",
+      "lay": "I haven't had a fever recently.",
+      "source_quote": "No recent fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "regular_menstrual_cycles",
+      "category": "presenting complaint",
+      "clinical": "Menstrual cycles are regular.",
+      "lay": "My menstrual periods are regular.",
+      "source_quote": "her menstrual periods are regular",
+      "importance": "supporting",
+      "keywords": [
+        "menstrual cycle",
+        "regular",
+        "periods"
+      ]
+    },
+    {
+      "id": "last_period",
+      "category": "presenting complaint",
+      "clinical": "Last menstrual period ended 2 days ago.",
+      "lay": "My last period ended just two days ago.",
+      "source_quote": "the last one ending 2 days ago",
+      "importance": "supporting",
+      "keywords": [
+        "menstrual period",
+        "last period",
+        "timing"
+      ]
+    },
+    {
+      "id": "chlamydia_history",
+      "category": "past medical history",
+      "clinical": "History of chlamydia infection.",
+      "lay": "I had chlamydia in the past.",
+      "source_quote": "history significant for chlamydia",
+      "importance": "supporting",
+      "keywords": [
+        "chlamydia",
+        "past medical history",
+        "infection"
+      ]
+    },
+    {
+      "id": "sexually_active_no_contraception",
+      "category": "social history",
+      "clinical": "Currently sexually active without contraception.",
+      "lay": "I'm sexually active and not using any contraception.",
+      "source_quote": "currently sexually active without using contraception",
+      "importance": "supporting",
+      "keywords": [
+        "sexually active",
+        "contraception",
+        "sexual health"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Denies nausea.",
+      "lay": "I haven't felt nauseous.",
+      "source_quote": "denies nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I haven't had diarrhea.",
+      "source_quote": "denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel habits",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_dysuria",
+      "category": "negatives",
+      "clinical": "Denies dysuria.",
+      "lay": "I don't have any pain when I urinate.",
+      "source_quote": "denies dysuria",
+      "importance": "supporting",
+      "keywords": [
+        "dysuria",
+        "urinary symptoms",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_changes_bowel_habits",
+      "category": "negatives",
+      "clinical": "Denies recent changes in bowel habits.",
+      "lay": "My bowel habits have been normal.",
+      "source_quote": "denies recent changes in bowel or urinary habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "changes",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

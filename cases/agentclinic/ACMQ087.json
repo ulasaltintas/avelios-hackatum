@@ -1,0 +1,141 @@
+{
+  "case_id": "ACMQ087",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#87",
+  "reviewed": false,
+  "source": "ACMQ087 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "hypertension_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Actinic Keratosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Chloe",
+    "age": "65 years",
+    "gender": "female",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've come in for my annual check-up.",
+  "facts": [
+    {
+      "id": "rough_scaly_plaque",
+      "category": "presenting complaint",
+      "clinical": "Presence of a rough, scaly plaque on the skin.",
+      "lay": "I have a rough, scaly, sandpaper-like plaque on my left hand.",
+      "source_quote": "the presence of a rough, scaly, sandpaper-like plaque on the left dorsal hand",
+      "importance": "key",
+      "keywords": [
+        "plaque",
+        "skin",
+        "rough",
+        "scaly",
+        "hand"
+      ]
+    },
+    {
+      "id": "no_tenderness",
+      "category": "negatives",
+      "clinical": "Absence of tenderness on examination.",
+      "lay": "It doesn't hurt or feel tender.",
+      "source_quote": "No tenderness",
+      "importance": "supporting",
+      "keywords": [
+        "tenderness",
+        "pain",
+        "sensation"
+      ]
+    },
+    {
+      "id": "no_pain",
+      "category": "negatives",
+      "clinical": "Absence of pain associated with the skin lesion.",
+      "lay": "I don't feel any pain from it.",
+      "source_quote": "No pain",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "discomfort",
+        "sensation"
+      ]
+    },
+    {
+      "id": "diabetes_history",
+      "category": "past medical history",
+      "clinical": "History of well-controlled diabetes.",
+      "lay": "I have a history of diabetes.",
+      "source_quote": "history of well-controlled diabetes",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "blood sugar",
+        "management"
+      ]
+    },
+    {
+      "id": "healthy_diet",
+      "category": "social history",
+      "clinical": "Maintains a healthy diet consisting of vegetables and lean meat.",
+      "lay": "I eat a healthy diet with lots of vegetables and lean meat.",
+      "source_quote": "maintaining a healthy diet primarily consisting of vegetables and lean meat",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "nutrition",
+        "vegetables",
+        "meat"
+      ]
+    },
+    {
+      "id": "no_tobacco_use",
+      "category": "social history",
+      "clinical": "Denies tobacco use.",
+      "lay": "I don't smoke at all.",
+      "source_quote": "denies any tobacco",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "smoking",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "social history",
+      "clinical": "Denies alcohol use.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "denies alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "habits"
+      ]
+    },
+    {
+      "id": "outdoor_activities",
+      "category": "social history",
+      "clinical": "Enjoys outdoor activities like walking and sunbathing.",
+      "lay": "I enjoy outdoor activities like walking and sunbathing.",
+      "source_quote": "enjoys outdoor activities like walking and sunbathing",
+      "importance": "supporting",
+      "keywords": [
+        "outdoor",
+        "activities",
+        "exercise"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

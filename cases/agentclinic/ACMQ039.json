@@ -1,0 +1,99 @@
+{
+  "case_id": "ACMQ039",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#39",
+  "reviewed": false,
+  "source": "ACMQ039 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Duodenal atresia",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Newborn",
+    "age": "2 weeks",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been having some issues since he was born.",
+  "facts": [
+    {
+      "id": "bilious_vomiting",
+      "category": "presenting complaint",
+      "clinical": "Episodes of bilious vomiting.",
+      "lay": "He's had several episodes of bilious vomiting.",
+      "source_quote": "The newborn has had several episodes of bilious vomiting",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "bilious",
+        "newborn",
+        "episodes"
+      ]
+    },
+    {
+      "id": "feeding_intolerance",
+      "category": "presenting complaint",
+      "clinical": "Intolerance to feeding since birth.",
+      "lay": "He's intolerant to feeding since birth.",
+      "source_quote": "is intolerant to feeding since birth",
+      "importance": "key",
+      "keywords": [
+        "feeding",
+        "intolerance",
+        "newborn",
+        "birth"
+      ]
+    },
+    {
+      "id": "vomiting_onset",
+      "category": "presenting complaint",
+      "clinical": "Vomiting started within the first day after birth.",
+      "lay": "The vomiting started within the first day after birth.",
+      "source_quote": "Vomiting started within first day after birth",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "onset",
+        "newborn",
+        "birth"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "He hasn't had a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "newborn"
+      ]
+    },
+    {
+      "id": "brother_pyloric_stenosis",
+      "category": "family history",
+      "clinical": "Older brother had pyloric stenosis as an infant.",
+      "lay": "His older brother had surgery for pyloric stenosis as an infant.",
+      "source_quote": "the patient's older brother underwent surgery for pyloric stenosis as an infant",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "pyloric stenosis",
+        "brother",
+        "surgery"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

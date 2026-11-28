@@ -1,0 +1,129 @@
+{
+  "case_id": "ACMQ046",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#46",
+  "reviewed": false,
+  "source": "ACMQ046 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_feeding_difficulties"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "Roseola infantum",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Ines",
+    "age": "9 months",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "My baby has a rash and had a fever.",
+  "facts": [
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Generalized nonpruritic rash for 2 days.",
+      "lay": "My baby has had a rash for 2 days.",
+      "source_quote": "generalized nonpruritic rash for 2 days",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "duration",
+        "generalized",
+        "nonpruritic"
+      ]
+    },
+    {
+      "id": "rash_spread",
+      "category": "presenting complaint",
+      "clinical": "Rash started on the trunk and spread to the extremities.",
+      "lay": "The rash started on her trunk and spread to her arms and legs.",
+      "source_quote": "The rash started on the trunk and spread to the extremities",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "spread",
+        "trunk",
+        "extremities"
+      ]
+    },
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent high fever of 40.5°C (104.9°F).",
+      "lay": "She had a fever of 40.5°C five days ago.",
+      "source_quote": "Five days ago, the patient had a fever of 40.5°C (104.9°F)",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "high",
+        "temperature",
+        "onset"
+      ]
+    },
+    {
+      "id": "seizure_history",
+      "category": "presenting complaint",
+      "clinical": "History of a generalized tonic-clonic seizure lasting 1 minute.",
+      "lay": "She had a seizure that lasted about a minute.",
+      "source_quote": "experienced a 1-minute generalized tonic-clonic seizure",
+      "importance": "key",
+      "keywords": [
+        "seizure",
+        "generalized",
+        "tonic-clonic",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "She doesn't have any serious health issues.",
+      "source_quote": "has no history of serious illness",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "serious illness",
+        "health issues"
+      ]
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Immunizations are up to date.",
+      "lay": "Her immunizations are all up to date.",
+      "source_quote": "her immunizations are up to date",
+      "importance": "supporting",
+      "keywords": [
+        "immunizations",
+        "vaccinations",
+        "up to date"
+      ]
+    },
+    {
+      "id": "no_irritability",
+      "category": "negatives",
+      "clinical": "No reports of irritability at the moment.",
+      "lay": "She hasn't been irritable lately.",
+      "source_quote": "No reports of irritability",
+      "importance": "supporting",
+      "keywords": [
+        "irritability",
+        "mood",
+        "behavior"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "gender": true,
+    "name": true,
+    "allergies": true
+  }
+}

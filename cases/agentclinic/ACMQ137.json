@@ -1,0 +1,87 @@
+{
+  "case_id": "ACMQ137",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#137",
+  "reviewed": false,
+  "source": "ACMQ137 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Takotsubo cardiomyopathy",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Nicole",
+    "age": "43 years",
+    "gender": "female",
+    "occupation": "graphic designer"
+  },
+  "opening_line": "I've been having severe chest pain.",
+  "facts": [
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severe chest pain indicative of potential cardiac issues.",
+      "lay": "I've been having severe chest pain.",
+      "source_quote": "severe chest pain",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "severity",
+        "acute",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "emotional_stress",
+      "category": "presenting complaint",
+      "clinical": "Acute emotional and psychological stress following a significant loss.",
+      "lay": "I've been experiencing a lot of emotional stress since I lost my husband.",
+      "source_quote": "experiencing a significant amount of emotional stress",
+      "importance": "key",
+      "keywords": [
+        "emotional stress",
+        "psychological",
+        "recent loss",
+        "trauma"
+      ]
+    },
+    {
+      "id": "no_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history noted.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history mentioned",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "medical conditions",
+        "history"
+      ]
+    },
+    {
+      "id": "no_similar_episodes",
+      "category": "negatives",
+      "clinical": "Denies history of similar episodes of chest pain.",
+      "lay": "I've never had episodes like this before.",
+      "source_quote": "Denies history of similar episodes",
+      "importance": "supporting",
+      "keywords": [
+        "similar episodes",
+        "chest pain",
+        "history",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

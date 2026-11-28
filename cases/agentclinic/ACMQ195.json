@@ -1,0 +1,155 @@
+{
+  "case_id": "ACMQ195",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#195",
+  "reviewed": false,
+  "source": "ACMQ195 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Papillary carcinoma of the thyroid",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Joanne",
+    "age": "36 years",
+    "gender": "female",
+    "occupation": "high school teacher"
+  },
+  "opening_line": "I've noticed a lump on my neck.",
+  "facts": [
+    {
+      "id": "painless_lump_on_neck",
+      "category": "presenting complaint",
+      "clinical": "Painless lump on the left side of the neck.",
+      "lay": "I've noticed a painless lump on my neck.",
+      "source_quote": "painless lump on her neck",
+      "importance": "key",
+      "keywords": [
+        "lump",
+        "neck",
+        "painless",
+        "thyroid"
+      ]
+    },
+    {
+      "id": "lump_increased_size",
+      "category": "presenting complaint",
+      "clinical": "Lump has progressively increased in size over 3 months.",
+      "lay": "The lump has increased in size over the past 3 months.",
+      "source_quote": "has progressively increased in size",
+      "importance": "key",
+      "keywords": [
+        "size",
+        "increase",
+        "duration",
+        "months"
+      ]
+    },
+    {
+      "id": "no_voice_changes",
+      "category": "negatives",
+      "clinical": "No changes in voice.",
+      "lay": "I haven't had any changes in my voice.",
+      "source_quote": "denies any changes in voice",
+      "importance": "supporting",
+      "keywords": [
+        "voice",
+        "changes",
+        "hoarseness"
+      ]
+    },
+    {
+      "id": "no_difficulty_swallowing",
+      "category": "negatives",
+      "clinical": "No difficulty swallowing.",
+      "lay": "I don't have any difficulty swallowing.",
+      "source_quote": "difficulty swallowing",
+      "importance": "supporting",
+      "keywords": [
+        "swallowing",
+        "difficulty",
+        "dysphagia"
+      ]
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms.",
+      "lay": "I haven't had any respiratory symptoms.",
+      "source_quote": "no respiratory symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "respiratory",
+        "symptoms",
+        "cough"
+      ]
+    },
+    {
+      "id": "no_history_radiation_exposure",
+      "category": "past medical history",
+      "clinical": "No history of radiation exposure.",
+      "lay": "I have no history of radiation exposure.",
+      "source_quote": "No history of radiation exposure",
+      "importance": "supporting",
+      "keywords": [
+        "radiation",
+        "exposure",
+        "history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "history"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "social"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant medical history.",
+      "lay": "I have no significant medical history.",
+      "source_quote": "No significant medical history",
+      "importance": "supporting",
+      "keywords": [
+        "medical",
+        "history",
+        "significant"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "past medical history",
+      "clinical": "No known allergies.",
+      "lay": "I have no known allergies.",
+      "source_quote": "No known allergies",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "history",
+        "none"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true
+  }
+}

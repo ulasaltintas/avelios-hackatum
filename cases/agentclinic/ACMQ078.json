@@ -1,0 +1,133 @@
+{
+  "case_id": "ACMQ078",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#78",
+  "reviewed": false,
+  "source": "ACMQ078 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "left_chest_pain_duration",
+    "malaise"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Pneumonia",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Gareth",
+    "age": "30 years",
+    "gender": "male",
+    "occupation": "warehouse worker"
+  },
+  "opening_line": "I've been having some chest pain and a cough.",
+  "facts": [
+    {
+      "id": "productive_cough_with_purulent_sputum",
+      "category": "presenting complaint",
+      "clinical": "Productive cough with purulent sputum.",
+      "lay": "I have a productive cough with purulent sputum.",
+      "source_quote": "productive cough with purulent sputum",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "sputum",
+        "purulent",
+        "productive"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath reported.",
+      "lay": "I mention shortness of breath.",
+      "source_quote": "mentions shortness of breath.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "dyspnea",
+        "breathing difficulty",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Reports fever.",
+      "lay": "I've been having a fever.",
+      "source_quote": "Reports fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "chills",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "non_compliance_to_treatment",
+      "category": "past medical history",
+      "clinical": "Non-compliance to treatment for influenza.",
+      "lay": "I didn't adhere to the treatment plan for influenza.",
+      "source_quote": "did not adhere to the treatment plan provided.",
+      "importance": "supporting",
+      "keywords": [
+        "treatment",
+        "non-compliance",
+        "influenza",
+        "adherence"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent travel.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies recent travel.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "exposure",
+        "history",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_animal_exposures",
+      "category": "negatives",
+      "clinical": "Denies animal exposures.",
+      "lay": "I haven't had any animal exposures.",
+      "source_quote": "Denies animal exposures.",
+      "importance": "supporting",
+      "keywords": [
+        "animal exposure",
+        "history",
+        "contact",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_sick_contacts",
+      "category": "negatives",
+      "clinical": "Denies sick contacts.",
+      "lay": "I haven't been around anyone sick.",
+      "source_quote": "Denies sick contacts.",
+      "importance": "supporting",
+      "keywords": [
+        "sick contacts",
+        "exposure",
+        "history",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

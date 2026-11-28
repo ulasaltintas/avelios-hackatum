@@ -1,0 +1,147 @@
+{
+  "case_id": "ACMQ109",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#109",
+  "reviewed": false,
+  "source": "ACMQ109 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Silicosis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Adam",
+    "age": "60 years",
+    "gender": "male",
+    "occupation": "glass manufacturing worker"
+  },
+  "opening_line": "I've been having trouble breathing for a while now.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of dyspnea.",
+      "lay": "Shortness of breath started a year ago.",
+      "source_quote": "The patient reports that the shortness of breath started a year ago",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_exacerbation",
+      "category": "presenting complaint",
+      "clinical": "Dyspnea worsens with exertion.",
+      "lay": "It worsens with physical activity.",
+      "source_quote": "worsens with physical activity",
+      "importance": "key",
+      "keywords": [
+        "exacerbation",
+        "physical activity",
+        "dyspnea"
+      ]
+    },
+    {
+      "id": "work_history",
+      "category": "social history",
+      "clinical": "Long-term exposure to silica dust in the workplace.",
+      "lay": "I've worked in the glass manufacturing industry for 20 years.",
+      "source_quote": "He has a 20-year history of working in the glass manufacturing industry.",
+      "importance": "key",
+      "keywords": [
+        "work history",
+        "glass manufacturing",
+        "exposure"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history noted.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "medical history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker status.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "non-smoker"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denial of recent fever.",
+      "lay": "I haven't had a fever recently.",
+      "source_quote": "Denies recent fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "recent illness",
+        "infection"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denial of chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "Denies chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "no_wheezing",
+      "category": "negatives",
+      "clinical": "Denial of wheezing.",
+      "lay": "I haven't been wheezing.",
+      "source_quote": "Denies wheezing.",
+      "importance": "supporting",
+      "keywords": [
+        "wheezing",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denial of cough.",
+      "lay": "I don't have a cough.",
+      "source_quote": "Denies cough.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

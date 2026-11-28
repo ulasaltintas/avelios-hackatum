@@ -1,0 +1,163 @@
+{
+  "case_id": "PM57_day4_consultation04",
+  "source_transcript": "data/primock57/transcripts/day4_consultation04.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation04 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "acute exacerbation of asthma",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Tina Smith",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I'm actually feeling a bit wheezy.",
+  "facts": [
+    {
+      "id": "wheezing_onset",
+      "category": "presenting complaint",
+      "clinical": "wheezing started after cleaning dusty environment",
+      "lay": "It started about two days ago after I was cleaning the house.",
+      "source_quote": "it started, like, about two days ago. Um, I don't know if it's because, you know, I was, like, cleaning the house.",
+      "importance": "key",
+      "keywords": [
+        "wheezing",
+        "onset",
+        "cleaning",
+        "dust",
+        "allergy"
+      ]
+    },
+    {
+      "id": "wheezing_duration",
+      "category": "presenting complaint",
+      "clinical": "wheezing has been present for two days",
+      "lay": "It's been two days now.",
+      "source_quote": "two days later. Still not gonna be better.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "two days",
+        "wheezing"
+      ]
+    },
+    {
+      "id": "wheezing_character",
+      "category": "presenting complaint",
+      "clinical": "wheezing is worse at night",
+      "lay": "It gets a bit worse at night.",
+      "source_quote": "it get's a bit worse, um, at night, I find.",
+      "importance": "key",
+      "keywords": [
+        "wheezing",
+        "worse at night",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "patient is experiencing shortness of breath",
+      "lay": "I'm feeling like a little bit short of breath.",
+      "source_quote": "I'm feeling like a little bit, uh, uh, short of breath.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "difficulty_speaking",
+      "category": "presenting complaint",
+      "clinical": "patient has difficulty completing sentences",
+      "lay": "Sometimes, I'm unable to complete my sentences.",
+      "source_quote": "I start finding that, uh, sometimes, um, I'm unable to , complete my sentences.",
+      "importance": "key",
+      "keywords": [
+        "difficulty speaking",
+        "sentences",
+        "talking"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "no chest pain reported",
+      "lay": "No, I don't have any pain.",
+      "source_quote": "no pain.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "no dizziness reported",
+      "lay": "No dizziness, none of that.",
+      "source_quote": "no dizziness. Uh, none of that.",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "symptoms",
+        "balance"
+      ]
+    },
+    {
+      "id": "past_asthma_history",
+      "category": "past medical history",
+      "clinical": "history of asthma in childhood",
+      "lay": "I used to have a bit of asthma as a child.",
+      "source_quote": "I used to have, like, a bit of, um, asthma, uh, as a child.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "history",
+        "childhood"
+      ]
+    },
+    {
+      "id": "hay_fever_history",
+      "category": "past medical history",
+      "clinical": "history of hay fever",
+      "lay": "In the summer I sometimes get hay fever.",
+      "source_quote": "I sometimes get, um, hay fever.",
+      "importance": "supporting",
+      "keywords": [
+        "hay fever",
+        "allergy",
+        "seasonal"
+      ]
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "no regular medications taken",
+      "lay": "I don't take any regular medications.",
+      "source_quote": "not really.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "regular"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "case_id": "ACMQ106",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#106",
+  "reviewed": false,
+  "source": "ACMQ106 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Erythema Toxicum",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Newborn",
+    "age": "4 days",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've got this rash all over my body.",
+  "facts": [
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Generalized erythematous maculopapular rash and pustules.",
+      "lay": "The rash has been present for 1 day.",
+      "source_quote": "has been present for 1 day.",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "onset",
+        "duration",
+        "appearance"
+      ]
+    },
+    {
+      "id": "rash_character",
+      "category": "presenting complaint",
+      "clinical": "Rash with an erythematous base.",
+      "lay": "The rash has an erythematous base.",
+      "source_quote": "Rash with an erythematous base",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "character",
+        "erythematous",
+        "base"
+      ]
+    },
+    {
+      "id": "rash_distribution",
+      "category": "presenting complaint",
+      "clinical": "Rash over the trunk and extremities.",
+      "lay": "The rash is over my trunk and extremities.",
+      "source_quote": "Rash over the trunk and extremities",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "distribution",
+        "trunk",
+        "extremities"
+      ]
+    },
+    {
+      "id": "rash_sparing",
+      "category": "presenting complaint",
+      "clinical": "Sparing of the palms and soles.",
+      "lay": "The rash spares my palms and soles.",
+      "source_quote": "Sparing of the palms and soles",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "sparing",
+        "palms",
+        "soles"
+      ]
+    },
+    {
+      "id": "no_other_abnormalities",
+      "category": "negatives",
+      "clinical": "No other abnormalities noted in the systems review.",
+      "lay": "There are no other abnormalities noted.",
+      "source_quote": "no other abnormalities noted in the systems review",
+      "importance": "supporting",
+      "keywords": [
+        "abnormalities",
+        "systems review",
+        "examination",
+        "findings"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "gender": true,
+    "allergies": true
+  }
+}

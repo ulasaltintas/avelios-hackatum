@@ -1,0 +1,166 @@
+{
+  "case_id": "ACMQ020",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#20",
+  "reviewed": false,
+  "source": "ACMQ020 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Disc herniation",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Amira",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've been having this sharp pain in my lower back.",
+  "facts": [
+    {
+      "id": "sharp_back_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute onset of sharp lower back pain.",
+      "lay": "I felt a sharp pain in my lower back.",
+      "source_quote": "suddenly felt a sharp pain in her lower back",
+      "importance": "key",
+      "keywords": [
+        "sharp pain",
+        "lower back",
+        "onset",
+        "exercise",
+        "acute"
+      ]
+    },
+    {
+      "id": "pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Pain radiating down the leg and into the foot.",
+      "lay": "The pain radiates down the side of my leg and into my foot.",
+      "source_quote": "pain in her lower back. She describes the pain as radiating down the side of her leg and into her foot",
+      "importance": "key",
+      "keywords": [
+        "radiating pain",
+        "leg",
+        "foot",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "pain_worsens_with_movement",
+      "category": "presenting complaint",
+      "clinical": "Pain exacerbated by movement.",
+      "lay": "The pain worsens when I move.",
+      "source_quote": "Pain worsens with movement",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "movement",
+        "exacerbation"
+      ]
+    },
+    {
+      "id": "exercise_trigger",
+      "category": "presenting complaint",
+      "clinical": "Onset of pain during physical activity.",
+      "lay": "The pain started while I was exercising.",
+      "source_quote": "The onset of pain while exercising",
+      "importance": "key",
+      "keywords": [
+        "exercise",
+        "onset",
+        "pain",
+        "activity"
+      ]
+    },
+    {
+      "id": "no_prior_episodes",
+      "category": "past medical history",
+      "clinical": "No previous episodes of similar pain.",
+      "lay": "I've never had this kind of pain before.",
+      "source_quote": "No prior episodes of similar pain",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "episodes",
+        "pain"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "rare_alcohol_use",
+      "category": "social history",
+      "clinical": "Patient rarely consumes alcohol.",
+      "lay": "I rarely drink alcohol.",
+      "source_quote": "rarely drinks alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_bowel_bladder_changes",
+      "category": "negatives",
+      "clinical": "Denies changes in bowel or bladder function.",
+      "lay": "I haven't noticed any changes in my bowel or bladder function.",
+      "source_quote": "changes in bowel or bladder function",
+      "importance": "supporting",
+      "keywords": [
+        "bowel changes",
+        "bladder changes",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

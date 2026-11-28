@@ -1,0 +1,101 @@
+{
+  "case_id": "ACMQ120",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#120",
+  "reviewed": false,
+  "source": "ACMQ120 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "headache_duration",
+    "nausea_duration",
+    "abdominal_discomfort_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Thrombotic Thrombocytopenic Purpura",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Chloe",
+    "age": "35 years",
+    "gender": "female",
+    "occupation": "shop assistant"
+  },
+  "opening_line": "I've been feeling really unwell lately.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "One week history of fever.",
+      "lay": "I've had a fever for a week.",
+      "source_quote": "a one-week history of fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "duration",
+        "history"
+      ]
+    },
+    {
+      "id": "bleeding_gums_duration",
+      "category": "presenting complaint",
+      "clinical": "One week history of bleeding gums.",
+      "lay": "I've noticed bleeding gums while brushing my teeth for a week.",
+      "source_quote": "bleeding gums while brushing her teeth for the past week",
+      "importance": "supporting",
+      "keywords": [
+        "bleeding gums",
+        "duration",
+        "oral hygiene"
+      ]
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any respiratory symptoms.",
+      "lay": "I don't have any respiratory symptoms.",
+      "source_quote": "Denies any respiratory symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "respiratory symptoms",
+        "denial",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "Denies any urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "denial",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_significant_past_travel_illnesses",
+      "category": "negatives",
+      "clinical": "Denies significant past travel illnesses.",
+      "lay": "I haven't had any significant past travel illnesses.",
+      "source_quote": "Denies significant past travel illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "travel illnesses",
+        "denial",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

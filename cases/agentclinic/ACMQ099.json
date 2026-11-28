@@ -1,0 +1,134 @@
+{
+  "case_id": "ACMQ099",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#99",
+  "reviewed": false,
+  "source": "ACMQ099 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "unsteady_gait_duration",
+    "known_hypertension",
+    "known_diabetes"
+  ],
+  "speaker": "daughter of the patient",
+  "diagnosis": "Progressive multifocal leukoencephalopathy",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Arjun",
+    "age": "44 years",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "He's been having trouble with his leg and balance lately.",
+  "facts": [
+    {
+      "id": "right_leg_weakness_duration",
+      "category": "presenting complaint",
+      "clinical": "Right leg weakness for 1 week.",
+      "lay": "He's had weakness in his right leg for a week.",
+      "source_quote": "a 1-week history of right leg weakness",
+      "importance": "key",
+      "keywords": [
+        "leg weakness",
+        "duration",
+        "gait",
+        "balance",
+        "falls"
+      ]
+    },
+    {
+      "id": "multiple_falls",
+      "category": "presenting complaint",
+      "clinical": "Multiple falls reported.",
+      "lay": "He's been falling a lot recently.",
+      "source_quote": "multiple falls",
+      "importance": "key",
+      "keywords": [
+        "falls",
+        "frequency",
+        "balance",
+        "gait"
+      ]
+    },
+    {
+      "id": "forgetfulness_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing forgetfulness over the past 6 months.",
+      "lay": "He's been getting more forgetful over the last 6 months.",
+      "source_quote": "increasingly forgetful, losing his way on familiar routes",
+      "importance": "key",
+      "keywords": [
+        "forgetfulness",
+        "duration",
+        "memory",
+        "orientation"
+      ]
+    },
+    {
+      "id": "difficulty_using_appliances",
+      "category": "presenting complaint",
+      "clinical": "Difficulty operating simple kitchen appliances.",
+      "lay": "He's having trouble using kitchen appliances.",
+      "source_quote": "facing difficulties operating simple kitchen appliances",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty",
+        "appliances",
+        "kitchen",
+        "functionality"
+      ]
+    },
+    {
+      "id": "paranoid_behavior",
+      "category": "presenting complaint",
+      "clinical": "Paranoid and agitated behavior recently.",
+      "lay": "He's been feeling paranoid and agitated lately.",
+      "source_quote": "has also been paranoid, agitated, and restless recently",
+      "importance": "supporting",
+      "keywords": [
+        "paranoia",
+        "agitation",
+        "behavior",
+        "mood"
+      ]
+    },
+    {
+      "id": "noncompliance_medications",
+      "category": "past medical history",
+      "clinical": "Noncompliance with medications for over 2 years.",
+      "lay": "He hasn't been taking his medications for over 2 years.",
+      "source_quote": "Noncompliance with medications for over 2 years",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "noncompliance",
+        "history",
+        "treatment"
+      ]
+    },
+    {
+      "id": "known_hiv",
+      "category": "past medical history",
+      "clinical": "Known history of HIV.",
+      "lay": "He has a history of HIV.",
+      "source_quote": "Known history of HIV",
+      "importance": "supporting",
+      "keywords": [
+        "HIV",
+        "medical history",
+        "chronic condition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

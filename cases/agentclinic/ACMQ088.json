@@ -1,0 +1,166 @@
+{
+  "case_id": "ACMQ088",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#88",
+  "reviewed": false,
+  "source": "ACMQ088 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic lymphocytic leukemia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Lukas",
+    "age": "72 years",
+    "gender": "male",
+    "occupation": "retired engineer"
+  },
+  "opening_line": "I've been feeling really tired lately.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "6-month history of fatigue.",
+      "lay": "I've been feeling fatigued for 6 months.",
+      "source_quote": "6-month history of fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "history",
+        "symptoms",
+        "energy"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Unintentional weight loss of 5 kg over 6 months.",
+      "lay": "I've lost 5 kg without trying over the last 6 months.",
+      "source_quote": "5 kg unintentional weight loss over 6 months",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "unintentional",
+        "duration",
+        "amount",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "good_appetite",
+      "category": "presenting complaint",
+      "clinical": "Maintaining a good appetite despite weight loss.",
+      "lay": "I still have a good appetite.",
+      "source_quote": "Good appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating",
+        "weight loss",
+        "nutrition",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Takes no medications.",
+      "lay": "I don't take any medications.",
+      "source_quote": "He takes no medications",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "drugs",
+        "prescriptions",
+        "history"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke or use illicit drugs.",
+      "lay": "I don't smoke or use drugs.",
+      "source_quote": "does not smoke or use illicit drugs",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "drugs",
+        "tobacco",
+        "substance use",
+        "history"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "Drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "habits",
+        "lifestyle",
+        "history"
+      ]
+    },
+    {
+      "id": "no_chronic_illnesses",
+      "category": "past medical history",
+      "clinical": "Denies any chronic illnesses or prior hospitalizations.",
+      "lay": "I don't have any chronic illnesses.",
+      "source_quote": "denies any chronic illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "chronic illnesses",
+        "hospitalizations",
+        "medical history",
+        "health",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_recent_changes",
+      "category": "negatives",
+      "clinical": "Denies any recent changes in diet or physical activity.",
+      "lay": "I haven't changed my diet or activity recently.",
+      "source_quote": "denies any recent changes in his diet or physical activity",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "activity",
+        "changes",
+        "lifestyle",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever, night sweats, changes in bowel or bladder habits, recent infections, or bleeding disorders.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "infections",
+        "health",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

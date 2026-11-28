@@ -1,0 +1,161 @@
+{
+  "case_id": "ACMQ112",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#112",
+  "reviewed": false,
+  "source": "ACMQ112 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "vasovagal syncope",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ayesha",
+    "age": "24 years",
+    "gender": "female",
+    "occupation": "event manager"
+  },
+  "opening_line": "I've been feeling really strange and faint lately.",
+  "facts": [
+    {
+      "id": "loss_of_consciousness_onset",
+      "category": "presenting complaint",
+      "clinical": "Episode of loss of consciousness.",
+      "lay": "I experienced an episode of loss of consciousness.",
+      "source_quote": "The patient comes to the emergency department 2 hours after experiencing an episode of loss of consciousness.",
+      "importance": "key",
+      "keywords": [
+        "loss of consciousness",
+        "fainting",
+        "syncope"
+      ]
+    },
+    {
+      "id": "diaphoresis",
+      "category": "presenting complaint",
+      "clinical": "Diaphoresis during the episode.",
+      "lay": "I felt really sweaty before I passed out.",
+      "source_quote": "she began feeling diaphoretic and pale",
+      "importance": "key",
+      "keywords": [
+        "sweating",
+        "diaphoresis",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "pale_appearance",
+      "category": "presenting complaint",
+      "clinical": "Pale appearance noted during the episode.",
+      "lay": "I looked pale when I passed out.",
+      "source_quote": "she began feeling diaphoretic and pale",
+      "importance": "supporting",
+      "keywords": [
+        "pale",
+        "appearance",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "jerky_movements",
+      "category": "presenting complaint",
+      "clinical": "Exhibited jerky movements of arms and legs during the episode.",
+      "lay": "I had jerky movements of my arms and legs when I fell.",
+      "source_quote": "exhibited jerky movements of her arms and legs for a few seconds",
+      "importance": "supporting",
+      "keywords": [
+        "jerky movements",
+        "seizure",
+        "convulsion"
+      ]
+    },
+    {
+      "id": "stress",
+      "category": "social history",
+      "clinical": "Experiencing significant stress due to work demands.",
+      "lay": "I've been under a lot of stress from work lately.",
+      "source_quote": "has been experiencing significant stress due to work demands",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "event manager"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "Denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "Denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Denies palpitations.",
+      "lay": "I haven't felt any palpitations.",
+      "source_quote": "Denies palpitations",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "Denies seizures.",
+      "lay": "I haven't had any seizures.",
+      "source_quote": "Denies seizures",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

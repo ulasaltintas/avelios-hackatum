@@ -1,0 +1,123 @@
+{
+  "case_id": "ACMQ067",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#67",
+  "reviewed": false,
+  "source": "ACMQ067 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Impaired erythropoietin production",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Michael",
+    "age": "1 month",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been having some trouble breathing while he sleeps.",
+  "facts": [
+    {
+      "id": "apnea_in_sleep",
+      "category": "presenting complaint",
+      "clinical": "Episodes of apnea during sleep.",
+      "lay": "He occasionally stops breathing while sleeping.",
+      "source_quote": "The infant occasionally stops breathing while sleeping.",
+      "importance": "key",
+      "keywords": [
+        "apnea",
+        "sleep",
+        "breathing",
+        "episodes"
+      ]
+    },
+    {
+      "id": "increased_apneic_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased frequency of apneic episodes.",
+      "lay": "The episodes are increasing in frequency.",
+      "source_quote": "episodes increasing in frequency",
+      "importance": "key",
+      "keywords": [
+        "increased frequency",
+        "apnea",
+        "episodes"
+      ]
+    },
+    {
+      "id": "pale_conjunctiva",
+      "category": "presenting complaint",
+      "clinical": "Pale conjunctiva observed.",
+      "lay": "He has pale conjunctiva.",
+      "source_quote": "Pale conjunctiva",
+      "importance": "supporting",
+      "keywords": [
+        "pale",
+        "conjunctiva",
+        "appearance"
+      ]
+    },
+    {
+      "id": "premature_birth",
+      "category": "past medical history",
+      "clinical": "Born prematurely at 32 weeks due to placental insufficiency.",
+      "lay": "He was born prematurely at 32 weeks.",
+      "source_quote": "born prematurely at 32 weeks due to placental insufficiency",
+      "importance": "key",
+      "keywords": [
+        "premature",
+        "birth",
+        "placental insufficiency"
+      ]
+    },
+    {
+      "id": "respiratory_support",
+      "category": "past medical history",
+      "clinical": "Required respiratory support immediately post-birth.",
+      "lay": "He needed respiratory support right after he was born.",
+      "source_quote": "required respiratory support immediately post-birth",
+      "importance": "supporting",
+      "keywords": [
+        "respiratory support",
+        "birth",
+        "immediate"
+      ]
+    },
+    {
+      "id": "healthy_sibling",
+      "category": "social history",
+      "clinical": "Family history includes a healthy sibling.",
+      "lay": "He has a healthy 3-year-old sister.",
+      "source_quote": "a healthy 3-year-old sister",
+      "importance": "supporting",
+      "keywords": [
+        "sibling",
+        "healthy",
+        "family history"
+      ]
+    },
+    {
+      "id": "father_heart_condition",
+      "category": "social history",
+      "clinical": "Father has a heart condition.",
+      "lay": "His father has a heart condition.",
+      "source_quote": "a father with a heart condition",
+      "importance": "supporting",
+      "keywords": [
+        "father",
+        "heart condition",
+        "family history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "case_id": "ACMQ105",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#105",
+  "reviewed": false,
+  "source": "ACMQ105 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Bronchiectasis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Freya",
+    "age": "51 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been coughing a lot lately.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough lasting over 11 years with exacerbations.",
+      "lay": "I've been experiencing this cough for about 11 years.",
+      "source_quote": "for about 11 years",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "chronic",
+        "exacerbations"
+      ]
+    },
+    {
+      "id": "sputum_character",
+      "category": "presenting complaint",
+      "clinical": "Cough produces thick, foamy, yellow-green sputum.",
+      "lay": "My cough produces thick, foamy, yellow-green sputum.",
+      "source_quote": "producing copious amounts of thick, foamy, yellow-green sputum",
+      "importance": "key",
+      "keywords": [
+        "sputum",
+        "color",
+        "consistency",
+        "production"
+      ]
+    },
+    {
+      "id": "morning_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough worsens in the morning.",
+      "lay": "My cough is worse in the morning.",
+      "source_quote": "cough worse in the morning",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "morning",
+        "exacerbation",
+        "timing"
+      ]
+    },
+    {
+      "id": "recurrent_bronchitis",
+      "category": "presenting complaint",
+      "clinical": "History of recurrent bronchitis requiring antibiotic treatment.",
+      "lay": "I've had multiple bouts of bronchitis that needed antibiotics.",
+      "source_quote": "recurrent bouts of bronchitis requiring antibiotics treatment",
+      "importance": "key",
+      "keywords": [
+        "bronchitis",
+        "recurrent",
+        "antibiotics",
+        "history"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies any fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial",
+        "review"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies any weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms",
+        "denial",
+        "review"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "Denies any night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "symptoms",
+        "denial",
+        "review"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Denies shortness of breath.",
+      "lay": "I don't feel short of breath.",
+      "source_quote": "Denies any shortness of breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "symptoms",
+        "denial",
+        "review"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient is a non-smoker.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "The patient is a non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "habits",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

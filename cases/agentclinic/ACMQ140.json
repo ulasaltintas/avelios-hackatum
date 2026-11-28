@@ -1,0 +1,187 @@
+{
+  "case_id": "ACMQ140",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#140",
+  "reviewed": false,
+  "source": "ACMQ140 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Posttraumatic stress disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Hassan",
+    "age": "28 years",
+    "gender": "male",
+    "occupation": "Army instructor"
+  },
+  "opening_line": "I've been having some really upsetting dreams lately.",
+  "facts": [
+    {
+      "id": "flashbacks_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent onset of disturbing flashbacks.",
+      "lay": "I've been having disturbing flashbacks.",
+      "source_quote": "disturbing flashbacks",
+      "importance": "key",
+      "keywords": [
+        "flashbacks",
+        "trauma",
+        "memories"
+      ]
+    },
+    {
+      "id": "loud_noises_fear",
+      "category": "presenting complaint",
+      "clinical": "Intense fear of loud noises reminiscent of experiences in Iraq.",
+      "lay": "I have an intense fear of loud noises.",
+      "source_quote": "intense fear of loud noises reminiscent of his experiences in Iraq",
+      "importance": "key",
+      "keywords": [
+        "fear",
+        "loud noises",
+        "trauma"
+      ]
+    },
+    {
+      "id": "upsetting_dreams_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent onset of upsetting dreams.",
+      "lay": "I've been having upsetting dreams.",
+      "source_quote": "upsetting dreams",
+      "importance": "key",
+      "keywords": [
+        "dreams",
+        "nightmares",
+        "sleep"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "category": "presenting complaint",
+      "clinical": "Marked anxiety reported.",
+      "lay": "I've been feeling really anxious.",
+      "source_quote": "marked anxiety",
+      "importance": "key",
+      "keywords": [
+        "anxiety",
+        "nervousness",
+        "stress"
+      ]
+    },
+    {
+      "id": "avoidance_triggers",
+      "category": "presenting complaint",
+      "clinical": "Avoidance of situations that trigger memories of the conflict.",
+      "lay": "I've been avoiding places that remind me of Iraq.",
+      "source_quote": "avoiding settings that trigger memories of the conflict",
+      "importance": "supporting",
+      "keywords": [
+        "avoidance",
+        "triggers",
+        "situations"
+      ]
+    },
+    {
+      "id": "refusing_leave_house",
+      "category": "presenting complaint",
+      "clinical": "Refusing to leave the house until persuaded.",
+      "lay": "I've been refusing to leave the house.",
+      "source_quote": "refusing to leave his house until persuaded by his wife",
+      "importance": "supporting",
+      "keywords": [
+        "refusal",
+        "stay home",
+        "avoidance"
+      ]
+    },
+    {
+      "id": "constant_alertness",
+      "category": "presenting complaint",
+      "clinical": "Reports constant alertness and being on edge.",
+      "lay": "I feel like I'm always on edge.",
+      "source_quote": "constant alertness and being on the edge",
+      "importance": "supporting",
+      "keywords": [
+        "alertness",
+        "on edge",
+        "nervousness"
+      ]
+    },
+    {
+      "id": "guilt_experiences",
+      "category": "presenting complaint",
+      "clinical": "Experiences guilt about events during deployment.",
+      "lay": "I feel guilty about things that happened during my deployment.",
+      "source_quote": "experiences guilt about events happened during deployment",
+      "importance": "supporting",
+      "keywords": [
+        "guilt",
+        "deployment",
+        "trauma"
+      ]
+    },
+    {
+      "id": "difficulty_sleeping",
+      "category": "presenting complaint",
+      "clinical": "Difficulty sleeping reported.",
+      "lay": "I've been having trouble sleeping.",
+      "source_quote": "difficulty sleeping",
+      "importance": "supporting",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "restlessness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "illness",
+        "temperature"
+      ]
+    },
+    {
+      "id": "no_fatigue",
+      "category": "negatives",
+      "clinical": "Denies fatigue.",
+      "lay": "I don't feel fatigued.",
+      "source_quote": "denies fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "energy",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

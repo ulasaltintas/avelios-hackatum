@@ -1,0 +1,226 @@
+{
+  "case_id": "ACMQ151",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#151",
+  "reviewed": false,
+  "source": "ACMQ151 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Phyllodes tumor",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Fatima",
+    "age": "45 years",
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've noticed a mass in my right breast that keeps getting bigger.",
+  "facts": [
+    {
+      "id": "breast_mass_onset",
+      "category": "presenting complaint",
+      "clinical": "Rapidly enlarging right breast mass.",
+      "lay": "I noticed a mass in my right breast 3 weeks ago.",
+      "source_quote": "noticing a mass in her right breast 3 weeks ago",
+      "importance": "key",
+      "keywords": [
+        "breast mass",
+        "enlargement",
+        "onset",
+        "size",
+        "right breast"
+      ]
+    },
+    {
+      "id": "breast_mass_growth",
+      "category": "presenting complaint",
+      "clinical": "Rapid increase in size of the mass.",
+      "lay": "The mass has rapidly increased in size.",
+      "source_quote": "which has rapidly increased in size",
+      "importance": "key",
+      "keywords": [
+        "mass",
+        "growth",
+        "size",
+        "increase",
+        "rapid"
+      ]
+    },
+    {
+      "id": "no_breast_pain",
+      "category": "negatives",
+      "clinical": "Absence of pain associated with the mass.",
+      "lay": "I haven't experienced any pain with the mass.",
+      "source_quote": "denies experiencing any pain associated with the mass",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "breast",
+        "mass",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No changes in skin or nipple appearance.",
+      "lay": "There haven't been any changes in my skin or nipple appearance.",
+      "source_quote": "No changes in skin or nipple appearance",
+      "importance": "supporting",
+      "keywords": [
+        "skin",
+        "nipple",
+        "appearance",
+        "changes",
+        "breast"
+      ]
+    },
+    {
+      "id": "no_lymphadenopathy",
+      "category": "negatives",
+      "clinical": "No noticeable lymphadenopathy.",
+      "lay": "I haven't noticed any lymphadenopathy.",
+      "source_quote": "No noticeable lymphadenopathy",
+      "importance": "supporting",
+      "keywords": [
+        "lymphadenopathy",
+        "swelling",
+        "lymph nodes",
+        "breast",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I haven't had any weight loss.",
+      "source_quote": "No weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "symptoms",
+        "health",
+        "changes"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "health",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats reported.",
+      "lay": "I haven't experienced any night sweats.",
+      "source_quote": "No night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "symptoms",
+        "sleep",
+        "health",
+        "changes"
+      ]
+    },
+    {
+      "id": "no_appetite_changes",
+      "category": "negatives",
+      "clinical": "No changes in appetite reported.",
+      "lay": "I haven't had any changes in my appetite.",
+      "source_quote": "or changes in appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "changes",
+        "health",
+        "eating",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "I have no significant past medical history.",
+      "source_quote": "No significant past medical history",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "health",
+        "conditions",
+        "breast",
+        "cancer"
+      ]
+    },
+    {
+      "id": "no_family_history",
+      "category": "family history",
+      "clinical": "No history of breast masses or cancer in family.",
+      "lay": "There's no history of breast masses or cancer in my family.",
+      "source_quote": "No history of breast masses or cancer in herself or her family",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "breast cancer",
+        "health",
+        "genetics",
+        "risk"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "health",
+        "lifestyle",
+        "risk"
+      ]
+    },
+    {
+      "id": "moderate_alcohol_use",
+      "category": "social history",
+      "clinical": "Moderate alcohol use.",
+      "lay": "I use alcohol moderately.",
+      "source_quote": "moderate alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "health",
+        "lifestyle",
+        "risk"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

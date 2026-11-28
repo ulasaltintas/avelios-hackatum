@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import time
 import unittest
 import urllib.error
 import urllib.request
@@ -25,7 +26,8 @@ os.environ["VIP_TRACE_PATH"] = str(Path(tempfile.gettempdir()) / "vip-test-trace
 
 from vip.cases import list_cases, list_personas, validate_case
 from vip.config import ROOT, get_settings
-from vip.feedback import coverage
+from feedback import coverage
+from feedback.checklist import LLM_ITEMS
 from vip.jargon import find_jargon
 from vip.patient import MockBrain, PatientSession
 from vip import server as vip_server
@@ -82,6 +84,7 @@ def load_script(name: str):
 class FakeOpenAI(BaseHTTPRequestHandler):
     calls: list = []
     reply_override: str | None = None  # set by a test to make the patient say something specific
+    delays: dict = {}  # seconds to wait before answering, by JSON-schema name
 
     def log_message(self, *args):
         pass
@@ -95,7 +98,8 @@ class FakeOpenAI(BaseHTTPRequestHandler):
             return self._send(json.dumps({"text": "Where exactly is the pain?"}).encode(), "application/json")
         request = json.loads(body)
         name = request["response_format"]["json_schema"]["name"]
-        bye = "goodbye" in request["messages"][-1]["content"].lower()
+        time.sleep(FakeOpenAI.delays.get(name, 0))  # a test can make one kind of call slow
+        bye ="goodbye" in request["messages"][-1]["content"].lower()
         content = {
             "patient_turn": {"emotion": "relieved" if bye else "in_pain",  # same field order as the real schema
                              "delivery": "winces, short breaths, quiet",
@@ -121,6 +125,10 @@ class FakeOpenAI(BaseHTTPRequestHandler):
                 "improvements": ["Ask about family history"],
                 "communication": {"open_questions": "ok", "empathy": "ok", "jargon_used": [], "structure": "ok"},
                 "overall": "Solid start."},
+            "communication_checklist": {  # feedback/checklist.py: every LLM-judged item, citing turn 1
+                "items": {item_id: {"rating": "done", "evidence_turns": [1], "comment": "ok"}
+                          for item_id, *_ in LLM_ITEMS},
+                "emotion_moments": [{"turn": 2, "handled": False, "cues": ["left side"], "comment": "missed"}]},
             "replay_judgement": {"turns": [], "summary": "fine"},
         }[name]
         usage = {"prompt_tokens": 1000, "completion_tokens": 50}
@@ -193,7 +201,7 @@ class CaseTests(unittest.TestCase):
         self.assertIn("id=fh_father_mi", prompt)
 
     def test_quote_check_and_half_credit(self):
-        from vip.feedback import coverage, quote_found
+        from feedback import coverage, quote_found
         lines = ["I've been having these really bad headaches.", "Um, I know, I'm generally healthy."]
         self.assertTrue(quote_found("really bad headaches", lines))
         self.assertTrue(quote_found("I’ve been having these REALLY bad headaches", lines))  # curly quote, case
@@ -209,7 +217,7 @@ class CaseTests(unittest.TestCase):
 
     def test_arjun_andersen_bundled_fact_is_only_partial(self):
         """The real case: 'Non-smoker, drinks 1-2 a week' was ticked although smoking never came up."""
-        from vip.feedback import assess_coverage, coverage
+        from feedback import assess_coverage, coverage
 
         class StubJudge:
             def chat_json(self, model, messages, name, schema, temperature=0.7):
@@ -402,6 +410,37 @@ class ServerTests(unittest.TestCase):
         finally:
             server.shutdown(); server.server_close()
 
+    def test_streamed_end_reports_steps_and_runs_checklist_in_parallel(self):
+        FakeOpenAI.calls, FakeOpenAI.delays = [], {"coverage_assessment": 0.6, "communication_checklist": 0.6}
+        fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
+        settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
+                           base_url=f"http://127.0.0.1:{fake.server_address[1]}/v1")
+        server = start(make_server(settings))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        try:
+            _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "chatty"})
+            post(base, "/api/turn", {"session_id": s["session_id"], "text": "Where is the pain?", "speak": False})
+            request = urllib.request.Request(base + "/api/end",
+                                             json.dumps({"session_id": s["session_id"], "stream": True}).encode(),
+                                             {"Content-Type": "application/json"})
+            began = time.perf_counter()
+            with urllib.request.urlopen(request, timeout=10) as r:
+                self.assertEqual("application/x-ndjson", r.headers["Content-Type"])
+                events = [json.loads(line) for line in r.read().decode().splitlines() if line.strip()]
+            took = time.perf_counter() - began
+            self.assertEqual("steps", events[0]["type"])
+            self.assertEqual(["facts", "feedback", "communication"], [st["id"] for st in events[0]["steps"]])
+            done_steps = [e["step"] for e in events if e["type"] == "step_done"]
+            self.assertEqual({"facts", "feedback", "communication"}, set(done_steps))
+            self.assertEqual("done", events[-1]["type"])
+            self.assertEqual(22, len(events[-1]["communication"]["checklist"]))
+            self.assertIsNone(events[-1]["feedback_note"])
+            # both 0.6 s calls at once: well under the 1.2 s they would take one after the other
+            self.assertLess(took, 1.1, f"end took {took:.2f}s: the checklist did not run in parallel")
+        finally:
+            FakeOpenAI.delays = {}
+            server.shutdown(); server.server_close(); fake.shutdown(); fake.server_close()
+
     def test_openai_path_with_fake_api(self):
         FakeOpenAI.calls = []
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
@@ -433,6 +472,17 @@ class ServerTests(unittest.TestCase):
             self.assertTrue(smoking["unverified"])
             self.assertEqual({"covered": 1, "partial": 1, "not_covered": len(MARCUS["facts"]) - 2},
                              end["coverage"]["counts"])
+            # communication checklist (feedback/checklist.py) on the same consultation
+            self.assertIsNone(end["feedback_note"])  # nothing failed
+            comm = end["communication"]
+            items = {c["id"]: c for c in comm["checklist"]}
+            self.assertEqual(22, len(items))
+            self.assertEqual("done", items["greets_patient"]["rating"])  # cites turn 1, a student turn
+            self.assertEqual(("student", "patient"), (comm["turns"][0]["speaker"], comm["turns"][1]["speaker"]))
+            self.assertIsNotNone(comm["turns"][0]["t_start"])  # vip/patient.py now timestamps every entry
+            # the fake marks turn 2 as a missed cue, but the student never spoke after it: dropped
+            self.assertEqual({"handled": 0, "raised": 0}, comm["cues"])
+            self.assertEqual("n_a", items["responds_to_cues"]["rating"])
 
             chat = [json.loads(c["body"]) for c in FakeOpenAI.calls if c["path"].endswith("/chat/completions")]
             self.assertTrue(all(c["response_format"]["json_schema"]["strict"] for c in chat))

@@ -1,0 +1,139 @@
+{
+  "case_id": "ACMQ060",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#60",
+  "reviewed": false,
+  "source": "ACMQ060 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "vomiting"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Pelvic inflammatory disease",
+  "diagnosis_source": "stated",
+  "specialty": "womens-health",
+  "patient": {
+    "name": "Claire",
+    "age": "17 years",
+    "gender": "female",
+    "occupation": "school pupil"
+  },
+  "opening_line": "I've been having severe abdominal pain for the past few days.",
+  "facts": [
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "5-day history of severe abdominal pain and cramping.",
+      "lay": "I've had severe abdominal pain and cramping for 5 days.",
+      "source_quote": "5-day history of severe abdominal pain and cramping",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "duration",
+        "cramping",
+        "severe"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Accompanied by nausea.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "accompanied by nausea",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "symptom",
+        "vomiting"
+      ]
+    },
+    {
+      "id": "pain_with_urination",
+      "category": "presenting complaint",
+      "clinical": "Reports pain with urination.",
+      "lay": "It hurts when I urinate.",
+      "source_quote": "pain with urination",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "urination",
+        "symptom"
+      ]
+    },
+    {
+      "id": "burning_pain_intercourse",
+      "category": "presenting complaint",
+      "clinical": "Experienced burning pain during sexual intercourse.",
+      "lay": "I had burning pain during intercourse 3 days ago.",
+      "source_quote": "burning pain during sexual intercourse 3 days ago",
+      "importance": "supporting",
+      "keywords": [
+        "burning pain",
+        "intercourse",
+        "sexual activity"
+      ]
+    },
+    {
+      "id": "inconsistent_condom_use",
+      "category": "social history",
+      "clinical": "Reports inconsistent condom use.",
+      "lay": "I've been using condoms inconsistently.",
+      "source_quote": "using condoms inconsistently",
+      "importance": "supporting",
+      "keywords": [
+        "condom use",
+        "sexual history",
+        "partner"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fever.",
+      "lay": "I haven't had a fever recently.",
+      "source_quote": "Denies recent fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptom",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_urinary_frequency",
+      "category": "negatives",
+      "clinical": "No urinary frequency or urgency.",
+      "lay": "I don't have urinary frequency or urgency.",
+      "source_quote": "no urinary frequency or urgency",
+      "importance": "supporting",
+      "keywords": [
+        "urinary frequency",
+        "urgency",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_change_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "No change in bowel habits.",
+      "lay": "I haven't had any change in my bowel habits.",
+      "source_quote": "no change in bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "denial",
+        "symptom"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

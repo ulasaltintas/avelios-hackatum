@@ -21,7 +21,7 @@ from test_vip import CASES, MARCUS, PERSONAS, FakeOpenAI, fake_slots, post, post
 from vip import server as vip_server
 from vip.cases import list_cases, validate_case
 from vip.config import get_settings
-from vip.feedback import coverage, evidence_ok, quote_found
+from feedback import coverage, evidence_ok, quote_found
 from vip.generator import generate_case, giveaway_in, lay_misses_numbers
 from vip.openai_api import OpenAIClient, OpenAIError
 from vip.patient import MockBrain, PatientSession

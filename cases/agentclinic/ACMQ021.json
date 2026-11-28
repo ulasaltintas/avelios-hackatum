@@ -1,0 +1,110 @@
+{
+  "case_id": "ACMQ021",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#21",
+  "reviewed": false,
+  "source": "ACMQ021 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Cytomegalovirus retinitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Steven",
+    "age": "34 years",
+    "gender": "male",
+    "occupation": "office administrator"
+  },
+  "opening_line": "I've been having trouble seeing out of my right eye.",
+  "facts": [
+    {
+      "id": "decreased_vision_duration",
+      "category": "presenting complaint",
+      "clinical": "2-day history of decreased vision.",
+      "lay": "I've had decreased vision for 2 days.",
+      "source_quote": "a 2-day history of decreased vision",
+      "importance": "key",
+      "keywords": [
+        "decreased vision",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "black_spots",
+      "category": "presenting complaint",
+      "clinical": "Seeing black spots in the right eye.",
+      "lay": "I'm seeing black spots in my right eye.",
+      "source_quote": "seeing black spots in the right eye",
+      "importance": "key",
+      "keywords": [
+        "black spots",
+        "visual disturbances",
+        "right eye"
+      ]
+    },
+    {
+      "id": "no_pain",
+      "category": "negatives",
+      "clinical": "No pain reported in the right eye.",
+      "lay": "I don't have any pain in my eye.",
+      "source_quote": "no pain",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "eye discomfort",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "left_eye_asymptomatic",
+      "category": "negatives",
+      "clinical": "Left eye is asymptomatic.",
+      "lay": "My left eye is fine.",
+      "source_quote": "left eye is asymptomatic",
+      "importance": "supporting",
+      "keywords": [
+        "left eye",
+        "asymptomatic",
+        "no symptoms"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of AIDS, fungal esophagitis, and Kaposi's sarcoma.",
+      "lay": "I've been treated for AIDS and had Kaposi's sarcoma.",
+      "source_quote": "AIDS, fungal esophagitis treated with fluconazole, Kaposi's sarcoma",
+      "importance": "supporting",
+      "keywords": [
+        "AIDS",
+        "Kaposi's sarcoma",
+        "medical history"
+      ]
+    },
+    {
+      "id": "current_medications",
+      "category": "medication",
+      "clinical": "Currently taking multiple antiretroviral medications and supplements.",
+      "lay": "I'm taking several medications for my health.",
+      "source_quote": "Efavirenz, Tenofovir, Emtricitabine, Azithromycin, Trimethoprim-sulfamethoxazole, Multivitamins, Nutritional supplement",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "current regimen"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

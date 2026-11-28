@@ -1,0 +1,184 @@
+{
+  "case_id": "ACMQ022",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#22",
+  "reviewed": false,
+  "source": "ACMQ022 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "left_ankle_joint_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Reactive Arthritis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Michael",
+    "age": "17 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "I've been having a lot of pain in my right knee.",
+  "facts": [
+    {
+      "id": "right_knee_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing pain and swelling in the right knee for 12 days.",
+      "lay": "I've been experiencing increasing pain and swelling in my right knee for the past 12 days.",
+      "source_quote": "The patient has been experiencing increasing pain and swelling in his right knee for the past 12 days.",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "swelling",
+        "duration",
+        "joint pain",
+        "inflammation"
+      ]
+    },
+    {
+      "id": "pain_with_urination_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain with urination for 3 weeks.",
+      "lay": "I've had pain with urination for the past 3 weeks.",
+      "source_quote": "He reports pain with urination for the past 3 weeks.",
+      "importance": "key",
+      "keywords": [
+        "urination",
+        "pain",
+        "duration",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "bilateral_conjunctival_inflammation",
+      "category": "presenting complaint",
+      "clinical": "Bilateral inflammation of the conjunctiva.",
+      "lay": "I've had bilateral inflammation of the conjunctiva.",
+      "source_quote": "Bilateral inflammation of the conjunctiva.",
+      "importance": "supporting",
+      "keywords": [
+        "conjunctivitis",
+        "inflammation",
+        "eyes",
+        "symptoms",
+        "bilateral"
+      ]
+    },
+    {
+      "id": "tenderness_achilles_tendon",
+      "category": "presenting complaint",
+      "clinical": "Tenderness at the left Achilles tendon insertion site.",
+      "lay": "I've had tenderness at the left Achilles tendon insertion site.",
+      "source_quote": "Tenderness at the left Achilles tendon insertion site.",
+      "importance": "supporting",
+      "keywords": [
+        "Achilles tendon",
+        "tenderness",
+        "pain",
+        "injury",
+        "location"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "category": "presenting complaint",
+      "clinical": "Experiences anxiety.",
+      "lay": "I feel anxious.",
+      "source_quote": "The patient appears anxious.",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "nervousness",
+        "stress",
+        "emotional",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history reported.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past",
+        "conditions",
+        "health",
+        "issues"
+      ]
+    },
+    {
+      "id": "inconsistent_condom_use",
+      "category": "social history",
+      "clinical": "Sexually active with multiple partners, inconsistent condom use.",
+      "lay": "I've been sexually active with 2 female partners and using condoms inconsistently.",
+      "source_quote": "He mentions being sexually active with 2 female partners and using condoms inconsistently.",
+      "importance": "supporting",
+      "keywords": [
+        "sexual activity",
+        "partners",
+        "condom use",
+        "risk",
+        "STIs"
+      ]
+    },
+    {
+      "id": "family_history_rheumatoid_arthritis",
+      "category": "family history",
+      "clinical": "Family history of rheumatoid arthritis.",
+      "lay": "My mother has rheumatoid arthritis.",
+      "source_quote": "He also reveals that his mother has rheumatoid arthritis.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "rheumatoid arthritis",
+        "mother",
+        "genetic",
+        "conditions"
+      ]
+    },
+    {
+      "id": "no_recent_flu_like_symptoms",
+      "category": "negatives",
+      "clinical": "Denies recent flu-like symptoms.",
+      "lay": "I haven't had any recent flu-like symptoms.",
+      "source_quote": "denies recent flu-like symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "flu-like symptoms",
+        "denial",
+        "recent",
+        "illness",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_stis",
+      "category": "negatives",
+      "clinical": "Denies any known sexually transmitted infections.",
+      "lay": "I don't have any known sexually transmitted infections.",
+      "source_quote": "denies any known sexually transmitted infections.",
+      "importance": "supporting",
+      "keywords": [
+        "STIs",
+        "denial",
+        "infections",
+        "health",
+        "risk"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

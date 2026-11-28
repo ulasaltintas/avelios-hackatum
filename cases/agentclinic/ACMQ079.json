@@ -1,0 +1,188 @@
+{
+  "case_id": "ACMQ079",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#79",
+  "reviewed": false,
+  "source": "ACMQ079 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Benign paroxysmal positional vertigo",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Ethan",
+    "age": "59 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been feeling like the room is spinning.",
+  "facts": [
+    {
+      "id": "sudden_onset_spinning",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset of vertigo.",
+      "lay": "I've had a sudden-onset sensation that the room is spinning.",
+      "source_quote": "sudden-onset sensation that the room is spinning",
+      "importance": "key",
+      "keywords": [
+        "vertigo",
+        "sudden onset",
+        "spinning sensation"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Episodes of nausea associated with vertigo.",
+      "lay": "I've had several episodes of nausea.",
+      "source_quote": "several episodes of nausea",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "dizziness"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Vomiting associated with vertigo.",
+      "lay": "I've been vomiting.",
+      "source_quote": "vomiting",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "dizziness"
+      ]
+    },
+    {
+      "id": "duration_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms lasted for approximately 3 minutes.",
+      "lay": "The symptoms lasted for about 3 minutes.",
+      "source_quote": "lasted for approximately 3 minutes",
+      "importance": "supporting",
+      "keywords": [
+        "duration",
+        "symptoms",
+        "3 minutes"
+      ]
+    },
+    {
+      "id": "never_experienced_before",
+      "category": "presenting complaint",
+      "clinical": "No prior episodes of similar nature.",
+      "lay": "I've never experienced anything like this before.",
+      "source_quote": "never experienced anything like this before",
+      "importance": "supporting",
+      "keywords": [
+        "previous episodes",
+        "history",
+        "vertigo"
+      ]
+    },
+    {
+      "id": "baseline_feeling",
+      "category": "presenting complaint",
+      "clinical": "Currently feels at baseline after the episode.",
+      "lay": "I currently feel at my baseline.",
+      "source_quote": "currently feels at his baseline",
+      "importance": "supporting",
+      "keywords": [
+        "baseline",
+        "current state",
+        "after episode"
+      ]
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "Denies headaches.",
+      "lay": "I don't have any headaches.",
+      "source_quote": "Denies headaches",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_hearing_loss",
+      "category": "negatives",
+      "clinical": "Denies hearing loss.",
+      "lay": "I don't have any hearing loss.",
+      "source_quote": "Denies hearing loss",
+      "importance": "supporting",
+      "keywords": [
+        "hearing loss",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_tinnitus",
+      "category": "negatives",
+      "clinical": "Denies tinnitus.",
+      "lay": "I don't have any tinnitus.",
+      "source_quote": "Denies tinnitus",
+      "importance": "supporting",
+      "keywords": [
+        "tinnitus",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_loss_of_consciousness",
+      "category": "negatives",
+      "clinical": "Denies loss of consciousness.",
+      "lay": "I haven't lost consciousness.",
+      "source_quote": "Denies loss of consciousness",
+      "importance": "supporting",
+      "keywords": [
+        "loss of consciousness",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_neurological_deficits",
+      "category": "negatives",
+      "clinical": "Denies neurological deficits.",
+      "lay": "I don't have any neurological deficits.",
+      "source_quote": "Denies neurological deficits",
+      "importance": "supporting",
+      "keywords": [
+        "neurological deficits",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "eczema_history",
+      "category": "past medical history",
+      "clinical": "History of eczema.",
+      "lay": "I have a history of eczema.",
+      "source_quote": "history of eczema",
+      "importance": "supporting",
+      "keywords": [
+        "eczema",
+        "medical history",
+        "past conditions"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

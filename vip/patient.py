@@ -7,6 +7,7 @@ MockBrain    - offline stand-in used when no API key is set, so the app, the
 """
 from __future__ import annotations
 
+import random
 import re
 import threading
 import time
@@ -16,7 +17,7 @@ from .config import Settings, chat_cost
 from .jargon import find_jargon
 from .openai_api import OpenAIClient
 from .prompts import (DENIAL, EMOTIONS, GOODBYE_NOTE, SOUND_EVERY, SOUND_TRIGGERS, TURN_SCHEMA, allowed_sounds,
-                      build_system_prompt, main_sound, memory_note)
+                      build_system_prompt, main_sound, memory_note, today_note)
 
 
 # Questions only the doctor asks. If the model slips into the doctor's role, these sentences are removed.
@@ -101,7 +102,8 @@ class PatientSession:
         self.persona = persona
         self.brain = brain
         self.difficulty = difficulty
-        self.system_prompt = build_system_prompt(case, persona, difficulty)
+        # Each consultation gets its own small circumstances, so the same patient never sounds the same twice.
+        self.system_prompt = f"{build_system_prompt(case, persona, difficulty)}\n\n{today_note(random.Random())}"
         self.sounds = allowed_sounds(case, persona)  # e.g. a cough only if this case has a cough
         self.main_sound = main_sound(case)           # repeats every few replies, e.g. "coughs"; or ""
         self.closing = False            # this turn answers the doctor's goodbye
@@ -158,6 +160,7 @@ class PatientSession:
         if self.ended:
             raise ConsultationEnded("This consultation has ended; start a new patient.")
         self.closing = is_goodbye(question)
+        asked_at = round(time.time() - self.created, 2)  # seconds into the consultation (for feedback/)
         started = time.perf_counter()
         if on_text and hasattr(self.brain, "respond_stream"):
             result, usage, model = self.brain.respond_stream(self, question, on_text)
@@ -178,8 +181,9 @@ class PatientSession:
         added = [d for d in dict.fromkeys(result.get("new_details", [])) if d and d not in self.details]
         self.details += added
 
-        self.history.append({"role": "doctor", "text": question})
-        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly, "sound": sound})
+        self.history.append({"role": "doctor", "text": question, "at": asked_at})
+        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly, "sound": sound,
+                             "at": round(time.time() - self.created, 2)})
         cost = chat_cost(model, usage)
         self.cost_usd += cost
         return {
@@ -235,7 +239,7 @@ class PatientSession:
 
 
 class OpenAIBrain:
-    def __init__(self, client: OpenAIClient, model: str, temperature: float = 0.7):
+    def __init__(self, client: OpenAIClient, model: str, temperature: float = 0.9):
         self.client = client
         self.model = model
         self.temperature = temperature

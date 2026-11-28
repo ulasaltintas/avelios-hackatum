@@ -1,0 +1,153 @@
+{
+  "case_id": "ACMQ135",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#135",
+  "reviewed": false,
+  "source": "ACMQ135 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Keratoacanthoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "James",
+    "age": "67 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've noticed a pink bump on my forehead.",
+  "facts": [
+    {
+      "id": "pink_bump_on_forehead",
+      "category": "presenting complaint",
+      "clinical": "A pink bump on the forehead.",
+      "lay": "I've noticed a pink bump on my forehead.",
+      "source_quote": "a pink bump on his forehead",
+      "importance": "key",
+      "keywords": [
+        "bump",
+        "forehead",
+        "skin",
+        "lesion",
+        "dermatology"
+      ]
+    },
+    {
+      "id": "bump_development_duration",
+      "category": "presenting complaint",
+      "clinical": "Rapid development of the bump over the last month.",
+      "lay": "It developed rapidly over the last month.",
+      "source_quote": "developed over the last month",
+      "importance": "key",
+      "keywords": [
+        "development",
+        "duration",
+        "time",
+        "growth"
+      ]
+    },
+    {
+      "id": "extensive_sun_exposure",
+      "category": "past medical history",
+      "clinical": "History of extensive sun exposure.",
+      "lay": "I've had significant sun exposure throughout my life.",
+      "source_quote": "significant sun exposure throughout his life",
+      "importance": "key",
+      "keywords": [
+        "sun exposure",
+        "blistering",
+        "sunburn",
+        "dermatology"
+      ]
+    },
+    {
+      "id": "blistering_sunburns",
+      "category": "past medical history",
+      "clinical": "History of multiple blistering sunburns.",
+      "lay": "I've had episodes of blistering sunburns.",
+      "source_quote": "episodes of blistering sunburns",
+      "importance": "supporting",
+      "keywords": [
+        "sunburn",
+        "blistering",
+        "skin",
+        "history"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "Denies night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_changes_in_appetite",
+      "category": "negatives",
+      "clinical": "Denies changes in appetite.",
+      "lay": "I haven't had any changes in my appetite.",
+      "source_quote": "Denies changes in appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_other_skin_lesions",
+      "category": "negatives",
+      "clinical": "No other skin lesions noted.",
+      "lay": "I don't have any other skin lesions.",
+      "source_quote": "No other skin lesions noted",
+      "importance": "supporting",
+      "keywords": [
+        "skin lesions",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

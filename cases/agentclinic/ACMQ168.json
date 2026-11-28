@@ -1,0 +1,115 @@
+{
+  "case_id": "ACMQ168",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#168",
+  "reviewed": false,
+  "source": "ACMQ168 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Osteoarthritis",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Ravi",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "retired professional athlete"
+  },
+  "opening_line": "I've been having pain in my wrists and knees.",
+  "facts": [
+    {
+      "id": "bilateral_wrist_and_knee_pain",
+      "category": "presenting complaint",
+      "clinical": "Chronic bilateral joint pain.",
+      "lay": "I've been experiencing bilateral wrist and knee pain for the last 10 years.",
+      "source_quote": "bilateral wrist and knee pain",
+      "importance": "key",
+      "keywords": [
+        "joint pain",
+        "bilateral",
+        "wrist",
+        "knee",
+        "chronic"
+      ]
+    },
+    {
+      "id": "morning_stiffness_duration",
+      "category": "presenting complaint",
+      "clinical": "Morning stiffness lasting approximately 50 minutes.",
+      "lay": "I have morning stiffness in my joints lasting about 50 minutes.",
+      "source_quote": "morning stiffness in his joints lasting about 50 minutes",
+      "importance": "key",
+      "keywords": [
+        "morning stiffness",
+        "duration",
+        "joints",
+        "50 minutes"
+      ]
+    },
+    {
+      "id": "no_joint_swelling",
+      "category": "negatives",
+      "clinical": "Absence of joint swelling.",
+      "lay": "I don't have any joint swelling.",
+      "source_quote": "denies any joint swelling",
+      "importance": "supporting",
+      "keywords": [
+        "joint swelling",
+        "none",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_color_changes_in_digits",
+      "category": "negatives",
+      "clinical": "No color changes in digits observed.",
+      "lay": "I don't have any color changes in my fingers or toes.",
+      "source_quote": "denies any color changes in digits",
+      "importance": "supporting",
+      "keywords": [
+        "color changes",
+        "digits",
+        "none",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_dryness_of_mucous_membranes",
+      "category": "negatives",
+      "clinical": "No dryness of mucous membranes noted.",
+      "lay": "I don't have any dryness of my mucous membranes.",
+      "source_quote": "denies any dryness of mucous membranes",
+      "importance": "supporting",
+      "keywords": [
+        "dryness",
+        "mucous membranes",
+        "none",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "Absence of constitutional symptoms such as fever or chills.",
+      "lay": "I don't have any fever or chills.",
+      "source_quote": "denies any constitutional symptoms such as fever or chills",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "none",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "case_id": "ACMQ053",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#53",
+  "reviewed": false,
+  "source": "ACMQ053 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pancreatic adenocarcinoma",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Ben",
+    "age": "72 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been feeling unwell with some yellowing of my skin.",
+  "facts": [
+    {
+      "id": "yellow_discoloration_onset",
+      "category": "presenting complaint",
+      "clinical": "Gradual yellow discoloration of the skin over 2 weeks.",
+      "lay": "I've experienced gradual yellow discoloration of my skin over the past 2 weeks.",
+      "source_quote": "gradual yellow discoloration of the skin",
+      "importance": "key",
+      "keywords": [
+        "yellow skin",
+        "jaundice",
+        "discoloration",
+        "skin changes"
+      ]
+    },
+    {
+      "id": "pruritus",
+      "category": "presenting complaint",
+      "clinical": "Generalized pruritus.",
+      "lay": "I've had generalized itching all over my body.",
+      "source_quote": "generalized pruritus",
+      "importance": "key",
+      "keywords": [
+        "itching",
+        "pruritus",
+        "skin itch"
+      ]
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "I've noticed a decreased appetite lately.",
+      "source_quote": "decreased appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating habits",
+        "weight loss"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of 6.3 kg (14 lb).",
+      "lay": "I've lost about 14 pounds recently.",
+      "source_quote": "weight loss of 6.3 kg (14 lb)",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "weight change",
+        "loss of weight"
+      ]
+    },
+    {
+      "id": "pale_stool",
+      "category": "presenting complaint",
+      "clinical": "Pale stool.",
+      "lay": "My stool has been pale.",
+      "source_quote": "pale stool",
+      "importance": "supporting",
+      "keywords": [
+        "stool color",
+        "pale stool",
+        "bowel habits"
+      ]
+    },
+    {
+      "id": "dark_urine",
+      "category": "presenting complaint",
+      "clinical": "Very dark urine.",
+      "lay": "My urine is very dark.",
+      "source_quote": "urine is very dark",
+      "importance": "supporting",
+      "keywords": [
+        "urine color",
+        "dark urine",
+        "urinary symptoms"
+      ]
+    },
+    {
+      "id": "past_abdominal_pain",
+      "category": "past medical history",
+      "clinical": "History of acute upper abdominal pain treated three years ago.",
+      "lay": "Three years ago, I had an episode of acute upper abdominal pain.",
+      "source_quote": "episode of acute upper abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "history",
+        "previous episodes"
+      ]
+    },
+    {
+      "id": "alcohol_abstinence",
+      "category": "social history",
+      "clinical": "Stopped alcohol consumption three years ago after long-term use.",
+      "lay": "I stopped drinking alcohol three years ago.",
+      "source_quote": "abstained from alcohol for these three years",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol use",
+        "abstinence",
+        "drinking history"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "50-year history of smoking a pack of cigarettes daily.",
+      "lay": "I've been smoking a pack of cigarettes daily for 50 years.",
+      "source_quote": "50-year history of smoking a pack of cigarettes daily",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco use",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

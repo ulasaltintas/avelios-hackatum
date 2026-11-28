@@ -1,0 +1,126 @@
+{
+  "case_id": "ACMQ047",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#47",
+  "reviewed": false,
+  "source": "ACMQ047 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_contact_with_new_substances",
+    "no_weight_loss"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Eczematous dermatitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Hannah",
+    "age": "23 years",
+    "gender": "female",
+    "occupation": "college student"
+  },
+  "opening_line": "I've had this itchy rash on my arms for months.",
+  "facts": [
+    {
+      "id": "pruritic_rash_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic pruritic rash on upper extremities.",
+      "lay": "I've had a pruritic rash on both upper extremities for 5 months.",
+      "source_quote": "has been present for 5 months",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "itchy",
+        "upper extremities",
+        "duration"
+      ]
+    },
+    {
+      "id": "rash_worsening",
+      "category": "presenting complaint",
+      "clinical": "Rash occasionally worsens but does not resolve.",
+      "lay": "The rash occasionally worsens but has not completely resolved at any point.",
+      "source_quote": "the rash occasionally worsens but has not completely resolved at any point",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "worsening",
+        "resolved"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "No recent illnesses reported.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "denies any recent illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_new_medications",
+      "category": "negatives",
+      "clinical": "No new medications started recently.",
+      "lay": "I haven't started any new medications.",
+      "source_quote": "has not started any new medications",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "new",
+        "treatment"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't have a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_joint_pains",
+      "category": "negatives",
+      "clinical": "No joint pains reported.",
+      "lay": "I don't have any joint pains.",
+      "source_quote": "No joint pains",
+      "importance": "supporting",
+      "keywords": [
+        "joint pains",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_changes_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits reported.",
+      "lay": "I haven't had any changes in my bowel habits.",
+      "source_quote": "denies changes in bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "digestion",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

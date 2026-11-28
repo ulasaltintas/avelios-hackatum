@@ -1,0 +1,110 @@
+{
+  "case_id": "ACMQ019",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#19",
+  "reviewed": false,
+  "source": "ACMQ019 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Uterine rupture",
+  "diagnosis_source": "stated",
+  "specialty": "womens-health",
+  "patient": {
+    "name": "Laura",
+    "age": "32 years",
+    "gender": "female",
+    "occupation": "elementary school teacher"
+  },
+  "opening_line": "I've been experiencing vaginal bleeding and severe abdominal pain.",
+  "facts": [
+    {
+      "id": "vaginal_bleeding_duration",
+      "category": "presenting complaint",
+      "clinical": "Vaginal bleeding for one hour.",
+      "lay": "I've been experiencing vaginal bleeding for the past hour.",
+      "source_quote": "vaginal bleeding for the past hour",
+      "importance": "key",
+      "keywords": [
+        "vaginal bleeding",
+        "duration",
+        "onset",
+        "severity"
+      ]
+    },
+    {
+      "id": "abdominal_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severe abdominal pain.",
+      "lay": "I've been having severe abdominal pain.",
+      "source_quote": "severe abdominal pain",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "severity",
+        "character"
+      ]
+    },
+    {
+      "id": "contractions_stopped",
+      "category": "presenting complaint",
+      "clinical": "History of contractions that ceased.",
+      "lay": "I felt contractions before the bleeding started, but they stopped when the bleeding began.",
+      "source_quote": "felt contractions before the onset of the bleeding, but the contractions ceased once the bleeding began",
+      "importance": "key",
+      "keywords": [
+        "contractions",
+        "cessation",
+        "bleeding"
+      ]
+    },
+    {
+      "id": "previous_cesarean_section",
+      "category": "past medical history",
+      "clinical": "Previous cesarean delivery due to nonreassuring fetal heart rate.",
+      "lay": "My first childbirth was a cesarean section.",
+      "source_quote": "first childbirth was a cesarean section due to nonreassuring fetal heart rate",
+      "importance": "supporting",
+      "keywords": [
+        "cesarean section",
+        "history",
+        "childbirth"
+      ]
+    },
+    {
+      "id": "no_recent_trauma",
+      "category": "negatives",
+      "clinical": "Denies any recent trauma to the abdomen.",
+      "lay": "I haven't had any recent trauma to my abdomen.",
+      "source_quote": "Denies any recent trauma to the abdomen",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "abdomen",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "Denies any urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "denial",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

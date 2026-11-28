@@ -1,0 +1,98 @@
+{
+  "case_id": "ACMQ158",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#158",
+  "reviewed": false,
+  "source": "ACMQ158 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "tracheobronchial rupture",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Noah",
+    "age": "33 years",
+    "gender": "male",
+    "occupation": "chef"
+  },
+  "opening_line": "I've been having trouble breathing since the accident.",
+  "facts": [
+    {
+      "id": "recurrent_pneumothorax",
+      "category": "presenting complaint",
+      "clinical": "Recurrent pneumothorax observed on imaging.",
+      "lay": "I've had a recurrent pneumothorax with a chest tube already in place.",
+      "source_quote": "Recurrent pneumothorax on chest X-ray with a chest tube already in place.",
+      "importance": "key",
+      "keywords": [
+        "pneumothorax",
+        "chest tube",
+        "respiratory distress",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "subcutaneous_emphysema",
+      "category": "presenting complaint",
+      "clinical": "Presence of subcutaneous emphysema in the clavicular region.",
+      "lay": "I had subcutaneous emphysema in my clavicular area earlier.",
+      "source_quote": "Subcutaneous emphysema in the clavicular area noted earlier",
+      "importance": "supporting",
+      "keywords": [
+        "subcutaneous emphysema",
+        "clavicular area",
+        "swelling"
+      ]
+    },
+    {
+      "id": "respiratory_distress",
+      "category": "presenting complaint",
+      "clinical": "Signs of respiratory distress observed post-resuscitation.",
+      "lay": "I'm showing signs of respiratory distress again.",
+      "source_quote": "now shows signs of respiratory distress again",
+      "importance": "key",
+      "keywords": [
+        "respiratory distress",
+        "breathing trouble",
+        "shortness of breath"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "unknown_social_history",
+      "category": "social history",
+      "clinical": "Social history is currently unknown due to the patient's condition.",
+      "lay": "I can't provide any social history right now.",
+      "source_quote": "Unknown at this time due to the patient's condition.",
+      "importance": "supporting",
+      "keywords": [
+        "social history",
+        "living situation",
+        "support system"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

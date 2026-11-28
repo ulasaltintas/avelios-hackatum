@@ -1,0 +1,164 @@
+{
+  "case_id": "ACMQ194",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#194",
+  "reviewed": false,
+  "source": "ACMQ194 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Cardiac Tamponade",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Nikos",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "shop assistant"
+  },
+  "opening_line": "I've been having some serious chest pain and trouble breathing.",
+  "facts": [
+    {
+      "id": "chest_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Substernal chest pain at rest, increased by inspiration.",
+      "lay": "I had a sudden onset of substernal chest pain at rest, which increases with inspiration.",
+      "source_quote": "sudden onset of shortness of breath and substernal chest pain at rest, which increases with inspiration, occurring 12 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "inspiration",
+        "rest",
+        "onset",
+        "substernal"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath.",
+      "lay": "I've been feeling short of breath.",
+      "source_quote": "shortness of breath",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "dyspnea",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "nonproductive_cough",
+      "category": "presenting complaint",
+      "clinical": "Nonproductive cough.",
+      "lay": "I've had a nonproductive cough.",
+      "source_quote": "nonproductive cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "nonproductive",
+        "dry cough"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever.",
+      "lay": "I've had a fever for the past 5 days.",
+      "source_quote": "fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "malaise",
+      "category": "presenting complaint",
+      "clinical": "Malaise.",
+      "lay": "I've been feeling malaise for the past 5 days.",
+      "source_quote": "malaise for the past 5 days",
+      "importance": "supporting",
+      "keywords": [
+        "malaise",
+        "fatigue",
+        "general discomfort"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Denies smoking or illicit drug use.",
+      "lay": "I don't smoke or use drugs.",
+      "source_quote": "Denies smoking or illicit drug use.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "illicit drugs",
+        "substance use"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "Denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "cephalalgia"
+      ]
+    },
+    {
+      "id": "no_vision_changes",
+      "category": "negatives",
+      "clinical": "Denies vision changes.",
+      "lay": "I haven't noticed any vision changes.",
+      "source_quote": "Denies vision changes",
+      "importance": "supporting",
+      "keywords": [
+        "vision changes",
+        "sight",
+        "visual disturbances"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "Denies urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "urination",
+        "dysuria"
+      ]
+    },
+    {
+      "id": "no_gastrointestinal_symptoms",
+      "category": "negatives",
+      "clinical": "Denies gastrointestinal symptoms.",
+      "lay": "I don't have any gastrointestinal symptoms.",
+      "source_quote": "Denies gastrointestinal symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "gastrointestinal symptoms",
+        "GI",
+        "nausea"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

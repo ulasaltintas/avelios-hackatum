@@ -1,0 +1,101 @@
+{
+  "case_id": "ACMQ083",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#83",
+  "reviewed": false,
+  "source": "ACMQ083 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "breast milk jaundice",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Joanne",
+    "age": "2 weeks",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been getting more yellow in my eyes and skin.",
+  "facts": [
+    {
+      "id": "yellow_discoloration_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing jaundice over 2 days.",
+      "lay": "I've been experiencing increasing yellow discoloration of my eyes and skin for 2 days.",
+      "source_quote": "increasing yellow discoloration of her eyes and skin for 2 days",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "yellow skin",
+        "yellow eyes",
+        "discoloration",
+        "duration"
+      ]
+    },
+    {
+      "id": "breastfeeding",
+      "category": "presenting complaint",
+      "clinical": "Exclusively breastfed newborn.",
+      "lay": "I'm exclusively breastfed.",
+      "source_quote": "Exclusively breastfed",
+      "importance": "key",
+      "keywords": [
+        "breastfeeding",
+        "nutrition",
+        "feeding method"
+      ]
+    },
+    {
+      "id": "birth_weight",
+      "category": "past medical history",
+      "clinical": "Birth weight of 3066 g.",
+      "lay": "I was born weighing 3066 grams.",
+      "source_quote": "initially weighed 3066 g",
+      "importance": "supporting",
+      "keywords": [
+        "birth weight",
+        "weight",
+        "newborn",
+        "gestation"
+      ]
+    },
+    {
+      "id": "current_weight",
+      "category": "past medical history",
+      "clinical": "Current weight of 3200 g.",
+      "lay": "Now I weigh 3200 grams.",
+      "source_quote": "now weighs 3200 g",
+      "importance": "supporting",
+      "keywords": [
+        "current weight",
+        "weight gain",
+        "newborn",
+        "growth"
+      ]
+    },
+    {
+      "id": "brother_liver_surgery",
+      "category": "family history",
+      "clinical": "Family history of brother's death related to liver issues.",
+      "lay": "My brother died 3 months after liver surgery.",
+      "source_quote": "Brother died 3 months after liver surgery",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "liver issues",
+        "brother",
+        "surgery"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

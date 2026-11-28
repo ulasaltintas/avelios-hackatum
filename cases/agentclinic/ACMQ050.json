@@ -1,0 +1,159 @@
+{
+  "case_id": "ACMQ050",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#50",
+  "reviewed": false,
+  "source": "ACMQ050 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Steven-Johnson syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Callum",
+    "age": "47 years",
+    "gender": "male",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've got a rash that started last night and I'm really worried about it.",
+  "facts": [
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Acute rash on the upper half of the back.",
+      "lay": "I have a rash on the upper half of my back that started last night.",
+      "source_quote": "a rash that started last night",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "onset",
+        "upper back"
+      ]
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "New onset cough.",
+      "lay": "I've recently started having a cough.",
+      "source_quote": "a new onset cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "onset",
+        "new"
+      ]
+    },
+    {
+      "id": "concern_over_onset",
+      "category": "presenting complaint",
+      "clinical": "Patient expresses concern over sudden onset of symptoms.",
+      "lay": "I'm very concerned about this sudden onset.",
+      "source_quote": "finding it very concerning",
+      "importance": "key",
+      "keywords": [
+        "concern",
+        "sudden",
+        "onset"
+      ]
+    },
+    {
+      "id": "no_exposure_to_stimuli",
+      "category": "negatives",
+      "clinical": "No known exposure to new environmental stimuli.",
+      "lay": "I don't recall being exposed to any new environmental stimuli.",
+      "source_quote": "He does not recall being exposed to any new environmental stimuli",
+      "importance": "supporting",
+      "keywords": [
+        "exposure",
+        "environmental",
+        "stimuli"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Denies shortness of breath.",
+      "lay": "I don't have shortness of breath.",
+      "source_quote": "denies shortness of breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_joint_pains",
+      "category": "negatives",
+      "clinical": "Denies joint pains.",
+      "lay": "I haven't had any joint pains.",
+      "source_quote": "denies joint pains",
+      "importance": "supporting",
+      "keywords": [
+        "joint pains",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_gastrointestinal_symptoms",
+      "category": "negatives",
+      "clinical": "Denies gastrointestinal symptoms.",
+      "lay": "I don't have any gastrointestinal symptoms.",
+      "source_quote": "denies gastrointestinal symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "gastrointestinal",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies recent illnesses.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "denies recent illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "recent",
+        "illnesses",
+        "denial"
+      ]
+    },
+    {
+      "id": "past_medical_history_arthritis",
+      "category": "past medical history",
+      "clinical": "Has a history of arthritis.",
+      "lay": "I've been diagnosed with arthritis.",
+      "source_quote": "Has been diagnosed with arthritis",
+      "importance": "supporting",
+      "keywords": [
+        "arthritis",
+        "history",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

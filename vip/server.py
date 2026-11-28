@@ -23,7 +23,7 @@ from urllib.parse import parse_qs, urlsplit
 from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, list_cases, list_dataset_cases,
                     list_personas, persona_summary)
 from .config import ROOT, Settings, get_settings
-from .feedback import assess_coverage, coverage, llm_feedback
+from feedback import ask_checklist, assess_coverage, coverage, llm_feedback, score_checklist
 from .prompts import DIFFICULTY
 from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pick_identity
 from .openai_api import OpenAIClient, OpenAIError, trace_context
@@ -416,18 +416,45 @@ class App:
                         if leftover[0] == "answer":
                             session.undo(leftover[1])
 
+    # The slow LLM steps of the results screen, in the order the UI lists them. The communication checklist
+    # runs in parallel with the other two, so the wait is about (facts + feedback), not the sum of all three.
+    END_STEPS = [
+        {"id": "facts", "label": "Checking which facts you uncovered"},
+        {"id": "feedback", "label": "Writing your teacher's feedback"},
+        {"id": "communication", "label": "Scoring your communication"},
+    ]
+
     def end(self, body: dict) -> dict:
         session = self._session(body)
         with _traced(session):
             return self._end(session)
 
-    def _end(self, session: PatientSession) -> dict:
+    def end_stream(self, body: dict, start, write) -> None:
+        """The results screen, streamed: the steps that will run, one event as each finishes, then done.
+        Lets the UI show real progress during the ~30-60 s of LLM calls."""
+        session = self._session(body)
+        history, _ = session.snapshot()
+        will_score = self.client is not None and any(t["role"] == "doctor" for t in history)
+        start()
+        lock = threading.Lock()  # the checklist reports from its own thread
+
+        def send(event: dict) -> None:
+            with lock:
+                write(event)
+
+        send({"type": "steps", "steps": self.END_STEPS if will_score else []})
+        with _traced(session):
+            result = self._end(session, progress=lambda step: send({"type": "step_done", "step": step}))
+        send({"type": "done", **result})
+
+    def _end(self, session: PatientSession, progress=None) -> dict:
+        progress = progress or (lambda step: None)
         case = session.case
         history, revealed = session.snapshot()
         result = {"coverage": coverage(case, revealed), "coverage_method": "live",
                   "diagnosis": case.get("diagnosis"), "turns": sum(t["role"] == "doctor" for t in history),
                   "avg_turn_ms": round(sum(session.turn_ms) / len(session.turn_ms)) if session.turn_ms else None,
-                  "feedback": None, "feedback_note": None}
+                  "feedback": None, "communication": None, "feedback_note": None}
         notes = []
         if self.client is None:
             notes.append("Written feedback and evidence-checked scoring need an API key (mock mode).")
@@ -435,18 +462,36 @@ class App:
             notes.append("Ask the patient a few questions first.")
         else:
             judge, assessment = self.settings.judge_model, None
-            try:  # first the verified checklist, so the written feedback can agree with it
-                assessment, cost = assess_coverage(self.client, judge, case, history)
-                result["coverage"], result["coverage_method"] = coverage(case, assessment), "evidence"
-                session.cost_usd += cost
-            except Exception as err:  # noqa: BLE001 - fall back to the live estimate
-                notes.append(f"The evidence check failed, so the facts below are the live estimate ({_msg(err)}).")
-            try:
-                fb = llm_feedback(self.client, judge, case, history, assessment)
-                result["feedback"] = fb["feedback"]
-                session.cost_usd += fb["cost_usd"]
-            except Exception as err:  # noqa: BLE001
-                notes.append(f"Written feedback failed ({_msg(err)}).")
+
+            def ask():  # communication checklist LLM call (feedback/checklist.py); needs only the conversation
+                try:
+                    with _traced(session):  # tracing tags are per thread
+                        return ask_checklist(self.client, judge, history)
+                finally:
+                    progress("communication")
+
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                checklist_call = pool.submit(ask)
+                try:  # first the verified checklist, so the written feedback can agree with it
+                    assessment, cost = assess_coverage(self.client, judge, case, history)
+                    result["coverage"], result["coverage_method"] = coverage(case, assessment), "evidence"
+                    session.cost_usd += cost
+                except Exception as err:  # noqa: BLE001 - fall back to the live estimate
+                    notes.append(f"The evidence check failed, so the facts below are the live estimate ({_msg(err)}).")
+                progress("facts")
+                try:
+                    fb = llm_feedback(self.client, judge, case, history, assessment)
+                    result["feedback"] = fb["feedback"]
+                    session.cost_usd += fb["cost_usd"]
+                except Exception as err:  # noqa: BLE001
+                    notes.append(f"Written feedback failed ({_msg(err)}).")
+                progress("feedback")
+                try:  # scoring needs the coverage (ideas/concerns item), so it waits for the facts step
+                    raw, cost = checklist_call.result()
+                    result["communication"] = score_checklist(history, raw, result["coverage"], cost)
+                    session.cost_usd += cost
+                except Exception as err:  # noqa: BLE001
+                    notes.append(f"Communication scoring failed ({_msg(err)}).")
         result["feedback_note"] = " ".join(notes) or None
         result["session_cost_usd"] = session.cost_usd
         result["saved_to"] = self._save_result(session, result)
@@ -548,8 +593,8 @@ class Handler(BaseHTTPRequestHandler):
             body = json.loads(raw or b"{}")
             if not isinstance(body, dict):
                 raise ApiError("The request body must be a JSON object.")
-            if method == "turn" and body.get("stream"):
-                return self._stream_turn(body)
+            if method in ("turn", "end") and body.get("stream"):
+                return self._stream(getattr(self.app, f"{method}_stream"), body)
             self._json(200, getattr(self.app, method)(body))
         except ApiError as err:
             self._json(err.status, {"error": str(err)})
@@ -563,8 +608,9 @@ class Handler(BaseHTTPRequestHandler):
             except OSError:
                 pass
 
-    def _stream_turn(self, body: dict) -> None:
-        """Newline-delimited JSON events; errors before the stream starts get a normal error reply."""
+    def _stream(self, run, body: dict) -> None:
+        """Newline-delimited JSON events from run(body, start, write) (turn_stream, end_stream); errors
+        before the stream starts get a normal error reply."""
         started = False
 
         def start():
@@ -580,7 +626,7 @@ class Handler(BaseHTTPRequestHandler):
             self.wfile.flush()
 
         try:
-            self.app.turn_stream(body, start, write)
+            run(body, start, write)
         except Exception as err:  # noqa: BLE001
             if not started:
                 raise

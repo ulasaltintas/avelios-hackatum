@@ -1,0 +1,115 @@
+{
+  "case_id": "ACMQ056",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#56",
+  "reviewed": false,
+  "source": "ACMQ056 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "unsuccessful_eczema_treatment"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Bowen's Disease",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mehmet",
+    "age": "62 years",
+    "gender": "male",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "I've got some red, crusty lesions that won't heal.",
+  "facts": [
+    {
+      "id": "non_healing_lesions",
+      "category": "presenting complaint",
+      "clinical": "Non-healing, red, crusty lesions on the shaft of the penis and left middle finger.",
+      "lay": "I've got non-healing, crusty, red lesions on my penis and left middle finger.",
+      "source_quote": "non-healing, red, crusty lesion on the shaft of his penis and a similar lesion on his left middle finger.",
+      "importance": "key",
+      "keywords": [
+        "lesions",
+        "non-healing",
+        "red",
+        "crusty",
+        "penis",
+        "finger"
+      ]
+    },
+    {
+      "id": "painless_lesions",
+      "category": "presenting complaint",
+      "clinical": "Lesions are painless.",
+      "lay": "The lesions are painless.",
+      "source_quote": "Lesions are painless.",
+      "importance": "supporting",
+      "keywords": [
+        "painless",
+        "lesions"
+      ]
+    },
+    {
+      "id": "unsuccessful_syphilis_treatment",
+      "category": "past medical history",
+      "clinical": "History of unsuccessful treatment for syphilis.",
+      "lay": "I've had unsuccessful treatment for syphilis.",
+      "source_quote": "History of unsuccessful treatment for syphilis.",
+      "importance": "supporting",
+      "keywords": [
+        "syphilis",
+        "treatment",
+        "unsuccessful"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smoker with a history of two packs per day for the last 30 years.",
+      "lay": "I smoke two packs of cigarettes a day.",
+      "source_quote": "smokes 2 packs of cigarettes per day for the last 30 years.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any systemic symptoms such as fever, weight loss, night sweats, or malaise.",
+      "lay": "I don't have any systemic symptoms like fever or weight loss.",
+      "source_quote": "Denies any systemic symptoms such as fever, weight loss, night sweats, or malaise.",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms",
+        "fever",
+        "weight loss",
+        "night sweats"
+      ]
+    },
+    {
+      "id": "no_other_lesions",
+      "category": "negatives",
+      "clinical": "No other similar lesions elsewhere on the body.",
+      "lay": "I don't have any other similar lesions on my body.",
+      "source_quote": "No other similar lesions elsewhere on the body.",
+      "importance": "supporting",
+      "keywords": [
+        "other lesions",
+        "body",
+        "similar"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

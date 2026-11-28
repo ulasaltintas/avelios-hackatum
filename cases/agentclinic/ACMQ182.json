@@ -1,0 +1,144 @@
+{
+  "case_id": "ACMQ182",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#182",
+  "reviewed": false,
+  "source": "ACMQ182 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Acute Hepatitis B",
+  "diagnosis_source": "stated",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Patrick",
+    "age": "25 years",
+    "gender": "male",
+    "occupation": "receptionist"
+  },
+  "opening_line": "I've been feeling extremely tired and my skin is turning yellow.",
+  "facts": [
+    {
+      "id": "extreme_fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Patient reports extreme fatigue lasting for 2 days.",
+      "lay": "I've been extremely tired for the past 2 days.",
+      "source_quote": "extreme fatigue for the past 2 days",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "tiredness",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "yellowing_of_skin",
+      "category": "presenting complaint",
+      "clinical": "Patient has noticed yellowing of the skin.",
+      "lay": "I've noticed my skin turning yellow.",
+      "source_quote": "has noticed his skin turning yellow",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "skin color",
+        "yellowing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Patient denies having a fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies any fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Patient denies having a headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "denies any headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "past_iv_drug_use",
+      "category": "past medical history",
+      "clinical": "Patient has a history of past illicit intravenous drug use.",
+      "lay": "I've used intravenous drugs in the past.",
+      "source_quote": "past illicit intravenous drug use",
+      "importance": "supporting",
+      "keywords": [
+        "drug use",
+        "intravenous",
+        "history",
+        "substance use"
+      ]
+    },
+    {
+      "id": "no_current_medication",
+      "category": "social history",
+      "clinical": "Patient is not currently taking any medications.",
+      "lay": "I'm not taking any medications right now.",
+      "source_quote": "No current medication",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "treatment",
+        "drugs",
+        "prescription"
+      ]
+    },
+    {
+      "id": "no_immunization_records",
+      "category": "social history",
+      "clinical": "Patient does not have any immunization records.",
+      "lay": "I don't have any immunization records.",
+      "source_quote": "does not have any immunization records",
+      "importance": "supporting",
+      "keywords": [
+        "immunization",
+        "vaccination",
+        "records",
+        "health history"
+      ]
+    },
+    {
+      "id": "mild_abdominal_tenderness",
+      "category": "negatives",
+      "clinical": "Patient reports mild diffuse abdominal tenderness.",
+      "lay": "I have some mild abdominal tenderness.",
+      "source_quote": "aside from mild diffuse abdominal tenderness",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "tenderness",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

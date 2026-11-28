@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ100",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#100",
+  "reviewed": false,
+  "source": "ACMQ100 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Acute myelogenous leukemia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Patrick",
+    "age": "67 years",
+    "gender": "male",
+    "occupation": "retired teacher"
+  },
+  "opening_line": "I've been feeling really tired for the past couple of months.",
+  "facts": [
+    {
+      "id": "generalized_fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressive fatigue over two months.",
+      "lay": "I've been feeling fatigued for two months.",
+      "source_quote": "2-month history of generalized fatigue.",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "progressive",
+        "generalized"
+      ]
+    },
+    {
+      "id": "fatigue_progression",
+      "category": "presenting complaint",
+      "clinical": "Fatigue has been progressively worsening.",
+      "lay": "My fatigue has been getting worse.",
+      "source_quote": "the fatigue has been progressively worsening.",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "worsening",
+        "progression"
+      ]
+    },
+    {
+      "id": "pale_skin",
+      "category": "presenting complaint",
+      "clinical": "Appearance of pale skin noted.",
+      "lay": "I've noticed my skin looks pale.",
+      "source_quote": "Appearance of pale skin.",
+      "importance": "supporting",
+      "keywords": [
+        "pale skin",
+        "appearance",
+        "symptom"
+      ]
+    },
+    {
+      "id": "red_spots",
+      "category": "presenting complaint",
+      "clinical": "Presence of multiple pinpoint, red, nonblanching spots on extremities.",
+      "lay": "I have multiple red spots on my arms and legs.",
+      "source_quote": "Presence of multiple pinpoint, red, nonblanching spots on extremities.",
+      "importance": "supporting",
+      "keywords": [
+        "red spots",
+        "nonblanching",
+        "extremities",
+        "skin"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "denies any recent infections.",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "recent",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies significant weight loss.",
+      "lay": "I haven't lost any significant weight.",
+      "source_quote": "denies significant weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "significant",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "denies night sweats.",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "denial"
+      ]
+    },
+    {
+      "id": "mild_shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Mentions occasional mild shortness of breath during exertion.",
+      "lay": "I sometimes feel mildly short of breath when I exert myself.",
+      "source_quote": "occasional mild shortness of breath during exertion.",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "exertion",
+        "mild"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

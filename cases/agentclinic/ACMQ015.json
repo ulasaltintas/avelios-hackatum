@@ -1,0 +1,203 @@
+{
+  "case_id": "ACMQ015",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#15",
+  "reviewed": false,
+  "source": "ACMQ015 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Rupture of the flexor digitorum profundus tendon at its point of insertion",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Michael",
+    "age": "22 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've hurt my finger while playing football.",
+  "facts": [
+    {
+      "id": "right_ring_finger_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of pain and swelling in the right ring finger.",
+      "lay": "The pain and swelling in my right ring finger began 2 days ago.",
+      "source_quote": "The pain and swelling in his right ring finger began 2 days ago while playing football.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "swelling",
+        "onset",
+        "football",
+        "injury"
+      ]
+    },
+    {
+      "id": "finger_injury_mechanism",
+      "category": "presenting complaint",
+      "clinical": "Injury mechanism involved forceful pulling of the finger.",
+      "lay": "My finger got caught in the jersey of another player, who then pulled away forcefully.",
+      "source_quote": "He recalls his finger got caught in the jersey of another player, who then pulled away forcefully.",
+      "importance": "key",
+      "keywords": [
+        "injury mechanism",
+        "football",
+        "jersey",
+        "forceful pull"
+      ]
+    },
+    {
+      "id": "right_ring_finger_swelling",
+      "category": "presenting complaint",
+      "clinical": "Progressive swelling in the right ring finger.",
+      "lay": "My right ring finger is progressively swelling.",
+      "source_quote": "Progressive swelling and pain in the right ring finger",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "progressive",
+        "finger"
+      ]
+    },
+    {
+      "id": "inability_to_flex_finger",
+      "category": "presenting complaint",
+      "clinical": "Inability to flex the right ring finger at the distal interphalangeal joint.",
+      "lay": "I can't flex my right ring finger at the distal joint when making a fist.",
+      "source_quote": "Inability to flex the right ring finger at the distal interphalangeal joint when making a fist",
+      "importance": "key",
+      "keywords": [
+        "inability to flex",
+        "distal interphalangeal joint",
+        "fist"
+      ]
+    },
+    {
+      "id": "pain_at_distal_joint",
+      "category": "presenting complaint",
+      "clinical": "Pain at the distal interphalangeal joint of the right ring finger.",
+      "lay": "There's pain at the distal joint of my right ring finger.",
+      "source_quote": "Pain at the distal interphalangeal joint",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "distal joint",
+        "finger"
+      ]
+    },
+    {
+      "id": "extended_finger_position",
+      "category": "presenting complaint",
+      "clinical": "Extended position of the right ring finger at rest.",
+      "lay": "My right ring finger is extended in a resting position.",
+      "source_quote": "Extended right ring finger in resting position",
+      "importance": "supporting",
+      "keywords": [
+        "extended position",
+        "resting",
+        "finger"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_numbness",
+      "category": "negatives",
+      "clinical": "Denies numbness in the affected finger.",
+      "lay": "I don't feel any numbness in my finger.",
+      "source_quote": "Denies numbness",
+      "importance": "supporting",
+      "keywords": [
+        "numbness",
+        "finger",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_tingling",
+      "category": "negatives",
+      "clinical": "Denies tingling in the affected finger.",
+      "lay": "I don't have any tingling in my finger.",
+      "source_quote": "Denies tingling in the affected finger",
+      "importance": "supporting",
+      "keywords": [
+        "tingling",
+        "finger",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "I don't have any significant medical history.",
+      "source_quote": "No significant medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past",
+        "significant"
+      ]
+    },
+    {
+      "id": "active_in_sports",
+      "category": "social history",
+      "clinical": "Active in sports, particularly football.",
+      "lay": "I'm active in sports, especially football.",
+      "source_quote": "active in sports, particularly football",
+      "importance": "supporting",
+      "keywords": [
+        "sports",
+        "football",
+        "activity"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "habits",
+        "non-smoker"
+      ]
+    },
+    {
+      "id": "social_drinker",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}
