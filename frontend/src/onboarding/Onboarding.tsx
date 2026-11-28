@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import {
   DEFAULT_PREFERENCES,
-  DIFFICULTIES,
   PERSONALITIES,
   SPECIALTIES,
   type Option,
@@ -82,8 +81,7 @@ export default function Onboarding({ initial, onComplete }: Props) {
           )}
 
           {step === 'personality' && (
-            <div className="space-y-12">
-              <Section
+            <Section
                 title="Who would you like to talk to?"
                 subtitle="Optional. Leave empty and we'll surprise you with a mix."
                 action={
@@ -104,21 +102,6 @@ export default function Onboarding({ initial, onComplete }: Props) {
                   ))}
                 </div>
               </Section>
-
-              <Section title="How hard should it be?">
-                <div className="grid gap-3 sm:grid-cols-3">
-                  {DIFFICULTIES.map((o) => (
-                    <Choice
-                      key={o.id}
-                      option={o}
-                      selected={prefs.difficulty === o.id}
-                      onClick={() => setPrefs((p) => ({ ...p, difficulty: o.id }))}
-                      radio
-                    />
-                  ))}
-                </div>
-              </Section>
-            </div>
           )}
 
           {step === 'done' && <Summary prefs={prefs} />}
@@ -190,7 +173,6 @@ function Summary({ prefs }: { prefs: Preferences }) {
   const rows: [string, string[]][] = [
     ['Patients', label(SPECIALTIES, prefs.specialties)],
     ['Personalities', prefs.personalities.length ? label(PERSONALITIES, prefs.personalities) : ['Surprise me']],
-    ['Difficulty', label(DIFFICULTIES, [prefs.difficulty])],
   ]
 
   return (

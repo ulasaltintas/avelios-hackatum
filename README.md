@@ -1,4 +1,3 @@
-
 # Avelios Challenge – HackaTUM 2026
 
 Our team's project for the **Avelios** challenge at [HackaTUM 2026](https://hack.tum.de) (TU Munich).

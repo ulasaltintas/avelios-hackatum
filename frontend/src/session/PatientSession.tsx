@@ -30,7 +30,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [error, setError] = useState<string | null>(null)
   const [ended, setEnded] = useState(false)
   const [emotion, setEmotion] = useState('neutral')
-  const [voiceOn, setVoiceOn] = useState(false) // the patient speaks (OpenAI voice costs a little per reply)
+  const [voiceOn, setVoiceOn] = useState(true) // the patient speaks by default (voice costs a little per reply)
   const [listening, setListening] = useState(false)
   const [speaking, setSpeaking] = useState(false)
   const [results, setResults] = useState<Results | null>(null)
