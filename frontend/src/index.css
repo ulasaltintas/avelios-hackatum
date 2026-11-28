@@ -78,3 +78,170 @@ body {
     animation: none;
   }
 }
+
+/* ---- Voice-mode orb (session/Orb.tsx). --lvl (0..1) is the live loudness, set every frame. ---- */
+.orb {
+  --lvl: 0;
+  position: relative;
+  width: clamp(180px, 46vw, 260px);
+  aspect-ratio: 1;
+  border: 0;
+  padding: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.orb:disabled {
+  cursor: default;
+}
+.orb:focus-visible {
+  outline: 2px solid var(--color-mint);
+  outline-offset: 10px;
+}
+
+.orb-body {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #f2fcff 0%, #a9ecff 22%, #3fb6f5 52%, #1463e6 82%, #0a3fb0 100%);
+  box-shadow:
+    inset -14px -18px 40px rgb(2 10 36 / 0.35),
+    inset 10px 12px 30px rgb(255 255 255 / 0.35);
+  transform: scale(calc(1 + var(--lvl) * 0.16));
+  transition: transform 60ms linear;
+  animation: orb-breathe 4.5s ease-in-out infinite;
+}
+
+.orb-cloud {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(14px);
+  mix-blend-mode: screen;
+}
+.orb-cloud-a {
+  width: 75%;
+  height: 45%;
+  left: 5%;
+  top: 42%;
+  background: rgb(255 255 255 / 0.85);
+  animation: orb-drift-a 9s ease-in-out infinite;
+}
+.orb-cloud-b {
+  width: 60%;
+  height: 40%;
+  right: -5%;
+  top: 10%;
+  background: rgb(122 245 214 / 0.55);
+  animation: orb-drift-b 11s ease-in-out infinite;
+}
+.orb-cloud-c {
+  width: 55%;
+  height: 35%;
+  left: 20%;
+  bottom: -8%;
+  background: rgb(20 99 230 / 0.7);
+  animation: orb-drift-a 13s ease-in-out infinite reverse;
+}
+
+.orb-glow {
+  position: absolute;
+  inset: -18%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(63 182 245 / 0.45) 0%, rgb(29 233 182 / 0.18) 45%, transparent 70%);
+  opacity: calc(0.45 + var(--lvl) * 0.55);
+  transform: scale(calc(0.9 + var(--lvl) * 0.35));
+  transition:
+    transform 60ms linear,
+    opacity 60ms linear;
+}
+
+/* Listening: the doctor holds the orb; mint ring, moves with the microphone. */
+.orb-listening .orb-body {
+  animation: none;
+  box-shadow:
+    0 0 0 6px rgb(29 233 182 / 0.55),
+    0 0 40px rgb(29 233 182 / 0.45),
+    inset -14px -18px 40px rgb(2 10 36 / 0.35);
+}
+.orb-listening .orb-glow {
+  background: radial-gradient(circle, rgb(29 233 182 / 0.55) 0%, rgb(29 233 182 / 0.15) 50%, transparent 70%);
+}
+
+/* Thinking: clouds swirl faster, a soft pulse. */
+.orb-thinking .orb-body {
+  animation: orb-think 1.6s ease-in-out infinite;
+}
+.orb-thinking .orb-cloud {
+  animation-duration: 2.4s;
+}
+
+/* Speaking: swells with the patient's voice; a gentle pulse in case no level is measured. */
+.orb-speaking .orb-body {
+  animation: orb-speak 0.9s ease-in-out infinite;
+}
+
+.orb-ended .orb-body {
+  animation: none;
+  filter: saturate(0.3) brightness(0.7);
+}
+.orb-ended .orb-glow {
+  opacity: 0.15;
+}
+
+@keyframes orb-breathe {
+  0%,
+  100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.035;
+  }
+}
+@keyframes orb-think {
+  0%,
+  100% {
+    scale: 0.97;
+  }
+  50% {
+    scale: 1.03;
+  }
+}
+@keyframes orb-speak {
+  0%,
+  100% {
+    scale: 1;
+  }
+  50% {
+    scale: 1.05;
+  }
+}
+@keyframes orb-drift-a {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(12%, -14%) rotate(25deg);
+  }
+}
+@keyframes orb-drift-b {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(-18%, 20%) rotate(-30deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orb-body,
+  .orb-cloud,
+  .orb-glow {
+    animation: none;
+    transition: none;
+  }
+}
