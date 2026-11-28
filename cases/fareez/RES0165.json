@@ -289,11 +289,23 @@
       "clinical": "No questions or concerns from the patient.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "No, I've always been pretty healthy.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "past_medical_history"
+    ],
+    "clinical_background": []
   }
 }

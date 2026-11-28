@@ -320,12 +320,32 @@
       "clinical": "No participation in contact sports.",
       "lay": "I don't play any contact sports.",
       "source_quote": "No."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": []
   }
 }

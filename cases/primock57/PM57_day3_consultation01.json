@@ -108,9 +108,74 @@
         "reaction",
         "treatment"
       ]
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "medication_none",
+      "category": "medication",
+      "clinical": "No regular medication (default: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "I don't, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and children (default: not covered in the source).",
+      "lay": "I live with my partner and the kids.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "occupation": true
+    "occupation": true,
+    "history": [
+      "family_history",
+      "medication",
+      "smoking",
+      "alcohol",
+      "living",
+      "ice"
+    ],
+    "clinical_background": []
   }
 }

@@ -353,12 +353,41 @@
       "clinical": "Family history of liver cancer.",
       "lay": "There was a liver cancer.",
       "source_quote": "There was a liver cancer."
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": []
   }
 }

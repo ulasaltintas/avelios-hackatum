@@ -292,10 +292,30 @@
       "clinical": "Family history of high blood pressure in father.",
       "lay": "I think my dad has high blood pressure as well, but, I think that's it.",
       "source_quote": "And, I think my dad has high blood pressure as well, but, I think that's it."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": []
   }
 }

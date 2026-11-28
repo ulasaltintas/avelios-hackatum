@@ -266,6 +266,172 @@ def tidy(case):
         p["age"] = None  # e.g. an actor's made-up date of birth: someone who goes to work is an adult; refilled below
 
 
+# Neutral history defaults for categories the source never covered. Only everyday answers that can't change
+# the clinical picture, and only where nothing in the case (or its diagnosis) says otherwise.
+CHRONIC_DX = re.compile(r"copd|chronic|asthma|heart failure|arthritis|diabet|hypertension|kidney|renal|epilep|"
+                        r"cancer|carcinoma|lymphoma|leuk|sclerosis|parkinson|dementia|crohn|colitis|thyroid|"
+                        r"fibrosis|sarcoid|bronchiectasis|lupus|psoria|myasthenia|gout|cirrhosis|hepatitis|hiv|"
+                        r"schizo|bipolar|personality disorder|depress|anxiety", re.I)
+NEEDS_MEDICINE = re.compile(r"asthma|copd|diabet|hypertension|blood pressure|epilep|thyroid|heart|angina|"
+                            r"inhaler|insulin|warfarin|statin|cholesterol|depress|anxiety|arthritis|contracept", re.I)
+MEDICINE_WORDS = re.compile(r"medic|tablet|pill|inhaler|drug|prescri|dose|mg\b|ibuprofen|paracetamol|"
+                            r"acetaminophen|antibiotic|cream|spray|injection|vitamin", re.I)
+SMOKING_DX = re.compile(r"copd|chronic obstructive|lung cancer|lung tumou?r|emphysema|bronchitis|myocardial|"
+                        r"heart attack|cardiac|angina|stroke|\bcva\b|\btia\b|peripheral arter|stenosis|"
+                        r"buerger|peptic|bladder cancer|pancrea", re.I)
+ALCOHOL_DX = re.compile(r"liver|hepat|cirrhosis|pancrea|gout|gastritis|ulcer|alcohol|varice|atrial fib", re.I)
+CONCERNS = ["Worried it might be something serious.", "Worried that it isn't getting better.",
+            "Concerned about how it is affecting daily life.", "Worried it could get worse if left."]
+CONCERN_LAY = {
+    "Worried it might be something serious.": "I suppose I'm just worried it might be something serious.",
+    "Worried that it isn't getting better.": "It's just not getting any better, and that's starting to worry me.",
+    "Concerned about how it is affecting daily life.": "It's really getting in the way of everyday things, that's what bothers me.",
+    "Worried it could get worse if left.": "I didn't want to leave it and have it get worse.",
+}
+EXPECTATIONS = {
+    "Wants to know what is causing it.": "I'd just like to know what's causing it.",
+    "Hoping for something to make it better.": "I'm hoping there's something you can give me to help.",
+    "Wants reassurance that it is nothing serious.": "Mostly I'd like to hear it's nothing serious.",
+    "Wants to know whether any tests are needed.": "I wanted to see if I need any tests or anything.",
+}
+
+
+def _has(case, category):
+    return any(f["category"] == category for f in case["facts"])
+
+
+def _add(case, fid, category, clinical, lay):
+    ids = {f["id"] for f in case["facts"]}
+    if fid in ids:
+        return
+    case["facts"].append({"id": fid, "category": category, "clinical": f"{clinical} (default: not covered in the source).",
+                          "lay": lay, "importance": "supporting", "generated": True})
+
+
+def fill_history(case, rng):
+    """Neutral defaults for history the source never covered. Returns the categories filled."""
+    if str(case.get("speaker", "patient")).strip().lower() != "patient":
+        return []  # a carer speaks about someone else: leave their history alone
+    dx, text, filled = str(case.get("diagnosis") or ""), _text(case), []
+    age = _age_number(case["patient"].get("age")) or 40
+    if not _has(case, "family history"):
+        _add(case, "fh_none_known", "family history", "No known family history of significant illness",
+             rng.choice(["Not that I know of, no. Nothing really runs in the family.",
+                         "No, nothing like that in the family as far as I know.",
+                         "Not really, my family's been fairly healthy."]))
+        filled.append("family_history")
+    if not _has(case, "past medical history") and not CHRONIC_DX.search(dx):
+        _add(case, "pmh_none_known", "past medical history", "No significant past medical history",
+             rng.choice(["No, I've always been pretty healthy.", "Nothing really, I'm usually fine.",
+                         "No, nothing major."]))
+        filled.append("past_medical_history")
+    if (not _has(case, "medication") and not MEDICINE_WORDS.search(text)
+            and not NEEDS_MEDICINE.search(dx + " " + text)):
+        _add(case, "medication_none", "medication", "No regular medication",
+             rng.choice(["No, I don't take anything regularly.", "No regular medicines, no.",
+                         "Nothing regularly, no."]))
+        filled.append("medication")
+    if not re.search(r"smok|cigar|tobacco|vap", text) and not SMOKING_DX.search(dx):
+        _add(case, "non_smoker", "social history", "Non-smoker",
+             rng.choice(["No, I don't smoke.", "No, never smoked.", "I don't, no."]))
+        filled.append("smoking")
+    if not re.search(r"alcohol|drink|beer|wine|pint|units", text) and not ALCOHOL_DX.search(dx):
+        _add(case, "alcohol_occasional", "social history", "Drinks alcohol occasionally, within limits",
+             rng.choice(["Just the odd drink at the weekend.", "Not much, maybe a glass of wine now and then.",
+                         "Only socially, now and again."]))
+        filled.append("alcohol")
+    if not re.search(r"\blive|living|lives|flat|apartment|house|home", text):
+        living = ("Lives with parents", "I still live with my parents.") if age < 23 else \
+            ("Lives with spouse", "I live with my husband." if case["patient"].get("gender") == "female"
+             else "I live with my wife.") if age >= 70 else \
+            rng.choice([("Lives with partner", "I live with my partner."), ("Lives alone", "I live on my own."),
+                        ("Lives with partner and children", "I live with my partner and the kids.")])
+        _add(case, "living_situation", "social history", living[0], living[1])
+        filled.append("living")
+    if not _has(case, "ideas, concerns, expectations"):
+        concern = rng.choice(CONCERNS)
+        expectation = rng.choice(list(EXPECTATIONS))
+        _add(case, "ice_concern", "ideas, concerns, expectations", concern, CONCERN_LAY[concern])
+        _add(case, "ice_expectation", "ideas, concerns, expectations", expectation, EXPECTATIONS[expectation])
+        filled.append("ice")
+    return filled
+
+
+# Condition-related background for a FEW cases (CLINICAL_SHARE of those it fits; the rest stay neutral).
+# Standard textbook risk factors and treatments for the diagnosis, only where the source says nothing.
+# diagnosis pattern -> [(kind, id, clinical, lay)]; kind: medication / smoking / alcohol / family / pmh
+CLINICAL_SHARE = 0.25
+CLINICAL = [
+    (r"copd|chronic obstructive|chronic bronchitis|emphysema", [
+        ("smoking", "ex_smoker", "Ex-smoker, about 30 pack-years; stopped two years ago",
+         "I used to smoke, about a pack a day for thirty years. I stopped a couple of years ago."),
+        ("medication", "copd_inhalers", "Salbutamol reliever inhaler as needed; tiotropium inhaler once daily",
+         "I've got my blue inhaler for when I'm puffed, and another one I take every morning.")]),
+    (r"asthma", [
+        ("medication", "asthma_inhalers", "Salbutamol (blue) reliever as needed; beclometasone (brown) preventer twice daily",
+         "I've got the blue one for when it's bad, and a brown one I'm meant to take morning and night... I forget that one a lot."),
+        ("family", "fh_atopy", "Mother has hay fever and eczema", "My mum's got hay fever and eczema, if that matters.")]),
+    (r"heart failure", [
+        ("medication", "hf_meds", "Furosemide 40 mg each morning; ramipril; bisoprolol",
+         "A water tablet in the morning, and a couple of heart tablets... ramipril and bisoprolol, I think.")]),
+    (r"myocardial infarction|acute cardiac event|heart attack", [
+        ("smoking", "smoker", "Smokes about 15 cigarettes a day", "Yeah, about fifteen a day. I know, I know."),
+        ("family", "fh_mi", "Father had a heart attack in his fifties", "My dad had a heart attack, in his fifties I think."),
+        ("medication", "bp_tablet", "Amlodipine 5 mg daily for high blood pressure", "Just a blood pressure tablet, amlodipine.")]),
+    (r"\bcva\b|stroke|\btia\b", [
+        ("pmh", "pmh_hypertension", "High blood pressure for several years", "I've had high blood pressure for a few years."),
+        ("medication", "bp_tablet", "Amlodipine 5 mg daily", "I take amlodipine for my blood pressure.")]),
+    (r"lung cancer|lung tumou?r", [
+        ("smoking", "smoker", "Smoker, about 40 pack-years", "I've smoked since I was a teenager, about a pack a day.")]),
+    (r"pulmonary embol|deep vein thrombosis", [
+        ("medication", "ocp", "Combined oral contraceptive pill", "Just the pill.")]),
+    (r"osteoarthritis", [
+        ("medication", "oa_analgesia", "Paracetamol and ibuprofen gel as needed",
+         "Paracetamol when it's bad, and some ibuprofen gel.")]),
+    (r"\bgout", [
+        ("alcohol", "alcohol_beer", "Drinks about 4 pints of beer most weekends", "A few pints at the weekend, maybe four.")]),
+    (r"migraine", [
+        ("family", "fh_migraine", "Mother also has migraines", "My mum gets migraines too.")]),
+    (r"peptic ulcer|gastric ulcer", [
+        ("medication", "nsaid", "Ibuprofen 400 mg most days for back pain", "I take ibuprofen most days for my back.")]),
+]
+# what each kind replaces (our own neutral default) and what in the SOURCE facts blocks it
+KIND = {
+    "medication": ("medication", "medication_none", r"medic|tablet|pill|inhaler|drug|prescri|mg\b|ibuprofen|paracetamol"),
+    "smoking": ("social history", "non_smoker", r"smok|cigar|tobacco|vap"),
+    "alcohol": ("social history", "alcohol_occasional", r"alcohol|drink|beer|wine|pint"),
+    "family": ("family history", "fh_none_known", r"."),
+    "pmh": ("past medical history", "pmh_none_known", r"."),
+}
+
+
+def fill_clinical(case, rng):
+    """For about CLINICAL_SHARE of the cases a rule fits: condition-related background. Returns ids added."""
+    if str(case.get("speaker", "patient")).strip().lower() != "patient" or rng.random() >= CLINICAL_SHARE:
+        return []
+    dx = str(case.get("diagnosis") or "")
+    rule = next((items for pattern, items in CLINICAL if re.search(pattern, dx, re.I)), None)
+    if not rule:
+        return []
+    p, added = case["patient"], []
+    age = _age_number(p.get("age")) or 40
+    source = [f for f in case["facts"] if not f.get("generated")]
+    for kind, fid, clinical, lay in rule:
+        category, neutral_id, blocker = KIND[kind]
+        if fid == "ocp" and not (str(p.get("gender")) == "female" and 18 <= age <= 45):
+            continue
+        in_source = [f for f in source if f["category"] == category] if kind in ("family", "pmh", "medication") else []
+        if in_source or any(re.search(blocker, f"{f['clinical']} {f['lay']}", re.I) for f in source
+                            if kind in ("smoking", "alcohol", "medication")):
+            continue  # the recording covers it: never override
+        case["facts"] = [f for f in case["facts"] if f["id"] != neutral_id]
+        if fid not in {f["id"] for f in case["facts"]}:
+            case["facts"].append({"id": fid, "category": category, "clinical": f"{clinical} (added: not covered in the source).",
+                                  "lay": lay, "importance": "supporting", "generated": True})
+            added.append(fid)
+    return added
+
+
 def fill_case(case, ages_by_dx=None):
     """Fill missing age / occupation / allergies in place. Returns the list of fields filled."""
     tidy(case)
@@ -314,6 +480,15 @@ def fill_case(case, ages_by_dx=None):
         })
         generated["allergies"] = True
         filled.append("allergies")
+    if not generated.get("history"):  # once filled, left alone (idempotent)
+        history = fill_history(case, random.Random(f"history:{case['case_id']}"))
+        if history:
+            generated["history"] = history
+            filled.append("history")
+    if "clinical_background" not in generated:  # decided once per case (idempotent)
+        generated["clinical_background"] = fill_clinical(case, random.Random(f"clinical:{case['case_id']}"))
+        if generated["clinical_background"]:
+            filled.append("clinical")
     if not generated:
         case.pop("generated")
     return filled
@@ -323,7 +498,7 @@ def main():
     paths = sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
     cases = {p: json.loads(p.read_text()) for p in paths}
     ages_by_dx = known_ages_by_diagnosis(cases.values())
-    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0}
+    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0, "history": 0, "clinical": 0}
     for path, case in cases.items():
         before = json.dumps(case, sort_keys=True)
         filled = fill_case(case, ages_by_dx)

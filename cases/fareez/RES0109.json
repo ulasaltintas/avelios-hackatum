@@ -202,12 +202,50 @@
       "clinical": "No recent travel reported.",
       "lay": "No, I haven't traveled anywhere.",
       "source_quote": "No, I haven't traveled anywhere."
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, I don't smoke.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "smoking",
+      "living",
+      "ice"
+    ],
+    "clinical_background": []
   }
 }

@@ -231,11 +231,31 @@
       "clinical": "Occasional alcohol use on weekends.",
       "lay": "I'll just have a beer or two while watching the game, but not nothing regular.",
       "source_quote": "I'll just have a beer or two while watching the game, but not nothing regular."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": []
   }
 }

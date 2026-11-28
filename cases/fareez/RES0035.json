@@ -308,11 +308,42 @@
       "clinical": "Patient takes walks and used to ride a bike before symptoms started.",
       "lay": "I take walks when I can and used to ride my bike before this whole shortness of breath thing.",
       "source_quote": "P: Um, I take walks when I can. Um, before this whole shortness of breath thing, I used to ride my bike."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "fh_atopy",
+      "category": "family history",
+      "clinical": "Mother has hay fever and eczema (added: not covered in the source).",
+      "lay": "My mum's got hay fever and eczema, if that matters.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [
+      "fh_atopy"
+    ]
   }
 }

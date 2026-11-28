@@ -324,10 +324,22 @@
       "clinical": "Concerned that cough could be COVID.",
       "lay": "I was just worried that it could be COVID.",
       "source_quote": "I was, I guess I was just worried about the cough um, it's just, I was worried that it could be COVID."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history"
+    ],
+    "clinical_background": []
   }
 }

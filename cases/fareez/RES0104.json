@@ -337,10 +337,22 @@
       "clinical": "Patient does not consume alcohol.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with spouse (default: not covered in the source).",
+      "lay": "I live with my husband.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "living"
+    ],
+    "clinical_background": []
   }
 }

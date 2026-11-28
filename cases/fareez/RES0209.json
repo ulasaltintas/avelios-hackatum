@@ -224,9 +224,21 @@
       "clinical": "No one in the household smokes.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Just the odd drink at the weekend.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "history": [
+      "alcohol"
+    ],
+    "clinical_background": []
   }
 }

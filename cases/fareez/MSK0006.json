@@ -355,10 +355,22 @@
       "clinical": "No pain reported with hip adduction.",
       "lay": "No pain on hip adduction.",
       "source_quote": "No pain on hip adduction."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history"
+    ],
+    "clinical_background": []
   }
 }

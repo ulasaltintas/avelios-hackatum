@@ -264,6 +264,14 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -271,6 +279,10 @@
     "occupation": true,
     "allergies": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history"
+    ],
+    "clinical_background": []
   }
 }
