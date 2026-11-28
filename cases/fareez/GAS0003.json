@@ -9,7 +9,10 @@
     "name": "Nikos",
     "age": "58 years",
     "gender": "male",
-    "occupation": "construction worker"
+    "occupation": "construction worker",
+    "height_cm": 185,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I have a pain in my belly.",
   "facts": [
@@ -294,6 +297,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -304,6 +315,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

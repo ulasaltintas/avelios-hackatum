@@ -15,7 +15,10 @@
     "name": "Arjun",
     "age": "60 years",
     "gender": "male",
-    "occupation": "teacher"
+    "occupation": "teacher",
+    "height_cm": 159,
+    "weight_kg": 56,
+    "handedness": "right"
   },
   "opening_line": "I've been having trouble breathing lately.",
   "facts": [
@@ -140,6 +143,22 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol inhaler as needed; tiotropium inhaler once daily (added: not covered in the source).",
+      "lay": "A blue inhaler for when I'm short of breath, and another one every morning.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -151,6 +170,11 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "past"
+    ]
   }
 }

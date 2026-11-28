@@ -11,7 +11,10 @@
     "name": "Chloe",
     "age": "5 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 78,
+    "weight_kg": 11,
+    "handedness": "right"
   },
   "opening_line": "My daughter is walking funny and has a limp.",
   "facts": [
@@ -298,6 +301,10 @@
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

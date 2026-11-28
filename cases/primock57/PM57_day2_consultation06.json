@@ -14,7 +14,10 @@
     "name": "John",
     "age": "27 years",
     "gender": "male",
-    "occupation": "computer scientist"
+    "occupation": "computer scientist",
+    "height_cm": 181,
+    "weight_kg": 86,
+    "handedness": "right"
   },
   "opening_line": "I've been having some difficulty breathing.",
   "facts": [
@@ -175,6 +178,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -184,6 +195,10 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

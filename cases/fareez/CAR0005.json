@@ -9,7 +9,10 @@
     "name": "Lucy",
     "age": "45 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "teacher",
+    "height_cm": 155,
+    "weight_kg": 55,
+    "handedness": "right"
   },
   "opening_line": "I've been having some chest pain lately.",
   "facts": [
@@ -206,6 +209,10 @@
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

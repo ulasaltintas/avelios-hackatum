@@ -11,7 +11,10 @@
     "name": "Mei",
     "age": "16 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "sales manager",
+    "height_cm": 155,
+    "weight_kg": 59,
+    "handedness": "right"
   },
   "opening_line": "I've had a fever and a cough that started just like four days ago.",
   "facts": [
@@ -249,6 +252,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -260,6 +271,11 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

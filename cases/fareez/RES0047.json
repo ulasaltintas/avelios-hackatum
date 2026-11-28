@@ -14,7 +14,10 @@
     "name": "Chloe",
     "age": "75 years",
     "gender": "female",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 153,
+    "weight_kg": 50,
+    "handedness": "right"
   },
   "opening_line": "I've had this chest tightness and been short of breath.",
   "facts": [
@@ -320,6 +323,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -330,6 +341,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

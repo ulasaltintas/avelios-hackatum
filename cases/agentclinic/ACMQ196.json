@@ -14,7 +14,10 @@
     "name": "Priya",
     "age": "34 years",
     "gender": "female",
-    "occupation": "receptionist"
+    "occupation": "receptionist",
+    "height_cm": 152,
+    "weight_kg": 49,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling like I'm pregnant.",
   "facts": [
@@ -218,6 +221,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -231,6 +242,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

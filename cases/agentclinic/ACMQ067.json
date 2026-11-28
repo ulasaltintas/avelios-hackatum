@@ -12,7 +12,10 @@
     "name": "Michael",
     "age": "1 month",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 176,
+    "weight_kg": 88,
+    "handedness": "right"
   },
   "opening_line": "He's been having some trouble breathing while he sleeps.",
   "facts": [
@@ -114,11 +117,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

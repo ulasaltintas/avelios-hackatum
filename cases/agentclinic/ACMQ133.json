@@ -12,7 +12,10 @@
     "name": "Linda",
     "age": "18 months",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 167,
+    "weight_kg": 71,
+    "handedness": "right"
   },
   "opening_line": "I've noticed some unusual discharge in her diaper.",
   "facts": [
@@ -142,11 +145,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

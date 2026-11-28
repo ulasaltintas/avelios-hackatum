@@ -11,7 +11,10 @@
     "name": "Ivan",
     "age": "1 year",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 53,
+    "weight_kg": 5,
+    "handedness": "right"
   },
   "opening_line": "My son has been complaining of pain in his right ear.",
   "facts": [
@@ -257,6 +260,10 @@
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

@@ -13,7 +13,10 @@
     "name": "Thomas",
     "age": "45 years",
     "gender": "male",
-    "occupation": "real estate agent"
+    "occupation": "real estate agent",
+    "height_cm": 166,
+    "weight_kg": 79,
+    "handedness": "left"
   },
   "opening_line": "I've been having a lot of shoulder pain that's just kind of left me not doing any of my activities recently.",
   "facts": [
@@ -259,6 +262,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -270,6 +281,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

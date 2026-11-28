@@ -11,7 +11,10 @@
     "name": "Chiara",
     "age": "5 years",
     "gender": "female",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 84,
+    "weight_kg": 12,
+    "handedness": "right"
   },
   "opening_line": "My daughter has been coughing a lot and has pink eye.",
   "facts": [
@@ -301,11 +304,41 @@
       "clinical": "No family history of genetic or congenital conditions.",
       "lay": "No, none, none that I know of.",
       "source_quote": "No, none, none that I know of."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "occupation": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "past"
+    ]
   }
 }

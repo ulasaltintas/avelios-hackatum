@@ -12,7 +12,10 @@
     "name": "Roberto",
     "age": "48",
     "gender": "male",
-    "occupation": null
+    "occupation": "mechanic",
+    "height_cm": 180,
+    "weight_kg": 91,
+    "handedness": "left"
   },
   "opening_line": "Hello.",
   "facts": [
@@ -168,6 +171,14 @@
       "lay": "I live on my own.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -176,6 +187,11 @@
       "smoking",
       "living"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

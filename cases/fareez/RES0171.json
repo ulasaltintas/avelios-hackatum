@@ -9,7 +9,10 @@
     "name": "Megan",
     "age": "52",
     "gender": "female",
-    "occupation": null
+    "occupation": "office administrator",
+    "height_cm": 145,
+    "weight_kg": 53,
+    "handedness": "right"
   },
   "opening_line": "I've had a shortness of breath, and even at rest.",
   "facts": [
@@ -189,6 +192,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -197,6 +208,11 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

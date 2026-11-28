@@ -9,7 +9,10 @@
     "name": "Jessica",
     "age": "16 years",
     "gender": "female",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 160,
+    "weight_kg": 74,
+    "handedness": "right"
   },
   "opening_line": "I've been having this really dry cough and my throat feels really scratchy.",
   "facts": [
@@ -245,6 +248,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -252,6 +263,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

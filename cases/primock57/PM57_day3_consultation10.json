@@ -14,7 +14,10 @@
     "name": "Michael",
     "age": "40 years",
     "gender": "male",
-    "occupation": "electrician"
+    "occupation": "electrician",
+    "height_cm": 172,
+    "weight_kg": 85,
+    "handedness": "right"
   },
   "opening_line": "Hello, I've been suffering from bad diarrhea.",
   "facts": [
@@ -189,6 +192,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol (blue) reliever inhaler as needed; beclometasone (brown) preventer inhaler twice daily (added: not covered in the source).",
+      "lay": "I've got my blue inhaler, and a brown one I'm meant to take every day.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -201,6 +212,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

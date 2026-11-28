@@ -12,7 +12,10 @@
     "name": "Sandra",
     "age": "65",
     "gender": "female",
-    "occupation": "office manager"
+    "occupation": "office manager",
+    "height_cm": 160,
+    "weight_kg": 64,
+    "handedness": "right"
   },
   "opening_line": "I've started having problems like a cough and my nose is just constantly streaming.",
   "facts": [
@@ -205,6 +208,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily; Amlodipine 5 mg daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes. And Amlodipine for my blood pressure.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -215,6 +226,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

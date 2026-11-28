@@ -12,7 +12,10 @@
     "name": "Michael",
     "age": "17 years",
     "gender": "male",
-    "occupation": "high school student"
+    "occupation": "high school student",
+    "height_cm": 174,
+    "weight_kg": 67,
+    "handedness": "right"
   },
   "opening_line": "He's been bleeding a lot since his wisdom teeth were taken out.",
   "facts": [
@@ -135,6 +138,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -144,6 +155,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

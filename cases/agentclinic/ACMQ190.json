@@ -17,7 +17,10 @@
     "name": "Chiara",
     "age": "22 years",
     "gender": "female",
-    "occupation": "sales manager"
+    "occupation": "sales manager",
+    "height_cm": 158,
+    "weight_kg": 54,
+    "handedness": "right"
   },
   "opening_line": "I've been having some abdominal pain and contractions.",
   "facts": [
@@ -165,6 +168,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -178,6 +189,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "past"
+    ]
   }
 }

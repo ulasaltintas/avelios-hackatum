@@ -12,7 +12,10 @@
     "name": "Oliver",
     "age": "20 years",
     "gender": "male",
-    "occupation": "college student"
+    "occupation": "college student",
+    "height_cm": 188,
+    "weight_kg": 80,
+    "handedness": "right"
   },
   "opening_line": "I've been having some really bad stomach cramps.",
   "facts": [
@@ -220,6 +223,22 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -231,6 +250,11 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Paul",
     "age": "6 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 86,
+    "weight_kg": 13,
+    "handedness": "right"
   },
   "opening_line": "Hi, I bring you my son today because I've noticed he's had this cough.",
   "facts": [
@@ -215,10 +218,32 @@
       "clinical": "No contact with sick individuals reported.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

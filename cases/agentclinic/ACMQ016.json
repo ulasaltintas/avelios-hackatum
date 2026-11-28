@@ -14,7 +14,10 @@
     "name": "Marco",
     "age": "50 years",
     "gender": "male",
-    "occupation": "traffic warden"
+    "occupation": "traffic warden",
+    "height_cm": 179,
+    "weight_kg": 69,
+    "handedness": "left"
   },
   "opening_line": "I've noticed a swelling on the back of my neck that keeps getting bigger.",
   "facts": [
@@ -171,6 +174,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily; Amlodipine 5 mg daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes. And Amlodipine for my blood pressure.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -183,6 +194,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

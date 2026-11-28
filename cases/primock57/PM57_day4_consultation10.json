@@ -15,7 +15,10 @@
     "name": "Lizzy",
     "age": "28 years",
     "gender": "female",
-    "occupation": "bus driver"
+    "occupation": "bus driver",
+    "height_cm": 168,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really sick in my lower tummy.",
   "facts": [
@@ -180,6 +183,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -192,6 +203,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

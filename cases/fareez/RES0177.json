@@ -9,7 +9,10 @@
     "name": "Andrew",
     "age": "1 year",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 59,
+    "weight_kg": 6,
+    "handedness": "right"
   },
   "opening_line": "I brought my son in today because he had a fever and a cough.",
   "facts": [
@@ -276,6 +279,10 @@
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

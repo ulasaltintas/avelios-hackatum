@@ -12,7 +12,10 @@
     "name": "Natalie",
     "age": "38 years",
     "gender": "female",
-    "occupation": "mechanic"
+    "occupation": "mechanic",
+    "height_cm": 167,
+    "weight_kg": 75,
+    "handedness": "right"
   },
   "opening_line": "I've had this awful headache for the past two days.",
   "facts": [
@@ -222,6 +225,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -234,6 +245,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

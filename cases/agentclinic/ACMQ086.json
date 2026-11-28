@@ -12,7 +12,10 @@
     "name": "Ben",
     "age": "50 years",
     "gender": "male",
-    "occupation": "farmer"
+    "occupation": "farmer",
+    "height_cm": 185,
+    "weight_kg": 77,
+    "handedness": "right"
   },
   "opening_line": "I've had this itchy rash for a year now.",
   "facts": [
@@ -188,6 +191,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -201,6 +212,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

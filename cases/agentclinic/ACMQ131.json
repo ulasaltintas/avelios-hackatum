@@ -12,7 +12,10 @@
     "name": "Daniel",
     "age": "34 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "graphic designer",
+    "height_cm": 178,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really down lately.",
   "facts": [
@@ -196,6 +199,22 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -208,6 +227,12 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation",
+      "past"
+    ]
   }
 }

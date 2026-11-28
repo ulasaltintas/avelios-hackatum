@@ -11,7 +11,10 @@
     "name": "Patrick",
     "age": "28 years",
     "gender": "male",
-    "occupation": "accountant"
+    "occupation": "accountant",
+    "height_cm": 171,
+    "weight_kg": 78,
+    "handedness": "right"
   },
   "opening_line": "I've been experiencing some issues breathing and just a lot of coughing over the past year or so.",
   "facts": [
@@ -332,6 +335,14 @@
       "lay": "My mum's got hay fever and eczema, if that matters.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -344,6 +355,10 @@
     ],
     "clinical_background": [
       "fh_atopy"
+    ],
+    "profile": [
+      "allergies",
+      "body"
     ]
   }
 }

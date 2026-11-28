@@ -9,7 +9,10 @@
     "name": "Adam",
     "age": "51 years",
     "gender": "male",
-    "occupation": "assembly line worker"
+    "occupation": "assembly line worker",
+    "height_cm": 179,
+    "weight_kg": 80,
+    "handedness": "right"
   },
   "opening_line": "I've had this pain in my left elbow for a couple of weeks now.",
   "facts": [
@@ -398,6 +401,14 @@
       "lay": "No, nothing like that in the family as far as I know.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -407,6 +418,10 @@
     "history": [
       "family_history"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

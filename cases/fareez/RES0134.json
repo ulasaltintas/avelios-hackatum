@@ -21,7 +21,10 @@
     "name": "Olivia",
     "age": "58 years",
     "gender": "female",
-    "occupation": "graphic designer"
+    "occupation": "graphic designer",
+    "height_cm": 162,
+    "weight_kg": 76,
+    "handedness": "right"
   },
   "opening_line": "I haven't been feeling very well over the past two days.",
   "facts": [
@@ -264,6 +267,22 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -273,6 +292,11 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Susan",
     "age": "7 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 94,
+    "weight_kg": 15,
+    "handedness": "right"
   },
   "opening_line": "I brought my 7 year old daughter here because she's been coughing a lot over the past two weeks.",
   "facts": [
@@ -222,10 +225,32 @@
       "clinical": "House has been recently renovated.",
       "lay": "The place is just renovated so nothing like that.",
       "source_quote": "the place is just renovated so nothing like that."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

@@ -12,7 +12,10 @@
     "name": "James",
     "age": "66 years",
     "gender": "male",
-    "occupation": "shop assistant"
+    "occupation": "shop assistant",
+    "height_cm": 183,
+    "weight_kg": 72,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really tired lately.",
   "facts": [
@@ -191,6 +194,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol inhaler as needed; tiotropium inhaler once daily (added: not covered in the source).",
+      "lay": "A blue inhaler for when I'm short of breath, and another one every morning.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -202,6 +213,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

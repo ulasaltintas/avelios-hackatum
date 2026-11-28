@@ -9,7 +9,10 @@
     "name": "Ethan",
     "age": "62 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 178,
+    "weight_kg": 80,
+    "handedness": "right"
   },
   "opening_line": "I've been having a sore throat.",
   "facts": [
@@ -231,6 +234,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -240,6 +251,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

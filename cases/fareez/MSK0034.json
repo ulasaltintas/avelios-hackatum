@@ -12,7 +12,10 @@
     "name": "Jasmine",
     "age": "39 years",
     "gender": "female",
-    "occupation": "pharmacist"
+    "occupation": "pharmacist",
+    "height_cm": 159,
+    "weight_kg": 72,
+    "handedness": "right"
   },
   "opening_line": "I'm having this pain in my right hip and groin area.",
   "facts": [
@@ -271,6 +274,22 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -283,6 +302,11 @@
       "past_medical_history",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

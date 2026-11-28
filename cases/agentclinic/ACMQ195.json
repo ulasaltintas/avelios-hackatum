@@ -12,7 +12,10 @@
     "name": "Joanne",
     "age": "36 years",
     "gender": "female",
-    "occupation": "high school teacher"
+    "occupation": "high school teacher",
+    "height_cm": 175,
+    "weight_kg": 61,
+    "handedness": "right"
   },
   "opening_line": "I've noticed a lump on my neck.",
   "facts": [
@@ -179,6 +182,22 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -188,6 +207,11 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

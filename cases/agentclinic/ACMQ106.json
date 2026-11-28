@@ -12,7 +12,10 @@
     "name": "Newborn",
     "age": "4 days",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 177,
+    "weight_kg": 90,
+    "handedness": "right"
   },
   "opening_line": "I've got this rash all over my body.",
   "facts": [
@@ -148,6 +151,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -161,6 +172,11 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

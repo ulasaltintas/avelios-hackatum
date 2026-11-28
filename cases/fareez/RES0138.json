@@ -9,7 +9,10 @@
     "name": "Michael",
     "age": "63 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 166,
+    "weight_kg": 58,
+    "handedness": "right"
   },
   "opening_line": "I've just had difficulties with breathing for the past eight, nine months.",
   "facts": [
@@ -308,6 +311,22 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol inhaler as needed; tiotropium inhaler once daily; Amlodipine 5 mg daily (added: not covered in the source).",
+      "lay": "A blue inhaler for when I'm short of breath, and another one every morning. And Amlodipine for my blood pressure.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -316,6 +335,11 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Ayesha",
     "age": "30 years",
     "gender": "female",
-    "occupation": "Masters student"
+    "occupation": "Masters student",
+    "height_cm": 169,
+    "weight_kg": 80,
+    "handedness": "right"
   },
   "opening_line": "I've had this pain in my left knee for the last three or four months.",
   "facts": [
@@ -344,6 +347,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -354,6 +365,10 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

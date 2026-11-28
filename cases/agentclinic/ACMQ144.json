@@ -15,7 +15,10 @@
     "name": "Ethan",
     "age": "69 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 185,
+    "weight_kg": 89,
+    "handedness": "right"
   },
   "opening_line": "I've been having trouble staying awake in the evenings.",
   "facts": [
@@ -143,6 +146,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -155,6 +166,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

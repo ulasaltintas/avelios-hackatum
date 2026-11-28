@@ -39,7 +39,10 @@
     "name": "Zeynep",
     "age": "1 year",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 55,
+    "weight_kg": 5,
+    "handedness": "right"
   },
   "opening_line": "I'm bringing my one year old daughter in because she's had this fever, runny nose and cough.",
   "facts": [
@@ -147,11 +150,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "allergies": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

@@ -12,7 +12,10 @@
     "name": "Joanne",
     "age": "2 weeks",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 153,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I've been getting more yellow in my eyes and skin.",
   "facts": [
@@ -124,6 +127,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -134,6 +145,11 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

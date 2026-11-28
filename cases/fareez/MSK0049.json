@@ -13,7 +13,10 @@
     "name": "Ayesha",
     "age": "68 years",
     "gender": "female",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 160,
+    "weight_kg": 51,
+    "handedness": "right"
   },
   "opening_line": "I've been having some pain in my left knee for the past two months.",
   "facts": [
@@ -305,6 +308,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -313,6 +324,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

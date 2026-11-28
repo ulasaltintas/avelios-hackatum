@@ -13,7 +13,10 @@
     "name": "Noah",
     "age": "20 years",
     "gender": "male",
-    "occupation": "accountant"
+    "occupation": "accountant",
+    "height_cm": 173,
+    "weight_kg": 81,
+    "handedness": "right"
   },
   "opening_line": "Hello, how are you? I've just had some diarrhea for the last three days.",
   "facts": [
@@ -222,6 +225,14 @@
       "lay": "I still live with my parents.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -233,6 +244,10 @@
       "alcohol",
       "living"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

@@ -331,6 +331,18 @@ class PipelineTests(unittest.TestCase):
             {"category": "social history", "clinical": "x", "lay": "I'm pregnant again."}],
             "patient": {"name": "Oliver", "age": "30", "gender": "male", "occupation": "retired"}}))
 
+    def test_every_patient_has_the_same_fields_and_history_areas(self):
+        areas = ["presenting complaint", "past medical history", "medication", "allergies", "family history",
+                 "social history", "ideas, concerns, expectations"]
+        for cid, c in DATASET.items():
+            p = c["patient"]
+            for key in ("name", "age", "gender", "occupation", "height_cm", "weight_kg", "handedness"):
+                self.assertTrue(p.get(key), (cid, key))
+            self.assertTrue(16 <= p["weight_kg"] / (p["height_cm"] / 100) ** 2 <= 36, cid)  # a plausible BMI
+            for area in areas:
+                self.assertTrue(any(f["category"] == area for f in c["facts"]), (cid, area))
+        self.assertIn("kg (give it roughly", build_system_prompt(DATASET["RES0001"], PERSONAS["anxious"]))
+
     def test_tidy_fixes_extraction_slips(self):
         case = {"case_id": "Z2", "speaker": "parent or carer of the patient", "source_transcript": "data/none.txt",
                 "patient": {"name": "Vincent", "age": "newborn", "gender": "M", "occupation": "null"},

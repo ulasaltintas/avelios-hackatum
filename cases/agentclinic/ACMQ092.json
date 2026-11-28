@@ -12,7 +12,10 @@
     "name": "Tariq",
     "age": "55 years",
     "gender": "male",
-    "occupation": "bodybuilder"
+    "occupation": "bodybuilder",
+    "height_cm": 171,
+    "weight_kg": 62,
+    "handedness": "left"
   },
   "opening_line": "I've been having some weakness in my right arm.",
   "facts": [
@@ -223,6 +226,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -233,6 +244,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

@@ -11,7 +11,10 @@
     "name": "Chris",
     "age": "2 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 63,
+    "weight_kg": 7,
+    "handedness": "right"
   },
   "opening_line": "I'm a little bit worried about him because he had a temperature of 38.5.",
   "facts": [
@@ -224,10 +227,23 @@
       "clinical": "No known allergies.",
       "lay": "Oh, uh no allergies.",
       "source_quote": "Oh, uh no allergies."
+    },
+    {
+      "id": "other_social",
+      "category": "social history",
+      "clinical": "Non-smoker; drinks occasionally (added: not covered in the source).",
+      "lay": "I don't smoke, and I only drink now and then.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation",
+      "social"
+    ]
   }
 }

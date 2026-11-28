@@ -12,7 +12,10 @@
     "name": "Helen",
     "age": "80 years",
     "gender": "female",
-    "occupation": "retired teacher"
+    "occupation": "retired teacher",
+    "height_cm": 154,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough that started two days ago and it's been getting worse.",
   "facts": [
@@ -345,6 +348,14 @@
       "lay": "I live with my husband.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -353,6 +364,10 @@
     "history": [
       "living"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Hannah",
     "age": "28 years",
     "gender": "female",
-    "occupation": "construction worker"
+    "occupation": "construction worker",
+    "height_cm": 164,
+    "weight_kg": 55,
+    "handedness": "right"
   },
   "opening_line": "My shoulder has been really painful for the past week.",
   "facts": [
@@ -211,6 +214,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -221,6 +232,10 @@
       "family_history",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

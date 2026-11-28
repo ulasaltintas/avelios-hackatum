@@ -12,7 +12,10 @@
     "name": "Michael",
     "age": "74 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 165,
+    "weight_kg": 64,
+    "handedness": "right"
   },
   "opening_line": "I've been having severe abdominal pain.",
   "facts": [
@@ -159,6 +162,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily; Amlodipine 5 mg daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes. And Amlodipine for my blood pressure.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -171,6 +182,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

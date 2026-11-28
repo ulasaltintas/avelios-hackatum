@@ -9,7 +9,10 @@
     "name": "Lukas",
     "age": "35 years",
     "gender": "male",
-    "occupation": "mechanic"
+    "occupation": "mechanic",
+    "height_cm": 173,
+    "weight_kg": 68,
+    "handedness": "right"
   },
   "opening_line": "I've just been feeling kind of ill over the past two days.",
   "facts": [
@@ -252,6 +255,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -261,6 +272,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

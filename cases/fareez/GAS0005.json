@@ -12,7 +12,10 @@
     "name": "Tariq",
     "age": "6 years",
     "gender": "male",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 83,
+    "weight_kg": 12,
+    "handedness": "left"
   },
   "opening_line": "My son has been having a stomach ache.",
   "facts": [
@@ -281,11 +284,32 @@
       "clinical": "No family history of heart or lung problems.",
       "lay": "No, nothing diagnosed yet, no.",
       "source_quote": "Uh, we are getting the 10 year old tested for just uh, asthma."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "occupation": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

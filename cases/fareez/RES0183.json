@@ -31,7 +31,10 @@
     "name": "Gareth",
     "age": "5 years",
     "gender": "male",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 81,
+    "weight_kg": 10,
+    "handedness": "right"
   },
   "opening_line": "Hi there, I brought in my child because he's had this cough that sounds like a barking cough.",
   "facts": [
@@ -146,12 +149,24 @@
       "clinical": "Delivery was vaginal with no complications.",
       "lay": "It was vaginal and no, no no complications.",
       "source_quote": "It was vaginal and no, no no complications."
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

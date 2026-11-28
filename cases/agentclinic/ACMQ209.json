@@ -12,7 +12,10 @@
     "name": "Mei",
     "age": "60 years",
     "gender": "female",
-    "occupation": "chef"
+    "occupation": "chef",
+    "height_cm": 164,
+    "weight_kg": 77,
+    "handedness": "right"
   },
   "opening_line": "I've suddenly lost vision in my right eye.",
   "facts": [
@@ -165,6 +168,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -178,6 +189,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

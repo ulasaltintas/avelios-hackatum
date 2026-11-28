@@ -14,7 +14,10 @@
     "name": "Tracy",
     "age": "45",
     "gender": "female",
-    "occupation": "office worker"
+    "occupation": "office worker",
+    "height_cm": 164,
+    "weight_kg": 56,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling very breathless recently.",
   "facts": [
@@ -182,6 +185,22 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -192,6 +211,11 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

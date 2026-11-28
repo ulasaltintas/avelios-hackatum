@@ -14,7 +14,10 @@
     "name": "Lukas",
     "age": "55 years",
     "gender": "male",
-    "occupation": "software developer"
+    "occupation": "software developer",
+    "height_cm": 169,
+    "weight_kg": 75,
+    "handedness": "right"
   },
   "opening_line": "I've been acting a bit strange lately.",
   "facts": [
@@ -162,6 +165,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -174,6 +185,10 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

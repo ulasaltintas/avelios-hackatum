@@ -9,7 +9,10 @@
     "name": "Olivia",
     "age": "23 years",
     "gender": "female",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 160,
+    "weight_kg": 59,
+    "handedness": "right"
   },
   "opening_line": "I've had a stuffy nose and a runny nose for the past week.",
   "facts": [
@@ -316,6 +319,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -326,6 +337,10 @@
       "family_history",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

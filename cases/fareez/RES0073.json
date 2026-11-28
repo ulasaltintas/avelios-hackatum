@@ -9,7 +9,10 @@
     "name": "Rebecca",
     "age": "25 years",
     "gender": "female",
-    "occupation": "grocery store worker"
+    "occupation": "grocery store worker",
+    "height_cm": 160,
+    "weight_kg": 54,
+    "handedness": "left"
   },
   "opening_line": "I've been feeling some symptoms over the last week.",
   "facts": [
@@ -386,6 +389,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -396,6 +407,10 @@
       "family_history",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

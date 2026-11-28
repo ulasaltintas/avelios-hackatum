@@ -14,7 +14,10 @@
     "name": "Ben",
     "age": "21 years",
     "gender": "male",
-    "occupation": "college student"
+    "occupation": "college student",
+    "height_cm": 181,
+    "weight_kg": 77,
+    "handedness": "right"
   },
   "opening_line": "I've been getting shortness of breath for the last day.",
   "facts": [
@@ -257,6 +260,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -266,6 +277,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

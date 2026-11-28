@@ -24,7 +24,10 @@
     "name": "Lucy",
     "age": "3 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "nursery",
+    "height_cm": 65,
+    "weight_kg": 7,
+    "handedness": "right"
   },
   "opening_line": "Hi, I'm here with my daughter. We've noticed she's been having this pain just in her elbow.",
   "facts": [
@@ -221,6 +224,10 @@
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

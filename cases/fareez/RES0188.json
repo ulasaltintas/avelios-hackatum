@@ -9,7 +9,10 @@
     "name": "Gareth",
     "age": "1 year",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 59,
+    "weight_kg": 6,
+    "handedness": "right"
   },
   "opening_line": "Hi, I was just really worried about my son.",
   "facts": [
@@ -264,10 +267,50 @@
       "clinical": "Presence of environmental factors that could worsen symptoms.",
       "lay": "Uh, no nothing like that.",
       "source_quote": "Uh, no nothing like that."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_social",
+      "category": "social history",
+      "clinical": "No further social history of note (added: not covered in the source).",
+      "lay": "Nothing much else to say really.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation",
+      "past",
+      "social"
+    ]
   }
 }

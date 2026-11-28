@@ -14,7 +14,10 @@
     "name": "Arjun",
     "age": "71 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 180,
+    "weight_kg": 66,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really tired and unwell lately.",
   "facts": [
@@ -199,6 +202,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -210,6 +221,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

@@ -13,7 +13,10 @@
     "name": "James",
     "age": "6 months",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 173,
+    "weight_kg": 80,
+    "handedness": "right"
   },
   "opening_line": "Hi, yes, I just brought my son to the ER.",
   "facts": [
@@ -247,10 +250,41 @@
       "clinical": "No family history of cystic fibrosis.",
       "lay": "No, not that I know of.",
       "source_quote": "No, not that I know of."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_social",
+      "category": "social history",
+      "clinical": "No further social history of note (added: not covered in the source).",
+      "lay": "Nothing much else to say really.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation",
+      "social"
+    ]
   }
 }

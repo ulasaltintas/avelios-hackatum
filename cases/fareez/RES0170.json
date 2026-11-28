@@ -12,7 +12,10 @@
     "name": "Daniel",
     "age": "10 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 106,
+    "weight_kg": 18,
+    "handedness": "right"
   },
   "opening_line": "I'm bringing my son today because he's been coughing and wheezing.",
   "facts": [
@@ -176,11 +179,24 @@
       "clinical": "Has never tried puffers.",
       "lay": "No, he hasn't actually.",
       "source_quote": "No, he hasn't actually."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

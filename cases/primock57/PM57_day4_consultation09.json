@@ -12,7 +12,10 @@
     "name": "Daniel",
     "age": "26",
     "gender": "male",
-    "occupation": "office administrator"
+    "occupation": "office administrator",
+    "height_cm": 169,
+    "weight_kg": 73,
+    "handedness": "right"
   },
   "opening_line": "My chest has been feeling really tight.",
   "facts": [
@@ -185,6 +188,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -195,6 +206,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

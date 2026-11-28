@@ -12,7 +12,10 @@
     "name": "Newborn",
     "age": "2 weeks",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 174,
+    "weight_kg": 85,
+    "handedness": "right"
   },
   "opening_line": "He's been having some issues since he was born.",
   "facts": [
@@ -91,10 +94,41 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_social",
+      "category": "social history",
+      "clinical": "Non-smoker; drinks occasionally (added: not covered in the source).",
+      "lay": "I don't smoke, and I only drink now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation",
+      "past",
+      "social"
+    ]
   }
 }

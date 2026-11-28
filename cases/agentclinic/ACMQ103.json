@@ -12,7 +12,10 @@
     "name": "Natalie",
     "age": "8 years",
     "gender": "female",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 95,
+    "weight_kg": 16,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling unwell with a fever and a rash.",
   "facts": [
@@ -190,6 +193,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -203,6 +214,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

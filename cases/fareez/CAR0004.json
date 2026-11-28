@@ -9,7 +9,10 @@
     "name": "Thomas",
     "age": "25 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 180,
+    "weight_kg": 76,
+    "handedness": "right"
   },
   "opening_line": "I'm just having this really sharp pain in my chest and I'm scared.",
   "facts": [
@@ -297,6 +300,9 @@
   "generated": {
     "gender": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

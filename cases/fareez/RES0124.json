@@ -9,7 +9,10 @@
     "name": "Joanne",
     "age": "16 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "pharmacist",
+    "height_cm": 167,
+    "weight_kg": 62,
+    "handedness": "right"
   },
   "opening_line": "I've been getting these coughing fits lately.",
   "facts": [
@@ -313,12 +316,25 @@
       "clinical": "Coughing fits occur about four to five times in two months.",
       "lay": "I've had like maybe four or five of them in total.",
       "source_quote": "Uh, so they just started like two months ago, and I've had like maybe four or five of them in total."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

@@ -15,7 +15,10 @@
     "name": "Rachel",
     "age": "16 years",
     "gender": "female",
-    "occupation": "high school student"
+    "occupation": "high school student",
+    "height_cm": 158,
+    "weight_kg": 64,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really withdrawn lately.",
   "facts": [
@@ -169,6 +172,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -180,6 +191,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

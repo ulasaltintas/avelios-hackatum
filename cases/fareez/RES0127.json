@@ -11,7 +11,10 @@
     "name": "Fatima",
     "age": "29 years",
     "gender": "female",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 153,
+    "weight_kg": 44,
+    "handedness": "right"
   },
   "opening_line": "I've just been sneezing a lot and I have this runny nose.",
   "facts": [
@@ -213,6 +216,22 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -223,6 +242,11 @@
       "past_medical_history",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

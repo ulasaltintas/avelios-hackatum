@@ -12,7 +12,10 @@
     "name": "Daniel",
     "age": "56 years",
     "gender": "male",
-    "occupation": "former construction worker"
+    "occupation": "former construction worker",
+    "height_cm": 168,
+    "weight_kg": 58,
+    "handedness": "right"
   },
   "opening_line": "I've been having trouble breathing lately.",
   "facts": [
@@ -161,6 +164,22 @@
       "lay": "I've got my blue inhaler for when I'm puffed, and another one I take every morning.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -173,6 +192,11 @@
     ],
     "clinical_background": [
       "copd_inhalers"
+    ],
+    "profile": [
+      "allergies",
+      "body",
+      "past"
     ]
   }
 }

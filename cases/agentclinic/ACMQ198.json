@@ -15,7 +15,10 @@
     "name": "Laura",
     "age": "31 years",
     "gender": "female",
-    "occupation": "IT management"
+    "occupation": "IT management",
+    "height_cm": 162,
+    "weight_kg": 54,
+    "handedness": "right"
   },
   "opening_line": "I've been having some flank pain for a while now.",
   "facts": [
@@ -162,6 +165,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -172,6 +183,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

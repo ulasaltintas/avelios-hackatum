@@ -12,7 +12,10 @@
     "name": "Rachel",
     "age": "4 months",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 162,
+    "weight_kg": 72,
+    "handedness": "right"
   },
   "opening_line": "She's been crying a lot and won't eat.",
   "facts": [
@@ -204,6 +207,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -214,6 +225,11 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

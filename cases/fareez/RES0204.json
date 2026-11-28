@@ -9,7 +9,10 @@
     "name": "Nicole",
     "age": "40 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "mechanic",
+    "height_cm": 162,
+    "weight_kg": 62,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough for the past four or five days.",
   "facts": [
@@ -233,6 +236,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -245,6 +256,11 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

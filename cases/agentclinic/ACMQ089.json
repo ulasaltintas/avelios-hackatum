@@ -12,7 +12,10 @@
     "name": "Elif",
     "age": "15 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 143,
+    "weight_kg": 35,
+    "handedness": "right"
   },
   "opening_line": "She's been struggling in school lately.",
   "facts": [
@@ -140,11 +143,42 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_social",
+      "category": "social history",
+      "clinical": "No further social history of note (added: not covered in the source).",
+      "lay": "Nothing much else to say really.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation",
+      "past",
+      "social"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Sofia",
     "age": "75 years",
     "gender": "female",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 162,
+    "weight_kg": 51,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling very short of breath for the past two weeks.",
   "facts": [
@@ -296,6 +299,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -308,6 +319,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

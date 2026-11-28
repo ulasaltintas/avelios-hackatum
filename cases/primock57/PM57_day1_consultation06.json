@@ -14,7 +14,10 @@
     "name": "Oscar",
     "age": "73 years",
     "gender": "male",
-    "occupation": "lorry driver"
+    "occupation": "lorry driver",
+    "height_cm": 169,
+    "weight_kg": 86,
+    "handedness": "right"
   },
   "opening_line": "I've been quite short of breath lately.",
   "facts": [
@@ -192,6 +195,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Furosemide 40 mg each morning; ramipril; bisoprolol (added: not covered in the source).",
+      "lay": "A water tablet in the morning and a couple of heart tablets, ramipril and bisoprolol.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -204,6 +215,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

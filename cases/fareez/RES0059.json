@@ -9,7 +9,10 @@
     "name": "Ethan",
     "age": "36 years",
     "gender": "male",
-    "occupation": "electrician"
+    "occupation": "electrician",
+    "height_cm": 175,
+    "weight_kg": 65,
+    "handedness": "right"
   },
   "opening_line": "Oh, not too great I've had this cough the last few days.",
   "facts": [
@@ -332,6 +335,9 @@
   "generated": {
     "occupation": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

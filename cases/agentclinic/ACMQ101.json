@@ -12,7 +12,10 @@
     "name": "Hassan",
     "age": "26 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "graphic designer",
+    "height_cm": 190,
+    "weight_kg": 91,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really strange lately.",
   "facts": [
@@ -175,6 +178,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -187,6 +198,11 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

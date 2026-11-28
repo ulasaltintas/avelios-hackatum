@@ -12,7 +12,10 @@
     "name": "James",
     "age": "9 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 107,
+    "weight_kg": 18,
+    "handedness": "right"
   },
   "opening_line": "I've been having some trouble at school.",
   "facts": [
@@ -173,6 +176,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -184,6 +195,11 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

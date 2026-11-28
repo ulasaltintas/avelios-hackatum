@@ -11,7 +11,10 @@
     "name": "Freya",
     "age": "37 years",
     "gender": "female",
-    "occupation": "writer"
+    "occupation": "writer",
+    "height_cm": 155,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I just haven't been feeling very well over the past couple months.",
   "facts": [
@@ -310,6 +313,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -318,6 +329,10 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

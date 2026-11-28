@@ -12,7 +12,10 @@
     "name": "Nikos",
     "age": "5 years",
     "gender": "male",
-    "occupation": "kindergarten student"
+    "occupation": "kindergarten student",
+    "height_cm": 78,
+    "weight_kg": 9,
+    "handedness": "right"
   },
   "opening_line": "He's here for his well-child visit.",
   "facts": [
@@ -133,6 +136,9 @@
   "generated": {
     "name": true,
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

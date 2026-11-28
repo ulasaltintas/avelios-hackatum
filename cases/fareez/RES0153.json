@@ -9,7 +9,10 @@
     "name": "Andrew",
     "age": "21 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "university student",
+    "height_cm": 177,
+    "weight_kg": 90,
+    "handedness": "right"
   },
   "opening_line": "Hi, I've been having this sore throat for the last three or four days.",
   "facts": [
@@ -310,6 +313,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -321,6 +332,11 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

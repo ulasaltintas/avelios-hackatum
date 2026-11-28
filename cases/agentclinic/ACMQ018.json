@@ -12,7 +12,10 @@
     "name": "Zeynep",
     "age": "54 years",
     "gender": "female",
-    "occupation": "mechanic"
+    "occupation": "mechanic",
+    "height_cm": 169,
+    "weight_kg": 73,
+    "handedness": "right"
   },
   "opening_line": "I've got a painful ulcer on my leg.",
   "facts": [
@@ -226,6 +229,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily; Amlodipine 5 mg daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes. And Amlodipine for my blood pressure.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -239,6 +250,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

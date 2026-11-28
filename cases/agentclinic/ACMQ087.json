@@ -14,7 +14,10 @@
     "name": "Chloe",
     "age": "65 years",
     "gender": "female",
-    "occupation": "receptionist"
+    "occupation": "receptionist",
+    "height_cm": 176,
+    "weight_kg": 82,
+    "handedness": "left"
   },
   "opening_line": "I've come in for my annual check-up.",
   "facts": [
@@ -163,6 +166,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -174,6 +185,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

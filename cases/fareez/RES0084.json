@@ -14,7 +14,10 @@
     "name": "Faiha",
     "age": "43 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "accountant",
+    "height_cm": 187,
+    "weight_kg": 67,
+    "handedness": "right"
   },
   "opening_line": "I've been very concerned lately.",
   "facts": [
@@ -306,6 +309,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -314,6 +325,11 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

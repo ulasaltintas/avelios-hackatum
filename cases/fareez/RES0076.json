@@ -9,7 +9,10 @@
     "name": "Gareth",
     "age": "69 years",
     "gender": "male",
-    "occupation": "bus driver"
+    "occupation": "bus driver",
+    "height_cm": 164,
+    "weight_kg": 49,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough ongoing for a couple of months now, and recently I've started to notice some blood.",
   "facts": [
@@ -215,11 +218,23 @@
       "clinical": "Occasional alcohol use, one or two beers on weekends.",
       "lay": "Well I'll have one or two beers on the weekend.",
       "source_quote": "Well I'll have one or two beers on the weekend."
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

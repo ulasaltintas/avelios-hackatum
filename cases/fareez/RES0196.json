@@ -9,7 +9,10 @@
     "name": "Jasmine",
     "age": "8 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 99,
+    "weight_kg": 17,
+    "handedness": "right"
   },
   "opening_line": "My daughter has been having a lot of ear pain.",
   "facts": [
@@ -247,6 +250,10 @@
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

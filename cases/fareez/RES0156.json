@@ -9,7 +9,10 @@
     "name": "Olivia",
     "age": "7 years",
     "gender": "female",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 89,
+    "weight_kg": 13,
+    "handedness": "right"
   },
   "opening_line": "I'm bringing my daughter because she's had this cough for several months.",
   "facts": [
@@ -236,12 +239,24 @@
       "clinical": "No one smokes in the household.",
       "lay": "Um no, they don't.",
       "source_quote": "Um no, they don't."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

@@ -33,7 +33,10 @@
     "name": "Dave",
     "age": "5 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 84,
+    "weight_kg": 11,
+    "handedness": "right"
   },
   "opening_line": "Hi, my son Dave has his asthma has been really bad over the past few days.",
   "facts": [
@@ -229,6 +232,10 @@
   ],
   "generated": {
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

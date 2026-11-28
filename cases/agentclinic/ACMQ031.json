@@ -14,7 +14,10 @@
     "name": "Newborn",
     "age": "2 weeks",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 164,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "My baby is having trouble breathing.",
   "facts": [
@@ -81,11 +84,33 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_social",
+      "category": "social history",
+      "clinical": "Non-smoker; drinks occasionally (added: not covered in the source).",
+      "lay": "I don't smoke, and I only drink now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "gender": true,
     "allergies": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation",
+      "social"
+    ]
   }
 }

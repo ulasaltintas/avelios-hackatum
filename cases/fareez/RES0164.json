@@ -9,7 +9,10 @@
     "name": "Lukas",
     "age": "8 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 99,
+    "weight_kg": 18,
+    "handedness": "right"
   },
   "opening_line": "Hey, I'm the mom of the patient. He's a kid, he has had a cough and stuffy nose for the past three days.",
   "facts": [
@@ -243,10 +246,40 @@
       "clinical": "Patient's immunizations were completed later due to refugee status.",
       "lay": "He did get them a little bit later so we came from Syria as refugees.",
       "source_quote": "He did get them a little bit later so we came from Syria as refugees."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "past"
+    ]
   }
 }

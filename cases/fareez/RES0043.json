@@ -12,7 +12,10 @@
     "name": "Wei",
     "age": "7 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 96,
+    "weight_kg": 15,
+    "handedness": "right"
   },
   "opening_line": "He's been coughing and has a fever.",
   "facts": [
@@ -232,10 +235,32 @@
       "clinical": "No recent travel reported.",
       "lay": "No, he hasn't traveled anywhere recently.",
       "source_quote": "No."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

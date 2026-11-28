@@ -10,7 +10,10 @@
     "name": "Maria",
     "age": "35 years",
     "gender": "female",
-    "occupation": "graphic designer"
+    "occupation": "graphic designer",
+    "height_cm": 167,
+    "weight_kg": 63,
+    "handedness": "left"
   },
   "opening_line": "I've been seeing double for a month.",
   "facts": [
@@ -136,6 +139,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -146,6 +157,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

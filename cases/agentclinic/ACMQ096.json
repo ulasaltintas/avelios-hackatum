@@ -14,7 +14,10 @@
     "name": "Richard",
     "age": "23 years",
     "gender": "male",
-    "occupation": "college student"
+    "occupation": "college student",
+    "height_cm": 168,
+    "weight_kg": 69,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really restless lately.",
   "facts": [
@@ -194,6 +197,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -205,6 +216,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

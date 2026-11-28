@@ -15,7 +15,10 @@
     "name": "Gareth",
     "age": "30 years",
     "gender": "male",
-    "occupation": "warehouse worker"
+    "occupation": "warehouse worker",
+    "height_cm": 181,
+    "weight_kg": 86,
+    "handedness": "right"
   },
   "opening_line": "I've been having some chest pain and a cough.",
   "facts": [
@@ -171,6 +174,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -184,6 +195,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

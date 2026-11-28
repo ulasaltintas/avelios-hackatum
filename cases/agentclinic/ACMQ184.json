@@ -12,7 +12,10 @@
     "name": "Leah",
     "age": "32 years",
     "gender": "female",
-    "occupation": "construction worker"
+    "occupation": "construction worker",
+    "height_cm": 178,
+    "weight_kg": 86,
+    "handedness": "right"
   },
   "opening_line": "I've been having some sharp pain in my lower abdomen.",
   "facts": [
@@ -228,6 +231,14 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -241,6 +252,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

@@ -432,6 +432,148 @@ def fill_clinical(case, rng):
     return added
 
 
+# ---- body, occupation, medication: every patient gets the same fields, no empty values ----
+UNDERWEIGHT_DX = re.compile(r"tubercul|cancer|carcinoma|lymphoma|leuk|anorex|malabsor|crohn|hiv|hyperthyroid|"
+                            r"cachex|coeliac|celiac|myeloma", re.I)
+OVERWEIGHT_DX = re.compile(r"gout|sleep apno|type 2 diabet|knee osteoarth|osteoarthritis|heart failure|"
+                           r"hypertension|polycystic ovar|fatty liver|deep vein|gallstone|cholecyst|reflux", re.I)
+DESK = re.compile(r"desk|computer|office|from home|laptop|admin|accounts?", re.I)
+MANUAL = re.compile(r"lift|building|construction|warehouse|labour|labor|farm|lorry|truck|factory|carry", re.I)
+DESK_JOBS = ["office administrator", "accountant", "software developer", "graphic designer", "sales manager", "receptionist"]
+MANUAL_JOBS = ["construction worker", "warehouse worker", "electrician", "mechanic", "cleaner", "delivery driver"]
+STATED_JOB = re.compile(r"\bI(?:'m| am) an? ([a-z]+(?: [a-z]+)?)\b(?= at| in|[.,]|$)|\bI work as an? ([a-z]+(?: [a-z]+)?)", re.I)
+NOT_JOBS = {"bit", "little", "lot", "smoker", "non", "patient", "mother", "father", "mum", "dad", "student nurse"}
+
+
+def pick_any_occupation(case, rng):
+    """An occupation for every patient (fill_case's pick_occupation leaves out those whose facts talk about
+    work): the job stated in the facts, else one fitting the clues (desk / manual / retired / student)."""
+    age = _age_number(case["patient"].get("age"))
+    if age is not None and age < 16:
+        return "baby, at home" if age < 3 else "nursery" if age < 5 else "school pupil"
+    lay = " ".join(f["lay"] for f in case["facts"] if not f.get("generated"))
+    for m in STATED_JOB.finditer(lay):
+        job = (m.group(1) or m.group(2)).lower()
+        if job.split()[0] not in NOT_JOBS and not re.search(r"ing$|ed$", job.split()[-1]):
+            return job
+    if re.search(r"\bretired\b", lay, re.I) or (age and age >= 67):
+        return "retired"
+    if re.search(r"\b(university|college|student)\b", lay, re.I) and (age or 20) < 30:
+        return "university student"
+    if DESK.search(lay):
+        return rng.choice(DESK_JOBS)
+    if MANUAL.search(lay):
+        return rng.choice(MANUAL_JOBS)
+    return rng.choice(JOBS)
+
+
+def pick_body(case, rng):
+    """Height (cm), weight (kg) and handedness that fit gender, age and the condition."""
+    p = case["patient"]
+    age = _age_number(p.get("age")) or 40
+    female = str(p.get("gender", "")).startswith("f")
+    if age < 16:  # children: rough growth-chart values
+        height = round(50 + 6.0 * age + rng.uniform(-4, 4)) if age >= 1 else round(rng.uniform(50, 75))
+        bmi = rng.uniform(15, 19)
+    else:
+        height = round(rng.gauss(163 if female else 176, 6.5 if female else 7))
+        if age >= 70:
+            height -= rng.randint(2, 4)
+        height = max(145 if female else 155, min(185 if female else 200, height))
+        dx = str(case.get("diagnosis") or "")
+        lay = " ".join(f"{f['clinical']}" for f in case["facts"] if not f.get("generated"))
+        losing = re.search(r"weight loss|lost (some |a lot of )?weight|losing weight", lay, re.I) and \
+            not re.search(r"no (unintentional )?weight loss|denies weight loss", lay, re.I)
+        if UNDERWEIGHT_DX.search(dx) or losing:
+            bmi = rng.uniform(18.0, 21.5)
+        elif OVERWEIGHT_DX.search(dx):
+            bmi = rng.uniform(27.5, 34.0)
+        else:
+            bmi = rng.uniform(20.5, 29.0)
+    weight = round(bmi * (height / 100) ** 2) if age >= 1 else round(rng.uniform(3.5, 9.5), 1)
+    return {"height_cm": int(height), "weight_kg": weight,
+            "handedness": "left" if rng.random() < 0.1 else "right"}
+
+
+# Standard regular medicines for an ESTABLISHED long-term condition (diagnosis or past history).
+REGULAR_MEDS = [
+    (r"asthma", "Salbutamol (blue) reliever inhaler as needed; beclometasone (brown) preventer inhaler twice daily",
+     "I've got my blue inhaler, and a brown one I'm meant to take every day."),
+    (r"copd|chronic obstructive|emphysema|chronic bronchitis", "Salbutamol inhaler as needed; tiotropium inhaler once daily",
+     "A blue inhaler for when I'm short of breath, and another one every morning."),
+    (r"heart failure", "Furosemide 40 mg each morning; ramipril; bisoprolol",
+     "A water tablet in the morning and a couple of heart tablets, ramipril and bisoprolol."),
+    (r"type 1 diabet", "Insulin (basal-bolus)", "Insulin injections for my type 1 diabetes."),
+    (r"(?<!type 1 )diabet", "Metformin 500 mg twice daily", "Metformin, twice a day, for my diabetes."),
+    (r"hypertension|high blood pressure", "Amlodipine 5 mg daily", "Amlodipine for my blood pressure."),
+    (r"hypothyroid|underactive thyroid", "Levothyroxine 100 micrograms daily", "Levothyroxine for my thyroid."),
+    (r"epilep", "Levetiracetam 500 mg twice daily", "Levetiracetam, twice a day, for my epilepsy."),
+    (r"atrial fibrillation", "Apixaban 5 mg twice daily; bisoprolol", "A blood thinner, apixaban, and bisoprolol."),
+    (r"rheumatoid", "Methotrexate weekly with folic acid", "Methotrexate once a week, and folic acid."),
+    (r"gout", "Allopurinol 100 mg daily", "Allopurinol every day."),
+]
+ESTABLISHED = re.compile(r"exacerbation|flare|chronic|copd|heart failure|known|history of", re.I)
+
+
+def pick_medication(case):
+    """(clinical, lay) for a case with no medication information at all."""
+    dx = str(case.get("diagnosis") or "")
+    pmh = " ".join(f["clinical"] for f in case["facts"] if f["category"] == "past medical history"
+                   and not f.get("generated") and not re.match(r"\s*(no|denies|nil|none)\b", f["clinical"], re.I))
+    pmh = re.sub(r"diet-controlled[^.;,]*", "", pmh, flags=re.I)  # diet-controlled diabetes: no tablets
+    found, seen = [], set()
+    for pattern, clinical, lay in REGULAR_MEDS:
+        if (re.search(pattern, pmh, re.I) or (re.search(pattern, dx, re.I) and ESTABLISHED.search(dx))) \
+                and clinical not in seen and not (pattern.startswith("(?<!") and "type 1 diabet" in pmh.lower()):
+            seen.add(clinical)
+            found.append((clinical, lay))
+    if not found:
+        return "No regular medication", "No, I don't take anything regularly."
+    return "; ".join(c for c, _ in found), " And ".join(l for _, l in found)
+
+
+def fill_profile(case, rng):
+    """Same fields for every patient: occupation, height, weight, handedness, and a medication fact."""
+    p, done = case["patient"], []
+    if not p.get("occupation"):
+        p["occupation"] = pick_any_occupation(case, rng)
+        done.append("occupation")
+    if not all(p.get(k) for k in ("height_cm", "weight_kg", "handedness")):
+        p.update({k: v for k, v in pick_body(case, rng).items() if not p.get(k)})
+        done.append("body")
+    source = [f for f in case["facts"] if not f.get("generated")]
+    has_med = any(f["category"] == "medication" for f in case["facts"]) or any(
+        re.search(r"medic|tablet|pill|inhaler|prescri|\bmg\b|ibuprofen|paracetamol|antibiotic|insulin|"
+                  r"treated with|managed with|controlled with (?!diet)|\btak(es|ing)\b|\bon \w+(ine|ol|pril|sartan|statin|ide|one|in)\b",
+                  f"{f['clinical']} {f['lay']}", re.I) for f in source)
+    if not has_med:
+        clinical, lay = pick_medication(case)
+        case["facts"].append({"id": "regular_medication", "category": "medication",
+                              "clinical": f"{clinical} (added: not covered in the source).", "lay": lay,
+                              "importance": "supporting", "generated": True})
+        done.append("medication")
+    # Every history area gets its own fact. Where the case already talks about it elsewhere (a medicine in the
+    # presenting complaint, "no allergies" among the negatives), the added fact says "other", so it can't contradict.
+    others = {
+        "medication": ("other_medication", "No other regular medication besides any mentioned",
+                       "Nothing else regularly, apart from what I've said."),
+        "allergies": ("other_allergies", "No other known allergies besides any mentioned",
+                      "No other allergies that I know of."),
+        "past medical history": ("other_pmh", "No other significant past medical history",
+                                 "Nothing else major, no."),
+        "social history": ("other_social", "Non-smoker; drinks occasionally", "I don't smoke, and I only drink now and then."),
+    }
+    for category, (fid, clinical, lay) in others.items():
+        if not any(f["category"] == category for f in case["facts"]):
+            if category == "social history" and re.search(r"smok|alcohol|drink", _text(case)):
+                clinical, lay = "No further social history of note", "Nothing much else to say really."
+            case["facts"].append({"id": fid, "category": category,
+                                  "clinical": f"{clinical} (added: not covered in the source).", "lay": lay,
+                                  "importance": "supporting", "generated": True})
+            done.append(category.split()[0])
+    return done
+
+
 def fill_case(case, ages_by_dx=None):
     """Fill missing age / occupation / allergies in place. Returns the list of fields filled."""
     tidy(case)
@@ -489,6 +631,10 @@ def fill_case(case, ages_by_dx=None):
         generated["clinical_background"] = fill_clinical(case, random.Random(f"clinical:{case['case_id']}"))
         if generated["clinical_background"]:
             filled.append("clinical")
+    profile = fill_profile(case, random.Random(f"profile:{case['case_id']}"))
+    if profile:
+        generated["profile"] = sorted(set(generated.get("profile", []) + profile))
+        filled.append("profile")
     if not generated:
         case.pop("generated")
     return filled
@@ -498,7 +644,7 @@ def main():
     paths = sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
     cases = {p: json.loads(p.read_text()) for p in paths}
     ages_by_dx = known_ages_by_diagnosis(cases.values())
-    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0, "history": 0, "clinical": 0}
+    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0, "history": 0, "clinical": 0, "profile": 0}
     for path, case in cases.items():
         before = json.dumps(case, sort_keys=True)
         filled = fill_case(case, ages_by_dx)

@@ -14,7 +14,10 @@
     "name": "Mehmet",
     "age": "71 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 168,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I've been having this cough for around two years.",
   "facts": [
@@ -367,11 +370,23 @@
       "clinical": "Concern about the possibility of lung cancer due to symptoms and smoking history.",
       "lay": "I thought like you know what if it's a cancer?",
       "source_quote": "I thought like you know what if it's a cancer?"
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

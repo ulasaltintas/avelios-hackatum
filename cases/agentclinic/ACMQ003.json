@@ -10,7 +10,10 @@
     "name": "Arjun",
     "age": "8 months",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 179,
+    "weight_kg": 69,
+    "handedness": "right"
   },
   "opening_line": "He's been really fussy lately.",
   "facts": [
@@ -97,11 +100,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "allergies": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

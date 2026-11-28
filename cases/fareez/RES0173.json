@@ -9,7 +9,10 @@
     "name": "Grace",
     "age": "30 years",
     "gender": "female",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 158,
+    "weight_kg": 61,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really short of breath and have a fever and a cough.",
   "facts": [
@@ -316,6 +319,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -325,6 +336,10 @@
       "alcohol",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

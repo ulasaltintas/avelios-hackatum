@@ -60,6 +60,9 @@ def who_you_are(case: dict) -> tuple[str, str]:
     p = case["patient"]
     age = p.get("age_text") and f"{p['age_text']} old" or f"{p['age']}-year-old"
     who = ", ".join(x for x in (p["name"], f"{age} {p['gender']}", p.get("occupation")) if x)
+    if p.get("height_cm") and p.get("weight_kg"):  # known roughly, the way people know it ("about 80 kilos")
+        who += (f". About {p['height_cm']} cm tall and {round(p['weight_kg'])} kg (give it roughly if asked)"
+                f", {p.get('handedness', 'right')}-handed")
     speaker = str(case.get("speaker", "patient")).strip()
     if speaker.lower() == "patient":
         return "a patient", f"WHO YOU ARE\n{who}."

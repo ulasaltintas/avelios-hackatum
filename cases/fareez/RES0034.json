@@ -11,7 +11,10 @@
     "name": "Zeynep",
     "age": "2 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 59,
+    "weight_kg": 5,
+    "handedness": "left"
   },
   "opening_line": "I'm just calling about my daughter. She's been sick over the last few days.",
   "facts": [
@@ -364,10 +367,32 @@
       "clinical": "Last checkup was one month ago with no concerns.",
       "lay": "It was around one month ago and everything was fine then.",
       "source_quote": "So it was around one month ago and everything was fine then."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

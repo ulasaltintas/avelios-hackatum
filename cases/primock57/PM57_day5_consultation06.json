@@ -12,7 +12,10 @@
     "name": "Barbara",
     "age": "39 years",
     "gender": "female",
-    "occupation": "graphics designer"
+    "occupation": "graphics designer",
+    "height_cm": 172,
+    "weight_kg": 84,
+    "handedness": "right"
   },
   "opening_line": "I've just been having this serious diarrhoea and this really, giving me trouble.",
   "facts": [
@@ -192,6 +195,14 @@
       "lay": "I live on my own.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -203,6 +214,10 @@
       "alcohol",
       "living"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

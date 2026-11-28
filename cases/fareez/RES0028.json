@@ -11,7 +11,10 @@
     "name": "Helen",
     "age": "25 years",
     "gender": "female",
-    "occupation": "retail store manager"
+    "occupation": "retail store manager",
+    "height_cm": 163,
+    "weight_kg": 69,
+    "handedness": "right"
   },
   "opening_line": "My chest is really hurting.",
   "facts": [
@@ -276,6 +279,14 @@
       "lay": "I'm hoping there's something you can give me to help.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -285,6 +296,10 @@
       "past_medical_history",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

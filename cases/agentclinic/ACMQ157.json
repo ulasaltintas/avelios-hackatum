@@ -12,7 +12,10 @@
     "name": "Richard",
     "age": "27 years",
     "gender": "male",
-    "occupation": "computer programmer"
+    "occupation": "computer programmer",
+    "height_cm": 173,
+    "weight_kg": 70,
+    "handedness": "right"
   },
   "opening_line": "I've been having some chest pain since my accident.",
   "facts": [
@@ -182,6 +185,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -193,6 +204,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

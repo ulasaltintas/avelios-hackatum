@@ -11,7 +11,10 @@
     "name": "George",
     "age": "20 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 181,
+    "weight_kg": 68,
+    "handedness": "right"
   },
   "opening_line": "I just kind of came in to talk about my stuffy nose.",
   "facts": [
@@ -261,6 +264,22 @@
       "lay": "I wanted to see if I need any tests or anything.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -270,6 +289,11 @@
     "history": [
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "past"
+    ]
   }
 }

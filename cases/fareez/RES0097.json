@@ -12,7 +12,10 @@
     "name": "Thomas",
     "age": "11 years",
     "gender": "male",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 116,
+    "weight_kg": 22,
+    "handedness": "left"
   },
   "opening_line": "Hi, I'm the mom of the patient and I just wanted to talk to you about Thomas here. He's just been not feeling well.",
   "facts": [
@@ -292,6 +295,9 @@
   ],
   "generated": {
     "occupation": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

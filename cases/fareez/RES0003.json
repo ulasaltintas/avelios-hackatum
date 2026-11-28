@@ -11,7 +11,10 @@
     "name": "Joey",
     "age": "3 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "nursery",
+    "height_cm": 67,
+    "weight_kg": 8,
+    "handedness": "right"
   },
   "opening_line": "My son Joey has had a sore throat for the last couple of days.",
   "facts": [
@@ -287,9 +290,22 @@
       "clinical": "No history of febrile seizures.",
       "lay": "I haven't seen any like limb jerking or anything like that.",
       "source_quote": "I haven't seen any like limb jerking or anything like that."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

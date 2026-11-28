@@ -11,7 +11,10 @@
     "name": "Oliver",
     "age": "2 and a half months",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 172,
+    "weight_kg": 77,
+    "handedness": "right"
   },
   "opening_line": "My son is in the ER because he's had this cough, fever and seems like he's breathing too fast.",
   "facts": [
@@ -277,6 +280,10 @@
   ],
   "generated": {
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

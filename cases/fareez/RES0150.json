@@ -13,7 +13,10 @@
     "name": "Ahmed",
     "age": "1 year",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 56,
+    "weight_kg": 5,
+    "handedness": "right"
   },
   "opening_line": "Hi, my son has just been sick over the past couple of days.",
   "facts": [
@@ -296,11 +299,33 @@
       "clinical": "No family history of bleeding or clotting disorders or cancers.",
       "lay": "Um no.",
       "source_quote": "Um no."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

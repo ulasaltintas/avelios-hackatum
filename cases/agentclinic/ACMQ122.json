@@ -12,7 +12,10 @@
     "name": "Ryan",
     "age": "19 years",
     "gender": "male",
-    "occupation": "full-time college student"
+    "occupation": "full-time college student",
+    "height_cm": 177,
+    "weight_kg": 86,
+    "handedness": "right"
   },
   "opening_line": "I've noticed some lighter patches on my skin.",
   "facts": [
@@ -152,6 +155,14 @@
       "lay": "Mostly I'd like to hear it's nothing serious.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -161,6 +172,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

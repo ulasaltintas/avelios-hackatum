@@ -17,7 +17,10 @@
     "name": "Peter",
     "age": "35 years",
     "gender": "male",
-    "occupation": "lawyer"
+    "occupation": "lawyer",
+    "height_cm": 177,
+    "weight_kg": 88,
+    "handedness": "right"
   },
   "opening_line": "I'm doing OK, I guess.",
   "facts": [
@@ -153,6 +156,14 @@
       "lay": "I'd just like to know what's causing it.",
       "importance": "supporting",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -164,6 +175,10 @@
       "living",
       "ice"
     ],
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

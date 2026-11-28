@@ -12,7 +12,10 @@
     "name": "Natalie",
     "age": "39 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "pharmacist",
+    "height_cm": 159,
+    "weight_kg": 72,
+    "handedness": "left"
   },
   "opening_line": "I've just been getting soreness in my throat for the past four days.",
   "facts": [
@@ -357,6 +360,10 @@
     "age": true,
     "gender": true,
     "name": true,
-    "clinical_background": []
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }
