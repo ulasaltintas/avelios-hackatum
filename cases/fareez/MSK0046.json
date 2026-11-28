@@ -11,7 +11,10 @@
     "name": "Claire",
     "age": "41 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "accountant",
+    "height_cm": 158,
+    "weight_kg": 55,
+    "handedness": "right"
   },
   "opening_line": "My left hand has been hurting for the past two days.",
   "facts": [
@@ -161,11 +164,71 @@
       "clinical": "Pain experienced during ulnar deviation of the wrist.",
       "lay": "Yes, that is very painful.",
       "source_quote": "P: Yes, that is very painful."
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "Nothing really, I'm usually fine.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "I don't, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "past_medical_history",
+      "smoking",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

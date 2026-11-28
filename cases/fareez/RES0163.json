@@ -11,7 +11,10 @@
     "name": "George",
     "age": "20 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 181,
+    "weight_kg": 68,
+    "handedness": "right"
   },
   "opening_line": "I just kind of came in to talk about my stuffy nose.",
   "facts": [
@@ -245,11 +248,52 @@
       "clinical": "Feels safe in home environment.",
       "lay": "Oh yeah, it's great.",
       "source_quote": "Oh yeah, it's great."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_pmh",
+      "category": "past medical history",
+      "clinical": "No other significant past medical history (added: not covered in the source).",
+      "lay": "Nothing else major, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "past"
+    ]
   }
 }

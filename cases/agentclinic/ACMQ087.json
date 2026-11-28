@@ -14,7 +14,10 @@
     "name": "Chloe",
     "age": "65 years",
     "gender": "female",
-    "occupation": "receptionist"
+    "occupation": "receptionist",
+    "height_cm": 176,
+    "weight_kg": 82,
+    "handedness": "left"
   },
   "opening_line": "I've come in for my annual check-up.",
   "facts": [
@@ -131,11 +134,61 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and children (default: not covered in the source).",
+      "lay": "I live with my partner and the kids.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Metformin 500 mg twice daily (added: not covered in the source).",
+      "lay": "Metformin, twice a day, for my diabetes.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "occupation": true,
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

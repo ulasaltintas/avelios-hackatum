@@ -4,7 +4,7 @@
   "reviewed": false,
   "source": "ACMQ189 (auto-extracted with gpt-4o-mini)",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "mother of the patient",
   "diagnosis": "Hair tourniquet syndrome",
   "diagnosis_source": "stated",
   "specialty": "psychiatry",
@@ -12,7 +12,10 @@
     "name": "Priya",
     "age": "4 months",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 60,
+    "weight_kg": 5.2,
+    "handedness": "not yet clear"
   },
   "opening_line": "She's been crying non-stop for the last five hours.",
   "facts": [
@@ -127,10 +130,96 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "Born at term without complications; otherwise healthy (default: not covered in the source).",
+      "lay": "She was born on time, no problems, and she's been healthy really.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "She lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, she doesn't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "allergies": true
+    "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "pmh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "living_situation",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Leah",
+    "relation": "mother",
+    "gender": "female",
+    "age": 27,
+    "occupation": "software developer"
   }
 }

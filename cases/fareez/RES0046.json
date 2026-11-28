@@ -11,7 +11,10 @@
     "name": "Richard",
     "age": "32 years",
     "gender": "male",
-    "occupation": "chef"
+    "occupation": "chef",
+    "height_cm": 179,
+    "weight_kg": 89,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough that started four days ago.",
   "facts": [
@@ -411,6 +414,10 @@
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

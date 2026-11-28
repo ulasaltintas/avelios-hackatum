@@ -12,7 +12,10 @@
     "name": "Barbara",
     "age": "39 years",
     "gender": "female",
-    "occupation": "graphics designer"
+    "occupation": "graphics designer",
+    "height_cm": 172,
+    "weight_kg": 84,
+    "handedness": "right"
   },
   "opening_line": "I've just been having this serious diarrhoea and this really, giving me trouble.",
   "facts": [
@@ -152,9 +155,69 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not really, my family's been fairly healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "Nothing really, I'm usually fine.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "I don't, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Just the odd drink at the weekend.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "past_medical_history",
+      "smoking",
+      "alcohol",
+      "living"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

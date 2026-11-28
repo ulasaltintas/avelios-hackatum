@@ -12,7 +12,10 @@
     "name": "James",
     "age": "66 years",
     "gender": "male",
-    "occupation": "shop assistant"
+    "occupation": "shop assistant",
+    "height_cm": 183,
+    "weight_kg": 72,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really tired lately.",
   "facts": [
@@ -159,11 +162,61 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol inhaler as needed; tiotropium inhaler once daily (added: not covered in the source).",
+      "lay": "A blue inhaler for when I'm short of breath, and another one every morning.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "occupation": true,
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

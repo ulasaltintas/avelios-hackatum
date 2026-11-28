@@ -11,7 +11,10 @@
     "name": "Charlotte",
     "age": "30 years",
     "gender": "female",
-    "occupation": "undergraduate student"
+    "occupation": "undergraduate student",
+    "height_cm": 158,
+    "weight_kg": 67,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough for about two weeks.",
   "facts": [
@@ -182,10 +185,60 @@
       "clinical": "No family history of lung conditions reported.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "Nothing really, I'm usually fine.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "past_medical_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

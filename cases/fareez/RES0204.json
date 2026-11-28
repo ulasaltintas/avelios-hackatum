@@ -9,7 +9,10 @@
     "name": "Nicole",
     "age": "40 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "mechanic",
+    "height_cm": 162,
+    "weight_kg": 62,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough for the past four or five days.",
   "facts": [
@@ -201,12 +204,63 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "Nothing really, I'm usually fine.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "allergies": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "past_medical_history",
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

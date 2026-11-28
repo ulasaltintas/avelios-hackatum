@@ -12,7 +12,10 @@
     "name": "Ethan",
     "age": "59 years",
     "gender": "male",
-    "occupation": "sales manager"
+    "occupation": "sales manager",
+    "height_cm": 173,
+    "weight_kg": 65,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling like the room is spinning.",
   "facts": [
@@ -178,11 +181,79 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, never smoked.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "occupation": true,
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "smoking",
+      "alcohol",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

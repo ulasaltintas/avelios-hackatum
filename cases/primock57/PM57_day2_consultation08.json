@@ -12,7 +12,10 @@
     "name": "Sarah",
     "age": "31 years",
     "gender": "female",
-    "occupation": "nurse"
+    "occupation": "nurse",
+    "height_cm": 161,
+    "weight_kg": 71,
+    "handedness": "right"
   },
   "opening_line": "I've really not been feeling so well at all recently.",
   "facts": [
@@ -162,9 +165,68 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, never smoked.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "smoking",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

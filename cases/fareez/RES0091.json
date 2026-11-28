@@ -9,7 +9,10 @@
     "name": "Fatima",
     "age": "25 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "sales manager",
+    "height_cm": 166,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I've had this runny nose for the past week and a half.",
   "facts": [
@@ -243,11 +246,62 @@
       "clinical": "Occasional alcohol use reported.",
       "lay": "Once in a while I'll have like a glass of wine every week.",
       "source_quote": "Once in a while I'll have like a glass of wine every week."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication",
+      "occupation"
+    ]
   }
 }

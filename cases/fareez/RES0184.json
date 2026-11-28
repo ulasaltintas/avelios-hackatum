@@ -13,7 +13,10 @@
     "name": "Richard",
     "age": "22 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 176,
+    "weight_kg": 64,
+    "handedness": "right"
   },
   "opening_line": "I've had this runny nose for the past five days.",
   "facts": [
@@ -296,11 +299,43 @@
       "clinical": "Family history of colon cancer",
       "lay": "I think like colon cancer runs in the family.",
       "source_quote": "How about any cancers? P: I think like colon cancer runs in the family."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

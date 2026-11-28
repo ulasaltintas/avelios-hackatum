@@ -2,14 +2,17 @@
   "case_id": "RES0133",
   "source_transcript": "data/fareez/transcripts/RES0133.txt",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "father of the patient",
   "diagnosis": "viral laryngitis",
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Elif",
     "age": "12 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 147,
+    "weight_kg": 38.7,
+    "handedness": "right"
   },
   "opening_line": "Hi, I'm here because I had this cough for a couple days and now my voice still hasn't recovered.",
   "facts": [
@@ -250,10 +253,60 @@
       "clinical": "Current school grade.",
       "lay": "I'm in grade 7 now.",
       "source_quote": "I'm in grade 7 or, yeah grade 7 now."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, she doesn't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "gender": true,
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "George",
+    "relation": "father",
+    "gender": "male",
+    "age": 50,
+    "occupation": "pharmacist"
   }
 }

@@ -21,7 +21,10 @@
     "name": "Olivia",
     "age": "58 years",
     "gender": "female",
-    "occupation": "graphic designer"
+    "occupation": "graphic designer",
+    "height_cm": 162,
+    "weight_kg": 76,
+    "handedness": "right"
   },
   "opening_line": "I haven't been feeling very well over the past two days.",
   "facts": [
@@ -248,11 +251,52 @@
       "clinical": "No family history of bleeding disorders.",
       "lay": "A bleeding disorder, no.",
       "source_quote": "Um, yeah so, there is um, like lung cancer, there's asthma, there's uh, COPD."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

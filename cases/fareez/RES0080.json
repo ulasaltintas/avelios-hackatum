@@ -11,7 +11,10 @@
     "name": "Ivan",
     "age": "67 years",
     "gender": "male",
-    "occupation": "retired mechanic"
+    "occupation": "retired mechanic",
+    "height_cm": 183,
+    "weight_kg": 83,
+    "handedness": "right"
   },
   "opening_line": "I'm just feeling worse with my COPD.",
   "facts": [
@@ -350,11 +353,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol inhaler as needed; tiotropium inhaler once daily (added: not covered in the source).",
+      "lay": "A blue inhaler for when I'm short of breath, and another one every morning.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "allergies": true,
-    "name": true
+    "name": true,
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

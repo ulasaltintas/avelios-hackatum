@@ -2,14 +2,17 @@
   "case_id": "RES0082",
   "source_transcript": "data/fareez/transcripts/RES0082.txt",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "father of the patient",
   "diagnosis": "common cold",
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Samuel",
     "age": "14 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 155,
+    "weight_kg": 40.2,
+    "handedness": "right"
   },
   "opening_line": "I've been having nasal congestion and sneezing a lot.",
   "facts": [
@@ -243,10 +246,78 @@
       "clinical": "Worsening of symptoms since onset.",
       "lay": "They've gotten worse since it's started.",
       "source_quote": "They've gotten worse since it's started."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "Born at term without complications; otherwise healthy (default: not covered in the source).",
+      "lay": "He was born on time, no problems, and he's been healthy really.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "gender": true,
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "pmh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Patrick",
+    "relation": "father",
+    "gender": "male",
+    "age": 47,
+    "occupation": "accountant"
   }
 }

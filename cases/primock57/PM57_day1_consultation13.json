@@ -14,7 +14,10 @@
     "name": "Adriana",
     "age": "26 years",
     "gender": "female",
-    "occupation": "IT worker"
+    "occupation": "IT worker",
+    "height_cm": 154,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "Well, I have this like really crazy headache that's been going on for a few days.",
   "facts": [
@@ -167,9 +170,50 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "No, I've always been pretty healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and children (default: not covered in the source).",
+      "lay": "I live with my partner and the kids.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "past_medical_history",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

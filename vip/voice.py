@@ -73,7 +73,7 @@ def pick_voice(case: dict, persona: dict) -> str:
 
 
 def describe_voice(case: dict) -> str:
-    age = 35 if _speaker_is_carer(case) else (case["patient"].get("age") or 40)  # a carer is an adult
+    age = ((case.get("carer") or {}).get("age") or 35) if _speaker_is_carer(case) else (case["patient"].get("age") or 40)
     if age < 18:
         sound = "a teenager: young, quick, a little unsure of themselves"
     elif age < 30:

@@ -9,7 +9,10 @@
     "name": "Susan",
     "age": "7 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 115,
+    "weight_kg": 22.1,
+    "handedness": "right"
   },
   "opening_line": "I brought my 7 year old daughter here because she's been coughing a lot over the past two weeks.",
   "facts": [
@@ -222,9 +225,68 @@
       "clinical": "House has been recently renovated.",
       "lay": "The place is just renovated so nothing like that.",
       "source_quote": "the place is just renovated so nothing like that."
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "immunisations",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Mei",
+    "relation": "mother",
+    "gender": "female",
+    "age": 31,
+    "occupation": "mechanic"
   }
 }

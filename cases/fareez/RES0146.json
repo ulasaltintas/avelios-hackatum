@@ -11,7 +11,10 @@
     "name": "Mateo",
     "age": "64 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "bus driver",
+    "height_cm": 172,
+    "weight_kg": 81,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling really sore all over and have a bad headache.",
   "facts": [
@@ -266,11 +269,35 @@
       "clinical": "Father had a heart attack in his 70s.",
       "lay": "My dad had a heart attack when he was in his 70s.",
       "source_quote": "I know my dad had you had a heart attack when he was in his 70s."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

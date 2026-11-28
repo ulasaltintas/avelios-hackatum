@@ -12,7 +12,10 @@
     "name": "Nikos",
     "age": "5 years",
     "gender": "male",
-    "occupation": "kindergarten student"
+    "occupation": "kindergarten student",
+    "height_cm": 99,
+    "weight_kg": 15.0,
+    "handedness": "right"
   },
   "opening_line": "He's here for his well-child visit.",
   "facts": [
@@ -128,10 +131,51 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "He's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "allergies": true
+    "allergies": true,
+    "carer": true,
+    "history": [
+      "school",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Claire",
+    "relation": "mother",
+    "gender": "female",
+    "age": 33,
+    "occupation": "sales manager"
   }
 }

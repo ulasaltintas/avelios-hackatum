@@ -9,7 +9,10 @@
     "name": "Natalie",
     "age": "38 years",
     "gender": "female",
-    "occupation": "warehouse worker"
+    "occupation": "warehouse worker",
+    "height_cm": 159,
+    "weight_kg": 71,
+    "handedness": "left"
   },
   "opening_line": "I've had this pain in my knee.",
   "facts": [
@@ -264,6 +267,14 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
@@ -271,6 +282,13 @@
     "occupation": true,
     "allergies": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

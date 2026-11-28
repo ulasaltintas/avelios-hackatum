@@ -9,7 +9,10 @@
     "name": "Marco",
     "age": "66 years",
     "gender": "male",
-    "occupation": "cashier"
+    "occupation": "cashier",
+    "height_cm": 179,
+    "weight_kg": 100,
+    "handedness": "right"
   },
   "opening_line": "I've just been feeling breathless and it's getting worse.",
   "facts": [
@@ -271,10 +274,42 @@
       "clinical": "Father died of a heart attack at age 60.",
       "lay": "My father died of a heart attack when he was 60.",
       "source_quote": "Um, my father died of a heart attack when he was 60."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

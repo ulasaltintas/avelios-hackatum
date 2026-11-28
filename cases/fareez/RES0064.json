@@ -9,7 +9,10 @@
     "name": "David",
     "age": "3 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "nursery",
+    "height_cm": 87,
+    "weight_kg": 11.7,
+    "handedness": "not yet clear"
   },
   "opening_line": "My child has been having a sore throat and chills yesterday as well.",
   "facts": [
@@ -306,10 +309,69 @@
       "clinical": "Tylenol helped with headache but not sore throat.",
       "lay": "It helped with this headache, but it didn't really help with his sore throat.",
       "source_quote": "It helped with this headache, but it didn't really help with his sore throat."
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "Born at term without complications; otherwise healthy (default: not covered in the source).",
+      "lay": "He was born on time, no problems, and he's been healthy really.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "pmh_none_known",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Sofia",
+    "relation": "mother",
+    "gender": "female",
+    "age": 36,
+    "occupation": "hairdresser"
   }
 }

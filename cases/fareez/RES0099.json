@@ -15,7 +15,10 @@
     "name": "Wei",
     "age": "31 years",
     "gender": "male",
-    "occupation": "teacher"
+    "occupation": "teacher",
+    "height_cm": 169,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I've been having symptoms for the last two days.",
   "facts": [
@@ -263,11 +266,52 @@
       "clinical": "Patient does not smoke cigarettes or marijuana.",
       "lay": "No, I've never smoked.",
       "source_quote": "No, I've never smoked."
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

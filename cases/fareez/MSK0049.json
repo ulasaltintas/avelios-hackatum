@@ -13,7 +13,10 @@
     "name": "Ayesha",
     "age": "68 years",
     "gender": "female",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 160,
+    "weight_kg": 51,
+    "handedness": "right"
   },
   "opening_line": "I've been having some pain in my left knee for the past two months.",
   "facts": [
@@ -289,10 +292,42 @@
       "clinical": "Diabetes runs in the family.",
       "lay": "I know diabetes runs in the family.",
       "source_quote": "I know diabetes runs in the family."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

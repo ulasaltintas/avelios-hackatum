@@ -12,7 +12,10 @@
     "name": "Aisha",
     "age": "43 years",
     "gender": "female",
-    "occupation": "software developer"
+    "occupation": "software developer",
+    "height_cm": 151,
+    "weight_kg": 54,
+    "handedness": "right"
   },
   "opening_line": "She's been having severe chest pain.",
   "facts": [
@@ -157,11 +160,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "occupation": true,
-    "allergies": true
+    "allergies": true,
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

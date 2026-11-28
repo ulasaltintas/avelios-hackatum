@@ -12,7 +12,10 @@
     "name": "Ethan",
     "age": "33 years",
     "gender": "male",
-    "occupation": "engineer"
+    "occupation": "engineer",
+    "height_cm": 173,
+    "weight_kg": 74,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling wheezy and short of breath recently.",
   "facts": [
@@ -153,10 +156,60 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not really, my family's been fairly healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "I don't, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "smoking",
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

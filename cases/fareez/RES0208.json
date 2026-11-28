@@ -9,7 +9,10 @@
     "name": "Robert",
     "age": "62 years",
     "gender": "male",
-    "occupation": "financial advisor"
+    "occupation": "financial advisor",
+    "height_cm": 172,
+    "weight_kg": 68,
+    "handedness": "right"
   },
   "opening_line": "I've just been feeling really short of breath and really rundown.",
   "facts": [
@@ -250,10 +253,33 @@
       "clinical": "Occasional alcohol use on weekends.",
       "lay": "I usually have a whiskey or two on the weekends.",
       "source_quote": "I usually have a whiskey or two on the weekends."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

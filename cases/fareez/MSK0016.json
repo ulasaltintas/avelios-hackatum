@@ -9,7 +9,10 @@
     "name": "Nicole",
     "age": "35 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "shop assistant",
+    "height_cm": 173,
+    "weight_kg": 74,
+    "handedness": "right"
   },
   "opening_line": "I've been having this numbness and tingling in my left hand.",
   "facts": [
@@ -397,10 +400,24 @@
       "clinical": "Positive Tinel's and Phalen's signs indicating carpal tunnel syndrome.",
       "lay": "I do, yeah.",
       "source_quote": "I do, yeah."
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

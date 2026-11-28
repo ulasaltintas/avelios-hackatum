@@ -11,7 +11,10 @@
     "name": "Freya",
     "age": "37 years",
     "gender": "female",
-    "occupation": "writer"
+    "occupation": "writer",
+    "height_cm": 155,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I just haven't been feeling very well over the past couple months.",
   "facts": [
@@ -294,10 +297,42 @@
       "clinical": "Uncle had prostate cancer.",
       "lay": "My uncle had prostate cancer.",
       "source_quote": "Uhm, prostate cancer. My uncle had it."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

@@ -12,7 +12,10 @@
     "name": "Samuel",
     "age": "2 and a half years",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 81,
+    "weight_kg": 10.1,
+    "handedness": "not yet clear"
   },
   "opening_line": "He's just had a cough for the last couple of days.",
   "facts": [
@@ -225,9 +228,59 @@
       "clinical": "No one at home smokes.",
       "lay": "No, no.",
       "source_quote": "No, no."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Megan",
+    "relation": "mother",
+    "gender": "female",
+    "age": 36,
+    "occupation": "bus driver"
   }
 }

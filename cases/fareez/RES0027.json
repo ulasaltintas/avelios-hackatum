@@ -9,7 +9,10 @@
     "name": "Lucy",
     "age": "27 years",
     "gender": "female",
-    "occupation": "marketing"
+    "occupation": "marketing",
+    "height_cm": 156,
+    "weight_kg": 66,
+    "handedness": "right"
   },
   "opening_line": "I've been coughing for the past three days and it I can't seem to stop.",
   "facts": [
@@ -306,10 +309,33 @@
       "clinical": "No family history of cancer.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

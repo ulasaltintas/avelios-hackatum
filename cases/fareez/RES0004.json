@@ -5,14 +5,17 @@
     "recent_kissing",
     "school_status"
   ],
-  "speaker": "patient",
+  "speaker": "mother of the patient",
   "diagnosis": "mononucleosis",
   "diagnosis_source": "inferred",
   "patient": {
     "name": "Scott",
     "age": "15",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 162,
+    "weight_kg": 48.1,
+    "handedness": "right"
   },
   "opening_line": "I've had a sore throat now for a couple of weeks and it's just not going away.",
   "facts": [
@@ -316,6 +319,40 @@
       "clinical": "In an exclusive relationship with girlfriend.",
       "lay": "I think so yeah.",
       "source_quote": "I I think so yeah."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Helen",
+    "relation": "mother",
+    "gender": "female",
+    "age": 49,
+    "occupation": "shop assistant"
+  }
 }

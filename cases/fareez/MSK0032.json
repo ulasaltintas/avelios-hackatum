@@ -24,7 +24,10 @@
     "name": "Lucy",
     "age": "3 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "nursery",
+    "height_cm": 86,
+    "weight_kg": 12.6,
+    "handedness": "not yet clear"
   },
   "opening_line": "Hi, I'm here with my daughter. We've noticed she's been having this pain just in her elbow.",
   "facts": [
@@ -216,10 +219,42 @@
       "clinical": "Pain present on palpation of the elbow.",
       "lay": "If I try to, I think that does cause her some pain.",
       "source_quote": "P: Um, she doesn't really let me, but if I try to, I think that does cause her some pain."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Kate",
+    "relation": "mother",
+    "gender": "female",
+    "age": 35,
+    "occupation": "receptionist"
   }
 }

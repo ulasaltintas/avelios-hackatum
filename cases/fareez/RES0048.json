@@ -16,7 +16,10 @@
     "name": "Daniel",
     "age": "28 years",
     "gender": "male",
-    "occupation": "receptionist"
+    "occupation": "receptionist",
+    "height_cm": 182,
+    "weight_kg": 75,
+    "handedness": "right"
   },
   "opening_line": "I've been having this cough that's getting worse.",
   "facts": [
@@ -243,11 +246,61 @@
       "clinical": "No recent travel reported.",
       "lay": "No, uh we've been in Canada, Ontario, haven't left to go anywhere.",
       "source_quote": "P: No, uh we've been in Canada, Ontario, haven't left to go anywhere."
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, never smoked.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "smoking",
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

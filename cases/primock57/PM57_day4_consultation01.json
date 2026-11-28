@@ -12,7 +12,10 @@
     "name": "Joe",
     "age": "54",
     "gender": "male",
-    "occupation": "hairdresser"
+    "occupation": "hairdresser",
+    "height_cm": 169,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I'm experiencing discomfort in my chest.",
   "facts": [
@@ -177,10 +180,62 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Just the odd drink at the weekend.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "smoker",
+      "category": "social history",
+      "clinical": "Smokes about 15 cigarettes a day (added: not covered in the source).",
+      "lay": "Yeah, about fifteen a day. I know, I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "fh_mi",
+      "category": "family history",
+      "clinical": "Father had a heart attack in his fifties (added: not covered in the source).",
+      "lay": "My dad had a heart attack, in his fifties I think.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "occupation": true,
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [
+      "smoker",
+      "fh_mi"
+    ],
+    "profile": [
+      "body"
+    ]
   }
 }

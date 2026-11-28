@@ -12,7 +12,10 @@
     "name": "Thomas",
     "age": "11 years",
     "gender": "male",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 138,
+    "weight_kg": 30.8,
+    "handedness": "left"
   },
   "opening_line": "Hi, I'm the mom of the patient and I just wanted to talk to you about Thomas here. He's just been not feeling well.",
   "facts": [
@@ -288,9 +291,32 @@
       "clinical": "Concern about high fever and potential need for hospitalization.",
       "lay": "I'm just worried about him, uhm about his fever specifically, it's been high.",
       "source_quote": "I'm just worried about him, uhm about his fever specifically, it's been high."
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "He's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "occupation": true
+    "occupation": true,
+    "carer": true,
+    "history": [
+      "school"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Claire",
+    "relation": "mother",
+    "gender": "female",
+    "age": 34,
+    "occupation": "cleaner"
   }
 }

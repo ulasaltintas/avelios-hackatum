@@ -9,7 +9,10 @@
     "name": "Rachel",
     "age": "24 years",
     "gender": "female",
-    "occupation": "grad student"
+    "occupation": "grad student",
+    "height_cm": 151,
+    "weight_kg": 43,
+    "handedness": "right"
   },
   "opening_line": "I've had some numbness in my right hand that doesn't seem to be going away.",
   "facts": [
@@ -334,10 +337,33 @@
       "clinical": "Positive Phalen's test indicating nerve irritation.",
       "lay": "I guess a little bit of tingling.",
       "source_quote": "Uh I guess a little bit of tingling."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

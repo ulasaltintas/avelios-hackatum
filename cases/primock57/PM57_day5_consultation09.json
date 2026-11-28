@@ -14,7 +14,10 @@
     "name": "Matt",
     "age": "34 years",
     "gender": "male",
-    "occupation": "health technology worker"
+    "occupation": "health technology worker",
+    "height_cm": 174,
+    "weight_kg": 81,
+    "handedness": "left"
   },
   "opening_line": "I've been feeling really tired and achy all over.",
   "facts": [
@@ -142,9 +145,68 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "I don't, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "Salbutamol (blue) reliever inhaler as needed; beclometasone (brown) preventer inhaler twice daily (added: not covered in the source).",
+      "lay": "I've got my blue inhaler, and a brown one I'm meant to take every day.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "family_history",
+      "smoking",
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

@@ -11,7 +11,10 @@
     "name": "Helen",
     "age": "60 years",
     "gender": "female",
-    "occupation": "accountant"
+    "occupation": "accountant",
+    "height_cm": 174,
+    "weight_kg": 66,
+    "handedness": "right"
   },
   "opening_line": "I woke up this morning feeling very short of breath.",
   "facts": [
@@ -203,11 +206,26 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Just the odd drink at the weekend.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "allergies": true,
-    "name": true
+    "name": true,
+    "history": [
+      "alcohol"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

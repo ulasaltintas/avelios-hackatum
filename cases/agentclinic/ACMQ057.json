@@ -4,7 +4,7 @@
   "reviewed": false,
   "source": "ACMQ057 (auto-extracted with gpt-4o-mini)",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "father of the patient",
   "diagnosis": "Oppositional Defiant Disorder",
   "diagnosis_source": "stated",
   "specialty": "psychiatry",
@@ -12,7 +12,10 @@
     "name": "James",
     "age": "9 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 129,
+    "weight_kg": 25.8,
+    "handedness": "right"
   },
   "opening_line": "I've been having some trouble at school.",
   "facts": [
@@ -133,10 +136,78 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "allergies": true
+    "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "immunisations",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Emre",
+    "relation": "father",
+    "gender": "male",
+    "age": 39,
+    "occupation": "sales manager"
   }
 }

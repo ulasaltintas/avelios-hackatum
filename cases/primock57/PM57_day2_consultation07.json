@@ -14,7 +14,10 @@
     "name": "Jim",
     "age": "65",
     "gender": "male",
-    "occupation": "restaurant owner"
+    "occupation": "restaurant owner",
+    "height_cm": 182,
+    "weight_kg": 71,
+    "handedness": "right"
   },
   "opening_line": "I've been having some chest discomfort.",
   "facts": [
@@ -147,6 +150,59 @@
         "allergy",
         "medication"
       ]
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "bp_tablet",
+      "category": "medication",
+      "clinical": "Amlodipine 5 mg daily for high blood pressure (added: not covered in the source).",
+      "lay": "Just a blood pressure tablet, amlodipine.",
+      "importance": "supporting",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "history": [
+      "alcohol",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [
+      "bp_tablet"
+    ],
+    "profile": [
+      "body"
+    ]
+  }
 }

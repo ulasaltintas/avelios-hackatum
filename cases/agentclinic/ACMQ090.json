@@ -12,7 +12,10 @@
     "name": "Michael",
     "age": "70 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 172,
+    "weight_kg": 75,
+    "handedness": "right"
   },
   "opening_line": "He's been having some trouble with his hand and memory lately.",
   "facts": [
@@ -196,11 +199,24 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
     "occupation": true,
-    "allergies": true
+    "allergies": true,
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

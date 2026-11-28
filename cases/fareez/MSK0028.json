@@ -9,7 +9,10 @@
     "name": "Ethan",
     "age": "57 years",
     "gender": "male",
-    "occupation": "accountant"
+    "occupation": "accountant",
+    "height_cm": 172,
+    "weight_kg": 55,
+    "handedness": "right"
   },
   "opening_line": "I've been having this sudden pain over my shoulder and elbow.",
   "facts": [
@@ -278,10 +281,42 @@
       "clinical": "Does not smoke cigarettes or cannabis.",
       "lay": "No, I uh, probably tried a couple times but just it was never my thing.",
       "source_quote": "No, I uh, probably tried a couple times and. High School and University, but just it was never my thing."
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Just the odd drink at the weekend.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "alcohol",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

@@ -11,7 +11,10 @@
     "name": "Anna",
     "age": "52",
     "gender": "female",
-    "occupation": "pharmacist"
+    "occupation": "pharmacist",
+    "height_cm": 160,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "Hi, I just had this sudden shortness of breath and chest pain.",
   "facts": [
@@ -203,12 +206,44 @@
       "clinical": "No use of recreational drugs.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not really, my family's been fairly healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

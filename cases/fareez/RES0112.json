@@ -11,7 +11,10 @@
     "name": "Chris",
     "age": "2 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 83,
+    "weight_kg": 11.6,
+    "handedness": "not yet clear"
   },
   "opening_line": "I'm a little bit worried about him because he had a temperature of 38.5.",
   "facts": [
@@ -224,9 +227,59 @@
       "clinical": "No known allergies.",
       "lay": "Oh, uh no allergies.",
       "source_quote": "Oh, uh no allergies."
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives at home with parents (default: not covered in the source).",
+      "lay": "He lives at home with us.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "no_smoking_home",
+      "living_situation",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Mei",
+    "relation": "mother",
+    "gender": "female",
+    "age": 37,
+    "occupation": "chef"
   }
 }

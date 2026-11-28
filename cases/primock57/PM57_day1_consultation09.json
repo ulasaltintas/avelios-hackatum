@@ -12,7 +12,10 @@
     "name": "Jessica Smith",
     "age": "19 years",
     "gender": "female",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 168,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "Hi. Can you hear me?",
   "facts": [
@@ -158,6 +161,76 @@
         "medication",
         "clindamycin"
       ]
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not really, my family's been fairly healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "medication_none",
+      "category": "medication",
+      "clinical": "No regular medication (default: not covered in the source).",
+      "lay": "No regular medicines, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "I don't, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with parents (default: not covered in the source).",
+      "lay": "I still live with my parents.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "history": [
+      "family_history",
+      "medication",
+      "smoking",
+      "alcohol",
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  }
 }

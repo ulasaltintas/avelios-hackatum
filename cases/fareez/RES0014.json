@@ -9,7 +9,10 @@
     "name": "Susan",
     "age": "16 years",
     "gender": "female",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 162,
+    "weight_kg": 55,
+    "handedness": "right"
   },
   "opening_line": "I've been experiencing some breathlessness as well as a bit of cough.",
   "facts": [
@@ -383,12 +386,35 @@
       "clinical": "Alcohol consumption frequency.",
       "lay": "Just like, maybe sometimes at parties, but very rarely.",
       "source_quote": "Um, just like, maybe sometimes at parties, but very rarely."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

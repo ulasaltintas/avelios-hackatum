@@ -11,7 +11,10 @@
     "name": "Joey",
     "age": "3 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "nursery",
+    "height_cm": 87,
+    "weight_kg": 13.9,
+    "handedness": "not yet clear"
   },
   "opening_line": "My son Joey has had a sore throat for the last couple of days.",
   "facts": [
@@ -287,6 +290,67 @@
       "clinical": "No history of febrile seizures.",
       "lay": "I haven't seen any like limb jerking or anything like that.",
       "source_quote": "I haven't seen any like limb jerking or anything like that."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends nursery (default: not covered in the source).",
+      "lay": "He goes to nursery a few days a week.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like him, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "school",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Anna",
+    "relation": "mother",
+    "gender": "female",
+    "age": 27,
+    "occupation": "hairdresser"
+  }
 }

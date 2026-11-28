@@ -9,7 +9,10 @@
     "name": "James",
     "age": "58 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "graphic designer",
+    "height_cm": 173,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I've had this numbness and tingling in my feet for awhile now.",
   "facts": [
@@ -313,10 +316,34 @@
       "clinical": "No muscle aches or joint pains reported.",
       "lay": "No, nothing like that.",
       "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

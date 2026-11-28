@@ -11,7 +11,10 @@
     "name": "James",
     "age": "55 years",
     "gender": "male",
-    "occupation": "graphic designer"
+    "occupation": "graphic designer",
+    "height_cm": 176,
+    "weight_kg": 87,
+    "handedness": "right"
   },
   "opening_line": "I've been feeling a bit short of breath and coughing a lot more lately.",
   "facts": [
@@ -308,11 +311,43 @@
       "clinical": "No recent travel.",
       "lay": "No, just been on our house.",
       "source_quote": "No, just been on our house."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

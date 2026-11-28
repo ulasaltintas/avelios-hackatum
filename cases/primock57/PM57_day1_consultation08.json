@@ -14,7 +14,10 @@
     "name": "Itha",
     "age": "26",
     "gender": "female",
-    "occupation": "teacher"
+    "occupation": "teacher",
+    "height_cm": 150,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I've been really stressed at work for the past few days and I've got really dry itchy skin.",
   "facts": [
@@ -264,9 +267,32 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "allergies": true
+    "allergies": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

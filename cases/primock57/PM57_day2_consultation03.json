@@ -14,7 +14,10 @@
     "name": "Mary",
     "age": "40 years",
     "gender": "female",
-    "occupation": "jockey"
+    "occupation": "jockey",
+    "height_cm": 163,
+    "weight_kg": 66,
+    "handedness": "right"
   },
   "opening_line": "I've been having some problems with my hearing and my face feels a bit numb.",
   "facts": [
@@ -228,6 +231,41 @@
         "jockey",
         "training"
       ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, never smoked.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Only socially, now and again.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner (default: not covered in the source).",
+      "lay": "I live with my partner.",
+      "importance": "supporting",
+      "generated": true
     }
-  ]
+  ],
+  "generated": {
+    "history": [
+      "smoking",
+      "alcohol",
+      "living"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  }
 }

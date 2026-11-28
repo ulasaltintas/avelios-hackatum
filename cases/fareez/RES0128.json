@@ -9,7 +9,10 @@
     "name": "Andrew",
     "age": "6 years",
     "gender": "male",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 104,
+    "weight_kg": 16.8,
+    "handedness": "right"
   },
   "opening_line": "Hi, I brought my 6 year old son in today because he developed a severe cough yesterday.",
   "facts": [
@@ -306,10 +309,60 @@
       "clinical": "No recent travel reported.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "He's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure he's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "occupation": true,
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "school",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Rachel",
+    "relation": "mother",
+    "gender": "female",
+    "age": 30,
+    "occupation": "electrician"
   }
 }

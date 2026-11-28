@@ -12,7 +12,10 @@
     "name": "Wei",
     "age": "7 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "school pupil",
+    "height_cm": 117,
+    "weight_kg": 22.5,
+    "handedness": "right"
   },
   "opening_line": "He's been coughing and has a fever.",
   "facts": [
@@ -232,9 +235,68 @@
       "clinical": "No recent travel reported.",
       "lay": "No, he hasn't traveled anywhere recently.",
       "source_quote": "No."
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help him.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Sofia",
+    "relation": "mother",
+    "gender": "female",
+    "age": 39,
+    "occupation": "software developer"
   }
 }

@@ -11,7 +11,10 @@
     "name": "Ivan",
     "age": "17 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "mechanic",
+    "height_cm": 186,
+    "weight_kg": 74,
+    "handedness": "right"
   },
   "opening_line": "I've been having this cough that's been ongoing for the past two days.",
   "facts": [
@@ -217,10 +220,52 @@
       "clinical": "No known environmental triggers at home.",
       "lay": "I don't believe so. No, we yeah, it's a new a newer home and we've done some renovations.",
       "source_quote": "I don't believe so. No, we yeah, it's a new a newer home and we've done some renovations."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "occupation"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Nikos",
     "age": "58 years",
     "gender": "male",
-    "occupation": "construction worker"
+    "occupation": "construction worker",
+    "height_cm": 185,
+    "weight_kg": 63,
+    "handedness": "right"
   },
   "opening_line": "I have a pain in my belly.",
   "facts": [
@@ -278,12 +281,44 @@
       "clinical": "No use of recreational drugs.",
       "lay": "No, I don't.",
       "source_quote": "No, I don't."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

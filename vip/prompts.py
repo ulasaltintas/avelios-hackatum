@@ -101,12 +101,25 @@ def who_you_are(case: dict) -> tuple[str, str]:
     p = case["patient"]
     age = p.get("age_text") and f"{p['age_text']} old" or f"{p['age']}-year-old"
     who = ", ".join(x for x in (p["name"], f"{age} {p['gender']}", p.get("occupation")) if x)
+    if p.get("height_cm") and p.get("weight_kg"):  # known roughly, the way people know it ("about 80 kilos")
+        size = "long" if p.get("age", 1) < 2 else "tall"
+        weight = p["weight_kg"] if p.get("age", 1) < 16 else round(p["weight_kg"])
+        who += f". About {p['height_cm']} cm {size} and {weight} kg (give it roughly if asked)"
+        if p.get("handedness") in ("left", "right"):
+            who += f", {p['handedness']}-handed"
     speaker = str(case.get("speaker", "patient")).strip()
     if speaker.lower() == "patient":
         return "a patient", f"WHO YOU ARE\n{who}."
+    carer = case.get("carer") or {}
+    me = (f"You are {carer['name']}, {p['name']}'s {carer['relation']}, {carer['age']}, {carer['occupation']}. "
+          if carer.get("name") else f"You are the {speaker}. ")
     return (f"the {speaker}",
-            f"WHO YOU ARE\nYou are the {speaker}, answering the doctor's questions on the patient's behalf.\n"
-            f"The patient: {who}. Speak about the patient in the third person, always using {_pronouns(case)}.\n"
+            f"WHO YOU ARE\n{me}You brought {p['name']} in and answer the doctor's questions on their behalf.\n"
+            f"The patient: {who}. Speak about {p['name']} in the third person, always using {_pronouns(case)}.\n"
+            f"Questions like \"How old are you?\", \"Where does it hurt?\" or \"Do you take any medicines?\" are about "
+            f"{p['name']}: answer for them in the third person. Only talk about yourself if the doctor clearly asks "
+            "about you (\"And how are you coping?\"). Some \"say it like\" lines below are written as if the patient "
+            "spoke; always turn them into the third person (\"I've been crying\" -> \"He's been crying\").\n"
             "The case below is what you know about the patient's health.")
 
 

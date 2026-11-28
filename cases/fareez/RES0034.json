@@ -11,7 +11,10 @@
     "name": "Zeynep",
     "age": "2 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 79,
+    "weight_kg": 9.6,
+    "handedness": "not yet clear"
   },
   "opening_line": "I'm just calling about my daughter. She's been sick over the last few days.",
   "facts": [
@@ -364,9 +367,77 @@
       "clinical": "Last checkup was one month ago with no concerns.",
       "lay": "It was around one month ago and everything was fine then.",
       "source_quote": "So it was around one month ago and everything was fine then."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "no_smoking_home",
+      "category": "social history",
+      "clinical": "No smokers at home (default: not covered in the source).",
+      "lay": "No, nobody smokes at home.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it and how to help her.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "no_smoking_home",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Nicole",
+    "relation": "mother",
+    "gender": "female",
+    "age": 30,
+    "occupation": "chef"
   }
 }

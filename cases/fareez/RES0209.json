@@ -4,14 +4,17 @@
   "dropped_facts": [
     "cough_duration"
   ],
-  "speaker": "patient",
+  "speaker": "mother of the patient",
   "diagnosis": "asthma",
   "diagnosis_source": "stated",
   "patient": {
     "name": "Arjun",
     "age": "10 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 129,
+    "weight_kg": 26.5,
+    "handedness": "left"
   },
   "opening_line": "I've been coughing a lot over the past week.",
   "facts": [
@@ -224,9 +227,50 @@
       "clinical": "No one in the household smokes.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all his jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, no.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "immunisations"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Sofia",
+    "relation": "mother",
+    "gender": "female",
+    "age": 36,
+    "occupation": "hairdresser"
   }
 }

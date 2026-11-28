@@ -9,7 +9,10 @@
     "name": "Maria",
     "age": "37 years",
     "gender": "female",
-    "occupation": "accounting clerk"
+    "occupation": "accounting clerk",
+    "height_cm": 173,
+    "weight_kg": 87,
+    "handedness": "right"
   },
   "opening_line": "I've just been having this pain in my knee since I fell three days ago.",
   "facts": [
@@ -327,11 +330,34 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "allergies": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

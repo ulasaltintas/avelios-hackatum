@@ -17,7 +17,10 @@
     "name": "Mehmet",
     "age": "23 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 176,
+    "weight_kg": 88,
+    "handedness": "right"
   },
   "opening_line": "I've been having issues with just a cough that's just been constantly bothering me.",
   "facts": [
@@ -230,11 +233,44 @@
       "clinical": "Fairly active lifestyle, plays soccer and bikes.",
       "lay": "I feel like I'm fairly active even though I cough when I'm exercising, I still play soccer with my friends.",
       "source_quote": "P: I feel like I'm fairly active even though like I cough when I'm exercising, I still play soccer with my friends."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "asthma_inhalers",
+      "category": "medication",
+      "clinical": "Salbutamol (blue) reliever as needed; beclometasone (brown) preventer twice daily (added: not covered in the source).",
+      "lay": "I've got the blue one for when it's bad, and a brown one I'm meant to take morning and night... I forget that one a lot.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [
+      "asthma_inhalers"
+    ],
+    "profile": [
+      "body"
+    ]
   }
 }

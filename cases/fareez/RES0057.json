@@ -11,7 +11,10 @@
     "name": "Yuki",
     "age": "18 years",
     "gender": "female",
-    "occupation": null
+    "occupation": "university student",
+    "height_cm": 153,
+    "weight_kg": 66,
+    "handedness": "right"
   },
   "opening_line": "I've been having this cough that's been going on for the last few days and I have had difficulty breathing.",
   "facts": [
@@ -294,10 +297,34 @@
       "clinical": "No recent travel outside the city or country.",
       "lay": "No, I had been at home.",
       "source_quote": "Umm, no, I had been at home."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

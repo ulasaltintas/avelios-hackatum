@@ -9,7 +9,10 @@
     "name": "Mateo",
     "age": "16 years",
     "gender": "male",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 185,
+    "weight_kg": 88,
+    "handedness": "right"
   },
   "opening_line": "I've been having some trouble breathing when I run.",
   "facts": [
@@ -194,9 +197,50 @@
       "clinical": "Patient is sexually active with one girlfriend and uses condoms.",
       "lay": "I have a girlfriend. Just with her, like just recently.",
       "source_quote": "Like I have a girlfriend. Just with her. Uh, like just recently."
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker (default: not covered in the source).",
+      "lay": "No, never smoked.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
-    "name": true
+    "name": true,
+    "history": [
+      "smoking",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

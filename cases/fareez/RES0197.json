@@ -13,7 +13,10 @@
     "name": "Gareth",
     "age": "16",
     "gender": "male",
-    "occupation": null
+    "occupation": "sales manager",
+    "height_cm": 175,
+    "weight_kg": 66,
+    "handedness": "right"
   },
   "opening_line": "I've been very wheezy for the past week and consistently coughing.",
   "facts": [
@@ -247,10 +250,43 @@
       "clinical": "No family history of heart or lung conditions.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

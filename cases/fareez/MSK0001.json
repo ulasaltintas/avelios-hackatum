@@ -11,7 +11,10 @@
     "name": "James",
     "age": "61 years",
     "gender": "male",
-    "occupation": "retired school teacher"
+    "occupation": "retired school teacher",
+    "height_cm": 167,
+    "weight_kg": 60,
+    "handedness": "right"
   },
   "opening_line": "I've got low back pain.",
   "facts": [
@@ -319,6 +322,10 @@
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

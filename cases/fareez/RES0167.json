@@ -11,7 +11,10 @@
     "name": "Patricia",
     "age": "69 years",
     "gender": "female",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 165,
+    "weight_kg": 53,
+    "handedness": "right"
   },
   "opening_line": "I've just had a real bad cough.",
   "facts": [
@@ -210,11 +213,52 @@
       "clinical": "Patient denies presence of old carpets or asbestos in the home.",
       "lay": "No, no we renovated probably 15 years ago, and there's no no more carpet, and there were never any asbestos problems or anything.",
       "source_quote": "No, no we renovated probably 15 years ago, and there's no no more carpet, and there were never any asbestos problems or anything."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that I know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, I don't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
   }
 }

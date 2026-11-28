@@ -9,7 +9,10 @@
     "name": "Olivia",
     "age": "7 years",
     "gender": "female",
-    "occupation": "school pupil"
+    "occupation": "school pupil",
+    "height_cm": 110,
+    "weight_kg": 19.4,
+    "handedness": "right"
   },
   "opening_line": "I'm bringing my daughter because she's had this cough for several months.",
   "facts": [
@@ -236,11 +239,70 @@
       "clinical": "No one smokes in the household.",
       "lay": "Um no, they don't.",
       "source_quote": "Um no, they don't."
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "school",
+      "category": "social history",
+      "clinical": "Attends school (default: not covered in the source).",
+      "lay": "She's at school, doing fine there.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "It's not like her, and that's what worries me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "carer": true,
+    "history": [
+      "immunisations",
+      "school",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
+  },
+  "carer": {
+    "name": "Kate",
+    "relation": "mother",
+    "gender": "female",
+    "age": 43,
+    "occupation": "construction worker"
   }
 }

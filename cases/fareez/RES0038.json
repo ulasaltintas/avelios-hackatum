@@ -11,7 +11,10 @@
     "name": "Yuki",
     "age": "37 years",
     "gender": "female",
-    "occupation": "school teacher"
+    "occupation": "school teacher",
+    "height_cm": 170,
+    "weight_kg": 68,
+    "handedness": "right"
   },
   "opening_line": "I've been coughing since I got back from Mexico.",
   "facts": [
@@ -392,10 +395,33 @@
       "clinical": "Attempts to maintain an active lifestyle.",
       "lay": "I tried to run and go for walks but always trying to be a little bit more active.",
       "source_quote": "I tried to, I tried to run and go for walks but always trying to be a little bit more active."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

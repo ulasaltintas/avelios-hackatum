@@ -11,7 +11,10 @@
     "name": "Patricia",
     "age": "65 years",
     "gender": "female",
-    "occupation": "lawyer"
+    "occupation": "lawyer",
+    "height_cm": 171,
+    "weight_kg": 67,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough for the past two weeks and it's just not going away.",
   "facts": [
@@ -308,11 +311,34 @@
       "clinical": "Patient is allergic to penicillin.",
       "lay": "I'm allergic to penicillin.",
       "source_quote": "Um, just penicillin."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

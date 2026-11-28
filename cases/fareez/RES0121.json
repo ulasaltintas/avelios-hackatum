@@ -12,7 +12,10 @@
     "name": "Rachel",
     "age": "19 years",
     "gender": "female",
-    "occupation": "student"
+    "occupation": "student",
+    "height_cm": 166,
+    "weight_kg": 58,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough for the past four days and it just won't go away.",
   "facts": [
@@ -225,11 +228,35 @@
       "clinical": "No history of hospitalizations or surgeries.",
       "lay": "No, nothing like that.",
       "source_quote": "No, nothing like that."
+    },
+    {
+      "id": "alcohol_occasional",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, within limits (default: not covered in the source).",
+      "lay": "Not much, maybe a glass of wine now and then.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "alcohol"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

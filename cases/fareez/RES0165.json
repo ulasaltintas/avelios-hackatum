@@ -13,7 +13,10 @@
     "name": "George",
     "age": "47 years",
     "gender": "male",
-    "occupation": "custodian"
+    "occupation": "custodian",
+    "height_cm": 171,
+    "weight_kg": 56,
+    "handedness": "right"
   },
   "opening_line": "I've had a cough and a sore throat for the past two days.",
   "facts": [
@@ -289,11 +292,44 @@
       "clinical": "No questions or concerns from the patient.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "No, I've always been pretty healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_medication",
+      "category": "medication",
+      "clinical": "No other regular medication besides any mentioned (added: not covered in the source).",
+      "lay": "Nothing else regularly, apart from what I've said.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "past_medical_history"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body",
+      "medication"
+    ]
   }
 }

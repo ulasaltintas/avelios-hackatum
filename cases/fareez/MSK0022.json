@@ -11,7 +11,10 @@
     "name": "Charlotte",
     "age": "30 years",
     "gender": "female",
-    "occupation": "administrator"
+    "occupation": "administrator",
+    "height_cm": 159,
+    "weight_kg": 46,
+    "handedness": "right"
   },
   "opening_line": "I've been having pains in my joints for several months.",
   "facts": [
@@ -308,10 +311,33 @@
       "clinical": "No nodules or hard materials felt in the joints.",
       "lay": "Not really, no. No, I don't notice anything like that.",
       "source_quote": "When you go over your joints, do you notice any kind of like nodules or harder materials that don't seem to be your bones?"
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know whether any tests are needed. (default: not covered in the source).",
+      "lay": "I wanted to see if I need any tests or anything.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

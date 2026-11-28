@@ -9,7 +9,10 @@
     "name": "Ivan",
     "age": "38 years",
     "gender": "male",
-    "occupation": null
+    "occupation": "accountant",
+    "height_cm": 183,
+    "weight_kg": 89,
+    "handedness": "right"
   },
   "opening_line": "I've had a cough that started like 4 days ago.",
   "facts": [
@@ -383,10 +386,35 @@
       "clinical": "No recent travel reported.",
       "lay": "Uh no travel, all the meetings have been in the city.",
       "source_quote": "Uh no travel, all the meetings have been in the city."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "No, nothing like that in the family as far as I know.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "Nothing really, I'm usually fine.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "past_medical_history"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "occupation"
+    ]
   }
 }

@@ -9,7 +9,10 @@
     "name": "Peter",
     "age": "75 years",
     "gender": "male",
-    "occupation": "grocery store worker"
+    "occupation": "grocery store worker",
+    "height_cm": 178,
+    "weight_kg": 80,
+    "handedness": "right"
   },
   "opening_line": "I've had worsening shortness of breath and some discomfort in my chest.",
   "facts": [
@@ -271,10 +274,51 @@
       "clinical": "Drinks wine with dinner on weekends.",
       "lay": "I'll have some wine with dinner on the weekends.",
       "source_quote": "Uh yeah, I mean I'll have some uh wine with dinner on the weekends, but that's about it."
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not really, my family's been fairly healthy.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about how it is affecting daily life. (default: not covered in the source).",
+      "lay": "It's really getting in the way of everyday things, that's what bothers me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "family_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

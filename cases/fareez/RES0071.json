@@ -9,7 +9,10 @@
     "name": "Natalie",
     "age": "30 years",
     "gender": "female",
-    "occupation": "nursing student"
+    "occupation": "nursing student",
+    "height_cm": 159,
+    "weight_kg": 62,
+    "handedness": "left"
   },
   "opening_line": "I've had this cough for over a week now, and it just hasn't gone away.",
   "facts": [
@@ -222,10 +225,33 @@
       "clinical": "Patient does not use recreational drugs.",
       "lay": "Nope.",
       "source_quote": "Nope."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Hoping for something to make it better. (default: not covered in the source).",
+      "lay": "I'm hoping there's something you can give me to help.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

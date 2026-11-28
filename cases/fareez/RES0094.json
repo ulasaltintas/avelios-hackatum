@@ -9,7 +9,10 @@
     "name": "Callum",
     "age": "43 years",
     "gender": "male",
-    "occupation": "shop assistant"
+    "occupation": "shop assistant",
+    "height_cm": 184,
+    "weight_kg": 96,
+    "handedness": "right"
   },
   "opening_line": "I've had a runny nose over the last few days and I've started to have a sore throat as well.",
   "facts": [
@@ -208,12 +211,35 @@
       "clinical": "No contact with sick individuals reported.",
       "lay": "No.",
       "source_quote": "No."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it could get worse if left. (default: not covered in the source).",
+      "lay": "I didn't want to leave it and have it get worse.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
     "gender": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

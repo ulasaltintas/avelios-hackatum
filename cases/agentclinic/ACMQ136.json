@@ -4,7 +4,7 @@
   "reviewed": false,
   "source": "ACMQ136 (auto-extracted with gpt-4o-mini)",
   "dropped_facts": [],
-  "speaker": "patient",
+  "speaker": "father of the patient",
   "diagnosis": "Hair Tourniquet Syndrome",
   "diagnosis_source": "stated",
   "specialty": "other",
@@ -12,7 +12,10 @@
     "name": "Rachel",
     "age": "4 months",
     "gender": "female",
-    "occupation": null
+    "occupation": "baby, at home",
+    "height_cm": 58,
+    "weight_kg": 5.4,
+    "handedness": "not yet clear"
   },
   "opening_line": "She's been crying a lot and won't eat.",
   "facts": [
@@ -172,10 +175,69 @@
       "clinical": "No known drug allergies (default: not covered in the source).",
       "lay": "No, no allergies that I know of.",
       "generated": true
+    },
+    {
+      "id": "fh_none_known",
+      "category": "family history",
+      "clinical": "No known family history of significant illness (default: not covered in the source).",
+      "lay": "Not that we know of, no. Nothing really runs in the family.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "clinical": "Immunisations up to date (default: not covered in the source).",
+      "lay": "Yes, all her jabs are up to date.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent worried it might be something serious (default: not covered in the source).",
+      "lay": "I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Parent wants to know what is causing it and how to help (default: not covered in the source).",
+      "lay": "I want to make sure she's going to be okay.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "regular_medication",
+      "category": "medication",
+      "clinical": "No regular medication (added: not covered in the source).",
+      "lay": "No, she doesn't take anything regularly.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "name": true,
-    "allergies": true
+    "allergies": true,
+    "carer": true,
+    "history": [
+      "fh_none_known",
+      "immunisations",
+      "ice_concern",
+      "ice_expectation"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body",
+      "medication"
+    ]
+  },
+  "carer": {
+    "name": "Kwame",
+    "relation": "father",
+    "gender": "male",
+    "age": 27,
+    "occupation": "pharmacist"
   }
 }

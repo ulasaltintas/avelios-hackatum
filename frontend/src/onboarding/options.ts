@@ -21,6 +21,7 @@ export const SPECIALTIES: Option[] = [
   { id: 'neurology', label: 'Neurology', hint: '"These headaches are new."' },
   { id: 'psychiatry', label: 'Mental health', hint: '"I haven\'t been sleeping much."' },
   { id: 'msk', label: 'Musculoskeletal', hint: '"My back went when I lifted a box."' },
+  { id: 'paediatrics', label: 'Paediatrics', hint: 'Talk to a worried parent' },
   { id: 'geriatrics', label: 'Geriatrics', hint: '"I keep forgetting my tablets."' },
 ]
 

@@ -11,7 +11,10 @@
     "name": "Thomas",
     "age": "54 years",
     "gender": "male",
-    "occupation": "office administrator"
+    "occupation": "office administrator",
+    "height_cm": 171,
+    "weight_kg": 62,
+    "handedness": "right"
   },
   "opening_line": "I've been having this cough and trouble breathing.",
   "facts": [
@@ -168,11 +171,43 @@
       "clinical": "Patient has environmental allergies, no medication allergies.",
       "lay": "I think just environmental stuff, no medications. I am aware of.",
       "source_quote": "I think just environmental stuff, no medications. I am aware of."
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone (default: not covered in the source).",
+      "lay": "I live on my own.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "living",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

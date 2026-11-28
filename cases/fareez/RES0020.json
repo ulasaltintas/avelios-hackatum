@@ -9,7 +9,10 @@
     "name": "Nicole",
     "age": "62 years",
     "gender": "female",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 153,
+    "weight_kg": 58,
+    "handedness": "right"
   },
   "opening_line": "I've been having this chest pain since last night.",
   "facts": [
@@ -320,10 +323,33 @@
       "clinical": "Patient does not use recreational drugs.",
       "lay": "No, no, nothing like that.",
       "source_quote": "No, no, nothing like that."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
   }
 }

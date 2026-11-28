@@ -14,7 +14,10 @@
     "name": "Wei",
     "age": "almost 75 years",
     "gender": "male",
-    "occupation": "retired"
+    "occupation": "retired",
+    "height_cm": 185,
+    "weight_kg": 76,
+    "handedness": "left"
   },
   "opening_line": "Not so well, I feel like I've been having worsening breathlessness and a cough.",
   "facts": [
@@ -241,11 +244,43 @@
       "clinical": "Experiences fatigue, attributing it to aging.",
       "lay": "I feel pretty tired sometimes, but I just thought it was because I'm getting older.",
       "source_quote": "I feel pretty tired sometimes, but I just thought it was because I'm getting older."
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried that it isn't getting better. (default: not covered in the source).",
+      "lay": "It's just not getting any better, and that's starting to worry me.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants reassurance that it is nothing serious. (default: not covered in the source).",
+      "lay": "Mostly I'd like to hear it's nothing serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
     "occupation": true,
-    "name": true
+    "name": true,
+    "history": [
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }

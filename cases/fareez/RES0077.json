@@ -11,7 +11,10 @@
     "name": "Callum",
     "age": "63 years",
     "gender": "male",
-    "occupation": "factory worker"
+    "occupation": "factory worker",
+    "height_cm": 173,
+    "weight_kg": 78,
+    "handedness": "right"
   },
   "opening_line": "I've had this cough for the last three days and it's hard to breathe.",
   "facts": [
@@ -273,10 +276,51 @@
       "clinical": "Patient drinks alcohol occasionally.",
       "lay": "I'll have some wine with dinner, maybe two or three nights a week.",
       "source_quote": "I'll have some wine with dinner, maybe two or three nights a week."
+    },
+    {
+      "id": "pmh_none_known",
+      "category": "past medical history",
+      "clinical": "No significant past medical history (default: not covered in the source).",
+      "lay": "No, nothing major.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Worried it might be something serious. (default: not covered in the source).",
+      "lay": "I suppose I'm just worried it might be something serious.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "ice_expectation",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Wants to know what is causing it. (default: not covered in the source).",
+      "lay": "I'd just like to know what's causing it.",
+      "importance": "supporting",
+      "generated": true
+    },
+    {
+      "id": "other_allergies",
+      "category": "allergies",
+      "clinical": "No other known allergies besides any mentioned (added: not covered in the source).",
+      "lay": "No other allergies that I know of.",
+      "importance": "supporting",
+      "generated": true
     }
   ],
   "generated": {
     "age": true,
-    "name": true
+    "name": true,
+    "history": [
+      "past_medical_history",
+      "ice"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "allergies",
+      "body"
+    ]
   }
 }
