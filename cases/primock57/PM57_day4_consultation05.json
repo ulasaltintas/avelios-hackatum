@@ -1,0 +1,160 @@
+{
+  "case_id": "PM57_day4_consultation05",
+  "source_transcript": "data/primock57/transcripts/day4_consultation05.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation05 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Roberto",
+    "age": "48",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "Hello.",
+  "facts": [
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea lasting for three days.",
+      "lay": "I've had diarrhea for three days.",
+      "source_quote": "it's lasting for like three days.",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain present.",
+      "lay": "I have a bit of abdominal pain.",
+      "source_quote": "I have a bit of uh, pain, abdominal pain.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "location",
+        "severity"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Vomiting present.",
+      "lay": "I've had a bit of vomiting.",
+      "source_quote": "I had a bit of vomiting.",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "frequency"
+      ]
+    },
+    {
+      "id": "toilet_frequency",
+      "category": "presenting complaint",
+      "clinical": "Frequent bowel movements, unable to go to work.",
+      "lay": "I need to go to the toilet like every ten minutes.",
+      "source_quote": "I need to go like every. I don't is this feeling like I go to the toilet, and then when I finish, I need to, I feel I need to go again.",
+      "importance": "key",
+      "keywords": [
+        "toilet frequency",
+        "urgency",
+        "work"
+      ]
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "No blood in stool.",
+      "lay": "I haven't noticed any blood.",
+      "source_quote": "no, I haven't noticed any, any blood.",
+      "importance": "supporting",
+      "keywords": [
+        "blood",
+        "stool",
+        "hemorrhage"
+      ]
+    },
+    {
+      "id": "no_blood_in_vomit",
+      "category": "negatives",
+      "clinical": "No blood in vomit.",
+      "lay": "I don't think there is blood in my vomit.",
+      "source_quote": "I don't think there is blood because uh, yeah it was, it was the strawberries that I was having for breakfast.",
+      "importance": "supporting",
+      "keywords": [
+        "blood",
+        "vomit",
+        "hemorrhage"
+      ]
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "History of asthma.",
+      "lay": "I have asthma and I take an inhaler.",
+      "source_quote": "I have, I have a, asthma, and I take some uh, some uh, um, inhaler.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "inhaler",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "family_history_bowel_cancer",
+      "category": "family history",
+      "clinical": "Family history of bowel cancer.",
+      "lay": "My father died about ten years ago of bowel cancer.",
+      "source_quote": "my father. Because he died about um, ten years ago of bowel cancer.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "bowel cancer",
+        "risk"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain.",
+      "lay": "I haven't noticed any chest pain.",
+      "source_quote": "no, I haven't , I haven't noticed any chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "cardiac",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "hydration_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concern about hydration due to diarrhea.",
+      "lay": "I think I'm not drinking enough water.",
+      "source_quote": "I think I don't drink enough water.",
+      "importance": "supporting",
+      "keywords": [
+        "hydration",
+        "fluid intake",
+        "dehydration"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

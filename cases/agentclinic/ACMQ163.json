@@ -1,0 +1,175 @@
+{
+  "case_id": "ACMQ163",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#163",
+  "reviewed": false,
+  "source": "ACMQ163 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Dermatofibroma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Kate",
+    "age": "38 years",
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've noticed a strange spot on my thigh.",
+  "facts": [
+    {
+      "id": "skin_lesion_onset",
+      "category": "presenting complaint",
+      "clinical": "Painless, nonpruritic skin lesion on right thigh.",
+      "lay": "I have a painless, nonpruritic skin lesion on my right thigh.",
+      "source_quote": "painless, nonpruritic skin lesion on her right thigh.",
+      "importance": "key",
+      "keywords": [
+        "skin lesion",
+        "painless",
+        "nonpruritic",
+        "thigh"
+      ]
+    },
+    {
+      "id": "skin_lesion_duration",
+      "category": "presenting complaint",
+      "clinical": "Lesion has been present for 1 month.",
+      "lay": "It's been there for a month.",
+      "source_quote": "1-month history of a painless, nonpruritic skin lesion on her right thigh.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "1 month",
+        "history"
+      ]
+    },
+    {
+      "id": "skin_lesion_growth",
+      "category": "presenting complaint",
+      "clinical": "Lesion has slowly increased in size.",
+      "lay": "I've noticed that it has slowly increased in size.",
+      "source_quote": "it has slowly increased in size over the past weeks.",
+      "importance": "key",
+      "keywords": [
+        "increase in size",
+        "growth",
+        "size change"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or dermatologic history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical or dermatologic history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "dermatologic history",
+        "past conditions"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks socially.",
+      "lay": "I drink socially.",
+      "source_quote": "drinks socially.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "social habits"
+      ]
+    },
+    {
+      "id": "occupation_teacher",
+      "category": "social history",
+      "clinical": "Works as a teacher.",
+      "lay": "I work as a teacher.",
+      "source_quote": "Works as a teacher.",
+      "importance": "supporting",
+      "keywords": [
+        "occupation",
+        "employment",
+        "teacher"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "Denies night sweats.",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "sweating",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent travel.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies recent travel.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

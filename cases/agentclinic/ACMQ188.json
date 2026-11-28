@@ -1,0 +1,167 @@
+{
+  "case_id": "ACMQ188",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#188",
+  "reviewed": false,
+  "source": "ACMQ188 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "brother of the patient",
+  "diagnosis": "Takotsubo cardiomyopathy",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Aisha",
+    "age": "43 years",
+    "gender": "female",
+    "occupation": "software developer"
+  },
+  "opening_line": "She's been having severe chest pain.",
+  "facts": [
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severe chest pain indicative of potential cardiac issues.",
+      "lay": "She's been having severe chest pain.",
+      "source_quote": "severe chest pain",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "severity",
+        "cardiac",
+        "emergency",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath associated with cardiac distress.",
+      "lay": "She's also been feeling short of breath.",
+      "source_quote": "shortness of breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "symptoms",
+        "cardiac",
+        "distress"
+      ]
+    },
+    {
+      "id": "emotional_distress",
+      "category": "presenting complaint",
+      "clinical": "Emotional distress following a significant loss can impact physical health.",
+      "lay": "She's been really emotionally distressed since her husband passed away.",
+      "source_quote": "Emotional distress",
+      "importance": "supporting",
+      "keywords": [
+        "emotional distress",
+        "grief",
+        "loss",
+        "psychological",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "recent_loss_of_husband",
+      "category": "social history",
+      "clinical": "Recent bereavement can contribute to stress-related cardiac conditions.",
+      "lay": "She's grieving the recent loss of her husband.",
+      "source_quote": "grieving the recent loss of her husband",
+      "importance": "key",
+      "keywords": [
+        "bereavement",
+        "grief",
+        "stress",
+        "cardiac",
+        "history"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history suggests no prior cardiac issues.",
+      "lay": "She doesn't have any significant past medical history.",
+      "source_quote": "No significant past medical history provided.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past",
+        "health",
+        "cardiac",
+        "issues"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker status reduces risk factors for cardiac disease.",
+      "lay": "She's a non-smoker.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "risk factors",
+        "cardiac",
+        "health",
+        "history"
+      ]
+    },
+    {
+      "id": "no_recent_illness",
+      "category": "negatives",
+      "clinical": "Denial of recent illness helps rule out acute infections.",
+      "lay": "She hasn't had any recent illness.",
+      "source_quote": "Denies recent illness",
+      "importance": "supporting",
+      "keywords": [
+        "illness",
+        "recent",
+        "health",
+        "symptoms",
+        "history"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denial of fever helps narrow down differential diagnoses.",
+      "lay": "She doesn't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "health",
+        "cardiac",
+        "history"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denial of cough helps rule out respiratory issues.",
+      "lay": "She hasn't had a cough.",
+      "source_quote": "denies cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "respiratory",
+        "symptoms",
+        "health",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

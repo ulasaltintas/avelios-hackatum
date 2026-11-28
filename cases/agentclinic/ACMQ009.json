@@ -1,0 +1,168 @@
+{
+  "case_id": "ACMQ009",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#9",
+  "reviewed": false,
+  "source": "ACMQ009 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_infections"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Phyllodes tumor",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Linda",
+    "age": "48 years",
+    "gender": "female",
+    "occupation": "elementary school teacher"
+  },
+  "opening_line": "I've noticed a mass in my left breast that has been growing.",
+  "facts": [
+    {
+      "id": "left_breast_mass_onset",
+      "category": "presenting complaint",
+      "clinical": "Presence of a mass in the left breast.",
+      "lay": "I noticed a mass in my left breast 4 weeks ago.",
+      "source_quote": "The patient noticed a mass in her left breast 4 weeks ago",
+      "importance": "key",
+      "keywords": [
+        "breast mass",
+        "onset",
+        "size",
+        "left breast",
+        "palpable"
+      ]
+    },
+    {
+      "id": "mass_size_increase",
+      "category": "presenting complaint",
+      "clinical": "Rapid increase in size of the mass.",
+      "lay": "The mass has rapidly increased in size.",
+      "source_quote": "which has rapidly increased in size",
+      "importance": "key",
+      "keywords": [
+        "mass",
+        "size",
+        "increase",
+        "growth",
+        "breast"
+      ]
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "No skin or nipple changes associated with the mass.",
+      "lay": "There are no skin or nipple changes.",
+      "source_quote": "No skin or nipple changes",
+      "importance": "supporting",
+      "keywords": [
+        "skin changes",
+        "nipple changes",
+        "breast",
+        "mass",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_pain",
+      "category": "negatives",
+      "clinical": "No pain associated with the mass.",
+      "lay": "There's no pain associated with the mass.",
+      "source_quote": "No pain associated with the mass",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "mass",
+        "breast",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_recent_trauma",
+      "category": "negatives",
+      "clinical": "Denies any recent trauma.",
+      "lay": "I haven't had any recent trauma.",
+      "source_quote": "denies any recent trauma",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "breast",
+        "mass",
+        "history"
+      ]
+    },
+    {
+      "id": "no_past_similar_complaints",
+      "category": "past medical history",
+      "clinical": "No history of similar complaints in the past.",
+      "lay": "I have no history of similar complaints in the past.",
+      "source_quote": "No history of similar complaints in the past",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "breast",
+        "complaints",
+        "history",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "lifestyle",
+        "health",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "moderate_alcohol_use",
+      "category": "social history",
+      "clinical": "Moderate alcohol use.",
+      "lay": "I use alcohol moderately.",
+      "source_quote": "moderate alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "lifestyle",
+        "health",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "no_family_history_breast_cancer",
+      "category": "family history",
+      "clinical": "No family history of breast cancer.",
+      "lay": "There's no family history of breast cancer.",
+      "source_quote": "No family history of breast cancer",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "breast cancer",
+        "risk factors",
+        "genetics",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

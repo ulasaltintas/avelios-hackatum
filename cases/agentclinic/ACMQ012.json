@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ012",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#12",
+  "reviewed": false,
+  "source": "ACMQ012 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Complex partial seizure",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Richard",
+    "age": "7 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having these strange episodes lately.",
+  "facts": [
+    {
+      "id": "facial_grimacing_staring",
+      "category": "presenting complaint",
+      "clinical": "Recurrent episodes of facial grimacing and staring lasting 3-4 minutes.",
+      "lay": "I've been experiencing recurrent episodes of facial grimacing and staring.",
+      "source_quote": "recurrent episodes lasting 3–4 minutes each of facial grimacing and staring over the past month.",
+      "importance": "key",
+      "keywords": [
+        "facial grimacing",
+        "staring",
+        "episodes",
+        "duration"
+      ]
+    },
+    {
+      "id": "nonresponsiveness",
+      "category": "presenting complaint",
+      "clinical": "Nonresponsiveness during episodes.",
+      "lay": "During these episodes, I'm nonresponsive.",
+      "source_quote": "During these episodes, he is nonresponsive and does not recall them afterward.",
+      "importance": "key",
+      "keywords": [
+        "nonresponsive",
+        "episodes",
+        "awareness"
+      ]
+    },
+    {
+      "id": "no_recollection",
+      "category": "presenting complaint",
+      "clinical": "No recollection of episodes afterward.",
+      "lay": "I don't remember the episodes afterward.",
+      "source_quote": "does not recall them afterward.",
+      "importance": "key",
+      "keywords": [
+        "memory",
+        "recall",
+        "episodes"
+      ]
+    },
+    {
+      "id": "muddy_taste",
+      "category": "presenting complaint",
+      "clinical": "Muddy taste in mouth before onset of episodes.",
+      "lay": "I get a muddy taste in my mouth before the episodes start.",
+      "source_quote": "He reports a muddy taste in his mouth before the onset of these episodes.",
+      "importance": "supporting",
+      "keywords": [
+        "taste",
+        "onset",
+        "symptom"
+      ]
+    },
+    {
+      "id": "lethargy_confusion",
+      "category": "presenting complaint",
+      "clinical": "Lethargy and confusion after episodes.",
+      "lay": "I feel lethargic and confused afterwards.",
+      "source_quote": "The patient felt lethargic and confused afterwards.",
+      "importance": "supporting",
+      "keywords": [
+        "lethargy",
+        "confusion",
+        "after episodes"
+      ]
+    },
+    {
+      "id": "no_prior_seizures",
+      "category": "past medical history",
+      "clinical": "No significant previous medical history or prior seizures.",
+      "lay": "I haven't had any seizures before.",
+      "source_quote": "No prior seizures or neurological evaluations.",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "medical history",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "social history",
+      "clinical": "No reported use of medications.",
+      "lay": "I don't take any medications.",
+      "source_quote": "No reported use of medications or exposure to toxins.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "toxins",
+        "history"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Denies fever, headache, visual or auditory disturbances, weakness, or other systemic symptoms.",
+      "lay": "I don't have a fever or headache.",
+      "source_quote": "Denies fever, headache, visual or auditory disturbances, weakness, or other systemic symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "headache",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

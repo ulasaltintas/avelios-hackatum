@@ -1,0 +1,152 @@
+{
+  "case_id": "PM57_day4_consultation07",
+  "source_transcript": "data/primock57/transcripts/day4_consultation07.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation07 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "appetite_loss"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory infection",
+  "diagnosis_source": "inferred",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Vincent",
+    "age": "45 years",
+    "gender": "male",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "I've been having a cough and a sore throat for about a week.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough duration of about one week.",
+      "lay": "I've been having a cough for about a week.",
+      "source_quote": "I've been having a cough and a sore throat, for about a week",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "sore throat",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "sore_throat_onset",
+      "category": "presenting complaint",
+      "clinical": "Sore throat onset before cough.",
+      "lay": "The sore throat came first.",
+      "source_quote": "the sore throat came first",
+      "importance": "key",
+      "keywords": [
+        "sore throat",
+        "onset",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry and non-productive.",
+      "lay": "It's a dry cough.",
+      "source_quote": "it's very dry",
+      "importance": "key",
+      "keywords": [
+        "dry cough",
+        "sputum",
+        "non-productive"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "Mild shortness of breath present.",
+      "lay": "I've been having shortness of breath.",
+      "source_quote": "I've been having shortness of breath, yeah.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Mild chest pain present.",
+      "lay": "I've been feeling a bit of chest pain.",
+      "source_quote": "a bit of both",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Mild fever symptoms initially present.",
+      "lay": "I was feeling a little bit feverish at first.",
+      "source_quote": "a little bit feverish, uh, um, at first",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "temperature"
+      ]
+    },
+    {
+      "id": "no_asthma_history",
+      "category": "negatives",
+      "clinical": "No history of asthma.",
+      "lay": "I have no history of asthma.",
+      "source_quote": "No history of asthma?",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "medical history",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "negatives",
+      "clinical": "Patient is a non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "history"
+      ]
+    },
+    {
+      "id": "family_history_lung_cancer",
+      "category": "family history",
+      "clinical": "Family history of lung cancer in mother.",
+      "lay": "My mother had lung cancer.",
+      "source_quote": "my mother had lung cancer.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "lung cancer",
+        "mother"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true,
+    "age": true,
+    "occupation": true
+  }
+}

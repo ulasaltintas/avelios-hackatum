@@ -1,0 +1,181 @@
+{
+  "case_id": "ACMQ136",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#136",
+  "reviewed": false,
+  "source": "ACMQ136 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Hair Tourniquet Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Rachel",
+    "age": "4 months",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "She's been crying a lot and won't eat.",
+  "facts": [
+    {
+      "id": "crying_duration",
+      "category": "presenting complaint",
+      "clinical": "Prolonged crying for 5 hours.",
+      "lay": "I've been crying persistently for the past 5 hours.",
+      "source_quote": "crying persistently for the past 5 hours",
+      "importance": "key",
+      "keywords": [
+        "crying",
+        "duration",
+        "infant",
+        "feeding",
+        "calm"
+      ]
+    },
+    {
+      "id": "refusal_to_eat",
+      "category": "presenting complaint",
+      "clinical": "Refusal to eat during the crying episode.",
+      "lay": "I haven't accepted any feedings during this time.",
+      "source_quote": "has not accepted any feedings during this time",
+      "importance": "key",
+      "keywords": [
+        "feeding",
+        "refusal",
+        "infant",
+        "crying",
+        "appetite"
+      ]
+    },
+    {
+      "id": "no_known_trauma",
+      "category": "negatives",
+      "clinical": "No known trauma reported.",
+      "lay": "There has been no known trauma.",
+      "source_quote": "no known trauma",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "accident",
+        "infant",
+        "history"
+      ]
+    },
+    {
+      "id": "previous_health",
+      "category": "past medical history",
+      "clinical": "Previously healthy with an uncomplicated birth history.",
+      "lay": "I've been previously healthy since birth.",
+      "source_quote": "Previously healthy with an uncomplicated birth history",
+      "importance": "supporting",
+      "keywords": [
+        "health",
+        "birth",
+        "history",
+        "infant",
+        "medical"
+      ]
+    },
+    {
+      "id": "no_hospital_admissions",
+      "category": "past medical history",
+      "clinical": "No hospital admissions or significant illnesses since birth.",
+      "lay": "I haven't had any hospital admissions or significant illnesses.",
+      "source_quote": "No hospital admissions or significant illnesses since birth",
+      "importance": "supporting",
+      "keywords": [
+        "hospital",
+        "admissions",
+        "illness",
+        "infant",
+        "medical"
+      ]
+    },
+    {
+      "id": "nonsmoking_household",
+      "category": "social history",
+      "clinical": "Lives in a nonsmoking household.",
+      "lay": "We live in a nonsmoking household.",
+      "source_quote": "in a nonsmoking household",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "household",
+        "environment",
+        "family",
+        "infant"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel reported.",
+      "lay": "We haven't traveled recently.",
+      "source_quote": "No recent travel",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent",
+        "history",
+        "infant",
+        "family"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't have a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "infant",
+        "health"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I haven't vomited.",
+      "source_quote": "no vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms",
+        "infant",
+        "health"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "no diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "symptoms",
+        "infant",
+        "health",
+        "bowel"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

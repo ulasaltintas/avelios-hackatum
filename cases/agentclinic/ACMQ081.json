@@ -1,0 +1,144 @@
+{
+  "case_id": "ACMQ081",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#81",
+  "reviewed": false,
+  "source": "ACMQ081 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Hemophilia A",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ethan",
+    "age": "18 months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been having swelling in his right knee.",
+  "facts": [
+    {
+      "id": "right_knee_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling of the right knee.",
+      "lay": "He's had swelling in his right knee.",
+      "source_quote": "swelling in his right knee",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "knee",
+        "joint",
+        "pain",
+        "injury"
+      ]
+    },
+    {
+      "id": "no_recent_trauma",
+      "category": "negatives",
+      "clinical": "No recent trauma or injury reported.",
+      "lay": "There was no obvious injury or incident at the park.",
+      "source_quote": "no obvious injury or incident at the park",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "incident",
+        "accident"
+      ]
+    },
+    {
+      "id": "familial_history",
+      "category": "presenting complaint",
+      "clinical": "Familial history of similar symptoms.",
+      "lay": "An uncle on my side of the family had similar problems.",
+      "source_quote": "an uncle on her side of the family had similar problems",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "genetic",
+        "similar symptoms",
+        "hereditary"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "He has no significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "social history",
+      "clinical": "No known allergies reported.",
+      "lay": "We have no known allergies.",
+      "source_quote": "no known allergies",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "reactions",
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "normal_birth_dev",
+      "category": "social history",
+      "clinical": "Normal birth and developmental history.",
+      "lay": "He had a normal birth and developmental history.",
+      "source_quote": "normal birth and developmental history",
+      "importance": "supporting",
+      "keywords": [
+        "birth history",
+        "developmental milestones",
+        "growth"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "He hasn't had a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_rash",
+      "category": "negatives",
+      "clinical": "Denies rash.",
+      "lay": "He doesn't have a rash.",
+      "source_quote": "Denies rash",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "skin",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies recent illnesses.",
+      "lay": "He hasn't been sick recently.",
+      "source_quote": "Denies recent illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "illness",
+        "sickness",
+        "health"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true
+  }
+}

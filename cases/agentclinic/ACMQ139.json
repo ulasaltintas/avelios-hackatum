@@ -1,0 +1,127 @@
+{
+  "case_id": "ACMQ139",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#139",
+  "reviewed": false,
+  "source": "ACMQ139 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Thoracic aortic rupture",
+  "diagnosis_source": "stated",
+  "specialty": "emergency",
+  "patient": {
+    "name": "Ayesha",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "I was in a car accident and I'm having trouble breathing.",
+  "facts": [
+    {
+      "id": "respiratory_distress",
+      "category": "presenting complaint",
+      "clinical": "Acute respiratory distress following trauma.",
+      "lay": "I'm having trouble breathing.",
+      "source_quote": "Respiratory distress",
+      "importance": "key",
+      "keywords": [
+        "breathing",
+        "difficulty",
+        "respiratory",
+        "distress",
+        "shortness of breath"
+      ]
+    },
+    {
+      "id": "lethargy",
+      "category": "presenting complaint",
+      "clinical": "Lethargy observed upon examination.",
+      "lay": "I'm feeling really tired and weak.",
+      "source_quote": "lethargic",
+      "importance": "supporting",
+      "keywords": [
+        "tired",
+        "weak",
+        "fatigue",
+        "lethargy"
+      ]
+    },
+    {
+      "id": "incoherence",
+      "category": "presenting complaint",
+      "clinical": "Incoherence noted during assessment.",
+      "lay": "I can't think straight right now.",
+      "source_quote": "incoherent",
+      "importance": "supporting",
+      "keywords": [
+        "confusion",
+        "incoherence",
+        "disorientation"
+      ]
+    },
+    {
+      "id": "facial_lacerations",
+      "category": "presenting complaint",
+      "clinical": "Severe facial lacerations observed.",
+      "lay": "I have some bad cuts on my face.",
+      "source_quote": "Severe facial lacerations",
+      "importance": "supporting",
+      "keywords": [
+        "lacerations",
+        "cuts",
+        "facial injury"
+      ]
+    },
+    {
+      "id": "decreased_breath_sounds",
+      "category": "presenting complaint",
+      "clinical": "Decreased breath sounds over the left lung base indicating possible lung injury.",
+      "lay": "I think something's wrong with my left lung.",
+      "source_quote": "Decreased breath sounds over the left lung base",
+      "importance": "supporting",
+      "keywords": [
+        "breath sounds",
+        "lung",
+        "decreased",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "abdominal_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Diffuse abdominal tenderness without guarding or rebound indicating potential internal injury.",
+      "lay": "My stomach hurts all over.",
+      "source_quote": "Diffuse abdominal tenderness without guarding or rebound",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "tenderness",
+        "internal injury"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any major health issues.",
+      "source_quote": "No significant past medical history reported",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

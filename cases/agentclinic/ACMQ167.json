@@ -1,0 +1,134 @@
+{
+  "case_id": "ACMQ167",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#167",
+  "reviewed": false,
+  "source": "ACMQ167 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "difficulty_brushing_hair"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Polymyositis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Lukas",
+    "age": "40 years",
+    "gender": "male",
+    "occupation": "school teacher"
+  },
+  "opening_line": "I've been feeling really weak lately.",
+  "facts": [
+    {
+      "id": "muscle_weakness",
+      "category": "presenting complaint",
+      "clinical": "Progressive muscle weakness affecting daily activities.",
+      "lay": "I've been having muscle weakness that makes it hard to do daily activities.",
+      "source_quote": "progressive weakness that has made it difficult for him to climb stairs or brush his hair.",
+      "importance": "key",
+      "keywords": [
+        "muscle weakness",
+        "daily activities",
+        "progressive",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "difficulty_climbing_stairs",
+      "category": "presenting complaint",
+      "clinical": "Difficulty climbing stairs due to muscle weakness.",
+      "lay": "I have difficulty climbing stairs.",
+      "source_quote": "made it difficult for him to climb stairs",
+      "importance": "key",
+      "keywords": [
+        "climbing stairs",
+        "difficulty",
+        "weakness"
+      ]
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "I haven't had any headaches.",
+      "source_quote": "denies experiencing any headaches",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_changes_in_vision",
+      "category": "negatives",
+      "clinical": "No changes in vision reported.",
+      "lay": "I haven't noticed any changes in my vision.",
+      "source_quote": "denies experiencing any changes in vision",
+      "importance": "supporting",
+      "keywords": [
+        "vision",
+        "changes",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "significant"
+      ]
+    },
+    {
+      "id": "not_on_medications",
+      "category": "medication",
+      "clinical": "Not currently on any medications.",
+      "lay": "I'm not taking any medications right now.",
+      "source_quote": "Not currently on any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "none"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker status.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "status"
+      ]
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use reported.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "occasional alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "use",
+        "occasional"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

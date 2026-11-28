@@ -19,6 +19,8 @@ from vip.voice import _gender, voice_instructions
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import extract_cases  # noqa: E402
+import check_cases  # noqa: E402
+import symptom_probes  # noqa: E402
 import fill_missing  # noqa: E402
 
 from test_vip import FakeOpenAI, get, post, post_stream, start  # noqa: E402
@@ -119,6 +121,29 @@ class EndingTests(unittest.TestCase):
         self.assertEqual(GOODBYE_NOTE, msgs[-2]["content"])
 
 
+class VarietyTests(unittest.TestCase):
+    def test_same_patient_differs_between_sessions(self):
+        case, persona = DATASET["RES0001"], PERSONAS["anxious"]
+        prompts = {PatientSession(case, persona, MockBrain()).system_prompt for _ in range(12)}
+        self.assertGreater(len(prompts), 6)  # each consultation gets its own "today"
+        self.assertTrue(all("TODAY" in p and case["facts"][0]["lay"] in p for p in prompts))  # facts unchanged
+        self.assertNotIn("Not great, to be honest", next(iter(prompts)))  # no stock answer to copy
+
+    def test_patient_replies_at_temperature_0_9(self):
+        from vip.patient import OpenAIBrain
+        sent = {}
+
+        class Client:
+            def chat_json(self, model, messages, name, schema, temperature, max_tokens=None):
+                sent["t"] = temperature
+                return {"reply": "Hi.", "emotion": "neutral", "revealed_fact_ids": [], "new_details": [],
+                        "ending": False, "delivery": ""}, {}
+
+        session = PatientSession(DATASET["RES0001"], PERSONAS["anxious"], OpenAIBrain(Client(), "gpt-4o-mini"))
+        session.ask("How are you doing?")
+        self.assertEqual(0.9, sent["t"])
+
+
 class ServerTests(unittest.TestCase):
     def test_real_cases_difficulty_and_lock(self):
         server = start(make_server(replace(get_settings(), api_key="", port=0)))
@@ -216,6 +241,33 @@ class TracingTests(unittest.TestCase):
         self.assertIn("left side", chat["reply"])
 
 
+class SymptomReferenceTests(unittest.TestCase):
+    """reference/textbook_symptoms.json: MedlinePlus symptom lists (scripts/fetch_symptoms.py)."""
+
+    def test_reference_is_sourced_and_points_at_real_cases(self):
+        ref = json.loads((ROOT / "reference" / "textbook_symptoms.json").read_text())
+        self.assertGreaterEqual(len(ref["conditions"]), 25)
+        for name, c in ref["conditions"].items():
+            self.assertTrue(c["url"].startswith("https://medlineplus.gov/"), name)
+            self.assertTrue(c["symptoms"], name)
+            for s in c["symptoms"]:
+                self.assertTrue(s["source_text"] and s["ask"].endswith("?"), (name, s))
+            for cid in c["case_ids"]:
+                self.assertIn(cid, DATASET)
+
+    def test_symptom_status_and_answer_reading(self):
+        case = {"facts": [
+            {"category": "presenting complaint", "clinical": "Shortness of breath on exertion", "lay": "I get out of breath."},
+            {"category": "negatives", "clinical": "No hemoptysis", "lay": "No blood."}]}
+        breath = r"short(ness)? of breath|out of breath"
+        self.assertEqual("present", symptom_probes.fact_status(case, breath))
+        self.assertEqual("denied", symptom_probes.fact_status(case, r"ha?emoptysis"))
+        self.assertEqual("absent", symptom_probes.fact_status(case, r"wheez"))
+        for reply, want in [("No, not that I've noticed.", "no"), ("Yeah, a bit when I walk.", "yes"),
+                            ("Um... I'm not sure, maybe?", "unclear"), ("Nope.", "no"), ("I have, yes.", "yes")]:
+            self.assertEqual(want, symptom_probes.classify(reply), reply)
+
+
 class PipelineTests(unittest.TestCase):
     def test_extraction_quote_check_dedupe_and_fill(self):
         transcript = "D: What brings you in?\nP: I've had this cough for about 3 days.\nD: Any fever?\nP: No.\n"
@@ -243,6 +295,49 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(case["generated"]["gender"] and case["generated"]["age"])
         self.assertGreaterEqual(age_years(case["patient"]["age"]), 16)  # speaks for themselves: an adult
         self.assertGreater(cost, 0)
+
+    def test_invented_names_are_varied_and_real_ones_kept(self):
+        from collections import Counter
+        names = Counter(c["patient"]["name"] for c in DATASET.values())
+        self.assertGreater(len(names), 50)
+        self.assertLess(names.most_common(1)[0][1], 15)  # was: Alex 77, Emily 77, John 68
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / "t.txt"
+            src.write_text("D: Hi, what's your name?\nP: I'm Ahmet. I've had a cough.\n")
+            base = {"case_id": "X9", "source_transcript": str(src), "facts": [], "opening_line": "Hi."}
+            kept = {**base, "patient": {"name": "Ahmet", "age": "40", "gender": "male", "occupation": "x"}}
+            self.assertIsNone(fill_missing.pick_name(kept, random.Random(1)))
+            made_up = {**base, "patient": {"name": "Emily", "age": "40", "gender": "male", "occupation": "x"},
+                       "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "Emily has no allergies."}]}
+            self.assertIn("name", fill_missing.fill_case(made_up))
+            new = made_up["patient"]["name"]
+            self.assertIn(new, fill_missing.NAMES["male"])
+            self.assertEqual(f"{new} has no allergies.", made_up["facts"][0]["lay"])
+            self.assertEqual([], fill_missing.fill_case(made_up))  # idempotent
+        gone = {"case_id": "X8", "source_transcript": "data/missing.txt",
+                "patient": {"name": "Alex", "gender": "male"}, "facts": []}
+        self.assertIsNone(fill_missing.pick_name(gone, random.Random(1)))  # no source: can't tell, keep it
+        role = {"case_id": "X7", "source_transcript": "data/missing.txt", "opening_line": "Hi.",
+                "patient": {"name": "daughter", "age": "40", "gender": "female", "occupation": "x"},
+                "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "My daughter has none."}]}
+        fill_missing.fill_case(role)
+        self.assertIn(role["patient"]["name"], fill_missing.NAMES["female"])  # a role word is not a name
+        self.assertEqual("My daughter has none.", role["facts"][0]["lay"])     # and the facts keep the word
+
+    def test_committed_cases_are_consistent(self):  # scripts/check_cases.py over every case the app uses
+        bad = {cid: check_cases.problems(c) for cid, c in DATASET.items() if check_cases.problems(c)}
+        self.assertEqual({}, bad)
+        self.assertTrue(check_cases.problems({"case_id": "Z", "speaker": "patient", "facts": [
+            {"category": "social history", "clinical": "x", "lay": "I'm pregnant again."}],
+            "patient": {"name": "Oliver", "age": "30", "gender": "male", "occupation": "retired"}}))
+
+    def test_tidy_fixes_extraction_slips(self):
+        case = {"case_id": "Z2", "speaker": "parent or carer of the patient", "source_transcript": "data/none.txt",
+                "patient": {"name": "Vincent", "age": "newborn", "gender": "M", "occupation": "null"},
+                "facts": [{"category": "presenting complaint", "clinical": "x", "lay": l} for l in
+                          ("I was stung by a wasp.", "My lips feel odd.", "I'm short of breath.")]}
+        fill_missing.tidy(case)
+        self.assertEqual(("male", "2 weeks", "patient"), (case["patient"]["gender"], case["patient"]["age"], case["speaker"]))
 
     def test_carer_gender_from_pronouns(self):
         case = {"case_id": "Y", "speaker": "mother of the patient", "patient": {"gender": "null"},

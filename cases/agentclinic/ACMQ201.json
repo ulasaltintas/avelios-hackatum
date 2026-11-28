@@ -1,0 +1,242 @@
+{
+  "case_id": "ACMQ201",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#201",
+  "reviewed": false,
+  "source": "ACMQ201 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Somatization disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Chloe",
+    "age": "21 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having some pain in my right arm.",
+  "facts": [
+    {
+      "id": "right_arm_pain",
+      "category": "presenting complaint",
+      "clinical": "Right arm pain with limited range of motion.",
+      "lay": "I've been experiencing right arm pain and limited range of motion.",
+      "source_quote": "right arm pain and limited range of motion",
+      "importance": "key",
+      "keywords": [
+        "arm pain",
+        "range of motion",
+        "right arm",
+        "pain"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea as a secondary symptom.",
+      "lay": "I've also had diarrhea.",
+      "source_quote": "diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel movements",
+        "stool",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea as a secondary symptom.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "stomach",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "pain_during_intercourse",
+      "category": "presenting complaint",
+      "clinical": "Pain during intercourse reported.",
+      "lay": "I have pain during intercourse.",
+      "source_quote": "pain during intercourse",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "intercourse",
+        "sexual activity",
+        "pelvic pain"
+      ]
+    },
+    {
+      "id": "no_injury",
+      "category": "negatives",
+      "clinical": "No recall of injury or trauma to the arm.",
+      "lay": "I can't recall any injury or trauma to my arm.",
+      "source_quote": "cannot recall any injury or trauma to her arm",
+      "importance": "supporting",
+      "keywords": [
+        "injury",
+        "trauma",
+        "arm",
+        "pain"
+      ]
+    },
+    {
+      "id": "multiple_er_visits",
+      "category": "past medical history",
+      "clinical": "Multiple ER visits in the past year for similar symptoms.",
+      "lay": "I've had to go to the ER multiple times in the past year for similar symptoms.",
+      "source_quote": "multiple ER visits in the past year with similar presentations",
+      "importance": "supporting",
+      "keywords": [
+        "ER visits",
+        "emergency",
+        "symptoms",
+        "healthcare"
+      ]
+    },
+    {
+      "id": "monogamous_relationship",
+      "category": "social history",
+      "clinical": "Currently in a monogamous relationship.",
+      "lay": "I'm currently in a monogamous relationship.",
+      "source_quote": "Currently in a monogamous relationship",
+      "importance": "supporting",
+      "keywords": [
+        "relationship",
+        "partner",
+        "sexual activity",
+        "monogamous"
+      ]
+    },
+    {
+      "id": "no_tobacco_use",
+      "category": "social history",
+      "clinical": "Does not use tobacco.",
+      "lay": "I don't use tobacco.",
+      "source_quote": "Does not use tobacco",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "smoking",
+        "substance use",
+        "health"
+      ]
+    },
+    {
+      "id": "moderate_alcohol_use",
+      "category": "social history",
+      "clinical": "Moderate alcohol use reported.",
+      "lay": "I drink alcohol moderately.",
+      "source_quote": "moderate alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "substance use",
+        "health"
+      ]
+    },
+    {
+      "id": "general_malaise",
+      "category": "presenting complaint",
+      "clinical": "Reports general malaise.",
+      "lay": "I've been feeling generally unwell.",
+      "source_quote": "Reports general malaise",
+      "importance": "supporting",
+      "keywords": [
+        "malaise",
+        "fatigue",
+        "well-being",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "gastrointestinal",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_chills",
+      "category": "negatives",
+      "clinical": "Denies chills.",
+      "lay": "I don't have chills.",
+      "source_quote": "denies chills",
+      "importance": "supporting",
+      "keywords": [
+        "chills",
+        "fever",
+        "symptoms",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_weight_changes",
+      "category": "negatives",
+      "clinical": "Denies weight changes.",
+      "lay": "I haven't had any weight changes.",
+      "source_quote": "denies weight changes",
+      "importance": "supporting",
+      "keywords": [
+        "weight",
+        "changes",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "denies urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary",
+        "symptoms",
+        "health",
+        "bladder"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

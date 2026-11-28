@@ -1,0 +1,163 @@
+{
+  "case_id": "ACMQ024",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#24",
+  "reviewed": false,
+  "source": "ACMQ024 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Irritable Bowel Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Anna",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having chronic diarrhea for the past four months.",
+  "facts": [
+    {
+      "id": "chronic_diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic diarrhea lasting four months.",
+      "lay": "I've been experiencing chronic diarrhea on most days for the past four months.",
+      "source_quote": "chronic diarrhea on most days for the past four months.",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "duration",
+        "frequency",
+        "chronic"
+      ]
+    },
+    {
+      "id": "lower_abdominal_discomfort",
+      "category": "presenting complaint",
+      "clinical": "Lower abdominal discomfort associated with bowel movements.",
+      "lay": "I have lower abdominal discomfort and cramping.",
+      "source_quote": "lower abdominal discomfort and cramping",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "discomfort",
+        "cramping"
+      ]
+    },
+    {
+      "id": "cramping_relieved_by_diarrhea",
+      "category": "presenting complaint",
+      "clinical": "Cramping relieved by bowel movements.",
+      "lay": "The cramping is relieved by diarrhea.",
+      "source_quote": "cramping relieved by diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "cramping",
+        "relief",
+        "bowel movement"
+      ]
+    },
+    {
+      "id": "sensation_of_urgency",
+      "category": "presenting complaint",
+      "clinical": "Urgency before bowel movements.",
+      "lay": "I feel an urgent need to go to the bathroom.",
+      "source_quote": "sensation of urgency before bowel movement",
+      "importance": "key",
+      "keywords": [
+        "urgency",
+        "bowel movement",
+        "need to go"
+      ]
+    },
+    {
+      "id": "mucus_discharge",
+      "category": "presenting complaint",
+      "clinical": "Bowel movements occasionally accompanied by mucus discharge.",
+      "lay": "Sometimes my bowel movements have mucus discharge.",
+      "source_quote": "occasionally accompanied by mucus discharge",
+      "importance": "supporting",
+      "keywords": [
+        "mucus",
+        "discharge",
+        "bowel movement"
+      ]
+    },
+    {
+      "id": "feeling_of_incomplete_evacuations",
+      "category": "presenting complaint",
+      "clinical": "Feeling of incomplete evacuation after bowel movements.",
+      "lay": "I often feel like I haven't completely emptied my bowels after going.",
+      "source_quote": "feeling of incomplete evacuation post bowel movement",
+      "importance": "supporting",
+      "keywords": [
+        "incomplete evacuation",
+        "bowel movement",
+        "sensation"
+      ]
+    },
+    {
+      "id": "no_recent_weight_change",
+      "category": "negatives",
+      "clinical": "Denies recent weight change.",
+      "lay": "I haven't had any recent weight change.",
+      "source_quote": "Denies any recent weight change",
+      "importance": "supporting",
+      "keywords": [
+        "weight change",
+        "loss",
+        "gain"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies any recent weight change, fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Denies nausea.",
+      "lay": "I haven't felt nauseous.",
+      "source_quote": "Denies any recent weight change, fever, nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "Denies any recent weight change, fever, nausea, or vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

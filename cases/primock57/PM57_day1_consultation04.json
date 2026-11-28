@@ -1,0 +1,162 @@
+{
+  "case_id": "PM57_day1_consultation04",
+  "source_transcript": "data/primock57/transcripts/day1_consultation04.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation04 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory tract infection",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Alex",
+    "age": "53 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been feeling kind of under the weather for the past four days.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of sore throat for four days.",
+      "lay": "I've been feeling kind of under the weather for the past four days.",
+      "source_quote": "I've been feeling kind of uh under the weather for the past four days.",
+      "importance": "key",
+      "keywords": [
+        "sore throat",
+        "duration",
+        "onset",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "sore_throat_character",
+      "category": "presenting complaint",
+      "clinical": "Character of sore throat was painful initially.",
+      "lay": "It started with a sore throat and runny nose.",
+      "source_quote": "It started with the um, uh sore throat and runny nose.",
+      "importance": "key",
+      "keywords": [
+        "sore throat",
+        "pain",
+        "character"
+      ]
+    },
+    {
+      "id": "sore_throat_swallowing_pain",
+      "category": "presenting complaint",
+      "clinical": "Painful swallowing for one to two days.",
+      "lay": "It was quite painful to swallow, for one or two days.",
+      "source_quote": "it was uh, it was quite painful to swallow, for one or two days.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "swallowing",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Presence of runny nose with congestion.",
+      "lay": "I have a runny nose and I'm quite congested.",
+      "source_quote": "I think I, it all started with, uh, this colleague of mine, she just kept sneezing next to me.",
+      "importance": "key",
+      "keywords": [
+        "runny nose",
+        "congestion",
+        "discharge"
+      ]
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough started recently, one day ago.",
+      "lay": "The cough started recently, like just maybe yesterday.",
+      "source_quote": "that started recently, like just uh um maybe yesterday.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry and constant.",
+      "lay": "It's a dry cough for now, it's not very painful but it's sort of there, all the time.",
+      "source_quote": "it's uh, it's dry for now, it's it's not very painful but it's sort of there, all the time.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "dry",
+        "constant"
+      ]
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Experiencing night sweats for the past four days.",
+      "lay": "I've been having night sweats, that's very odd actually.",
+      "source_quote": "I'm also having uh night sweats.",
+      "importance": "key",
+      "keywords": [
+        "night sweats",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "fever_initial",
+      "category": "presenting complaint",
+      "clinical": "Had initial fever that is now settling.",
+      "lay": "I had some fever in the beginning, but it's now sort of going down.",
+      "source_quote": "I had some some fever in the beginning, but it's now sort of uh going down.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "initial",
+        "settling"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Feels winded on exertion, no issues at rest.",
+      "lay": "I feel a bit winded on exertion.",
+      "source_quote": "I feel a bit winded on exertion.",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "exertion",
+        "rest"
+      ]
+    },
+    {
+      "id": "muscle_pain",
+      "category": "presenting complaint",
+      "clinical": "Experiencing muscle pain and general aches.",
+      "lay": "I've been having some muscle pain that started in the past couple days.",
+      "source_quote": "Yeah, yeah. Yeah that's, that sort of started in the past couple days.",
+      "importance": "supporting",
+      "keywords": [
+        "muscle pain",
+        "aches",
+        "duration"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

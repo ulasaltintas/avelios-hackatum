@@ -1,0 +1,141 @@
+{
+  "case_id": "ACMQ086",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#86",
+  "reviewed": false,
+  "source": "ACMQ086 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Leprosy",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ben",
+    "age": "50 years",
+    "gender": "male",
+    "occupation": "farmer"
+  },
+  "opening_line": "I've had this itchy rash for a year now.",
+  "facts": [
+    {
+      "id": "itchy_rash_duration",
+      "category": "presenting complaint",
+      "clinical": "Chronic pruritic rash on upper body and face.",
+      "lay": "I've been dealing with an itchy rash on my upper body and face for a year.",
+      "source_quote": "a year-long history of an itchy rash on his upper body and face.",
+      "importance": "key",
+      "keywords": [
+        "itchy",
+        "rash",
+        "duration",
+        "upper body",
+        "face"
+      ]
+    },
+    {
+      "id": "numbness_tingling",
+      "category": "presenting complaint",
+      "clinical": "Numbness and tingling sensation in both palms.",
+      "lay": "I've been feeling numbness and tingling in both of my palms.",
+      "source_quote": "numbness and tingling sensation on both palms.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "tingling",
+        "palms",
+        "sensation"
+      ]
+    },
+    {
+      "id": "thinning_eyebrows",
+      "category": "presenting complaint",
+      "clinical": "Thinning of the eyebrows.",
+      "lay": "I've noticed that my eyebrows are thinning.",
+      "source_quote": "Thinning of the eyebrows.",
+      "importance": "supporting",
+      "keywords": [
+        "thinning",
+        "eyebrows"
+      ]
+    },
+    {
+      "id": "loss_of_eyelashes",
+      "category": "presenting complaint",
+      "clinical": "Loss of some eyelashes.",
+      "lay": "I've lost some of my eyelashes.",
+      "source_quote": "Loss of some eyelashes.",
+      "importance": "supporting",
+      "keywords": [
+        "loss",
+        "eyelashes"
+      ]
+    },
+    {
+      "id": "hypopigmented_macules",
+      "category": "presenting complaint",
+      "clinical": "Hypopigmented macules around the elbows.",
+      "lay": "I have some lighter spots around my elbows.",
+      "source_quote": "Hypopigmented macules around the elbows.",
+      "importance": "supporting",
+      "keywords": [
+        "hypopigmented",
+        "macules",
+        "elbows"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss"
+      ]
+    },
+    {
+      "id": "no_changes_in_vision",
+      "category": "negatives",
+      "clinical": "Denies changes in vision.",
+      "lay": "I haven't noticed any changes in my vision.",
+      "source_quote": "Denies changes in vision.",
+      "importance": "supporting",
+      "keywords": [
+        "changes in vision"
+      ]
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any respiratory symptoms.",
+      "lay": "I don't have any respiratory symptoms.",
+      "source_quote": "Denies any respiratory symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "respiratory symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

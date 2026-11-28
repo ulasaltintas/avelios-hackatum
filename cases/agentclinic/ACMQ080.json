@@ -1,0 +1,175 @@
+{
+  "case_id": "ACMQ080",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#80",
+  "reviewed": false,
+  "source": "ACMQ080 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Listeriosis",
+  "diagnosis_source": "stated",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Elif",
+    "age": "22 years",
+    "gender": "female",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been feeling really unwell lately.",
+  "facts": [
+    {
+      "id": "fever_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset of fever.",
+      "lay": "I've had a sudden fever.",
+      "source_quote": "sudden onset of fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "onset",
+        "sudden"
+      ]
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Presence of headache.",
+      "lay": "I've been having a headache.",
+      "source_quote": "headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "throbbing"
+      ]
+    },
+    {
+      "id": "anorexia",
+      "category": "presenting complaint",
+      "clinical": "Presence of anorexia.",
+      "lay": "I haven't felt like eating.",
+      "source_quote": "anorexia",
+      "importance": "supporting",
+      "keywords": [
+        "anorexia",
+        "appetite",
+        "eating"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Presence of fatigue.",
+      "lay": "I've been feeling really tired.",
+      "source_quote": "fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "exhaustion"
+      ]
+    },
+    {
+      "id": "malaise",
+      "category": "presenting complaint",
+      "clinical": "Presence of malaise.",
+      "lay": "I've been feeling unwell and weak.",
+      "source_quote": "malaise",
+      "importance": "supporting",
+      "keywords": [
+        "malaise",
+        "weakness",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "ice_cream_consumption",
+      "category": "presenting complaint",
+      "clinical": "Consumption of ice cream prior to symptom onset.",
+      "lay": "I ate ice cream 3 days before I got sick.",
+      "source_quote": "consumption of ice cream 3 days prior to the onset of symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "ice cream",
+        "food",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "I don't have a cough.",
+      "source_quote": "denies cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Denies shortness of breath.",
+      "lay": "I don't have shortness of breath.",
+      "source_quote": "denies shortness of breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Denies abdominal pain.",
+      "lay": "I don't have any abdominal pain.",
+      "source_quote": "denies abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "stomach",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I haven't had diarrhea.",
+      "source_quote": "denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "denies urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "urination",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

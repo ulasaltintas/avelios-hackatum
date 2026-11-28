@@ -1,0 +1,170 @@
+{
+  "case_id": "PM57_day2_consultation08",
+  "source_transcript": "data/primock57/transcripts/day2_consultation08.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation08 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "pyrexia of unknown origin (PUO)",
+  "diagnosis_source": "inferred",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Sarah",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "nurse"
+  },
+  "opening_line": "I've really not been feeling so well at all recently.",
+  "facts": [
+    {
+      "id": "fever_duration",
+      "category": "presenting complaint",
+      "clinical": "Fever lasting for one week.",
+      "lay": "I've been struggling with fever for the past week.",
+      "source_quote": "I've been struggling with fever for the past week.",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "duration",
+        "sweating",
+        "temperature"
+      ]
+    },
+    {
+      "id": "sweating",
+      "category": "presenting complaint",
+      "clinical": "Experiencing excessive sweating, including night sweats.",
+      "lay": "I'm just really hot and sweaty all the time.",
+      "source_quote": "I'm just, I'm really hot and sweaty all the time.",
+      "importance": "key",
+      "keywords": [
+        "sweating",
+        "night sweats",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Generalized muscle aches reported.",
+      "lay": "I'm aching all over really, my muscles are really aching.",
+      "source_quote": "I'm aching all over really, my muscles are really aching.",
+      "importance": "key",
+      "keywords": [
+        "muscle aches",
+        "pain",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Experiencing nausea and reduced appetite.",
+      "lay": "I'm feeling quite nauseous, so I've not been able to eat very much.",
+      "source_quote": "I'm feeling quite nauseous, uh, so I've not been able to eat very much.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "appetite",
+        "symptoms",
+        "eating"
+      ]
+    },
+    {
+      "id": "drinking_less",
+      "category": "presenting complaint",
+      "clinical": "Reduced fluid intake compared to normal.",
+      "lay": "I've been drinking but it's been quite a small amount.",
+      "source_quote": "I have been drinking but it's been quite a small amount.",
+      "importance": "supporting",
+      "keywords": [
+        "fluid intake",
+        "drinking",
+        "hydration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I haven't had any problems with my ears.",
+      "source_quote": "Not those sort of symptoms, really.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "respiratory",
+        "throat"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "No diarrhea reported.",
+      "lay": "Not really no, not that I can find.",
+      "source_quote": "And not, not really no, not that I can find.",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "gastrointestinal",
+        "symptoms",
+        "stool"
+      ]
+    },
+    {
+      "id": "no_rash",
+      "category": "negatives",
+      "clinical": "No rash observed on the body.",
+      "lay": "I haven't noticed any rashes, no.",
+      "source_quote": "Uh, I haven't noticed any rashes, no.",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "skin",
+        "symptoms",
+        "dermatological"
+      ]
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recent travel to Vietnam noted.",
+      "lay": "I went to Vietnam. I came back four weeks ago now.",
+      "source_quote": "I went to Vietnam. Uh, I came back four weeks ago now.",
+      "importance": "key",
+      "keywords": [
+        "travel",
+        "Vietnam",
+        "exposure",
+        "infection"
+      ]
+    },
+    {
+      "id": "malaria_prevention",
+      "category": "past medical history",
+      "clinical": "Took malaria preventative medication during travel.",
+      "lay": "I did take malaria preventative medication when I went out there.",
+      "source_quote": "I did, yes.",
+      "importance": "key",
+      "keywords": [
+        "malaria",
+        "prevention",
+        "medication",
+        "travel"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

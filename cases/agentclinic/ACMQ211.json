@@ -1,0 +1,180 @@
+{
+  "case_id": "ACMQ211",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#211",
+  "reviewed": false,
+  "source": "ACMQ211 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Bacillus cereus infection",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Oliver",
+    "age": "20 years",
+    "gender": "male",
+    "occupation": "college student"
+  },
+  "opening_line": "I've been having some really bad stomach cramps.",
+  "facts": [
+    {
+      "id": "abdominal_cramps_onset",
+      "category": "presenting complaint",
+      "clinical": "Sudden onset of abdominal cramps.",
+      "lay": "My abdominal cramps started suddenly.",
+      "source_quote": "began suddenly 2 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "abdominal cramps",
+        "onset",
+        "sudden"
+      ]
+    },
+    {
+      "id": "nausea_onset",
+      "category": "presenting complaint",
+      "clinical": "Nausea accompanying abdominal cramps.",
+      "lay": "I've been feeling nauseous.",
+      "source_quote": "nausea",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "vomiting_onset",
+      "category": "presenting complaint",
+      "clinical": "Vomiting accompanying abdominal cramps and nausea.",
+      "lay": "I've been vomiting.",
+      "source_quote": "vomiting",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "diarrhea_onset",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea accompanying abdominal cramps, nausea, and vomiting.",
+      "lay": "I've also had diarrhea.",
+      "source_quote": "diarrhea",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "food_intake",
+      "category": "presenting complaint",
+      "clinical": "Recent consumption of reheated food prior to symptom onset.",
+      "lay": "I ate some reheated food about an hour before I got sick.",
+      "source_quote": "eating reheated food from the afternoon, approximately 1 hour before symptom onset.",
+      "importance": "key",
+      "keywords": [
+        "food intake",
+        "reheated food"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_blood_in_stool",
+      "category": "negatives",
+      "clinical": "Denies blood in stool.",
+      "lay": "There's no blood in my stool.",
+      "source_quote": "blood in stool",
+      "importance": "supporting",
+      "keywords": [
+        "blood in stool",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "any urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "past conditions"
+      ]
+    },
+    {
+      "id": "no_food_allergies",
+      "category": "past medical history",
+      "clinical": "No known food allergies.",
+      "lay": "I don't have any food allergies.",
+      "source_quote": "No known food allergies.",
+      "importance": "supporting",
+      "keywords": [
+        "food allergies",
+        "medical history"
+      ]
+    },
+    {
+      "id": "high_stress_levels",
+      "category": "social history",
+      "clinical": "Experiencing high stress levels due to exams.",
+      "lay": "I'm really stressed out because of exams.",
+      "source_quote": "experiencing high stress levels.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "exams"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "No recent travel history.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "No recent travel history.",
+      "importance": "supporting",
+      "keywords": [
+        "travel history",
+        "recent travel"
+      ]
+    }
+  ],
+  "generated": {
+    "name": true
+  }
+}

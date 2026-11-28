@@ -1,0 +1,152 @@
+{
+  "case_id": "PM57_day2_consultation07",
+  "source_transcript": "data/primock57/transcripts/day2_consultation07.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation07 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "shortness_of_breath"
+  ],
+  "speaker": "patient",
+  "diagnosis": "acute cardiac event",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Jim",
+    "age": "65",
+    "gender": "male",
+    "occupation": "restaurant owner"
+  },
+  "opening_line": "I've been having some chest discomfort.",
+  "facts": [
+    {
+      "id": "chest_discomfort_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of chest discomfort during mild physical exertion.",
+      "lay": "I was having a bit of chest discomfort while gardening.",
+      "source_quote": "I was having, um, a bit of chest discomfort.",
+      "importance": "key",
+      "keywords": [
+        "chest discomfort",
+        "onset",
+        "gardening"
+      ]
+    },
+    {
+      "id": "chest_discomfort_character",
+      "category": "presenting complaint",
+      "clinical": "Pressure sensation in the chest, described as diffuse.",
+      "lay": "It feels like someone sitting on my chest.",
+      "source_quote": "feels like someone sitting on my chest.",
+      "importance": "key",
+      "keywords": [
+        "chest pressure",
+        "character",
+        "sensation"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Associated nausea without vomiting.",
+      "lay": "I've noticed a bit of nausea, not vomiting.",
+      "source_quote": "I've noticed, um, a bit of nausea, not, no vomiting",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "sweating",
+      "category": "presenting complaint",
+      "clinical": "Excessive sweating associated with chest discomfort.",
+      "lay": "I'm pretty sweaty.",
+      "source_quote": "I'm pretty sweaty.",
+      "importance": "supporting",
+      "keywords": [
+        "sweating",
+        "symptoms",
+        "chest discomfort"
+      ]
+    },
+    {
+      "id": "pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "Chest pain radiating to the left arm and shoulder.",
+      "lay": "It's mainly in my left arm and in my shoulder as well.",
+      "source_quote": "It's, it's, um, mainly in my left arm, er, it's feeling a little bit, um, er, painful, and, and in my shoulder as well.",
+      "importance": "key",
+      "keywords": [
+        "pain radiation",
+        "left arm",
+        "shoulder"
+      ]
+    },
+    {
+      "id": "no_previous_episodes",
+      "category": "negatives",
+      "clinical": "No previous episodes of similar chest discomfort.",
+      "lay": "No, this is the first time, actually.",
+      "source_quote": "No, this is the first time, actually.",
+      "importance": "key",
+      "keywords": [
+        "previous episodes",
+        "history",
+        "chest discomfort"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Chronic smoker, smoking 10 cigarettes per day for 15 years.",
+      "lay": "I smoke about ten cigarettes a day.",
+      "source_quote": "I smoke, um, a fair bit so I smoke about ten cigarettes, uh, a day.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history"
+      ]
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "Yeah, I have high blood pressure.",
+      "source_quote": "Yeah. Yeah, I have high blood, uh, blood pressure.",
+      "importance": "supporting",
+      "keywords": [
+        "high blood pressure",
+        "medical history",
+        "hypertension"
+      ]
+    },
+    {
+      "id": "family_history_heart_problems",
+      "category": "family history",
+      "clinical": "Family history of heart problems; father had a heart attack.",
+      "lay": "My father died of a heart attack, and my mother had some heart problems.",
+      "source_quote": "my, um, father died of a heart attack, um, and my mother had some heart problems.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "heart problems",
+        "father heart attack"
+      ]
+    },
+    {
+      "id": "allergy_to_aspirin",
+      "category": "allergies",
+      "clinical": "Allergy to aspirin causing mild allergic reaction.",
+      "lay": "I have an allergy to aspirin.",
+      "source_quote": "Yes, actually, I have, um, an allergy to aspirin.",
+      "importance": "supporting",
+      "keywords": [
+        "aspirin",
+        "allergy",
+        "medication"
+      ]
+    }
+  ]
+}

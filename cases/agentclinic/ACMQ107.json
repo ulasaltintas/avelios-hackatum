@@ -1,0 +1,153 @@
+{
+  "case_id": "ACMQ107",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#107",
+  "reviewed": false,
+  "source": "ACMQ107 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_respiratory_symptoms",
+    "no_gastrointestinal_symptoms"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Myasthenia gravis",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Chloe",
+    "age": "33 years",
+    "gender": "female",
+    "occupation": "electrician"
+  },
+  "opening_line": "I've been feeling really weak and tired lately.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Persistent fatigue and weakness, worsening towards the end of the day.",
+      "lay": "I've been feeling extremely fatigued and weak, especially towards the end of the day.",
+      "source_quote": "feeling extremely fatigued and weak, especially towards the end of the day",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "weakness",
+        "end of the day",
+        "self-care"
+      ]
+    },
+    {
+      "id": "difficulty_self_care",
+      "category": "presenting complaint",
+      "clinical": "Difficulty in self-care due to fatigue and weakness.",
+      "lay": "I've had difficulty in self-care because of how weak I feel.",
+      "source_quote": "difficulty in self-care",
+      "importance": "key",
+      "keywords": [
+        "self-care",
+        "weakness",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "mild_diplopia",
+      "category": "presenting complaint",
+      "clinical": "Mild diplopia as a secondary symptom.",
+      "lay": "I've been experiencing mild double vision.",
+      "source_quote": "Mild diplopia",
+      "importance": "supporting",
+      "keywords": [
+        "diplopia",
+        "double vision",
+        "visual symptoms"
+      ]
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recent travel, hiking, and camping activities.",
+      "lay": "I've been traveling, hiking, and camping recently.",
+      "source_quote": "traveling, hiking, and camping recently",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "hiking",
+        "camping"
+      ]
+    },
+    {
+      "id": "multiple_illnesses",
+      "category": "past medical history",
+      "clinical": "History of multiple illnesses in the recent past.",
+      "lay": "I've had multiple illnesses recently.",
+      "source_quote": "multiple illnesses in the recent past",
+      "importance": "supporting",
+      "keywords": [
+        "illnesses",
+        "recent",
+        "health history"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "Denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "any urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary",
+        "bladder",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

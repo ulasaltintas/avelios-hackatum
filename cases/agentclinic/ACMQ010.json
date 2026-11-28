@@ -1,0 +1,166 @@
+{
+  "case_id": "ACMQ010",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#10",
+  "reviewed": false,
+  "source": "ACMQ010 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_alcohol",
+    "no_illicit_drugs"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Endometritis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Fatima",
+    "age": "24 years",
+    "gender": "female",
+    "occupation": "pharmacist"
+  },
+  "opening_line": "I've been having some pain and discomfort since giving birth.",
+  "facts": [
+    {
+      "id": "uterine_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Uterine tenderness postpartum.",
+      "lay": "I've been having uterine tenderness.",
+      "source_quote": "Uterine tenderness.",
+      "importance": "key",
+      "keywords": [
+        "uterine tenderness",
+        "postpartum",
+        "pain",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "increased_frequency_of_urination",
+      "category": "presenting complaint",
+      "clinical": "Increased frequency of urination postpartum.",
+      "lay": "I've been urinating more frequently.",
+      "source_quote": "increased frequency of urination.",
+      "importance": "key",
+      "keywords": [
+        "urination",
+        "frequency",
+        "postpartum"
+      ]
+    },
+    {
+      "id": "decreased_bowel_sounds",
+      "category": "presenting complaint",
+      "clinical": "Decreased bowel sounds postpartum.",
+      "lay": "I've noticed a decrease in my bowel sounds.",
+      "source_quote": "decrease in bowel sounds.",
+      "importance": "supporting",
+      "keywords": [
+        "bowel sounds",
+        "decreased",
+        "postpartum"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Fever postpartum.",
+      "lay": "I've had a fever.",
+      "source_quote": "Fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "postpartum"
+      ]
+    },
+    {
+      "id": "no_urinary_pain",
+      "category": "negatives",
+      "clinical": "Denies urinary pain.",
+      "lay": "I don't have any urinary pain.",
+      "source_quote": "denies any urinary pain.",
+      "importance": "supporting",
+      "keywords": [
+        "urinary pain",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "denies any headache.",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't been vomiting.",
+      "source_quote": "denies any vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "denies any diarrhea.",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "Uncomplicated pregnancy and delivery.",
+      "lay": "I had an uncomplicated pregnancy.",
+      "source_quote": "Uncomplicated pregnancy leading up to a vaginal delivery.",
+      "importance": "supporting",
+      "keywords": [
+        "pregnancy",
+        "medical history",
+        "delivery"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Does not smoke.",
+      "lay": "I don't smoke.",
+      "source_quote": "Does not smoke.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

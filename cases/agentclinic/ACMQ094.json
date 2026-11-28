@@ -1,0 +1,110 @@
+{
+  "case_id": "ACMQ094",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#94",
+  "reviewed": false,
+  "source": "ACMQ094 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Boerhaave syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Ethan",
+    "age": "51 years",
+    "gender": "male",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been vomiting a lot after drinking.",
+  "facts": [
+    {
+      "id": "persistent_vomiting",
+      "category": "presenting complaint",
+      "clinical": "Forceful vomiting after alcohol consumption.",
+      "lay": "I've been vomiting a lot after drinking.",
+      "source_quote": "persistent, forceful vomiting",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "alcohol",
+        "forceful"
+      ]
+    },
+    {
+      "id": "choking_coughing",
+      "category": "presenting complaint",
+      "clinical": "Choking and coughing after retching.",
+      "lay": "I started to choke and cough forcefully.",
+      "source_quote": "starts to choke and cough forcefully",
+      "importance": "key",
+      "keywords": [
+        "choking",
+        "coughing",
+        "retching"
+      ]
+    },
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Chest pain following retching.",
+      "lay": "I experienced chest pain after that.",
+      "source_quote": "experiencing chest pain",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "retching",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "inability_to_communicate",
+      "category": "presenting complaint",
+      "clinical": "Inability to communicate effectively due to distress.",
+      "lay": "I can't communicate well right now.",
+      "source_quote": "unable to communicate effectively",
+      "importance": "key",
+      "keywords": [
+        "communication",
+        "distress",
+        "confusion"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Reported alcohol use, significant consumption.",
+      "lay": "I drink alcohol, a lot sometimes.",
+      "source_quote": "Reported alcohol use; found next to an empty bottle of vodka.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "use"
+      ]
+    },
+    {
+      "id": "lyme_disease_history",
+      "category": "past medical history",
+      "clinical": "History of Lyme disease treated with doxycycline.",
+      "lay": "I was treated for Lyme disease recently.",
+      "source_quote": "recent treatment for Lyme disease with doxycycline",
+      "importance": "supporting",
+      "keywords": [
+        "Lyme disease",
+        "treatment",
+        "doxycycline"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

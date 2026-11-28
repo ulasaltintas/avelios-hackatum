@@ -1,0 +1,163 @@
+{
+  "case_id": "ACMQ098",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#98",
+  "reviewed": false,
+  "source": "ACMQ098 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Pemphigus vulgaris",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Sophie",
+    "age": "50 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having some painful blisters on my arm.",
+  "facts": [
+    {
+      "id": "blisters_onset",
+      "category": "presenting complaint",
+      "clinical": "Appearance of multiple flaccid blisters on the volar surface of the forearm.",
+      "lay": "The blisters on my forearm appeared 3 days ago.",
+      "source_quote": "The patient reports the appearance of blisters on her forearm 3 days ago.",
+      "importance": "key",
+      "keywords": [
+        "blisters",
+        "forearm",
+        "onset",
+        "pain"
+      ]
+    },
+    {
+      "id": "cheek_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain in the left cheek when eating.",
+      "lay": "I've had pain in my left cheek when eating.",
+      "source_quote": "pain in her left cheek when eating",
+      "importance": "key",
+      "keywords": [
+        "cheek pain",
+        "eating",
+        "onset"
+      ]
+    },
+    {
+      "id": "intercourse_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain during sexual intercourse.",
+      "lay": "I've been having pain during sexual intercourse.",
+      "source_quote": "pain during sexual intercourse for the past week",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "sexual intercourse",
+        "onset"
+      ]
+    },
+    {
+      "id": "ulcers",
+      "category": "presenting complaint",
+      "clinical": "Ulcers on the buccal, gingival, and vulvar mucosa.",
+      "lay": "I've noticed ulcers in my mouth and other areas.",
+      "source_quote": "Ulcers on the buccal, gingival, and vulvar mucosa",
+      "importance": "supporting",
+      "keywords": [
+        "ulcers",
+        "mucosa",
+        "oral"
+      ]
+    },
+    {
+      "id": "hiking_recently",
+      "category": "social history",
+      "clinical": "Recent hiking activity in the woods.",
+      "lay": "I've been hiking in the woods recently.",
+      "source_quote": "She has been hiking in the woods recently",
+      "importance": "supporting",
+      "keywords": [
+        "hiking",
+        "woods",
+        "activity"
+      ]
+    },
+    {
+      "id": "no_contact_poison_ivy",
+      "category": "negatives",
+      "clinical": "Denies contact with poison ivy.",
+      "lay": "I haven't come into contact with poison ivy.",
+      "source_quote": "denies contact with poison ivy",
+      "importance": "supporting",
+      "keywords": [
+        "poison ivy",
+        "contact",
+        "denial"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have a history of hypertension.",
+      "source_quote": "She has a history of hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medical history",
+        "condition"
+      ]
+    },
+    {
+      "id": "osteoarthritis",
+      "category": "past medical history",
+      "clinical": "History of osteoarthritis.",
+      "lay": "I also have osteoarthritis.",
+      "source_quote": "hypertension and osteoarthritis",
+      "importance": "supporting",
+      "keywords": [
+        "osteoarthritis",
+        "medical history",
+        "condition"
+      ]
+    },
+    {
+      "id": "captopril_start",
+      "category": "medication",
+      "clinical": "Recently started taking captopril.",
+      "lay": "I recently started taking captopril.",
+      "source_quote": "recently started taking captopril",
+      "importance": "supporting",
+      "keywords": [
+        "captopril",
+        "medication",
+        "start"
+      ]
+    },
+    {
+      "id": "meloxicam_discontinued",
+      "category": "medication",
+      "clinical": "Discontinued meloxicam 2 weeks ago.",
+      "lay": "I stopped taking meloxicam 2 weeks ago.",
+      "source_quote": "discontinued meloxicam 2 weeks ago",
+      "importance": "supporting",
+      "keywords": [
+        "meloxicam",
+        "discontinued",
+        "medication"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

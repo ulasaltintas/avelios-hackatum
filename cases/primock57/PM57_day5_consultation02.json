@@ -1,0 +1,242 @@
+{
+  "case_id": "PM57_day5_consultation02",
+  "source_transcript": "data/primock57/transcripts/day5_consultation02.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation02 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "allergy_clindamycin"
+  ],
+  "speaker": "patient",
+  "diagnosis": "urinary tract infection",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Susan",
+    "age": "49",
+    "gender": "female",
+    "occupation": "support worker"
+  },
+  "opening_line": "It hurts when I pee.",
+  "facts": [
+    {
+      "id": "dysuria_duration",
+      "category": "presenting complaint",
+      "clinical": "6 days of dysuria",
+      "lay": "It's been six days since it started hurting when I pee.",
+      "source_quote": "six days",
+      "importance": "key",
+      "keywords": [
+        "dysuria",
+        "duration",
+        "pain",
+        "urination",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "dysuria_character",
+      "category": "presenting complaint",
+      "clinical": "Burning and stinging sensation during urination",
+      "lay": "It hurts when I go to the loo.",
+      "source_quote": "it hurts when I go to the loo",
+      "importance": "key",
+      "keywords": [
+        "burning",
+        "stinging",
+        "pain",
+        "urination",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "urine_odour",
+      "category": "presenting complaint",
+      "clinical": "Strong odour of urine",
+      "lay": "I've got this very unpleasant smell that comes out.",
+      "source_quote": "very unpleasant smell",
+      "importance": "key",
+      "keywords": [
+        "urine",
+        "odour",
+        "smell",
+        "dysuria",
+        "infection"
+      ]
+    },
+    {
+      "id": "lower_abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Lower abdominal pain",
+      "lay": "I've got pain in my tummy.",
+      "source_quote": "pain in my tummy",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "location",
+        "symptoms",
+        "dysuria",
+        "pain"
+      ]
+    },
+    {
+      "id": "lower_abdominal_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Pain severity rated 7/10",
+      "lay": "I'd say it's a seven.",
+      "source_quote": "seven",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "severity",
+        "scale",
+        "dysuria",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "lower_abdominal_pain_pattern",
+      "category": "presenting complaint",
+      "clinical": "Pain comes and goes",
+      "lay": "The pain comes and goes.",
+      "source_quote": "comes and goes",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "pattern",
+        "dysuria",
+        "symptoms",
+        "abdominal"
+      ]
+    },
+    {
+      "id": "blood_in_urine",
+      "category": "presenting complaint",
+      "clinical": "Spotted blood in urine",
+      "lay": "I've had spotted blood in my urine.",
+      "source_quote": "spotted, uh, blood in my urine",
+      "importance": "key",
+      "keywords": [
+        "hematuria",
+        "blood",
+        "urine",
+        "dysuria",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported",
+      "lay": "I haven't felt feverish at all.",
+      "source_quote": "No, not at all",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "infection",
+        "dysuria"
+      ]
+    },
+    {
+      "id": "no_previous_urinary_issues",
+      "category": "past medical history",
+      "clinical": "No history of urinary infections",
+      "lay": "I've never had these symptoms before.",
+      "source_quote": "No",
+      "importance": "supporting",
+      "keywords": [
+        "urinary infections",
+        "history",
+        "dysuria",
+        "symptoms",
+        "medical history"
+      ]
+    },
+    {
+      "id": "ibs_history",
+      "category": "past medical history",
+      "clinical": "History of IBS",
+      "lay": "I had IBS before.",
+      "source_quote": "I had IBS before",
+      "importance": "supporting",
+      "keywords": [
+        "IBS",
+        "medical history",
+        "gastrointestinal",
+        "symptoms",
+        "past"
+      ]
+    },
+    {
+      "id": "medication_mebeverine",
+      "category": "medication",
+      "clinical": "Taking Mebeverine 200mg TDS",
+      "lay": "I take Mebeverine regularly.",
+      "source_quote": "I've had Mebeverine, Mebeverine. I've had Mebeverine.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "Mebeverine",
+        "dosage",
+        "treatment",
+        "IBS"
+      ]
+    },
+    {
+      "id": "social_history_living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with friends",
+      "lay": "I live with friends.",
+      "source_quote": "I live with friends",
+      "importance": "supporting",
+      "keywords": [
+        "living arrangement",
+        "social history",
+        "friends",
+        "support",
+        "environment"
+      ]
+    },
+    {
+      "id": "social_history_alcohol",
+      "category": "social history",
+      "clinical": "Drinks alcohol occasionally, 1 unit/week",
+      "lay": "I drink one glass of wine a week.",
+      "source_quote": "One glass of wine a week",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "social history",
+        "habits",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Non-smoker",
+      "lay": "I don't smoke.",
+      "source_quote": "No",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "habits",
+        "social history",
+        "lifestyle",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

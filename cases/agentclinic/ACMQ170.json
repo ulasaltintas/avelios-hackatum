@@ -1,0 +1,148 @@
+{
+  "case_id": "ACMQ170",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#170",
+  "reviewed": false,
+  "source": "ACMQ170 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Ewing sarcoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ahmed",
+    "age": "13 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been having pain in my left leg for a while now.",
+  "facts": [
+    {
+      "id": "left_leg_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressive left leg pain lasting for 2 months.",
+      "lay": "I've been experiencing progressive left leg pain for 2 months.",
+      "source_quote": "The patient has been experiencing progressive left leg pain for 2 months.",
+      "importance": "key",
+      "keywords": [
+        "leg pain",
+        "duration",
+        "progressive",
+        "left leg"
+      ]
+    },
+    {
+      "id": "sleep_interference",
+      "category": "presenting complaint",
+      "clinical": "Pain interfering with sleep.",
+      "lay": "The pain has been interfering with my sleep.",
+      "source_quote": "with recent interference with sleep.",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "interference",
+        "pain"
+      ]
+    },
+    {
+      "id": "growing_pains_treatment",
+      "category": "past medical history",
+      "clinical": "Treated for growing pains with ibuprofen without improvement.",
+      "lay": "I was treated for growing pains with ibuprofen, but it didn't help.",
+      "source_quote": "The pain was initially treated as 'growing pains' with ibuprofen, without improvement.",
+      "importance": "supporting",
+      "keywords": [
+        "growing pains",
+        "treatment",
+        "ibuprofen"
+      ]
+    },
+    {
+      "id": "history_of_trauma",
+      "category": "past medical history",
+      "clinical": "History of trauma to the left thigh.",
+      "lay": "I remember being hit in the thigh by a baseball.",
+      "source_quote": "He recalls being hit in the thigh by a baseball one week before the onset of symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "baseball"
+      ]
+    },
+    {
+      "id": "redness_and_swelling",
+      "category": "past medical history",
+      "clinical": "Redness and swelling in the thigh following injury.",
+      "lay": "After the injury, my thigh was red and swollen for several days.",
+      "source_quote": "resulting in redness and swelling that lasted several days.",
+      "importance": "supporting",
+      "keywords": [
+        "redness",
+        "swelling",
+        "injury"
+      ]
+    },
+    {
+      "id": "no_significant_past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "significant",
+        "none"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "No fever, weight loss, or other systemic symptoms reported.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "systemic symptoms",
+        "none"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "No fever, weight loss, or other systemic symptoms reported.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "systemic symptoms",
+        "none"
+      ]
+    },
+    {
+      "id": "no_other_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "No other systemic symptoms reported.",
+      "lay": "I don't have any other symptoms.",
+      "source_quote": "No fever, weight loss, or other systemic symptoms reported.",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms",
+        "none"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

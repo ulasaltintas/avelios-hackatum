@@ -1,0 +1,175 @@
+{
+  "case_id": "PM57_day1_consultation13",
+  "source_transcript": "data/primock57/transcripts/day1_consultation13.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation13 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "photophobia"
+  ],
+  "speaker": "patient",
+  "diagnosis": "migraine",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Adriana",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "IT worker"
+  },
+  "opening_line": "Well, I have this like really crazy headache that's been going on for a few days.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started three days ago.",
+      "lay": "It started around three days ago.",
+      "source_quote": "around three days ago, maybe.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "duration",
+        "headache"
+      ]
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is mainly around the right eye.",
+      "lay": "It mainly feels like it's around my right eye.",
+      "source_quote": "mainly, um, around my right eye.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "pain",
+        "headache"
+      ]
+    },
+    {
+      "id": "headache_character",
+      "category": "presenting complaint",
+      "clinical": "Headache is dull but can become sharper.",
+      "lay": "It's kind of dull but sometimes it gets a bit sharper.",
+      "source_quote": "it's kind of, it's dull but sometimes it gets a bit sharper.",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "nature",
+        "pain"
+      ]
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache severity rated as 8 out of 10.",
+      "lay": "Ohh it's probably an eight.",
+      "source_quote": "it's probably a eight.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "pain scale",
+        "headache"
+      ]
+    },
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache is constant but comes and goes in intensity.",
+      "lay": "It kind of comes and goes, but it is there all the time.",
+      "source_quote": "it kind of comes and goes. Um but, I mean it is there all the time.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "frequency",
+        "headache"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Patient feels nauseous but has not vomited.",
+      "lay": "I'm sick with the headache, but no vomiting.",
+      "source_quote": "I'm sick with the headache. But I, no vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain or stiffness reported.",
+      "lay": "No, I don't have neck pain.",
+      "source_quote": "Yeah. No.",
+      "importance": "supporting",
+      "keywords": [
+        "neck pain",
+        "stiffness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_head_injury",
+      "category": "negatives",
+      "clinical": "No recent head injuries reported.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no.",
+      "importance": "supporting",
+      "keywords": [
+        "head injury",
+        "trauma",
+        "history"
+      ]
+    },
+    {
+      "id": "family_history_migraines",
+      "category": "family history",
+      "clinical": "Family history of migraines in mother and sister.",
+      "lay": "My sister and my mom have them quite frequently.",
+      "source_quote": "my sister and my mom have them quite frequently.",
+      "importance": "key",
+      "keywords": [
+        "family history",
+        "migraines",
+        "genetics"
+      ]
+    },
+    {
+      "id": "no_regular_medication",
+      "category": "medication",
+      "clinical": "Patient does not take any regular medication.",
+      "lay": "Uh, no no.",
+      "source_quote": "Uh, no no.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "regular",
+        "treatment"
+      ]
+    },
+    {
+      "id": "social_smoking",
+      "category": "social history",
+      "clinical": "Patient socially smokes and drinks.",
+      "lay": "I socially smoke. And I drink only socially.",
+      "source_quote": "I socially smoke. And I drink only socially.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "alcohol",
+        "social habits"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

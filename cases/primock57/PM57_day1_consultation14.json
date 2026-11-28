@@ -1,0 +1,158 @@
+{
+  "case_id": "PM57_day1_consultation14",
+  "source_transcript": "data/primock57/transcripts/day1_consultation14.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation14 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory tract infection",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "April",
+    "age": "50",
+    "gender": "female",
+    "occupation": "developer"
+  },
+  "opening_line": "I've just been having this cough for quite a few days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough present for approximately 5-6 days.",
+      "lay": "I've just been having this cough for quite a few days.",
+      "source_quote": "I've just been having this like, cough, for quite a few days.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "duration",
+        "days"
+      ]
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Cough is dry in nature.",
+      "lay": "It's quite dry.",
+      "source_quote": "it's quite dry.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "dry",
+        "character"
+      ]
+    },
+    {
+      "id": "cough_keeps_awake",
+      "category": "presenting complaint",
+      "clinical": "Cough is continuous and disrupts sleep.",
+      "lay": "It keeps me up at night.",
+      "source_quote": "it like keeps me up at night as well, which is really annoying.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "sleep",
+        "disruption"
+      ]
+    },
+    {
+      "id": "runny_nose",
+      "category": "presenting complaint",
+      "clinical": "Patient has a runny nose.",
+      "lay": "My nose is running.",
+      "source_quote": "my nose is running.",
+      "importance": "supporting",
+      "keywords": [
+        "runny nose",
+        "nasal symptoms"
+      ]
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Throat irritation due to coughing, not severe.",
+      "lay": "My throat is irritated from coughing.",
+      "source_quote": "just my throat is irritated from coughing.",
+      "importance": "supporting",
+      "keywords": [
+        "sore throat",
+        "irritation",
+        "cough"
+      ]
+    },
+    {
+      "id": "feverish_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Patient experiences chills and feels feverish.",
+      "lay": "I've been having like, like shivers.",
+      "source_quote": "I've been having like, like shivers, even when I'm in, when I'm in bed.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "temperature"
+      ]
+    },
+    {
+      "id": "muscle_pain",
+      "category": "presenting complaint",
+      "clinical": "Patient reports muscle pain and weakness.",
+      "lay": "My muscle was really hurting.",
+      "source_quote": "my muscle was really hurting.",
+      "importance": "supporting",
+      "keywords": [
+        "muscle pain",
+        "weakness",
+        "myalgia"
+      ]
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting reported.",
+      "lay": "No, no nausea. No vomiting.",
+      "source_quote": "No. No, no nausea. No vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No not, not that either.",
+      "source_quote": "No not, not that either.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes and hypertension.",
+      "lay": "I have type two diabetes. And I have quite high blood pressure.",
+      "source_quote": "I have type two diabetes. And I have quite high blood pressure.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "diabetes",
+        "hypertension"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

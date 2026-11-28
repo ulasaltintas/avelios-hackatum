@@ -1,0 +1,151 @@
+{
+  "case_id": "ACMQ040",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#40",
+  "reviewed": false,
+  "source": "ACMQ040 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "difficulty_concentrate_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Essential thrombocythemia",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Daniel",
+    "age": "53 years",
+    "gender": "male",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been feeling really tired and having trouble concentrating.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "3-week history of fatigue",
+      "lay": "I've had fatigue for 3 weeks.",
+      "source_quote": "3-week history of fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "history"
+      ]
+    },
+    {
+      "id": "dyspnea_on_exertion",
+      "category": "presenting complaint",
+      "clinical": "Dyspnea on exertion",
+      "lay": "I have trouble breathing when I exert myself.",
+      "source_quote": "Dyspnea on exertion",
+      "importance": "key",
+      "keywords": [
+        "dyspnea",
+        "exertion",
+        "breathing difficulty"
+      ]
+    },
+    {
+      "id": "dizziness",
+      "category": "presenting complaint",
+      "clinical": "Dizziness",
+      "lay": "I've been feeling dizzy.",
+      "source_quote": "Dizziness",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "lightheadedness",
+        "symptom"
+      ]
+    },
+    {
+      "id": "digital_pain",
+      "category": "presenting complaint",
+      "clinical": "Digital pain that improves with cold",
+      "lay": "I have pain in my fingers that gets better with cold.",
+      "source_quote": "Digital pain that improves with cold",
+      "importance": "supporting",
+      "keywords": [
+        "digital pain",
+        "cold",
+        "improvement"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Hypertension managed with enalapril",
+      "lay": "I have high blood pressure that I'm treating with medication.",
+      "source_quote": "Hypertension, currently managed with enalapril",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medication",
+        "enalapril"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Smokes half a pack of cigarettes a day since age 20",
+      "lay": "I smoke half a pack of cigarettes a day.",
+      "source_quote": "Smokes half a pack of cigarettes a day since he was 20",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "denies any recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "denial",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_bleeding_disorders",
+      "category": "negatives",
+      "clinical": "Denies bleeding disorders",
+      "lay": "I don't have any bleeding disorders.",
+      "source_quote": "denies bleeding disorders",
+      "importance": "supporting",
+      "keywords": [
+        "bleeding disorders",
+        "denial",
+        "history"
+      ]
+    },
+    {
+      "id": "no_significant_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies significant weight loss",
+      "lay": "I haven't lost a lot of weight recently.",
+      "source_quote": "denies significant weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "denial",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "case_id": "ACMQ004",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#4",
+  "reviewed": false,
+  "source": "ACMQ004 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "fatigue_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Diffuse large B-cell lymphoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Noah",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been feeling really tired and have some pain in my stomach.",
+  "facts": [
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Worsening abdominal pain for 4 weeks.",
+      "lay": "My abdominal pain has been getting worse for the last 4 weeks.",
+      "source_quote": "worsening abdominal pain for the past 4 weeks",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "duration",
+        "worsening",
+        "severity"
+      ]
+    },
+    {
+      "id": "night_sweats",
+      "category": "presenting complaint",
+      "clinical": "Excessive night sweats reported.",
+      "lay": "I've been having excessive night sweats.",
+      "source_quote": "excessive night sweats",
+      "importance": "key",
+      "keywords": [
+        "night sweats",
+        "excessive",
+        "sleep disturbances"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Weight loss of approximately 5.4 kg (12 lb).",
+      "lay": "I've lost about 5.4 kg (12 lb) recently.",
+      "source_quote": "noticeable weight loss of approximately 5.4 kg (12 lb)",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "amount",
+        "recent",
+        "significant"
+      ]
+    },
+    {
+      "id": "neck_swelling_duration",
+      "category": "presenting complaint",
+      "clinical": "Neck swelling developing over the last 4 days.",
+      "lay": "I've noticed neck swelling developing over the last 4 days.",
+      "source_quote": "neck swelling developing over the last 4 days",
+      "importance": "key",
+      "keywords": [
+        "neck swelling",
+        "duration",
+        "onset",
+        "swelling"
+      ]
+    },
+    {
+      "id": "fullness_in_belly",
+      "category": "presenting complaint",
+      "clinical": "Reports feeling an unusual fullness in the belly area.",
+      "lay": "I feel an unusual fullness in my belly area.",
+      "source_quote": "feeling an unusual fullness in the belly area",
+      "importance": "supporting",
+      "keywords": [
+        "fullness",
+        "belly",
+        "abdominal symptoms"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Denies cough.",
+      "lay": "I don't have a cough.",
+      "source_quote": "Denies cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent travel.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies recent travel",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "history",
+        "denial"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "History of smoking 1 pack per day for 30 years.",
+      "lay": "I smoke about a pack a day for the last 30 years.",
+      "source_quote": "history of smoking, 1 pack per day for the past 30 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "pack per day"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

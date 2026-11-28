@@ -1,0 +1,148 @@
+{
+  "case_id": "ACMQ176",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#176",
+  "reviewed": false,
+  "source": "ACMQ176 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Gastric peptic ulcer",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Zeynep",
+    "age": "38 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been having some stomach pain.",
+  "facts": [
+    {
+      "id": "epigastric_discomfort_duration",
+      "category": "presenting complaint",
+      "clinical": "Epigastric discomfort lasting for 2 hours.",
+      "lay": "I've been experiencing epigastric discomfort and cramping pain for the past 2 hours.",
+      "source_quote": "for the past 2 hours",
+      "importance": "key",
+      "keywords": [
+        "epigastric",
+        "discomfort",
+        "pain",
+        "duration"
+      ]
+    },
+    {
+      "id": "postprandial_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain mostly occurring after meals.",
+      "lay": "My pain mostly happens after I eat.",
+      "source_quote": "mostly postprandially",
+      "importance": "key",
+      "keywords": [
+        "postprandial",
+        "pain",
+        "eating",
+        "meals"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Recent unintentional weight loss due to meal avoidance.",
+      "lay": "I've lost weight recently because I've been avoiding meals to manage the pain.",
+      "source_quote": "recent unintentional weight loss due to meal avoidance",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "unintentional",
+        "meal avoidance"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Patient has a smoking habit.",
+      "lay": "I smoke.",
+      "source_quote": "She smokes",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "habit",
+        "tobacco"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Patient consumes alcohol occasionally.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "consumes alcohol occasionally",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "drinking"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Denies nausea.",
+      "lay": "I don't have nausea.",
+      "source_quote": "denies nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_change_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "Denies change in bowel habits.",
+      "lay": "My bowel habits haven't changed.",
+      "source_quote": "denies change in bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "change",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies any urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "denies any urinary symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

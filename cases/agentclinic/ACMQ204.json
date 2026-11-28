@@ -1,0 +1,152 @@
+{
+  "case_id": "ACMQ204",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#204",
+  "reviewed": false,
+  "source": "ACMQ204 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Vaginal septum",
+  "diagnosis_source": "stated",
+  "specialty": "womens-health",
+  "patient": {
+    "name": "Sofia",
+    "age": "16 years",
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "I've never had a menstrual period and I'm really worried about it.",
+  "facts": [
+    {
+      "id": "lack_of_menstruation",
+      "category": "presenting complaint",
+      "clinical": "Primary amenorrhea.",
+      "lay": "I've never had a menstrual period.",
+      "source_quote": "having never had a menstrual period",
+      "importance": "key",
+      "keywords": [
+        "menstruation",
+        "amenorrhea",
+        "menarche",
+        "period",
+        "delayed"
+      ]
+    },
+    {
+      "id": "anxiety_about_menarche",
+      "category": "presenting complaint",
+      "clinical": "Anxiety related to delayed menarche.",
+      "lay": "I'm anxious about not experiencing menarche like my peers.",
+      "source_quote": "expresses anxiety about not experiencing menarche like her peers",
+      "importance": "key",
+      "keywords": [
+        "anxiety",
+        "menarche",
+        "peers",
+        "concern"
+      ]
+    },
+    {
+      "id": "headaches_with_photosensitivity",
+      "category": "presenting complaint",
+      "clinical": "Intermittent headaches with photosensitivity and nausea.",
+      "lay": "I get intermittent headaches with photosensitivity and nausea.",
+      "source_quote": "intermittent headaches with photosensitivity and nausea",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "photosensitivity",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "breast_development_onset",
+      "category": "past medical history",
+      "clinical": "Breast development at age 13.",
+      "lay": "I developed breasts at age 13.",
+      "source_quote": "breast development at age 13",
+      "importance": "supporting",
+      "keywords": [
+        "breast development",
+        "puberty",
+        "milestones"
+      ]
+    },
+    {
+      "id": "competitive_ice_skater",
+      "category": "social history",
+      "clinical": "Engaged in competitive ice skating.",
+      "lay": "I'm a competitive ice skater.",
+      "source_quote": "history of competitive ice skating",
+      "importance": "supporting",
+      "keywords": [
+        "ice skating",
+        "sports",
+        "activity"
+      ]
+    },
+    {
+      "id": "no_sexual_activity",
+      "category": "negatives",
+      "clinical": "Denies any sexual activity.",
+      "lay": "I haven't had any sexual activity.",
+      "source_quote": "denies any sexual activity",
+      "importance": "supporting",
+      "keywords": [
+        "sexual activity",
+        "history",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "social history",
+      "clinical": "No medications or illicit substance use.",
+      "lay": "I don't take any medications or use illicit substances.",
+      "source_quote": "no medications or illicit substance use",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "substance use",
+        "history"
+      ]
+    },
+    {
+      "id": "family_history_migraine",
+      "category": "family history",
+      "clinical": "Family history of migraine headaches in mother.",
+      "lay": "My mother has migraine headaches.",
+      "source_quote": "family history includes migraine headaches in her mother",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "migraine",
+        "mother"
+      ]
+    },
+    {
+      "id": "family_history_bipolar",
+      "category": "family history",
+      "clinical": "Family history of bipolar disorder in sister.",
+      "lay": "My sister has bipolar disorder.",
+      "source_quote": "bipolar disorder in her sister",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "bipolar",
+        "sister"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

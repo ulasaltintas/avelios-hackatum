@@ -1,0 +1,143 @@
+{
+  "case_id": "PM57_day2_consultation02",
+  "source_transcript": "data/primock57/transcripts/day2_consultation02.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation02 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "elbow_swelling_pain"
+  ],
+  "speaker": "patient",
+  "diagnosis": "bursitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "John Smith",
+    "age": "53",
+    "gender": "male",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've noticed some swelling on my elbow.",
+  "facts": [
+    {
+      "id": "elbow_swelling_onset",
+      "category": "presenting complaint",
+      "clinical": "1 week history of swelling in the left elbow.",
+      "lay": "I just noticed this like about a week ago.",
+      "source_quote": "I just noticed this like about a week ago, or something?",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "elbow",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "elbow_swelling_location",
+      "category": "presenting complaint",
+      "clinical": "Swelling located on the left elbow.",
+      "lay": "It's the left elbow.",
+      "source_quote": "it's the, the left elbow.",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "elbow",
+        "location"
+      ]
+    },
+    {
+      "id": "elbow_swelling_character",
+      "category": "presenting complaint",
+      "clinical": "Swelling is slightly warm and feels like there is fluid inside.",
+      "lay": "It's slightly warm, and I cannot feel like this little bit fluid inside.",
+      "source_quote": "it's slightly warm. Um, and I, I cannot feel like this, little bit fluid in inside.",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "warmth",
+        "fluid"
+      ]
+    },
+    {
+      "id": "no_previous_elbow_swelling",
+      "category": "negatives",
+      "clinical": "No previous history of elbow swelling.",
+      "lay": "No, no I haven't noticed that before.",
+      "source_quote": "No, no I haven't noticed that before.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "elbow",
+        "swelling"
+      ]
+    },
+    {
+      "id": "no_injury_to_elbow",
+      "category": "negatives",
+      "clinical": "No history of injury to the elbow.",
+      "lay": "No, not really. Um, not that I know of.",
+      "source_quote": "No, not really. Um, not that I know of.",
+      "importance": "supporting",
+      "keywords": [
+        "injury",
+        "elbow",
+        "trauma"
+      ]
+    },
+    {
+      "id": "no_family_history_rheumatology",
+      "category": "negatives",
+      "clinical": "No family history of rheumatological diseases.",
+      "lay": "Um, no, well I, I do, well I think, I think I have something like uh, osteoarthritis.",
+      "source_quote": "Um, no, well I, I do, well I think, I think I have something like uh, osteoarthritis.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "rheumatology",
+        "disease"
+      ]
+    },
+    {
+      "id": "allergy_to_peanuts",
+      "category": "allergies",
+      "clinical": "Allergic to peanuts.",
+      "lay": "I'm allergic to, to peanuts.",
+      "source_quote": "I'm allergic to, to peanuts.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "peanuts",
+        "food"
+      ]
+    },
+    {
+      "id": "no_regular_medication",
+      "category": "medication",
+      "clinical": "Not on any regular medication.",
+      "lay": "Uh, no.",
+      "source_quote": "Uh, no.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "regular",
+        "prescription"
+      ]
+    },
+    {
+      "id": "active_lifestyle",
+      "category": "social history",
+      "clinical": "Exercises regularly, runs two to three times a week.",
+      "lay": "I run regularly, like two, three times a week.",
+      "source_quote": "I run regularly, like two, three times a week.",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "activity",
+        "lifestyle"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "PM57_day4_consultation06",
+  "source_transcript": "data/primock57/transcripts/day4_consultation06.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation06 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "visual_symptoms"
+  ],
+  "speaker": "patient",
+  "diagnosis": "migraine",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Maria",
+    "age": "33 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I'm having like a really, really strong headache.",
+  "facts": [
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "sudden onset headache",
+      "lay": "It started in the morning.",
+      "source_quote": "It started in the morning.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "when",
+        "time",
+        "started",
+        "morning"
+      ]
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "unilateral headache on the left side",
+      "lay": "It's in one side, the left side, only.",
+      "source_quote": "It's in uh, one side, uh, the left side, only.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "where",
+        "side",
+        "head",
+        "pain"
+      ]
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "severity score of 6/10",
+      "lay": "I have now, maybe five, well, six, six probably.",
+      "source_quote": "maybe five, well, six, six probably.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "pain scale",
+        "1 to 10",
+        "how bad",
+        "pain level"
+      ]
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "presenting complaint",
+      "clinical": "nausea with vomiting",
+      "lay": "I vomit twice.",
+      "source_quote": "I vomit twice.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "sick",
+        "feel sick",
+        "nauseous"
+      ]
+    },
+    {
+      "id": "no_previous_headaches",
+      "category": "negatives",
+      "clinical": "no history of similar headaches",
+      "lay": "Not really.",
+      "source_quote": "Um, well not, really.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "history",
+        "headaches",
+        "ever",
+        "before"
+      ]
+    },
+    {
+      "id": "no_neurological_symptoms",
+      "category": "negatives",
+      "clinical": "no weakness or coordination issues",
+      "lay": "No, no, no, no.",
+      "source_quote": "No, no , no, no.",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "neurological",
+        "symptoms",
+        "coordination",
+        "arms legs"
+      ]
+    },
+    {
+      "id": "family_history_migraines",
+      "category": "family history",
+      "clinical": "family history of migraines",
+      "lay": "My mother has migraines.",
+      "source_quote": "my mother has migraines.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "migraines",
+        "mother",
+        "genetic",
+        "history"
+      ]
+    },
+    {
+      "id": "family_history_hypothyroidism",
+      "category": "family history",
+      "clinical": "family history of hypothyroidism",
+      "lay": "I have hypothyroidism in the family.",
+      "source_quote": "I have hypothyroidism in the family.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "hypothyroidism",
+        "thyroid",
+        "mother",
+        "genetic"
+      ]
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "no regular medications",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "regular",
+        "taking",
+        "drugs",
+        "prescriptions"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

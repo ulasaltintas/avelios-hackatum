@@ -1,0 +1,124 @@
+{
+  "case_id": "ACMQ148",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#148",
+  "reviewed": false,
+  "source": "ACMQ148 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Autosomal dominant polycystic kidney disease",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Helen",
+    "age": "31 years",
+    "gender": "female",
+    "occupation": "middle school teacher"
+  },
+  "opening_line": "I've been having some flank pain for a while now.",
+  "facts": [
+    {
+      "id": "flank_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Intermittent flank pain for 5 months.",
+      "lay": "I've had intermittent flank pain for 5 months.",
+      "source_quote": "a 5-month history of intermittent flank pain.",
+      "importance": "key",
+      "keywords": [
+        "flank pain",
+        "duration",
+        "intermittent",
+        "history"
+      ]
+    },
+    {
+      "id": "urinary_tract_infections",
+      "category": "past medical history",
+      "clinical": "History of five urinary tract infections over the past 2 years.",
+      "lay": "I've had five urinary tract infections over the past 2 years.",
+      "source_quote": "having had five urinary tract infections over the past 2 years.",
+      "importance": "key",
+      "keywords": [
+        "urinary tract infections",
+        "history",
+        "recurrent"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fever.",
+      "lay": "I haven't had any fever recently.",
+      "source_quote": "Denies any recent fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "recent",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies significant weight loss.",
+      "lay": "I haven't experienced any significant weight loss.",
+      "source_quote": "No significant weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "significant",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_changes_in_habits",
+      "category": "negatives",
+      "clinical": "Denies significant changes in urinary or bowel habits.",
+      "lay": "I haven't noticed any changes in my urinary or bowel habits.",
+      "source_quote": "No noticeable changes in urinary or bowel habits.",
+      "importance": "supporting",
+      "keywords": [
+        "changes",
+        "urinary habits",
+        "bowel habits",
+        "denies"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

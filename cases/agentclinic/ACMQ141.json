@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ141",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#141",
+  "reviewed": false,
+  "source": "ACMQ141 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Bartter's syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "endocrine",
+  "patient": {
+    "name": "George",
+    "age": "9 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "He's been feeling weak and really thirsty lately.",
+  "facts": [
+    {
+      "id": "generalized_weakness",
+      "category": "presenting complaint",
+      "clinical": "Generalized weakness over the past few months.",
+      "lay": "He's been feeling weak for the past few months.",
+      "source_quote": "generalized weakness, increased urination, and increased thirst for the past few months.",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "fatigue",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "increased_urination",
+      "category": "presenting complaint",
+      "clinical": "Increased urination over the past few months.",
+      "lay": "He's been going to the bathroom a lot more than usual.",
+      "source_quote": "increased urination",
+      "importance": "key",
+      "keywords": [
+        "urination",
+        "frequency",
+        "polyuria"
+      ]
+    },
+    {
+      "id": "increased_thirst",
+      "category": "presenting complaint",
+      "clinical": "Increased thirst over the past few months.",
+      "lay": "He's been really thirsty all the time.",
+      "source_quote": "increased thirst",
+      "importance": "key",
+      "keywords": [
+        "thirst",
+        "polydipsia",
+        "hydration"
+      ]
+    },
+    {
+      "id": "sedentary_activities",
+      "category": "presenting complaint",
+      "clinical": "Preference for sedentary activities over physical play.",
+      "lay": "He prefers to stay inside and play video games instead of going outside.",
+      "source_quote": "increasingly preferring sedentary activities over playing outdoors.",
+      "importance": "supporting",
+      "keywords": [
+        "activity level",
+        "sedentary",
+        "exercise"
+      ]
+    },
+    {
+      "id": "constipation",
+      "category": "presenting complaint",
+      "clinical": "Frequent episodes of constipation since birth.",
+      "lay": "He's had a lot of constipation since he was born.",
+      "source_quote": "frequent episodes of constipation since birth.",
+      "importance": "supporting",
+      "keywords": [
+        "constipation",
+        "bowel habits",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "He hasn't had a fever.",
+      "source_quote": "No fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "He hasn't been vomiting.",
+      "source_quote": "no vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms reported.",
+      "lay": "He hasn't had any cough or trouble breathing.",
+      "source_quote": "no respiratory symptoms reported",
+      "importance": "supporting",
+      "keywords": [
+        "respiratory",
+        "cough",
+        "breathing"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

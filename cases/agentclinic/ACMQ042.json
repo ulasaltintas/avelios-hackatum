@@ -1,0 +1,150 @@
+{
+  "case_id": "ACMQ042",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#42",
+  "reviewed": false,
+  "source": "ACMQ042 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Genitopelvic pain disorder",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Amira",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "construction worker"
+  },
+  "opening_line": "I've been having discomfort during sexual activity.",
+  "facts": [
+    {
+      "id": "discomfort_sexual_activity",
+      "category": "presenting complaint",
+      "clinical": "Pain or discomfort during sexual intercourse.",
+      "lay": "I've been having discomfort during sexual activity.",
+      "source_quote": "Discomfort during sexual activity",
+      "importance": "key",
+      "keywords": [
+        "discomfort",
+        "pain",
+        "sexual activity",
+        "intercourse"
+      ]
+    },
+    {
+      "id": "difficulty_conceiving_duration",
+      "category": "presenting complaint",
+      "clinical": "Infertility for over 15 months.",
+      "lay": "We've been trying to conceive for 15 months without success.",
+      "source_quote": "have been trying to conceive for 15 months without success",
+      "importance": "key",
+      "keywords": [
+        "infertility",
+        "conceiving",
+        "duration",
+        "15 months"
+      ]
+    },
+    {
+      "id": "pelvic_floor_muscle_tension",
+      "category": "presenting complaint",
+      "clinical": "Tension in pelvic floor muscles during sexual activity.",
+      "lay": "I feel pelvic floor muscle tension during sexual activity.",
+      "source_quote": "Pelvic floor muscle tension during sexual activity",
+      "importance": "key",
+      "keywords": [
+        "pelvic floor",
+        "muscle tension",
+        "sexual activity"
+      ]
+    },
+    {
+      "id": "husband_erectile_dysfunction",
+      "category": "presenting complaint",
+      "clinical": "Occasional erectile dysfunction in partner.",
+      "lay": "My husband occasionally has difficulties maintaining an erection.",
+      "source_quote": "The husband occasionally has difficulties maintaining an erection",
+      "importance": "supporting",
+      "keywords": [
+        "erectile dysfunction",
+        "husband",
+        "sexual health"
+      ]
+    },
+    {
+      "id": "body_dysmorphic_disorder",
+      "category": "past medical history",
+      "clinical": "History of body dysmorphic disorder.",
+      "lay": "I was diagnosed with body dysmorphic disorder three years ago.",
+      "source_quote": "Diagnosed with body dysmorphic disorder three years ago",
+      "importance": "supporting",
+      "keywords": [
+        "body dysmorphic disorder",
+        "mental health",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "no_family_history_serious_illness",
+      "category": "family history",
+      "clinical": "No significant family medical history.",
+      "lay": "There's no family history of serious illness.",
+      "source_quote": "No family history of serious illness",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "serious illness"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "She is a non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "lifestyle",
+        "health"
+      ]
+    },
+    {
+      "id": "non_drinker",
+      "category": "social history",
+      "clinical": "Non-drinker.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "does not drink alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "lifestyle",
+        "health"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not currently taking any medications.",
+      "lay": "I'm not on any medications.",
+      "source_quote": "No medications",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "treatment",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

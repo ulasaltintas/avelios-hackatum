@@ -1,0 +1,172 @@
+{
+  "case_id": "PM57_day3_consultation08",
+  "source_transcript": "data/primock57/transcripts/day3_consultation08.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation08 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Upper respiratory tract infection",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "John",
+    "age": "43 years",
+    "gender": "male",
+    "occupation": "nurse"
+  },
+  "opening_line": "I've been coughing and have a cold for a few days.",
+  "facts": [
+    {
+      "id": "cough_duration",
+      "category": "presenting complaint",
+      "clinical": "Cough duration of 5 days.",
+      "lay": "It's been going on for about five days now.",
+      "source_quote": "it's been going on for, like a few days now.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "how long",
+        "days",
+        "cough"
+      ]
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Dry cough without sputum production.",
+      "lay": "It's like a dry cough, almost hacking.",
+      "source_quote": "it's like a dry cough Sort of like like, almost hacking",
+      "importance": "key",
+      "keywords": [
+        "cough character",
+        "dry",
+        "sputum",
+        "hacking"
+      ]
+    },
+    {
+      "id": "no_blood_in_cough",
+      "category": "negatives",
+      "clinical": "No hemoptysis reported.",
+      "lay": "I'm not bringing up any blood.",
+      "source_quote": "You're not bringing up any blood, are you?",
+      "importance": "key",
+      "keywords": [
+        "blood",
+        "hemoptysis",
+        "cough",
+        "sputum"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "I'm breathing fine, no shortness of breath.",
+      "source_quote": "No, no, no shortness , like yeah, I'm breathing fine.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "wheeze",
+        "chest"
+      ]
+    },
+    {
+      "id": "muscle_aches",
+      "category": "presenting complaint",
+      "clinical": "Muscle aches reported.",
+      "lay": "I've been having muscle aches.",
+      "source_quote": "kind of muscles aching and stuff",
+      "importance": "supporting",
+      "keywords": [
+        "muscle aches",
+        "aches",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Occasional headache reported.",
+      "lay": "I've had occasional headaches.",
+      "source_quote": "occasional feeling like headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptoms",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "normal_blood_sugar",
+      "category": "past medical history",
+      "clinical": "Blood sugar levels normal at the moment.",
+      "lay": "My blood sugar levels are normal right now.",
+      "source_quote": "no issues nothing like out of the ordinary there.",
+      "importance": "supporting",
+      "keywords": [
+        "blood sugar",
+        "diabetes",
+        "monitoring",
+        "levels"
+      ]
+    },
+    {
+      "id": "diabetes_duration",
+      "category": "past medical history",
+      "clinical": "Diabetes for 5-6 years.",
+      "lay": "I've been a diabetic for about five or six years.",
+      "source_quote": "like a, a few years, maybe five or six years.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "duration",
+        "years",
+        "history"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Regular medications include metformin and lisinopril.",
+      "lay": "I take metformin and lisinopril.",
+      "source_quote": "I take, um, uh, what's it called, it's like metformin. I'm a diabetic, so. And, um, I also, like have, uh, lisinopril .",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "metformin",
+        "lisinopril",
+        "diabetes",
+        "blood pressure"
+      ]
+    },
+    {
+      "id": "no_ibuprofen",
+      "category": "negatives",
+      "clinical": "No ibuprofen taken.",
+      "lay": "I haven't taken any ibuprofen.",
+      "source_quote": "Any Ibuprofen at all?",
+      "importance": "supporting",
+      "keywords": [
+        "ibuprofen",
+        "pain relief",
+        "medication",
+        "treatment"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

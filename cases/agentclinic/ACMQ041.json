@@ -1,0 +1,213 @@
+{
+  "case_id": "ACMQ041",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#41",
+  "reviewed": false,
+  "source": "ACMQ041 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Medullary Sponge Kidney",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "George",
+    "age": "42 years",
+    "gender": "male",
+    "occupation": "office worker"
+  },
+  "opening_line": "I've been having blood in my urine and pain in my side.",
+  "facts": [
+    {
+      "id": "hematuria",
+      "category": "presenting complaint",
+      "clinical": "Visible blood in urine.",
+      "lay": "I've been experiencing visible blood in my urine.",
+      "source_quote": "experiencing visible blood in his urine",
+      "importance": "key",
+      "keywords": [
+        "hematuria",
+        "blood in urine",
+        "urinary symptoms"
+      ]
+    },
+    {
+      "id": "right_flank_pain",
+      "category": "presenting complaint",
+      "clinical": "Discomfort in the right flank area.",
+      "lay": "I've had discomfort in my right flank.",
+      "source_quote": "discomfort in his right flank",
+      "importance": "key",
+      "keywords": [
+        "flank pain",
+        "right side",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_recent_trauma",
+      "category": "negatives",
+      "clinical": "No recent trauma to the flank area.",
+      "lay": "I haven't had any recent trauma to the area.",
+      "source_quote": "denies any recent trauma to the area",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injury",
+        "flank"
+      ]
+    },
+    {
+      "id": "recurrent_uti_history",
+      "category": "past medical history",
+      "clinical": "History of recurrent urinary tract infections.",
+      "lay": "I've had a series of urinary tract infections over the past few years.",
+      "source_quote": "a series of urinary tract infections over the past few years",
+      "importance": "supporting",
+      "keywords": [
+        "urinary tract infections",
+        "UTI",
+        "infection history"
+      ]
+    },
+    {
+      "id": "no_renal_dialysis",
+      "category": "past medical history",
+      "clinical": "No history of renal dialysis.",
+      "lay": "I have not been on renal dialysis.",
+      "source_quote": "has not been on renal dialysis",
+      "importance": "supporting",
+      "keywords": [
+        "renal dialysis",
+        "kidney treatment",
+        "dialysis history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "social habits"
+      ]
+    },
+    {
+      "id": "office_worker",
+      "category": "social history",
+      "clinical": "Works in an office setting.",
+      "lay": "I work in an office.",
+      "source_quote": "Works in an office setting",
+      "importance": "supporting",
+      "keywords": [
+        "occupation",
+        "work",
+        "office"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "Denies nausea.",
+      "lay": "I don't feel nauseous.",
+      "source_quote": "denies nausea",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies vomiting.",
+      "lay": "I haven't vomited.",
+      "source_quote": "denies vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I don't have diarrhea.",
+      "source_quote": "denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "bowel movements",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_dysuria",
+      "category": "negatives",
+      "clinical": "Denies dysuria.",
+      "lay": "I don't have any pain while urinating.",
+      "source_quote": "denies dysuria",
+      "importance": "supporting",
+      "keywords": [
+        "dysuria",
+        "painful urination",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "Denies any recent illnesses.",
+      "lay": "I haven't had any recent illnesses.",
+      "source_quote": "denies any recent illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "recent illnesses",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

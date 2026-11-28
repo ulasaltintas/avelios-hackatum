@@ -1,0 +1,140 @@
+{
+  "case_id": "PM57_day1_consultation15",
+  "source_transcript": "data/primock57/transcripts/day1_consultation15.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation15 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "diabetes_type"
+  ],
+  "speaker": "patient",
+  "diagnosis": "contact dermatitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Laura",
+    "age": "45",
+    "gender": "female",
+    "occupation": "housekeeper"
+  },
+  "opening_line": "I have soreness in my fingers and my hands are cracked.",
+  "facts": [
+    {
+      "id": "hand_soreness_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of hand soreness.",
+      "lay": "I have soreness in my fingers.",
+      "source_quote": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "importance": "key",
+      "keywords": [
+        "soreness",
+        "fingers",
+        "hands",
+        "cracked skin"
+      ]
+    },
+    {
+      "id": "hand_cracked_skin_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of cracked skin on hands.",
+      "lay": "I got it three, four months ago.",
+      "source_quote": "I got it three, four months ago.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "cracked skin",
+        "hands"
+      ]
+    },
+    {
+      "id": "hand_dryness",
+      "category": "presenting complaint",
+      "clinical": "Presence of dryness in hands.",
+      "lay": "It's very bad in my hands.",
+      "source_quote": "Like it's very, it's very bad in my hands.",
+      "importance": "key",
+      "keywords": [
+        "dryness",
+        "hands",
+        "skin"
+      ]
+    },
+    {
+      "id": "hand_itchiness",
+      "category": "presenting complaint",
+      "clinical": "Presence of itchiness in palms.",
+      "lay": "Yeah, it's itchy.",
+      "source_quote": "Yeah, it's itchy. Not all the time, but yeah, it does get itchy.",
+      "importance": "supporting",
+      "keywords": [
+        "itchiness",
+        "palms",
+        "skin"
+      ]
+    },
+    {
+      "id": "hand_bleeding",
+      "category": "presenting complaint",
+      "clinical": "Occasional bleeding from scratching hands.",
+      "lay": "Yes it has bled sometimes but, yeah.",
+      "source_quote": "I guess when I scratched it, yes it has bled sometimes but, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "bleeding",
+        "scratching",
+        "hands"
+      ]
+    },
+    {
+      "id": "job_as_housekeeper",
+      "category": "social history",
+      "clinical": "Occupation as a housekeeper.",
+      "lay": "I do work as a housekeeper.",
+      "source_quote": "I mean I am a, I do work as a housekeeper.",
+      "importance": "key",
+      "keywords": [
+        "occupation",
+        "housekeeper",
+        "job"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Denies smoking.",
+      "lay": "No, I don't smoke.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "Denies any allergies.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medications",
+        "history"
+      ]
+    },
+    {
+      "id": "no_other_conditions",
+      "category": "past medical history",
+      "clinical": "Denies any other medical conditions.",
+      "lay": "Um no.",
+      "source_quote": "Um no.",
+      "importance": "supporting",
+      "keywords": [
+        "medical conditions",
+        "history",
+        "other issues"
+      ]
+    }
+  ]
+}

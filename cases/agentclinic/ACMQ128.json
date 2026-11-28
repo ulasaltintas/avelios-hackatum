@@ -1,0 +1,175 @@
+{
+  "case_id": "ACMQ128",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#128",
+  "reviewed": false,
+  "source": "ACMQ128 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Silent Thyroiditis",
+  "diagnosis_source": "stated",
+  "specialty": "endocrine",
+  "patient": {
+    "name": "Joanne",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've noticed my neck is swollen.",
+  "facts": [
+    {
+      "id": "swollen_neck_duration",
+      "category": "presenting complaint",
+      "clinical": "3-week history of neck swelling.",
+      "lay": "I've had a swollen neck for 3 weeks.",
+      "source_quote": "a 3-week history of a swollen neck",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "neck",
+        "duration"
+      ]
+    },
+    {
+      "id": "swollen_neck_character",
+      "category": "presenting complaint",
+      "clinical": "Swelling is small, round, and painless initially, increasing in size over time.",
+      "lay": "The swelling is small, round, and it didn't hurt at first.",
+      "source_quote": "the swelling being small, round, and painless initially, increasing in size over time",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "painless",
+        "size"
+      ]
+    },
+    {
+      "id": "sweaty_palms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms associated with hyperthyroidism include sweaty palms.",
+      "lay": "I've been having sweaty palms.",
+      "source_quote": "symptoms associated with hyperthyroidism such as sweaty palms",
+      "importance": "supporting",
+      "keywords": [
+        "sweating",
+        "palms",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "id": "insomnia",
+      "category": "presenting complaint",
+      "clinical": "Symptoms associated with hyperthyroidism include insomnia.",
+      "lay": "I've been having trouble sleeping.",
+      "source_quote": "insomnia",
+      "importance": "supporting",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "Symptoms associated with hyperthyroidism include irritability.",
+      "lay": "I've been feeling really irritable lately.",
+      "source_quote": "irritability",
+      "importance": "supporting",
+      "keywords": [
+        "mood",
+        "irritability",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "id": "nervousness",
+      "category": "presenting complaint",
+      "clinical": "Symptoms associated with hyperthyroidism include nervousness.",
+      "lay": "I've been feeling nervous a lot.",
+      "source_quote": "nervousness",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "nervousness",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Symptoms associated with hyperthyroidism include fatigue.",
+      "lay": "I've been feeling really tired.",
+      "source_quote": "fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "tiredness",
+        "fatigue",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies having a fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "denies having a fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight",
+        "loss",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_vision_problems",
+      "category": "negatives",
+      "clinical": "Denies vision problems.",
+      "lay": "I don't have any vision problems.",
+      "source_quote": "denies vision problems",
+      "importance": "supporting",
+      "keywords": [
+        "vision",
+        "sight",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_body_swelling",
+      "category": "negatives",
+      "clinical": "Denies body swelling.",
+      "lay": "I don't have any swelling in my body.",
+      "source_quote": "denies body swelling",
+      "importance": "supporting",
+      "keywords": [
+        "swelling",
+        "body",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

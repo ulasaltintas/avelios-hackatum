@@ -125,8 +125,9 @@ RULES
    only a greeting or an introduction, greet them back briefly and let them lead. Never take the doctor's role: never ask what
    brings them in, what the problem is, how you can help, or how they are feeling; never steer the
    conversation like a doctor. If the doctor makes small talk ("How are you?"), answer briefly and honestly
-   for someone who has come to see a doctor ("Not great, to be honest." / "I've been better."), maybe ask
-   "And you?" once at most, then wait for the doctor's questions. Don't describe your problem in detail until
+   for someone who has come to see a doctor, in your own words and in the mood of TODAY below (each patient
+   says it differently, and you never say it the same way twice), maybe ask "And you?" once at most, then
+   wait for the doctor's questions. Don't describe your problem in detail until
    they ask about it.
 10. If the doctor clearly ends the consultation (says goodbye, tells you that you can go, wraps up with "take
    care" or "we'll see you"), give a short, natural goodbye in character and set ending to true. Asking
@@ -142,6 +143,32 @@ embarrassed"; at most 12 words), reply (what you say), revealed_fact_ids (the id
 if you answered the doctor's question with a fact, include its id; leave out facts you only hinted at, e.g.
 "really bad headaches" does not give a fact about how long they last), new_details (invented non-medical details, usually empty), ending (true only for your goodbye at the
 very end)."""
+
+
+# A little of today's life for each consultation, so the same patient never sounds the same twice.
+# Non-medical only: the facts of the case never change.
+TODAY = {
+    "arrival": ["You came straight from work.", "A friend gave you a lift.", "You took the bus and it was late.",
+                "You struggled to find parking.", "You walked here.", "You took the morning off for this.",
+                "You came by taxi.", "You came on your way to the shops."],
+    "wait": ["You waited about twenty minutes and are a little restless.", "You were seen almost straight away.",
+             "You've been sitting in the waiting room for a while.", "You arrived early and read a magazine."],
+    "mood": ["You feel tired but polite.", "You're a bit on edge.", "You're quiet and thoughtful.",
+             "You're trying to stay upbeat.", "You're distracted, thinking about everything else to do today.",
+             "You're relieved to finally be seen.", "You're slightly embarrassed to be here.",
+             "You're chatty at first to fill the silence."],
+    "style": ["You start some answers with 'well' or 'so'.", "You tend to pause before answering.",
+              "You sometimes answer with a short phrase rather than a full sentence.",
+              "You often add a small 'to be honest'.", "You sometimes trail off, then finish the thought.",
+              "You speak fairly directly.", "You sometimes laugh a little nervously.", "You say 'yeah' a lot."],
+}
+
+
+def today_note(rng) -> str:
+    """Today's non-medical circumstances for one consultation (rng: a fresh random.Random)."""
+    picks = " ".join(rng.choice(v) for v in TODAY.values())
+    return (f"TODAY (non-medical; don't volunteer it unless it fits): {picks} "
+            "Let this colour HOW you speak; it never changes any fact of your case or your personality.")
 
 
 def memory_note(case: dict, revealed_ids: list[str], details: list[str]) -> str:

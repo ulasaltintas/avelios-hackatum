@@ -1,0 +1,126 @@
+{
+  "case_id": "PM57_day1_consultation07",
+  "source_transcript": "data/primock57/transcripts/day1_consultation07.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation07 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "shortness_of_breath",
+    "joint_stiffness",
+    "no_chest_pain",
+    "no_nausea_vomiting"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral upper respiratory tract infection",
+  "diagnosis_source": "inferred",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Peter",
+    "age": "50 years",
+    "gender": "male",
+    "occupation": "factory worker"
+  },
+  "opening_line": "I'm not feeling very well.",
+  "facts": [
+    {
+      "id": "illness_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of illness is several days.",
+      "lay": "I haven't been feeling well for a good few days now.",
+      "source_quote": "I haven't been feeling well, for, a good few days, now",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "days",
+        "sick",
+        "illness",
+        "feeling unwell"
+      ]
+    },
+    {
+      "id": "cough_character",
+      "category": "presenting complaint",
+      "clinical": "Cough is mainly dry with some production in the morning.",
+      "lay": "I've got a cough, a cold.",
+      "source_quote": "I've got, a cough, a cold.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "dry",
+        "productive",
+        "morning",
+        "cold"
+      ]
+    },
+    {
+      "id": "sore_throat",
+      "category": "presenting complaint",
+      "clinical": "Presence of sore throat.",
+      "lay": "I've had a bit of a sore throat.",
+      "source_quote": "I've had a bit of a sore throat.",
+      "importance": "key",
+      "keywords": [
+        "sore throat",
+        "pain",
+        "throat",
+        "discomfort",
+        "swallowing"
+      ]
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Experiencing hot and cold sensations, but no measured fever.",
+      "lay": "I've noticed feeling hot and cold.",
+      "source_quote": "that's definitely something I've noticed.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "hot",
+        "cold",
+        "sweaty"
+      ]
+    },
+    {
+      "id": "diabetes_type",
+      "category": "past medical history",
+      "clinical": "Patient has type 2 diabetes.",
+      "lay": "I've got the diabetes, it's type two.",
+      "source_quote": "I've got the uh, I've got the diabetes.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type 2",
+        "medical history",
+        "chronic condition",
+        "health issues"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Patient has a history of high blood pressure.",
+      "lay": "the doctor I spoke to, he was sort of saying like, you know, as a bigger guy, it's kinda, it's kinda like, yeah.",
+      "source_quote": "he took my blood pressure and that said that was, that was high, uh, high, higher than it should be.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medical history",
+        "chronic condition",
+        "health issues"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

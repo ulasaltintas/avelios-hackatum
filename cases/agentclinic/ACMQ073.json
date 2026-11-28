@@ -1,0 +1,133 @@
+{
+  "case_id": "ACMQ073",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#73",
+  "reviewed": false,
+  "source": "ACMQ073 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_urination_changes"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "Physiological neonatal jaundice",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Emre",
+    "age": "5 days",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My baby has developed yellowish discoloration of the skin.",
+  "facts": [
+    {
+      "id": "yellow_discoloration_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of jaundice in a newborn.",
+      "lay": "I've noticed yellowish discoloration of his skin that started from the face.",
+      "source_quote": "yellowish discoloration of the skin that started from the face",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "yellow skin",
+        "newborn",
+        "discoloration",
+        "onset"
+      ]
+    },
+    {
+      "id": "yellow_discoloration_spread",
+      "category": "presenting complaint",
+      "clinical": "Progression of jaundice from face to trunk.",
+      "lay": "The discoloration has spread to his trunk.",
+      "source_quote": "then spread to the trunk",
+      "importance": "key",
+      "keywords": [
+        "jaundice",
+        "spread",
+        "trunk",
+        "newborn",
+        "discoloration"
+      ]
+    },
+    {
+      "id": "scleral_icterus",
+      "category": "presenting complaint",
+      "clinical": "Presence of scleral icterus in a newborn.",
+      "lay": "I've noticed that his eyes are yellow too.",
+      "source_quote": "Scleral icterus noted",
+      "importance": "key",
+      "keywords": [
+        "scleral icterus",
+        "yellow eyes",
+        "jaundice",
+        "newborn"
+      ]
+    },
+    {
+      "id": "breastfeeding_frequency",
+      "category": "social history",
+      "clinical": "Feeding pattern of the newborn.",
+      "lay": "He's been exclusively breastfed every 2–3 hours.",
+      "source_quote": "exclusively breastfed every 2–3 hours",
+      "importance": "supporting",
+      "keywords": [
+        "breastfeeding",
+        "feeding frequency",
+        "newborn",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits.",
+      "lay": "There haven't been any changes in his bowel habits.",
+      "source_quote": "no changes in his bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "newborn",
+        "jaundice",
+        "digestion"
+      ]
+    },
+    {
+      "id": "full_term_birth",
+      "category": "past medical history",
+      "clinical": "Born full-term at 38 weeks gestation.",
+      "lay": "He was born full-term at 38 weeks.",
+      "source_quote": "Born full term at 38 weeks",
+      "importance": "supporting",
+      "keywords": [
+        "full-term",
+        "birth",
+        "gestation",
+        "newborn"
+      ]
+    },
+    {
+      "id": "uncomplicated_delivery",
+      "category": "past medical history",
+      "clinical": "Uncomplicated vaginal delivery.",
+      "lay": "His delivery was uncomplicated.",
+      "source_quote": "via uncomplicated vaginal delivery",
+      "importance": "supporting",
+      "keywords": [
+        "delivery",
+        "uncomplicated",
+        "birth",
+        "newborn"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

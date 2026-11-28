@@ -1,0 +1,169 @@
+{
+  "case_id": "ACMQ026",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#26",
+  "reviewed": false,
+  "source": "ACMQ026 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "pruritus_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Primary sclerosing cholangitis",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Ryan",
+    "age": "32 years",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've been feeling really tired and itchy lately.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing generalized fatigue for 2 months.",
+      "lay": "I've had increasing fatigue for 2 months.",
+      "source_quote": "2-month history of increasing generalized fatigue.",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "onset",
+        "generalized"
+      ]
+    },
+    {
+      "id": "scleral_icterus",
+      "category": "presenting complaint",
+      "clinical": "Presence of scleral icterus.",
+      "lay": "I've noticed yellowing in my eyes.",
+      "source_quote": "Scleral icterus.",
+      "importance": "key",
+      "keywords": [
+        "scleral icterus",
+        "jaundice",
+        "eyes",
+        "yellowing"
+      ]
+    },
+    {
+      "id": "scratch_marks",
+      "category": "presenting complaint",
+      "clinical": "Multiple scratch marks on trunk and extremities due to pruritus.",
+      "lay": "I have multiple scratch marks on my body.",
+      "source_quote": "Multiple scratch marks on trunk and extremities.",
+      "importance": "supporting",
+      "keywords": [
+        "scratch marks",
+        "pruritus",
+        "skin",
+        "trunk"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Known history of hypertension.",
+      "lay": "I have high blood pressure.",
+      "source_quote": "known hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medical history"
+      ]
+    },
+    {
+      "id": "ulcerative_colitis",
+      "category": "past medical history",
+      "clinical": "Diagnosed with ulcerative colitis 5 years ago.",
+      "lay": "I was diagnosed with ulcerative colitis 5 years ago.",
+      "source_quote": "diagnosed with ulcerative colitis 5 years ago",
+      "importance": "supporting",
+      "keywords": [
+        "ulcerative colitis",
+        "diagnosis",
+        "history",
+        "5 years"
+      ]
+    },
+    {
+      "id": "inconsistent_condom_use",
+      "category": "social history",
+      "clinical": "Sexually active with inconsistent condom use.",
+      "lay": "I'm sexually active but don't always use condoms.",
+      "source_quote": "Sexually active with inconsistent condom use",
+      "importance": "supporting",
+      "keywords": [
+        "sexual activity",
+        "condom use",
+        "history",
+        "partners"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_diarrhea",
+      "category": "negatives",
+      "clinical": "Denies diarrhea.",
+      "lay": "I haven't had diarrhea.",
+      "source_quote": "Denies diarrhea",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_joint_pain",
+      "category": "negatives",
+      "clinical": "Denies joint pain.",
+      "lay": "I don't have any joint pain.",
+      "source_quote": "Denies joint pain",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent travel.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies recent travel",
+      "importance": "supporting",
+      "keywords": [
+        "recent travel",
+        "denial",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

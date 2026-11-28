@@ -1,0 +1,130 @@
+{
+  "case_id": "ACMQ166",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#166",
+  "reviewed": false,
+  "source": "ACMQ166 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Aortic valve stenosis",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Steven",
+    "age": "75 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressive shortness of breath for one month.",
+      "lay": "I've had shortness of breath for a month.",
+      "source_quote": "one-month history of progressive shortness of breath",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "duration",
+        "progressive",
+        "history"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Fatigue accompanying shortness of breath.",
+      "lay": "I've been feeling really fatigued.",
+      "source_quote": "Fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "symptom",
+        "energy",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "dizziness_on_exertion",
+      "category": "presenting complaint",
+      "clinical": "Dizziness upon exertion.",
+      "lay": "I get dizzy when I exert myself.",
+      "source_quote": "dizziness upon exertion",
+      "importance": "key",
+      "keywords": [
+        "dizziness",
+        "exertion",
+        "symptom",
+        "lightheadedness"
+      ]
+    },
+    {
+      "id": "stairs_limit",
+      "category": "presenting complaint",
+      "clinical": "Inability to climb more than one flight of stairs without symptoms.",
+      "lay": "I can't climb more than one flight of stairs without getting short of breath.",
+      "source_quote": "inability to climb more than one flight of stairs without experiencing shortness of breath",
+      "importance": "key",
+      "keywords": [
+        "stairs",
+        "limit",
+        "shortness of breath",
+        "exertion"
+      ]
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "clinical": "Long history of smoking one pack of cigarettes daily for 50 years.",
+      "lay": "I smoke a pack of cigarettes every day.",
+      "source_quote": "Smokes one pack of cigarettes daily for the past 50 years",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history",
+        "pack"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No complaints of cough or wheezing.",
+      "lay": "I don't have a cough.",
+      "source_quote": "No complaints of cough or wheezing",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "wheezing",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No complaints of abdominal pain or change in bowel habits.",
+      "lay": "I haven't had any abdominal pain.",
+      "source_quote": "No complaints of abdominal pain or change in bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "bowel habits",
+        "GI",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

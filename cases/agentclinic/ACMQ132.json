@@ -1,0 +1,161 @@
+{
+  "case_id": "ACMQ132",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#132",
+  "reviewed": false,
+  "source": "ACMQ132 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Adenomatous polyp",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Ethan",
+    "age": "62 years",
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've come in for a follow-up after some tests.",
+  "facts": [
+    {
+      "id": "positive_fecal_occult_blood_tests",
+      "category": "presenting complaint",
+      "clinical": "Positive fecal occult blood tests indicating potential gastrointestinal pathology.",
+      "lay": "I had positive fecal occult blood tests.",
+      "source_quote": "positive fecal occult blood tests",
+      "importance": "key",
+      "keywords": [
+        "fecal occult blood",
+        "screening",
+        "gastrointestinal",
+        "tests"
+      ]
+    },
+    {
+      "id": "asymptomatic",
+      "category": "presenting complaint",
+      "clinical": "Patient reports no gastrointestinal symptoms.",
+      "lay": "I'm asymptomatic.",
+      "source_quote": "being asymptomatic",
+      "importance": "key",
+      "keywords": [
+        "asymptomatic",
+        "symptoms",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "father_large_intestinal_cancer",
+      "category": "family history",
+      "clinical": "Family history of large intestinal cancer increases risk for colorectal pathology.",
+      "lay": "My father died of large intestinal cancer.",
+      "source_quote": "father had died of large intestinal cancer",
+      "importance": "key",
+      "keywords": [
+        "family history",
+        "cancer",
+        "large intestine"
+      ]
+    },
+    {
+      "id": "no_gastrointestinal_symptoms",
+      "category": "negatives",
+      "clinical": "Denies specific gastrointestinal symptoms such as altered bowel habits, abdominal pain, or weight loss.",
+      "lay": "I don't have any specific gastrointestinal symptoms.",
+      "source_quote": "no specific gastrointestinal symptoms like altered bowel habits, abdominal pain, or weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "gastrointestinal symptoms",
+        "abdominal pain",
+        "weight loss"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant personal medical history reported.",
+      "lay": "I have no significant medical history.",
+      "source_quote": "No significant personal medical history",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "personal history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient is a non-smoker, which is a positive health indicator.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "health"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Patient drinks alcohol socially, indicating moderate consumption.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social drinking",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "recently_retired",
+      "category": "social history",
+      "clinical": "Recently retired, which may impact lifestyle and health.",
+      "lay": "I've recently retired.",
+      "source_quote": "Recently retired accountant",
+      "importance": "supporting",
+      "keywords": [
+        "retirement",
+        "occupation",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fevers, chills, or night sweats.",
+      "lay": "I haven't had any recent fevers or chills.",
+      "source_quote": "Denies any recent fevers, chills, night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "night sweats"
+      ]
+    },
+    {
+      "id": "no_changes_in_appetite",
+      "category": "negatives",
+      "clinical": "Denies changes in appetite, indicating stable nutritional status.",
+      "lay": "I haven't had any changes in my appetite.",
+      "source_quote": "Denies...changes in appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "nutrition",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

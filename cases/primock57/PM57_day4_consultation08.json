@@ -1,0 +1,138 @@
+{
+  "case_id": "PM57_day4_consultation08",
+  "source_transcript": "data/primock57/transcripts/day4_consultation08.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation08 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "history_of_hypothyroidism",
+    "no_suicidal_ideation"
+  ],
+  "speaker": "patient",
+  "diagnosis": "depression",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Brian",
+    "age": "41 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been feeling really low and tired lately.",
+  "facts": [
+    {
+      "id": "low_energy",
+      "category": "presenting complaint",
+      "clinical": "Fatigue and low energy levels.",
+      "lay": "I don't have much energy at all during the day.",
+      "source_quote": "I don't have much energy at all, during the day.",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "energy levels",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "difficulty_waking_up",
+      "category": "presenting complaint",
+      "clinical": "Difficulty waking up in the morning.",
+      "lay": "Getting up in the morning's really difficult.",
+      "source_quote": "getting up in the morning's really difficult.",
+      "importance": "key",
+      "keywords": [
+        "waking up",
+        "morning",
+        "sleep"
+      ]
+    },
+    {
+      "id": "not_eating",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite.",
+      "lay": "I'm not eating very much at the moment.",
+      "source_quote": "I'm not eating very much at the moment.",
+      "importance": "key",
+      "keywords": [
+        "appetite",
+        "eating",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "difficulty_sleeping",
+      "category": "presenting complaint",
+      "clinical": "Insomnia or difficulty sleeping.",
+      "lay": "I'm just having trouble sleeping at all, really.",
+      "source_quote": "I'm just having trouble sleeping at all, really.",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "trouble sleeping"
+      ]
+    },
+    {
+      "id": "lower_mood",
+      "category": "presenting complaint",
+      "clinical": "Low mood.",
+      "lay": "My mood is a bit lower recently.",
+      "source_quote": "my mood is a bit lower recently.",
+      "importance": "key",
+      "keywords": [
+        "mood",
+        "depression",
+        "emotional state"
+      ]
+    },
+    {
+      "id": "decreased_sex_drive",
+      "category": "presenting complaint",
+      "clinical": "Decreased libido.",
+      "lay": "My sex drive has kind of decreased a bit over the past few months.",
+      "source_quote": "my sex drive has kind of decreased, um, a bit over the, the past few months as well.",
+      "importance": "key",
+      "keywords": [
+        "libido",
+        "sex drive",
+        "sexual health"
+      ]
+    },
+    {
+      "id": "difficulty_focusing",
+      "category": "presenting complaint",
+      "clinical": "Difficulty concentrating.",
+      "lay": "I'm finding it really hard to keep focusing.",
+      "source_quote": "finding it really hard to, quite, difficult to keep focusing.",
+      "importance": "supporting",
+      "keywords": [
+        "concentration",
+        "focus",
+        "attention"
+      ]
+    },
+    {
+      "id": "marital_status",
+      "category": "social history",
+      "clinical": "Married.",
+      "lay": "I'm married.",
+      "source_quote": "I'm married, um, have been for, many years.",
+      "importance": "supporting",
+      "keywords": [
+        "marriage",
+        "relationship",
+        "family"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

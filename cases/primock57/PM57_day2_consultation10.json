@@ -1,0 +1,152 @@
+{
+  "case_id": "PM57_day2_consultation10",
+  "source_transcript": "data/primock57/transcripts/day2_consultation10.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation10 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "headache_onset"
+  ],
+  "speaker": "patient",
+  "diagnosis": "tension-type headache",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Ayrton",
+    "age": "41 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've just got this really horrible pain on the left side of my head.",
+  "facts": [
+    {
+      "id": "headache_duration",
+      "category": "presenting complaint",
+      "clinical": "Headache has been present since early morning.",
+      "lay": "It woke me up quite early this morning.",
+      "source_quote": "Yeah, it woke me up, um, quite early this morning.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "duration",
+        "woke up",
+        "morning"
+      ]
+    },
+    {
+      "id": "headache_severity",
+      "category": "presenting complaint",
+      "clinical": "Headache is described as severe.",
+      "lay": "I've had a bit of a history with headaches, but nothing as severe as this before.",
+      "source_quote": "I've had a bit of a history with headaches, but nothing as severe as this before.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "severity",
+        "pain",
+        "history"
+      ]
+    },
+    {
+      "id": "headache_location",
+      "category": "presenting complaint",
+      "clinical": "Headache is localized to the left side of the head.",
+      "lay": "This time it's just kind of more prominent on the left side.",
+      "source_quote": "this time it's just kind of more prominent on the left side which, I've never really had it.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "location",
+        "left side",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_neck_stiffness",
+      "category": "negatives",
+      "clinical": "No neck stiffness reported.",
+      "lay": "I don't have any neck stiffness.",
+      "source_quote": "Uh, no.",
+      "importance": "supporting",
+      "keywords": [
+        "neck stiffness",
+        "symptoms",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't have a fever.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "headache"
+      ]
+    },
+    {
+      "id": "light_sensitivity",
+      "category": "presenting complaint",
+      "clinical": "Patient reports mild sensitivity to bright lights.",
+      "lay": "I'm a little bit sensitive to bright lights.",
+      "source_quote": "I'm a little bit sensitive it just, it kind of, makes my eyes a little bit sore.",
+      "importance": "supporting",
+      "keywords": [
+        "light sensitivity",
+        "headache",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_nausea",
+      "category": "negatives",
+      "clinical": "No nausea reported.",
+      "lay": "I'm not feeling nauseous.",
+      "source_quote": "Um, not really, like .",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "symptoms",
+        "headache"
+      ]
+    },
+    {
+      "id": "stress_at_work",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient reports work-related stress.",
+      "lay": "Work's kind of a bit stressful at the moment.",
+      "source_quote": "Um, work's kind of, um, a bit stressful at the moment.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "history_of_anxiety",
+      "category": "past medical history",
+      "clinical": "Patient has a history of anxiety for two years.",
+      "lay": "I've had anxiety for about two years now.",
+      "source_quote": "Um, so I had, like anxiety for about, two years now.",
+      "importance": "supporting",
+      "keywords": [
+        "anxiety",
+        "history",
+        "mental health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

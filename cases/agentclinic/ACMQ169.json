@@ -1,0 +1,149 @@
+{
+  "case_id": "ACMQ169",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#169",
+  "reviewed": false,
+  "source": "ACMQ169 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Minimal Change Disease",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Claire",
+    "age": "25 years",
+    "gender": "female",
+    "occupation": "graduate student"
+  },
+  "opening_line": "I've been having some swelling around my eyes and ankles.",
+  "facts": [
+    {
+      "id": "edema_location",
+      "category": "presenting complaint",
+      "clinical": "Swelling around the eyes and ankles.",
+      "lay": "I've developed swelling around my eyes and ankles.",
+      "source_quote": "swelling around her eyes and ankles over several days.",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "edema",
+        "ankles",
+        "eyes"
+      ]
+    },
+    {
+      "id": "edema_duration",
+      "category": "presenting complaint",
+      "clinical": "Symptoms developed over several days.",
+      "lay": "This swelling started a few days ago.",
+      "source_quote": "developing swelling around her eyes and ankles over several days.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "days",
+        "onset"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Reports of fatigue.",
+      "lay": "I've been feeling really tired.",
+      "source_quote": "Fatigue",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "No recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "recent",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_changes_in_urine",
+      "category": "negatives",
+      "clinical": "Denies changes in urine color or frequency.",
+      "lay": "My urine hasn't changed in color or frequency.",
+      "source_quote": "no changes in urine color or frequency",
+      "importance": "supporting",
+      "keywords": [
+        "urine",
+        "color",
+        "frequency"
+      ]
+    },
+    {
+      "id": "no_kidney_disease_history",
+      "category": "negatives",
+      "clinical": "No history of kidney disease.",
+      "lay": "I don't have a history of kidney disease.",
+      "source_quote": "No history of kidney disease",
+      "importance": "supporting",
+      "keywords": [
+        "kidney disease",
+        "history",
+        "medical history"
+      ]
+    },
+    {
+      "id": "recent_hodgkins_lymphoma",
+      "category": "past medical history",
+      "clinical": "Recently diagnosed with Hodgkin's lymphoma.",
+      "lay": "I was recently diagnosed with Hodgkin's lymphoma.",
+      "source_quote": "recent diagnosis of Hodgkin's lymphoma",
+      "importance": "key",
+      "keywords": [
+        "Hodgkin's lymphoma",
+        "diagnosis",
+        "cancer"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Does not consume alcohol.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "does not consume alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

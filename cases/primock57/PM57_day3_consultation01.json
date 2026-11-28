@@ -1,0 +1,116 @@
+{
+  "case_id": "PM57_day3_consultation01",
+  "source_transcript": "data/primock57/transcripts/day3_consultation01.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation01 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "lip_swelling_duration",
+    "asthma_history"
+  ],
+  "speaker": "patient",
+  "diagnosis": "anaphylaxis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Maria",
+    "age": "24 years",
+    "gender": "female",
+    "occupation": "electrician"
+  },
+  "opening_line": "Hi, I feel a little weird today, to be honest.",
+  "facts": [
+    {
+      "id": "lip_swelling_onset",
+      "category": "presenting complaint",
+      "clinical": "Lip swelling developed after eating prawn soup.",
+      "lay": "I ordered a prawn soup this time and then my lips started feeling a little weird.",
+      "source_quote": "I ordered a prawn soup it it's it it's called it's like a soup, I ordered a prawn one this time.",
+      "importance": "key",
+      "keywords": [
+        "lip swelling",
+        "prawn soup",
+        "reaction",
+        "allergy",
+        "food"
+      ]
+    },
+    {
+      "id": "throat_swelling",
+      "category": "presenting complaint",
+      "clinical": "Patient reports difficulty breathing and sensation of throat swelling.",
+      "lay": "I feel like I can't breathe that well right now.",
+      "source_quote": "I feel like I can't breathe that well right now.",
+      "importance": "key",
+      "keywords": [
+        "throat",
+        "breathing difficulty",
+        "swelling",
+        "reaction",
+        "anaphylaxis"
+      ]
+    },
+    {
+      "id": "chest_tightness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports a feeling of tightness in the chest.",
+      "lay": "It just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "source_quote": "it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "importance": "supporting",
+      "keywords": [
+        "chest",
+        "tightness",
+        "difficulty",
+        "breathing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "previous_allergic_reaction",
+      "category": "past medical history",
+      "clinical": "Patient has a history of lip swelling and difficulty breathing after eating.",
+      "lay": "I remember that after like having that very late, I've woke up the next morning quite swollen up and had also I felt really bad and quite difficult breathing.",
+      "source_quote": "I remember that after like having that very late. I've woke up the next morning quite swollen up and had also I felt really bad and quite difficult breathing.",
+      "importance": "supporting",
+      "keywords": [
+        "previous reaction",
+        "allergy",
+        "swelling",
+        "breathing",
+        "food"
+      ]
+    },
+    {
+      "id": "peanut_allergy",
+      "category": "past medical history",
+      "clinical": "Patient has a known peanut allergy.",
+      "lay": "I have a peanut allergy as well, like always had it.",
+      "source_quote": "I have a peanut allergy as well, like always had it.",
+      "importance": "supporting",
+      "keywords": [
+        "peanut allergy",
+        "history",
+        "allergy",
+        "reaction",
+        "food"
+      ]
+    },
+    {
+      "id": "no_antihistamines",
+      "category": "negatives",
+      "clinical": "Patient does not have antihistamines available at the moment.",
+      "lay": "No, I don't think I have any antihistamines with me at the moment.",
+      "source_quote": "No, I don't think I have no.",
+      "importance": "supporting",
+      "keywords": [
+        "antihistamines",
+        "available",
+        "medication",
+        "reaction",
+        "treatment"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

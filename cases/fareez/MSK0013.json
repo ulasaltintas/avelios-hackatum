@@ -6,10 +6,10 @@
   "diagnosis": "peripheral neuropathy",
   "diagnosis_source": "inferred",
   "patient": {
-    "name": "John",
+    "name": "James",
     "age": "58 years",
     "gender": "male",
-    "occupation": "null"
+    "occupation": null
   },
   "opening_line": "I've had this numbness and tingling in my feet for awhile now.",
   "facts": [
@@ -316,6 +316,7 @@
     }
   ],
   "generated": {
-    "age": true
+    "age": true,
+    "name": true
   }
 }

@@ -1,0 +1,125 @@
+{
+  "case_id": "ACMQ071",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#71",
+  "reviewed": false,
+  "source": "ACMQ071 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "parents of the patient",
+  "diagnosis": "Seborrheic dermatitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Mehmet",
+    "age": "3 months",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "We've noticed a rash on his scalp and forehead.",
+  "facts": [
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Rash present for several weeks.",
+      "lay": "The rash has been present for several weeks.",
+      "source_quote": "The rash has been present for several weeks.",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "duration",
+        "onset",
+        "scalp",
+        "forehead"
+      ]
+    },
+    {
+      "id": "rash_character",
+      "category": "presenting complaint",
+      "clinical": "Rash characterized by erythematous patches and greasy yellow scales.",
+      "lay": "It sometimes appears red and scaly.",
+      "source_quote": "noting that it sometimes appears red and scaly",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "character",
+        "erythematous",
+        "scaly"
+      ]
+    },
+    {
+      "id": "rash_worse_cold_weather",
+      "category": "presenting complaint",
+      "clinical": "Rash exacerbated by cold weather.",
+      "lay": "It gets worse in cold weather.",
+      "source_quote": "especially during cold weather",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "triggers",
+        "cold weather"
+      ]
+    },
+    {
+      "id": "father_psoriasis",
+      "category": "family history",
+      "clinical": "Family history of psoriasis.",
+      "lay": "His father has a history of psoriasis.",
+      "source_quote": "The patient's father has a history of psoriasis.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "psoriasis",
+        "father"
+      ]
+    },
+    {
+      "id": "premature_birth",
+      "category": "past medical history",
+      "clinical": "Born at 36 weeks' gestation.",
+      "lay": "He was born at 36 weeks' gestation.",
+      "source_quote": "born at 36 weeks' gestation",
+      "importance": "supporting",
+      "keywords": [
+        "premature",
+        "birth",
+        "gestation"
+      ]
+    },
+    {
+      "id": "generally_healthy",
+      "category": "past medical history",
+      "clinical": "Generally healthy since birth.",
+      "lay": "He has been generally healthy since.",
+      "source_quote": "has been generally healthy since",
+      "importance": "supporting",
+      "keywords": [
+        "health",
+        "history",
+        "wellness"
+      ]
+    },
+    {
+      "id": "no_distress",
+      "category": "negatives",
+      "clinical": "No signs of distress or discomfort noted.",
+      "lay": "He seems comfortable and not in distress.",
+      "source_quote": "The patient appears comfortable, with no signs of distress or discomfort noted by the parents.",
+      "importance": "supporting",
+      "keywords": [
+        "distress",
+        "comfort",
+        "signs"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "case_id": "ACMQ027",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#27",
+  "reviewed": false,
+  "source": "ACMQ027 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Interstitial cystitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Natalie",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "bus driver"
+  },
+  "opening_line": "I've been having bladder discomfort for a while now.",
+  "facts": [
+    {
+      "id": "bladder_discomfort_duration",
+      "category": "presenting complaint",
+      "clinical": "Worsening bladder discomfort over 5 months.",
+      "lay": "I've had worsening bladder discomfort for 5 months.",
+      "source_quote": "5-month history of worsening bladder discomfort",
+      "importance": "key",
+      "keywords": [
+        "bladder discomfort",
+        "duration",
+        "history"
+      ]
+    },
+    {
+      "id": "bladder_discomfort_relief",
+      "category": "presenting complaint",
+      "clinical": "Bladder discomfort relieved by voiding.",
+      "lay": "The discomfort goes away when I void.",
+      "source_quote": "discomfort, which is relieved by voiding",
+      "importance": "key",
+      "keywords": [
+        "relief",
+        "voiding",
+        "bladder discomfort"
+      ]
+    },
+    {
+      "id": "urination_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased frequency of urination, voiding 10-15 times during the day.",
+      "lay": "I urinate 10 to 15 times during the day.",
+      "source_quote": "voiding 10–15 times during the day",
+      "importance": "key",
+      "keywords": [
+        "urination",
+        "frequency",
+        "voiding"
+      ]
+    },
+    {
+      "id": "nocturia",
+      "category": "presenting complaint",
+      "clinical": "Waking up 2-3 times at night to void.",
+      "lay": "I wake up 2 to 3 times at night to urinate.",
+      "source_quote": "waking up 2–3 times at night to void",
+      "importance": "key",
+      "keywords": [
+        "nocturia",
+        "nighttime urination",
+        "waking"
+      ]
+    },
+    {
+      "id": "painful_intercourse",
+      "category": "presenting complaint",
+      "clinical": "Recent painful intercourse reported.",
+      "lay": "I've been experiencing painful intercourse recently.",
+      "source_quote": "recent painful intercourse",
+      "importance": "supporting",
+      "keywords": [
+        "painful intercourse",
+        "sexual activity",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_involuntary_loss_of_urine",
+      "category": "negatives",
+      "clinical": "Denies any involuntary loss of urine.",
+      "lay": "I don't have any involuntary loss of urine.",
+      "source_quote": "denies any involuntary loss of urine",
+      "importance": "supporting",
+      "keywords": [
+        "involuntary loss",
+        "urine",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_hematuria",
+      "category": "negatives",
+      "clinical": "Denies hematuria.",
+      "lay": "I don't have any blood in my urine.",
+      "source_quote": "denies hematuria",
+      "importance": "supporting",
+      "keywords": [
+        "hematuria",
+        "blood",
+        "urine"
+      ]
+    },
+    {
+      "id": "no_back_pain",
+      "category": "negatives",
+      "clinical": "Denies back pain.",
+      "lay": "I haven't had any back pain.",
+      "source_quote": "denies back pain",
+      "importance": "supporting",
+      "keywords": [
+        "back pain",
+        "denial",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies any recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "denies any recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "recent infections",
+        "denial",
+        "health history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

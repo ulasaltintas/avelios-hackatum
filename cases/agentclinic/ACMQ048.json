@@ -1,0 +1,191 @@
+{
+  "case_id": "ACMQ048",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#48",
+  "reviewed": false,
+  "source": "ACMQ048 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "hips_knees_pain"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Osteoarthritis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Arjun",
+    "age": "69 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having pain in my left great toe, hips, and knees.",
+  "facts": [
+    {
+      "id": "left_great_toe_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain in the left great toe.",
+      "lay": "I have pain in my left great toe.",
+      "source_quote": "pain in his left great toe",
+      "importance": "key",
+      "keywords": [
+        "toe pain",
+        "great toe",
+        "joint pain",
+        "osteoarthritis",
+        "activity"
+      ]
+    },
+    {
+      "id": "pain_worsens_with_activity",
+      "category": "presenting complaint",
+      "clinical": "Symptoms worsen with activity.",
+      "lay": "My symptoms worsen with activity.",
+      "source_quote": "Symptoms worsen with activity",
+      "importance": "key",
+      "keywords": [
+        "worsening pain",
+        "activity",
+        "osteoarthritis",
+        "joint pain",
+        "movement"
+      ]
+    },
+    {
+      "id": "pain_improves_with_rest",
+      "category": "presenting complaint",
+      "clinical": "Symptoms improve with rest.",
+      "lay": "My symptoms improve with rest.",
+      "source_quote": "Symptoms improve with rest",
+      "importance": "key",
+      "keywords": [
+        "improving pain",
+        "rest",
+        "osteoarthritis",
+        "joint pain",
+        "relief"
+      ]
+    },
+    {
+      "id": "symptoms_progressively_worse",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have progressively worsened over the past several years.",
+      "lay": "My symptoms have progressively gotten worse over the past several years.",
+      "source_quote": "symptoms have progressively gotten worse over the past several years",
+      "importance": "key",
+      "keywords": [
+        "progressive pain",
+        "duration",
+        "osteoarthritis",
+        "joint pain",
+        "years"
+      ]
+    },
+    {
+      "id": "obesity",
+      "category": "past medical history",
+      "clinical": "Obesity as a past medical history.",
+      "lay": "I have a history of obesity.",
+      "source_quote": "Obesity",
+      "importance": "supporting",
+      "keywords": [
+        "obesity",
+        "weight",
+        "health history",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "type_ii_diabetes",
+      "category": "past medical history",
+      "clinical": "Type II diabetes mellitus as a past medical history.",
+      "lay": "I have type II diabetes.",
+      "source_quote": "type II diabetes mellitus",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "type II",
+        "health history",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "past medical history",
+      "clinical": "History of smoking.",
+      "lay": "I have a history of smoking.",
+      "source_quote": "smoking history",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "health history",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Hypertension as a past medical history.",
+      "lay": "I have hypertension.",
+      "source_quote": "hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "health history",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks roughly ten beers per day.",
+      "lay": "I drink roughly ten beers per day.",
+      "source_quote": "Drinks roughly ten beers per day",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "social history",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "recent_travel_bangkok",
+      "category": "social history",
+      "clinical": "Recent travel history to Bangkok with unprotected sex.",
+      "lay": "I recently traveled to Bangkok and had unprotected sex.",
+      "source_quote": "Recent travel history to Bangkok with unprotected sex",
+      "importance": "supporting",
+      "keywords": [
+        "travel history",
+        "Bangkok",
+        "unprotected sex",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "Did not report any other systemic symptoms.",
+      "lay": "I haven't had any other systemic symptoms.",
+      "source_quote": "did not report any other systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms",
+        "review of systems",
+        "health status"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

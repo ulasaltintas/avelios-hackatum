@@ -1,0 +1,169 @@
+{
+  "case_id": "ACMQ076",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#76",
+  "reviewed": false,
+  "source": "ACMQ076 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Intraventricular Hemorrhage",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Newborn",
+    "age": "3 days",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really lethargic.",
+  "facts": [
+    {
+      "id": "tonic_seizure_duration",
+      "category": "presenting complaint",
+      "clinical": "Tonic seizure lasting for 25 seconds.",
+      "lay": "I had a tonic seizure lasting for 25 seconds.",
+      "source_quote": "tonic seizure lasting for 25 seconds",
+      "importance": "key",
+      "keywords": [
+        "seizure",
+        "tonic",
+        "duration",
+        "neurological",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "increasing_lethargy_duration",
+      "category": "presenting complaint",
+      "clinical": "Increasing lethargy over the past 18 hours.",
+      "lay": "I've been increasingly lethargic over the past 18 hours.",
+      "source_quote": "increasing lethargy over the past 18 hours",
+      "importance": "key",
+      "keywords": [
+        "lethargy",
+        "duration",
+        "symptoms",
+        "neurological"
+      ]
+    },
+    {
+      "id": "ill_appearance",
+      "category": "presenting complaint",
+      "clinical": "Appears ill.",
+      "lay": "I appear ill.",
+      "source_quote": "appears ill",
+      "importance": "supporting",
+      "keywords": [
+        "appearance",
+        "illness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "premature_birth",
+      "category": "past medical history",
+      "clinical": "Born at 31 weeks' gestation.",
+      "lay": "I was born premature at 31 weeks' gestation.",
+      "source_quote": "born three days ago with a birth weight of 1100 g at 31 weeks' gestation",
+      "importance": "supporting",
+      "keywords": [
+        "premature",
+        "gestation",
+        "birth",
+        "history"
+      ]
+    },
+    {
+      "id": "antenatal_complications",
+      "category": "past medical history",
+      "clinical": "Antenatal complications included chorioamnionitis.",
+      "lay": "I had antenatal complications including chorioamnionitis.",
+      "source_quote": "antenatal period was complicated by chorioamnionitis",
+      "importance": "supporting",
+      "keywords": [
+        "antenatal",
+        "complications",
+        "chorioamnionitis",
+        "history"
+      ]
+    },
+    {
+      "id": "apgar_scores",
+      "category": "past medical history",
+      "clinical": "Apgar scores were 3 and 6 at 1 and 5 minutes, respectively.",
+      "lay": "My Apgar scores were 3 and 6 at 1 and 5 minutes.",
+      "source_quote": "Apgar scores were 3 and 6 at 1 and 5 minutes",
+      "importance": "supporting",
+      "keywords": [
+        "Apgar",
+        "scores",
+        "birth",
+        "history"
+      ]
+    },
+    {
+      "id": "pulse_rate",
+      "category": "negatives",
+      "clinical": "Pulse is 123/min.",
+      "lay": "My pulse is 123 beats per minute.",
+      "source_quote": "Pulse is 123/min",
+      "importance": "supporting",
+      "keywords": [
+        "pulse",
+        "rate",
+        "cardiovascular"
+      ]
+    },
+    {
+      "id": "respiratory_rate",
+      "category": "negatives",
+      "clinical": "Respirations are 50/min and irregular.",
+      "lay": "My respirations are 50 per minute and irregular.",
+      "source_quote": "Respirations are 50/min and irregular",
+      "importance": "supporting",
+      "keywords": [
+        "respirations",
+        "rate",
+        "irregular",
+        "cardiovascular"
+      ]
+    },
+    {
+      "id": "tense_fontanelle",
+      "category": "negatives",
+      "clinical": "Tense anterior fontanelle.",
+      "lay": "I have a tense anterior fontanelle.",
+      "source_quote": "Tense anterior fontanelle",
+      "importance": "supporting",
+      "keywords": [
+        "fontanelle",
+        "tense",
+        "neurological"
+      ]
+    },
+    {
+      "id": "pupils_reaction",
+      "category": "negatives",
+      "clinical": "Pupils equal and react sluggishly to light.",
+      "lay": "My pupils are equal and react sluggishly to light.",
+      "source_quote": "pupils equal and react sluggishly to light",
+      "importance": "supporting",
+      "keywords": [
+        "pupils",
+        "reaction",
+        "light",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "gender": true,
+    "allergies": true
+  }
+}

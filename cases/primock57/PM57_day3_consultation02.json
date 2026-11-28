@@ -1,0 +1,142 @@
+{
+  "case_id": "PM57_day3_consultation02",
+  "source_transcript": "data/primock57/transcripts/day3_consultation02.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation02 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "headache_duration"
+  ],
+  "speaker": "patient",
+  "diagnosis": "viral illness",
+  "diagnosis_source": "inferred",
+  "specialty": "infectious",
+  "patient": {
+    "name": "John",
+    "age": "36 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've had a very bad headache for the past four days.",
+  "facts": [
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Patient believes they have a fever.",
+      "lay": "I think I've got a fever.",
+      "source_quote": "I think I've got a fever.",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "headache_onset",
+      "category": "presenting complaint",
+      "clinical": "Headache started before fever.",
+      "lay": "The headache started first.",
+      "source_quote": "headache started uh, first.",
+      "importance": "key",
+      "keywords": [
+        "headache",
+        "onset",
+        "fever"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting reported.",
+      "lay": "I haven't been sick.",
+      "source_quote": "No, no I haven't, I haven't been sick.",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "sickness"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "I have no cough.",
+      "source_quote": "Uh no, no cough.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "cold",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "rash_description",
+      "category": "presenting complaint",
+      "clinical": "Rash described as red and itchy.",
+      "lay": "The rash is kind of red and itchy.",
+      "source_quote": "Um uh sort of red and itchy.",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "itchy",
+        "skin"
+      ]
+    },
+    {
+      "id": "rash_blanching",
+      "category": "presenting complaint",
+      "clinical": "Rash disappears when pressure is applied (blanching).",
+      "lay": "The rash goes away when I put a glass on it.",
+      "source_quote": "Yeah. Uh, yes.",
+      "importance": "key",
+      "keywords": [
+        "blanching",
+        "rash",
+        "skin"
+      ]
+    },
+    {
+      "id": "travel_history",
+      "category": "past medical history",
+      "clinical": "Recent travel to Thailand.",
+      "lay": "I have been away to Thailand a week or so ago.",
+      "source_quote": "I have been away to um, uh, Thailand. Um, uh week or so ago.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "Thailand",
+        "exposure"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "negatives",
+      "clinical": "No known allergies.",
+      "lay": "I have no allergies.",
+      "source_quote": "Uh, no. Um",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medications",
+        "reactions"
+      ]
+    },
+    {
+      "id": "no_medical_conditions",
+      "category": "negatives",
+      "clinical": "No significant past medical history.",
+      "lay": "My general medical history is fine.",
+      "source_quote": "Uh no, um general medical history is fine.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "conditions",
+        "health"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

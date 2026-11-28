@@ -1,0 +1,135 @@
+{
+  "case_id": "ACMQ206",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#206",
+  "reviewed": false,
+  "source": "ACMQ206 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Neuroleptic Malignant Syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Kenji",
+    "age": "22 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've been feeling really out of it lately.",
+  "facts": [
+    {
+      "id": "somnolence_non_responsiveness",
+      "category": "presenting complaint",
+      "clinical": "Altered mental status with decreased responsiveness.",
+      "lay": "I've been really sleepy and not responding much.",
+      "source_quote": "Somnolence and non-responsiveness",
+      "importance": "key",
+      "keywords": [
+        "sleepiness",
+        "unresponsive",
+        "alertness"
+      ]
+    },
+    {
+      "id": "high_fever",
+      "category": "presenting complaint",
+      "clinical": "Elevated body temperature indicating possible infection or other pathology.",
+      "lay": "I have a really high fever.",
+      "source_quote": "High fever (104°F or 40°C)",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "sweating"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "presenting complaint",
+      "clinical": "Elevated blood pressure potentially indicating stress or other medical issues.",
+      "lay": "I feel like my heart is racing.",
+      "source_quote": "Hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "blood pressure",
+        "hypertension",
+        "heart rate"
+      ]
+    },
+    {
+      "id": "tachycardia",
+      "category": "presenting complaint",
+      "clinical": "Increased heart rate which may indicate stress or other medical conditions.",
+      "lay": "My heart feels like it's beating fast.",
+      "source_quote": "Tachycardia",
+      "importance": "supporting",
+      "keywords": [
+        "heart rate",
+        "tachycardia",
+        "palpitations"
+      ]
+    },
+    {
+      "id": "muscle_rigidity",
+      "category": "presenting complaint",
+      "clinical": "Increased muscle tone which can be a sign of neurological issues.",
+      "lay": "My muscles feel really stiff.",
+      "source_quote": "Muscle rigidity",
+      "importance": "supporting",
+      "keywords": [
+        "muscle stiffness",
+        "rigidity",
+        "movement"
+      ]
+    },
+    {
+      "id": "dry_mucous_membranes",
+      "category": "presenting complaint",
+      "clinical": "Signs of dehydration which may accompany fever or other conditions.",
+      "lay": "My mouth feels really dry.",
+      "source_quote": "Dry mucous membranes",
+      "importance": "supporting",
+      "keywords": [
+        "dehydration",
+        "dryness",
+        "mucous membranes"
+      ]
+    },
+    {
+      "id": "substance_use_history",
+      "category": "past medical history",
+      "clinical": "History of substance use which may contribute to current condition.",
+      "lay": "I've had issues with substance use in the past.",
+      "source_quote": "History of substance use",
+      "importance": "supporting",
+      "keywords": [
+        "substance use",
+        "abuse history",
+        "drugs"
+      ]
+    },
+    {
+      "id": "college_student",
+      "category": "social history",
+      "clinical": "Recent transition to college life which may impact mental health.",
+      "lay": "I just started college recently.",
+      "source_quote": "Recently started college",
+      "importance": "supporting",
+      "keywords": [
+        "college",
+        "student",
+        "transition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

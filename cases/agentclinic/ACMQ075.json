@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ075",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#75",
+  "reviewed": false,
+  "source": "ACMQ075 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Granulosa cell tumor",
+  "diagnosis_source": "stated",
+  "specialty": "womens-health",
+  "patient": {
+    "name": "Natalie",
+    "age": "65 years",
+    "gender": "female",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "I've been having some bleeding lately.",
+  "facts": [
+    {
+      "id": "intermittent_bleeding",
+      "category": "presenting complaint",
+      "clinical": "Intermittent vaginal bleeding in a postmenopausal woman.",
+      "lay": "I've been having intermittent bleeding from the vagina.",
+      "source_quote": "2-month history of intermittent postmenopausal bleeding.",
+      "importance": "key",
+      "keywords": [
+        "bleeding",
+        "vagina",
+        "postmenopausal",
+        "intermittent"
+      ]
+    },
+    {
+      "id": "no_recent_weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss reported.",
+      "lay": "I haven't lost any weight recently.",
+      "source_quote": "denies any recent weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "recent",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies any recent weight loss, fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_changes_in_bladder_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes in bladder or bowel habits reported.",
+      "lay": "There haven't been any changes in my bladder or bowel habits.",
+      "source_quote": "denies...changes in bladder or bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "bladder",
+        "bowel",
+        "habits",
+        "changes",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_previous_history",
+      "category": "past medical history",
+      "clinical": "No previous history of similar symptoms.",
+      "lay": "I've never had similar symptoms before.",
+      "source_quote": "No previous history of similar symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "history",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_regular_medications",
+      "category": "medication",
+      "clinical": "No medications taken regularly.",
+      "lay": "I don't take any medications regularly.",
+      "source_quote": "takes no medications regularly",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "regularly",
+        "none"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "non-smoker"
+      ]
+    },
+    {
+      "id": "no_alcohol_consumption",
+      "category": "social history",
+      "clinical": "Does not consume alcohol.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "does not consume alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "none"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

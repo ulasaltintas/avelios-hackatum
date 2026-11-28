@@ -1,0 +1,272 @@
+{
+  "case_id": "ACMQ147",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#147",
+  "reviewed": false,
+  "source": "ACMQ147 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic lymphocytic leukemia (CLL)",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Marco",
+    "age": "75 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I'm here for my annual blood pressure visit.",
+  "facts": [
+    {
+      "id": "knee_pain",
+      "category": "presenting complaint",
+      "clinical": "Occasional knee pain.",
+      "lay": "I have occasional knee pain.",
+      "source_quote": "occasional knee pain",
+      "importance": "supporting",
+      "keywords": [
+        "knee pain",
+        "joint pain",
+        "osteoarthritis",
+        "discomfort",
+        "mobility"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of hypertension.",
+      "lay": "I have a history of hypertension.",
+      "source_quote": "hypertension",
+      "importance": "key",
+      "keywords": [
+        "hypertension",
+        "high blood pressure",
+        "cardiovascular",
+        "medication",
+        "monitoring"
+      ]
+    },
+    {
+      "id": "knee_osteoarthritis",
+      "category": "past medical history",
+      "clinical": "History of knee osteoarthritis.",
+      "lay": "I have knee osteoarthritis.",
+      "source_quote": "knee osteoarthritis",
+      "importance": "key",
+      "keywords": [
+        "osteoarthritis",
+        "joint disease",
+        "pain",
+        "mobility",
+        "treatment"
+      ]
+    },
+    {
+      "id": "acetaminophen_use",
+      "category": "medication",
+      "clinical": "Occasional use of acetaminophen for pain relief.",
+      "lay": "I take occasional acetaminophen for my pain.",
+      "source_quote": "takes occasional acetaminophen",
+      "importance": "supporting",
+      "keywords": [
+        "acetaminophen",
+        "pain relief",
+        "medication",
+        "dosage",
+        "frequency"
+      ]
+    },
+    {
+      "id": "vegetable_diet",
+      "category": "social history",
+      "clinical": "Diet rich in vegetables.",
+      "lay": "I have a diet rich in vegetables.",
+      "source_quote": "Diet rich in vegetables",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "nutrition",
+        "vegetables",
+        "health",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "daily_exercise",
+      "category": "social history",
+      "clinical": "Engages in daily exercise.",
+      "lay": "I exercise daily.",
+      "source_quote": "daily exercise",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "physical activity",
+        "fitness",
+        "health",
+        "routine"
+      ]
+    },
+    {
+      "id": "no_smoking_history",
+      "category": "social history",
+      "clinical": "No history of smoking.",
+      "lay": "I have no history of smoking.",
+      "source_quote": "no history of smoking",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "health",
+        "risk factors",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "brother_hematologic_malignancy",
+      "category": "family history",
+      "clinical": "Brother died due to hematologic malignancy.",
+      "lay": "My brother died at 84 due to hematologic malignancy.",
+      "source_quote": "A brother died at 84 due to hematologic malignancy",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "hematologic malignancy",
+        "cancer",
+        "genetics",
+        "risk factors"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have headaches.",
+      "source_quote": "denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptoms",
+        "neurological",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Denies dizziness.",
+      "lay": "I don't feel dizzy.",
+      "source_quote": "denies dizziness",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "balance",
+        "symptoms",
+        "neurological",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "Denies chest pain.",
+      "lay": "I don't have chest pain.",
+      "source_quote": "denies chest pain",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "cardiac",
+        "symptoms",
+        "review of systems",
+        "angina"
+      ]
+    },
+    {
+      "id": "no_palpitations",
+      "category": "negatives",
+      "clinical": "Denies palpitations.",
+      "lay": "I don't have palpitations.",
+      "source_quote": "denies palpitations",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "heart rate",
+        "symptoms",
+        "cardiac",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_dyspnea",
+      "category": "negatives",
+      "clinical": "Denies dyspnea.",
+      "lay": "I don't have trouble breathing.",
+      "source_quote": "denies dyspnea",
+      "importance": "supporting",
+      "keywords": [
+        "dyspnea",
+        "breathing",
+        "symptoms",
+        "respiratory",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "infection",
+        "symptoms",
+        "review of systems",
+        "temperature"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "nutrition",
+        "symptoms",
+        "review of systems",
+        "health"
+      ]
+    },
+    {
+      "id": "no_night_sweats",
+      "category": "negatives",
+      "clinical": "Denies night sweats.",
+      "lay": "I don't have night sweats.",
+      "source_quote": "denies night sweats",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "symptoms",
+        "review of systems",
+        "health",
+        "sleep"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

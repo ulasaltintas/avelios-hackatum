@@ -1,0 +1,151 @@
+{
+  "case_id": "ACMQ157",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#157",
+  "reviewed": false,
+  "source": "ACMQ157 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Cardiac contusion",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Richard",
+    "age": "27 years",
+    "gender": "male",
+    "occupation": "computer programmer"
+  },
+  "opening_line": "I've been having some chest pain since my accident.",
+  "facts": [
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "Chest pain following trauma.",
+      "lay": "I've been having chest pain.",
+      "source_quote": "the patient complains of chest pain",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "trauma",
+        "accident",
+        "symptoms",
+        "pain"
+      ]
+    },
+    {
+      "id": "bruising_over_chest_wall",
+      "category": "presenting complaint",
+      "clinical": "Bruising over the chest wall noted after trauma.",
+      "lay": "I have bruising over my chest.",
+      "source_quote": "Bruising over the chest wall",
+      "importance": "supporting",
+      "keywords": [
+        "bruising",
+        "chest wall",
+        "trauma",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "Denies headache.",
+      "lay": "I don't have a headache.",
+      "source_quote": "denies headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_dizziness",
+      "category": "negatives",
+      "clinical": "Denies dizziness.",
+      "lay": "I don't feel dizzy.",
+      "source_quote": "denies dizziness",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "Denies shortness of breath.",
+      "lay": "I haven't had shortness of breath.",
+      "source_quote": "denies shortness of breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "Denies abdominal pain.",
+      "lay": "I don't have any abdominal pain.",
+      "source_quote": "denies abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "occasional_alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use reported.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "Occasional alcohol use",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_tobacco_use",
+      "category": "negatives",
+      "clinical": "Denies tobacco use.",
+      "lay": "I don't smoke.",
+      "source_quote": "denies tobacco",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "smoking",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_illicit_drug_use",
+      "category": "negatives",
+      "clinical": "Denies illicit drug use.",
+      "lay": "I don't use any illicit drugs.",
+      "source_quote": "denies illicit drug use",
+      "importance": "supporting",
+      "keywords": [
+        "illicit drugs",
+        "substance use",
+        "negatives"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

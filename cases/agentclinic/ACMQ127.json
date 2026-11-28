@@ -1,0 +1,162 @@
+{
+  "case_id": "ACMQ127",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#127",
+  "reviewed": false,
+  "source": "ACMQ127 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Fibroadenoma",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Claire",
+    "age": "33 years",
+    "gender": "female",
+    "occupation": "high school teacher"
+  },
+  "opening_line": "I've noticed a painless mass in my right breast.",
+  "facts": [
+    {
+      "id": "breast_mass_onset",
+      "category": "presenting complaint",
+      "clinical": "Painless mass in the right breast.",
+      "lay": "I noticed a painless mass in my right breast three weeks ago.",
+      "source_quote": "a painless mass in the right breast three weeks ago",
+      "importance": "key",
+      "keywords": [
+        "breast mass",
+        "painless",
+        "onset",
+        "right breast",
+        "size"
+      ]
+    },
+    {
+      "id": "breast_mass_size",
+      "category": "presenting complaint",
+      "clinical": "The mass has not changed in size.",
+      "lay": "The mass has not changed in size.",
+      "source_quote": "which has not changed in size",
+      "importance": "key",
+      "keywords": [
+        "breast mass",
+        "size",
+        "unchanged"
+      ]
+    },
+    {
+      "id": "no_additional_complaints",
+      "category": "presenting complaint",
+      "clinical": "No additional complaints reported.",
+      "lay": "I have no additional complaints.",
+      "source_quote": "She has no additional complaints",
+      "importance": "supporting",
+      "keywords": [
+        "additional complaints",
+        "symptoms",
+        "none"
+      ]
+    },
+    {
+      "id": "first_pregnancy",
+      "category": "past medical history",
+      "clinical": "This is her first pregnancy.",
+      "lay": "This is my first pregnancy.",
+      "source_quote": "This is her first pregnancy",
+      "importance": "supporting",
+      "keywords": [
+        "first pregnancy",
+        "obstetric history"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_alcohol",
+      "category": "social history",
+      "clinical": "Does not consume alcohol.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "does not consume alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_nipple_discharge",
+      "category": "negatives",
+      "clinical": "Denies nipple discharge.",
+      "lay": "I don't have any nipple discharge.",
+      "source_quote": "Denies nipple discharge",
+      "importance": "supporting",
+      "keywords": [
+        "nipple discharge",
+        "symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_skin_changes",
+      "category": "negatives",
+      "clinical": "Denies changes in skin over the breast.",
+      "lay": "I haven't noticed any changes in the skin over my breast.",
+      "source_quote": "Denies changes in skin over the breast",
+      "importance": "supporting",
+      "keywords": [
+        "skin changes",
+        "breast",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "case_id": "PM57_day1_consultation08",
+  "source_transcript": "data/primock57/transcripts/day1_consultation08.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation08 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_cracked_skin"
+  ],
+  "speaker": "patient",
+  "diagnosis": "dermatitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Itha",
+    "age": "26",
+    "gender": "female",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've been really stressed at work for the past few days and I've got really dry itchy skin.",
+  "facts": [
+    {
+      "id": "dry_itchy_skin",
+      "category": "presenting complaint",
+      "clinical": "Dry itchy skin mainly on arms and hands.",
+      "lay": "I've got really dry itchy skin.",
+      "source_quote": "I've got, really dry itchy skin.",
+      "importance": "key",
+      "keywords": [
+        "dry skin",
+        "itchy skin",
+        "rash",
+        "symptoms",
+        "location"
+      ]
+    },
+    {
+      "id": "skin_symptoms_onset",
+      "category": "presenting complaint",
+      "clinical": "Symptoms started a few days ago.",
+      "lay": "I think it started a few days ago.",
+      "source_quote": "I think it started a few days ago.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "when",
+        "started",
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "id": "skin_symptoms_location",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are located mainly on arms and hands.",
+      "lay": "It's mainly on my arms and my hands.",
+      "source_quote": "All over my arms, um, and my hands mainly.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "arms",
+        "hands",
+        "skin",
+        "rash"
+      ]
+    },
+    {
+      "id": "no_previous_skin_problems",
+      "category": "negatives",
+      "clinical": "No previous history of skin problems.",
+      "lay": "I've never had this before.",
+      "source_quote": "Never had .",
+      "importance": "key",
+      "keywords": [
+        "previous",
+        "history",
+        "skin problems",
+        "eczema",
+        "dermatitis"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "I don't have any fever.",
+      "source_quote": "No fever .",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness",
+        "symptoms",
+        "sickness"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "No vomiting present.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms",
+        "sickness",
+        "illness"
+      ]
+    },
+    {
+      "id": "stress_at_work",
+      "category": "presenting complaint",
+      "clinical": "Patient reports increased stress at work.",
+      "lay": "I've been really stressed at work.",
+      "source_quote": "I've been really stressed at work for the past few days.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "mental health",
+        "symptoms",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "swimming_before_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms started after swimming.",
+      "lay": "Yes, it started after I went swimming.",
+      "source_quote": "Uh, yes, .",
+      "importance": "supporting",
+      "keywords": [
+        "swimming",
+        "trigger",
+        "onset",
+        "symptoms",
+        "rash"
+      ]
+    },
+    {
+      "id": "lactose_intolerance",
+      "category": "past medical history",
+      "clinical": "Patient has lactose intolerance.",
+      "lay": "I think I might be lactose intolerant.",
+      "source_quote": "I think, um, I might be lactose intolerant.",
+      "importance": "supporting",
+      "keywords": [
+        "lactose",
+        "intolerance",
+        "diet",
+        "allergy",
+        "medical history"
+      ]
+    },
+    {
+      "id": "family_history_asthma",
+      "category": "family history",
+      "clinical": "Father has asthma.",
+      "lay": "My dad has asthma.",
+      "source_quote": "my dad has asthma.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "asthma",
+        "health",
+        "conditions",
+        "genetics"
+      ]
+    },
+    {
+      "id": "family_history_hayfever",
+      "category": "family history",
+      "clinical": "Mother has hayfever.",
+      "lay": "My mum has hayfever.",
+      "source_quote": "my mum has hayfever.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "hayfever",
+        "allergy",
+        "conditions",
+        "genetics"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Patient is not on any other medications.",
+      "lay": "I'm not on any medication.",
+      "source_quote": "I'm not on any medication.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "drugs",
+        "treatment",
+        "health",
+        "history"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "Patient does not smoke.",
+      "lay": "I don't smoke.",
+      "source_quote": "I don't smoke.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits",
+        "health",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_alcohol",
+      "category": "social history",
+      "clinical": "Patient does not drink alcohol.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "habits",
+        "health",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_recreational_drugs",
+      "category": "social history",
+      "clinical": "Patient does not use recreational drugs.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "drugs",
+        "recreational",
+        "habits",
+        "health",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "lives_alone",
+      "category": "social history",
+      "clinical": "Patient lives alone.",
+      "lay": "It's just me.",
+      "source_quote": "Ohh, it's just me.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "alone",
+        "household",
+        "social",
+        "environment"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

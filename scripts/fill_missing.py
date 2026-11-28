@@ -9,6 +9,9 @@ age breaks the header, the voice and the age-based onboarding filters, so we fil
   - allergies:  a neutral "no known allergies" fact, only if nothing in the case mentions allergies
   - gender:     when missing (or the text "null"): from clues in the case (pronouns used by a carer,
                 pregnancy/periods, prostate, "my wife"/"my husband"), else a seeded choice
+  - name:       when the source never says it (most transcripts are anonymised), the extractor fell back on
+                the same few names (Alex, Emily, John), so a varied first name fitting the gender is picked.
+                A name the source really uses is kept. Needs the downloaded source (data/); without it, kept.
 Medical history, medication, family history and symptoms are never invented.
 
 Every filled value is listed in case["generated"] and generated facts carry "generated": true, so the
@@ -154,6 +157,18 @@ def pick_occupation(case, rng):
     return rng.choice(JOBS)
 
 
+# Varied first names for patients whose source never gives one (UK/Canadian interviews, a mixed population).
+NAMES = {
+    "female": ["Olivia", "Sophie", "Hannah", "Chloe", "Grace", "Megan", "Laura", "Rachel", "Amira", "Priya",
+               "Fatima", "Zeynep", "Elif", "Anna", "Maria", "Sofia", "Lucy", "Charlotte", "Emma", "Jasmine",
+               "Aisha", "Mei", "Yuki", "Ines", "Leah", "Natalie", "Rebecca", "Claire", "Helen", "Margaret",
+               "Susan", "Linda", "Patricia", "Joanne", "Nicole", "Kate", "Ruth", "Ayesha", "Chiara", "Freya"],
+    "male": ["Oliver", "Thomas", "Daniel", "Michael", "James", "Ryan", "Adam", "Samuel", "Omar", "Arjun",
+             "Mehmet", "Emre", "Lukas", "Mateo", "Ahmed", "Kwame", "David", "Robert", "Peter", "George",
+             "Hassan", "Wei", "Kenji", "Marco", "Noah", "Ethan", "Ben", "Chris", "Paul", "Richard",
+             "Steven", "Andrew", "Mark", "Gareth", "Patrick", "Ravi", "Tariq", "Ivan", "Nikos", "Callum"],
+}
+
 _MISSING = {"", "null", "none", "unknown", "n/a", "not stated", "not mentioned"}
 FEMALE_CLUES = re.compile(r"\b(pregnan\w*|period|periods|menstrua\w*|hysterectomy|miscarriage|my husband|"
                           r"breastfeed\w*|ovar\w*|uterus|vagina\w*)\b")
@@ -173,8 +188,87 @@ def pick_gender(case, rng):
     return rng.choice(["female", "male"])
 
 
+def source_text(case):
+    """The source interview the case was extracted from, or None if it isn't downloaded."""
+    path, _, line = str(case.get("source_transcript") or case.get("source") or "").partition("#")
+    file = ROOT / path
+    if not path or not file.is_file():
+        return None
+    text = file.read_text(encoding="utf-8", errors="replace")
+    if line.isdigit():  # one record of a JSON-lines dataset (AgentClinic: "...jsonl#3")
+        lines = text.splitlines()
+        return lines[int(line) - 1] if 0 < int(line) <= len(lines) else None
+    return text
+
+
+# Words the extractor sometimes put in the name field instead of a name.
+NOT_A_NAME = re.compile(r"^(the )?(patient|child|baby|infant|son|daughter|boy|girl|mother|father|mum|mom|dad|"
+                        r"husband|wife|partner|unknown|null|none|n/?a)$", re.IGNORECASE)
+
+
+def pick_name(case, rng):
+    """A new first name if the source never uses this one; None to keep it (or when the source is missing)."""
+    name = str(case["patient"].get("name") or "").strip()
+    real = bool(name) and not NOT_A_NAME.match(name)
+    text = source_text(case)
+    if text is None and real:
+        return None  # can't check without the source: keep a real-looking name
+    gender = "female" if str(case["patient"].get("gender", "")).lower().startswith("f") else "male"
+    other = NAMES["male" if gender == "female" else "female"]
+    if real and name not in other and re.search(rf"\b{re.escape(name)}\b", text, re.IGNORECASE):
+        return None  # said in the source and fits: a real name (a name of the other gender is someone else's)
+    return rng.choice([n for n in NAMES[gender] if n != name])
+
+
+def _replace_name(case, old, new):
+    """The invented name may also appear in the case's own wording: change it there too."""
+    if not old:
+        return
+    pattern = re.compile(rf"\b{re.escape(old)}\b")
+    for fact in case["facts"]:
+        for key in ("lay", "clinical"):
+            fact[key] = pattern.sub(new, fact[key])
+    if case.get("opening_line"):
+        case["opening_line"] = pattern.sub(new, case["opening_line"])
+
+
+GENDER_WORDS = {"f": "female", "female": "female", "woman": "female", "w": "female",
+                "m": "male", "male": "male", "man": "male"}
+NEWBORN = re.compile(r"^\s*(newborn|neonate|neonatal)\b", re.IGNORECASE)
+THIRD_PERSON = re.compile(r"\b(he|she|his|her|him|hers)\b", re.IGNORECASE)
+FIRST_PERSON = re.compile(r"\b(I|I'm|I've|[Mm]y|[Mm]e)\b")
+OWN_WORK = re.compile(r"\b(my (?:work|job|boss|shift|manager|colleagues?)|at work|from work|off work|"
+                      r"away from work|go(?:ing)? to work)\b", re.IGNORECASE)
+
+
+def _patient_lines(case):
+    """What the patient says in the source transcript ("P:" lines), or "" without the source."""
+    text = source_text(case) or ""
+    return " ".join(line[2:] for line in text.splitlines() if line.startswith("P:"))
+
+
+def tidy(case):
+    """Make extracted values consistent before filling: "F" -> "female", "newborn" -> "2 weeks", and a
+    case marked as a carer speaking whose words are all the patient's own ("I was stung...") -> patient."""
+    p = case["patient"]
+    gender = str(p.get("gender") or "").strip().lower()
+    if gender in GENDER_WORDS and p.get("gender") != GENDER_WORDS[gender]:
+        p["gender"] = GENDER_WORDS[gender]
+    if NEWBORN.match(str(p.get("age") or "")):
+        p["age"] = "2 weeks"
+    lay = " ".join(f["lay"] for f in case["facts"] if f["category"] != "family history")
+    if str(case.get("speaker", "patient")).strip().lower() != "patient":
+        if len(FIRST_PERSON.findall(lay)) >= 3 and not THIRD_PERSON.search(lay):
+            case["speaker"] = "patient"
+    age = _age_number(p.get("age"))
+    if str(case.get("speaker", "patient")).strip().lower() == "patient" and age is not None and age < 16 \
+            and (OWN_WORK.search(lay) or OWN_WORK.search(_patient_lines(case))):
+        p["age"] = None  # e.g. an actor's made-up date of birth: someone who goes to work is an adult; refilled below
+
+
 def fill_case(case, ages_by_dx=None):
     """Fill missing age / occupation / allergies in place. Returns the list of fields filled."""
+    tidy(case)
     rng = random.Random(case["case_id"])
     generated = case.setdefault("generated", {})
     filled = []
@@ -183,10 +277,28 @@ def fill_case(case, ages_by_dx=None):
         p["gender"] = pick_gender(case, rng)
         generated["gender"] = True
         filled.append("gender")
+    wrong_gender = str(p.get("name") or "") in NAMES["male" if str(p.get("gender", "")).lower().startswith("f") else "female"]
+    if not generated.get("name") or wrong_gender:  # once picked, a name stays (idempotent) unless it can't fit
+        new = pick_name(case, random.Random(f"name:{case['case_id']}"))
+        if new:
+            old_name = str(p.get("name") or "")
+            if not NOT_A_NAME.match(old_name.strip()):
+                _replace_name(case, old_name, new)
+            p["name"] = new
+            generated["name"] = True
+            filled.append("name")
     if not p.get("age"):
         p["age"] = pick_age(case, rng, ages_by_dx or {})
         generated["age"] = True
         filled.append("age")
+    if str(p.get("occupation") or "").strip().lower() in _MISSING:
+        p["occupation"] = None
+    job, age = str(p.get("occupation") or "").lower(), _age_number(p.get("age"))
+    if generated.get("occupation") and age is not None and (
+            ("pupil" in job and age >= 19) or ("retired" in job and age < 50)
+            or (job and not re.search(r"pupil|student|retired", job) and age < 16)):
+        p["occupation"] = None  # a job filled in earlier no longer fits the age: pick again
+        generated.pop("occupation")
     if not p.get("occupation") and not WORK.search(_text(case)):
         job = pick_occupation(case, rng)
         if job:
@@ -211,12 +323,13 @@ def main():
     paths = sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
     cases = {p: json.loads(p.read_text()) for p in paths}
     ages_by_dx = known_ages_by_diagnosis(cases.values())
-    counts = {"gender": 0, "age": 0, "occupation": 0, "allergies": 0}
+    counts = {"gender": 0, "name": 0, "age": 0, "occupation": 0, "allergies": 0}
     for path, case in cases.items():
+        before = json.dumps(case, sort_keys=True)
         filled = fill_case(case, ages_by_dx)
         for f in filled:
             counts[f] += 1
-        if filled:
+        if json.dumps(case, sort_keys=True) != before:  # also clean-ups such as a "null" occupation
             path.write_text(json.dumps(case, indent=2, ensure_ascii=False) + "\n")
     print(f"{len(cases)} cases checked; filled: {counts}")
 

@@ -1,0 +1,137 @@
+{
+  "case_id": "ACMQ108",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#108",
+  "reviewed": false,
+  "source": "ACMQ108 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Seborrheic keratosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Noah",
+    "age": "77 years",
+    "gender": "male",
+    "occupation": "retired postal worker"
+  },
+  "opening_line": "I've noticed some brown lesions on my forehead.",
+  "facts": [
+    {
+      "id": "brown_lesions_on_forehead",
+      "category": "presenting complaint",
+      "clinical": "Brown, greasy-looking lesions on the forehead.",
+      "lay": "I've noticed several brown, greasy-looking lesions on my forehead.",
+      "source_quote": "the recent appearance of several brown, greasy-looking lesions on his forehead",
+      "importance": "key",
+      "keywords": [
+        "lesions",
+        "forehead",
+        "brown",
+        "greasy"
+      ]
+    },
+    {
+      "id": "lesions_recent_appearance",
+      "category": "presenting complaint",
+      "clinical": "Recent appearance of skin lesions.",
+      "lay": "These lesions have developed over the past few months.",
+      "source_quote": "have developed over the past few months",
+      "importance": "key",
+      "keywords": [
+        "recent",
+        "appearance",
+        "months"
+      ]
+    },
+    {
+      "id": "non_removable_lesions",
+      "category": "presenting complaint",
+      "clinical": "Lesions are non-removable despite attempts to peel off.",
+      "lay": "I can't seem to remove them despite attempting to peel them off.",
+      "source_quote": "cannot seem to remove them despite attempting to peel them off",
+      "importance": "key",
+      "keywords": [
+        "non-removable",
+        "peel",
+        "attempts"
+      ]
+    },
+    {
+      "id": "no_itchiness",
+      "category": "negatives",
+      "clinical": "No itchiness associated with the lesions.",
+      "lay": "I don't have any itchiness.",
+      "source_quote": "Denies itchiness",
+      "importance": "supporting",
+      "keywords": [
+        "itchiness"
+      ]
+    },
+    {
+      "id": "no_pain",
+      "category": "negatives",
+      "clinical": "No pain associated with the lesions.",
+      "lay": "I don't feel any pain from them.",
+      "source_quote": "Denies pain",
+      "importance": "supporting",
+      "keywords": [
+        "pain"
+      ]
+    },
+    {
+      "id": "no_bleeding",
+      "category": "negatives",
+      "clinical": "No bleeding from the lesions.",
+      "lay": "There's no bleeding from the lesions.",
+      "source_quote": "Denies bleeding from the lesions",
+      "importance": "supporting",
+      "keywords": [
+        "bleeding"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "I haven't had a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "No other systemic symptoms reported.",
+      "lay": "I don't have any other symptoms.",
+      "source_quote": "Denies any other systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

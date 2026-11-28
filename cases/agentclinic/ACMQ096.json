@@ -1,0 +1,163 @@
+{
+  "case_id": "ACMQ096",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#96",
+  "reviewed": false,
+  "source": "ACMQ096 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_headaches"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Akathisia",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Richard",
+    "age": "23 years",
+    "gender": "male",
+    "occupation": "college student"
+  },
+  "opening_line": "I've been feeling really restless lately.",
+  "facts": [
+    {
+      "id": "restlessness_duration",
+      "category": "presenting complaint",
+      "clinical": "Inability to remain still, persistent feeling of restlessness.",
+      "lay": "I've been feeling restless.",
+      "source_quote": "persistent feeling of restlessness",
+      "importance": "key",
+      "keywords": [
+        "restlessness",
+        "inability to stay still",
+        "agitation"
+      ]
+    },
+    {
+      "id": "fidgeting",
+      "category": "presenting complaint",
+      "clinical": "Frequent fidgeting as a symptom of akathisia.",
+      "lay": "I fidget a lot.",
+      "source_quote": "Frequent fidgeting",
+      "importance": "supporting",
+      "keywords": [
+        "fidgeting",
+        "movement",
+        "restlessness"
+      ]
+    },
+    {
+      "id": "leg_movement",
+      "category": "presenting complaint",
+      "clinical": "Repetitive crossing and uncrossing of legs as a symptom of akathisia.",
+      "lay": "I keep crossing and uncrossing my legs.",
+      "source_quote": "Repetitive crossing and uncrossing of legs",
+      "importance": "supporting",
+      "keywords": [
+        "leg movement",
+        "crossing legs",
+        "restlessness"
+      ]
+    },
+    {
+      "id": "pacing",
+      "category": "presenting complaint",
+      "clinical": "Pacing as a symptom of akathisia.",
+      "lay": "I've been pacing a lot.",
+      "source_quote": "Pacing",
+      "importance": "supporting",
+      "keywords": [
+        "pacing",
+        "movement",
+        "restlessness"
+      ]
+    },
+    {
+      "id": "improvement_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Significant improvement in psychiatric symptoms since starting risperidone.",
+      "lay": "I've seen a significant improvement in my symptoms since starting the medication.",
+      "source_quote": "significant improvement in psychiatric symptoms since the start of treatment",
+      "importance": "key",
+      "keywords": [
+        "improvement",
+        "psychiatric symptoms",
+        "risperidone"
+      ]
+    },
+    {
+      "id": "no_tobacco_use",
+      "category": "negatives",
+      "clinical": "Denies tobacco use.",
+      "lay": "I don't use tobacco.",
+      "source_quote": "Denies tobacco",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "substance use",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_alcohol_use",
+      "category": "negatives",
+      "clinical": "Denies alcohol use.",
+      "lay": "I don't drink alcohol.",
+      "source_quote": "Denies alcohol",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "substance use",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_drug_use",
+      "category": "negatives",
+      "clinical": "Denies drug use.",
+      "lay": "I don't use drugs.",
+      "source_quote": "Denies drug use",
+      "importance": "supporting",
+      "keywords": [
+        "drugs",
+        "substance use",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_seizures",
+      "category": "negatives",
+      "clinical": "No history of seizures.",
+      "lay": "I haven't had any seizures.",
+      "source_quote": "No history of seizures",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "neurological history",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_movement_disorders",
+      "category": "negatives",
+      "clinical": "No previous movement disorders.",
+      "lay": "I haven't had any movement disorders.",
+      "source_quote": "No previous movement disorders",
+      "importance": "supporting",
+      "keywords": [
+        "movement disorders",
+        "neurological history",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

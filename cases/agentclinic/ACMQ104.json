@@ -1,0 +1,143 @@
+{
+  "case_id": "ACMQ104",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#104",
+  "reviewed": false,
+  "source": "ACMQ104 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Legg-Calvé-Perthes disease (LCPD)",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Lukas",
+    "age": "7 years",
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "I've noticed some changes in how he plays.",
+  "facts": [
+    {
+      "id": "left_knee_pain",
+      "category": "presenting complaint",
+      "clinical": "Localized pain in the left knee.",
+      "lay": "He complains of pain in his left knee.",
+      "source_quote": "the child complains of pain in his left knee",
+      "importance": "key",
+      "keywords": [
+        "knee pain",
+        "localized pain",
+        "left knee",
+        "complaints"
+      ]
+    },
+    {
+      "id": "limping_favoring_left_leg",
+      "category": "presenting complaint",
+      "clinical": "Limping observed favoring the left leg.",
+      "lay": "I've seen him limping and favoring his left leg.",
+      "source_quote": "favoring his left leg while walking or running",
+      "importance": "key",
+      "keywords": [
+        "limping",
+        "favoring leg",
+        "walking",
+        "running"
+      ]
+    },
+    {
+      "id": "no_recent_trauma",
+      "category": "negatives",
+      "clinical": "No recent trauma or injury reported.",
+      "lay": "He hasn't had any recent injuries.",
+      "source_quote": "denies any recent trauma or injury",
+      "importance": "key",
+      "keywords": [
+        "trauma",
+        "injury",
+        "recent",
+        "denies"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever present.",
+      "lay": "He doesn't have a fever.",
+      "source_quote": "no fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "No systemic symptoms reported.",
+      "lay": "He has no other symptoms.",
+      "source_quote": "no systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms",
+        "other symptoms",
+        "health",
+        "condition"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical or surgical history.",
+      "lay": "He has no significant past medical history.",
+      "source_quote": "No significant past medical or surgical history",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "surgical history",
+        "past",
+        "health"
+      ]
+    },
+    {
+      "id": "no_exposure_to_tobacco",
+      "category": "social history",
+      "clinical": "No exposure to tobacco or known toxins.",
+      "lay": "He hasn't been exposed to tobacco or toxins.",
+      "source_quote": "No exposure to tobacco or known toxins",
+      "importance": "supporting",
+      "keywords": [
+        "tobacco",
+        "toxins",
+        "exposure",
+        "environment"
+      ]
+    },
+    {
+      "id": "developmental_milestones_appropriate",
+      "category": "social history",
+      "clinical": "Nutrition and developmental milestones are appropriate for age.",
+      "lay": "His nutrition and development are on track for his age.",
+      "source_quote": "Nutrition and developmental milestones are appropriate for age",
+      "importance": "supporting",
+      "keywords": [
+        "nutrition",
+        "development",
+        "milestones",
+        "age"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "PM57_day2_consultation01",
+  "source_transcript": "data/primock57/transcripts/day2_consultation01.txt",
+  "reviewed": false,
+  "source": "PM57_day2_consultation01 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "tinnitus",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Jack",
+    "age": "32 years",
+    "gender": "male",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "I've been having some trouble with my hearing.",
+  "facts": [
+    {
+      "id": "hearing_difficulty_duration",
+      "category": "presenting complaint",
+      "clinical": "Difficulty hearing in the left ear for six weeks.",
+      "lay": "I can't really hear as well as I used to.",
+      "source_quote": "I just feel I can't really hear as well as I used to, like my hearing is kind of deteriorating in some way.",
+      "importance": "key",
+      "keywords": [
+        "hearing",
+        "difficulty",
+        "duration",
+        "left ear"
+      ]
+    },
+    {
+      "id": "tinnitus",
+      "category": "presenting complaint",
+      "clinical": "Ringing in the left ear, known as tinnitus.",
+      "lay": "I occasionally get like a ringing in my left ear.",
+      "source_quote": "I occasionally get like a ringing in my left ear.",
+      "importance": "key",
+      "keywords": [
+        "ringing",
+        "ear",
+        "tinnitus"
+      ]
+    },
+    {
+      "id": "dizziness",
+      "category": "presenting complaint",
+      "clinical": "Experiencing slight dizziness.",
+      "lay": "I've felt kind of a bit sick or a bit dizzy as well.",
+      "source_quote": "there's actually been a few times when I felt kind of a bit sick or a bit dizzy as well.",
+      "importance": "key",
+      "keywords": [
+        "dizziness",
+        "balance",
+        "sick"
+      ]
+    },
+    {
+      "id": "hearing_difficulty_side",
+      "category": "presenting complaint",
+      "clinical": "Hearing difficulty is present in the left ear only.",
+      "lay": "It's just the left ear, yeah.",
+      "source_quote": "Uh just the left ear, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "left ear",
+        "hearing",
+        "side"
+      ]
+    },
+    {
+      "id": "previous_hearing_issue",
+      "category": "past medical history",
+      "clinical": "Had a previous hearing issue about a year ago that lasted a couple of days.",
+      "lay": "I had something maybe, about a year ago, but it only lasted a couple of days.",
+      "source_quote": "I had something maybe, about a year ago, but it only lasted a couple of days, it wasn't anything as long as this.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "hearing",
+        "issue"
+      ]
+    },
+    {
+      "id": "no_ear_pain",
+      "category": "negatives",
+      "clinical": "No pain in the left ear.",
+      "lay": "No, I haven't had any pain in my left ear.",
+      "source_quote": "Uh no my left ear.",
+      "importance": "supporting",
+      "keywords": [
+        "ear",
+        "pain",
+        "left"
+      ]
+    },
+    {
+      "id": "no_discharge",
+      "category": "negatives",
+      "clinical": "No discharge from the ear.",
+      "lay": "No, I haven't had any discharge coming out of the ear.",
+      "source_quote": "Any discharge coming out of the ear? No, OK.",
+      "importance": "supporting",
+      "keywords": [
+        "discharge",
+        "ear",
+        "none"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever experienced.",
+      "lay": "Not specifically apart from the dizziness so much.",
+      "source_quote": "Uh, not specifically apart from the dizziness so much.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "none",
+        "sickness"
+      ]
+    },
+    {
+      "id": "no_cotton_buds",
+      "category": "social history",
+      "clinical": "Does not use cotton buds to clean ears.",
+      "lay": "Nah, I don't do it.",
+      "source_quote": "Uh nah I'll do it.",
+      "importance": "supporting",
+      "keywords": [
+        "cotton buds",
+        "cleaning",
+        "ears"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "occupation": true,
+    "allergies": true
+  }
+}

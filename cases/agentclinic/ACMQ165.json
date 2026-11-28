@@ -1,0 +1,160 @@
+{
+  "case_id": "ACMQ165",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#165",
+  "reviewed": false,
+  "source": "ACMQ165 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Histoplasmosis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Sofia",
+    "age": "79 years",
+    "gender": "female",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having a persistent cough and feeling breathless.",
+  "facts": [
+    {
+      "id": "persistent_cough",
+      "category": "presenting complaint",
+      "clinical": "Chronic cough without sputum production.",
+      "lay": "I've had a persistent non-productive cough.",
+      "source_quote": "Persistent non-productive cough",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "persistent",
+        "non-productive"
+      ]
+    },
+    {
+      "id": "dyspnea",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath on exertion or at rest.",
+      "lay": "I've been feeling breathless.",
+      "source_quote": "breathlessness",
+      "importance": "key",
+      "keywords": [
+        "dyspnea",
+        "breathlessness",
+        "shortness of breath"
+      ]
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Cough began after a viral upper respiratory infection.",
+      "lay": "It started after I had a cold about a month ago.",
+      "source_quote": "started after a cold about a month ago",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "cold",
+        "month"
+      ]
+    },
+    {
+      "id": "no_other_symptoms",
+      "category": "negatives",
+      "clinical": "No additional symptoms reported.",
+      "lay": "I don't have any other symptoms apart from those mentioned.",
+      "source_quote": "No other symptoms apart from those mentioned",
+      "importance": "supporting",
+      "keywords": [
+        "no other symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure.",
+      "lay": "I have a history of hypertension.",
+      "source_quote": "Hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "high blood pressure"
+      ]
+    },
+    {
+      "id": "hyperlipidemia",
+      "category": "past medical history",
+      "clinical": "History of elevated cholesterol levels.",
+      "lay": "I also have hyperlipidemia.",
+      "source_quote": "Hyperlipidemia",
+      "importance": "supporting",
+      "keywords": [
+        "hyperlipidemia",
+        "cholesterol"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Patient is on Hydrochlorothiazide, Lisinopril, and Atorvastatin.",
+      "lay": "I'm taking Hydrochlorothiazide, Lisinopril, and Atorvastatin.",
+      "source_quote": "on Hydrochlorothiazide, Lisinopril, and Atorvastatin",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "Hydrochlorothiazide",
+        "Lisinopril",
+        "Atorvastatin"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Patient does not smoke tobacco.",
+      "lay": "I'm a non-smoker.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "non-smoker",
+        "tobacco",
+        "smoking history"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol consumption.",
+      "lay": "I drink alcohol occasionally.",
+      "source_quote": "drinks alcohol occasionally",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "drinking"
+      ]
+    },
+    {
+      "id": "recent_travel",
+      "category": "social history",
+      "clinical": "Recent travel history to St. Louis, Missouri.",
+      "lay": "I recently returned from a month-long trip to St. Louis, Missouri.",
+      "source_quote": "Recently returned from a month-long trip to St. Louis, Missouri",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "St. Louis",
+        "recent trip"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

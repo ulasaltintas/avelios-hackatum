@@ -1,0 +1,136 @@
+{
+  "case_id": "ACMQ101",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#101",
+  "reviewed": false,
+  "source": "ACMQ101 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Schizophreniform Disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Hassan",
+    "age": "26 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really strange lately.",
+  "facts": [
+    {
+      "id": "bizarre_behavior_duration",
+      "category": "presenting complaint",
+      "clinical": "Bizarre and agitated behavior for 6 weeks.",
+      "lay": "I've been demonstrating bizarre and agitated behavior for the past 6 weeks.",
+      "source_quote": "The patient has been demonstrating bizarre and agitated behavior for the past 6 weeks.",
+      "importance": "key",
+      "keywords": [
+        "bizarre behavior",
+        "agitation",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "delusions_of_persecution",
+      "category": "presenting complaint",
+      "clinical": "Delusions of persecution.",
+      "lay": "I believe that I am being spied on by the NSA.",
+      "source_quote": "He believes that he is being spied on by the NSA which is also controlling his mind.",
+      "importance": "key",
+      "keywords": [
+        "delusions",
+        "persecution",
+        "paranoia"
+      ]
+    },
+    {
+      "id": "social_withdrawal",
+      "category": "presenting complaint",
+      "clinical": "Social withdrawal.",
+      "lay": "I've been increasingly withdrawn.",
+      "source_quote": "his wife adds that he has been increasingly withdrawn",
+      "importance": "supporting",
+      "keywords": [
+        "social withdrawal",
+        "isolation",
+        "behavior change"
+      ]
+    },
+    {
+      "id": "depressed_mood",
+      "category": "presenting complaint",
+      "clinical": "Intermittent depressed mood.",
+      "lay": "I've been intermittently depressed over the last 3 months.",
+      "source_quote": "intermittently depressed over the last 3 months.",
+      "importance": "supporting",
+      "keywords": [
+        "depression",
+        "mood",
+        "duration"
+      ]
+    },
+    {
+      "id": "job_loss",
+      "category": "presenting complaint",
+      "clinical": "Termination from job due to absence.",
+      "lay": "I was terminated from my job 4 weeks ago after I ceased attending work.",
+      "source_quote": "He was terminated from his job 4 weeks ago after he ceased attending work.",
+      "importance": "supporting",
+      "keywords": [
+        "job loss",
+        "employment",
+        "absence"
+      ]
+    },
+    {
+      "id": "no_significant_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant medical or psychiatric history reported.",
+      "lay": "I have no significant medical or psychiatric history.",
+      "source_quote": "No significant medical or psychiatric history reported.",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "psychiatric history",
+        "no history"
+      ]
+    },
+    {
+      "id": "no_substance_abuse",
+      "category": "social history",
+      "clinical": "No history of substance abuse reported.",
+      "lay": "I have no history of substance abuse.",
+      "source_quote": "No history of substance abuse reported.",
+      "importance": "supporting",
+      "keywords": [
+        "substance abuse",
+        "drug use",
+        "history"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "Denies recent travel.",
+      "lay": "I haven't traveled recently.",
+      "source_quote": "Denies any drug use, recent travel, or physical health issues.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

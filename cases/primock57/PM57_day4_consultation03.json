@@ -1,0 +1,160 @@
+{
+  "case_id": "PM57_day4_consultation03",
+  "source_transcript": "data/primock57/transcripts/day4_consultation03.txt",
+  "reviewed": false,
+  "source": "PM57_day4_consultation03 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_medications_post_c_section"
+  ],
+  "speaker": "patient",
+  "diagnosis": "pulmonary embolism",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Sarah Smith",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "software developer"
+  },
+  "opening_line": "I've started to feel a bit short of breath.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_onset",
+      "category": "presenting complaint",
+      "clinical": "acute onset of shortness of breath",
+      "lay": "I've started to feel a bit short of breath.",
+      "source_quote": "I've started to feel, like, a bit short of breath.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "onset",
+        "acute",
+        "sitting",
+        "watching TV"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "shortness of breath for one hour",
+      "lay": "I've been feeling short of breath for about an hour.",
+      "source_quote": "over the last hour, I've started to feel, like, a bit short of breath.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "one hour",
+        "recent",
+        "sudden",
+        "acute"
+      ]
+    },
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "cough started one day ago",
+      "lay": "I started with a cough yesterday.",
+      "source_quote": "I started with a cough yesterday.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "onset",
+        "yesterday",
+        "acute",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_productive_cough",
+      "category": "presenting complaint",
+      "clinical": "cough is unproductive",
+      "lay": "I haven't brought anything up with my cough.",
+      "source_quote": "I haven't, no.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "productive",
+        "unproductive",
+        "sputum",
+        "phlegm"
+      ]
+    },
+    {
+      "id": "c_section_history",
+      "category": "past medical history",
+      "clinical": "C-section performed four weeks ago",
+      "lay": "I had a C-section a few weeks ago.",
+      "source_quote": "I had a C-section a few weeks ago.",
+      "importance": "key",
+      "keywords": [
+        "C-section",
+        "surgery",
+        "history",
+        "recent",
+        "obstetric"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "no chest pain reported",
+      "lay": "No, it doesn't cause any pain in my chest.",
+      "source_quote": "Um, no.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "angina",
+        "discomfort",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_fever_or_chills",
+      "category": "negatives",
+      "clinical": "no fever or chills reported",
+      "lay": "No, no.",
+      "source_quote": "No, no.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "symptoms",
+        "infection",
+        "illness"
+      ]
+    },
+    {
+      "id": "tachycardia",
+      "category": "presenting complaint",
+      "clinical": "heart rate approximately 120 bpm",
+      "lay": "I feel like my heart is really going.",
+      "source_quote": "my heart, it's really going.",
+      "importance": "key",
+      "keywords": [
+        "heart rate",
+        "tachycardia",
+        "palpitations",
+        "fast heart",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "allergy_to_ibuprofen",
+      "category": "allergies",
+      "clinical": "allergic to ibuprofen",
+      "lay": "I'm allergic to Ibuprofen.",
+      "source_quote": "I'm allergic to Ibuprofen, though.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "Ibuprofen",
+        "reaction",
+        "medications",
+        "history"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

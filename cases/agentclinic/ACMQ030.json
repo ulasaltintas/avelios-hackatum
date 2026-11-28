@@ -1,0 +1,156 @@
+{
+  "case_id": "ACMQ030",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#30",
+  "reviewed": false,
+  "source": "ACMQ030 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "malaise"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Disseminated Gonococcal Infection",
+  "diagnosis_source": "stated",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Daniel",
+    "age": "17 years",
+    "gender": "male",
+    "occupation": "school pupil"
+  },
+  "opening_line": "I've been having pain in my left wrist for a few days.",
+  "facts": [
+    {
+      "id": "left_wrist_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Acute pain in the left wrist lasting 3 days.",
+      "lay": "I've had pain in my left wrist for 3 days.",
+      "source_quote": "3-day history of pain in his left wrist",
+      "importance": "key",
+      "keywords": [
+        "wrist pain",
+        "duration",
+        "acute",
+        "left wrist",
+        "pain"
+      ]
+    },
+    {
+      "id": "left_wrist_pain_worsening",
+      "category": "presenting complaint",
+      "clinical": "Pain in the left wrist worsened this morning.",
+      "lay": "The pain in my left wrist got worse this morning.",
+      "source_quote": "which worsened this morning",
+      "importance": "key",
+      "keywords": [
+        "worsening",
+        "pain",
+        "left wrist",
+        "acute"
+      ]
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "Presence of chills as a systemic symptom.",
+      "lay": "I've been feeling chills.",
+      "source_quote": "accompanied by chills",
+      "importance": "supporting",
+      "keywords": [
+        "chills",
+        "symptoms",
+        "systemic"
+      ]
+    },
+    {
+      "id": "left_wrist_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling and erythema of the left wrist.",
+      "lay": "My left wrist is swollen and red.",
+      "source_quote": "Swelling and erythema of the left wrist",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "erythema",
+        "left wrist",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "left_wrist_tenderness",
+      "category": "presenting complaint",
+      "clinical": "Severe tenderness to palpation and passive movement of the left wrist.",
+      "lay": "It hurts a lot when I touch my left wrist or move it.",
+      "source_quote": "Severe tenderness to palpation and passive movement of the left wrist",
+      "importance": "key",
+      "keywords": [
+        "tenderness",
+        "left wrist",
+        "palpation",
+        "movement"
+      ]
+    },
+    {
+      "id": "no_wrist_trauma",
+      "category": "negatives",
+      "clinical": "No history of trauma to the wrist.",
+      "lay": "I haven't had any trauma to my wrist.",
+      "source_quote": "No history of trauma to the wrist",
+      "importance": "supporting",
+      "keywords": [
+        "no trauma",
+        "wrist",
+        "history"
+      ]
+    },
+    {
+      "id": "knee_pain_resolved",
+      "category": "past medical history",
+      "clinical": "Self-resolving left knee pain the previous week.",
+      "lay": "I had knee pain last week, but it went away on its own.",
+      "source_quote": "having a self-resolving left knee pain the previous week",
+      "importance": "supporting",
+      "keywords": [
+        "knee pain",
+        "resolved",
+        "history"
+      ]
+    },
+    {
+      "id": "recent_camping_trip",
+      "category": "social history",
+      "clinical": "Recent return from a camping trip in Minnesota.",
+      "lay": "I just got back from a camping trip in Minnesota.",
+      "source_quote": "recent return from a camping trip in Minnesota",
+      "importance": "supporting",
+      "keywords": [
+        "camping trip",
+        "Minnesota",
+        "recent travel"
+      ]
+    },
+    {
+      "id": "sexually_active",
+      "category": "social history",
+      "clinical": "Sexually active with one female partner.",
+      "lay": "I'm sexually active with one female partner.",
+      "source_quote": "sexually active with one female partner",
+      "importance": "supporting",
+      "keywords": [
+        "sexually active",
+        "partner",
+        "contraception"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

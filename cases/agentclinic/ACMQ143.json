@@ -1,0 +1,152 @@
+{
+  "case_id": "ACMQ143",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#143",
+  "reviewed": false,
+  "source": "ACMQ143 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Adhesive capsulitis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ethan",
+    "age": "65 years",
+    "gender": "male",
+    "occupation": "mechanic"
+  },
+  "opening_line": "I've been having trouble with my arm lately.",
+  "facts": [
+    {
+      "id": "stiffness_in_arm",
+      "category": "presenting complaint",
+      "clinical": "Stiffness in the arm.",
+      "lay": "I've been feeling stiffness in my arm.",
+      "source_quote": "The patient reports difficulty in combing hair and reaching objects on high shelves for the past few months.",
+      "importance": "key",
+      "keywords": [
+        "stiffness",
+        "arm",
+        "difficulty",
+        "movement",
+        "range of motion"
+      ]
+    },
+    {
+      "id": "difficulty_combing_hair",
+      "category": "presenting complaint",
+      "clinical": "Difficulty combing hair due to decreased range of motion.",
+      "lay": "I've had difficulty combing my hair.",
+      "source_quote": "Difficulty combing hair",
+      "importance": "key",
+      "keywords": [
+        "combing hair",
+        "difficulty",
+        "shoulder",
+        "movement",
+        "range of motion"
+      ]
+    },
+    {
+      "id": "trouble_reaching_high_objects",
+      "category": "presenting complaint",
+      "clinical": "Trouble reaching high objects due to decreased range of motion.",
+      "lay": "I've had trouble reaching high objects.",
+      "source_quote": "Trouble reaching high objects",
+      "importance": "key",
+      "keywords": [
+        "reaching",
+        "high objects",
+        "difficulty",
+        "shoulder",
+        "movement"
+      ]
+    },
+    {
+      "id": "decreased_range_of_motion",
+      "category": "presenting complaint",
+      "clinical": "Decreased range of motion in the shoulder.",
+      "lay": "I've noticed a decreased range of motion in my shoulder.",
+      "source_quote": "Decreased range of motion in shoulder",
+      "importance": "key",
+      "keywords": [
+        "range of motion",
+        "shoulder",
+        "movement",
+        "stiffness",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "arm_strength_4_5",
+      "category": "presenting complaint",
+      "clinical": "Arm strength rated 4 out of 5.",
+      "lay": "My arm strength feels like it's about 4 out of 5.",
+      "source_quote": "Arm strength 4/5",
+      "importance": "supporting",
+      "keywords": [
+        "arm strength",
+        "4/5",
+        "muscle strength",
+        "weakness",
+        "shoulder"
+      ]
+    },
+    {
+      "id": "sedentary_lifestyle",
+      "category": "social history",
+      "clinical": "Sedentary lifestyle with limited physical activity.",
+      "lay": "I have a sedentary lifestyle and mostly stay indoors.",
+      "source_quote": "Admits to a sedentary lifestyle.",
+      "importance": "supporting",
+      "keywords": [
+        "sedentary",
+        "lifestyle",
+        "activity",
+        "indoor",
+        "exercise"
+      ]
+    },
+    {
+      "id": "no_recent_injuries",
+      "category": "negatives",
+      "clinical": "Denies recent injuries or trauma to the arm or shoulder.",
+      "lay": "I haven't had any recent injuries to my arm or shoulder.",
+      "source_quote": "Denies recent injuries or trauma to the arm or shoulder.",
+      "importance": "supporting",
+      "keywords": [
+        "injuries",
+        "trauma",
+        "arm",
+        "shoulder",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_fever_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies fever, weight loss, or other joint involvement.",
+      "lay": "I don't have any fever, weight loss, or other joint issues.",
+      "source_quote": "No fever, weight loss, or other joint involvement.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "weight loss",
+        "joint involvement",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

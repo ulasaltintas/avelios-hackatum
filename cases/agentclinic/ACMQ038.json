@@ -1,0 +1,153 @@
+{
+  "case_id": "ACMQ038",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#38",
+  "reviewed": false,
+  "source": "ACMQ038 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Multiple system atrophy",
+  "diagnosis_source": "stated",
+  "specialty": "neurology",
+  "patient": {
+    "name": "Ravi",
+    "age": "54 years",
+    "gender": "male",
+    "occupation": "bank clerk"
+  },
+  "opening_line": "I've been having trouble walking lately.",
+  "facts": [
+    {
+      "id": "difficulty_walking_duration",
+      "category": "presenting complaint",
+      "clinical": "Gradual difficulty in ambulation over 3 months.",
+      "lay": "I've been experiencing a gradual difficulty in walking over the past 3 months.",
+      "source_quote": "The patient has been experiencing a gradual difficulty in walking over the past 3 months.",
+      "importance": "key",
+      "keywords": [
+        "walking",
+        "difficulty",
+        "ambulation",
+        "mobility",
+        "gait"
+      ]
+    },
+    {
+      "id": "wheelchair_assistance_duration",
+      "category": "presenting complaint",
+      "clinical": "Requires wheelchair assistance for the last month.",
+      "lay": "I've needed wheelchair assistance for the last month.",
+      "source_quote": "requiring wheelchair assistance for the last month.",
+      "importance": "key",
+      "keywords": [
+        "wheelchair",
+        "assistance",
+        "mobility",
+        "support"
+      ]
+    },
+    {
+      "id": "urinary_incontinence_duration",
+      "category": "presenting complaint",
+      "clinical": "History of urinary incontinence for 1 year.",
+      "lay": "I've had urinary incontinence for a year.",
+      "source_quote": "there is a history of urinary incontinence for 1 year",
+      "importance": "key",
+      "keywords": [
+        "urinary",
+        "incontinence",
+        "bladder",
+        "control"
+      ]
+    },
+    {
+      "id": "slurred_speech_onset",
+      "category": "presenting complaint",
+      "clinical": "Recent onset of slurred speech.",
+      "lay": "I've recently started having slurred speech.",
+      "source_quote": "recent onset of speech slurring making communication challenging.",
+      "importance": "key",
+      "keywords": [
+        "speech",
+        "slurred",
+        "communication",
+        "articulation"
+      ]
+    },
+    {
+      "id": "negatives_recent_infections",
+      "category": "negatives",
+      "clinical": "Denies recent infections.",
+      "lay": "I haven't had any recent infections.",
+      "source_quote": "Denies recent infections",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "illness",
+        "fever"
+      ]
+    },
+    {
+      "id": "negatives_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "Denies fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "negatives_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies weight loss.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "appetite",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "negatives_vision_changes",
+      "category": "negatives",
+      "clinical": "Denies vision changes.",
+      "lay": "I haven't noticed any vision changes.",
+      "source_quote": "Denies vision changes",
+      "importance": "supporting",
+      "keywords": [
+        "vision",
+        "sight",
+        "changes"
+      ]
+    },
+    {
+      "id": "negatives_seizures",
+      "category": "negatives",
+      "clinical": "Denies seizures.",
+      "lay": "I haven't had any seizures.",
+      "source_quote": "Denies seizures",
+      "importance": "supporting",
+      "keywords": [
+        "seizures",
+        "convulsions",
+        "neurological"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

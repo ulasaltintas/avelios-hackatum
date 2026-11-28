@@ -1,0 +1,152 @@
+{
+  "case_id": "ACMQ013",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#13",
+  "reviewed": false,
+  "source": "ACMQ013 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Posterior hip dislocation",
+  "diagnosis_source": "stated",
+  "specialty": "msk",
+  "patient": {
+    "name": "Aisha",
+    "age": "25 years",
+    "gender": "female",
+    "occupation": "elementary school teacher"
+  },
+  "opening_line": "I've been in a car accident and my right groin really hurts.",
+  "facts": [
+    {
+      "id": "groin_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Severe pain in the right groin area following trauma.",
+      "lay": "I have severe pain over my right groin area.",
+      "source_quote": "severe pain over the right groin area following the accident.",
+      "importance": "key",
+      "keywords": [
+        "groin pain",
+        "trauma",
+        "accident",
+        "onset",
+        "severity"
+      ]
+    },
+    {
+      "id": "knee_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain in both knees following trauma.",
+      "lay": "I have pain in both knees.",
+      "source_quote": "pain in both knees",
+      "importance": "supporting",
+      "keywords": [
+        "knee pain",
+        "trauma",
+        "accident",
+        "onset"
+      ]
+    },
+    {
+      "id": "right_leg_position",
+      "category": "presenting complaint",
+      "clinical": "Right leg is slightly shortened, flexed, adducted, and internally rotated.",
+      "lay": "My right leg is slightly shortened and bent inwards.",
+      "source_quote": "Right leg is slightly shortened, flexed, adducted, and internally rotated",
+      "importance": "supporting",
+      "keywords": [
+        "leg position",
+        "trauma",
+        "accident",
+        "physical exam"
+      ]
+    },
+    {
+      "id": "no_significant_pmh",
+      "category": "past medical history",
+      "clinical": "No significant past medical history noted.",
+      "lay": "I don't have any significant past medical history.",
+      "source_quote": "No significant past medical history.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "health",
+        "medical conditions"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "social history",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social history",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_head_injury",
+      "category": "negatives",
+      "clinical": "No head injury reported.",
+      "lay": "I haven't had a head injury.",
+      "source_quote": "No head injury",
+      "importance": "supporting",
+      "keywords": [
+        "head injury",
+        "trauma",
+        "accident"
+      ]
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "I don't have any abdominal pain.",
+      "source_quote": "No abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "I don't have any chest pain.",
+      "source_quote": "No chest pain reported",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "symptoms",
+        "review of systems"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "case_id": "ACMQ185",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#185",
+  "reviewed": false,
+  "source": "ACMQ185 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Lichen Sclerosus",
+  "diagnosis_source": "stated",
+  "specialty": "womens-health",
+  "patient": {
+    "name": "Charlotte",
+    "age": "60 years",
+    "gender": "female",
+    "occupation": "electrician"
+  },
+  "opening_line": "I've been dealing with severe vulvar itching for a while now.",
+  "facts": [
+    {
+      "id": "vulvar_itching_duration",
+      "category": "presenting complaint",
+      "clinical": "Severe vulvar itching worsening over one year.",
+      "lay": "I've had severe vulvar itching that has been gradually worsening over the course of the past year.",
+      "source_quote": "severe vulvar itching that has been gradually worsening over the course of the past year.",
+      "importance": "key",
+      "keywords": [
+        "vulvar itching",
+        "duration",
+        "severity",
+        "gradual worsening"
+      ]
+    },
+    {
+      "id": "painful_intercourse",
+      "category": "presenting complaint",
+      "clinical": "Severe pain during vaginal intercourse.",
+      "lay": "I've been experiencing severe pain during vaginal intercourse.",
+      "source_quote": "severe pain during vaginal intercourse",
+      "importance": "key",
+      "keywords": [
+        "painful intercourse",
+        "sexual activity",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_relief_lubricants",
+      "category": "presenting complaint",
+      "clinical": "Use of over-the-counter lubricants with no substantial improvement.",
+      "lay": "I've tried using over-the-counter lubricants for relief with no substantial improvement.",
+      "source_quote": "attempted to use over-the-counter lubricants for relief with no substantial improvement.",
+      "importance": "supporting",
+      "keywords": [
+        "lubricants",
+        "no relief",
+        "self-treatment"
+      ]
+    },
+    {
+      "id": "cessation_sexual_activity",
+      "category": "presenting complaint",
+      "clinical": "Cessation of sexual activity due to discomfort.",
+      "lay": "I've stopped being sexually active with my husband recently because of the discomfort.",
+      "source_quote": "recently led to cessation of sexual activity.",
+      "importance": "supporting",
+      "keywords": [
+        "cessation",
+        "sexual activity",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary symptoms.",
+      "lay": "I don't have any urinary symptoms.",
+      "source_quote": "Denies urinary symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_abnormal_vaginal_discharge",
+      "category": "negatives",
+      "clinical": "Denies abnormal vaginal discharge.",
+      "lay": "I don't have any abnormal vaginal discharge.",
+      "source_quote": "Denies abnormal vaginal discharge.",
+      "importance": "supporting",
+      "keywords": [
+        "abnormal discharge",
+        "denial"
+      ]
+    },
+    {
+      "id": "no_rectal_symptoms",
+      "category": "negatives",
+      "clinical": "Denies rectal symptoms.",
+      "lay": "I don't have any rectal symptoms.",
+      "source_quote": "Denies rectal symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "rectal symptoms",
+        "denial"
+      ]
+    },
+    {
+      "id": "past_medical_history_diabetes",
+      "category": "past medical history",
+      "clinical": "Diet-controlled type 2 diabetes mellitus.",
+      "lay": "I have diet-controlled type 2 diabetes.",
+      "source_quote": "Diet-controlled type 2 diabetes mellitus.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "type 2"
+      ]
+    },
+    {
+      "id": "past_medical_history_hypertension",
+      "category": "past medical history",
+      "clinical": "Hypertension treated with hydrochlorothiazide.",
+      "lay": "I have hypertension that I'm treating with hydrochlorothiazide.",
+      "source_quote": "hypertension treated with hydrochlorothiazide.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medication",
+        "treatment"
+      ]
+    },
+    {
+      "id": "menopause_age",
+      "category": "past medical history",
+      "clinical": "Menopause occurred at 52 years of age.",
+      "lay": "I went through menopause at 52 years old.",
+      "source_quote": "menopause occurred at 52 years of age.",
+      "importance": "supporting",
+      "keywords": [
+        "menopause",
+        "age",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

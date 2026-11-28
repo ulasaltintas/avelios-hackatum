@@ -1,0 +1,100 @@
+{
+  "case_id": "ACMQ171",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#171",
+  "reviewed": false,
+  "source": "ACMQ171 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "wife of the patient",
+  "diagnosis": "Perforated gastric peptic ulcer",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "David",
+    "age": "55 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "He's been in severe abdominal pain for the past hour.",
+  "facts": [
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Acute abdominal pain lasting for one hour.",
+      "lay": "He's been in severe abdominal pain for the past hour.",
+      "source_quote": "severe abdominal pain for the past hour",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "duration",
+        "acute",
+        "severe"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "Repeated episodes of vomiting.",
+      "lay": "He's vomited several times in the last few hours.",
+      "source_quote": "vomited several times in the last few hours",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "frequency",
+        "episodes"
+      ]
+    },
+    {
+      "id": "vomitus_color",
+      "category": "presenting complaint",
+      "clinical": "Brown/red-colored vomitus indicating possible gastrointestinal bleeding.",
+      "lay": "The vomit has been brown/red in color.",
+      "source_quote": "the vomit being brown/red in color",
+      "importance": "key",
+      "keywords": [
+        "vomitus",
+        "color",
+        "brown/red",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "peptic_ulcer_history",
+      "category": "past medical history",
+      "clinical": "History of peptic ulcer disease treated with antacids.",
+      "lay": "He has a history of peptic ulcer disease.",
+      "source_quote": "history of peptic ulcer disease",
+      "importance": "supporting",
+      "keywords": [
+        "peptic ulcer",
+        "history",
+        "treatment",
+        "antacids"
+      ]
+    },
+    {
+      "id": "no_improvement_with_antacids",
+      "category": "past medical history",
+      "clinical": "No significant improvement with antacid treatment.",
+      "lay": "The antacids haven't helped him much.",
+      "source_quote": "treated with antacids without significant improvement",
+      "importance": "supporting",
+      "keywords": [
+        "antacids",
+        "treatment",
+        "no improvement"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

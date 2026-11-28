@@ -1,0 +1,135 @@
+{
+  "case_id": "ACMQ202",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#202",
+  "reviewed": false,
+  "source": "ACMQ202 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Chronic kidney failure",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Helen",
+    "age": "40 years",
+    "gender": "female",
+    "occupation": "school teacher"
+  },
+  "opening_line": "I've been feeling weaker lately and losing weight.",
+  "facts": [
+    {
+      "id": "generalized_weakness",
+      "category": "presenting complaint",
+      "clinical": "Patient reports generalized weakness.",
+      "lay": "I've been feeling weaker over the last few months.",
+      "source_quote": "The patient reports feeling weaker over the last few months",
+      "importance": "key",
+      "keywords": [
+        "weakness",
+        "fatigue",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "unintentional_weight_loss",
+      "category": "presenting complaint",
+      "clinical": "Patient reports unintentional weight loss.",
+      "lay": "I've noticed a decrease in my weight despite no changes in diet or exercise.",
+      "source_quote": "has noticed a decrease in her weight despite no changes in diet or exercise",
+      "importance": "key",
+      "keywords": [
+        "weight loss",
+        "diet",
+        "exercise"
+      ]
+    },
+    {
+      "id": "no_urinary_symptoms",
+      "category": "negatives",
+      "clinical": "Denies urinary frequency or pain during urination.",
+      "lay": "I haven't had any changes in urinary frequency or pain during urination.",
+      "source_quote": "denies any changes in urinary frequency or pain during urination",
+      "importance": "supporting",
+      "keywords": [
+        "urinary symptoms",
+        "frequency",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_diabetes",
+      "category": "negatives",
+      "clinical": "Denies history of diabetes.",
+      "lay": "I don't have a history of diabetes.",
+      "source_quote": "Denies diabetes",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "health conditions"
+      ]
+    },
+    {
+      "id": "no_hypertension",
+      "category": "negatives",
+      "clinical": "Denies history of hypertension.",
+      "lay": "I don't have a history of hypertension.",
+      "source_quote": "Denies hypertension",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "medical history"
+      ]
+    },
+    {
+      "id": "family_history_kidney_disease",
+      "category": "presenting complaint",
+      "clinical": "Concern about family history of kidney disease.",
+      "lay": "I'm concerned about my kidney function due to a family history of kidney disease.",
+      "source_quote": "is concerned about her kidney function due to a family history of kidney disease",
+      "importance": "key",
+      "keywords": [
+        "kidney disease",
+        "family history",
+        "concerns"
+      ]
+    },
+    {
+      "id": "non_smoker",
+      "category": "social history",
+      "clinical": "Non-smoker.",
+      "lay": "I don't smoke.",
+      "source_quote": "Non-smoker",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "lifestyle",
+        "health"
+      ]
+    },
+    {
+      "id": "social_drinking",
+      "category": "social history",
+      "clinical": "Drinks alcohol socially.",
+      "lay": "I drink alcohol socially.",
+      "source_quote": "drinks alcohol socially",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "social habits",
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

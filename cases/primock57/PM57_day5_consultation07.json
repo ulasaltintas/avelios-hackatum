@@ -1,0 +1,173 @@
+{
+  "case_id": "PM57_day5_consultation07",
+  "source_transcript": "data/primock57/transcripts/day5_consultation07.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation07 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "viral bronchitis",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Sandra",
+    "age": "65",
+    "gender": "female",
+    "occupation": "office manager"
+  },
+  "opening_line": "I've started having problems like a cough and my nose is just constantly streaming.",
+  "facts": [
+    {
+      "id": "cough_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of cough symptoms.",
+      "lay": "I started having problems like a cough five days ago.",
+      "source_quote": "I started having problems like a cough, and my nose is just constantly streaming.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "onset",
+        "duration"
+      ]
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Character of cough is dry.",
+      "lay": "It's quite bad. It's kind of quite dry.",
+      "source_quote": "it's kind of quite dry",
+      "importance": "key",
+      "keywords": [
+        "dry",
+        "cough",
+        "character"
+      ]
+    },
+    {
+      "id": "cough_frequency",
+      "category": "presenting complaint",
+      "clinical": "Cough frequency is every 20-30 minutes.",
+      "lay": "I'm coughing maybe every twenty, thirty minutes or so.",
+      "source_quote": "I'm coughing maybe every twenty, thirty minutes or so.",
+      "importance": "key",
+      "keywords": [
+        "cough",
+        "frequency",
+        "interval"
+      ]
+    },
+    {
+      "id": "no_phlegm",
+      "category": "negatives",
+      "clinical": "No sputum production.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "key",
+      "keywords": [
+        "sputum",
+        "phlegm",
+        "cough"
+      ]
+    },
+    {
+      "id": "no_chest_pain",
+      "category": "negatives",
+      "clinical": "No chest pain reported.",
+      "lay": "No.",
+      "source_quote": "No.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "discomfort",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_shortness_of_breath",
+      "category": "negatives",
+      "clinical": "No shortness of breath reported.",
+      "lay": "No, that's all fine.",
+      "source_quote": "No, that's all fine.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "breathing",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "constant_nasal_streaming",
+      "category": "presenting complaint",
+      "clinical": "Constant nasal discharge.",
+      "lay": "My nose is just constantly streaming.",
+      "source_quote": "my nose is just constantly streaming.",
+      "importance": "key",
+      "keywords": [
+        "nasal discharge",
+        "runny nose",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "feeling_hot",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot and chilly, indicating possible fever.",
+      "lay": "I've been feeling really hot, but sometimes I'm feeling really chilly.",
+      "source_quote": "I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "diarrhea_history",
+      "category": "past medical history",
+      "clinical": "History of diarrhea at symptom onset.",
+      "lay": "I had some diarrhoea, but I don't know if that was associated.",
+      "source_quote": "I had some diarrhoea, but I don't know if that was associated.",
+      "importance": "supporting",
+      "keywords": [
+        "diarrhea",
+        "gastrointestinal",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "hypertension",
+      "category": "past medical history",
+      "clinical": "Patient has a history of hypertension.",
+      "lay": "I'm on some drugs for hypertension.",
+      "source_quote": "I've got hypertension, um, so I'm on some drugs for that.",
+      "importance": "supporting",
+      "keywords": [
+        "hypertension",
+        "medical history",
+        "condition"
+      ]
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "Patient has a history of Type 2 diabetes.",
+      "lay": "I'm diabetic.",
+      "source_quote": "I'm diabetic.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "medical history",
+        "condition"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "case_id": "ACMQ011",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#11",
+  "reviewed": false,
+  "source": "ACMQ011 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Hemorrhoids",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Sophie",
+    "age": "45 years",
+    "gender": "female",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having some rectal bleeding lately.",
+  "facts": [
+    {
+      "id": "rectal_bleeding_duration",
+      "category": "presenting complaint",
+      "clinical": "Daily rectal bleeding with bowel movements for 2 weeks.",
+      "lay": "I've had rectal bleeding daily with bowel movements for 2 weeks.",
+      "source_quote": "a 2-week history of rectal bleeding occurring daily with bowel movements.",
+      "importance": "key",
+      "keywords": [
+        "rectal bleeding",
+        "bowel movements",
+        "duration",
+        "frequency"
+      ]
+    },
+    {
+      "id": "no_pain_with_defecation",
+      "category": "negatives",
+      "clinical": "No pain associated with defecation.",
+      "lay": "I don't have any pain with defecation.",
+      "source_quote": "denies any pain with defecation",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "defecation",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_changes_in_bowel_habits",
+      "category": "negatives",
+      "clinical": "No changes in bowel habits reported.",
+      "lay": "I haven't noticed any changes in my bowel habits.",
+      "source_quote": "denies any changes in bowel habits",
+      "importance": "supporting",
+      "keywords": [
+        "bowel habits",
+        "changes",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain reported.",
+      "lay": "I don't have any abdominal pain.",
+      "source_quote": "denies any abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No weight loss reported.",
+      "lay": "I haven't lost any weight.",
+      "source_quote": "denies... weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_other_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "No other systemic symptoms reported.",
+      "lay": "I don't have any other symptoms.",
+      "source_quote": "denies... other systemic symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "systemic symptoms",
+        "other symptoms"
+      ]
+    },
+    {
+      "id": "normal_vaginal_deliveries",
+      "category": "past medical history",
+      "clinical": "Five normal vaginal deliveries in the past medical history.",
+      "lay": "I've had five normal vaginal deliveries.",
+      "source_quote": "5 normal vaginal deliveries",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "deliveries",
+        "obstetric history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

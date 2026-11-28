@@ -1,0 +1,125 @@
+{
+  "case_id": "ACMQ177",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#177",
+  "reviewed": false,
+  "source": "ACMQ177 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_urinary_symptoms",
+    "no_rash"
+  ],
+  "speaker": "parents of the patient",
+  "diagnosis": "Hemolytic uremic syndrome",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Ivan",
+    "age": "2 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been really tired and pale lately.",
+  "facts": [
+    {
+      "id": "increasing_lethargy",
+      "category": "presenting complaint",
+      "clinical": "Increased fatigue and decreased activity levels.",
+      "lay": "He's been experiencing increasing lethargy.",
+      "source_quote": "increasing lethargy",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "activity",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "pallor",
+      "category": "presenting complaint",
+      "clinical": "Pallor observed in the patient.",
+      "lay": "He's looking more pale than usual.",
+      "source_quote": "pallor",
+      "importance": "key",
+      "keywords": [
+        "pale",
+        "skin color",
+        "appearance"
+      ]
+    },
+    {
+      "id": "abdominal_pain_history",
+      "category": "past medical history",
+      "clinical": "History of abdominal pain prior to current symptoms.",
+      "lay": "He had abdominal pain a week ago.",
+      "source_quote": "abdominal pain",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "stomach ache",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "vomiting_bloody_diarrhea_resolved",
+      "category": "past medical history",
+      "clinical": "Recent gastrointestinal symptoms including vomiting and bloody diarrhea that have resolved.",
+      "lay": "He had vomiting and bloody diarrhea that have since resolved.",
+      "source_quote": "vomiting and bloody diarrhea, which have since resolved",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "diarrhea",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever in the patient.",
+      "lay": "He's had a fever recently.",
+      "source_quote": "Fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "recent_travel_mexico",
+      "category": "social history",
+      "clinical": "Recent travel history to Mexico, which may be relevant to current symptoms.",
+      "lay": "We just got back from a trip to Mexico.",
+      "source_quote": "recently returned from a 6-week road trip in Mexico",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "Mexico",
+        "exposure"
+      ]
+    },
+    {
+      "id": "no_respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "Absence of respiratory symptoms.",
+      "lay": "He hasn't had any respiratory symptoms.",
+      "source_quote": "Negative for respiratory symptoms",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "breathing",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "case_id": "ACMQ110",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#110",
+  "reviewed": false,
+  "source": "ACMQ110 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_chills",
+    "no_night_sweats"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Chronic obstructive pulmonary disease",
+  "diagnosis_source": "stated",
+  "specialty": "respiratory",
+  "patient": {
+    "name": "Arjun",
+    "age": "60 years",
+    "gender": "male",
+    "occupation": "teacher"
+  },
+  "opening_line": "I've been having trouble breathing lately.",
+  "facts": [
+    {
+      "id": "shortness_of_breath_duration",
+      "category": "presenting complaint",
+      "clinical": "Progressively worsening shortness of breath over 2 months.",
+      "lay": "I've been having progressively worsening shortness of breath for the past 2 months.",
+      "source_quote": "progressively worsening shortness of breath for the past 2 months",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "duration",
+        "progressive",
+        "worsening"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_at_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath does not occur at rest.",
+      "lay": "I don't have shortness of breath when I'm resting.",
+      "source_quote": "does not occur at rest",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "rest",
+        "activity",
+        "exertion"
+      ]
+    },
+    {
+      "id": "dry_cough",
+      "category": "presenting complaint",
+      "clinical": "Occasional dry cough.",
+      "lay": "I occasionally experience a dry cough.",
+      "source_quote": "occasionally experiences a dry cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "dry",
+        "occasional",
+        "symptom"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Denies fever.",
+      "lay": "I don't have a fever.",
+      "source_quote": "denies having fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "denial",
+        "symptom"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smoked a pack of cigarettes daily for 40 years.",
+      "lay": "I've been smoking a pack of cigarettes daily for the past 40 years.",
+      "source_quote": "Smoked a pack of cigarettes daily for the past 40 years",
+      "importance": "key",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history",
+        "pack per day"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks a beer daily with occasional increase on weekends.",
+      "lay": "I drink a beer daily and sometimes more on weekends.",
+      "source_quote": "Drinks a beer daily with occasional increase on weekends",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "beer",
+        "daily",
+        "weekends"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

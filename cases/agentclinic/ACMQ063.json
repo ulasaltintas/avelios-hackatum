@@ -1,0 +1,138 @@
+{
+  "case_id": "ACMQ063",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#63",
+  "reviewed": false,
+  "source": "ACMQ063 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Molluscum contagiosum",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ines",
+    "age": "2 years",
+    "gender": "female",
+    "occupation": null
+  },
+  "opening_line": "I've noticed some bumps on her tummy.",
+  "facts": [
+    {
+      "id": "skin_lesions",
+      "category": "presenting complaint",
+      "clinical": "Multiple painless, nonpruritic papules on the abdomen.",
+      "lay": "I've noticed multiple painless, nonpruritic papules on her abdomen.",
+      "source_quote": "multiple painless, nonpruritic papules on the child's abdomen.",
+      "importance": "key",
+      "keywords": [
+        "painless",
+        "papules",
+        "abdomen",
+        "skin"
+      ]
+    },
+    {
+      "id": "daycare_exposure",
+      "category": "social history",
+      "clinical": "Attends daycare where another child had similar lesions.",
+      "lay": "She goes to daycare where another child had similar lesions recently.",
+      "source_quote": "attends daycare where another child was reported to have similar lesions recently.",
+      "importance": "key",
+      "keywords": [
+        "daycare",
+        "exposure",
+        "lesions",
+        "child"
+      ]
+    },
+    {
+      "id": "brother_chickenpox",
+      "category": "past medical history",
+      "clinical": "Brother had chickenpox one month ago.",
+      "lay": "Her brother had chickenpox one month ago.",
+      "source_quote": "Patient's brother had chickenpox one month ago.",
+      "importance": "supporting",
+      "keywords": [
+        "chickenpox",
+        "brother",
+        "history",
+        "illness"
+      ]
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "Immunizations are up-to-date.",
+      "lay": "Her immunizations are up-to-date.",
+      "source_quote": "Immunizations are up-to-date.",
+      "importance": "supporting",
+      "keywords": [
+        "immunizations",
+        "up-to-date",
+        "vaccination"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "She hasn't had a fever.",
+      "source_quote": "No fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "no_other_rash",
+      "category": "negatives",
+      "clinical": "No rash in other locations.",
+      "lay": "There are no rashes in other locations.",
+      "source_quote": "No rash in other locations.",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "locations",
+        "skin"
+      ]
+    },
+    {
+      "id": "no_itching",
+      "category": "negatives",
+      "clinical": "No itching reported.",
+      "lay": "She hasn't been itching.",
+      "source_quote": "No itching.",
+      "importance": "supporting",
+      "keywords": [
+        "itching",
+        "symptoms",
+        "skin"
+      ]
+    },
+    {
+      "id": "no_systemic_symptoms",
+      "category": "negatives",
+      "clinical": "No systemic symptoms reported.",
+      "lay": "There are no systemic symptoms.",
+      "source_quote": "No systemic symptoms.",
+      "importance": "supporting",
+      "keywords": [
+        "systemic",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

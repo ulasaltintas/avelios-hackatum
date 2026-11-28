@@ -1,0 +1,150 @@
+{
+  "case_id": "PM57_day5_consultation09",
+  "source_transcript": "data/primock57/transcripts/day5_consultation09.txt",
+  "reviewed": false,
+  "source": "PM57_day5_consultation09 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "sore_throat"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Lyme disease",
+  "diagnosis_source": "inferred",
+  "specialty": "infectious",
+  "patient": {
+    "name": "Matt",
+    "age": "34 years",
+    "gender": "male",
+    "occupation": "health technology worker"
+  },
+  "opening_line": "I've been feeling really tired and achy all over.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Ongoing fatigue for six weeks.",
+      "lay": "I've been feeling tired for the last six weeks.",
+      "source_quote": "it's just aching all over, but, definitely the last six weeks",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "duration",
+        "energy levels"
+      ]
+    },
+    {
+      "id": "last_well",
+      "category": "presenting complaint",
+      "clinical": "Last felt well during Christmas and New Year.",
+      "lay": "I felt relatively well at Christmas and New Year.",
+      "source_quote": "I definitely Christmas, New Year, I felt relatively well",
+      "importance": "key",
+      "keywords": [
+        "last well",
+        "time frame",
+        "symptoms onset"
+      ]
+    },
+    {
+      "id": "rash_onset",
+      "category": "presenting complaint",
+      "clinical": "Rash appeared mid to end of February.",
+      "lay": "I first noticed the rash around the end of February.",
+      "source_quote": "probably, uh, around the end of February, the middle to end of Feb",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "onset",
+        "timing"
+      ]
+    },
+    {
+      "id": "rash_duration",
+      "category": "presenting complaint",
+      "clinical": "Rash lasted a couple of weeks before fading.",
+      "lay": "The rash faded over a couple of weeks.",
+      "source_quote": "it faded over a couple of weeks",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "duration",
+        "fading"
+      ]
+    },
+    {
+      "id": "no_weight_change",
+      "category": "negatives",
+      "clinical": "No significant weight change reported.",
+      "lay": "I don't think there's been any weight change.",
+      "source_quote": "no weight change, just a bit",
+      "importance": "supporting",
+      "keywords": [
+        "weight",
+        "change",
+        "appetite"
+      ]
+    },
+    {
+      "id": "no_joint_swelling",
+      "category": "negatives",
+      "clinical": "No swelling of joints reported.",
+      "lay": "I haven't noticed any swelling in my joints.",
+      "source_quote": "No, that's all fine",
+      "importance": "supporting",
+      "keywords": [
+        "joint swelling",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma and hay fever.",
+      "lay": "I have asthma and hay fever.",
+      "source_quote": "Asthma and hay fever if they can help",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "hay fever",
+        "medical history"
+      ]
+    },
+    {
+      "id": "no_recent_asthma_flareups",
+      "category": "negatives",
+      "clinical": "No recent flare-ups of asthma reported.",
+      "lay": "I've been pretty well with my asthma.",
+      "source_quote": "no, pretty well , I think",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "flare-ups",
+        "negatives"
+      ]
+    },
+    {
+      "id": "living_with_wife",
+      "category": "social history",
+      "clinical": "Lives with wife.",
+      "lay": "I live with my wife.",
+      "source_quote": "just my wife",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "social history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "allergies": true
+  }
+}

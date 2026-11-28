@@ -1,0 +1,162 @@
+{
+  "case_id": "PM57_day1_consultation05",
+  "source_transcript": "data/primock57/transcripts/day1_consultation05.txt",
+  "reviewed": false,
+  "source": "PM57_day1_consultation05 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "urinary tract infection",
+  "diagnosis_source": "inferred",
+  "specialty": "other",
+  "patient": {
+    "name": "Kim",
+    "age": "30 years",
+    "gender": "female",
+    "occupation": "accountant"
+  },
+  "opening_line": "I've been having some pain in my tummy.",
+  "facts": [
+    {
+      "id": "tummy_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of abdominal pain.",
+      "lay": "I've been having some pain in my tummy.",
+      "source_quote": "I'm Having some, some pain, uh, in my tummy, like the lower part of my tummy.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "onset",
+        "tummy",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "tummy_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Duration of abdominal pain is two days.",
+      "lay": "It's been going on for about two days.",
+      "source_quote": "About two days ago.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "two days",
+        "abdominal pain"
+      ]
+    },
+    {
+      "id": "tummy_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Location of pain is suprapubic.",
+      "lay": "The pain is below my belly button.",
+      "source_quote": "like below my belly button",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "belly button",
+        "pain"
+      ]
+    },
+    {
+      "id": "tummy_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Character of pain is burning.",
+      "lay": "It's kind of like a burning pain.",
+      "source_quote": "it's kind of like a, a, I guess a burning pain.",
+      "importance": "key",
+      "keywords": [
+        "character",
+        "burning",
+        "pain"
+      ]
+    },
+    {
+      "id": "tummy_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Severity of pain is constant and progressively worsening.",
+      "lay": "It's pretty constant, it's like getting worse.",
+      "source_quote": "It's pretty constant, it's like getting worse.",
+      "importance": "key",
+      "keywords": [
+        "severity",
+        "constant",
+        "worsening"
+      ]
+    },
+    {
+      "id": "pink_urine",
+      "category": "presenting complaint",
+      "clinical": "Presence of pink urine.",
+      "lay": "I did notice that I was a little, the urine was a little pink, in colour.",
+      "source_quote": "the urine was a little pink, in colour.",
+      "importance": "key",
+      "keywords": [
+        "urine",
+        "pink",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Presence of nausea without vomiting.",
+      "lay": "I've just felt a little nauseous, but no vomiting.",
+      "source_quote": "Just a little nauseous, um, but no vomiting.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "feeling_hot_and_sweaty",
+      "category": "presenting complaint",
+      "clinical": "Feeling hot and sweaty.",
+      "lay": "I've just been feeling quite hot and sweaty.",
+      "source_quote": "I've just been feeling, quite, hot and sweaty.",
+      "importance": "supporting",
+      "keywords": [
+        "hot",
+        "sweaty",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "constipation_history",
+      "category": "past medical history",
+      "clinical": "History of constipation resolved.",
+      "lay": "I had a bit of constipation, but that's better now.",
+      "source_quote": "I had a bit of constipation, but that's better, now.",
+      "importance": "supporting",
+      "keywords": [
+        "constipation",
+        "bowel",
+        "history"
+      ]
+    },
+    {
+      "id": "no_previous_symptoms",
+      "category": "past medical history",
+      "clinical": "No previous similar symptoms.",
+      "lay": "I've never had these symptoms before.",
+      "source_quote": "I've never had these symptoms before.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "symptoms",
+        "history"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "age": true,
+    "allergies": true
+  }
+}

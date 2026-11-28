@@ -1,0 +1,174 @@
+{
+  "case_id": "ACMQ183",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#183",
+  "reviewed": false,
+  "source": "ACMQ183 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "leg_numbness",
+    "leg_weakness",
+    "symptom_improvement_cart"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Spinal Stenosis",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Arjun",
+    "age": "65 years",
+    "gender": "male",
+    "occupation": "sales manager"
+  },
+  "opening_line": "I've been having worsening back pain lately.",
+  "facts": [
+    {
+      "id": "back_pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Gradually worsening back pain.",
+      "lay": "I've been having gradually worsening back pain.",
+      "source_quote": "The patient reports a gradual worsening in back pain.",
+      "importance": "key",
+      "keywords": [
+        "back pain",
+        "worsening",
+        "gradual"
+      ]
+    },
+    {
+      "id": "back_pain_intensification",
+      "category": "presenting complaint",
+      "clinical": "Back pain intensified after moving furniture.",
+      "lay": "My back pain got worse after I moved some furniture.",
+      "source_quote": "which intensified after moving furniture recently.",
+      "importance": "key",
+      "keywords": [
+        "intensified",
+        "moving furniture"
+      ]
+    },
+    {
+      "id": "symptom_improvement_biking",
+      "category": "presenting complaint",
+      "clinical": "Symptoms improve when riding a bike.",
+      "lay": "I feel better when I ride my bike.",
+      "source_quote": "notes improvement in symptoms when riding a bike.",
+      "importance": "supporting",
+      "keywords": [
+        "improvement",
+        "biking"
+      ]
+    },
+    {
+      "id": "pain_alleviation_leaning_forward",
+      "category": "presenting complaint",
+      "clinical": "Pain alleviation while leaning forward.",
+      "lay": "Leaning forward helps relieve my pain.",
+      "source_quote": "Pain alleviation while leaning forward.",
+      "importance": "supporting",
+      "keywords": [
+        "pain alleviation",
+        "leaning forward"
+      ]
+    },
+    {
+      "id": "no_immediate_relief",
+      "category": "negatives",
+      "clinical": "No immediate relief from rest or medication.",
+      "lay": "Rest or medication doesn't help me right away.",
+      "source_quote": "No immediate relief from rest or medication.",
+      "importance": "supporting",
+      "keywords": [
+        "no relief",
+        "rest",
+        "medication"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of osteoporosis, dyslipidemia, and diabetes.",
+      "lay": "I have a history of osteoporosis, dyslipidemia, and diabetes.",
+      "source_quote": "Osteoporosis, Dyslipidemia, Diabetes",
+      "importance": "supporting",
+      "keywords": [
+        "osteoporosis",
+        "dyslipidemia",
+        "diabetes"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks 3 alcoholic drinks daily.",
+      "lay": "I drink about three alcoholic drinks a day.",
+      "source_quote": "Drinks 3 alcoholic drinks daily;",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "daily",
+        "drinks"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "44 pack-year smoking history.",
+      "lay": "I've smoked for many years, about 44 pack-years.",
+      "source_quote": "44 pack-year smoking history",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "pack-year",
+        "history"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Denies recent fever.",
+      "lay": "I haven't had a fever recently.",
+      "source_quote": "Denies recent fever.",
+      "importance": "supporting",
+      "keywords": [
+        "no fever",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "Denies unexplained weight loss.",
+      "lay": "I haven't lost any weight unexpectedly.",
+      "source_quote": "Denies unexplained weight loss.",
+      "importance": "supporting",
+      "keywords": [
+        "no weight loss",
+        "unexplained"
+      ]
+    },
+    {
+      "id": "no_changes_bowel_bladder",
+      "category": "negatives",
+      "clinical": "Denies changes in bowel or bladder function.",
+      "lay": "I haven't noticed any changes in my bowel or bladder function.",
+      "source_quote": "Denies changes in bowel or bladder function.",
+      "importance": "supporting",
+      "keywords": [
+        "no changes",
+        "bowel",
+        "bladder"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "occupation": true,
+    "allergies": true
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "ACMQ131",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#131",
+  "reviewed": false,
+  "source": "ACMQ131 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Major depressive disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Daniel",
+    "age": "34 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "I've been feeling really down lately.",
+  "facts": [
+    {
+      "id": "difficulty_concentrating",
+      "category": "presenting complaint",
+      "clinical": "Cognitive impairment characterized by difficulty focusing.",
+      "lay": "I've had difficulty concentrating at work.",
+      "source_quote": "difficulty concentrating at work",
+      "importance": "key",
+      "keywords": [
+        "concentration",
+        "focus",
+        "attention",
+        "performance"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Persistent tiredness not relieved by rest.",
+      "lay": "I feel constantly tired despite getting up early.",
+      "source_quote": "feeling constantly tired",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "tiredness",
+        "energy",
+        "sleep"
+      ]
+    },
+    {
+      "id": "decreased_interest",
+      "category": "presenting complaint",
+      "clinical": "Anhedonia or loss of interest in previously enjoyed activities.",
+      "lay": "I've lost interest in my dance classes.",
+      "source_quote": "lost interest in previously enjoyed activities such as dance classes",
+      "importance": "key",
+      "keywords": [
+        "interest",
+        "activities",
+        "hobbies",
+        "anhedonia"
+      ]
+    },
+    {
+      "id": "changes_in_sleep_patterns",
+      "category": "presenting complaint",
+      "clinical": "Altered sleep patterns including difficulty falling back asleep.",
+      "lay": "I can't fall back to sleep after getting up early.",
+      "source_quote": "unable to fall back to sleep",
+      "importance": "supporting",
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "rest",
+        "patterns"
+      ]
+    },
+    {
+      "id": "decreased_appetite",
+      "category": "presenting complaint",
+      "clinical": "Reduced desire to eat leading to potential weight loss.",
+      "lay": "I've noticed a decreased appetite.",
+      "source_quote": "decreased appetite",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating",
+        "weight",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "slowed_speech",
+      "category": "presenting complaint",
+      "clinical": "Observable reduction in speech rate.",
+      "lay": "My spouse has noticed I've been speaking more slowly than usual.",
+      "source_quote": "speaking more slowly than usual",
+      "importance": "supporting",
+      "keywords": [
+        "speech",
+        "communication",
+        "rate",
+        "slowness"
+      ]
+    },
+    {
+      "id": "no_recent_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever indicating no acute infection.",
+      "lay": "I haven't had a fever recently.",
+      "source_quote": "Denies recent fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "infection",
+        "illness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_weight_loss",
+      "category": "negatives",
+      "clinical": "No significant weight loss reported.",
+      "lay": "I haven't lost any weight recently.",
+      "source_quote": "Denies weight loss",
+      "importance": "supporting",
+      "keywords": [
+        "weight",
+        "loss",
+        "gain",
+        "nutrition"
+      ]
+    },
+    {
+      "id": "no_increased_stress",
+      "category": "negatives",
+      "clinical": "No significant stressors identified outside of work.",
+      "lay": "I haven't had any stress outside of work concerns.",
+      "source_quote": "Denies increases in stress outside of concern for work performance",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "performance",
+        "concerns"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

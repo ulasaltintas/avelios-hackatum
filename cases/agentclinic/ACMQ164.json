@@ -1,0 +1,181 @@
+{
+  "case_id": "ACMQ164",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#164",
+  "reviewed": false,
+  "source": "ACMQ164 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "patient",
+  "diagnosis": "Factitious disorder",
+  "diagnosis_source": "stated",
+  "specialty": "psychiatry",
+  "patient": {
+    "name": "Freya",
+    "age": "26 years",
+    "gender": "female",
+    "occupation": "nurse"
+  },
+  "opening_line": "I've been feeling really tired and in pain lately.",
+  "facts": [
+    {
+      "id": "fatigue_duration",
+      "category": "presenting complaint",
+      "clinical": "Persistent fatigue lasting 2 months.",
+      "lay": "I've had persistent fatigue for 2 months.",
+      "source_quote": "2-month history of persistent fatigue",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "duration",
+        "chronic",
+        "symptoms",
+        "energy"
+      ]
+    },
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Several episodes of lower abdominal pain.",
+      "lay": "I've had several episodes of lower abdominal pain.",
+      "source_quote": "several episodes of lower abdominal pain",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "episodes",
+        "location",
+        "duration",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "sick_leave_duration",
+      "category": "presenting complaint",
+      "clinical": "On sick leave for 2 weeks with no improvement in symptoms.",
+      "lay": "I've been on sick leave for 2 weeks, but my symptoms haven't improved.",
+      "source_quote": "on sick leave for 2 weeks, symptoms have not improved",
+      "importance": "key",
+      "keywords": [
+        "sick leave",
+        "duration",
+        "improvement",
+        "symptoms",
+        "work"
+      ]
+    },
+    {
+      "id": "concern_cancer",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Patient expresses concern about having cancer.",
+      "lay": "I'm really worried that I might have cancer.",
+      "source_quote": "expresses a concern that she might have cancer",
+      "importance": "key",
+      "keywords": [
+        "concern",
+        "cancer",
+        "anxiety",
+        "health",
+        "diagnosis"
+      ]
+    },
+    {
+      "id": "peptic_ulcer_history",
+      "category": "past medical history",
+      "clinical": "Diagnosed with peptic ulcer disease 6 months ago.",
+      "lay": "I was diagnosed with peptic ulcer disease 6 months ago.",
+      "source_quote": "diagnosed with peptic ulcer disease 6 months ago",
+      "importance": "supporting",
+      "keywords": [
+        "peptic ulcer",
+        "history",
+        "diagnosis",
+        "medical",
+        "treatment"
+      ]
+    },
+    {
+      "id": "omeprazole_medication",
+      "category": "medication",
+      "clinical": "Currently taking omeprazole for peptic ulcer disease.",
+      "lay": "I'm currently taking omeprazole.",
+      "source_quote": "currently taking omeprazole",
+      "importance": "supporting",
+      "keywords": [
+        "omeprazole",
+        "medication",
+        "treatment",
+        "ulcer",
+        "prescription"
+      ]
+    },
+    {
+      "id": "high_stress_levels",
+      "category": "social history",
+      "clinical": "Patient reports high stress levels at work.",
+      "lay": "I've been under a lot of stress at work.",
+      "source_quote": "has been under a lot of stress at work",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "work",
+        "environment",
+        "mental health",
+        "job"
+      ]
+    },
+    {
+      "id": "appearance_fatigue",
+      "category": "presenting complaint",
+      "clinical": "Appearance of fatigue and paleness noted.",
+      "lay": "I look pale and fatigued.",
+      "source_quote": "appearance of fatigue and paleness",
+      "importance": "supporting",
+      "keywords": [
+        "appearance",
+        "fatigue",
+        "paleness",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "generalized_weakness",
+      "category": "presenting complaint",
+      "clinical": "Generalized weakness of the proximal muscles.",
+      "lay": "I've been feeling weak in my muscles.",
+      "source_quote": "generalized weakness of the proximal muscles",
+      "importance": "supporting",
+      "keywords": [
+        "weakness",
+        "muscles",
+        "generalized",
+        "symptoms",
+        "strength"
+      ]
+    },
+    {
+      "id": "depressed_mood",
+      "category": "presenting complaint",
+      "clinical": "Patient reports tiredness and depressed mood.",
+      "lay": "I've been feeling tired and a bit down.",
+      "source_quote": "tiredness and depressed mood",
+      "importance": "supporting",
+      "keywords": [
+        "mood",
+        "depression",
+        "tiredness",
+        "mental health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

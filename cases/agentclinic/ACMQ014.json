@@ -1,0 +1,144 @@
+{
+  "case_id": "ACMQ014",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#14",
+  "reviewed": false,
+  "source": "ACMQ014 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "mother of the patient",
+  "diagnosis": "Hirschsprung’s disease",
+  "diagnosis_source": "stated",
+  "specialty": "gastro",
+  "patient": {
+    "name": "Chris",
+    "age": "2 days",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My baby has been vomiting and hasn't pooped since he was born.",
+  "facts": [
+    {
+      "id": "bilious_vomiting",
+      "category": "presenting complaint",
+      "clinical": "Vomiting of bile-stained fluid.",
+      "lay": "He's been having bilious vomiting.",
+      "source_quote": "bilious vomiting",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "bile",
+        "nausea",
+        "infant",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_meconium_passed",
+      "category": "presenting complaint",
+      "clinical": "Inability to pass meconium in the first 48 hours after birth.",
+      "lay": "He hasn't been able to pass meconium since birth.",
+      "source_quote": "has not been able to pass meconium since birth",
+      "importance": "key",
+      "keywords": [
+        "meconium",
+        "bowel movement",
+        "infant",
+        "constipation"
+      ]
+    },
+    {
+      "id": "abdominal_distension",
+      "category": "presenting complaint",
+      "clinical": "Abdominal distension observed in the infant.",
+      "lay": "His abdomen appears distended.",
+      "source_quote": "the infant's abdomen appears distended",
+      "importance": "key",
+      "keywords": [
+        "abdominal distension",
+        "swelling",
+        "infant",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "signs_of_distress",
+      "category": "presenting complaint",
+      "clinical": "Signs of distress possibly due to abdominal discomfort.",
+      "lay": "He shows signs of distress, possibly due to abdominal discomfort.",
+      "source_quote": "The infant shows signs of distress, possibly due to abdominal discomfort",
+      "importance": "supporting",
+      "keywords": [
+        "distress",
+        "discomfort",
+        "crying",
+        "infant"
+      ]
+    },
+    {
+      "id": "first_child",
+      "category": "social history",
+      "clinical": "First child of the family.",
+      "lay": "He's the first child of our family.",
+      "source_quote": "The infant is the first child of the family",
+      "importance": "supporting",
+      "keywords": [
+        "first child",
+        "family",
+        "newborn",
+        "history"
+      ]
+    },
+    {
+      "id": "no_prior_medical_history",
+      "category": "past medical history",
+      "clinical": "Newborn with no prior medical history.",
+      "lay": "He has no prior medical history.",
+      "source_quote": "Newborn, no prior medical history",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "newborn",
+        "health",
+        "infant"
+      ]
+    },
+    {
+      "id": "uneventful_birth",
+      "category": "past medical history",
+      "clinical": "Birth was uneventful without complications.",
+      "lay": "His birth was uneventful.",
+      "source_quote": "Birth was uneventful",
+      "importance": "supporting",
+      "keywords": [
+        "birth",
+        "delivery",
+        "complications",
+        "newborn"
+      ]
+    },
+    {
+      "id": "no_family_history",
+      "category": "family history",
+      "clinical": "No known family history of genetic or congenital diseases.",
+      "lay": "There's no known family history of genetic or congenital diseases.",
+      "source_quote": "No known family history of genetic or congenital diseases",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "genetic diseases",
+        "congenital diseases",
+        "health"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

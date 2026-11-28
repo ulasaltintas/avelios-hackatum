@@ -1,0 +1,123 @@
+{
+  "case_id": "ACMQ052",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#52",
+  "reviewed": false,
+  "source": "ACMQ052 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [],
+  "speaker": "parents of the patient",
+  "diagnosis": "Atrial Septal Defect",
+  "diagnosis_source": "stated",
+  "specialty": "cardiology",
+  "patient": {
+    "name": "Oliver",
+    "age": "3 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "My child has been breathing rapidly and seems unwell.",
+  "facts": [
+    {
+      "id": "rapid_breathing",
+      "category": "presenting complaint",
+      "clinical": "Tachypnea observed in a pediatric patient.",
+      "lay": "He's been breathing rapidly.",
+      "source_quote": "breathing rapidly",
+      "importance": "key",
+      "keywords": [
+        "breathing",
+        "tachypnea",
+        "respiratory rate"
+      ]
+    },
+    {
+      "id": "appears_unwell",
+      "category": "presenting complaint",
+      "clinical": "Child appears lethargic or in distress.",
+      "lay": "He appears unwell.",
+      "source_quote": "appears unwell",
+      "importance": "key",
+      "keywords": [
+        "appearance",
+        "wellness",
+        "distress"
+      ]
+    },
+    {
+      "id": "diminished_appetite",
+      "category": "presenting complaint",
+      "clinical": "Decreased oral intake in a child.",
+      "lay": "His appetite has diminished over the past few days.",
+      "source_quote": "appetite has diminished over the past few days",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "intake",
+        "feeding"
+      ]
+    },
+    {
+      "id": "no_fever",
+      "category": "negatives",
+      "clinical": "Absence of fever in a pediatric patient.",
+      "lay": "He hasn't had a fever.",
+      "source_quote": "no fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "illness"
+      ]
+    },
+    {
+      "id": "swelling_legs",
+      "category": "presenting complaint",
+      "clinical": "Peripheral edema noted in the lower extremities.",
+      "lay": "There's some swelling in his legs.",
+      "source_quote": "swelling in the legs",
+      "importance": "supporting",
+      "keywords": [
+        "swelling",
+        "edema",
+        "legs"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "Absence of cough in a pediatric patient.",
+      "lay": "He hasn't had a cough.",
+      "source_quote": "no cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "respiratory",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_recent_illnesses",
+      "category": "negatives",
+      "clinical": "No recent illnesses reported.",
+      "lay": "There haven't been any recent illnesses.",
+      "source_quote": "No recent illnesses",
+      "importance": "supporting",
+      "keywords": [
+        "illness",
+        "history",
+        "recent"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "gender": true,
+    "name": true,
+    "allergies": true
+  }
+}

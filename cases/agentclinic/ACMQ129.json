@@ -1,0 +1,184 @@
+{
+  "case_id": "ACMQ129",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#129",
+  "reviewed": false,
+  "source": "ACMQ129 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "recent_camping_trip",
+    "no_diarrhea"
+  ],
+  "speaker": "mother of the patient",
+  "diagnosis": "Chickenpox",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Samuel",
+    "age": "4 years",
+    "gender": "male",
+    "occupation": null
+  },
+  "opening_line": "He's been really itchy and has a rash all over.",
+  "facts": [
+    {
+      "id": "generalized_rash_duration",
+      "category": "presenting complaint",
+      "clinical": "Generalized rash lasting 3 days.",
+      "lay": "He's had a rash for 3 days.",
+      "source_quote": "generalized rash for 3 days",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "duration",
+        "itching",
+        "skin",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "severe_itching",
+      "category": "presenting complaint",
+      "clinical": "Severe itching associated with the rash.",
+      "lay": "He's really itchy.",
+      "source_quote": "severe itching",
+      "importance": "key",
+      "keywords": [
+        "itching",
+        "discomfort",
+        "skin",
+        "rash",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "difficulty_sleeping",
+      "category": "presenting complaint",
+      "clinical": "Difficulty sleeping due to discomfort from the rash.",
+      "lay": "He's having trouble sleeping because of the itching.",
+      "source_quote": "difficulty sleeping due to discomfort",
+      "importance": "supporting",
+      "keywords": [
+        "sleep",
+        "discomfort",
+        "itching",
+        "symptoms",
+        "night"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "Presence of fever.",
+      "lay": "He has a fever.",
+      "source_quote": "fever",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "symptoms",
+        "illness",
+        "sickness"
+      ]
+    },
+    {
+      "id": "headache",
+      "category": "presenting complaint",
+      "clinical": "Presence of headache.",
+      "lay": "He has a headache.",
+      "source_quote": "headache",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "pain",
+        "symptoms",
+        "discomfort",
+        "illness"
+      ]
+    },
+    {
+      "id": "muscle_pain",
+      "category": "presenting complaint",
+      "clinical": "Presence of muscle pain.",
+      "lay": "He says his muscles hurt.",
+      "source_quote": "muscle pain",
+      "importance": "supporting",
+      "keywords": [
+        "muscle pain",
+        "discomfort",
+        "symptoms",
+        "aches",
+        "illness"
+      ]
+    },
+    {
+      "id": "runny_nose_onset",
+      "category": "presenting complaint",
+      "clinical": "Onset of runny nose noted 5 days ago.",
+      "lay": "He had a runny nose 5 days ago.",
+      "source_quote": "onset of a runny nose was noted 5 days ago",
+      "importance": "supporting",
+      "keywords": [
+        "runny nose",
+        "onset",
+        "symptoms",
+        "cold",
+        "illness"
+      ]
+    },
+    {
+      "id": "daycare_attendance",
+      "category": "social history",
+      "clinical": "Regular attendance at daycare.",
+      "lay": "He goes to daycare regularly.",
+      "source_quote": "attends a daycare center regularly",
+      "importance": "supporting",
+      "keywords": [
+        "daycare",
+        "social",
+        "environment",
+        "exposure",
+        "history"
+      ]
+    },
+    {
+      "id": "no_respiratory_distress",
+      "category": "negatives",
+      "clinical": "Denies any respiratory distress.",
+      "lay": "He doesn't have any trouble breathing.",
+      "source_quote": "Denies any respiratory distress",
+      "importance": "supporting",
+      "keywords": [
+        "breathing",
+        "respiratory",
+        "distress",
+        "symptoms",
+        "health"
+      ]
+    },
+    {
+      "id": "no_vomiting",
+      "category": "negatives",
+      "clinical": "Denies reported vomiting.",
+      "lay": "He hasn't been vomiting.",
+      "source_quote": "no reported vomiting",
+      "importance": "supporting",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "symptoms",
+        "health",
+        "illness"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}

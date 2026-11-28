@@ -1,0 +1,151 @@
+{
+  "case_id": "PM57_day3_consultation06",
+  "source_transcript": "data/primock57/transcripts/day3_consultation06.txt",
+  "reviewed": false,
+  "source": "PM57_day3_consultation06 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_throat_closing"
+  ],
+  "speaker": "patient",
+  "diagnosis": "urticaria",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Jonathan",
+    "age": "43 years",
+    "gender": "male",
+    "occupation": "hairdresser"
+  },
+  "opening_line": "I've been having some breathing difficulties.",
+  "facts": [
+    {
+      "id": "breathing_difficulty_onset",
+      "category": "presenting complaint",
+      "clinical": "breathing difficulty after wasp sting",
+      "lay": "I was stung by a wasp and now I'm having breathing difficulties.",
+      "source_quote": "about fifteen minutes ago, I was gardening and, um, I was stung by wasp.",
+      "importance": "key",
+      "keywords": [
+        "breathing difficulties",
+        "wasp sting",
+        "onset",
+        "time",
+        "gardening"
+      ]
+    },
+    {
+      "id": "shallow_breathing",
+      "category": "presenting complaint",
+      "clinical": "shallow breathing",
+      "lay": "I'm having quite shallow breath.",
+      "source_quote": "I'm having quite shallow breath.",
+      "importance": "key",
+      "keywords": [
+        "shallow breath",
+        "breathing",
+        "difficulty",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "lip_tingling",
+      "category": "presenting complaint",
+      "clinical": "tingling sensation in lips",
+      "lay": "I can definitely feel something in the lips.",
+      "source_quote": "I can definitely feel something in the lips, yeah.",
+      "importance": "key",
+      "keywords": [
+        "tingling",
+        "lips",
+        "sensation",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "tightness_in_chest",
+      "category": "presenting complaint",
+      "clinical": "tightness in chest",
+      "lay": "I'm feeling a bit of tightness in my chest.",
+      "source_quote": "a bit of tightness. Yeah, a bit of tightness, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "tightness",
+        "chest",
+        "symptoms",
+        "breathing"
+      ]
+    },
+    {
+      "id": "blotching_rash",
+      "category": "presenting complaint",
+      "clinical": "blotching rash observed",
+      "lay": "There's a bit of blotching on my body.",
+      "source_quote": "Yes there's a bit of blotching.",
+      "importance": "supporting",
+      "keywords": [
+        "rash",
+        "blotching",
+        "skin",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_previous_similar_history",
+      "category": "negatives",
+      "clinical": "no previous history of similar symptoms",
+      "lay": "No, I haven't had anything like this before.",
+      "source_quote": "Uh, no.",
+      "importance": "supporting",
+      "keywords": [
+        "previous",
+        "history",
+        "symptoms",
+        "similar"
+      ]
+    },
+    {
+      "id": "eczema",
+      "category": "past medical history",
+      "clinical": "history of eczema",
+      "lay": "I have a bit of eczema.",
+      "source_quote": "a bit of eczema",
+      "importance": "supporting",
+      "keywords": [
+        "eczema",
+        "past medical history",
+        "skin condition"
+      ]
+    },
+    {
+      "id": "penicillin_allergy",
+      "category": "allergies",
+      "clinical": "allergic to penicillin",
+      "lay": "I'm allergic to penicillin.",
+      "source_quote": "I'm allergic to penicillin.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "penicillin",
+        "medication",
+        "history"
+      ]
+    },
+    {
+      "id": "antihistamines_available",
+      "category": "social history",
+      "clinical": "has antihistamines at home",
+      "lay": "I have antihistamines at home.",
+      "source_quote": "Um, yes, I've used them for flying.",
+      "importance": "supporting",
+      "keywords": [
+        "antihistamines",
+        "available",
+        "home",
+        "medication"
+      ]
+    }
+  ],
+  "generated": {
+    "occupation": true
+  }
+}

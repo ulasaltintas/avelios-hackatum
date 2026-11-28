@@ -1,0 +1,104 @@
+{
+  "case_id": "ACMQ144",
+  "source_transcript": "data/agentclinic/agentclinic_medqa_extended.jsonl#144",
+  "reviewed": false,
+  "source": "ACMQ144 (auto-extracted with gpt-4o-mini)",
+  "dropped_facts": [
+    "no_significant_alcohol_use",
+    "no_significant_tobacco_use"
+  ],
+  "speaker": "patient",
+  "diagnosis": "Advanced sleep phase disorder",
+  "diagnosis_source": "stated",
+  "specialty": "other",
+  "patient": {
+    "name": "Ethan",
+    "age": "69 years",
+    "gender": "male",
+    "occupation": "retired"
+  },
+  "opening_line": "I've been having trouble staying awake in the evenings.",
+  "facts": [
+    {
+      "id": "difficulty_staying_awake_evening",
+      "category": "presenting complaint",
+      "clinical": "Inability to stay awake past early evening.",
+      "lay": "I have difficulty staying awake past 6 pm.",
+      "source_quote": "difficulty staying awake past 6 pm",
+      "importance": "key",
+      "keywords": [
+        "sleep",
+        "wakefulness",
+        "evening",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "feeling_rested_upon_waking",
+      "category": "presenting complaint",
+      "clinical": "Feeling rested upon waking.",
+      "lay": "I feel rested upon waking.",
+      "source_quote": "feels rested upon waking",
+      "importance": "key",
+      "keywords": [
+        "rest",
+        "sleep quality",
+        "morning",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "marital_strain_due_to_sleep_issues",
+      "category": "presenting complaint",
+      "clinical": "Strain in marital relationship due to sleep issues.",
+      "lay": "My sleep issues are causing strain in my marriage.",
+      "source_quote": "strain in marital relationship due to sleep issues",
+      "importance": "supporting",
+      "keywords": [
+        "marriage",
+        "relationship",
+        "strain",
+        "sleep"
+      ]
+    },
+    {
+      "id": "caffeine_ineffective",
+      "category": "presenting complaint",
+      "clinical": "Ineffectiveness of caffeine to adjust sleeping pattern.",
+      "lay": "Caffeine hasn't helped me adjust my sleeping pattern.",
+      "source_quote": "Ineffectiveness of caffeine to adjust sleeping pattern",
+      "importance": "supporting",
+      "keywords": [
+        "caffeine",
+        "sleep pattern",
+        "ineffective",
+        "stimulants"
+      ]
+    },
+    {
+      "id": "irritable_bowel_syndrome",
+      "category": "past medical history",
+      "clinical": "Irritable bowel syndrome managed with fiber supplements.",
+      "lay": "I have irritable bowel syndrome that I manage with fiber supplements.",
+      "source_quote": "Irritable bowel syndrome managed with fiber supplements",
+      "importance": "supporting",
+      "keywords": [
+        "irritable bowel syndrome",
+        "fiber",
+        "supplements",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "no_known_allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies (default: not covered in the source).",
+      "lay": "No, no allergies that I know of.",
+      "generated": true
+    }
+  ],
+  "generated": {
+    "name": true,
+    "allergies": true
+  }
+}
