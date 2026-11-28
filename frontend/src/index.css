@@ -106,7 +106,8 @@ body {
   inset: 0;
   overflow: hidden;
   border-radius: 50%;
-  background: radial-gradient(circle at 34% 28%, #f2fcff 0%, #a9ecff 22%, #3fb6f5 52%, #1463e6 82%, #0a3fb0 100%);
+  /* The app's own palette (mint into teal into deep navy), not a generic sky-blue assistant orb */
+  background: radial-gradient(circle at 34% 28%, #eafff9 0%, #8ff5dc 16%, #1de9b6 36%, #0fa3a3 58%, #0f2c7a 86%, #06164a 100%);
   box-shadow:
     inset -14px -18px 40px rgb(2 10 36 / 0.35),
     inset 10px 12px 30px rgb(255 255 255 / 0.35);
@@ -126,7 +127,7 @@ body {
   height: 45%;
   left: 5%;
   top: 42%;
-  background: rgb(255 255 255 / 0.85);
+  background: rgb(122 245 214 / 0.7); /* mint-soft */
   animation: orb-drift-a 9s ease-in-out infinite;
 }
 .orb-cloud-b {
@@ -134,7 +135,7 @@ body {
   height: 40%;
   right: -5%;
   top: 10%;
-  background: rgb(122 245 214 / 0.55);
+  background: rgb(20 99 230 / 0.65); /* azure */
   animation: orb-drift-b 11s ease-in-out infinite;
 }
 .orb-cloud-c {
@@ -142,7 +143,7 @@ body {
   height: 35%;
   left: 20%;
   bottom: -8%;
-  background: rgb(20 99 230 / 0.7);
+  background: rgb(240 107 216 / 0.35); /* a hint of rose */
   animation: orb-drift-a 13s ease-in-out infinite reverse;
 }
 
@@ -150,7 +151,7 @@ body {
   position: absolute;
   inset: -18%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgb(63 182 245 / 0.45) 0%, rgb(29 233 182 / 0.18) 45%, transparent 70%);
+  background: radial-gradient(circle, rgb(29 233 182 / 0.4) 0%, rgb(20 99 230 / 0.15) 45%, transparent 70%);
   opacity: calc(0.45 + var(--lvl) * 0.55);
   transform: scale(calc(0.9 + var(--lvl) * 0.35));
   transition:
@@ -158,16 +159,16 @@ body {
     opacity 60ms linear;
 }
 
-/* Listening: the doctor holds the orb; mint ring, moves with the microphone. */
+/* Listening: the doctor holds the orb; a bright ring (stands out on the mint body), moves with the microphone. */
 .orb-listening .orb-body {
   animation: none;
   box-shadow:
-    0 0 0 6px rgb(29 233 182 / 0.55),
-    0 0 40px rgb(29 233 182 / 0.45),
+    0 0 0 6px rgb(255 255 255 / 0.6),
+    0 0 44px rgb(122 245 214 / 0.55),
     inset -14px -18px 40px rgb(2 10 36 / 0.35);
 }
 .orb-listening .orb-glow {
-  background: radial-gradient(circle, rgb(29 233 182 / 0.55) 0%, rgb(29 233 182 / 0.15) 50%, transparent 70%);
+  background: radial-gradient(circle, rgb(122 245 214 / 0.6) 0%, rgb(29 233 182 / 0.18) 50%, transparent 70%);
 }
 
 /* Thinking: clouds swirl faster, a soft pulse. */
