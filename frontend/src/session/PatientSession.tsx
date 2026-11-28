@@ -74,10 +74,29 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   // The reply being spoken: what the student has heard so far, so an interruption is remembered right.
   const current = useRef<{ heard: string[]; full: string; finished: boolean } | null>(null)
   const sendRef = useRef<(input: Heard) => void>(() => {})
+  // Pressing talk while the patient speaks cuts them off after this delay (not when the student's turn is
+  // sent), so the student isn't talking over them. What they had said by then goes with the next turn.
+  const CUT_OFF_MS = 800
+  const cutOffTimer = useRef<number | undefined>(undefined)
+  const cutOffHeard = useRef<string | undefined>(undefined)
+
+  /** Stop the patient mid-reply and remember what the student heard of it. */
+  function cutOff() {
+    window.clearTimeout(cutOffTimer.current)
+    const prev = current.current
+    if (!prev || prev.finished) return
+    player.current.stop()
+    prev.finished = true
+    const heard = prev.heard.join(' ')
+    cutOffHeard.current = heard
+    setLast(heard ? `${heard} —` : '—')
+  }
 
   async function start(generate = false) {
     setGenerating(generate)
     player.current.stop()
+    window.clearTimeout(cutOffTimer.current)
+    cutOffHeard.current = undefined
     current.current = null
     setError(null)
     setSession(null)
@@ -98,6 +117,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
             sendRef.current(heard)
           },
           (message) => {
+            window.clearTimeout(cutOffTimer.current) // the mic failed: let the patient finish
             setListening(false)
             setError(message)
           },
@@ -140,14 +160,9 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   async function send(heard: Heard) {
     if (!session || ended) return
     // Talking over the patient cuts them off; the server is told what was actually heard.
-    const prev = current.current
-    let interrupted: string | undefined
-    if (prev && !prev.finished) {
-      player.current.stop()
-      prev.finished = true
-      interrupted = prev.heard.join(' ')
-      setLast(interrupted ? `${interrupted} —` : '—')
-    }
+    cutOff()
+    const interrupted = cutOffHeard.current
+    cutOffHeard.current = undefined
     const voiced = voiceOn && !!status && status.voice !== 'browser'
     const turn = { heard: [] as string[], full: '', finished: false }
     current.current = turn
@@ -257,6 +272,10 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     setError(null)
     setListening(true)
     recorder.current.start()
+    if (speaking) {
+      window.clearTimeout(cutOffTimer.current)
+      cutOffTimer.current = window.setTimeout(cutOff, CUT_OFF_MS)
+    }
   }
 
   const talkRef = useRef(toggleTalk)
