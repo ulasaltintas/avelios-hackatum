@@ -42,7 +42,7 @@ REPLY = {
         {"detail": "Smokes 20 a day for 30 years", "fact_ids": ["smoking"]},
         {"detail": "Father had a heart attack at 55", "fact_ids": ["fh_mi"]},
         {"detail": "Hides that he stopped his statins", "fact_ids": ["stopped_statins"]},
-        {"detail": "58-year-old bus driver", "fact_ids": []},  # lost on purpose: must be reported
+        {"detail": "Father had a heart attack", "fact_ids": []},  # lost on purpose: must be reported
     ],
     "diagnosis_fit": {"ok": True, "note": ""},
 }
@@ -74,7 +74,7 @@ class ConstructorTests(unittest.TestCase):
         self.assertTrue(any(f["category"] == "allergies" for f in case["facts"]))  # gaps filled
         self.assertTrue(case["patient"]["height_cm"] and case["patient"]["weight_kg"])
         texts = [c["text"] for c in checks if not c["ok"]]
-        self.assertTrue(any("58-year-old bus driver" in t for t in texts), checks)  # a lost detail is reported
+        self.assertTrue(any("Father had a heart attack" in t for t in texts), checks)  # a lost detail is reported
         self.assertGreater(cost, 0)
 
     def test_unrealistic_drafts_are_flagged(self):
@@ -152,6 +152,16 @@ class ConstructorTests(unittest.TestCase):
         case, _, _ = teacher.draft(client, "gpt-4o-mini", prompt)
         self.assertIn("MODE: HIDDEN DIAGNOSIS", client.asks[-1])
         self.assertFalse(case["diagnosis_known"])
+
+    def test_profile_details_are_not_reported_missing(self):
+        case = {"patient": {"name": "Frank Miller", "age": 58, "gender": "male", "occupation": "bus driver"},
+                "diagnosis": "unstable angina", "facts": []}
+        details = [{"detail": d, "fact_ids": []} for d in
+                   ("Anxious personality", "58-year-old bus driver", "Diagnosis: unstable angina", "Downplays everything",
+                    "smokes 20 a day")]
+        prompt = "58-year-old bus driver, smokes 20 a day. Anxious personality. Downplays everything. Diagnosis: unstable angina"
+        text = teacher.checks(case, prompt, details, {"ok": True}, [])[0]["text"]
+        self.assertEqual("Not found in the case: smokes 20 a day", text)  # only the real missing fact
 
     def test_source_labels_are_decided_in_code(self):
         self.assertTrue(teacher.from_teacher({"clinical": "Smokes daily", "lay": "I smoke every day."}, PROMPT.replace("20 a day for 30 years", "daily")))

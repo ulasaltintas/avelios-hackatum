@@ -159,13 +159,30 @@ def _norm(text: str) -> str:
     return " ".join(re.findall(r"[a-z0-9]+", text.lower()))
 
 
+_PERSONALITY_WORDS = re.compile(r"\b(anxious|nervous|worried|chatty|talkative|downplay\w*|matter[- ]of[- ]fact|reserved|"
+                                r"quiet|shy|frustrated|angry|irritable|sceptical|skeptical|doubt\w*|personality)\b", re.I)
+
+
+def _in_profile(detail: str, case: dict) -> bool:
+    """A detail that lives in the profile, not in a fact: personality, name, age, sex, job or the diagnosis."""
+    p, text = case["patient"], detail.lower()
+    if _PERSONALITY_WORDS.search(text) or mentions_diagnosis(text, case.get("diagnosis") or "") \
+            or re.search(r"\bdiagnos(is|ed)\b", text):
+        return True
+    profile = {str(p.get("age", "")), str(p.get("gender", "")), *(_norm(str(p.get("occupation") or "")).split()),
+               *(_norm(str(p.get("name") or "")).split()), "year", "old", "male", "female", "man", "woman"}
+    words = [w for w in _norm(text).split() if w not in _STOP]
+    return bool(words) and all(w in profile or w.rstrip("s") in profile for w in words)
+
+
 def checks(case: dict, prompt: str, details: list[dict], fit: dict, issues: list[str],
            realism: dict | None = None) -> list[dict]:
     """What the teacher sees before publishing: {"ok": bool, "text": str} per check."""
     ids = {f["id"] for f in case["facts"]}
     out, missing = [], []
     for d in details:
-        if _norm(d["detail"]) and _norm(d["detail"]) in _norm(prompt) and not (set(d["fact_ids"]) & ids):
+        if _norm(d["detail"]) and _norm(d["detail"]) in _norm(prompt) and not (set(d["fact_ids"]) & ids) \
+                and not _in_profile(d["detail"], case):
             missing.append(d["detail"])
     out.append({"ok": not missing, "text": "Every detail you wrote is in the case." if not missing else
                 "Not found in the case: " + "; ".join(missing)})
