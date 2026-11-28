@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import type { CheckItem, Communication, Count, FactStatus, KeyPoint, Rating, Results, SessionInfo } from './api'
-import { downloadTranscriptPdf } from './transcriptPdf'
+import { downloadTranscriptPdf, uniqueQuote } from './transcriptPdf'
 
 // The consultation report. Top: the numbers that matter and the hidden diagnosis. Then the summary, what
 // went well and what to improve, the 12-point communication checklist and the history coverage.
@@ -373,7 +373,7 @@ function KeyPointItem({ point }: { point: KeyPoint }) {
                     {capitalise(fact.clinical)}
                   </span>
                   {fact.status !== 'not_covered' && fact.evidence && (
-                    <span className="text-white/40 italic"> — “{fact.evidence}”</span>
+                    <span className="text-white/40 italic"> — “{uniqueQuote(fact.evidence)}”</span>
                   )}
                 </span>
               </li>
@@ -382,7 +382,7 @@ function KeyPointItem({ point }: { point: KeyPoint }) {
         </ul>
       ) : (
         point.status !== 'not_covered' &&
-        point.evidence.length > 0 && <p className="mt-1 pl-8 text-xs text-white/40 italic">“{point.evidence[0]}”</p>
+        point.evidence.length > 0 && <p className="mt-1 pl-8 text-xs text-white/40 italic">“{uniqueQuote(point.evidence[0])}”</p>
       )}
     </li>
   )
