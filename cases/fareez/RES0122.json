@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of nasal congestion is 2 weeks.",
       "lay": "I've been having congestion in my nose for the last 2 weeks.",
-      "source_quote": "I've been having, for the last, I would say 2 weeks, just a lot of congestion in my nose."
+      "source_quote": "I've been having, for the last, I would say 2 weeks, just a lot of congestion in my nose.",
+      "importance": "key",
+      "key_reason": "Prolonged nasal congestion (2 weeks) is a cardinal symptom of rhinosinusitis and helps distinguish it from a simple viral URI."
     },
     {
       "id": "facial_pressure_duration",
       "category": "presenting complaint",
       "clinical": "Duration of facial pressure is 2 weeks.",
       "lay": "I've been feeling a lot of pressure in my head and around my jaws and my face for the last 2 weeks.",
-      "source_quote": "I've been having, for the last, I would say 2 weeks, just a lot of congestion in my nose and then I've also been feeling a lot of pressure in my head as well as just, around my jaws and my face overall."
+      "source_quote": "I've been having, for the last, I would say 2 weeks, just a lot of congestion in my nose and then I've also been feeling a lot of pressure in my head as well as just, around my jaws and my face overall.",
+      "importance": "key",
+      "key_reason": "Facial pressure for 2 weeks is a key symptom of sinus involvement and supports the diagnosis of rhinosinusitis."
     },
     {
       "id": "pressure_worsening",
       "category": "presenting complaint",
       "clinical": "Pressure in the head is worsening.",
       "lay": "The pressure's getting worse.",
-      "source_quote": "I'd say it's pretty much been the same, except like the pressure's getting worse."
+      "source_quote": "I'd say it's pretty much been the same, except like the pressure's getting worse.",
+      "importance": "key",
+      "key_reason": "Worsening pressure suggests ongoing or progressive sinus inflammation, which is typical for rhinosinusitis."
     },
     {
       "id": "pressure_position",
@@ -79,7 +85,9 @@
       "category": "negatives",
       "clinical": "Patient does not have a cough.",
       "lay": "I don't have a cough.",
-      "source_quote": "No, no coughs."
+      "source_quote": "No, no coughs.",
+      "importance": "key",
+      "key_reason": "Absence of cough helps distinguish rhinosinusitis from other upper respiratory tract infections such as viral pharyngitis or bronchitis."
     },
     {
       "id": "no_sore_throat",
@@ -320,5 +328,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal and facial symptoms for 2 weeks",
+      "fact_ids": [
+        "nasal_congestion_duration",
+        "facial_pressure_duration"
+      ]
+    },
+    {
+      "label": "Worsening head pressure",
+      "fact_ids": [
+        "pressure_worsening"
+      ]
+    },
+    {
+      "label": "No cough present",
+      "fact_ids": [
+        "no_cough"
+      ]
+    }
+  ]
 }

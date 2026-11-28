@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of runny nose.",
       "lay": "I've had a really runny nose.",
-      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed."
+      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed.",
+      "importance": "key",
+      "key_reason": "Onset of runny nose is a cardinal symptom of the common cold and helps define the main complaint."
     },
     {
       "id": "nasal_obstruction_onset",
       "category": "presenting complaint",
       "clinical": "Onset of nasal obstruction.",
       "lay": "My nose has been obstructed.",
-      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed."
+      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed.",
+      "importance": "key",
+      "key_reason": "Onset of nasal obstruction is a key feature of the common cold and helps distinguish it from other causes of sore throat or cough."
     },
     {
       "id": "sore_throat_onset",
       "category": "presenting complaint",
       "clinical": "Onset of sore throat.",
       "lay": "I've kind of had this like sore throat as well over the last several days.",
-      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed. And I've kind of had this like sore throat as well over the last several days."
+      "source_quote": "I've I I've had a, ah really runny nose and kind of feeling like like my nose has been obstructed. And I've kind of had this like sore throat as well over the last several days.",
+      "importance": "key",
+      "key_reason": "Onset of sore throat is a typical presenting symptom in the common cold and helps define the main complaint."
     },
     {
       "id": "runny_nose_duration",
@@ -126,7 +132,9 @@
       "category": "negatives",
       "clinical": "Absence of shortness of breath.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement such as pneumonia or asthma exacerbation."
     },
     {
       "id": "no_wheezing",
@@ -175,7 +183,9 @@
       "category": "negatives",
       "clinical": "Absence of fever.",
       "lay": "I don't think I've had a fever.",
-      "source_quote": "No, I don't think I've had a fever."
+      "source_quote": "No, I don't think I've had a fever.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish the common cold from influenza or bacterial pharyngitis, which more often present with fever."
     },
     {
       "id": "no_chills_or_night_sweats",
@@ -388,5 +398,28 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal and throat symptoms",
+      "fact_ids": [
+        "runny_nose_onset",
+        "nasal_obstruction_onset",
+        "sore_throat_onset"
+      ]
+    },
+    {
+      "label": "No fever or shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath",
+        "no_fever"
+      ]
+    }
+  ]
 }

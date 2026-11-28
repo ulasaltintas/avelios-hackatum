@@ -35,7 +35,9 @@
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's dry.",
-      "source_quote": "It's dry."
+      "source_quote": "It's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is a key presenting feature of COVID-19 and helps distinguish it from other causes of cough with sputum."
     },
     {
       "id": "no_sputum",
@@ -49,7 +51,9 @@
       "category": "presenting complaint",
       "clinical": "Feverish feeling started recently.",
       "lay": "I feel, uh, I have felt feverish.",
-      "source_quote": "I feel, uh, I have felt feverish."
+      "source_quote": "I feel, uh, I have felt feverish.",
+      "importance": "key",
+      "key_reason": "Recent onset of fever is a main complaint and a cardinal symptom of COVID-19."
     },
     {
       "id": "fever_duration",
@@ -105,7 +109,9 @@
       "category": "presenting complaint",
       "clinical": "Loss of smell and taste reported.",
       "lay": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah.",
-      "source_quote": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah."
+      "source_quote": "Yeah I had, I have, I've had a loss of um smell and taste now that you mention it, yeah.",
+      "importance": "key",
+      "key_reason": "Loss of smell and taste is a highly discriminating symptom for COVID-19 compared to other viral respiratory illnesses."
     },
     {
       "id": "loss_of_smell_taste_onset",
@@ -133,7 +139,9 @@
       "category": "social history",
       "clinical": "Patient works as a nurse.",
       "lay": "Um I'm a nurse actually at the at a um a walk in clinic.",
-      "source_quote": "Um I'm a nurse actually at the at a um a walk in clinic."
+      "source_quote": "Um I'm a nurse actually at the at a um a walk in clinic.",
+      "importance": "key",
+      "key_reason": "Being a nurse is a significant risk factor for COVID-19 due to increased exposure to infected patients."
     },
     {
       "id": "no_exposure_to_covid",
@@ -285,5 +293,32 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Respiratory and sensory symptoms",
+      "fact_ids": [
+        "cough_character",
+        "loss_of_smell_taste"
+      ]
+    },
+    {
+      "label": "Fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Occupation: nurse",
+      "fact_ids": [
+        "occupation_nurse"
+      ]
+    }
+  ]
 }

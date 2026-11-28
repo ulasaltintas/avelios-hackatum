@@ -63,7 +63,9 @@
       "category": "presenting complaint",
       "clinical": "Numbness in the thumb and first two digits.",
       "lay": "The numbness and tingling is just like in thumb and the 1st 2 digits.",
-      "source_quote": "the numbness and tingling is just like in thumb an the 1st 2 digits."
+      "source_quote": "the numbness and tingling is just like in thumb an the 1st 2 digits.",
+      "importance": "key",
+      "key_reason": "Numbness in the thumb and first two digits is classic for median nerve compression in carpal tunnel syndrome and helps distinguish it from other causes of wrist pain."
     },
     {
       "id": "wrist_symptoms_worsening",
@@ -84,14 +86,18 @@
       "category": "presenting complaint",
       "clinical": "Symptoms waking the patient from sleep.",
       "lay": "It's also waking me up from sleep.",
-      "source_quote": "it's also waking me up from sleep."
+      "source_quote": "it's also waking me up from sleep.",
+      "importance": "key",
+      "key_reason": "Symptoms waking the patient from sleep are highly characteristic of carpal tunnel syndrome and help differentiate it from other neuropathies or musculoskeletal conditions."
     },
     {
       "id": "wrist_symptoms_relief",
       "category": "presenting complaint",
       "clinical": "Symptoms improve with rest and shaking hands.",
       "lay": "If I take a rest and kind of just shake my hands a little bit, then it gets better.",
-      "source_quote": "if I take a rest and kind of just shake my hands a little bit, then it gets better."
+      "source_quote": "if I take a rest and kind of just shake my hands a little bit, then it gets better.",
+      "importance": "key",
+      "key_reason": "Improvement of symptoms with rest and shaking the hand is a classic feature of carpal tunnel syndrome and helps distinguish it from other causes of wrist pain."
     },
     {
       "id": "no_previous_injury",
@@ -343,5 +349,31 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Wrist numbness and affected digits",
+      "fact_ids": [
+        "wrist_numbness"
+      ]
+    },
+    {
+      "label": "Symptoms wake patient from sleep",
+      "fact_ids": [
+        "wrist_symptoms_waking_from_sleep"
+      ]
+    },
+    {
+      "label": "Symptoms relieved by rest and shaking",
+      "fact_ids": [
+        "wrist_symptoms_relief"
+      ]
+    }
+  ]
 }

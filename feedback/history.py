@@ -5,7 +5,7 @@ vip keeps the conversation as PatientSession.history:
 
 to_turns() turns it into numbered turns for the checklist and the report:
     {"turn", "speaker": "student"|"patient", "t_start", "t_end", "text", "facts_revealed",
-     "emotional_cue", "patient_emotion", "interrupted_by_student"}
+     "patient_emotion", "interrupted_by_student"}
 
 Times are approximate: vip records one timestamp per entry ("at", seconds into the consultation: when the
 question arrived, when the reply was ready), so t_end is when the next entry arrived. Older saved
@@ -31,7 +31,6 @@ def to_turns(history: list[dict]) -> list[dict]:
             "t_end": following if following is not None else start,
             "text": entry["text"],
             "facts_revealed": list(entry.get("revealed", [])) if patient else [],
-            "emotional_cue": [],  # filled in by feedback.checklist from the end-of-session call
             "patient_emotion": entry.get("emotion") if patient else None,
             "interrupted_by_student": bool(entry.get("interrupted")) if patient else False,
         })
@@ -39,11 +38,5 @@ def to_turns(history: list[dict]) -> list[dict]:
 
 
 def numbered_transcript(turns: list[dict]) -> str:
-    """The transcript with turn numbers and the patient's own emotion tags, for the checklist prompt."""
-    lines = []
-    for t in turns:
-        line = f"[{t['turn']}] {t['speaker'].upper()}: {t['text']}"
-        if t["speaker"] == "patient" and t["patient_emotion"]:
-            line += f"   (emotion: {t['patient_emotion']})"
-        lines.append(line)
-    return "\n".join(lines)
+    """The transcript with turn numbers, for the checklist prompt (the evidence is cited by turn)."""
+    return "\n".join(f"[{t['turn']}] {t['speaker'].upper()}: {t['text']}" for t in turns)

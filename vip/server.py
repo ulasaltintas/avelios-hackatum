@@ -541,15 +541,16 @@ class App:
                 except Exception as err:  # noqa: BLE001
                     notes.append(f"Written feedback failed ({_msg(err)}).")
                 progress("feedback")
-                try:  # scoring needs the coverage (ideas/concerns item), so it waits for the facts step
+                try:
                     raw, cost = checklist_call.result()
-                    result["communication"] = score_checklist(history, raw, result["coverage"], cost)
+                    result["communication"] = score_checklist(history, raw, cost)
                     session.cost_usd += cost
                 except Exception as err:  # noqa: BLE001
                     notes.append(f"Communication scoring failed ({_msg(err)}).")
         result["feedback_note"] = " ".join(notes) or None
         result["session_cost_usd"] = session.cost_usd
         result["saved_to"] = self._save_result(session, result)
+        result["conversation"] = history  # for the "Download transcript" button (also saved in the file)
         return result
 
     @staticmethod

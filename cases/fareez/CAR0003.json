@@ -28,7 +28,9 @@
       "category": "presenting complaint",
       "clinical": "Gradual onset of breathlessness.",
       "lay": "It came on gradually.",
-      "source_quote": "I guess gradually, yeah."
+      "source_quote": "I guess gradually, yeah.",
+      "importance": "key",
+      "key_reason": "Gradual onset of breathlessness is typical of congestive heart failure and helps distinguish it from acute causes like pulmonary embolism or asthma."
     },
     {
       "id": "breathlessness_triggers",
@@ -63,7 +65,9 @@
       "category": "presenting complaint",
       "clinical": "Breathlessness worsens when lying flat.",
       "lay": "I'm basically gasping for air when I lay down.",
-      "source_quote": "Yeah, I'm basically gasping for air when I lay down."
+      "source_quote": "Yeah, I'm basically gasping for air when I lay down.",
+      "importance": "key",
+      "key_reason": "Worsening breathlessness when lying flat (orthopnoea) is a classic feature of heart failure and helps distinguish it from other causes of breathlessness."
     },
     {
       "id": "breathlessness_night",
@@ -91,7 +95,9 @@
       "category": "presenting complaint",
       "clinical": "Swelling present in the legs.",
       "lay": "There is some swelling around my legs.",
-      "source_quote": "There is some swelling."
+      "source_quote": "There is some swelling.",
+      "importance": "key",
+      "key_reason": "Leg swelling is a cardinal symptom of congestive heart failure due to fluid overload and is essential to elicit."
     },
     {
       "id": "swelling_onset",
@@ -105,7 +111,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of high blood pressure.",
       "lay": "I have high blood pressure.",
-      "source_quote": "Um so, yeah, so I have high blood pressure."
+      "source_quote": "Um so, yeah, so I have high blood pressure.",
+      "importance": "key",
+      "key_reason": "Hypertension is a key risk factor for heart failure as it increases cardiac workload and leads to ventricular dysfunction."
     },
     {
       "id": "diabetes",
@@ -126,7 +134,9 @@
       "category": "past medical history",
       "clinical": "Patient had a heart attack four years ago.",
       "lay": "I had a heart attack four years ago.",
-      "source_quote": "Yeah, actually I had a heart attack four years ago."
+      "source_quote": "Yeah, actually I had a heart attack four years ago.",
+      "importance": "key",
+      "key_reason": "A previous heart attack is a major risk factor for developing congestive heart failure due to myocardial damage."
     },
     {
       "id": "heart_attack_treatment",
@@ -311,5 +321,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathlessness features",
+      "fact_ids": [
+        "breathlessness_character",
+        "breathlessness_positional"
+      ]
+    },
+    {
+      "label": "Leg swelling",
+      "fact_ids": [
+        "swelling_legs"
+      ]
+    },
+    {
+      "label": "Cardiac risk factors",
+      "fact_ids": [
+        "high_blood_pressure",
+        "heart_attack_history"
+      ]
+    }
+  ]
 }

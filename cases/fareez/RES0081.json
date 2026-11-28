@@ -45,14 +45,18 @@
       "category": "presenting complaint",
       "clinical": "Recent worsening of asthma symptoms.",
       "lay": "His asthma has been really bad over the past few days.",
-      "source_quote": "my son Dave who's 5 years old, who comes to the clinic quite often, has uh, his asthma has been really bad over the past few days."
+      "source_quote": "my son Dave who's 5 years old, who comes to the clinic quite often, has uh, his asthma has been really bad over the past few days.",
+      "importance": "key",
+      "key_reason": "Recent worsening of asthma symptoms is essential to establish the acute exacerbation and its timeline."
     },
     {
       "id": "wheezing",
       "category": "presenting complaint",
       "clinical": "Audible wheezing noted.",
       "lay": "He's just having this wheezing that just doesn't go away.",
-      "source_quote": "he's just having this wheezing that just doesn't go away, like, I can actually hear it, it's frightening."
+      "source_quote": "he's just having this wheezing that just doesn't go away, like, I can actually hear it, it's frightening.",
+      "importance": "key",
+      "key_reason": "Wheezing is a cardinal symptom of asthma exacerbation and helps confirm the diagnosis."
     },
     {
       "id": "difficulty_sleeping",
@@ -87,14 +91,18 @@
       "category": "presenting complaint",
       "clinical": "Reported shortness of breath.",
       "lay": "He said that he was having some difficulty breathing.",
-      "source_quote": "he said that he was having some difficulty breathing."
+      "source_quote": "he said that he was having some difficulty breathing.",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a key symptom indicating severity and respiratory compromise in asthma exacerbation."
     },
     {
       "id": "breathlessness_when_eating",
       "category": "presenting complaint",
       "clinical": "Breathlessness during meals.",
       "lay": "He gets a little bit breathless when he's eating.",
-      "source_quote": "he just gets a little bit breathless when he's eating."
+      "source_quote": "he just gets a little bit breathless when he's eating.",
+      "importance": "key",
+      "key_reason": "Breathlessness during eating suggests significant respiratory distress and risk of impending respiratory failure."
     },
     {
       "id": "breathlessness_when_crying",
@@ -164,7 +172,9 @@
       "category": "medication",
       "clinical": "Inhaler used frequently over the past days.",
       "lay": "We used his blue inhaler about five times yesterday, and another two or three times earlier today.",
-      "source_quote": "Yeah, we used his blue inhaler about five times yesterday, and another two or three times earlier today."
+      "source_quote": "Yeah, we used his blue inhaler about five times yesterday, and another two or three times earlier today.",
+      "importance": "key",
+      "key_reason": "Frequent use of reliever inhaler signals poor control and possible severity, which is a danger sign in asthma exacerbation."
     },
     {
       "id": "no_spacer_used",
@@ -264,5 +274,28 @@
     "gender": "female",
     "age": 38,
     "occupation": "pharmacist"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Asthma symptom worsening",
+      "fact_ids": [
+        "asthma_exacerbation_duration",
+        "inhaler_use_frequency"
+      ]
+    },
+    {
+      "label": "Breathing difficulties and wheeze",
+      "fact_ids": [
+        "wheezing",
+        "shortness_of_breath",
+        "breathlessness_when_eating"
+      ]
+    }
+  ]
 }

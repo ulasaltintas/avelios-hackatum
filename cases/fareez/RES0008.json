@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started a few days ago.",
       "lay": "I just started to not feel so well and I've been having this cough.",
-      "source_quote": "I just started to not feel so well and I've been having this cough and trouble breathing."
+      "source_quote": "I just started to not feel so well and I've been having this cough and trouble breathing.",
+      "importance": "key",
+      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
     },
     {
       "id": "cough_duration",
@@ -44,7 +46,9 @@
       "category": "presenting complaint",
       "clinical": "Sputum is dark greenish yellow.",
       "lay": "It's like a dark greenish yellow colour.",
-      "source_quote": "It's like a dark greenish yellow colour."
+      "source_quote": "It's like a dark greenish yellow colour.",
+      "importance": "key",
+      "key_reason": "Dark greenish yellow sputum suggests a bacterial infection, supporting pneumonia over non-infective causes of cough."
     },
     {
       "id": "pain_onset",
@@ -72,7 +76,9 @@
       "category": "presenting complaint",
       "clinical": "Pain worsens with coughing or deep breaths.",
       "lay": "I would say more so when I cough or if I'm like taking a big breath.",
-      "source_quote": "I would say more so when I cough or if I'm like taking a big breath."
+      "source_quote": "I would say more so when I cough or if I'm like taking a big breath.",
+      "importance": "key",
+      "key_reason": "Pleuritic chest pain (worse with coughing or deep breaths) is characteristic of pneumonia with pleural involvement and helps distinguish it from cardiac or musculoskeletal pain."
     },
     {
       "id": "pain_activity",
@@ -86,14 +92,18 @@
       "category": "presenting complaint",
       "clinical": "Patient has had a fever with a temperature of 38.6°C.",
       "lay": "I checked my temperature earlier today and it was like 38.6.",
-      "source_quote": "I checked my temperature earlier today and it was like 38.6 so that was one of the reasons why I wanted to come in actually."
+      "source_quote": "I checked my temperature earlier today and it was like 38.6 so that was one of the reasons why I wanted to come in actually.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of pneumonia and helps differentiate it from non-infective respiratory conditions."
     },
     {
       "id": "smoking",
       "category": "social history",
       "clinical": "Patient has a history of smoking for 30 years, about a pack per day.",
       "lay": "Yeah, so I've smoked for the last 30 years or so. About a pack per day.",
-      "source_quote": "Yeah, so I've smoked for the last 30 years or so. About a pack per day."
+      "source_quote": "Yeah, so I've smoked for the last 30 years or so. About a pack per day.",
+      "importance": "key",
+      "key_reason": "A long history of smoking increases the risk of respiratory infections such as pneumonia."
     },
     {
       "id": "alcohol_use",
@@ -114,7 +124,9 @@
       "category": "past medical history",
       "clinical": "Patient has type 2 diabetes.",
       "lay": "Um yeah, I have type 2 diabetes.",
-      "source_quote": "Um yeah, I have type 2 diabetes."
+      "source_quote": "Um yeah, I have type 2 diabetes.",
+      "importance": "key",
+      "key_reason": "Diabetes is a significant risk factor for pneumonia due to impaired immune response."
     },
     {
       "id": "diabetes_medication",
@@ -209,5 +221,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sputum",
+      "fact_ids": [
+        "cough_onset",
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "Pain and fever",
+      "fact_ids": [
+        "pain_triggers",
+        "fever"
+      ]
+    },
+    {
+      "label": "Smoking and diabetes history",
+      "fact_ids": [
+        "smoking",
+        "diabetes"
+      ]
+    }
+  ]
 }

@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of ear pain.",
       "lay": "She started having ear pain about 3 days ago.",
-      "source_quote": "I noticed it like 3 days ago."
+      "source_quote": "I noticed it like 3 days ago.",
+      "importance": "key",
+      "key_reason": "Onset of ear pain is essential to establish the acute nature of the presenting complaint, which is key for diagnosing acute otitis media."
     },
     {
       "id": "ear_pain_location",
       "category": "presenting complaint",
       "clinical": "Location of ear pain.",
       "lay": "It's in her right ear.",
-      "source_quote": "It's the right ear."
+      "source_quote": "It's the right ear.",
+      "importance": "key",
+      "key_reason": "Location of ear pain helps confirm that the pain is otologic and not referred from another source, supporting the diagnosis of otitis media."
     },
     {
       "id": "ear_pain_character",
@@ -49,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of fever.",
       "lay": "She's had a fever for the past two days.",
-      "source_quote": "she's had a fever for the past two days."
+      "source_quote": "she's had a fever for the past two days.",
+      "importance": "key",
+      "key_reason": "Duration of fever is important as fever commonly accompanies acute otitis media and helps distinguish it from non-infective causes of ear pain."
     },
     {
       "id": "fever_measurement",
@@ -98,7 +104,9 @@
       "category": "negatives",
       "clinical": "Absence of ear drainage.",
       "lay": "I didn't notice any drainage coming out of her ears.",
-      "source_quote": "No, I didn't notice that."
+      "source_quote": "No, I didn't notice that.",
+      "importance": "key",
+      "key_reason": "Absence of ear drainage helps distinguish uncomplicated acute otitis media from otitis media with perforation or otitis externa."
     },
     {
       "id": "no_cough",
@@ -300,5 +308,32 @@
     "gender": "female",
     "age": 31,
     "occupation": "teacher"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Ear pain onset and location",
+      "fact_ids": [
+        "ear_pain_onset",
+        "ear_pain_location"
+      ]
+    },
+    {
+      "label": "Fever duration",
+      "fact_ids": [
+        "fever_duration"
+      ]
+    },
+    {
+      "label": "No ear drainage",
+      "fact_ids": [
+        "no_drainage"
+      ]
+    }
+  ]
 }

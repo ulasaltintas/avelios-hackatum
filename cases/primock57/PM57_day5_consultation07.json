@@ -231,5 +231,29 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_points": [
+    {
+      "label": "Cough: onset, dry, frequent, no phlegm",
+      "fact_ids": [
+        "cough_onset",
+        "dry_cough",
+        "cough_frequency",
+        "no_phlegm"
+      ]
+    },
+    {
+      "label": "No chest pain or breathlessness",
+      "fact_ids": [
+        "no_chest_pain",
+        "no_shortness_of_breath"
+      ]
+    },
+    {
+      "label": "Constant nasal discharge",
+      "fact_ids": [
+        "constant_nasal_streaming"
+      ]
+    }
+  ]
 }

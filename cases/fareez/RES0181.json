@@ -23,14 +23,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "My sore throat started three days ago.",
-      "source_quote": "I've had a sore throat for the past three days."
+      "source_quote": "I've had a sore throat for the past three days.",
+      "importance": "key",
+      "key_reason": "Onset of sore throat is essential to establish the presenting complaint and timeline for strep throat."
     },
     {
       "id": "sore_throat_duration",
       "category": "presenting complaint",
       "clinical": "Duration of sore throat symptoms.",
       "lay": "It's been the same.",
-      "source_quote": "Neither, it's been the same."
+      "source_quote": "Neither, it's been the same.",
+      "importance": "key",
+      "key_reason": "Duration helps distinguish acute bacterial pharyngitis (like strep) from chronic or viral causes."
     },
     {
       "id": "sore_throat_pain_swallow_solids",
@@ -51,7 +55,9 @@
       "category": "presenting complaint",
       "clinical": "Measurement of fever.",
       "lay": "It was 38.8.",
-      "source_quote": "It was 38.8."
+      "source_quote": "It was 38.8.",
+      "importance": "key",
+      "key_reason": "Fever is a key feature of strep throat and helps differentiate it from milder viral pharyngitis."
     },
     {
       "id": "no_voice_changes",
@@ -107,7 +113,9 @@
       "category": "negatives",
       "clinical": "No cough present.",
       "lay": "No cough.",
-      "source_quote": "No cough."
+      "source_quote": "No cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough is a classic Centor criterion that helps distinguish strep throat from viral pharyngitis."
     },
     {
       "id": "no_shortness_of_breath",
@@ -338,14 +346,18 @@
       "category": "presenting complaint",
       "clinical": "Swelling of the tonsils noted by the patient.",
       "lay": "I feel like inside the back of my throat, my tonsils feel a little bit swollen.",
-      "source_quote": "I feel like inside the back of my throat, my tonsils feel a little bit swollen."
+      "source_quote": "I feel like inside the back of my throat, my tonsils feel a little bit swollen.",
+      "importance": "key",
+      "key_reason": "Tonsillar swelling is a hallmark of strep pharyngitis and supports the diagnosis."
     },
     {
       "id": "tonsils_redness",
       "category": "presenting complaint",
       "clinical": "Redness in the back of the mouth noted by the patient.",
       "lay": "Yeah, it looks pretty red and angry.",
-      "source_quote": "Yeah, it looks pretty red and angry."
+      "source_quote": "Yeah, it looks pretty red and angry.",
+      "importance": "key",
+      "key_reason": "Tonsillar redness is a key sign of bacterial pharyngitis, including strep throat."
     },
     {
       "id": "ice_concern",
@@ -383,5 +395,39 @@
     "gender": "female",
     "age": 49,
     "occupation": "construction worker"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat onset and duration",
+      "fact_ids": [
+        "sore_throat_onset",
+        "sore_throat_duration"
+      ]
+    },
+    {
+      "label": "Fever present",
+      "fact_ids": [
+        "fever_measurement"
+      ]
+    },
+    {
+      "label": "No cough",
+      "fact_ids": [
+        "no_cough"
+      ]
+    },
+    {
+      "label": "Tonsil swelling and redness",
+      "fact_ids": [
+        "tonsils_swelling",
+        "tonsils_redness"
+      ]
+    }
+  ]
 }

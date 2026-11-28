@@ -27,7 +27,7 @@ os.environ["VIP_TRACE_PATH"] = str(Path(tempfile.gettempdir()) / "vip-test-trace
 from vip.cases import list_cases, list_personas, validate_case
 from vip.config import ROOT, get_settings
 from feedback import coverage
-from feedback.checklist import LLM_ITEMS
+from feedback.checklist import ITEMS as CHECKLIST_ITEMS
 from vip.jargon import find_jargon
 from vip.patient import MockBrain, PatientSession
 from vip import server as vip_server
@@ -117,18 +117,10 @@ class FakeOpenAI(BaseHTTPRequestHandler):
                 {"id": "smoking", "details": [  # invented quote: must not count
                     {"detail": "smokes a pack a day", "said": True, "evidence": "I smoke forty a day"}]},
                 {"id": "not_a_fact", "details": [{"detail": "x", "said": True, "evidence": "x"}]}]},
-            "history_feedback": {
-                "history": {k: "Not asked" for k in [
-                    "presenting_complaint", "history_of_presenting_complaint", "past_medical_history", "medication",
-                    "allergies", "family_history", "social_history", "ideas_concerns_expectations"]},
-                "likely_diagnoses_from_history": ["Pericarditis"], "strengths": ["Good opening"],
-                "improvements": ["Ask about family history"],
-                "communication": {"open_questions": "ok", "empathy": "ok", "jargon_used": [], "structure": "ok"},
-                "overall": "Solid start."},
-            "communication_checklist": {  # feedback/checklist.py: every LLM-judged item, citing turn 1
-                "items": {item_id: {"rating": "done", "evidence_turns": [1], "comment": "ok"}
-                          for item_id, *_ in LLM_ITEMS},
-                "emotion_moments": [{"turn": 2, "handled": False, "cues": ["left side"], "comment": "missed"}]},
+            "history_feedback": {"strengths": ["Good opening"], "improvements": ["Ask about family history"]},
+            "communication_checklist": {  # feedback/checklist.py: every point "yes", citing turn 1
+                "items": {item_id: {"evidence_turns": [1], "rating": "yes", "comment": "ok"}
+                          for item_id, *_ in CHECKLIST_ITEMS}},
             "replay_judgement": {"turns": [], "summary": "fine"},
         }[name]
         usage = {"prompt_tokens": 1000, "completion_tokens": 50}
@@ -433,7 +425,7 @@ class ServerTests(unittest.TestCase):
             done_steps = [e["step"] for e in events if e["type"] == "step_done"]
             self.assertEqual({"facts", "feedback", "communication"}, set(done_steps))
             self.assertEqual("done", events[-1]["type"])
-            self.assertEqual(22, len(events[-1]["communication"]["checklist"]))
+            self.assertEqual(12, len(events[-1]["communication"]["checklist"]))
             self.assertIsNone(events[-1]["feedback_note"])
             # both 0.6 s calls at once: well under the 1.2 s they would take one after the other
             self.assertLess(took, 1.1, f"end took {took:.2f}s: the checklist did not run in parallel")
@@ -461,7 +453,9 @@ class ServerTests(unittest.TestCase):
             self.assertEqual({"stt", "llm", "tts", "total"}, set(t["timings_ms"]))
             self.assertGreater(t["turn_cost_usd"], 0)
             _, end = post(base, "/api/end", {"session_id": s["session_id"]})
-            self.assertEqual("Solid start.", end["feedback"]["overall"])
+            self.assertEqual(["Good opening"], end["feedback"]["strengths"])
+            self.assertNotIn("overall", end["feedback"])  # no written summary any more
+            self.assertEqual(["doctor", "patient"], [t["role"] for t in end["conversation"]])  # transcript download
             # evidence-checked scoring: quotes verified, invented evidence thrown out, partial = half credit
             self.assertEqual("evidence", end["coverage_method"])
             cats = {c["category"]: c for c in end["coverage"]["categories"]}
@@ -476,13 +470,14 @@ class ServerTests(unittest.TestCase):
             self.assertIsNone(end["feedback_note"])  # nothing failed
             comm = end["communication"]
             items = {c["id"]: c for c in comm["checklist"]}
-            self.assertEqual(22, len(items))
-            self.assertEqual("done", items["greets_patient"]["rating"])  # cites turn 1, a student turn
+            self.assertEqual(12, len(items))
+            self.assertEqual("yes", items["greets_introduces"]["rating"])  # cites turn 1, a student turn
             self.assertEqual(("student", "patient"), (comm["turns"][0]["speaker"], comm["turns"][1]["speaker"]))
             self.assertIsNotNone(comm["turns"][0]["t_start"])  # vip/patient.py now timestamps every entry
-            # the fake marks turn 2 as a missed cue, but the student never spoke after it: dropped
-            self.assertEqual({"handled": 0, "raised": 0}, comm["cues"])
-            self.assertEqual("n_a", items["responds_to_cues"]["rating"])
+            # a "throughout" point answered "yes" but citing turn 1 keeps "yes" and cites nothing
+            self.assertEqual(("yes", []), (items["respectful"]["rating"], items["respectful"]["evidence_turns"]))
+            self.assertEqual(12, comm["total"]["applicable"])
+            self.assertNotIn("emotion_moments", comm)
 
             chat = [json.loads(c["body"]) for c in FakeOpenAI.calls if c["path"].endswith("/chat/completions")]
             self.assertTrue(all(c["response_format"]["json_schema"]["strict"] for c in chat))
@@ -516,7 +511,7 @@ class ServerTests(unittest.TestCase):
             saved_path = Path(end["saved_to"])
             self.assertEqual(vip_server.RESULTS_DIR, saved_path.parent)
             saved_result = json.loads(saved_path.read_text(encoding="utf-8"))
-            self.assertEqual("Solid start.", saved_result["feedback"]["overall"])
+            self.assertEqual(["Good opening"], saved_result["feedback"]["strengths"])
             self.assertEqual("Thank you, goodbye.", saved_result["conversation"][-2]["text"])
             self.assertIn("coverage", saved_result)
         finally:

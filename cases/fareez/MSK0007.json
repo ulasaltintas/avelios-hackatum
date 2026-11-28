@@ -287,7 +287,9 @@
       "category": "social history",
       "clinical": "Patient performs repetitive tasks at work.",
       "lay": "I do repetitive tasks at work.",
-      "source_quote": "I do."
+      "source_quote": "I do.",
+      "importance": "key",
+      "key_reason": "Repetitive tasks, especially involving wrist flexion and pronation, are a key risk factor for developing medial epicondylitis."
     },
     {
       "id": "pain_after_work",
@@ -371,7 +373,9 @@
       "category": "presenting complaint",
       "clinical": "Pain felt when pressing on the medial part of the elbow.",
       "lay": "I do.",
-      "source_quote": "I do."
+      "source_quote": "I do.",
+      "importance": "key",
+      "key_reason": "Pain localized to the medial elbow is the hallmark of medial epicondylitis and essential for diagnosis."
     },
     {
       "id": "pain_with_pronation",
@@ -385,7 +389,9 @@
       "category": "presenting complaint",
       "clinical": "Pain reported with resisted wrist flexion.",
       "lay": "Wrist flexion yeah. That hurts too.",
-      "source_quote": "Wrist flexion yeah. That hurts too."
+      "source_quote": "Wrist flexion yeah. That hurts too.",
+      "importance": "key",
+      "key_reason": "Pain with resisted wrist flexion is a classic finding in medial epicondylitis and helps distinguish it from other elbow pathologies."
     },
     {
       "id": "pain_with_passive_wrist_extension",
@@ -423,5 +429,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Elbow pain and tenderness",
+      "fact_ids": [
+        "pain_on_medial_elbow",
+        "pain_with_wrist_flexion"
+      ]
+    },
+    {
+      "label": "Repetitive work tasks",
+      "fact_ids": [
+        "repetitive_tasks"
+      ]
+    }
+  ]
 }

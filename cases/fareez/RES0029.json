@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Pain located on the left side of the chest.",
       "lay": "It's like the whole pretty much the left side of my chest.",
-      "source_quote": "I would say it's like the whole pretty much the left side of my chest."
+      "source_quote": "I would say it's like the whole pretty much the left side of my chest.",
+      "importance": "key",
+      "key_reason": "Pain localized to the left side of the chest helps focus the assessment on possible rib, lung, or cardiac injury from trauma."
     },
     {
       "id": "chest_pain_onset",
@@ -37,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Pain triggered by falling off a bicycle.",
       "lay": "I was riding my bicycle and just fell off.",
-      "source_quote": "I actually was riding my bicycle and just fell off on, kind of just slipped."
+      "source_quote": "I actually was riding my bicycle and just fell off on, kind of just slipped.",
+      "importance": "key",
+      "key_reason": "The pain was triggered by a fall from a bicycle, which is a clear traumatic event and essential for diagnosing chest trauma."
     },
     {
       "id": "chest_pain_character",
@@ -51,21 +55,27 @@
       "category": "presenting complaint",
       "clinical": "Pain severity has increased over the last two hours.",
       "lay": "I'd say over the last two hours it's been getting worse.",
-      "source_quote": "I'd say over the last two hours it's been getting worse."
+      "source_quote": "I'd say over the last two hours it's been getting worse.",
+      "importance": "key",
+      "key_reason": "Increasing pain severity over two hours may indicate evolving or worsening injury, such as developing pneumothorax or internal bleeding."
     },
     {
       "id": "chest_pain_breathing",
       "category": "presenting complaint",
       "clinical": "Pain worsens with deep breaths.",
       "lay": "If I try to take a deep breath it just really hurts.",
-      "source_quote": "If I try to take a deep breath it just really hurts."
+      "source_quote": "If I try to take a deep breath it just really hurts.",
+      "importance": "key",
+      "key_reason": "Pain that worsens with deep breaths suggests pleuritic involvement, such as rib fracture or pneumothorax, distinguishing trauma-related pain from other causes."
     },
     {
       "id": "shortness_of_breath",
       "category": "presenting complaint",
       "clinical": "Patient feels like they can't catch their breath.",
       "lay": "I feel like I can't catch my breath.",
-      "source_quote": "I feel like I can't catch my breath."
+      "source_quote": "I feel like I can't catch my breath.",
+      "importance": "key",
+      "key_reason": "Shortness of breath after chest trauma is a red flag for serious complications like pneumothorax or pulmonary contusion."
     },
     {
       "id": "no_previous_chest_pain",
@@ -272,5 +282,28 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chest pain: left side, post-fall, worsening",
+      "fact_ids": [
+        "chest_pain_location",
+        "chest_pain_trigger",
+        "chest_pain_severity"
+      ]
+    },
+    {
+      "label": "Breathing: pain on deep breath, SOB",
+      "fact_ids": [
+        "chest_pain_breathing",
+        "shortness_of_breath"
+      ]
+    }
+  ]
 }

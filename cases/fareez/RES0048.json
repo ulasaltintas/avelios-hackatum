@@ -28,7 +28,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started approximately 10 days ago.",
       "lay": "I think it started probably like around 10 days ago.",
-      "source_quote": "P: The cough, I think it started uh probably like around 10 days ago."
+      "source_quote": "P: The cough, I think it started uh probably like around 10 days ago.",
+      "importance": "key",
+      "key_reason": "The onset of cough 10 days ago is essential to establish the timeline and acute nature of the illness."
     },
     {
       "id": "cough_duration",
@@ -42,7 +44,9 @@
       "category": "presenting complaint",
       "clinical": "Cough is dry and getting harsher.",
       "lay": "It's more just like, I'm not bringing anything up, it's more like a dry cough.",
-      "source_quote": "P: Um, yeah I would say it's getting a little bit harsh. It's more just like, I'm not bringing anything up, it's more like a dry cough."
+      "source_quote": "P: Um, yeah I would say it's getting a little bit harsh. It's more just like, I'm not bringing anything up, it's more like a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry, worsening cough helps characterize the respiratory symptoms typical of many viral illnesses."
     },
     {
       "id": "cough_severity",
@@ -56,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath started approximately 3 days ago.",
       "lay": "That just started in the last uh I think 3 days.",
-      "source_quote": "P: That just started in the last uh I think 3 days."
+      "source_quote": "P: That just started in the last uh I think 3 days.",
+      "importance": "key",
+      "key_reason": "The development of shortness of breath 3 days ago is a key symptom that may indicate progression or severity of the illness."
     },
     {
       "id": "shortness_of_breath_severity",
@@ -70,7 +76,9 @@
       "category": "presenting complaint",
       "clinical": "Bowel changes started approximately 3 days ago.",
       "lay": "I think it also started in like, I would say, for the last three days I've been getting uh diarrhea.",
-      "source_quote": "P: Yes, I think it also started in like, I would say, for the last three days I've been getting uh diarrhea."
+      "source_quote": "P: Yes, I think it also started in like, I would say, for the last three days I've been getting uh diarrhea.",
+      "importance": "key",
+      "key_reason": "The onset of bowel changes 3 days ago is important as it suggests a systemic or gastrointestinal component, which can occur in viral illnesses."
     },
     {
       "id": "bowel_changes_frequency",
@@ -84,7 +92,9 @@
       "category": "presenting complaint",
       "clinical": "Stool is mostly liquid with little solid content.",
       "lay": "It's mostly liquid.",
-      "source_quote": "P: Like a little bit, but it's mostly liquidy."
+      "source_quote": "P: Like a little bit, but it's mostly liquidy.",
+      "importance": "key",
+      "key_reason": "Liquid, frequent stools are a defining feature of the gastrointestinal symptoms and help distinguish viral gastroenteritis from other causes."
     },
     {
       "id": "no_hemoptysis",
@@ -175,7 +185,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of diabetes.",
       "lay": "I do have diabetes.",
-      "source_quote": "P: Uh, so I do have diabetes and high blood pressure."
+      "source_quote": "P: Uh, so I do have diabetes and high blood pressure.",
+      "importance": "key",
+      "key_reason": "A history of diabetes is a significant risk factor for complications from viral illnesses and may influence management decisions."
     },
     {
       "id": "hypertension",
@@ -302,5 +314,39 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, harsher, 10 days duration",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Shortness of breath: 3 days onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Bowel changes: liquid stool, 3 days",
+      "fact_ids": [
+        "bowel_changes_onset",
+        "bowel_changes_character"
+      ]
+    },
+    {
+      "label": "Past medical history: diabetes",
+      "fact_ids": [
+        "diabetes"
+      ]
+    }
+  ]
 }

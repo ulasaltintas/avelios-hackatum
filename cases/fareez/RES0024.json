@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Anosmia lasting for two days.",
       "lay": "I can't smell anything.",
-      "source_quote": "I can't smell anything."
+      "source_quote": "I can't smell anything.",
+      "importance": "key",
+      "key_reason": "Sudden onset anosmia is a hallmark symptom of COVID-19 and is essential for diagnosis."
     },
     {
       "id": "loss_of_taste_duration",
       "category": "presenting complaint",
       "clinical": "Ageusia lasting for two days.",
       "lay": "I can't taste any of my food.",
-      "source_quote": "I can't taste any of my food."
+      "source_quote": "I can't taste any of my food.",
+      "importance": "key",
+      "key_reason": "Acute loss of taste is a key presenting feature of COVID-19 and helps distinguish it from other causes of anosmia."
     },
     {
       "id": "no_cough",
@@ -42,7 +46,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a red flag for severe COVID-19 or other serious respiratory conditions and must be specifically excluded."
     },
     {
       "id": "no_sputum",
@@ -389,5 +395,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Loss of smell and taste for 2 days",
+      "fact_ids": [
+        "loss_of_smell_duration",
+        "loss_of_taste_duration"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    }
+  ]
 }

@@ -24,21 +24,27 @@
       "category": "presenting complaint",
       "clinical": "Onset of nausea.",
       "lay": "I started to get really nauseous around three or four days ago.",
-      "source_quote": "Yeah, so uh, like around three or four days ago I started, uh to get really nauseous..."
+      "source_quote": "Yeah, so uh, like around three or four days ago I started, uh to get really nauseous...",
+      "importance": "key",
+      "key_reason": "Onset of nausea is a key presenting symptom in gastroenteritis and helps define the timeline of illness."
     },
     {
       "id": "vomiting_onset",
       "category": "presenting complaint",
       "clinical": "Onset of vomiting.",
       "lay": "The vomiting started maybe two days ago.",
-      "source_quote": "...maybe the vomiting was more like 2 days ago it started..."
+      "source_quote": "...maybe the vomiting was more like 2 days ago it started...",
+      "importance": "key",
+      "key_reason": "Onset of vomiting is a core feature of gastroenteritis and helps distinguish it from other causes of gastrointestinal upset."
     },
     {
       "id": "diarrhea_onset",
       "category": "presenting complaint",
       "clinical": "Onset of diarrhea.",
       "lay": "Diarrhea started just yesterday.",
-      "source_quote": "...and then diarrhea kind of the last day."
+      "source_quote": "...and then diarrhea kind of the last day.",
+      "importance": "key",
+      "key_reason": "Onset of diarrhea is essential for diagnosing gastroenteritis and differentiating it from non-diarrheal illnesses."
     },
     {
       "id": "nausea_duration",
@@ -101,7 +107,9 @@
       "category": "social history",
       "clinical": "Recent travel history.",
       "lay": "I just got back from a trip in the US for work.",
-      "source_quote": "I just got back from a trip in the US was there for work."
+      "source_quote": "I just got back from a trip in the US was there for work.",
+      "importance": "key",
+      "key_reason": "Recent travel is a decisive risk factor for infectious gastroenteritis, especially from exposure to contaminated food or water."
     },
     {
       "id": "travel_method",
@@ -129,7 +137,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of fever.",
       "lay": "I started to feel hot this morning.",
-      "source_quote": "I've I started to feel hot this morning."
+      "source_quote": "I've I started to feel hot this morning.",
+      "importance": "key",
+      "key_reason": "Fever is a common feature in infectious gastroenteritis and helps distinguish it from non-infectious causes of gastrointestinal symptoms."
     },
     {
       "id": "no_chills",
@@ -305,5 +315,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Gastrointestinal symptoms onset",
+      "fact_ids": [
+        "nausea_onset",
+        "vomiting_onset",
+        "diarrhea_onset"
+      ]
+    },
+    {
+      "label": "Fever present",
+      "fact_ids": [
+        "fever_present"
+      ]
+    },
+    {
+      "label": "Recent travel history",
+      "fact_ids": [
+        "recent_travel"
+      ]
+    }
+  ]
 }

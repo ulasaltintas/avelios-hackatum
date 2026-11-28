@@ -25,7 +25,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started within the last day.",
       "lay": "My cough started within the last day.",
-      "source_quote": "I've had this cough that started within the last day."
+      "source_quote": "I've had this cough that started within the last day.",
+      "importance": "key",
+      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
     },
     {
       "id": "cough_character",
@@ -39,7 +41,9 @@
       "category": "presenting complaint",
       "clinical": "Sputum is yellowish-green.",
       "lay": "The sputum is kind of yellowish green.",
-      "source_quote": "It's kind of, uh, like, yellowish green, type color."
+      "source_quote": "It's kind of, uh, like, yellowish green, type color.",
+      "importance": "key",
+      "key_reason": "Yellowish-green sputum suggests a bacterial infection, which is characteristic of pneumonia and helps differentiate it from viral or non-infectious causes."
     },
     {
       "id": "sputum_taste",
@@ -53,7 +57,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath started within the last twelve hours.",
       "lay": "I've been particularly short of breath as well.",
-      "source_quote": "I've also been particularly short of breath as well."
+      "source_quote": "I've also been particularly short of breath as well.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a cardinal symptom of pneumonia and indicates respiratory compromise."
     },
     {
       "id": "shortness_of_breath_triggers",
@@ -228,7 +234,9 @@
       "category": "social history",
       "clinical": "Patient smokes half a pack of cigarettes per day.",
       "lay": "Yeah, I smoke, uhm, a half a pack of cigarettes per day.",
-      "source_quote": "Yeah, I smoke, uhm, a half a pack of cigarettes per day."
+      "source_quote": "Yeah, I smoke, uhm, a half a pack of cigarettes per day.",
+      "importance": "key",
+      "key_reason": "Smoking is a major risk factor for pneumonia due to impaired mucociliary clearance and increased susceptibility to respiratory infections."
     },
     {
       "id": "no_marijuana_use",
@@ -315,5 +323,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sputum",
+      "fact_ids": [
+        "cough_onset",
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "Shortness of breath onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Smoking history",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

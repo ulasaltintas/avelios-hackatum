@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of chest pain over the last two weeks.",
       "lay": "This chest pain has just been coming on for the last couple of weeks now.",
-      "source_quote": "Yeah, so this chest pain has just been coming on for the last couple of weeks now."
+      "source_quote": "Yeah, so this chest pain has just been coming on for the last couple of weeks now.",
+      "importance": "key",
+      "key_reason": "The onset of chest pain over the last two weeks is essential to establish the acuity and timeline of the presenting complaint."
     },
     {
       "id": "chest_pain_location",
@@ -42,14 +44,18 @@
       "category": "presenting complaint",
       "clinical": "Character of chest pain is sharp.",
       "lay": "It feels pretty sharp.",
-      "source_quote": "It feels pretty sharp."
+      "source_quote": "It feels pretty sharp.",
+      "importance": "key",
+      "key_reason": "The sharp character of the pain helps differentiate between cardiac and non-cardiac causes."
     },
     {
       "id": "chest_pain_duration",
       "category": "presenting complaint",
       "clinical": "Duration of chest pain episodes lasts 20-30 minutes.",
       "lay": "It might last for 20-30 minutes at a time and then it goes away.",
-      "source_quote": "I would say I it might last for um 20-30 minutes at a time and then it goes away."
+      "source_quote": "I would say I it might last for um 20-30 minutes at a time and then it goes away.",
+      "importance": "key",
+      "key_reason": "Episodes lasting 20-30 minutes are important for distinguishing between angina, musculoskeletal, and other causes."
     },
     {
       "id": "chest_pain_frequency",
@@ -105,7 +111,9 @@
       "category": "negatives",
       "clinical": "No difficulty breathing during chest pain episodes.",
       "lay": "No, I haven't.",
-      "source_quote": "No, I haven't."
+      "source_quote": "No, I haven't.",
+      "importance": "key",
+      "key_reason": "Absence of dyspnea is a key negative red flag, helping to rule out more serious acute cardiopulmonary causes."
     },
     {
       "id": "no_fever",
@@ -147,14 +155,18 @@
       "category": "family history",
       "clinical": "Father had a heart attack at age 60.",
       "lay": "My father had a heart attack when he was 60 just last year.",
-      "source_quote": "Yeah, my father had a heart attack when he was 60 just last year."
+      "source_quote": "Yeah, my father had a heart attack when he was 60 just last year.",
+      "importance": "key",
+      "key_reason": "A family history of heart attack is a significant risk factor for cardiac causes of chest pain."
     },
     {
       "id": "smoking",
       "category": "social history",
       "clinical": "Patient smokes half a pack to a pack of cigarettes per day.",
       "lay": "Yeah, I smoke about half a pack to a pack per day.",
-      "source_quote": "Yeah, I smoke about half a pack to a pack per day."
+      "source_quote": "Yeah, I smoke about half a pack to a pack per day.",
+      "importance": "key",
+      "key_reason": "Current smoking is a major modifiable risk factor for cardiovascular disease and must be elicited."
     },
     {
       "id": "alcohol_consumption",
@@ -214,5 +226,34 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chest pain features",
+      "fact_ids": [
+        "chest_pain_onset",
+        "chest_pain_character",
+        "chest_pain_duration"
+      ]
+    },
+    {
+      "label": "Breathing symptoms absent",
+      "fact_ids": [
+        "no_difficulty_breathing"
+      ]
+    },
+    {
+      "label": "Cardiac risk factors",
+      "fact_ids": [
+        "family_history_heart_problems",
+        "smoking"
+      ]
+    }
+  ]
 }

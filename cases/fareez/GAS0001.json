@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of nausea for approximately 9 days.",
       "lay": "It's been over a week. Maybe not quite two weeks, but like around then. Yeah, maybe like 9 days.",
-      "source_quote": "It's been over a week. Maybe not quite two weeks, but like around then. Yeah, maybe like 9 days."
+      "source_quote": "It's been over a week. Maybe not quite two weeks, but like around then. Yeah, maybe like 9 days.",
+      "importance": "key",
+      "key_reason": "The duration of nausea (9 days) is essential to characterize the main complaint and distinguish between acute and chronic causes."
     },
     {
       "id": "nausea_character",
       "category": "presenting complaint",
       "clinical": "Nausea is persistent but worsens with certain smells and in the morning.",
       "lay": "I think it's like worse when I am smelling something really bad, and it's worse in the morning. But I feel like it's always kind of there.",
-      "source_quote": "Oh, I think it's like worse when I am smelling something really bad, and it's worse in the morning. But I feel like it's always kind of there."
+      "source_quote": "Oh, I think it's like worse when I am smelling something really bad, and it's worse in the morning. But I feel like it's always kind of there.",
+      "importance": "key",
+      "key_reason": "The persistent nature of nausea, worsened by smells and in the morning, is a key feature that may suggest pregnancy or other systemic causes."
     },
     {
       "id": "vomiting_frequency",
       "category": "presenting complaint",
       "clinical": "Vomiting occurs once or twice on many days.",
       "lay": "Yeah, like a lot of days I'll throw up like once or twice.",
-      "source_quote": "Uh, yeah, like um, yeah, like a lot of days I'll throw up like once or twice."
+      "source_quote": "Uh, yeah, like um, yeah, like a lot of days I'll throw up like once or twice.",
+      "importance": "key",
+      "key_reason": "The frequency of vomiting (once or twice on many days) helps assess severity and potential complications such as dehydration."
     },
     {
       "id": "urinary_frequency",
@@ -77,7 +83,9 @@
       "category": "past medical history",
       "clinical": "Last menstrual period was approximately six weeks ago.",
       "lay": "Oh well, let me think. Um, like six weeks ago.",
-      "source_quote": "Oh well, let me think. Um, like six weeks ago."
+      "source_quote": "Oh well, let me think. Um, like six weeks ago.",
+      "importance": "key",
+      "key_reason": "A last menstrual period six weeks ago is highly relevant for considering early pregnancy as a cause of nausea and vomiting in a woman of reproductive age."
     },
     {
       "id": "period_irregularity",
@@ -254,5 +262,27 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nausea and vomiting details",
+      "fact_ids": [
+        "nausea_duration",
+        "nausea_character",
+        "vomiting_frequency"
+      ]
+    },
+    {
+      "label": "Menstrual history",
+      "fact_ids": [
+        "last_period"
+      ]
+    }
+  ]
 }

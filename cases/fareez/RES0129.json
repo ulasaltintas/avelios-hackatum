@@ -26,21 +26,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is 2-3 days.",
       "lay": "He's had this cough that's been going on for a few days now.",
-      "source_quote": "he's had this cough that's been going on for a few days now"
+      "source_quote": "he's had this cough that's been going on for a few days now",
+      "importance": "key",
+      "key_reason": "The duration of cough (2-3 days) is essential to establish the acute onset typical of viral URTI and to monitor for progression or complications."
     },
     {
       "id": "runny_nose_duration",
       "category": "presenting complaint",
       "clinical": "Duration of runny nose is 2-3 days.",
       "lay": "The runny nose started about 2-3 days ago.",
-      "source_quote": "runny nose started about yeah 2-3 days ago"
+      "source_quote": "runny nose started about yeah 2-3 days ago",
+      "importance": "key",
+      "key_reason": "The duration of runny nose (2-3 days) helps confirm the acute nature of the illness and supports a viral etiology."
     },
     {
       "id": "runny_nose_character",
       "category": "presenting complaint",
       "clinical": "Clear and watery nasal discharge.",
       "lay": "Pretty clear and watery.",
-      "source_quote": "Pretty clear and watery"
+      "source_quote": "Pretty clear and watery",
+      "importance": "key",
+      "key_reason": "Clear and watery nasal discharge is characteristic of viral infections and helps distinguish from bacterial causes, which often present with purulent discharge."
     },
     {
       "id": "cough_character",
@@ -61,14 +67,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of ear tugging is 2 days.",
       "lay": "I've noticed that he's been just tugging at his ear more as well.",
-      "source_quote": "I've noticed that he's been just tugging at his ear more as well."
+      "source_quote": "I've noticed that he's been just tugging at his ear more as well.",
+      "importance": "key",
+      "key_reason": "Ear tugging for 2 days is a key symptom suggesting possible ear infection (otitis media), a common complication of viral URTI in this age group."
     },
     {
       "id": "irritability",
       "category": "presenting complaint",
       "clinical": "Increased irritability noted.",
       "lay": "He's been a bit more irritable and not eating as much.",
-      "source_quote": "he's been a bit more irritable and not eating as much"
+      "source_quote": "he's been a bit more irritable and not eating as much",
+      "importance": "key",
+      "key_reason": "Increased irritability in a young child can indicate pain or more serious illness, such as ear infection or systemic involvement, and must be specifically elicited."
     },
     {
       "id": "ear_discharge",
@@ -291,5 +301,38 @@
     "gender": "male",
     "age": 33,
     "occupation": "software developer"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and runny nose duration",
+      "fact_ids": [
+        "cough_duration",
+        "runny_nose_duration"
+      ]
+    },
+    {
+      "label": "Nasal discharge character",
+      "fact_ids": [
+        "runny_nose_character"
+      ]
+    },
+    {
+      "label": "Ear tugging duration",
+      "fact_ids": [
+        "ear_tugging_duration"
+      ]
+    },
+    {
+      "label": "Increased irritability",
+      "fact_ids": [
+        "irritability"
+      ]
+    }
+  ]
 }

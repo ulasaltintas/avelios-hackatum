@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of sneezing symptoms.",
       "lay": "He's been sneezing all the time.",
-      "source_quote": "He's just been feeling awful. He just has this runny nose and he's been sneezing all the time."
+      "source_quote": "He's just been feeling awful. He just has this runny nose and he's been sneezing all the time.",
+      "importance": "key",
+      "key_reason": "Duration of sneezing is a cardinal symptom and helps distinguish allergic rhinitis from acute infections."
     },
     {
       "id": "runny_nose_duration",
@@ -38,7 +40,9 @@
       "category": "presenting complaint",
       "clinical": "Character of nasal discharge.",
       "lay": "It's just clear.",
-      "source_quote": "It's just clear like."
+      "source_quote": "It's just clear like.",
+      "importance": "key",
+      "key_reason": "The character of nasal discharge (typically clear and watery in allergic rhinitis) helps differentiate it from purulent discharge seen in infections."
     },
     {
       "id": "sneezing_onset",
@@ -213,7 +217,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of itching in the nose.",
       "lay": "Just his nose is itchy too.",
-      "source_quote": "Um just his uh, just his nose and I think his like, I think his mouth is itchy too."
+      "source_quote": "Um just his uh, just his nose and I think his like, I think his mouth is itchy too.",
+      "importance": "key",
+      "key_reason": "Nasal itching is highly suggestive of allergic rhinitis and not typical of viral or bacterial rhinitis."
     },
     {
       "id": "contact_with_sick_people",
@@ -276,7 +282,9 @@
       "category": "past medical history",
       "clinical": "History of eczema.",
       "lay": "Oh he's, he's had eczema. He had it.",
-      "source_quote": "Oh he's, he's had eczema. He had it."
+      "source_quote": "Oh he's, he's had eczema. He had it.",
+      "importance": "key",
+      "key_reason": "A history of eczema is a strong risk factor for atopy and supports the diagnosis of allergic rhinitis."
     },
     {
       "id": "eczema_fluctuation",
@@ -311,7 +319,9 @@
       "category": "presenting complaint",
       "clinical": "Impairment of sleep due to symptoms.",
       "lay": "It does affect his sleep sometimes he doesn't like um, just the itching really bothers him.",
-      "source_quote": "Uh it does affect his sleep sometimes he doesn't like um, just the itching really bothers him."
+      "source_quote": "Uh it does affect his sleep sometimes he doesn't like um, just the itching really bothers him.",
+      "importance": "key",
+      "key_reason": "Sleep impairment indicates severity and impact on quality of life, which is important for diagnosis and management."
     },
     {
       "id": "immunizations_up_to_date",
@@ -325,7 +335,9 @@
       "category": "family history",
       "clinical": "Family history of asthma.",
       "lay": "I have asthma.",
-      "source_quote": "Uh I have asthma."
+      "source_quote": "Uh I have asthma.",
+      "importance": "key",
+      "key_reason": "A family history of asthma increases the likelihood of atopic conditions such as allergic rhinitis."
     },
     {
       "id": "asthma_control",
@@ -420,5 +432,34 @@
     "gender": "female",
     "age": 42,
     "occupation": "pharmacist"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal and sneezing symptoms",
+      "fact_ids": [
+        "sneezing_duration",
+        "runny_nose_character",
+        "itching_nose"
+      ]
+    },
+    {
+      "label": "Sleep affected by symptoms",
+      "fact_ids": [
+        "sleep_impairment"
+      ]
+    },
+    {
+      "label": "Personal and family atopy history",
+      "fact_ids": [
+        "eczema_history",
+        "family_asthma_history"
+      ]
+    }
+  ]
 }

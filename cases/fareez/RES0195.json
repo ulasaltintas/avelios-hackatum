@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "It started a couple months ago.",
-      "source_quote": "Ah it started a couple months ago like 2, 3 months ago."
+      "source_quote": "Ah it started a couple months ago like 2, 3 months ago.",
+      "importance": "key",
+      "key_reason": "Onset of shortness of breath is a cardinal presenting symptom in sarcoidosis and is essential to establish the timeline and acuity of the disease."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -37,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of eye irritation.",
       "lay": "That started a month ago as well.",
-      "source_quote": "That started a month ago as well."
+      "source_quote": "That started a month ago as well.",
+      "importance": "key",
+      "key_reason": "Onset of eye irritation is crucial because ocular involvement (e.g., uveitis) is a classic and potentially vision-threatening manifestation of sarcoidosis."
     },
     {
       "id": "eye_irritation_symptoms",
@@ -51,7 +55,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of rash.",
       "lay": "The rashes started like a month back.",
-      "source_quote": "The rashes started like a month back, but it looks worse now."
+      "source_quote": "The rashes started like a month back, but it looks worse now.",
+      "importance": "key",
+      "key_reason": "Onset of rash is important as sarcoidosis often presents with erythema nodosum or other skin lesions, which are key to diagnosis."
     },
     {
       "id": "rash_location",
@@ -205,7 +211,9 @@
       "category": "presenting complaint",
       "clinical": "Weight loss reported.",
       "lay": "I have had some weight loss over the past um six months. I've lost about 15 pounds.",
-      "source_quote": "Now that you mention it, I have had some weight loss over the past um six months. I've lost about 15 pounds."
+      "source_quote": "Now that you mention it, I have had some weight loss over the past um six months. I've lost about 15 pounds.",
+      "importance": "key",
+      "key_reason": "Unintentional weight loss is a systemic symptom that supports a diagnosis of a multisystem disease like sarcoidosis and helps distinguish it from more benign causes of cough or rash."
     },
     {
       "id": "no_appetite_change",
@@ -364,5 +372,37 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shortness of breath onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Eye irritation onset",
+      "fact_ids": [
+        "eye_irritation_onset"
+      ]
+    },
+    {
+      "label": "Rash onset",
+      "fact_ids": [
+        "rash_onset"
+      ]
+    },
+    {
+      "label": "Weight loss reported",
+      "fact_ids": [
+        "weight_loss"
+      ]
+    }
+  ]
 }

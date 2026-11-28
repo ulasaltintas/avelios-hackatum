@@ -42,7 +42,9 @@
       "category": "presenting complaint",
       "clinical": "Wheezing episodes have been occurring for the past two years.",
       "lay": "She's had episodes like this for the past like 2 years.",
-      "source_quote": "Um she's had episodes like this for the past like 2 years."
+      "source_quote": "Um she's had episodes like this for the past like 2 years.",
+      "importance": "key",
+      "key_reason": "A two-year history of recurrent wheezing episodes is a classic feature of asthma and distinguishes it from acute respiratory illnesses."
     },
     {
       "id": "cough_character",
@@ -56,7 +58,9 @@
       "category": "presenting complaint",
       "clinical": "Symptoms come and go.",
       "lay": "Her symptoms I guess come and go.",
-      "source_quote": "Her symptoms I guess come and go."
+      "source_quote": "Her symptoms I guess come and go.",
+      "importance": "key",
+      "key_reason": "Intermittent symptoms that come and go are typical of asthma and help differentiate it from persistent infections or structural lung disease."
     },
     {
       "id": "school_absence_duration",
@@ -105,7 +109,9 @@
       "category": "negatives",
       "clinical": "No fevers or chills reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps rule out infectious causes of cough and wheeze, supporting a diagnosis of asthma."
     },
     {
       "id": "no_dizziness",
@@ -154,7 +160,9 @@
       "category": "past medical history",
       "clinical": "Possible environmental allergies, not officially tested.",
       "lay": "I think she might have some environmental allergies.",
-      "source_quote": "I think she might have some environmental allergies."
+      "source_quote": "I think she might have some environmental allergies.",
+      "importance": "key",
+      "key_reason": "A history of environmental allergies is a strong risk factor for asthma and supports the diagnosis."
     },
     {
       "id": "premature_birth",
@@ -288,5 +296,32 @@
     "gender": "female",
     "age": 31,
     "occupation": "mechanic"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Wheezing and symptom pattern",
+      "fact_ids": [
+        "wheezing_duration",
+        "symptoms_constant"
+      ]
+    },
+    {
+      "label": "No fever or chills",
+      "fact_ids": [
+        "no_fever"
+      ]
+    },
+    {
+      "label": "Possible environmental allergies",
+      "fact_ids": [
+        "environmental_allergies"
+      ]
+    }
+  ]
 }

@@ -42,7 +42,9 @@
       "category": "presenting complaint",
       "clinical": "Wheezing is present during exhalation.",
       "lay": "I'll hear a wheeze.",
-      "source_quote": "Yeah, I'll hear a wheeze."
+      "source_quote": "Yeah, I'll hear a wheeze.",
+      "importance": "key",
+      "key_reason": "Wheezing, especially on exhalation, is a cardinal symptom of asthma and distinguishes it from many other causes of chronic cough in children."
     },
     {
       "id": "shortness_of_breath",
@@ -56,14 +58,18 @@
       "category": "presenting complaint",
       "clinical": "Cough is triggered by physical activity.",
       "lay": "I noticed that after those times for sure.",
-      "source_quote": "Yeah, that definitely. I noticed that after those times for for sure."
+      "source_quote": "Yeah, that definitely. I noticed that after those times for for sure.",
+      "importance": "key",
+      "key_reason": "Cough triggered by physical activity is highly suggestive of asthma and helps differentiate it from infectious or structural causes."
     },
     {
       "id": "cough_time",
       "category": "presenting complaint",
       "clinical": "Cough occurs at night.",
       "lay": "He just gets it at night time.",
-      "source_quote": "he just get it at night time."
+      "source_quote": "he just get it at night time.",
+      "importance": "key",
+      "key_reason": "Nocturnal cough is characteristic of asthma and helps distinguish it from other causes of cough that do not worsen at night."
     },
     {
       "id": "cough_exposure",
@@ -147,7 +153,9 @@
       "category": "presenting complaint",
       "clinical": "Symptoms worsen in fall with itchy eyes and runny nose.",
       "lay": "I guess like in the in the fall or when the seasons change he does get like itchy eyes and like a runny nose.",
-      "source_quote": "I guess like in the in the fall or when the seasons change she does get like itchy eyes and like a runny nose."
+      "source_quote": "I guess like in the in the fall or when the seasons change she does get like itchy eyes and like a runny nose.",
+      "importance": "key",
+      "key_reason": "Worsening of symptoms in the fall with associated allergic symptoms (itchy eyes, runny nose) supports an atopic or asthma diagnosis over other causes."
     },
     {
       "id": "no_smoking_in_household",
@@ -175,7 +183,9 @@
       "category": "family history",
       "clinical": "Mother has a history of asthma.",
       "lay": "Um yeah, his mom has asthma.",
-      "source_quote": "Um yeah, his mom has a has asthma."
+      "source_quote": "Um yeah, his mom has a has asthma.",
+      "importance": "key",
+      "key_reason": "A family history of asthma is a strong risk factor for childhood asthma and increases the likelihood of this diagnosis."
     },
     {
       "id": "school_attendance_issues",
@@ -281,5 +291,38 @@
     "gender": "male",
     "age": 44,
     "occupation": "nurse"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Wheezing on exhalation",
+      "fact_ids": [
+        "wheezing"
+      ]
+    },
+    {
+      "label": "Cough: night and with activity",
+      "fact_ids": [
+        "cough_triggers",
+        "cough_time"
+      ]
+    },
+    {
+      "label": "Seasonal symptoms: worse in fall, allergic signs",
+      "fact_ids": [
+        "seasonal_symptoms"
+      ]
+    },
+    {
+      "label": "Family history of asthma",
+      "fact_ids": [
+        "family_asthma_history"
+      ]
+    }
+  ]
 }

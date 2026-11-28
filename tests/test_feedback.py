@@ -1,4 +1,4 @@
-"""Offline tests for the feedback/ package (communication checklist, history conversion, CLI script parser).
+"""Offline tests for the feedback/ package (12-point communication checklist, history conversion, CLI parser).
 
 Run from the repo root:  python -m unittest discover -s tests -v
 """
@@ -8,7 +8,7 @@ import io
 import unittest
 
 from feedback.__main__ import parse_script
-from feedback.checklist import ITEMS, LLM_ITEMS, evaluate_session, group_scores
+from feedback.checklist import GROUPS, ITEMS, evaluate_session, section_counts
 from feedback.history import to_turns
 
 # Student turns are 1, 3, 5; patient turns 2, 4, 6.
@@ -22,17 +22,22 @@ HISTORY = [
     {"role": "doctor", "text": "That sounds stressful. Tell me more about work.", "at": 15.0},
     {"role": "patient", "text": "I drive a van all day.", "emotion": "neutral", "revealed": ["job"], "at": 18.0},
 ]
-COVERAGE = {"categories": [{"category": "ideas, concerns, expectations",
-                            "found": [{"id": "concern"}], "partial": [], "missed": [{"id": "expectation"}]}]}
+IDS = [item[0] for item in ITEMS]
+
+
+def answer(**overrides):
+    """Every point "yes" citing student turn 1 (throughout points: "yes", nothing cited), then overrides."""
+    items = {item_id: {"rating": "yes", "evidence_turns": [1] if rule == "once" else [], "comment": "ok"}
+             for item_id, _, _, rule, _, _ in ITEMS}
+    items.update(overrides)
+    return items
 
 
 class FakeClient:
     """Stands in for vip.openai_api.OpenAIClient: returns a canned checklist answer."""
 
-    def __init__(self, items=None, moments=None):
-        self.answer = {"items": items or {i: {"rating": "done", "evidence_turns": [1], "comment": "ok"}
-                                          for i, *_ in LLM_ITEMS},
-                       "emotion_moments": moments or []}
+    def __init__(self, items=None):
+        self.answer = {"items": items or answer()}
         self.calls = []
 
     def chat_json(self, model, messages, name, schema, temperature=0.7, max_tokens=None):
@@ -55,120 +60,125 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual("embarrassed", turns[1]["patient_emotion"])
         self.assertIsNone(turns[0]["patient_emotion"])
         self.assertTrue(turns[3]["interrupted_by_student"])
-        self.assertEqual([], turns[1]["emotional_cue"])
+        self.assertNotIn("emotional_cue", turns[1])
 
     def test_old_history_without_timestamps(self):
         turns = to_turns([{"role": "doctor", "text": "Hi"}, {"role": "patient", "text": "Hello"}])
         self.assertEqual((None, None), (turns[0]["t_start"], turns[0]["t_end"]))
 
 
-class ScoreTests(unittest.TestCase):
-    def test_group_scores(self):
-        checklist = [{"group": "opening", "rating": r} for r in ("done", "partly", "not_done", "n_a")]
-        checklist += [{"group": "relationship", "rating": "n_a"}]
-        scores = group_scores(checklist)
-        self.assertEqual(3.0, scores["opening"])  # 1 + 4 * mean(1, 0.5, 0); n_a left out
-        self.assertIsNone(scores["relationship"])  # every item n_a
-        self.assertIsNone(scores["structure_closing"])  # no items at all
+class StructureTests(unittest.TestCase):
+    def test_twelve_points_in_five_sections(self):
+        self.assertEqual(12, len(ITEMS))
+        self.assertEqual(set(GROUPS), {item[1] for item in ITEMS})
+        self.assertEqual({"plain_language", "respectful"}, {i for i, _, _, rule, _, _ in ITEMS if rule == "throughout"})
+        self.assertEqual({"clarifies"}, {i for i, *_, na in ITEMS if na})
 
-    def test_22_items_and_llm_items(self):
-        self.assertEqual(22, len(ITEMS))
-        self.assertEqual({"explores_ideas_concerns", "responds_to_cues"},
-                         {i for i, _, method, _ in ITEMS if method == "code"})
+    def test_section_counts_leave_out_n_a(self):
+        checklist = [{"group": "gathering", "rating": r} for r in ("yes", "no", "n_a")]
+        counts = section_counts(checklist)
+        self.assertEqual({"yes": 1, "applicable": 2}, counts["gathering"])
+        self.assertEqual({"yes": 0, "applicable": 0}, counts["closing"])
 
-    def test_results_carry_labels_for_the_screen(self):
-        result = evaluate_session(None, None, HISTORY, COVERAGE, fixed=True)
+    def test_results_carry_labels_and_totals(self):
+        result = evaluate_session(None, None, HISTORY, fixed=True)
         self.assertTrue(all(c["label"] for c in result["checklist"]))
-        self.assertEqual("Opening", result["group_labels"]["opening"])
+        self.assertEqual("Initiating the session", result["group_labels"]["initiating"])
+        self.assertEqual(sum(s["applicable"] for s in result["sections"].values()), result["total"]["applicable"])
+        self.assertNotIn("emotion_moments", result)
+        self.assertNotIn("cues", result)
 
 
 class ChecklistTests(unittest.TestCase):
-    def test_one_strict_call_without_persona_text(self):
+    def test_one_strict_call_without_emotions(self):
         client = FakeClient()
-        result = evaluate_session(client, "gpt-4o-mini", HISTORY, COVERAGE)
+        result = evaluate_session(client, "gpt-4o-mini", HISTORY)
         self.assertEqual(1, len(client.calls))
         call = client.calls[0]
         self.assertEqual("communication_checklist", call["name"])
-        self.assertEqual(sorted(i for i, *_ in LLM_ITEMS), sorted(call["schema"]["properties"]["items"]["required"]))
+        self.assertEqual(sorted(IDS), sorted(call["schema"]["properties"]["items"]["required"]))
+        self.assertNotIn("emotion_moments", call["schema"]["properties"])
         prompt = call["messages"][1]["content"]
         self.assertIn("[2] PATIENT: It's probably nothing", prompt)
-        self.assertIn("(emotion: embarrassed)", prompt)
-        self.assertIn("dyspnoea, nocturnal", prompt)  # the jargon hits are passed on
+        self.assertNotIn("emotion", prompt)  # no emotion tags in the transcript
+        self.assertIn("[THROUGHOUT]", call["messages"][0]["content"])
         self.assertGreater(result["cost_usd"], 0)
         self.assertNotIn("fixed", result)
 
-    def test_evidence_must_be_a_student_turn(self):
-        items = {i: {"rating": "done", "evidence_turns": [1], "comment": "ok"} for i, *_ in LLM_ITEMS}
-        items["greets_patient"] = {"rating": "done", "evidence_turns": [], "comment": "hi"}
-        items["signposting"] = {"rating": "partly", "evidence_turns": [2, 99], "comment": "x"}  # patient / unknown
-        items["facilitates"] = {"rating": "not_done", "evidence_turns": [3], "comment": "x"}
-        items["establishes_dates"] = {"rating": "done", "evidence_turns": [5, 5, 2], "comment": "x"}
-        result = by_id(evaluate_session(FakeClient(items), "m", HISTORY, COVERAGE))
-        self.assertEqual("not_done", result["greets_patient"]["rating"])
-        self.assertIn("Not counted: no example", result["greets_patient"]["comment"])
-        self.assertEqual("not_done", result["signposting"]["rating"])
-        self.assertEqual([], result["facilitates"]["evidence_turns"])  # not_done keeps no evidence
-        self.assertEqual([5], result["establishes_dates"]["evidence_turns"])  # deduplicated, patient turn dropped
+    def test_once_yes_needs_a_student_turn(self):
+        items = answer(greets_introduces={"rating": "yes", "evidence_turns": [], "comment": "hi"},
+                       timeline={"rating": "yes", "evidence_turns": [2, 99], "comment": "x"},  # patient / unknown
+                       empathy={"rating": "yes", "evidence_turns": [5, 5, 2], "comment": "x"},
+                       summarises={"rating": "no", "evidence_turns": [3], "comment": "x"})
+        result = by_id(evaluate_session(FakeClient(items), "m", HISTORY))
+        self.assertEqual("no", result["greets_introduces"]["rating"])
+        self.assertIn("Not counted: no example", result["greets_introduces"]["comment"])
+        self.assertEqual("no", result["timeline"]["rating"])
+        self.assertEqual([5], result["empathy"]["evidence_turns"])  # deduplicated, patient turn dropped
+        self.assertEqual([], result["summarises"]["evidence_turns"])  # a "no" on a once point cites nothing
 
-    def test_emotion_moments_are_checked(self):
-        moments = [
-            {"turn": 2, "handled": False, "cues": ["probably nothing", "invented words"], "comment": "a"},
-            {"turn": 2, "handled": True, "cues": [], "comment": "duplicate"},
-            {"turn": 4, "handled": True, "cues": ["can't afford to miss work"], "comment": "b"},
-            {"turn": 6, "handled": False, "cues": [], "comment": "neutral turn"},
-            {"turn": 3, "handled": False, "cues": [], "comment": "student turn"},
-        ]
-        result = evaluate_session(FakeClient(moments=moments), "m", HISTORY, COVERAGE)
-        kept = result["emotion_moments"]
-        self.assertEqual([2, 4], [m["turn"] for m in kept])
-        self.assertEqual("embarrassed", kept[0]["patient_emotion"])  # the patient's own tag
-        self.assertEqual(["probably nothing"], kept[0]["cues"])  # invented cue dropped
-        self.assertEqual(["probably nothing"], result["turns"][1]["emotional_cue"])  # written into the turn
-        self.assertEqual({"handled": 1, "raised": 2}, result["cues"])
-        cues = by_id(result)["responds_to_cues"]
-        self.assertEqual("partly", cues["rating"])  # 1 of 2 < 75 %
-        self.assertEqual([5], cues["evidence_turns"])  # the student turn after the handled moment
+    def test_a_real_quote_counts_as_evidence(self):
+        items = answer(empathy={"rating": "yes", "evidence_turns": [], "comment": "You said, 'That sounds stressful.'"},
+                       timeline={"rating": "yes", "evidence_turns": [], "comment": "You said, 'When did it all start?'"})
+        result = by_id(evaluate_session(FakeClient(items), "m", HISTORY))
+        self.assertEqual(("yes", [5]), (result["empathy"]["rating"], result["empathy"]["evidence_turns"]))
+        self.assertEqual("no", result["timeline"]["rating"])  # invented quote: not in any student turn
 
-    def test_moment_on_the_last_patient_turn_is_dropped(self):
-        history = HISTORY[:4]  # ends on the worried patient turn: the student never got to answer it
-        result = evaluate_session(FakeClient(moments=[{"turn": 4, "handled": False, "cues": [], "comment": ""}]),
-                                  "m", history, COVERAGE)
-        self.assertEqual([], result["emotion_moments"])
+    def test_throughout_no_needs_a_student_turn(self):
+        items = answer(respectful={"rating": "no", "evidence_turns": [], "comment": "judging"})
+        self.assertEqual("yes", by_id(evaluate_session(FakeClient(items), "m", HISTORY))["respectful"]["rating"])
+        items = answer(respectful={"rating": "no", "evidence_turns": [3], "comment": "judging"})
+        item = by_id(evaluate_session(FakeClient(items), "m", HISTORY))["respectful"]
+        self.assertEqual(("no", [3]), (item["rating"], item["evidence_turns"]))
 
-    def test_code_judged_items(self):
-        result = by_id(evaluate_session(FakeClient(), "m", HISTORY, COVERAGE))
-        self.assertEqual("partly", result["understandable_language"]["rating"])  # jargon caps "done"
-        self.assertIn("dyspnoea, nocturnal", result["understandable_language"]["comment"])
-        self.assertEqual("partly", result["explores_ideas_concerns"]["rating"])  # 1 of 2 ICE facts found
-        self.assertEqual("done", result["listens_attentively"]["rating"])  # 1 cut-off is below the cap
-        self.assertEqual("n_a", result["responds_to_cues"]["rating"])  # no moments returned
+    def test_n_a_only_where_allowed(self):
+        items = answer(clarifies={"rating": "n_a", "evidence_turns": [], "comment": ""},
+                       empathy={"rating": "n_a", "evidence_turns": [], "comment": ""},
+                       respectful={"rating": "n_a", "evidence_turns": [], "comment": ""})
+        result = by_id(evaluate_session(FakeClient(items), "m", HISTORY))
+        self.assertEqual("no", result["empathy"]["rating"])  # once point: n/a isn't allowed -> no
+        self.assertEqual("yes", result["respectful"]["rating"])  # throughout point: n/a -> no exception -> yes
 
-    def test_many_interruptions_cap_listening(self):
-        history = []
-        for n in range(3):
-            history += [{"role": "doctor", "text": f"Question {n}?"},
-                        {"role": "patient", "text": "Well —", "emotion": "neutral", "interrupted": True}]
-        history.append({"role": "doctor", "text": "Okay."})
-        item = by_id(evaluate_session(FakeClient(), "m", history))["listens_attentively"]
-        self.assertEqual("partly", item["rating"])
-        self.assertIn("cut the patient off 3 times", item["comment"])
+    def test_no_vague_answer_is_a_green_pass(self):
+        history = [{"role": "doctor", "text": "What brings you in?"},
+                   {"role": "patient", "text": "My chest hurts when I climb stairs.", "emotion": "neutral"},
+                   {"role": "doctor", "text": "Since when?"}]
+        items = answer(clarifies={"rating": "n_a", "evidence_turns": [], "comment": ""})
+        item = by_id(evaluate_session(FakeClient(items), "m", history))["clarifies"]
+        self.assertEqual("yes", item["rating"])  # didn't come up: a pass, shown green
+        self.assertIn("never gave a vague answer", item["comment"])
 
-    def test_ice_item_without_ice_facts(self):
-        self.assertEqual("n_a", by_id(evaluate_session(FakeClient(), "m", HISTORY, None))["explores_ideas_concerns"]["rating"])
+    def test_a_missed_vague_answer_is_not_a_free_pass(self):
+        # turn 2: "It's probably nothing, my chest is a bit tight." -- the model wrongly says "never came up"
+        items = answer(clarifies={"rating": "n_a", "evidence_turns": [], "comment": ""})
+        item = by_id(evaluate_session(FakeClient(items), "m", HISTORY))["clarifies"]
+        self.assertEqual("no", item["rating"])
+        self.assertIn("turn 2: 'a bit'", item["comment"])
+
+    def test_jargon_list_overrules_the_model(self):
+        result = evaluate_session(FakeClient(), "m", HISTORY)
+        item = by_id(result)["plain_language"]
+        self.assertEqual(("no", [3]), (item["rating"], item["evidence_turns"]))
+        self.assertIn("dyspnoea, nocturnal", item["comment"])
+        self.assertEqual(["dyspnoea", "nocturnal"], result["jargon_used"])
+
+    def test_counts(self):
+        result = evaluate_session(FakeClient(), "m", HISTORY)  # everything yes except plain language
+        self.assertEqual({"yes": 11, "applicable": 12}, result["total"])
+        self.assertEqual({"yes": 3, "applicable": 4}, result["sections"]["gathering"])
 
     def test_fixed_needs_no_client(self):
-        result = evaluate_session(None, None, HISTORY, COVERAGE, fixed=True)
+        result = evaluate_session(None, None, HISTORY, fixed=True)
         self.assertTrue(result["fixed"])
         self.assertEqual(0.0, result["cost_usd"])
-        self.assertEqual("partly", by_id(result)["greets_patient"]["rating"])
-        self.assertEqual([2, 4], [m["turn"] for m in result["emotion_moments"]])  # emotional turns, not handled
-        self.assertEqual("not_done", by_id(result)["responds_to_cues"]["rating"])
+        self.assertEqual("yes", by_id(result)["greets_introduces"]["rating"])
 
     def test_no_student_turns_makes_no_call(self):
         client = FakeClient()
         result = evaluate_session(client, "m", [{"role": "patient", "text": "Hello?", "emotion": "anxious"}])
         self.assertEqual([], client.calls)
-        self.assertTrue(all(c["rating"] == "n_a" for c in result["checklist"] if c["method"] != "code"))
+        self.assertTrue(all(c["rating"] == "n_a" for c in result["checklist"]))
+        self.assertEqual(0, result["total"]["applicable"])
 
 
 class ScriptTests(unittest.TestCase):
@@ -183,3 +193,34 @@ class ScriptTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class KeyPointTests(unittest.TestCase):
+    CASE = {"facts": [
+        {"id": "onset", "category": "presenting complaint", "clinical": "Pain started last night.", "importance": "key"},
+        {"id": "deep_breath", "category": "presenting complaint", "clinical": "Worse on a deep breath.", "importance": "key"},
+        {"id": "breathless", "category": "presenting complaint", "clinical": "Short of breath.", "importance": "key"},
+        {"id": "father_mi", "category": "family history", "clinical": "Father had a heart attack.", "importance": "key"},
+        {"id": "job", "category": "social history", "clinical": "Works as a teacher."},
+    ], "key_points": [
+        {"label": "Breathing: pain on deep breath, short of breath", "fact_ids": ["deep_breath", "breathless"]},
+        {"label": "Onset of the pain", "fact_ids": ["onset"]},
+    ]}
+
+    def test_points_group_facts_and_take_their_status(self):
+        from feedback import coverage
+        points = {p["label"]: p for p in coverage(self.CASE, ["onset", "deep_breath"])["key_points"]}
+        self.assertEqual("partial", points["Breathing: pain on deep breath, short of breath"]["status"])
+        self.assertEqual(["Short of breath."], points["Breathing: pain on deep breath, short of breath"]["missing"])
+        breathing = points["Breathing: pain on deep breath, short of breath"]
+        self.assertEqual((1, 2), (breathing["found"], breathing["total"]))
+        self.assertEqual(["covered", "not_covered"], [f["status"] for f in breathing["facts"]])
+        self.assertEqual("covered", points["Onset of the pain"]["status"])
+        # a key fact that no saved point mentions becomes its own point; non-key facts never do
+        self.assertEqual("not_covered", points["Father had a heart attack."]["status"])
+        self.assertEqual(3, len(points))
+
+    def test_without_saved_points_each_key_fact_is_a_point(self):
+        from feedback import coverage
+        case = {"facts": self.CASE["facts"]}
+        self.assertEqual(4, len(coverage(case, [])["key_points"]))

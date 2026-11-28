@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "The sore throat started like 2 days ago.",
-      "source_quote": "So the store throat started like 2 days ago."
+      "source_quote": "So the store throat started like 2 days ago.",
+      "importance": "key",
+      "key_reason": "The onset of sore throat is a key presenting symptom for the common cold and helps define the timeline and acuity."
     },
     {
       "id": "nasal_congestion_onset",
       "category": "presenting complaint",
       "clinical": "Onset of nasal congestion symptoms.",
       "lay": "I've been having nasal congestion over these last couple of days.",
-      "source_quote": "I've been having, uhh, like, nasal congestion and I've been sneezing a lot, over these last couple of days."
+      "source_quote": "I've been having, uhh, like, nasal congestion and I've been sneezing a lot, over these last couple of days.",
+      "importance": "key",
+      "key_reason": "Nasal congestion is a cardinal symptom of the common cold and its onset helps characterize the illness."
     },
     {
       "id": "sneezing",
@@ -56,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of runny nose symptoms.",
       "lay": "There's been a little bit of a like watery discharge, my nose has been running.",
-      "source_quote": "Yeah, there's been a little bit of a like watery discharge, my nose has been running."
+      "source_quote": "Yeah, there's been a little bit of a like watery discharge, my nose has been running.",
+      "importance": "key",
+      "key_reason": "Runny nose is a typical feature of the common cold and helps distinguish it from other causes of sore throat."
     },
     {
       "id": "facial_pressure",
@@ -91,7 +97,9 @@
       "category": "negatives",
       "clinical": "Absence of fever symptoms.",
       "lay": "No, I don't think so.",
-      "source_quote": "Uh, no, I don't think so."
+      "source_quote": "Uh, no, I don't think so.",
+      "importance": "key",
+      "key_reason": "The absence of fever helps distinguish the common cold from more serious infections like influenza or streptococcal pharyngitis."
     },
     {
       "id": "no_cough",
@@ -319,5 +327,37 @@
     "gender": "male",
     "age": 47,
     "occupation": "accountant"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat onset",
+      "fact_ids": [
+        "sore_throat_onset"
+      ]
+    },
+    {
+      "label": "Nasal congestion onset",
+      "fact_ids": [
+        "nasal_congestion_onset"
+      ]
+    },
+    {
+      "label": "Runny nose present",
+      "fact_ids": [
+        "runny_nose"
+      ]
+    },
+    {
+      "label": "No fever",
+      "fact_ids": [
+        "no_fever"
+      ]
+    }
+  ]
 }

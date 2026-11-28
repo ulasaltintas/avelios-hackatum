@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of muscle pain.",
       "lay": "The muscle pain started first.",
-      "source_quote": "I think the muscle pain started first."
+      "source_quote": "I think the muscle pain started first.",
+      "importance": "key",
+      "key_reason": "Onset of muscle pain is a key presenting symptom in viral infections such as influenza and helps define the timeline of illness."
     },
     {
       "id": "muscle_pain_duration",
@@ -37,7 +39,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of cough.",
       "lay": "The cough started three days ago.",
-      "source_quote": "Cough started three days ago."
+      "source_quote": "Cough started three days ago.",
+      "importance": "key",
+      "key_reason": "Onset of cough is essential to establish the acute nature of the illness and is a core symptom in many viral respiratory infections."
     },
     {
       "id": "cough_duration",
@@ -51,14 +55,18 @@
       "category": "presenting complaint",
       "clinical": "Feeling chilly, possible fever.",
       "lay": "I've been feeling chilly over the last few days.",
-      "source_quote": "I have been feeling chilly over the last few days."
+      "source_quote": "I have been feeling chilly over the last few days.",
+      "importance": "key",
+      "key_reason": "Feeling chilly or having fever is a cardinal symptom of viral infections and helps distinguish them from non-infective causes of muscle pain and cough."
     },
     {
       "id": "dry_cough",
       "category": "presenting complaint",
       "clinical": "Character of cough.",
       "lay": "It's a dry cough.",
-      "source_quote": "It's a dry cough."
+      "source_quote": "It's a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry cough is more typical of viral infections than bacterial or allergic causes, helping to narrow the differential diagnosis."
     },
     {
       "id": "muscle_pain_location",
@@ -270,5 +278,32 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Muscle pain onset",
+      "fact_ids": [
+        "muscle_pain_onset"
+      ]
+    },
+    {
+      "label": "Cough onset and character",
+      "fact_ids": [
+        "cough_onset",
+        "dry_cough"
+      ]
+    },
+    {
+      "label": "Feeling chilly or feverish",
+      "fact_ids": [
+        "feeling_chilly"
+      ]
+    }
+  ]
 }

@@ -23,21 +23,27 @@
       "category": "presenting complaint",
       "clinical": "Acute onset of dyspnea.",
       "lay": "I woke up this morning and I was just feeling suddenly feeling very short of breath.",
-      "source_quote": "I woke up this morning and I was just feeling suddenly feeling very short of breath."
+      "source_quote": "I woke up this morning and I was just feeling suddenly feeling very short of breath.",
+      "importance": "key",
+      "key_reason": "Acute onset of dyspnea is a key presenting symptom that helps define the current illness and its severity."
     },
     {
       "id": "cough_onset",
       "category": "presenting complaint",
       "clinical": "Acute onset of cough.",
       "lay": "I have a cough that started this morning.",
-      "source_quote": "Yeah."
+      "source_quote": "Yeah.",
+      "importance": "key",
+      "key_reason": "Acute onset of cough is central to the diagnosis of acute bronchitis and helps distinguish it from chronic respiratory conditions."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Dry cough.",
       "lay": "It's a dry cough.",
-      "source_quote": "Um it's a dry cough."
+      "source_quote": "Um it's a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry cough is characteristic of early acute bronchitis and helps differentiate it from pneumonia (which often has a productive cough) or other causes."
     },
     {
       "id": "fever_present",
@@ -227,5 +233,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Acute shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Acute dry cough",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    }
+  ]
 }

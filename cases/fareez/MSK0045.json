@@ -35,7 +35,9 @@
       "category": "presenting complaint",
       "clinical": "Aching and stiff pain at rest.",
       "lay": "At rest, it seems to be achy and stiff.",
-      "source_quote": "So at rest it seems to be like achy and stiff,"
+      "source_quote": "So at rest it seems to be like achy and stiff,",
+      "importance": "key",
+      "key_reason": "Aching and stiffness at rest are classic features of adhesive capsulitis and help distinguish it from other causes of shoulder pain."
     },
     {
       "id": "shoulder_pain_character_movement",
@@ -98,7 +100,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of diabetes.",
       "lay": "I have diabetes, but that's about it.",
-      "source_quote": "Uh, I have um, I have diabetes, but that's about it."
+      "source_quote": "Uh, I have um, I have diabetes, but that's about it.",
+      "importance": "key",
+      "key_reason": "Diabetes is a well-established risk factor for adhesive capsulitis and must be elicited in the history."
     },
     {
       "id": "medication_metformin",
@@ -182,7 +186,9 @@
       "category": "presenting complaint",
       "clinical": "Pain occurs with passive movement of the shoulder.",
       "lay": "It's, oh, it still hurts, any any moving of the shoulder hurts.",
-      "source_quote": "It's, oh, it still hurts, any any moving of the shoulder hurts."
+      "source_quote": "It's, oh, it still hurts, any any moving of the shoulder hurts.",
+      "importance": "key",
+      "key_reason": "Pain with passive movement is a hallmark of adhesive capsulitis and helps differentiate it from other shoulder pathologies such as rotator cuff injuries."
     },
     {
       "id": "modified_work_duties",
@@ -237,5 +243,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shoulder pain and stiffness",
+      "fact_ids": [
+        "shoulder_pain_character_rest",
+        "pain_with_passive_movement"
+      ]
+    },
+    {
+      "label": "History of diabetes",
+      "fact_ids": [
+        "diabetes"
+      ]
+    }
+  ]
 }

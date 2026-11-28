@@ -41,14 +41,18 @@
       "category": "presenting complaint",
       "clinical": "Difficulty extending the 4th and 5th fingers.",
       "lay": "I've been having trouble just kind of extending those two fingers.",
-      "source_quote": "I've been having trouble just kind of extending those two fingers."
+      "source_quote": "I've been having trouble just kind of extending those two fingers.",
+      "importance": "key",
+      "key_reason": "Progressive inability to extend the 4th and 5th fingers is the hallmark functional deficit in Dupuytren's contracture."
     },
     {
       "id": "nodules_on_fingers",
       "category": "presenting complaint",
       "clinical": "Presence of nodules at the bases of the 4th and 5th fingers.",
       "lay": "I kind of see like this little bump at the base of those two fingers.",
-      "source_quote": "I kind of see like this little bump at the base of those two fingers."
+      "source_quote": "I kind of see like this little bump at the base of those two fingers.",
+      "importance": "key",
+      "key_reason": "Palpable nodules at the base of the affected fingers are a classic and distinguishing feature of Dupuytren's contracture, not seen in most other causes of finger contracture."
     },
     {
       "id": "catching_when_extending",
@@ -272,7 +276,9 @@
       "category": "social history",
       "clinical": "Smokes approximately one pack of cigarettes per day for the last 10 years.",
       "lay": "Yeah, I smoke probably a pack a day for the last. I don't know like 10 years.",
-      "source_quote": "Yeah, I smoke probably a pack a day for the last. I don't know like 10 years."
+      "source_quote": "Yeah, I smoke probably a pack a day for the last. I don't know like 10 years.",
+      "importance": "key",
+      "key_reason": "Smoking is a well-established risk factor for Dupuytren's contracture and should be specifically elicited."
     },
     {
       "id": "marijuana_use",
@@ -378,5 +384,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Finger movement and nodules",
+      "fact_ids": [
+        "difficulty_extending_fingers",
+        "nodules_on_fingers"
+      ]
+    },
+    {
+      "label": "Smoking history",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

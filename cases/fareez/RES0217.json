@@ -24,14 +24,18 @@
       "category": "presenting complaint",
       "clinical": "Patient removed a tick from behind the left knee.",
       "lay": "I removed a tick from behind my left knee.",
-      "source_quote": "Yes I did, it was uh it was behind my left uh knee kind of in like the joint behind where it bends."
+      "source_quote": "Yes I did, it was uh it was behind my left uh knee kind of in like the joint behind where it bends.",
+      "importance": "key",
+      "key_reason": "A recent tick bite is the essential exposure for Lyme disease and must be established."
     },
     {
       "id": "tick_redness",
       "category": "presenting complaint",
       "clinical": "Area behind the knee is red and tender.",
       "lay": "It's still kind of red and tender there.",
-      "source_quote": "it's still kind of red and tender there."
+      "source_quote": "it's still kind of red and tender there.",
+      "importance": "key",
+      "key_reason": "Redness and tenderness at the bite site are key early features of Lyme disease and help distinguish it from asymptomatic bites."
     },
     {
       "id": "tick_soreness",
@@ -45,7 +49,9 @@
       "category": "presenting complaint",
       "clinical": "Patient was hiking prior to noticing the tick.",
       "lay": "I was hiking on Friday.",
-      "source_quote": "I was hiking on Friday."
+      "source_quote": "I was hiking on Friday.",
+      "importance": "key",
+      "key_reason": "Recent hiking in an endemic area is a decisive risk factor for tick exposure and Lyme disease."
     },
     {
       "id": "tick_previous_treatment",
@@ -210,5 +216,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Tick exposure and removal",
+      "fact_ids": [
+        "tick_removal",
+        "tick_hiking"
+      ]
+    },
+    {
+      "label": "Redness and tenderness behind knee",
+      "fact_ids": [
+        "tick_redness"
+      ]
+    }
+  ]
 }

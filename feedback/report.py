@@ -4,7 +4,7 @@ from __future__ import annotations
 from .checklist import GROUPS
 from .history import to_turns
 
-MARK = {"done": "✓", "partly": "~", "not_done": "✗", "n_a": "-"}
+MARK = {"yes": "✓", "no": "✗", "n_a": "-"}
 
 
 def _seconds(value) -> str:
@@ -26,8 +26,6 @@ def print_report(record: dict) -> None:
         print(f"[{t['turn']:>2}] {_seconds(t['t_start'])}  {who}{f' ({mood})' if mood else ''}: {t['text']}{cut}")
         if t["facts_revealed"]:
             print(f"{'':13}+ facts: {', '.join(t['facts_revealed'])}")
-        if t["emotional_cue"]:
-            print(f"{'':13}~ cues:  {' | '.join(t['emotional_cue'])}")
 
     cov = record.get("coverage")
     if cov:
@@ -41,27 +39,21 @@ def print_report(record: dict) -> None:
             missed = f"   missed: {', '.join(f['id'] for f in cat['missed'])}" if cat["missed"] else ""
             print(f"  {cat['category']:<31} {len(cat['found'])}/{n}{partial}{missed}")
 
-    if comm:
-        print("\nCommunication" + ("  (FIXED placeholder, no LLM)" if comm.get("fixed") else ""))
+    if comm.get("total"):  # older results (1-5 scores) have no "total" and are skipped here
+        total = comm["total"]
+        print(f"\nCommunication (Calgary-Cambridge): {total['yes']} of {total['applicable']} points"
+              + ("  (FIXED placeholder, no LLM)" if comm.get("fixed") else ""))
         for group, label in GROUPS.items():
-            score = comm["scores"].get(group)
-            print(f"  {label:<24} {f'{score}/5' if score is not None else 'n/a'}")
+            s = comm["sections"][group]
+            print(f"  {label:<27} {s['yes']}/{s['applicable']}")
             for item in (c for c in comm["checklist"] if c["group"] == group):
                 turns_cited = f" [turn {', '.join(map(str, item['evidence_turns']))}]" if item["evidence_turns"] else ""
-                print(f"    {MARK[item['rating']]} {item['id']:<26}{turns_cited} {item['comment']}")
-        cues = comm.get("cues", {})
-        if cues.get("raised"):
-            print(f"\nEmotional cues handled: {cues['handled']}/{cues['raised']}")
-            for m in comm["emotion_moments"]:
-                said = f' "{" | ".join(m["cues"])}"' if m["cues"] else ""
-                print(f"  turn {m['turn']:>2} {m['patient_emotion']:<12} "
-                      f"{'handled' if m['handled'] else 'MISSED ':<8}{said} {m['comment']}")
+                print(f"    {MARK[item['rating']]} {item['label']:<44}{turns_cited} {item['comment']}")
         if comm.get("jargon_used"):
             print(f"\nJargon you used: {', '.join(comm['jargon_used'])}")
 
     fb = record.get("feedback")
     if fb:
-        print(f"\nTeacher's feedback\n  {fb.get('overall', '')}")
         for title, key in (("What went well", "strengths"), ("What to improve", "improvements")):
             if fb.get(key):
                 print(f"\n{title}")

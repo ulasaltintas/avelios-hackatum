@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of sore throat symptoms.",
       "lay": "The sore throat started three to four days ago.",
-      "source_quote": "you mentioned the sore throat started three to four days ago"
+      "source_quote": "you mentioned the sore throat started three to four days ago",
+      "importance": "key",
+      "key_reason": "Sore throat is the primary presenting symptom and is essential for diagnosing strep throat."
     },
     {
       "id": "chills_onset",
@@ -56,14 +58,18 @@
       "category": "presenting complaint",
       "clinical": "Difficulty swallowing solid foods.",
       "lay": "He can't tolerate solid foods at all.",
-      "source_quote": "he can't tolerate like solid foods at all"
+      "source_quote": "he can't tolerate like solid foods at all",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing is a key symptom of strep throat due to pharyngeal inflammation."
     },
     {
       "id": "no_stuffy_nose",
       "category": "negatives",
       "clinical": "Absence of nasal congestion.",
       "lay": "He hasn't had a stuffy nose.",
-      "source_quote": "No, not really, no."
+      "source_quote": "No, not really, no.",
+      "importance": "key",
+      "key_reason": "Absence of nasal congestion supports a bacterial etiology like strep rather than a viral upper respiratory infection."
     },
     {
       "id": "no_runny_nose",
@@ -112,14 +118,18 @@
       "category": "presenting complaint",
       "clinical": "Lumps felt in the neck area.",
       "lay": "I think there might be a few lumps near his neck.",
-      "source_quote": "I think there might be like a few lumps near his neck"
+      "source_quote": "I think there might be like a few lumps near his neck",
+      "importance": "key",
+      "key_reason": "Neck lumps suggest cervical lymphadenopathy, a classic feature of strep throat."
     },
     {
       "id": "no_cough",
       "category": "negatives",
       "clinical": "Absence of cough.",
       "lay": "He hasn't been coughing at all.",
-      "source_quote": "No, hasn't been coughing at all"
+      "source_quote": "No, hasn't been coughing at all",
+      "importance": "key",
+      "key_reason": "Absence of cough helps distinguish strep throat from viral pharyngitis, which often presents with cough."
     },
     {
       "id": "no_shortness_of_breath",
@@ -373,5 +383,33 @@
     "gender": "female",
     "age": 36,
     "occupation": "hairdresser"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat and swallowing difficulty",
+      "fact_ids": [
+        "sore_throat_onset",
+        "difficulty_swallowing"
+      ]
+    },
+    {
+      "label": "Neck lumps present",
+      "fact_ids": [
+        "neck_lumps"
+      ]
+    },
+    {
+      "label": "No cough or nasal congestion",
+      "fact_ids": [
+        "no_stuffy_nose",
+        "no_cough"
+      ]
+    }
+  ]
 }

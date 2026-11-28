@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of fever is two days.",
       "lay": "He's had a fever for the last two days.",
-      "source_quote": "These symptoms have been going on now for the last two days."
+      "source_quote": "These symptoms have been going on now for the last two days.",
+      "importance": "key",
+      "key_reason": "Fever for two days is a key presenting symptom and helps define the acute nature of the illness."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Duration of cough is two days.",
       "lay": "The cough started two days ago.",
-      "source_quote": "I think the cough and runny nose started 1st."
+      "source_quote": "I think the cough and runny nose started 1st.",
+      "importance": "key",
+      "key_reason": "Cough for two days is a main complaint and helps establish the timeline and acute onset typical of viral infections."
     },
     {
       "id": "runny_nose_duration",
       "category": "presenting complaint",
       "clinical": "Duration of runny nose is two days.",
       "lay": "The runny nose started two days ago.",
-      "source_quote": "I think the cough and runny nose started 1st."
+      "source_quote": "I think the cough and runny nose started 1st.",
+      "importance": "key",
+      "key_reason": "Runny nose for two days is a main complaint and supports an upper respiratory viral etiology."
     },
     {
       "id": "fever_onset",
@@ -63,7 +69,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath.",
       "lay": "His breathing has been good.",
-      "source_quote": "No, his breathing has been been good."
+      "source_quote": "No, his breathing has been been good.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is crucial to rule out more serious lower respiratory tract involvement or respiratory distress."
     },
     {
       "id": "no_wheezing",
@@ -84,7 +92,9 @@
       "category": "presenting complaint",
       "clinical": "Measured fever was 38.8 degrees Celsius.",
       "lay": "I measured it, it was 38 point 8.",
-      "source_quote": "I did. Yeah it was 38 point, ah point 8."
+      "source_quote": "I did. Yeah it was 38 point, ah point 8.",
+      "importance": "key",
+      "key_reason": "Measured fever of 38.8°C confirms the presence of fever and helps assess severity."
     },
     {
       "id": "clear_runny_nose",
@@ -333,5 +343,33 @@
     "gender": "female",
     "age": 23,
     "occupation": "bus driver"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever details",
+      "fact_ids": [
+        "fever_duration",
+        "fever_measurement"
+      ]
+    },
+    {
+      "label": "Cough and runny nose duration",
+      "fact_ids": [
+        "cough_duration",
+        "runny_nose_duration"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    }
+  ]
 }

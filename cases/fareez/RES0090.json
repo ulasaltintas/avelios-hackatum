@@ -35,14 +35,18 @@
       "category": "presenting complaint",
       "clinical": "Coughing up blood.",
       "lay": "I'm coughing up blood so that's made me a little bit worried.",
-      "source_quote": "I'm coughing up blood so that's made me a little bit worried."
+      "source_quote": "I'm coughing up blood so that's made me a little bit worried.",
+      "importance": "key",
+      "key_reason": "Hemoptysis (coughing up blood) is a classic but not universal feature of tuberculosis and helps distinguish it from most other causes of chronic cough."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Duration of cough.",
       "lay": "It's not getting any better, and it's not stopping.",
-      "source_quote": "but it's not getting any better, and it's not stopping."
+      "source_quote": "but it's not getting any better, and it's not stopping.",
+      "importance": "key",
+      "key_reason": "A chronic cough (typically >2-3 weeks) is a hallmark of pulmonary tuberculosis and distinguishes it from acute respiratory infections."
     },
     {
       "id": "sputum_color",
@@ -56,7 +60,9 @@
       "category": "social history",
       "clinical": "Recent immigration history.",
       "lay": "I recently immigrated to Canada from India.",
-      "source_quote": "I recently immigrated to Canada from India."
+      "source_quote": "I recently immigrated to Canada from India.",
+      "importance": "key",
+      "key_reason": "Recent immigration from a TB-endemic area is a major risk factor for tuberculosis and is crucial for assessing the likelihood of this diagnosis."
     },
     {
       "id": "family_size",
@@ -105,7 +111,9 @@
       "category": "presenting complaint",
       "clinical": "Significant weight loss.",
       "lay": "I think I've lost about ten pounds in the past month.",
-      "source_quote": "I think I've lost about ten pounds in the past month."
+      "source_quote": "I think I've lost about ten pounds in the past month.",
+      "importance": "key",
+      "key_reason": "Unintentional weight loss is a key constitutional symptom of tuberculosis and supports the diagnosis over other respiratory illnesses."
     },
     {
       "id": "current_weight",
@@ -119,7 +127,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of night sweats.",
       "lay": "I've been having night sweats.",
-      "source_quote": "I've been having night sweats."
+      "source_quote": "I've been having night sweats.",
+      "importance": "key",
+      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help differentiate it from other causes of chronic cough."
     },
     {
       "id": "fatigue",
@@ -347,5 +357,33 @@
       "medication",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and blood",
+      "fact_ids": [
+        "cough_blood",
+        "cough_duration"
+      ]
+    },
+    {
+      "label": "Systemic symptoms: weight loss, night sweats",
+      "fact_ids": [
+        "weight_loss",
+        "night_sweats"
+      ]
+    },
+    {
+      "label": "Recent immigration history",
+      "fact_ids": [
+        "immigration_history"
+      ]
+    }
+  ]
 }

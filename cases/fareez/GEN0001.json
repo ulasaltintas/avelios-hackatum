@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Symptoms suggestive of a urinary tract infection.",
       "lay": "I feel like a little bit of burning when I go to the bathroom and I have to go like a lot right now.",
-      "source_quote": "I feel like a little bit of burning when I go to the bathroom and I have to go like a lot right now."
+      "source_quote": "I feel like a little bit of burning when I go to the bathroom and I have to go like a lot right now.",
+      "importance": "key",
+      "key_reason": "Symptoms suggestive of a urinary tract infection are essential to establish the main complaint and guide the diagnosis."
     },
     {
       "id": "overactive_bladder_history",
@@ -70,14 +72,18 @@
       "category": "presenting complaint",
       "clinical": "Experiencing urinary urgency.",
       "lay": "I still have quite a bit of urgency to go.",
-      "source_quote": "Yeah."
+      "source_quote": "Yeah.",
+      "importance": "key",
+      "key_reason": "Urinary urgency is a key symptom that supports the diagnosis of a lower urinary tract infection."
     },
     {
       "id": "burning_urination_duration",
       "category": "presenting complaint",
       "clinical": "Burning sensation during urination for the past couple of days.",
       "lay": "For the past couple days, it's felt like that.",
-      "source_quote": "Exactly like for the past couple days, it's felt like that."
+      "source_quote": "Exactly like for the past couple days, it's felt like that.",
+      "importance": "key",
+      "key_reason": "Burning sensation during urination is a classic symptom of UTI and its duration helps assess acuity and severity."
     },
     {
       "id": "burning_urination_progression",
@@ -91,14 +97,18 @@
       "category": "presenting complaint",
       "clinical": "Urine may appear cloudy.",
       "lay": "It maybe looked like a little cloudy.",
-      "source_quote": "It maybe looked like a little cloudy."
+      "source_quote": "It maybe looked like a little cloudy.",
+      "importance": "key",
+      "key_reason": "Cloudy urine is a typical feature of UTI and helps distinguish it from other causes of dysuria."
     },
     {
       "id": "no_blood_in_urine",
       "category": "negatives",
       "clinical": "No blood in urine.",
       "lay": "I've never had blood in it or anything.",
-      "source_quote": "I've never had blood in it or anything."
+      "source_quote": "I've never had blood in it or anything.",
+      "importance": "key",
+      "key_reason": "Absence of blood in urine helps differentiate simple cystitis from more severe infections or other urological conditions."
     },
     {
       "id": "no_sti_symptoms",
@@ -281,5 +291,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Urinary symptoms and urgency",
+      "fact_ids": [
+        "bladder_infection_symptoms",
+        "urinary_urgency"
+      ]
+    },
+    {
+      "label": "Burning and cloudy urine",
+      "fact_ids": [
+        "burning_urination_duration",
+        "cloudy_urine"
+      ]
+    },
+    {
+      "label": "No blood in urine",
+      "fact_ids": [
+        "no_blood_in_urine"
+      ]
+    }
+  ]
 }

@@ -6,29 +6,13 @@ from vip.openai_api import OpenAIClient
 
 from .history import transcript_text
 
-_STR = {"type": "string"}
 _LIST = {"type": "array", "items": {"type": "string"}}
-HISTORY_KEYS = ["presenting_complaint", "history_of_presenting_complaint", "past_medical_history", "medication",
-                "allergies", "family_history", "social_history", "ideas_concerns_expectations"]
+# Only what the results page shows. (The history write-up, free-text communication comments, likely
+# diagnoses and overall summary were dropped: unused, and they made this call slower.)
 FEEDBACK_SCHEMA = {
     "type": "object",
-    "properties": {
-        "history": {
-            "type": "object", "properties": {k: _STR for k in HISTORY_KEYS},
-            "required": HISTORY_KEYS, "additionalProperties": False,
-        },
-        "likely_diagnoses_from_history": _LIST,
-        "strengths": _LIST,
-        "improvements": _LIST,
-        "communication": {
-            "type": "object",
-            "properties": {"open_questions": _STR, "empathy": _STR, "jargon_used": _LIST, "structure": _STR},
-            "required": ["open_questions", "empathy", "jargon_used", "structure"],
-            "additionalProperties": False,
-        },
-        "overall": _STR,
-    },
-    "required": ["history", "likely_diagnoses_from_history", "strengths", "improvements", "communication", "overall"],
+    "properties": {"strengths": _LIST, "improvements": _LIST},
+    "required": ["strengths", "improvements"],
     "additionalProperties": False,
 }
 
@@ -48,14 +32,13 @@ def llm_feedback(client: OpenAIClient, model: str, case: dict, history: list[dic
 
     facts = "\n".join(line(f) for f in case["facts"])
     checklist_rule = (" The facts are marked with their VERIFIED status (checked against the transcript). Your "
-                      "feedback and the history must agree with it: never say the student found or asked about "
+                      "feedback must agree with it: never say the student found or asked about "
                       "something marked NOT uncovered.") if assessment else ""
     messages = [
         {"role": "system", "content": (
             "You are an experienced clinical teacher. A medical student just practised taking a history from a "
-            "simulated patient. Give specific, kind, honest feedback. Quote the student's own words as examples. "
-            "The 'history' fields must contain ONLY what the patient actually said in the transcript, written as a "
-            "doctor would document it; write 'Not asked' where nothing came up." + checklist_rule)},
+            "simulated patient. Give specific, kind, honest feedback: what went well (strengths) and what to "
+            "improve (improvements), 2-3 short points each. Quote the student's own words as examples." + checklist_rule)},
         {"role": "user", "content": (
             f"Case answer key (the student never saw this):\nDiagnosis: {case.get('diagnosis', 'not given')}\n"
             f"Facts:\n{facts}\n\nTranscript:\n{transcript_text(history)}")},

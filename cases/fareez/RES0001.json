@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of chest pain",
       "lay": "The pain in my chest started about 8 days ago.",
-      "source_quote": "Uh, yeah, just about that I I think maybe 8 days ago."
+      "source_quote": "Uh, yeah, just about that I I think maybe 8 days ago.",
+      "importance": "key",
+      "key_reason": "Sudden onset chest pain is a classic presenting feature of pulmonary embolism and is essential to establish the acuity of the event."
     },
     {
       "id": "chest_pain_duration",
@@ -49,7 +51,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath",
       "lay": "I've been short of breath for just over a week now.",
-      "source_quote": "I've just had this pain in my chest for just over a week now and it's caused me to have trouble breathing."
+      "source_quote": "I've just had this pain in my chest for just over a week now and it's caused me to have trouble breathing.",
+      "importance": "key",
+      "key_reason": "Acute onset shortness of breath is a hallmark symptom of pulmonary embolism and helps distinguish it from more chronic causes of dyspnea."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -231,7 +235,9 @@
       "category": "social history",
       "clinical": "Smoking history",
       "lay": "I smoke about half a pack of cigarettes per day.",
-      "source_quote": "Um I I smoke, I may be about half a pack of cigarettes per day."
+      "source_quote": "Um I I smoke, I may be about half a pack of cigarettes per day.",
+      "importance": "key",
+      "key_reason": "Smoking is a significant risk factor for thromboembolic disease, including pulmonary embolism."
     },
     {
       "id": "smoking_duration",
@@ -334,5 +340,31 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chest pain onset",
+      "fact_ids": [
+        "chest_pain_onset"
+      ]
+    },
+    {
+      "label": "Shortness of breath onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Smoking history",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

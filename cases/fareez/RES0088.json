@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of hoarseness",
       "lay": "She's had this hoarse voice for the past two or three days.",
-      "source_quote": "she's had this hoarse voice for the past like two or three days."
+      "source_quote": "she's had this hoarse voice for the past like two or three days.",
+      "importance": "key",
+      "key_reason": "Hoarseness is the cardinal symptom of laryngitis, and its duration helps distinguish acute from chronic causes."
     },
     {
       "id": "hoarse_voice_worsening",
@@ -42,7 +44,9 @@
       "category": "presenting complaint",
       "clinical": "Character of cough",
       "lay": "It was more of a dry cough.",
-      "source_quote": "It was more of a dry cough."
+      "source_quote": "It was more of a dry cough.",
+      "importance": "key",
+      "key_reason": "A barking or harsh cough is characteristic of laryngitis (especially croup in children) and helps differentiate it from other causes of hoarseness or cough."
     },
     {
       "id": "cough_resolution",
@@ -119,7 +123,9 @@
       "category": "negatives",
       "clinical": "Absence of shortness of breath",
       "lay": "No, nothing like that.",
-      "source_quote": "No, nothing like that."
+      "source_quote": "No, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is crucial to rule out airway compromise, which can be a life-threatening complication in pediatric laryngitis."
     },
     {
       "id": "no_chest_pain",
@@ -294,5 +300,31 @@
     "gender": "female",
     "age": 37,
     "occupation": "teacher"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hoarse voice duration",
+      "fact_ids": [
+        "hoarse_voice_duration"
+      ]
+    },
+    {
+      "label": "Cough character",
+      "fact_ids": [
+        "cough_character"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    }
+  ]
 }

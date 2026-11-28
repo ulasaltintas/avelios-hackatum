@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath began four months ago.",
       "lay": "I’ve had shortness of breath for about four months.",
-      "source_quote": "It started about, four months ago."
+      "source_quote": "It started about, four months ago.",
+      "importance": "key",
+      "key_reason": "The onset of progressive shortness of breath is a cardinal symptom of COPD and essential for diagnosis."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -49,7 +51,9 @@
       "category": "presenting complaint",
       "clinical": "Cough began around the same time as shortness of breath, four months ago.",
       "lay": "The cough started around the same time, about four months ago.",
-      "source_quote": "the cough also around the same time it started off pretty mild."
+      "source_quote": "the cough also around the same time it started off pretty mild.",
+      "importance": "key",
+      "key_reason": "Chronic cough is a key feature of COPD and its onset alongside breathlessness supports the diagnosis."
     },
     {
       "id": "cough_duration",
@@ -329,7 +333,9 @@
       "category": "social history",
       "clinical": "Patient quit smoking recently after COPD diagnosis.",
       "lay": "I quit recently since I found out that I might have COPD.",
-      "source_quote": "Um I quit recently since I found out that I might have COPD."
+      "source_quote": "Um I quit recently since I found out that I might have COPD.",
+      "importance": "key",
+      "key_reason": "A history of smoking is the most significant risk factor for developing COPD."
     },
     {
       "id": "alcohol_use",
@@ -388,5 +394,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough onset",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "cough_onset"
+      ]
+    },
+    {
+      "label": "Recent smoking cessation",
+      "fact_ids": [
+        "smoking_history"
+      ]
+    }
+  ]
 }

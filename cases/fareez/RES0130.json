@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Chronic cough lasting several months.",
       "lay": "I've had a cough that's been bugging me for the last several months now.",
-      "source_quote": "I've had uh, a cough that's been um, bugging me for the last several months now."
+      "source_quote": "I've had uh, a cough that's been um, bugging me for the last several months now.",
+      "importance": "key",
+      "key_reason": "A chronic cough lasting several months is a cardinal symptom of lung cancer and is essential to establish the timeline and chronicity of the presenting complaint."
     },
     {
       "id": "cough_onset",
@@ -42,7 +44,9 @@
       "category": "presenting complaint",
       "clinical": "Hemoptysis started approximately two weeks ago.",
       "lay": "The blood in my cough started about two weeks ago.",
-      "source_quote": "So that started about, uh, about two weeks ago."
+      "source_quote": "So that started about, uh, about two weeks ago.",
+      "importance": "key",
+      "key_reason": "Recent onset of hemoptysis (coughing up blood) is a red flag symptom highly suggestive of a serious underlying pathology such as lung cancer."
     },
     {
       "id": "hemoptysis_amount",
@@ -63,7 +67,9 @@
       "category": "presenting complaint",
       "clinical": "Weight loss of 5 to 10 pounds over the last month.",
       "lay": "I've lost maybe a little bit, like 5 to 10 pounds over the last month.",
-      "source_quote": "maybe, maybe a little bit, like 5 to 10 pounds over the last, the last month."
+      "source_quote": "maybe, maybe a little bit, like 5 to 10 pounds over the last, the last month.",
+      "importance": "key",
+      "key_reason": "Unintentional weight loss is a systemic symptom that helps distinguish malignancy from benign causes of cough."
     },
     {
       "id": "no_fever",
@@ -252,7 +258,9 @@
       "category": "social history",
       "clinical": "Currently smokes half a pack of cigarettes per day.",
       "lay": "I smoke maybe half a pack a day now.",
-      "source_quote": "I do, yes. Yeah, I, I smoke um, I don't know, maybe half a pack a day now."
+      "source_quote": "I do, yes. Yeah, I, I smoke um, I don't know, maybe half a pack a day now.",
+      "importance": "key",
+      "key_reason": "Current smoking is the most significant modifiable risk factor for lung cancer and must be elicited."
     },
     {
       "id": "smoking_history",
@@ -342,5 +350,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and hemoptysis",
+      "fact_ids": [
+        "cough_duration",
+        "hemoptysis_onset"
+      ]
+    },
+    {
+      "label": "Recent weight loss",
+      "fact_ids": [
+        "weight_loss"
+      ]
+    },
+    {
+      "label": "Current smoking",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

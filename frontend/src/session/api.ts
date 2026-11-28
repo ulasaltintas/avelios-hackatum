@@ -22,6 +22,17 @@ export type TurnResult = { reply: string; emotion: string; ending: boolean; tran
 export type AudioPiece = { text: string; emotion: string; src: string }
 
 export type Fact = { clinical: string; key?: boolean; evidence?: string; missing?: string }
+/** A few related key facts under one label; covered = all of them came out, partial = some. */
+export type FactStatus = 'covered' | 'partial' | 'not_covered'
+export type KeyPoint = {
+  label: string
+  status: FactStatus
+  found?: number // how many of its facts came out (older results: missing)
+  total?: number
+  facts?: { clinical: string; status: FactStatus; evidence: string }[]
+  evidence: string[]
+  missing: string[]
+}
 export type Results = {
   coverage: {
     percent: number | null
@@ -29,39 +40,38 @@ export type Results = {
     missed_key: string[]
     partial_key?: Fact[]
     categories: { category: string; found: Fact[]; partial?: Fact[]; missed: Fact[] }[]
+    key_points?: KeyPoint[] // the key facts summarised into a few points (feedback/coverage.py)
   }
   coverage_method: 'live' | 'evidence'
   diagnosis: string | null
   turns: number
   feedback: null | {
-    overall: string
     strengths: string[]
     improvements: string[]
-    likely_diagnoses_from_history: string[]
-    communication: { open_questions: string; empathy: string; structure: string; jargon_used: string[] }
   }
-  communication?: Communication | null // feedback/checklist.py; missing in older results
+  conversation?: { role: 'doctor' | 'patient'; text: string; at?: number }[] // for the transcript download
+  communication?: Communication | null // feedback/checklist.py; older results have another shape
   feedback_note: string | null
 }
 
-export type Rating = 'done' | 'partly' | 'not_done' | 'n_a'
+/** One Calgary-Cambridge point: "yes", "no", or "n_a" (the situation never came up). */
+export type Rating = 'yes' | 'no' | 'n_a'
 export type CheckItem = {
   id: string
-  label?: string
+  label: string
   group: string
-  method: string
+  rule: 'once' | 'throughout'
   rating: Rating
   evidence_turns: number[]
   comment: string
 }
-export type EmotionMoment = { turn: number; patient_emotion: string; handled: boolean; cues: string[]; comment: string }
-/** The communication checklist: one 1-5 score per group (null when nothing in the group applied). */
+export type Count = { yes: number; applicable: number }
+/** The 12-point communication checklist (feedback/checklist.py): yes answers per section and in total. */
 export type Communication = {
   checklist: CheckItem[]
-  scores: Record<string, number | null>
-  group_labels?: Record<string, string>
-  emotion_moments: EmotionMoment[]
-  cues: { handled: number; raised: number }
+  sections: Record<string, Count>
+  total: Count
+  group_labels: Record<string, string>
   jargon_used: string[]
   fixed?: boolean
 }

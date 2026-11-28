@@ -25,7 +25,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of diarrhea episodes.",
       "lay": "I've been having diarrhea for the past three to four days.",
-      "source_quote": "I've been having diarrhea for the past three to four days."
+      "source_quote": "I've been having diarrhea for the past three to four days.",
+      "importance": "key",
+      "key_reason": "The duration of diarrhea is essential to characterize the illness and distinguish acute gastroenteritis from chronic causes."
     },
     {
       "id": "diarrhea_severity",
@@ -39,7 +41,9 @@
       "category": "presenting complaint",
       "clinical": "Character of stools during diarrhea.",
       "lay": "They've mostly been loose.",
-      "source_quote": "I think they've mostly been loose."
+      "source_quote": "I think they've mostly been loose.",
+      "importance": "key",
+      "key_reason": "The character of the stool (e.g., watery, presence of blood or mucus) helps differentiate gastroenteritis from other causes such as inflammatory bowel disease or dysentery."
     },
     {
       "id": "no_previous_diarrhea",
@@ -67,7 +71,9 @@
       "category": "presenting complaint",
       "clinical": "Frequency of vomiting episodes.",
       "lay": "I did vomit, I think twice yesterday.",
-      "source_quote": "I did vomit, I think twice yesterday."
+      "source_quote": "I did vomit, I think twice yesterday.",
+      "importance": "key",
+      "key_reason": "Frequency of vomiting is a key symptom in gastroenteritis and helps assess severity and risk of dehydration."
     },
     {
       "id": "nausea_character",
@@ -239,5 +245,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Diarrhea duration and stool character",
+      "fact_ids": [
+        "diarrhea_duration",
+        "stool_character"
+      ]
+    },
+    {
+      "label": "Vomiting frequency",
+      "fact_ids": [
+        "vomiting_frequency"
+      ]
+    }
+  ]
 }

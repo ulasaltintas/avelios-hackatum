@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Cough started three days ago.",
       "lay": "The cough started three days ago.",
-      "source_quote": "It started three days ago."
+      "source_quote": "It started three days ago.",
+      "importance": "key",
+      "key_reason": "The acute onset of cough is a key presenting symptom for a viral infection and helps define the timeline of illness."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Dry cough.",
       "lay": "It's dry.",
-      "source_quote": "It's dry."
+      "source_quote": "It's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is typical of many viral infections and helps distinguish from bacterial or productive causes."
     },
     {
       "id": "no_sputum",
@@ -42,7 +46,9 @@
       "category": "presenting complaint",
       "clinical": "Muscle aches started three days ago.",
       "lay": "I've also started to have these headaches and been feeling really kinda achy all over.",
-      "source_quote": "I've come in today because I had this cough. It started three days ago and since that time I've also started to have um these headaches and been feeling really kinda achy all over."
+      "source_quote": "I've come in today because I had this cough. It started three days ago and since that time I've also started to have um these headaches and been feeling really kinda achy all over.",
+      "importance": "key",
+      "key_reason": "Generalized muscle aches (myalgia) are common in viral infections and help support the diagnosis."
     },
     {
       "id": "muscle_aches_character",
@@ -91,7 +97,9 @@
       "category": "presenting complaint",
       "clinical": "Feverish feeling started two days ago.",
       "lay": "Maybe within the last couple of days as well.",
-      "source_quote": "Um yeah, maybe within the last couple of days as well."
+      "source_quote": "Um yeah, maybe within the last couple of days as well.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of viral infections and its onset helps establish the acute nature of the illness."
     },
     {
       "id": "no_chills",
@@ -126,7 +134,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is important to rule out more severe or complicated respiratory illness."
     },
     {
       "id": "diarrhea_onset",
@@ -333,5 +343,38 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, started 3 days ago",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Muscle aches: started 3 days ago",
+      "fact_ids": [
+        "muscle_aches_onset"
+      ]
+    },
+    {
+      "label": "Fever: started 2 days ago",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    }
+  ]
 }

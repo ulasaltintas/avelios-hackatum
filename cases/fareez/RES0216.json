@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of chest tightness.",
       "lay": "It started about three days ago.",
-      "source_quote": "Yeah, it's uh, for the last maybe three days..."
+      "source_quote": "Yeah, it's uh, for the last maybe three days...",
+      "importance": "key",
+      "key_reason": "The onset of chest tightness is essential to characterize the presenting complaint and assess acuity."
     },
     {
       "id": "chest_tightness_duration",
@@ -51,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Triggers for chest tightness.",
       "lay": "It feels more tight especially when I go for my walks.",
-      "source_quote": "it just feels a bit tight in my chest area when I breathe in especially, and it just gets a bit harder to breathe..."
+      "source_quote": "it just feels a bit tight in my chest area when I breathe in especially, and it just gets a bit harder to breathe...",
+      "importance": "key",
+      "key_reason": "Identifying triggers (e.g., exercise, allergens) helps distinguish asthma from other causes of chest symptoms."
     },
     {
       "id": "chest_tightness_location",
@@ -65,7 +69,9 @@
       "category": "presenting complaint",
       "clinical": "Presence of breathlessness.",
       "lay": "I feel like it was kind of harder to get a whole breath.",
-      "source_quote": "I feel like it was kind of harder to get a whole breath, um so yeah, yeah, I guess."
+      "source_quote": "I feel like it was kind of harder to get a whole breath, um so yeah, yeah, I guess.",
+      "importance": "key",
+      "key_reason": "Breathlessness is a cardinal symptom of asthma exacerbation and must be elicited."
     },
     {
       "id": "no_chest_pain",
@@ -107,7 +113,9 @@
       "category": "past medical history",
       "clinical": "History of asthma.",
       "lay": "I have asthma.",
-      "source_quote": "Uhm, I mean I have asthma um so I've had some trouble breathing before..."
+      "source_quote": "Uhm, I mean I have asthma um so I've had some trouble breathing before...",
+      "importance": "key",
+      "key_reason": "A prior history of asthma is a decisive risk factor for an asthma exacerbation."
     },
     {
       "id": "asthma_medication",
@@ -204,5 +212,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chest tightness: onset and triggers",
+      "fact_ids": [
+        "chest_tightness_onset",
+        "chest_tightness_triggers"
+      ]
+    },
+    {
+      "label": "Breathlessness symptom",
+      "fact_ids": [
+        "breathlessness"
+      ]
+    },
+    {
+      "label": "Asthma history",
+      "fact_ids": [
+        "asthma_history"
+      ]
+    }
+  ]
 }

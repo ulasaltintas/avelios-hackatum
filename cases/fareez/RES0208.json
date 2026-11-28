@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath for a few days.",
       "lay": "I've just been feeling really short of breath for the last couple days.",
-      "source_quote": "I've just been feeling really short of breath really rundown."
+      "source_quote": "I've just been feeling really short of breath really rundown.",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a key presenting symptom that can indicate a viral lower respiratory tract infection and helps define the acuity and severity."
     },
     {
       "id": "fatigue_duration",
@@ -49,7 +51,9 @@
       "category": "presenting complaint",
       "clinical": "Felt hot, possible fever.",
       "lay": "I felt really hot yesterday.",
-      "source_quote": "I felt I think I felt really hot yesterday."
+      "source_quote": "I felt I think I felt really hot yesterday.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of viral infection and helps distinguish infectious from non-infectious causes."
     },
     {
       "id": "loss_of_appetite",
@@ -63,14 +67,18 @@
       "category": "presenting complaint",
       "clinical": "Loss of taste.",
       "lay": "I couldn't really taste my breakfast.",
-      "source_quote": "I couldn't really taste my breakfast."
+      "source_quote": "I couldn't really taste my breakfast.",
+      "importance": "key",
+      "key_reason": "Loss of taste is a discriminating feature, particularly suggestive of certain viral infections such as COVID-19, and helps differentiate from other respiratory illnesses."
     },
     {
       "id": "loss_of_smell",
       "category": "presenting complaint",
       "clinical": "Decreased sense of smell.",
       "lay": "Yeah, kind of.",
-      "source_quote": "I haven't thought about it too hard, but yeah, kind of."
+      "source_quote": "I haven't thought about it too hard, but yeah, kind of.",
+      "importance": "key",
+      "key_reason": "Loss of smell is a discriminating symptom that is strongly associated with viral infections like COVID-19 and less common in other respiratory conditions."
     },
     {
       "id": "dry_cough",
@@ -161,7 +169,9 @@
       "category": "social history",
       "clinical": "Exposure to grandchild with a cold.",
       "lay": "My grandson has a cold.",
-      "source_quote": "my grandson has a cold."
+      "source_quote": "my grandson has a cold.",
+      "importance": "key",
+      "key_reason": "Recent exposure to a sick grandchild is a decisive risk factor for acquiring a viral infection."
     },
     {
       "id": "no_travel",
@@ -281,5 +291,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and fever symptoms",
+      "fact_ids": [
+        "shortness_of_breath_duration",
+        "fever"
+      ]
+    },
+    {
+      "label": "Loss of taste and smell",
+      "fact_ids": [
+        "loss_of_taste",
+        "loss_of_smell"
+      ]
+    },
+    {
+      "label": "Recent exposure to illness",
+      "fact_ids": [
+        "exposure_to_sick_person"
+      ]
+    }
+  ]
 }

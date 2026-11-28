@@ -28,14 +28,18 @@
       "category": "presenting complaint",
       "clinical": "Symptoms have been present for a few weeks.",
       "lay": "It's been like a few weeks.",
-      "source_quote": "Because you know, I tried all this stuff that is supposed to be like, you know, conservative like the first steps and it just doesn't seem like it's getting better. It's been like few weeks."
+      "source_quote": "Because you know, I tried all this stuff that is supposed to be like, you know, conservative like the first steps and it just doesn't seem like it's getting better. It's been like few weeks.",
+      "importance": "key",
+      "key_reason": "A duration of symptoms for a few weeks is key for distinguishing acute bacterial rhinosinusitis from a simple viral upper respiratory infection, which typically resolves within 7-10 days."
     },
     {
       "id": "nasal_discharge_character",
       "category": "presenting complaint",
       "clinical": "Character of nasal discharge is green and thick.",
       "lay": "I'm getting like this greenie gross kind of mucus coming out.",
-      "source_quote": "When I rinse, I'm getting like this greenie gross kind of mucus coming out."
+      "source_quote": "When I rinse, I'm getting like this greenie gross kind of mucus coming out.",
+      "importance": "key",
+      "key_reason": "Green, thick nasal discharge is a classic feature of bacterial sinusitis and helps distinguish it from viral or allergic causes, which usually have clear or watery discharge."
     },
     {
       "id": "headache",
@@ -49,14 +53,18 @@
       "category": "presenting complaint",
       "clinical": "Facial pain or pressure present.",
       "lay": "Oh yeah, I have that. It's like yeah, all on the front part of my face.",
-      "source_quote": "Oh yeah, I have that. It's like yeah, all on the front part of my face."
+      "source_quote": "Oh yeah, I have that. It's like yeah, all on the front part of my face.",
+      "importance": "key",
+      "key_reason": "Facial pain or pressure is a cardinal symptom of acute bacterial rhinosinusitis and is necessary for diagnosis."
     },
     {
       "id": "nasal_obstruction",
       "category": "presenting complaint",
       "clinical": "Nasal obstruction is present.",
       "lay": "Sometimes it's kind of hard to smell because it's so plugged up.",
-      "source_quote": "Like sometimes it's kind of hard to smell because it's so plugged up."
+      "source_quote": "Like sometimes it's kind of hard to smell because it's so plugged up.",
+      "importance": "key",
+      "key_reason": "Nasal obstruction is a defining feature of acute bacterial rhinosinusitis and is required for diagnosis."
     },
     {
       "id": "no_cough",
@@ -293,5 +301,37 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Symptom duration",
+      "fact_ids": [
+        "sinus_infection_duration"
+      ]
+    },
+    {
+      "label": "Nasal discharge",
+      "fact_ids": [
+        "nasal_discharge_character"
+      ]
+    },
+    {
+      "label": "Facial pain or pressure",
+      "fact_ids": [
+        "facial_pain"
+      ]
+    },
+    {
+      "label": "Nasal obstruction",
+      "fact_ids": [
+        "nasal_obstruction"
+      ]
+    }
+  ]
 }

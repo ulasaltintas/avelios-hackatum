@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started four days ago.",
       "lay": "My cough started four days ago.",
-      "source_quote": "I've had this cough that started four days ago."
+      "source_quote": "I've had this cough that started four days ago.",
+      "importance": "key",
+      "key_reason": "The acute onset of cough is a key presenting feature of a viral respiratory infection."
     },
     {
       "id": "cough_duration",
@@ -72,7 +74,9 @@
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's dry.",
-      "source_quote": "It's it's dry."
+      "source_quote": "It's it's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough helps distinguish viral infections from bacterial causes, which are more likely to produce a productive cough."
     },
     {
       "id": "no_hemoptysis",
@@ -149,7 +153,9 @@
       "category": "presenting complaint",
       "clinical": "Problems with taste and smell started this morning.",
       "lay": "I've had problems with both taste and smell.",
-      "source_quote": "I feel like I've um had problems with both taste and smell."
+      "source_quote": "I feel like I've um had problems with both taste and smell.",
+      "importance": "key",
+      "key_reason": "Sudden changes in taste and smell are characteristic of certain viral infections (notably COVID-19) and help differentiate from other causes of cough and diarrhea."
     },
     {
       "id": "taste_smell_onset",
@@ -191,14 +197,18 @@
       "category": "presenting complaint",
       "clinical": "Experiencing muscle aches and fatigue.",
       "lay": "I've had a bit of muscle aches and fatigue.",
-      "source_quote": "maybe I've had a bit of uh muscle aches um and fatigue."
+      "source_quote": "maybe I've had a bit of uh muscle aches um and fatigue.",
+      "importance": "key",
+      "key_reason": "Myalgia and fatigue are common systemic symptoms of viral infections and support the diagnosis."
     },
     {
       "id": "diarrhea_onset",
       "category": "presenting complaint",
       "clinical": "Diarrhea started two days ago.",
       "lay": "I've had diarrhea for the last two days.",
-      "source_quote": "maybe the last like two days."
+      "source_quote": "maybe the last like two days.",
+      "importance": "key",
+      "key_reason": "The onset of diarrhea alongside respiratory symptoms suggests a viral etiology with gastrointestinal involvement."
     },
     {
       "id": "diarrhea_frequency",
@@ -394,7 +404,9 @@
       "category": "family history",
       "clinical": "Wife has fatigue and a cough.",
       "lay": "My wife was talking about being really fatigued and she did mention a cough coming on.",
-      "source_quote": "my my wife was talking about being really fatigued and uh she did mention a cough coming on."
+      "source_quote": "my my wife was talking about being really fatigued and uh she did mention a cough coming on.",
+      "importance": "key",
+      "key_reason": "Having a household contact with similar symptoms increases the likelihood of a transmissible viral infection."
     },
     {
       "id": "no_recent_exposure_to_sick_people",
@@ -419,5 +431,44 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, started four days ago",
+      "fact_ids": [
+        "cough_onset",
+        "cough_dry"
+      ]
+    },
+    {
+      "label": "Taste and smell changes today",
+      "fact_ids": [
+        "taste_smell_changes"
+      ]
+    },
+    {
+      "label": "Muscle aches and fatigue",
+      "fact_ids": [
+        "muscle_aches_fatigue"
+      ]
+    },
+    {
+      "label": "Diarrhea started two days ago",
+      "fact_ids": [
+        "diarrhea_onset"
+      ]
+    },
+    {
+      "label": "Wife: fatigue and cough",
+      "fact_ids": [
+        "wife_symptoms"
+      ]
+    }
+  ]
 }

@@ -23,7 +23,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is 8 months.",
       "lay": "I've been coughing for about 8 months.",
-      "source_quote": "P: Well, about, about 8 months."
+      "source_quote": "P: Well, about, about 8 months.",
+      "importance": "key",
+      "key_reason": "A chronic cough (8 months) is a key presenting feature and helps distinguish asthma from acute respiratory illnesses."
     },
     {
       "id": "cough_character",
@@ -79,7 +81,9 @@
       "category": "presenting complaint",
       "clinical": "Walking triggers coughing and shortness of breath.",
       "lay": "I guess walking makes it worse.",
-      "source_quote": "P: Um, I guess walking."
+      "source_quote": "P: Um, I guess walking.",
+      "importance": "key",
+      "key_reason": "Cough and shortness of breath triggered by walking (exertion) are classic for asthma and help differentiate it from other causes of chronic cough."
     },
     {
       "id": "cough_relief",
@@ -93,7 +97,9 @@
       "category": "presenting complaint",
       "clinical": "Can walk about 200 meters before coughing or shortness of breath occurs.",
       "lay": "About like 200 meters.",
-      "source_quote": "P: About like 200 meters."
+      "source_quote": "P: About like 200 meters.",
+      "importance": "key",
+      "key_reason": "Limitation in exercise tolerance due to cough and breathlessness is typical of asthma and helps distinguish it from less functionally limiting conditions."
     },
     {
       "id": "cough_frequency",
@@ -282,7 +288,9 @@
       "category": "social history",
       "clinical": "Patient smokes half a pack of cigarettes a day.",
       "lay": "I smoke about half a pack a day.",
-      "source_quote": "P: I do."
+      "source_quote": "P: I do.",
+      "importance": "key",
+      "key_reason": "Smoking is a major risk factor for chronic respiratory disease and can worsen or mimic asthma symptoms."
     },
     {
       "id": "smoking_duration",
@@ -360,5 +368,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chronic cough and exercise limitation",
+      "fact_ids": [
+        "cough_duration",
+        "cough_triggers",
+        "exercise_tolerance"
+      ]
+    },
+    {
+      "label": "Smoking history",
+      "fact_ids": [
+        "smoking"
+      ]
+    }
+  ]
 }

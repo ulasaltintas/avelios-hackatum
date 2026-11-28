@@ -29,7 +29,9 @@
       "category": "presenting complaint",
       "clinical": "Reduced interest in feeding in an infant.",
       "lay": "He's shown decreased interest in feeding.",
-      "source_quote": "decreased interest in feeding"
+      "source_quote": "decreased interest in feeding",
+      "importance": "key",
+      "key_reason": "Reduced feeding is a key symptom in infants with Hirschsprung disease due to abdominal discomfort and poor gut motility."
     },
     {
       "id": "weight_gain",
@@ -43,14 +45,18 @@
       "category": "presenting complaint",
       "clinical": "Crying in response to abdominal palpation suggests abdominal discomfort.",
       "lay": "He cries, especially intensely with abdominal palpation.",
-      "source_quote": "Crying, especially intense with abdominal palpation"
+      "source_quote": "Crying, especially intense with abdominal palpation",
+      "importance": "key",
+      "key_reason": "Crying with abdominal palpation suggests discomfort from bowel distension, supporting a diagnosis of Hirschsprung disease."
     },
     {
       "id": "distended_abdomen",
       "category": "presenting complaint",
       "clinical": "Abdominal distension can indicate gastrointestinal issues.",
       "lay": "His abdomen seems distended.",
-      "source_quote": "Distended abdomen"
+      "source_quote": "Distended abdomen",
+      "importance": "key",
+      "key_reason": "Abdominal distension is a classic presenting feature of Hirschsprung disease due to chronic constipation and bowel obstruction."
     },
     {
       "id": "no_fever",
@@ -173,5 +179,26 @@
     "gender": "female",
     "age": 30,
     "occupation": "construction worker"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Feeding difficulty",
+      "fact_ids": [
+        "decreased_feeding"
+      ]
+    },
+    {
+      "label": "Abdominal discomfort and distension",
+      "fact_ids": [
+        "crying_with_palpation",
+        "distended_abdomen"
+      ]
+    }
+  ]
 }

@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is three days.",
       "lay": "I've had this cough for three days.",
-      "source_quote": "I think 3 three days."
+      "source_quote": "I think 3 three days.",
+      "importance": "key",
+      "key_reason": "The duration of cough (three days) is essential to characterize the acute onset typical of viral respiratory infections."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's dry.",
-      "source_quote": "It's dry."
+      "source_quote": "It's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is a defining feature that helps distinguish viral infections from bacterial or productive causes."
     },
     {
       "id": "no_sputum",
@@ -63,7 +67,9 @@
       "category": "presenting complaint",
       "clinical": "Patient feels hot, indicating possible fever.",
       "lay": "I've felt hot yes.",
-      "source_quote": "I've felt hot yes."
+      "source_quote": "I've felt hot yes.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of viral respiratory infections and helps differentiate from non-infectious causes."
     },
     {
       "id": "no_chest_pain",
@@ -77,7 +83,9 @@
       "category": "presenting complaint",
       "clinical": "Sore throat reported.",
       "lay": "My throat's been a little sore.",
-      "source_quote": "Yeah, my throat's been a little sore, but I thought it was maybe just because I was coughing so much."
+      "source_quote": "Yeah, my throat's been a little sore, but I thought it was maybe just because I was coughing so much.",
+      "importance": "key",
+      "key_reason": "Sore throat is a common presenting symptom in viral respiratory infections and helps localize the infection to the upper respiratory tract."
     },
     {
       "id": "no_difficulty_swallowing",
@@ -91,7 +99,9 @@
       "category": "presenting complaint",
       "clinical": "Changes in smell reported.",
       "lay": "I haven't really been able to smell these last few days.",
-      "source_quote": "I haven't really been able to smell these last few days."
+      "source_quote": "I haven't really been able to smell these last few days.",
+      "importance": "key",
+      "key_reason": "Changes in smell are particularly associated with viral infections such as COVID-19 and help distinguish from other respiratory illnesses."
     },
     {
       "id": "no_hearing_changes",
@@ -339,5 +349,38 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, 3 days duration",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Fever: feels hot",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "Throat: sore throat",
+      "fact_ids": [
+        "throat_pain"
+      ]
+    },
+    {
+      "label": "Smell: changes reported",
+      "fact_ids": [
+        "smell_changes"
+      ]
+    }
+  ]
 }

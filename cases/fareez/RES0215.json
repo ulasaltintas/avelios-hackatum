@@ -37,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of wheezing episodes.",
       "lay": "I noticed that she was wheezy.",
-      "source_quote": "I noticed that she was wheezy."
+      "source_quote": "I noticed that she was wheezy.",
+      "importance": "key",
+      "key_reason": "Onset of wheezing is essential to establish the presenting complaint and temporal pattern for asthma."
     },
     {
       "id": "difficulty_breathing",
@@ -51,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Wheezing occurs during physical activity.",
       "lay": "She was playing tag with one of her cousins and she was quite out of breath after.",
-      "source_quote": "she was playing tag with one of her cousins and she she was quite out of breath after."
+      "source_quote": "she was playing tag with one of her cousins and she she was quite out of breath after.",
+      "importance": "key",
+      "key_reason": "Wheezing during physical activity is a classic trigger for asthma and helps distinguish it from other causes of wheeze."
     },
     {
       "id": "symptoms_fluctuating",
@@ -128,7 +132,9 @@
       "category": "presenting complaint",
       "clinical": "Patient has seasonal allergies.",
       "lay": "She has some seasonal allergies, but nothing that she's been tested for.",
-      "source_quote": "Um no, well she has some seasonal allergies, but nothing that she's been tested for."
+      "source_quote": "Um no, well she has some seasonal allergies, but nothing that she's been tested for.",
+      "importance": "key",
+      "key_reason": "A history of seasonal allergies is a strong risk factor for asthma and supports the diagnosis."
     },
     {
       "id": "reactine_use",
@@ -233,7 +239,9 @@
       "category": "presenting complaint",
       "clinical": "Patient shows signs of straining to breathe during episodes.",
       "lay": "She just slightly has a hard time catching her breath.",
-      "source_quote": "she just slightly slightly has a hard time catching her breath."
+      "source_quote": "she just slightly slightly has a hard time catching her breath.",
+      "importance": "key",
+      "key_reason": "Straining to breathe indicates increased work of breathing, which is a potential sign of asthma severity and risk of respiratory distress."
     },
     {
       "id": "episodes_at_home",
@@ -368,5 +376,27 @@
     "gender": "female",
     "age": 43,
     "occupation": "receptionist"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Wheezing and breathing difficulty",
+      "fact_ids": [
+        "wheezy_onset",
+        "wheezy_exercise",
+        "straining_to_breathe"
+      ]
+    },
+    {
+      "label": "History of seasonal allergies",
+      "fact_ids": [
+        "seasonal_allergies"
+      ]
+    }
+  ]
 }

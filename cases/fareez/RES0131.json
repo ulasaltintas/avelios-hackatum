@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started three days ago.",
       "lay": "I've had this cough that started three days ago.",
-      "source_quote": "I've had this cough that started um, three days ago."
+      "source_quote": "I've had this cough that started um, three days ago.",
+      "importance": "key",
+      "key_reason": "The acute onset of cough is the primary presenting symptom and is essential for characterizing a viral upper respiratory infection."
     },
     {
       "id": "cough_duration",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "It's dry.",
-      "source_quote": "It's, it's dry."
+      "source_quote": "It's, it's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is typical of many viral URTIs and helps distinguish from productive coughs seen in bacterial infections."
     },
     {
       "id": "cough_worsening",
@@ -84,7 +88,9 @@
       "category": "presenting complaint",
       "clinical": "Patient reports a sore throat.",
       "lay": "I have had a little bit of a sore throat as well.",
-      "source_quote": "I have had a little bit of a sore throat as well."
+      "source_quote": "I have had a little bit of a sore throat as well.",
+      "importance": "key",
+      "key_reason": "Sore throat is a common symptom in viral URTIs and its presence supports the diagnosis."
     },
     {
       "id": "sore_throat_character",
@@ -147,7 +153,9 @@
       "category": "negatives",
       "clinical": "No confirmed fever, but patient felt hot.",
       "lay": "I didn't check my temperature.",
-      "source_quote": "I didn't check my temperature."
+      "source_quote": "I didn't check my temperature.",
+      "importance": "key",
+      "key_reason": "Absence of confirmed fever helps distinguish viral URTI from more serious bacterial infections or influenza, which often present with high fever."
     },
     {
       "id": "no_weight_loss",
@@ -210,7 +218,9 @@
       "category": "past medical history",
       "clinical": "Patient has a history of asthma.",
       "lay": "I have asthma.",
-      "source_quote": "Uh, I have asthma, which I will like, asthma and allergies."
+      "source_quote": "Uh, I have asthma, which I will like, asthma and allergies.",
+      "importance": "key",
+      "key_reason": "History of asthma is a key risk factor as viral URTIs can exacerbate asthma and increase risk of complications."
     },
     {
       "id": "asthma_medication",
@@ -372,5 +382,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sore throat",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character",
+        "sore_throat"
+      ]
+    },
+    {
+      "label": "No confirmed fever",
+      "fact_ids": [
+        "no_fever"
+      ]
+    },
+    {
+      "label": "Asthma history",
+      "fact_ids": [
+        "asthma"
+      ]
+    }
+  ]
 }

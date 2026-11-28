@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath for 2 days.",
       "lay": "I've been having trouble breathing for like 2 days now.",
-      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest."
+      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest.",
+      "importance": "key",
+      "key_reason": "Acute onset shortness of breath is a cardinal symptom of pneumonia and helps define the timeline and severity."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Coughing for 2 days, possibly starting earlier.",
       "lay": "I've been coughing for like 2 days now.",
-      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest."
+      "source_quote": "I can't, I can barely breathe for like 2 days now and I've been coughing and been having like a little bit of pain in my chest.",
+      "importance": "key",
+      "key_reason": "Acute cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
     },
     {
       "id": "chest_pain_duration",
@@ -49,14 +53,18 @@
       "category": "presenting complaint",
       "clinical": "Chest pain worsens with coughing and deep breaths.",
       "lay": "It gets worse like when I cough and when I take a really deep breath, it will hurt.",
-      "source_quote": "It gets worse like when I cough and when I if I take like a really deep breath, it will hurt."
+      "source_quote": "It gets worse like when I cough and when I if I take like a really deep breath, it will hurt.",
+      "importance": "key",
+      "key_reason": "Pleuritic chest pain (worse with cough and deep breaths) is characteristic of pneumonia and helps distinguish it from cardiac or musculoskeletal pain."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is productive with creamy yellow mucus.",
       "lay": "It feels like there's some mucus, kind of like spit looking, but maybe like thicker than that.",
-      "source_quote": "I guess it feels like there's some like mucus, I don't know kind, kind of like spit looking, but maybe like thicker than that."
+      "source_quote": "I guess it feels like there's some like mucus, I don't know kind, kind of like spit looking, but maybe like thicker than that.",
+      "importance": "key",
+      "key_reason": "Productive cough with creamy yellow sputum suggests a lower respiratory tract infection, supporting pneumonia over non-infective causes."
     },
     {
       "id": "cough_color",
@@ -196,7 +204,9 @@
       "category": "past medical history",
       "clinical": "Type 1 diabetes.",
       "lay": "I got like I am a type 1 diabetic.",
-      "source_quote": "Uh, I got like I am a type 1 diabetic."
+      "source_quote": "Uh, I got like I am a type 1 diabetic.",
+      "importance": "key",
+      "key_reason": "Diabetes is a significant risk factor for pneumonia due to impaired immune response."
     },
     {
       "id": "no_past_breathing_issues",
@@ -316,5 +326,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and cough symptoms",
+      "fact_ids": [
+        "shortness_of_breath_duration",
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Chest pain triggers",
+      "fact_ids": [
+        "chest_pain_triggers"
+      ]
+    },
+    {
+      "label": "Relevant medical history: diabetes",
+      "fact_ids": [
+        "past_medical_history_diabetes"
+      ]
+    }
+  ]
 }

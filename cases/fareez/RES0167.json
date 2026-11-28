@@ -23,35 +23,45 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is 4-5 days.",
       "lay": "It's been going on for 4 or 5 days now.",
-      "source_quote": "I've just had a real like a real bad cough. Umm, it's been going on for 4 or 5 days now umm, and I'm just, I'm having some trouble breathing."
+      "source_quote": "I've just had a real like a real bad cough. Umm, it's been going on for 4 or 5 days now umm, and I'm just, I'm having some trouble breathing.",
+      "importance": "key",
+      "key_reason": "The duration of cough (4-5 days) is essential to establish the acute onset typical of pneumonia."
     },
     {
       "id": "shortness_of_breath",
       "category": "presenting complaint",
       "clinical": "Patient experiences shortness of breath.",
       "lay": "I just overall I just feel like yeah, I'm I'm short of breath.",
-      "source_quote": "Yeah, yeah, I just overall I just feel like yeah, I'm I'm short of breath."
+      "source_quote": "Yeah, yeah, I just overall I just feel like yeah, I'm I'm short of breath.",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a key symptom indicating lower respiratory tract involvement, which is typical in pneumonia."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is productive with green sputum.",
       "lay": "I'm coughing up like gunky green stuff.",
-      "source_quote": "I'm coughing up like gunky green stuff."
+      "source_quote": "I'm coughing up like gunky green stuff.",
+      "importance": "key",
+      "key_reason": "A productive cough with green sputum suggests a bacterial lower respiratory tract infection, supporting pneumonia over other causes."
     },
     {
       "id": "fever",
       "category": "presenting complaint",
       "clinical": "Patient reports feeling feverish for the last couple of nights.",
       "lay": "I feel like I've probably had a fever the last couple nights.",
-      "source_quote": "I feel like I've I've probably had a fever the last couple nights."
+      "source_quote": "I feel like I've I've probably had a fever the last couple nights.",
+      "importance": "key",
+      "key_reason": "Fever is a cardinal symptom of pneumonia and helps distinguish it from non-infective causes of cough."
     },
     {
       "id": "chest_pain",
       "category": "presenting complaint",
       "clinical": "Patient reports mild chest pain when breathing in.",
       "lay": "Feels a little like it hurts a little bit, like when I breathe in.",
-      "source_quote": "Feels a little like it hurts a little bit, like when I when I breathe in."
+      "source_quote": "Feels a little like it hurts a little bit, like when I when I breathe in.",
+      "importance": "key",
+      "key_reason": "Pleuritic chest pain (pain on breathing in) is a classic feature of pneumonia and helps differentiate it from upper respiratory infections."
     },
     {
       "id": "fatigue",
@@ -260,5 +270,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: 4-5 days, green sputum",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Breathing: shortness, pain on inspiration",
+      "fact_ids": [
+        "shortness_of_breath",
+        "chest_pain"
+      ]
+    },
+    {
+      "label": "Fever: recent night fevers",
+      "fact_ids": [
+        "fever"
+      ]
+    }
+  ]
 }

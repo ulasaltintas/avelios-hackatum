@@ -21,7 +21,9 @@
       "category": "past medical history",
       "clinical": "Recent hospitalization for pneumonia.",
       "lay": "I was recently hospitalised for pneumonia.",
-      "source_quote": "I was recently hospitalised for pneumonia."
+      "source_quote": "I was recently hospitalised for pneumonia.",
+      "importance": "key",
+      "key_reason": "Recent hospitalization for pneumonia is a major risk factor for relapse, complications, or healthcare-associated infection."
     },
     {
       "id": "hospitalization_discharge",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started again after discharge.",
       "lay": "As soon as I left that evening, I started coughing again.",
-      "source_quote": "As soon as I left that evening, I started coughing again."
+      "source_quote": "As soon as I left that evening, I started coughing again.",
+      "importance": "key",
+      "key_reason": "The recurrence of cough after recent discharge is crucial as it suggests possible relapse or inadequate resolution of pneumonia."
     },
     {
       "id": "cough_character",
@@ -49,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Producing yellow sputum.",
       "lay": "I guess a little bit, yeah. Yeah, I guess a little bit and it's yellow.",
-      "source_quote": "Um, I guess a little bit, yeah. Yeah, I guess a little bit and it's yellow."
+      "source_quote": "Um, I guess a little bit, yeah. Yeah, I guess a little bit and it's yellow.",
+      "importance": "key",
+      "key_reason": "Yellow sputum production is a key feature of bacterial pneumonia and helps distinguish it from non-infective causes of cough."
     },
     {
       "id": "sputum_blood",
@@ -70,7 +76,9 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath started after cough.",
       "lay": "The cough came first, then the shortness of breath.",
-      "source_quote": "Um, so the cough came first, then the shortness of breath."
+      "source_quote": "Um, so the cough came first, then the shortness of breath.",
+      "importance": "key",
+      "key_reason": "Shortness of breath developing after cough indicates respiratory compromise, which is central to pneumonia severity."
     },
     {
       "id": "shortness_of_breath_character",
@@ -84,7 +92,9 @@
       "category": "presenting complaint",
       "clinical": "Fever started after cough and shortness of breath.",
       "lay": "Then the fever.",
-      "source_quote": "Um, so the cough came first, then the shortness of breath, and then the fever."
+      "source_quote": "Um, so the cough came first, then the shortness of breath, and then the fever.",
+      "importance": "key",
+      "key_reason": "Fever starting after cough and shortness of breath is a classic sign of infection and supports the diagnosis of pneumonia."
     },
     {
       "id": "fever_symptoms",
@@ -285,5 +295,28 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Recent pneumonia and hospitalization",
+      "fact_ids": [
+        "pneumonia_hospitalization"
+      ]
+    },
+    {
+      "label": "Cough, sputum, breathlessness, and fever onset",
+      "fact_ids": [
+        "cough_onset",
+        "sputum_production",
+        "shortness_of_breath_onset",
+        "fever_onset"
+      ]
+    }
+  ]
 }

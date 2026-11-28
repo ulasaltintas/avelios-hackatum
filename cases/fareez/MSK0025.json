@@ -56,14 +56,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of urinary incontinence.",
       "lay": "I've been having bladder accidents for the past week.",
-      "source_quote": "I'm having so many bladder accidents."
+      "source_quote": "I'm having so many bladder accidents.",
+      "importance": "key",
+      "key_reason": "Urinary incontinence is a hallmark red flag symptom of cauda equina syndrome and must be elicited to distinguish it from other causes of back pain."
     },
     {
       "id": "groin_numbness_duration",
       "category": "presenting complaint",
       "clinical": "Duration of groin numbness.",
       "lay": "That's been going on for the past week as well.",
-      "source_quote": "that's been going on for the past week as well."
+      "source_quote": "that's been going on for the past week as well.",
+      "importance": "key",
+      "key_reason": "Saddle (groin) numbness is a classic red flag for cauda equina syndrome and is critical for diagnosis."
     },
     {
       "id": "groin_numbness_character",
@@ -84,7 +88,9 @@
       "category": "presenting complaint",
       "clinical": "Pain radiates down the legs.",
       "lay": "It does shoot down my legs.",
-      "source_quote": "it does shoot down my legs."
+      "source_quote": "it does shoot down my legs.",
+      "importance": "key",
+      "key_reason": "Radiation of pain down the legs suggests nerve root involvement, supporting the diagnosis of cauda equina syndrome."
     },
     {
       "id": "leg_weakness",
@@ -98,7 +104,9 @@
       "category": "presenting complaint",
       "clinical": "Progression of leg weakness.",
       "lay": "It feels like it's getting worse.",
-      "source_quote": "It feels like it's getting worse."
+      "source_quote": "It feels like it's getting worse.",
+      "importance": "key",
+      "key_reason": "Progressive leg weakness indicates neurological compromise and is a key red flag for cauda equina syndrome."
     },
     {
       "id": "motor_vehicle_accident",
@@ -304,5 +312,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Urinary and sensory symptoms duration",
+      "fact_ids": [
+        "bladder_accidents_duration",
+        "groin_numbness_duration"
+      ]
+    },
+    {
+      "label": "Leg pain and weakness progression",
+      "fact_ids": [
+        "pain_radiation",
+        "leg_weakness_progression"
+      ]
+    }
+  ]
 }

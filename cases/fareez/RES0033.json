@@ -43,7 +43,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started after physical activity.",
       "lay": "I remember I was in Phys.Ed and we were just doing some laps and that's when I just really started coughing.",
-      "source_quote": "P: So like six months ago I remember I was in just in Phys.Ed and we were just doing some laps and that's when I just really started coughing."
+      "source_quote": "P: So like six months ago I remember I was in just in Phys.Ed and we were just doing some laps and that's when I just really started coughing.",
+      "importance": "key",
+      "key_reason": "Cough starting after physical activity is a classic feature of asthma, especially exercise-induced asthma."
     },
     {
       "id": "sputum_amount",
@@ -148,7 +150,9 @@
       "category": "presenting complaint",
       "clinical": "Sleep disturbed due to coughing at night.",
       "lay": "I've started coughing at night and woke myself up, so sleep has been a little bit disturbed.",
-      "source_quote": "P: I feel like sometimes just in the past few weeks, like I started coughing at night and woke myself up."
+      "source_quote": "P: I feel like sometimes just in the past few weeks, like I started coughing at night and woke myself up.",
+      "importance": "key",
+      "key_reason": "Nocturnal cough disturbing sleep is highly suggestive of asthma and helps distinguish it from other causes of cough."
     },
     {
       "id": "no_tb_exposure",
@@ -169,14 +173,18 @@
       "category": "past medical history",
       "clinical": "History of eczema.",
       "lay": "I have eczema but nothing else.",
-      "source_quote": "P: Just just like with the skin I I I have eczema but nothing else."
+      "source_quote": "P: Just just like with the skin I I I have eczema but nothing else.",
+      "importance": "key",
+      "key_reason": "A personal history of eczema is a strong risk factor for asthma due to the atopic triad."
     },
     {
       "id": "animal_allergies",
       "category": "allergies",
       "clinical": "Allergic to animals, exacerbates eczema.",
       "lay": "I do have allergies like sometimes around animals.",
-      "source_quote": "P: I I do have allergies like sometimes around like animals."
+      "source_quote": "P: I I do have allergies like sometimes around like animals.",
+      "importance": "key",
+      "key_reason": "Allergies to animals indicate atopy, which is a major risk factor for asthma."
     },
     {
       "id": "no_hospitalizations",
@@ -272,5 +280,27 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sleep disturbance",
+      "fact_ids": [
+        "cough_onset",
+        "sleep_disturbance"
+      ]
+    },
+    {
+      "label": "Eczema and animal allergies",
+      "fact_ids": [
+        "eczema_history",
+        "animal_allergies"
+      ]
+    }
+  ]
 }

@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Acute onset of dyspnea.",
       "lay": "It just started this morning.",
-      "source_quote": "Yeah."
+      "source_quote": "Yeah.",
+      "importance": "key",
+      "key_reason": "Acute onset of dyspnea is a classic presenting feature of pulmonary embolism and distinguishes it from more chronic causes of breathlessness."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -70,7 +72,9 @@
       "category": "presenting complaint",
       "clinical": "Sharp pain with deep breaths.",
       "lay": "Maybe when I take a very deep breath, then yeah. It just kind of I feel like this sharp pain.",
-      "source_quote": "Maybe when I take a very deep breath, then yeah. It just kind of I feel like this sharp pain."
+      "source_quote": "Maybe when I take a very deep breath, then yeah. It just kind of I feel like this sharp pain.",
+      "importance": "key",
+      "key_reason": "Pleuritic chest pain (sharp pain with deep breaths) is a key symptom that helps differentiate pulmonary embolism from other causes of dyspnea such as heart failure or pneumonia."
     },
     {
       "id": "no_previous_shortness_of_breath",
@@ -189,7 +193,9 @@
       "category": "past medical history",
       "clinical": "Recent hospitalization for hip fracture.",
       "lay": "I did just get out of the hospital so maybe I could have had some contact.",
-      "source_quote": "I did just get out of the hospital so maybe I could have had some contact."
+      "source_quote": "I did just get out of the hospital so maybe I could have had some contact.",
+      "importance": "key",
+      "key_reason": "Recent hospitalization, especially for immobility after hip fracture, is a major risk factor for venous thromboembolism including pulmonary embolism."
     },
     {
       "id": "hospital_stay_duration",
@@ -322,5 +328,26 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing and chest pain symptoms",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "chest_pain_with_breathing"
+      ]
+    },
+    {
+      "label": "Recent hospital discharge",
+      "fact_ids": [
+        "recent_hospital_discharge"
+      ]
+    }
+  ]
 }

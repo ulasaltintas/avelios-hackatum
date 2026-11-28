@@ -31,14 +31,18 @@
       "category": "presenting complaint",
       "clinical": "Cough has been present for 3 days.",
       "lay": "It's been more like 3 days since he started coughing.",
-      "source_quote": "it's been more like 3 three days like Wednesday is when he came home and then, and then today's Friday."
+      "source_quote": "it's been more like 3 three days like Wednesday is when he came home and then, and then today's Friday.",
+      "importance": "key",
+      "key_reason": "The duration of 3 days helps distinguish between acute and chronic causes and supports a viral etiology."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is dry.",
       "lay": "I think it's a dry cough.",
-      "source_quote": "I think it's dry."
+      "source_quote": "I think it's dry.",
+      "importance": "key",
+      "key_reason": "A dry cough is typical of many viral infections and helps differentiate from bacterial or allergic causes."
     },
     {
       "id": "cough_productive",
@@ -66,7 +70,9 @@
       "category": "presenting complaint",
       "clinical": "Fever started 3 days ago.",
       "lay": "He has had a fever for the past few days.",
-      "source_quote": "he actually has a fever."
+      "source_quote": "he actually has a fever.",
+      "importance": "key",
+      "key_reason": "Fever starting at the same time as the cough is a classic feature of viral infections and helps distinguish from isolated respiratory or non-infectious causes."
     },
     {
       "id": "appetite",
@@ -298,5 +304,26 @@
     "gender": "female",
     "age": 39,
     "occupation": "software developer"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, 3 days duration",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Fever: started 3 days ago",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    }
+  ]
 }

@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Cough lasting several months.",
       "lay": "She's had this cough for several months.",
-      "source_quote": "over these last uh several months she's had this uh this cough"
+      "source_quote": "over these last uh several months she's had this uh this cough",
+      "importance": "key",
+      "key_reason": "A chronic cough lasting several months is a key presenting feature of asthma in children."
     },
     {
       "id": "cough_onset",
@@ -42,21 +44,27 @@
       "category": "presenting complaint",
       "clinical": "Wheezing occurs during cough episodes.",
       "lay": "Sometimes she'll have a wheeze as well.",
-      "source_quote": "sometimes will have a wheeze as well"
+      "source_quote": "sometimes will have a wheeze as well",
+      "importance": "key",
+      "key_reason": "Wheezing during cough episodes is a classic symptom of asthma and helps distinguish it from other causes of chronic cough."
     },
     {
       "id": "shortness_of_breath",
       "category": "presenting complaint",
       "clinical": "Shortness of breath occurs during cough episodes.",
       "lay": "She has some shortness of breath.",
-      "source_quote": "yeah she she has some shortness of breath."
+      "source_quote": "yeah she she has some shortness of breath.",
+      "importance": "key",
+      "key_reason": "Shortness of breath during episodes is a cardinal symptom of asthma and indicates airway involvement."
     },
     {
       "id": "cough_triggers_exertion",
       "category": "presenting complaint",
       "clinical": "Cough is triggered by exertion.",
       "lay": "The first time I was made aware of it was in gym class after some exercise.",
-      "source_quote": "the like the first time that um that I was made aware of it was yeah in in gym class so it would've been after some exercise."
+      "source_quote": "the like the first time that um that I was made aware of it was yeah in in gym class so it would've been after some exercise.",
+      "importance": "key",
+      "key_reason": "Cough triggered by exertion is highly suggestive of asthma and helps differentiate it from other causes of cough."
     },
     {
       "id": "cough_triggers_dust",
@@ -77,7 +85,9 @@
       "category": "presenting complaint",
       "clinical": "Cough occurs at night.",
       "lay": "Sometimes she'll get a cough at night time too.",
-      "source_quote": "sometimes she'll get a cough at night time too."
+      "source_quote": "sometimes she'll get a cough at night time too.",
+      "importance": "key",
+      "key_reason": "Nocturnal cough is characteristic of asthma and helps distinguish it from other respiratory conditions."
     },
     {
       "id": "no_sputum",
@@ -203,7 +213,9 @@
       "category": "past medical history",
       "clinical": "Seasonal allergies with runny nose and itchy eyes.",
       "lay": "She does get symptoms that uh kind of change with um seasons, like she'll get a runny nose and some itchy eyes.",
-      "source_quote": "she does get symptoms that uh kind of change with um seasons, like she'll get a runny nose and some itchy eyes."
+      "source_quote": "she does get symptoms that uh kind of change with um seasons, like she'll get a runny nose and some itchy eyes.",
+      "importance": "key",
+      "key_reason": "A history of seasonal allergies is a strong risk factor for asthma and supports the diagnosis."
     },
     {
       "id": "allergy_medication",
@@ -304,5 +316,34 @@
     "gender": "female",
     "age": 43,
     "occupation": "construction worker"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough features and triggers",
+      "fact_ids": [
+        "cough_duration",
+        "cough_triggers_exertion",
+        "cough_night"
+      ]
+    },
+    {
+      "label": "Wheezing and shortness of breath",
+      "fact_ids": [
+        "wheezing",
+        "shortness_of_breath"
+      ]
+    },
+    {
+      "label": "History of seasonal allergies",
+      "fact_ids": [
+        "seasonal_allergies"
+      ]
+    }
+  ]
 }

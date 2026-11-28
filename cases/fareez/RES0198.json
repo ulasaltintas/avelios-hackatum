@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of nasal congestion.",
       "lay": "It's been on and off for the past week.",
-      "source_quote": "that's been on and off, as well as a runny nose for the past week"
+      "source_quote": "that's been on and off, as well as a runny nose for the past week",
+      "importance": "key",
+      "key_reason": "Duration of nasal congestion is essential to characterize the main symptom and distinguish acute from chronic causes."
     },
     {
       "id": "runny_nose_duration",
       "category": "presenting complaint",
       "clinical": "Duration of rhinorrhea.",
       "lay": "I've had a runny nose for the past week.",
-      "source_quote": "as well as a runny nose for the past week"
+      "source_quote": "as well as a runny nose for the past week",
+      "importance": "key",
+      "key_reason": "Duration of rhinorrhea helps define the timeline and supports an acute viral etiology like the common cold."
     },
     {
       "id": "runny_nose_character",
       "category": "presenting complaint",
       "clinical": "Character of nasal discharge.",
       "lay": "It's mostly clear.",
-      "source_quote": "It's mostly clear."
+      "source_quote": "It's mostly clear.",
+      "importance": "key",
+      "key_reason": "The character of nasal discharge (clear vs. purulent) helps differentiate viral from bacterial or allergic causes."
     },
     {
       "id": "cough",
@@ -342,5 +348,21 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Nasal symptoms: congestion and rhinorrhea",
+      "fact_ids": [
+        "stuffy_nose_duration",
+        "runny_nose_duration",
+        "runny_nose_character"
+      ]
+    }
+  ]
 }

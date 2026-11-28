@@ -38,7 +38,9 @@
       "category": "presenting complaint",
       "clinical": "Headache is throbbing in nature.",
       "lay": "I guess it's throbbing.",
-      "source_quote": "I guess it's throbbing."
+      "source_quote": "I guess it's throbbing.",
+      "importance": "key",
+      "key_reason": "A throbbing headache is characteristic of migraine and helps distinguish it from other headache types."
     },
     {
       "id": "headache_severity",
@@ -52,7 +54,9 @@
       "category": "presenting complaint",
       "clinical": "Patient feels nauseous and has vomited.",
       "lay": "I just feel like I need to vomit.",
-      "source_quote": "I just feel like I need to vomit."
+      "source_quote": "I just feel like I need to vomit.",
+      "importance": "key",
+      "key_reason": "Nausea (and vomiting) are common associated symptoms of migraine and support the diagnosis."
     },
     {
       "id": "vomiting",
@@ -66,7 +70,9 @@
       "category": "presenting complaint",
       "clinical": "Patient experienced zig-zag lines in vision before headache onset.",
       "lay": "I noticed some zig-zag lines in my vision a few minutes before the headache started.",
-      "source_quote": "I noticed some zig-zag lines in my vision a few minutes before the headache started."
+      "source_quote": "I noticed some zig-zag lines in my vision a few minutes before the headache started.",
+      "importance": "key",
+      "key_reason": "The presence of a visual aura (zig-zag lines) is a classic feature of migraine with aura and helps differentiate it from tension or cluster headaches."
     },
     {
       "id": "blurred_vision",
@@ -80,7 +86,9 @@
       "category": "presenting complaint",
       "clinical": "Patient is sensitive to bright lights.",
       "lay": "The light's really hurting my eyes.",
-      "source_quote": "the light's really hurting my eyes."
+      "source_quote": "the light's really hurting my eyes.",
+      "importance": "key",
+      "key_reason": "Sensitivity to light is a key associated symptom of migraine and helps distinguish it from other causes of headache."
     },
     {
       "id": "no_fever",
@@ -115,7 +123,9 @@
       "category": "family history",
       "clinical": "Patient's mother has migraines.",
       "lay": "My mum has migraines.",
-      "source_quote": "My mum has, has migraines."
+      "source_quote": "My mum has, has migraines.",
+      "importance": "key",
+      "key_reason": "A family history of migraines increases the likelihood of this diagnosis in the patient."
     },
     {
       "id": "family_history_thyroid",
@@ -201,5 +211,28 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Headache and associated symptoms",
+      "fact_ids": [
+        "headache_character",
+        "nausea",
+        "visual_aura",
+        "photophobia"
+      ]
+    },
+    {
+      "label": "Family history of migraines",
+      "fact_ids": [
+        "family_history_migraines"
+      ]
+    }
+  ]
 }

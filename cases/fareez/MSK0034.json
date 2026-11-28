@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Pain started after a fall yesterday.",
       "lay": "It just started after.",
-      "source_quote": "It just started after."
+      "source_quote": "It just started after.",
+      "importance": "key",
+      "key_reason": "The acute onset of hip pain after trauma is the main presenting complaint and is essential for diagnosis and management."
     },
     {
       "id": "fall_date",
@@ -45,21 +47,27 @@
       "category": "presenting complaint",
       "clinical": "Difficulty bearing weight on the right leg.",
       "lay": "It's painful for me to bear any weight on my right leg.",
-      "source_quote": "it's painful for me to bear any weight on my right leg."
+      "source_quote": "it's painful for me to bear any weight on my right leg.",
+      "importance": "key",
+      "key_reason": "Difficulty bearing weight is a key feature of significant hip pathology and helps distinguish serious injury from minor soft tissue trauma."
     },
     {
       "id": "limping",
       "category": "presenting complaint",
       "clinical": "Patient is limping after the fall.",
       "lay": "I'm still limping.",
-      "source_quote": "I'm still limping."
+      "source_quote": "I'm still limping.",
+      "importance": "key",
+      "key_reason": "A limp following trauma is a key sign of significant lower limb injury and is important for assessing severity."
     },
     {
       "id": "pain_location",
       "category": "presenting complaint",
       "clinical": "Pain located on the side of the hip and in the groin area.",
       "lay": "It's like on the side of my hip as well as like in the groin area.",
-      "source_quote": "It's like on the side of my hip as well as like in the groin area."
+      "source_quote": "It's like on the side of my hip as well as like in the groin area.",
+      "importance": "key",
+      "key_reason": "Pain in the hip and groin area localizes the problem to the hip joint, which is crucial for narrowing the differential diagnosis."
     },
     {
       "id": "pain_character",
@@ -308,5 +316,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Hip pain and location",
+      "fact_ids": [
+        "hip_pain_duration",
+        "pain_location"
+      ]
+    },
+    {
+      "label": "Mobility difficulties after fall",
+      "fact_ids": [
+        "weight_bearing_difficulty",
+        "limping"
+      ]
+    }
+  ]
 }

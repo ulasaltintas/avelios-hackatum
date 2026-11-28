@@ -238,5 +238,34 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_points": [
+    {
+      "label": "Sore throat and swallowing pain",
+      "fact_ids": [
+        "sore_throat_duration",
+        "sore_throat_character",
+        "sore_throat_swallowing_pain"
+      ]
+    },
+    {
+      "label": "Nasal congestion and runny nose",
+      "fact_ids": [
+        "runny_nose"
+      ]
+    },
+    {
+      "label": "Recent dry, constant cough",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Night sweats for four days",
+      "fact_ids": [
+        "night_sweats"
+      ]
+    }
+  ]
 }

@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough worsening over time.",
       "lay": "I've just had this cough that has gotten a lot worse.",
-      "source_quote": "I've just had this cough that it that has gotten a lot worse and really short of breath."
+      "source_quote": "I've just had this cough that it that has gotten a lot worse and really short of breath.",
+      "importance": "key",
+      "key_reason": "Worsening cough duration is a key feature of a COPD exacerbation and helps define the acute change from baseline."
     },
     {
       "id": "shortness_of_breath_duration",
       "category": "presenting complaint",
       "clinical": "Duration of shortness of breath worsening over time.",
       "lay": "I've just been finding it more and more difficult to breathe.",
-      "source_quote": "Yeah, just over the past, like 12 hours or so, I've just been finding it more and more difficult to to breathe."
+      "source_quote": "Yeah, just over the past, like 12 hours or so, I've just been finding it more and more difficult to to breathe.",
+      "importance": "key",
+      "key_reason": "Worsening shortness of breath is central to diagnosing a COPD exacerbation and distinguishes it from stable COPD."
     },
     {
       "id": "shortness_of_breath_at_rest",
       "category": "presenting complaint",
       "clinical": "Shortness of breath present at rest.",
       "lay": "Right now at rest I can like I'm OK, but it still is feeling increasingly difficult.",
-      "source_quote": "So like throughout the day, it's just been getting getting worse and the cough has been getting worse also."
+      "source_quote": "So like throughout the day, it's just been getting getting worse and the cough has been getting worse also.",
+      "importance": "key",
+      "key_reason": "Shortness of breath at rest is a red flag indicating a severe exacerbation that may require urgent intervention."
     },
     {
       "id": "cough_character",
@@ -49,7 +55,9 @@
       "category": "presenting complaint",
       "clinical": "Color of sputum is greenish and yellow.",
       "lay": "It's like greenish and yellow.",
-      "source_quote": "It's like greenish and yellow."
+      "source_quote": "It's like greenish and yellow.",
+      "importance": "key",
+      "key_reason": "Change in sputum color to greenish/yellow suggests an infective trigger, which is a common cause of COPD exacerbation and helps distinguish from non-infective causes."
     },
     {
       "id": "cough_frequency",
@@ -154,7 +162,9 @@
       "category": "past medical history",
       "clinical": "Diagnosed with COPD two years ago.",
       "lay": "I was diagnosed with COPD two years ago.",
-      "source_quote": "Yeah, I was diagnosed with COPD uh, two years ago."
+      "source_quote": "Yeah, I was diagnosed with COPD uh, two years ago.",
+      "importance": "key",
+      "key_reason": "A prior diagnosis of COPD is essential to make the diagnosis of a COPD exacerbation."
     },
     {
       "id": "past_medical_history_high_blood_pressure",
@@ -355,5 +365,33 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sputum changes",
+      "fact_ids": [
+        "cough_duration",
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "Shortness of breath worsening",
+      "fact_ids": [
+        "shortness_of_breath_duration",
+        "shortness_of_breath_at_rest"
+      ]
+    },
+    {
+      "label": "History of COPD",
+      "fact_ids": [
+        "past_medical_history_copd"
+      ]
+    }
+  ]
 }

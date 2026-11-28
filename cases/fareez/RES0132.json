@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Cough lasting for three days.",
       "lay": "I've been coughing nonstop for the past three days.",
-      "source_quote": "I have been coughing nonstop for the past three days."
+      "source_quote": "I have been coughing nonstop for the past three days.",
+      "importance": "key",
+      "key_reason": "A new or worsening cough is a cardinal symptom of a COPD exacerbation and helps define the acute episode."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "Shortness of breath started today.",
       "lay": "Today I have been feeling very short of breath.",
-      "source_quote": "today I have been feeling very short of breath."
+      "source_quote": "today I have been feeling very short of breath.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a key feature of a COPD exacerbation and distinguishes it from stable disease."
     },
     {
       "id": "cough_triggers",
@@ -49,7 +53,9 @@
       "category": "presenting complaint",
       "clinical": "Sputum is yellow.",
       "lay": "Yes, it's yellow.",
-      "source_quote": "Um yes, it's yellow."
+      "source_quote": "Um yes, it's yellow.",
+      "importance": "key",
+      "key_reason": "Change in sputum color (yellow) suggests an infective trigger, which is a common cause of COPD exacerbations and helps distinguish from non-infective causes."
     },
     {
       "id": "sputum_blood",
@@ -77,7 +83,9 @@
       "category": "presenting complaint",
       "clinical": "Experiencing some wheezing.",
       "lay": "A little bit, yeah.",
-      "source_quote": "A little bit, yeah."
+      "source_quote": "A little bit, yeah.",
+      "importance": "key",
+      "key_reason": "Wheezing is a typical symptom of airway obstruction in COPD exacerbations and supports the diagnosis."
     },
     {
       "id": "infectious_symptoms",
@@ -189,7 +197,9 @@
       "category": "past medical history",
       "clinical": "Diagnosed with COPD five years ago.",
       "lay": "I was diagnosed with COPD about five years back.",
-      "source_quote": "I was diagnosed with COPD about five years back."
+      "source_quote": "I was diagnosed with COPD about five years back.",
+      "importance": "key",
+      "key_reason": "A prior diagnosis of COPD is essential to diagnose an exacerbation of COPD rather than another acute respiratory illness."
     },
     {
       "id": "gallbladder_removal",
@@ -331,5 +341,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and sputum",
+      "fact_ids": [
+        "cough_duration",
+        "sputum_color"
+      ]
+    },
+    {
+      "label": "Breathing symptoms",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "wheeze"
+      ]
+    },
+    {
+      "label": "COPD history",
+      "fact_ids": [
+        "copd_history"
+      ]
+    }
+  ]
 }

@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Cough started a couple of weeks ago.",
       "lay": "The cough started maybe a couple of weeks ago.",
-      "source_quote": "So yeah, like the cough started, uh, started maybe a couple of weeks ago."
+      "source_quote": "So yeah, like the cough started, uh, started maybe a couple of weeks ago.",
+      "importance": "key",
+      "key_reason": "A subacute cough (weeks) is a classic presenting feature of pulmonary tuberculosis and distinguishes it from acute infections."
     },
     {
       "id": "cough_worsening",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "First noticed blood in sputum two days ago.",
       "lay": "I first saw some blood two days ago.",
-      "source_quote": "So I, I first saw some blood, uhm, two days ago."
+      "source_quote": "So I, I first saw some blood, uhm, two days ago.",
+      "importance": "key",
+      "key_reason": "Hemoptysis (blood in sputum) is a key symptom of active pulmonary TB and is important for diagnosis and urgency."
     },
     {
       "id": "blood_in_sputum_frequency",
@@ -105,14 +109,18 @@
       "category": "presenting complaint",
       "clinical": "Experiencing night sweats intermittently.",
       "lay": "I've been sweating at night.",
-      "source_quote": "I have been sweating at night, but, uh, yeah that's it."
+      "source_quote": "I have been sweating at night, but, uh, yeah that's it.",
+      "importance": "key",
+      "key_reason": "Night sweats are a classic constitutional symptom of tuberculosis and help distinguish it from other causes of cough."
     },
     {
       "id": "weight_loss",
       "category": "presenting complaint",
       "clinical": "Lost 20 pounds over the last two months.",
       "lay": "I'm down 20 pounds. I thought that was great.",
-      "source_quote": "Yeah, I I have actually. I'm I'm down 20 pounds."
+      "source_quote": "Yeah, I I have actually. I'm I'm down 20 pounds.",
+      "importance": "key",
+      "key_reason": "Significant unintentional weight loss is a hallmark of chronic infections like TB and is a key diagnostic clue."
     },
     {
       "id": "fatigue",
@@ -217,7 +225,9 @@
       "category": "past medical history",
       "clinical": "Patient has type 2 diabetes.",
       "lay": "Yeah I do have uh, type 2 diabetes.",
-      "source_quote": "Yeah I do have uh, type 2 diabetes."
+      "source_quote": "Yeah I do have uh, type 2 diabetes.",
+      "importance": "key",
+      "key_reason": "Diabetes is a major risk factor for developing active tuberculosis due to impaired immunity."
     },
     {
       "id": "high_blood_pressure",
@@ -362,5 +372,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and blood in sputum",
+      "fact_ids": [
+        "cough_onset",
+        "blood_in_sputum_onset"
+      ]
+    },
+    {
+      "label": "Night sweats and weight loss",
+      "fact_ids": [
+        "night_sweats",
+        "weight_loss"
+      ]
+    },
+    {
+      "label": "History of type 2 diabetes",
+      "fact_ids": [
+        "diabetes"
+      ]
+    }
+  ]
 }

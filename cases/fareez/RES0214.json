@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Fever lasting for three days.",
       "lay": "I've had this terrible fever for the past three days.",
-      "source_quote": "I've had this terrible fever for the past three days um and just before that I had a stuffy nose um and I had a sore throat, well I still do, um and it's just not going away, so I thought I should just come in and see if I have covid or what it is."
+      "source_quote": "I've had this terrible fever for the past three days um and just before that I had a stuffy nose um and I had a sore throat, well I still do, um and it's just not going away, so I thought I should just come in and see if I have covid or what it is.",
+      "importance": "key",
+      "key_reason": "Fever for three days is a key presenting symptom that helps define the illness and its timeline."
     },
     {
       "id": "stuffy_nose_onset",
       "category": "presenting complaint",
       "clinical": "Onset of stuffy nose before fever.",
       "lay": "It started with a stuffy nose.",
-      "source_quote": "Yes."
+      "source_quote": "Yes.",
+      "importance": "key",
+      "key_reason": "Onset of stuffy nose before fever is typical for viral URTI and helps distinguish it from other causes of fever."
     },
     {
       "id": "fever_progression",
@@ -42,7 +46,9 @@
       "category": "presenting complaint",
       "clinical": "Sore throat present.",
       "lay": "I still have a sore throat.",
-      "source_quote": "I had a sore throat, well I still do."
+      "source_quote": "I had a sore throat, well I still do.",
+      "importance": "key",
+      "key_reason": "Sore throat is a classic symptom of viral upper respiratory infections and helps define the syndrome."
     },
     {
       "id": "muscle_ache_duration",
@@ -77,7 +83,9 @@
       "category": "negatives",
       "clinical": "No neck stiffness reported.",
       "lay": "No, I don't have neck stiffness.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of neck stiffness is important to rule out meningitis, a dangerous alternative diagnosis."
     },
     {
       "id": "no_headaches",
@@ -91,7 +99,9 @@
       "category": "negatives",
       "clinical": "No cough reported.",
       "lay": "No cough.",
-      "source_quote": "No cough."
+      "source_quote": "No cough.",
+      "importance": "key",
+      "key_reason": "Absence of cough helps distinguish this from other respiratory infections such as bronchitis or COVID-19."
     },
     {
       "id": "no_abdominal_pain",
@@ -259,7 +269,9 @@
       "category": "family history",
       "clinical": "Husband has similar symptoms for the past week.",
       "lay": "My husband has also been experiencing similar symptoms for the past week.",
-      "source_quote": "Um my husband has also been experiencing similar symptoms for the past week."
+      "source_quote": "Um my husband has also been experiencing similar symptoms for the past week.",
+      "importance": "key",
+      "key_reason": "Having a close contact (husband) with similar symptoms supports a viral infectious etiology."
     },
     {
       "id": "no_recent_travel",
@@ -309,5 +321,39 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fever and sore throat",
+      "fact_ids": [
+        "fever_duration",
+        "sore_throat_present"
+      ]
+    },
+    {
+      "label": "Stuffy nose before fever",
+      "fact_ids": [
+        "stuffy_nose_onset"
+      ]
+    },
+    {
+      "label": "No cough or neck stiffness",
+      "fact_ids": [
+        "no_neck_stiffness",
+        "no_cough"
+      ]
+    },
+    {
+      "label": "Husband with similar symptoms",
+      "fact_ids": [
+        "husband_symptoms"
+      ]
+    }
+  ]
 }

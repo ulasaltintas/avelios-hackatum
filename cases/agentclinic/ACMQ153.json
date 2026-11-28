@@ -41,13 +41,14 @@
       "clinical": "Systolic blood pressure is low at 60 mm Hg.",
       "lay": "I have low blood pressure.",
       "source_quote": "Low palpable systolic blood pressure at 60 mm Hg",
-      "importance": "supporting",
+      "importance": "key",
       "keywords": [
         "blood pressure",
         "low",
         "systolic",
         "palpable"
-      ]
+      ],
+      "key_reason": "Hypotension is a critical red flag in cardiac contusion, indicating possible cardiogenic shock or tamponade."
     },
     {
       "id": "irregular_pulse",
@@ -55,13 +56,14 @@
       "clinical": "Pulse is irregularly irregular at 141 beats per minute.",
       "lay": "My pulse is irregular.",
       "source_quote": "Irregularly irregular pulse at 141/min",
-      "importance": "supporting",
+      "importance": "key",
       "keywords": [
         "pulse",
         "irregular",
         "heart rate",
         "beats"
-      ]
+      ],
+      "key_reason": "An irregularly irregular pulse suggests arrhythmia, which is a common complication of cardiac contusion and helps distinguish it from other trauma-related causes of shock."
     },
     {
       "id": "multiple_ecchymoses",
@@ -69,13 +71,14 @@
       "clinical": "Multiple ecchymoses noted over the chest.",
       "lay": "I have bruises on my chest.",
       "source_quote": "Multiple ecchymoses over the chest",
-      "importance": "supporting",
+      "importance": "key",
       "keywords": [
         "ecchymoses",
         "bruises",
         "chest",
         "injuries"
-      ]
+      ],
+      "key_reason": "Chest wall ecchymoses indicate significant blunt chest trauma, a key risk factor for cardiac contusion."
     },
     {
       "id": "lacerations",
@@ -97,13 +100,14 @@
       "clinical": "Jugular venous pressure is increased.",
       "lay": "I feel pressure in my neck.",
       "source_quote": "Increased jugular venous pressure",
-      "importance": "supporting",
+      "importance": "key",
       "keywords": [
         "jugular",
         "venous pressure",
         "increased",
         "neck"
-      ]
+      ],
+      "key_reason": "Raised JVP suggests impaired cardiac function or tamponade, supporting the diagnosis of cardiac contusion over isolated respiratory or abdominal injuries."
     },
     {
       "id": "bilateral_crackles",
@@ -199,5 +203,27 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Circulatory instability",
+      "fact_ids": [
+        "low_blood_pressure",
+        "irregular_pulse",
+        "increased_jugular_venous_pressure"
+      ]
+    },
+    {
+      "label": "Chest bruising",
+      "fact_ids": [
+        "multiple_ecchymoses"
+      ]
+    }
+  ]
 }

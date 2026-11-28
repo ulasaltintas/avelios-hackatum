@@ -35,7 +35,9 @@
       "category": "presenting complaint",
       "clinical": "Coughing fits are worse during exercise.",
       "lay": "It's basically worse when I'm doing some sort of an exercise such as walking or being in the gym class.",
-      "source_quote": "Yeah. Yeah, and then also like, I remember when I was walking down the street and someone was smoking and then I just completely just started having that episode right after I walked past them."
+      "source_quote": "Yeah. Yeah, and then also like, I remember when I was walking down the street and someone was smoking and then I just completely just started having that episode right after I walked past them.",
+      "importance": "key",
+      "key_reason": "Exercise-induced symptoms are highly characteristic of asthma and help distinguish it from other causes of cough."
     },
     {
       "id": "coughing_fits_triggers_cold",
@@ -56,7 +58,9 @@
       "category": "presenting complaint",
       "clinical": "Patient experiences difficulty breathing during coughing fits.",
       "lay": "Sometimes I also felt like I couldn't breathe.",
-      "source_quote": "Yeah, like a couple of times it got really bad where I had to um like, it was difficult get, it was, it was like I was trying to take deep breaths for air, but uh it was, it just felt like I couldn't."
+      "source_quote": "Yeah, like a couple of times it got really bad where I had to um like, it was difficult get, it was, it was like I was trying to take deep breaths for air, but uh it was, it just felt like I couldn't.",
+      "importance": "key",
+      "key_reason": "Difficulty breathing during coughing fits is a key feature of asthma and indicates airway involvement."
     },
     {
       "id": "cough_character",
@@ -196,14 +200,18 @@
       "category": "presenting complaint",
       "clinical": "Wheezing noted during breathing.",
       "lay": "There's like this weird noise I started making like right after when I'm trying to take deep breaths in.",
-      "source_quote": "Uh yeah, it's like pretty, it can get pretty harsh. I also noticed like uh, there's like this weird noise I started making like right after when I'm trying to take deep breaths in."
+      "source_quote": "Uh yeah, it's like pretty, it can get pretty harsh. I also noticed like uh, there's like this weird noise I started making like right after when I'm trying to take deep breaths in.",
+      "importance": "key",
+      "key_reason": "Wheezing is a cardinal symptom of asthma and is essential for diagnosis."
     },
     {
       "id": "eczema_history",
       "category": "past medical history",
       "clinical": "History of eczema as a child.",
       "lay": "At one point I was using like this cream um, probably when I was ten. Just for some eczema on my hands.",
-      "source_quote": "Oh I, yeah, so I did I, at one point I was using like this cream um, probably when I was ten. Just for some eczema on my hands."
+      "source_quote": "Oh I, yeah, so I did I, at one point I was using like this cream um, probably when I was ten. Just for some eczema on my hands.",
+      "importance": "key",
+      "key_reason": "A personal history of eczema suggests atopy, which is closely linked to asthma."
     },
     {
       "id": "no_allergic_rhinitis",
@@ -252,7 +260,9 @@
       "category": "family history",
       "clinical": "Family history of asthma in older sister.",
       "lay": "My older sister has asthma.",
-      "source_quote": "Um, my older sister has asthma."
+      "source_quote": "Um, my older sister has asthma.",
+      "importance": "key",
+      "key_reason": "A family history of asthma is a strong risk factor and supports the diagnosis in this patient."
     },
     {
       "id": "family_high_blood_pressure_history",
@@ -336,5 +346,28 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Breathing symptoms: cough, wheeze, dyspnoea",
+      "fact_ids": [
+        "coughing_fits_triggers_exercise",
+        "difficulty_breathing",
+        "wheezing"
+      ]
+    },
+    {
+      "label": "Personal and family atopy history",
+      "fact_ids": [
+        "eczema_history",
+        "family_asthma_history"
+      ]
+    }
+  ]
 }

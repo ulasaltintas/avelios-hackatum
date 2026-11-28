@@ -44,7 +44,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of difficulty swallowing.",
       "lay": "The trouble swallowing started yesterday.",
-      "source_quote": "that started yesterday as well."
+      "source_quote": "that started yesterday as well.",
+      "importance": "key",
+      "key_reason": "Acute onset of difficulty swallowing is a key presenting feature of epiglottitis and helps distinguish it from other causes of fever in children."
     },
     {
       "id": "difficulty_swallowing_duration",
@@ -58,7 +60,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "Shortness of breath started yesterday.",
-      "source_quote": "Shortness of breath started yesterday as well."
+      "source_quote": "Shortness of breath started yesterday as well.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a red flag for impending airway compromise in epiglottitis."
     },
     {
       "id": "shortness_of_breath_duration",
@@ -72,7 +76,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of drooling.",
       "lay": "She's been drooling a little bit today.",
-      "source_quote": "Yeah, a little bit today."
+      "source_quote": "Yeah, a little bit today.",
+      "importance": "key",
+      "key_reason": "Sudden onset of drooling is highly suggestive of epiglottitis and helps differentiate it from other upper respiratory tract infections."
     },
     {
       "id": "irritability",
@@ -128,7 +134,9 @@
       "category": "past medical history",
       "clinical": "Immunization status regarding H. flu vaccine.",
       "lay": "Her immunizations are up to date except for the H. flu vaccine.",
-      "source_quote": "Um, yes, she didn't get the H. flu vaccine though."
+      "source_quote": "Um, yes, she didn't get the H. flu vaccine though.",
+      "importance": "key",
+      "key_reason": "Incomplete immunization against Haemophilus influenzae type b is a major risk factor for epiglottitis in young children."
     },
     {
       "id": "hospitalization_negatives",
@@ -221,5 +229,37 @@
     "gender": "female",
     "age": 25,
     "occupation": "office administrator"
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Difficulty swallowing onset",
+      "fact_ids": [
+        "difficulty_swallowing_onset"
+      ]
+    },
+    {
+      "label": "Shortness of breath onset",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    },
+    {
+      "label": "Drooling onset",
+      "fact_ids": [
+        "drooling_onset"
+      ]
+    },
+    {
+      "label": "H. flu immunization status",
+      "fact_ids": [
+        "immunization_status"
+      ]
+    }
+  ]
 }

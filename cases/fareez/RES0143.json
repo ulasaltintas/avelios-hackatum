@@ -21,14 +21,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is two weeks.",
       "lay": "I've been having this cough for the last two weeks.",
-      "source_quote": "I've been having this cough for um, the last two weeks and it just, is not going away."
+      "source_quote": "I've been having this cough for um, the last two weeks and it just, is not going away.",
+      "importance": "key",
+      "key_reason": "The duration of cough (two weeks) is essential to characterize the illness and distinguish between acute and chronic causes."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is dry and non-productive.",
       "lay": "It's more of just like a dry cough.",
-      "source_quote": "it's more of just like a dry cough."
+      "source_quote": "it's more of just like a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry, non-productive cough is typical of the common cold and helps differentiate from other causes like pneumonia or bronchitis."
     },
     {
       "id": "no_hemoptysis",
@@ -42,14 +46,18 @@
       "category": "presenting complaint",
       "clinical": "Duration of runny nose is one week.",
       "lay": "I've also been getting a runny nose for the last week.",
-      "source_quote": "I've also been getting like, just a runny nose for the last couple, I would take the whole week, all of last week."
+      "source_quote": "I've also been getting like, just a runny nose for the last couple, I would take the whole week, all of last week.",
+      "importance": "key",
+      "key_reason": "The duration of runny nose (one week) is a key symptom of the common cold and helps establish the timeline of illness."
     },
     {
       "id": "runny_nose_character",
       "category": "presenting complaint",
       "clinical": "Runny nose discharge is clear.",
       "lay": "It's pretty clear.",
-      "source_quote": "it's, it's pretty clear."
+      "source_quote": "it's, it's pretty clear.",
+      "importance": "key",
+      "key_reason": "Clear nasal discharge supports a viral etiology (like the common cold) and helps distinguish from bacterial sinusitis, which often has purulent discharge."
     },
     {
       "id": "cough_improvement",
@@ -105,7 +113,9 @@
       "category": "negatives",
       "clinical": "No difficulties with breathing reported.",
       "lay": "No, nothing like that.",
-      "source_quote": "Um, no, nothing like that."
+      "source_quote": "Um, no, nothing like that.",
+      "importance": "key",
+      "key_reason": "Absence of breathing difficulties is crucial to rule out more serious respiratory conditions such as pneumonia or asthma exacerbation."
     },
     {
       "id": "no_chest_pain",
@@ -302,5 +312,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: dry, non-productive, 2 weeks",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Runny nose: clear discharge, 1 week",
+      "fact_ids": [
+        "runny_nose_duration",
+        "runny_nose_character"
+      ]
+    },
+    {
+      "label": "Breathing: no difficulties",
+      "fact_ids": [
+        "no_breathing_difficulties"
+      ]
+    }
+  ]
 }

@@ -63,21 +63,27 @@
       "category": "presenting complaint",
       "clinical": "Cough started 3 days ago.",
       "lay": "The cough started about 3 days ago.",
-      "source_quote": "I would say about 3 days ago."
+      "source_quote": "I would say about 3 days ago.",
+      "importance": "key",
+      "key_reason": "The onset and duration of cough are essential to characterize the acute nature of the illness and distinguish it from chronic causes."
     },
     {
       "id": "shortness_of_breath_onset",
       "category": "presenting complaint",
       "clinical": "Shortness of breath started 1 day after cough.",
       "lay": "The shortness of breath has come on within the last day or so.",
-      "source_quote": "It's come on after that, the cough started first."
+      "source_quote": "It's come on after that, the cough started first.",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a key symptom that may indicate lower respiratory involvement or complications and helps define the severity and progression."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Wet cough with yellowish green sputum.",
       "lay": "I guess it's a wet cough because I've been bringing up some yellowish green phlegm.",
-      "source_quote": "I've been bringing up some yellowish green, kind of like phlegm, so um I guess a wet cough."
+      "source_quote": "I've been bringing up some yellowish green, kind of like phlegm, so um I guess a wet cough.",
+      "importance": "key",
+      "key_reason": "A wet cough with yellowish-green sputum suggests an infectious etiology and helps differentiate from non-infectious or dry cough causes."
     },
     {
       "id": "sputum_blood",
@@ -201,5 +207,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough: 3 days, wet, yellow-green sputum",
+      "fact_ids": [
+        "cough_onset",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Shortness of breath: onset after cough",
+      "fact_ids": [
+        "shortness_of_breath_onset"
+      ]
+    }
+  ]
 }

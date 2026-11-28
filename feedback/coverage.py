@@ -159,6 +159,35 @@ def _credit(a: dict) -> float:
     return SCORE[a.get("status", "not_covered")]
 
 
+def key_points(case: dict, status: dict, assessment: dict) -> list[dict]:
+    """The case's key facts as a short summarised list (case["key_points"], from scripts/mark_key_facts.py):
+    each point groups related key facts. Without saved points, every key fact is its own point.
+    A point is covered when all its facts are, partial when some are, not_covered when none are."""
+    by_id = {f["id"]: f for f in case["facts"]}
+    key_ids = [f["id"] for f in case["facts"] if f.get("importance") == "key"]
+    points = [{"label": p["label"], "fact_ids": [i for i in p["fact_ids"] if i in by_id]}
+              for p in case.get("key_points") or []]
+    grouped = {i for p in points for i in p["fact_ids"]}
+    points += [{"label": by_id[i]["clinical"], "fact_ids": [i]} for i in key_ids if i not in grouped]
+    out = []
+    for p in points:
+        if not p["fact_ids"]:
+            continue
+        states = [status.get(i, "not_covered") for i in p["fact_ids"]]
+        point_status = ("covered" if all(s == "covered" for s in states)
+                        else "not_covered" if all(s == "not_covered" for s in states) else "partial")
+        out.append({
+            "label": p["label"], "status": point_status, "fact_ids": p["fact_ids"],
+            "found": sum(s == "covered" for s in states), "total": len(states),
+            # each fact of the point with its own status, so a "partly" explains itself on the results screen
+            "facts": [{"clinical": by_id[i]["clinical"], "status": s, "evidence": assessment.get(i, {}).get("evidence", "")}
+                      for i, s in zip(p["fact_ids"], states)],
+            "evidence": [e for i in p["fact_ids"] if (e := assessment.get(i, {}).get("evidence"))],
+            "missing": [by_id[i]["clinical"] for i, s in zip(p["fact_ids"], states) if s != "covered"],
+        })
+    return out
+
+
 def coverage(case: dict, assessment: dict | list) -> dict:
     """Summarise an assessment (or a plain list of revealed ids). Partly covered facts get partial credit."""
     if isinstance(assessment, list):
@@ -189,4 +218,5 @@ def coverage(case: dict, assessment: dict | list) -> dict:
         "partial_key": [{"clinical": f["clinical"], "missing": assessment[f["id"]].get("missing", "")}
                         for f in key if status[f["id"]] == "partial"],
         "categories": categories,
+        "key_points": key_points(case, status, assessment),
     }

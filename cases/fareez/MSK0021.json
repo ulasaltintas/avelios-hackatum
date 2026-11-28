@@ -25,7 +25,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of knee pain for four weeks.",
       "lay": "It's been going on for the past four weeks, for the past month.",
-      "source_quote": "Yeah, I would say maybe it's been going on for the past four weeks, for the past month."
+      "source_quote": "Yeah, I would say maybe it's been going on for the past four weeks, for the past month.",
+      "importance": "key",
+      "key_reason": "A four-week duration establishes this as a subacute/chronic issue, which is typical for patellofemoral syndrome and helps rule out acute traumatic causes."
     },
     {
       "id": "knee_pain_character",
@@ -46,7 +48,9 @@
       "category": "presenting complaint",
       "clinical": "Knee pain worsens with running, walking down stairs, and squatting.",
       "lay": "If I'm out while running, what will bug it, but I think like that the main things that hurt are if I'm walking down stairs or if I'm squatting.",
-      "source_quote": "So if I'm out while running, what will bug it, but I think like that the main things that hurt are if I'm walking down stairs or if if I'm squatting."
+      "source_quote": "So if I'm out while running, what will bug it, but I think like that the main things that hurt are if I'm walking down stairs or if if I'm squatting.",
+      "importance": "key",
+      "key_reason": "Pain that worsens with running, walking down stairs, and squatting is classic for patellofemoral syndrome and helps distinguish it from other causes of knee pain."
     },
     {
       "id": "knee_pain_worsening",
@@ -270,7 +274,9 @@
       "category": "presenting complaint",
       "clinical": "Patient hears crackling sounds in the knee during certain movements.",
       "lay": "Yeah, yeah, sometimes I will hear, uhm, some, some like yeah, crackling sounds.",
-      "source_quote": "Yeah, yeah, sometimes I will hear, uhm, some, some like yeah, crackling sounds."
+      "source_quote": "Yeah, yeah, sometimes I will hear, uhm, some, some like yeah, crackling sounds.",
+      "importance": "key",
+      "key_reason": "Crackling (crepitus) with knee movement is a hallmark of patellofemoral syndrome and helps differentiate it from ligamentous or meniscal injuries."
     },
     {
       "id": "fh_none_known",
@@ -327,5 +333,26 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Knee pain duration and triggers",
+      "fact_ids": [
+        "knee_pain_duration",
+        "knee_pain_triggers"
+      ]
+    },
+    {
+      "label": "Knee crackling sounds",
+      "fact_ids": [
+        "knee_crackling_sounds"
+      ]
+    }
+  ]
 }

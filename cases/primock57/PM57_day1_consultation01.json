@@ -25,21 +25,27 @@
       "category": "presenting complaint",
       "clinical": "3 days of diarrhea",
       "lay": "I've just had some diarrhea for the last three days.",
-      "source_quote": "I've just had some diarrhea for the last three days."
+      "source_quote": "I've just had some diarrhea for the last three days.",
+      "importance": "key",
+      "key_reason": "The duration of diarrhea (3 days) is essential to establish the acute nature of the illness, which is typical for gastroenteritis."
     },
     {
       "id": "diarrhea_character",
       "category": "presenting complaint",
       "clinical": "Loose and watery stools",
       "lay": "It's like loose and watery stool.",
-      "source_quote": "it's like loose and watery stool."
+      "source_quote": "it's like loose and watery stool.",
+      "importance": "key",
+      "key_reason": "Loose and watery stools are characteristic of gastroenteritis and help distinguish it from other causes of diarrhea such as inflammatory bowel disease."
     },
     {
       "id": "diarrhea_frequency",
       "category": "presenting complaint",
       "clinical": "6-7 times a day",
       "lay": "I'm going to the toilet probably like six or seven times a day.",
-      "source_quote": "probably like six or seven times a day?"
+      "source_quote": "probably like six or seven times a day?",
+      "importance": "key",
+      "key_reason": "High frequency (6-7 times/day) supports the diagnosis of acute infectious diarrhea and helps assess severity and risk of dehydration."
     },
     {
       "id": "abdominal_pain_location",
@@ -102,7 +108,9 @@
       "category": "presenting complaint",
       "clinical": "Able to hold down fluids",
       "lay": "I've been able to hold down fluids.",
-      "source_quote": "I've been able to hold down fluids."
+      "source_quote": "I've been able to hold down fluids.",
+      "importance": "key",
+      "key_reason": "Ability to hold down fluids is crucial to rule out severe dehydration, a potential complication of gastroenteritis."
     },
     {
       "id": "food_intake",
@@ -116,7 +124,9 @@
       "category": "presenting complaint",
       "clinical": "Takeaway food 4 days ago",
       "lay": "I had takeaway about four days ago.",
-      "source_quote": "I had takeaway about four days ago."
+      "source_quote": "I had takeaway about four days ago.",
+      "importance": "key",
+      "key_reason": "Recent consumption of takeaway food is a key risk factor for infectious gastroenteritis due to potential foodborne pathogens."
     },
     {
       "id": "trigger_location",
@@ -130,7 +140,9 @@
       "category": "negatives",
       "clinical": "No blood in stool",
       "lay": "No, no blood, yeah, just watery and loose stool.",
-      "source_quote": "No, no blood, yeah, just watery and loose stool."
+      "source_quote": "No, no blood, yeah, just watery and loose stool.",
+      "importance": "key",
+      "key_reason": "Absence of blood in stool helps distinguish non-dysenteric gastroenteritis from more serious causes like bacterial dysentery or inflammatory bowel disease."
     },
     {
       "id": "no_blood_in_vomit",
@@ -249,5 +261,29 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Diarrhea details",
+      "fact_ids": [
+        "diarrhea_duration",
+        "diarrhea_character",
+        "diarrhea_frequency",
+        "no_blood_in_stool"
+      ]
+    },
+    {
+      "label": "Fluid intake and triggers",
+      "fact_ids": [
+        "fluid_intake",
+        "trigger_takeaway"
+      ]
+    }
+  ]
 }

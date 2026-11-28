@@ -25,7 +25,9 @@
       "category": "presenting complaint",
       "clinical": "Pain in the right foot started six hours ago.",
       "lay": "The pain in my right foot started six hours ago.",
-      "source_quote": "I've had this intense pain in my right foot for the past six hours."
+      "source_quote": "I've had this intense pain in my right foot for the past six hours.",
+      "importance": "key",
+      "key_reason": "Acute onset of pain is characteristic of gout and distinguishes it from chronic arthropathies."
     },
     {
       "id": "right_foot_pain_duration",
@@ -39,7 +41,9 @@
       "category": "presenting complaint",
       "clinical": "Pain located just below the big toe on the medial side.",
       "lay": "It's just below my big toe, kind of like on the medial side.",
-      "source_quote": "It's just below my big toe, kind of like on the medial side."
+      "source_quote": "It's just below my big toe, kind of like on the medial side.",
+      "importance": "key",
+      "key_reason": "Pain at the first metatarsophalangeal joint (medial side below big toe) is classic for gout."
     },
     {
       "id": "right_foot_pain_character",
@@ -312,7 +316,9 @@
       "category": "social history",
       "clinical": "Patient consumes about 2 glasses of wine a day and has started drinking beer daily.",
       "lay": "I usually have about 2 glasses of wine a day.",
-      "source_quote": "I usually have about 2 glasses of wine a day."
+      "source_quote": "I usually have about 2 glasses of wine a day.",
+      "importance": "key",
+      "key_reason": "Recent increase in alcohol intake, especially beer, is a well-known trigger for gout attacks."
     },
     {
       "id": "living_with_son",
@@ -333,21 +339,27 @@
       "category": "social history",
       "clinical": "Patient eats a lot of red meat.",
       "lay": "I eat a lot of red meats.",
-      "source_quote": "I eat a lot of red meats."
+      "source_quote": "I eat a lot of red meats.",
+      "importance": "key",
+      "key_reason": "High intake of red meat increases uric acid levels and is a classic risk factor for gout."
     },
     {
       "id": "redness_swelling",
       "category": "presenting complaint",
       "clinical": "Redness and swelling observed in the affected area.",
       "lay": "I see some redness and uh, some swelling in that area.",
-      "source_quote": "I see some redness and uh, some swelling in that area."
+      "source_quote": "I see some redness and uh, some swelling in that area.",
+      "importance": "key",
+      "key_reason": "Redness and swelling are key inflammatory signs supporting an acute gout flare."
     },
     {
       "id": "temperature_change",
       "category": "presenting complaint",
       "clinical": "Affected foot is warmer than the other.",
       "lay": "Yes, and the right one is definitely warmer than the left.",
-      "source_quote": "Yes, and the right one is definitely warmer than the left."
+      "source_quote": "Yes, and the right one is definitely warmer than the left.",
+      "importance": "key",
+      "key_reason": "Increased warmth over the joint is a hallmark of acute inflammatory arthritis such as gout."
     },
     {
       "id": "foot_deformity",
@@ -429,5 +441,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Right foot pain onset and location",
+      "fact_ids": [
+        "right_foot_pain_onset",
+        "right_foot_pain_location"
+      ]
+    },
+    {
+      "label": "Redness, swelling, and warmth of foot",
+      "fact_ids": [
+        "redness_swelling",
+        "temperature_change"
+      ]
+    },
+    {
+      "label": "Alcohol and red meat consumption",
+      "fact_ids": [
+        "alcohol_consumption",
+        "diet_red_meat"
+      ]
+    }
+  ]
 }

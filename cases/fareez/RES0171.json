@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Onset of shortness of breath.",
       "lay": "This started yesterday.",
-      "source_quote": "This started yesterday."
+      "source_quote": "This started yesterday.",
+      "importance": "key",
+      "key_reason": "Acute onset of shortness of breath is a classic presenting feature of pulmonary embolism and is essential to establish."
     },
     {
       "id": "shortness_of_breath_severity",
@@ -35,14 +37,18 @@
       "category": "presenting complaint",
       "clinical": "Progression of shortness of breath since onset.",
       "lay": "It's got worse.",
-      "source_quote": "It's mostly been that been the same or actually sorry it's got, got a little bit worse at first."
+      "source_quote": "It's mostly been that been the same or actually sorry it's got, got a little bit worse at first.",
+      "importance": "key",
+      "key_reason": "The progression of shortness of breath helps differentiate acute PE from more chronic or stable causes of dyspnea."
     },
     {
       "id": "chest_pain_onset",
       "category": "presenting complaint",
       "clinical": "Onset of chest pain with deep breaths.",
       "lay": "I get a chest pain when I take a deep breath.",
-      "source_quote": "when I take a deep breath I get a chest pain."
+      "source_quote": "when I take a deep breath I get a chest pain.",
+      "importance": "key",
+      "key_reason": "Sudden onset of pleuritic chest pain is a key symptom of pulmonary embolism and helps distinguish it from other causes of breathlessness."
     },
     {
       "id": "chest_pain_character",
@@ -77,14 +83,18 @@
       "category": "past medical history",
       "clinical": "Recent surgical history.",
       "lay": "About two weeks ago I had a hysterectomy.",
-      "source_quote": "about two weeks ago I had a hysterectomy 'cause I, for abnormal bleeding."
+      "source_quote": "about two weeks ago I had a hysterectomy 'cause I, for abnormal bleeding.",
+      "importance": "key",
+      "key_reason": "Recent surgery is a major risk factor for venous thromboembolism, including pulmonary embolism."
     },
     {
       "id": "leg_pain",
       "category": "presenting complaint",
       "clinical": "Presence of leg pain.",
       "lay": "My right calf is pretty sore.",
-      "source_quote": "Yeah, I have had actually, yeah my right my right calf is pretty sore."
+      "source_quote": "Yeah, I have had actually, yeah my right my right calf is pretty sore.",
+      "importance": "key",
+      "key_reason": "Leg pain may indicate deep vein thrombosis, which is the most common source of pulmonary emboli."
     },
     {
       "id": "high_bmi",
@@ -214,5 +224,38 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Shortness of breath onset and progression",
+      "fact_ids": [
+        "shortness_of_breath_onset",
+        "shortness_of_breath_progression"
+      ]
+    },
+    {
+      "label": "Chest pain with deep breaths",
+      "fact_ids": [
+        "chest_pain_onset"
+      ]
+    },
+    {
+      "label": "Recent surgery",
+      "fact_ids": [
+        "surgery"
+      ]
+    },
+    {
+      "label": "Leg pain",
+      "fact_ids": [
+        "leg_pain"
+      ]
+    }
+  ]
 }

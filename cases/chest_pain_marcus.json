@@ -12,149 +12,555 @@
   },
   "opening_line": "Hi, doctor. Thanks for seeing me so quickly.",
   "facts": [
-    {"id": "chief_complaint", "category": "presenting complaint", "importance": "key",
-     "keywords": ["brings", "problem", "trouble", "wrong"],
-     "clinical": "Chest pain, getting sharper",
-     "lay": "I've been having this chest pain, and it's getting sharper."},
-    {"id": "location", "category": "presenting complaint", "importance": "key",
-     "keywords": ["where", "located", "location", "side", "point"],
-     "clinical": "Left side of the chest",
-     "lay": "It's on the left side of my chest."},
-    {"id": "duration", "category": "presenting complaint", "importance": "key",
-     "keywords": ["when", "start", "started", "long", "hours"],
-     "clinical": "Started last night, about 8 hours ago",
-     "lay": "It started last night, so maybe eight hours now."},
-    {"id": "character", "category": "presenting complaint", "importance": "key",
-     "keywords": ["describe", "sharp", "burning", "dull", "ache", "feel", "kind"],
-     "clinical": "Sharp pain",
-     "lay": "It's pretty sharp."},
-    {"id": "timing", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["constant", "come", "go", "changing", "waves"],
-     "clinical": "Constant since onset",
-     "lay": "It's been pretty constant the whole time."},
-    {"id": "positional", "category": "presenting complaint", "importance": "key",
-     "keywords": ["lying", "laying", "lie", "position", "better", "worse", "relieve", "help", "sitting"],
-     "clinical": "Worse lying flat; eased by sitting up / not lying down",
-     "lay": "Lying down makes it a lot worse. Not lying down helps."},
-    {"id": "pleuritic", "category": "presenting complaint", "importance": "key",
-     "keywords": ["deep", "breath", "inhale", "breathing"],
-     "clinical": "Worse on deep inspiration",
-     "lay": "Maybe when I take a deep breath, yeah."},
-    {"id": "radiation", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["radiate", "radiating", "spread", "arm", "jaw", "shoulder", "back", "move"],
-     "clinical": "No radiation",
-     "lay": "No, it stays in the one spot."},
-    {"id": "severity", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["scale", "severe", "bad", "rate", "ten", "worst"],
-     "clinical": "Severity 7-8/10",
-     "lay": "I'd say a seven or eight out of ten. It's pretty bad."},
-    {"id": "onset_context", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["doing", "furniture", "injury", "hurt", "lifting", "trigger"],
-     "clinical": "Was moving furniture when it began; has done so before; no sense of injury",
-     "lay": "I was moving some furniture around when it started, but I've done that before, and I don't think I hurt myself."},
-    {"id": "shortness_of_breath", "category": "presenting complaint", "importance": "key",
-     "keywords": ["breath", "breathing", "breathe", "short", "breathless"],
-     "clinical": "Shortness of breath since the pain started",
-     "lay": "I'm having some trouble breathing, ever since the pain started."},
-    {"id": "lightheaded", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["dizzy", "lightheaded", "light", "headed", "faint"],
-     "clinical": "Mild lightheadedness",
-     "lay": "I feel a little lightheaded."},
-    {"id": "palpitations", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["heart", "racing", "pounding", "palpitations", "fast", "fluttering"],
-     "clinical": "Mild palpitations",
-     "lay": "My heart's been racing a little bit, yeah."},
-    {"id": "sweating", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["sweat", "sweaty", "sweating", "clammy"],
-     "clinical": "Sweaty only from the breathing difficulty",
-     "lay": "Only a bit, from struggling to breathe."},
-    {"id": "noisy_breathing", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["wheeze", "wheezing", "noisy", "whistle", "sounds"],
-     "clinical": "No wheeze heard; breathing noisy only when very short of breath",
-     "lay": "Not that I've heard. Well, maybe it gets a bit noisy when I'm really struggling to breathe."},
-    {"id": "neck_swelling", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["neck", "swollen", "swelling", "rash", "skin", "lump"],
-     "clinical": "No rash; neck appears mildly swollen, painless; no neck trauma",
-     "lay": "No rashes, but my neck seems a little swollen. It doesn't hurt, and I haven't hurt it."},
-    {"id": "first_episode", "category": "presenting complaint", "importance": "supporting",
-     "keywords": ["before", "previous", "happened", "first", "similar"],
-     "clinical": "No previous similar episodes",
-     "lay": "No, this has never happened to me before."},
-    {"id": "neg_systemic", "category": "negatives", "importance": "supporting",
-     "keywords": ["fever", "chills", "sweats", "night", "nausea", "vomiting", "sick", "infection", "unwell"],
-     "clinical": "No fever, chills, night sweats, nausea, vomiting or recent infectious symptoms",
-     "lay": "No, I haven't been sick. No fever, no chills, no sweats at night, no throwing up."},
-    {"id": "neg_respiratory", "category": "negatives", "importance": "supporting",
-     "keywords": ["cough", "coughing", "blood", "phlegm"],
-     "clinical": "No cough, no haemoptysis",
-     "lay": "No cough, and no blood or anything."},
-    {"id": "neg_other", "category": "negatives", "importance": "supporting",
-     "keywords": ["unconscious", "passed", "fainted", "stomach", "abdominal", "urine", "bowel", "immobile", "bed", "accident", "trauma"],
-     "clinical": "No syncope; no abdominal, urinary or bowel symptoms; no recent immobilisation; no chest, back or neck trauma",
-     "lay": "No, nothing like that. I haven't passed out, my stomach and toilet are fine, I haven't been laid up in bed, and I haven't had any accidents."},
-    {"id": "pmh_none", "category": "past medical history", "importance": "supporting",
-     "keywords": ["conditions", "medical", "illnesses", "hospital", "surgery", "operations", "history"],
-     "clinical": "No medical conditions, hospitalisations or surgeries",
-     "lay": "No, I've been healthy. No hospital stays, no operations."},
-    {"id": "immunisations", "category": "past medical history", "importance": "supporting",
-     "keywords": ["vaccines", "vaccinations", "immunizations", "immunisations", "shots"],
-     "clinical": "Immunisations up to date",
-     "lay": "They're all up to date."},
-    {"id": "medication_none", "category": "medication", "importance": "supporting",
-     "keywords": ["medications", "medicine", "pills", "tablets", "take", "prescribed", "counter"],
-     "clinical": "No regular prescribed or over-the-counter medication",
-     "lay": "No, I don't take anything regularly."},
-    {"id": "allergies_none", "category": "allergies", "importance": "supporting",
-     "keywords": ["allergies", "allergic"],
-     "clinical": "No known drug allergies",
-     "lay": "None that I know of."},
-    {"id": "fh_father_mi", "category": "family history", "importance": "key",
-     "keywords": ["family", "heart", "attack", "father", "dad", "parents"],
-     "clinical": "Father had a myocardial infarction at age 45",
-     "lay": "Actually, yes. My dad had a heart attack when he was 45."},
-    {"id": "fh_cholesterol", "category": "family history", "importance": "supporting",
-     "keywords": ["cholesterol"],
-     "clinical": "Father probably had high cholesterol",
-     "lay": "I think my dad had cholesterol problems."},
-    {"id": "fh_negative", "category": "family history", "importance": "supporting",
-     "keywords": ["stroke", "cancer", "cancers"],
-     "clinical": "No family history of stroke or cancer",
-     "lay": "No strokes or cancer in the family that I know of."},
-    {"id": "living", "category": "social history", "importance": "supporting",
-     "keywords": ["live", "living", "home", "alone", "situation"],
-     "clinical": "Lives alone in an apartment",
-     "lay": "I live in an apartment by myself."},
-    {"id": "occupation", "category": "social history", "importance": "supporting",
-     "keywords": ["work", "job", "living", "financially", "occupation"],
-     "clinical": "Works as an accountant",
-     "lay": "I'm an accountant."},
-    {"id": "smoking", "category": "social history", "importance": "key",
-     "keywords": ["smoke", "smoking", "cigarettes", "tobacco", "pack"],
-     "clinical": "Smokes about 1 pack/day for 10-15 years",
-     "lay": "I do. About a pack a day, for the last ten or fifteen years."},
-    {"id": "cannabis", "category": "social history", "importance": "supporting",
-     "keywords": ["cannabis", "marijuana", "weed", "pot"],
-     "clinical": "Occasional cannabis, a small amount per week",
-     "lay": "Sometimes. Not that much, just a little each week."},
-    {"id": "other_drugs", "category": "social history", "importance": "supporting",
-     "keywords": ["drugs", "cocaine", "meth", "opioids", "inject", "iv", "recreational"],
-     "clinical": "No other recreational drugs; never used IV drugs",
-     "lay": "No, nothing else. I've never injected anything."},
-    {"id": "alcohol", "category": "social history", "importance": "supporting",
-     "keywords": ["alcohol", "drink", "drinks", "beer", "wine"],
-     "clinical": "1-2 drinks per day, about 10 per week",
-     "lay": "One or two drinks a day, so about ten a week."},
-    {"id": "diet_exercise", "category": "social history", "importance": "supporting",
-     "keywords": ["diet", "eat", "food", "exercise", "run", "active", "sport"],
-     "clinical": "Tries to eat healthily at dinner, eats out for most lunches; runs 30 minutes every other day",
-     "lay": "I try to eat healthy for dinner, but I eat out for most lunches. And I run for about half an hour every other day."},
-    {"id": "concern_heart", "category": "ideas, concerns, expectations", "importance": "key",
-     "keywords": ["worried", "concern", "concerned", "scared", "think", "worry"],
-     "clinical": "Worried it is his heart, given his father's heart attack at 45",
-     "lay": "Honestly, with what happened to my dad... I'm scared it's my heart."},
-    {"id": "expectation", "category": "ideas, concerns, expectations", "importance": "supporting",
-     "keywords": ["expect", "hoping", "hope", "want", "today"],
-     "clinical": "Wants to know whether it is serious and whether he needs tests",
-     "lay": "I just want to know if it's something serious, and if I need any tests."}
+    {
+      "id": "chief_complaint",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "brings",
+        "problem",
+        "trouble",
+        "wrong"
+      ],
+      "clinical": "Chest pain, getting sharper",
+      "lay": "I've been having this chest pain, and it's getting sharper."
+    },
+    {
+      "id": "location",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "where",
+        "located",
+        "location",
+        "side",
+        "point"
+      ],
+      "clinical": "Left side of the chest",
+      "lay": "It's on the left side of my chest."
+    },
+    {
+      "id": "duration",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "when",
+        "start",
+        "started",
+        "long",
+        "hours"
+      ],
+      "clinical": "Started last night, about 8 hours ago",
+      "lay": "It started last night, so maybe eight hours now."
+    },
+    {
+      "id": "character",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "describe",
+        "sharp",
+        "burning",
+        "dull",
+        "ache",
+        "feel",
+        "kind"
+      ],
+      "clinical": "Sharp pain",
+      "lay": "It's pretty sharp."
+    },
+    {
+      "id": "timing",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "constant",
+        "come",
+        "go",
+        "changing",
+        "waves"
+      ],
+      "clinical": "Constant since onset",
+      "lay": "It's been pretty constant the whole time."
+    },
+    {
+      "id": "positional",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "lying",
+        "laying",
+        "lie",
+        "position",
+        "better",
+        "worse",
+        "relieve",
+        "help",
+        "sitting"
+      ],
+      "clinical": "Worse lying flat; eased by sitting up / not lying down",
+      "lay": "Lying down makes it a lot worse. Not lying down helps."
+    },
+    {
+      "id": "pleuritic",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "deep",
+        "breath",
+        "inhale",
+        "breathing"
+      ],
+      "clinical": "Worse on deep inspiration",
+      "lay": "Maybe when I take a deep breath, yeah."
+    },
+    {
+      "id": "radiation",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "radiate",
+        "radiating",
+        "spread",
+        "arm",
+        "jaw",
+        "shoulder",
+        "back",
+        "move"
+      ],
+      "clinical": "No radiation",
+      "lay": "No, it stays in the one spot."
+    },
+    {
+      "id": "severity",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "scale",
+        "severe",
+        "bad",
+        "rate",
+        "ten",
+        "worst"
+      ],
+      "clinical": "Severity 7-8/10",
+      "lay": "I'd say a seven or eight out of ten. It's pretty bad."
+    },
+    {
+      "id": "onset_context",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "doing",
+        "furniture",
+        "injury",
+        "hurt",
+        "lifting",
+        "trigger"
+      ],
+      "clinical": "Was moving furniture when it began; has done so before; no sense of injury",
+      "lay": "I was moving some furniture around when it started, but I've done that before, and I don't think I hurt myself."
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "importance": "key",
+      "keywords": [
+        "breath",
+        "breathing",
+        "breathe",
+        "short",
+        "breathless"
+      ],
+      "clinical": "Shortness of breath since the pain started",
+      "lay": "I'm having some trouble breathing, ever since the pain started."
+    },
+    {
+      "id": "lightheaded",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "dizzy",
+        "lightheaded",
+        "light",
+        "headed",
+        "faint"
+      ],
+      "clinical": "Mild lightheadedness",
+      "lay": "I feel a little lightheaded."
+    },
+    {
+      "id": "palpitations",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "heart",
+        "racing",
+        "pounding",
+        "palpitations",
+        "fast",
+        "fluttering"
+      ],
+      "clinical": "Mild palpitations",
+      "lay": "My heart's been racing a little bit, yeah."
+    },
+    {
+      "id": "sweating",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "sweat",
+        "sweaty",
+        "sweating",
+        "clammy"
+      ],
+      "clinical": "Sweaty only from the breathing difficulty",
+      "lay": "Only a bit, from struggling to breathe."
+    },
+    {
+      "id": "noisy_breathing",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "wheeze",
+        "wheezing",
+        "noisy",
+        "whistle",
+        "sounds"
+      ],
+      "clinical": "No wheeze heard; breathing noisy only when very short of breath",
+      "lay": "Not that I've heard. Well, maybe it gets a bit noisy when I'm really struggling to breathe."
+    },
+    {
+      "id": "neck_swelling",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "neck",
+        "swollen",
+        "swelling",
+        "rash",
+        "skin",
+        "lump"
+      ],
+      "clinical": "No rash; neck appears mildly swollen, painless; no neck trauma",
+      "lay": "No rashes, but my neck seems a little swollen. It doesn't hurt, and I haven't hurt it."
+    },
+    {
+      "id": "first_episode",
+      "category": "presenting complaint",
+      "importance": "supporting",
+      "keywords": [
+        "before",
+        "previous",
+        "happened",
+        "first",
+        "similar"
+      ],
+      "clinical": "No previous similar episodes",
+      "lay": "No, this has never happened to me before."
+    },
+    {
+      "id": "neg_systemic",
+      "category": "negatives",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "sweats",
+        "night",
+        "nausea",
+        "vomiting",
+        "sick",
+        "infection",
+        "unwell"
+      ],
+      "clinical": "No fever, chills, night sweats, nausea, vomiting or recent infectious symptoms",
+      "lay": "No, I haven't been sick. No fever, no chills, no sweats at night, no throwing up."
+    },
+    {
+      "id": "neg_respiratory",
+      "category": "negatives",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "coughing",
+        "blood",
+        "phlegm"
+      ],
+      "clinical": "No cough, no haemoptysis",
+      "lay": "No cough, and no blood or anything."
+    },
+    {
+      "id": "neg_other",
+      "category": "negatives",
+      "importance": "supporting",
+      "keywords": [
+        "unconscious",
+        "passed",
+        "fainted",
+        "stomach",
+        "abdominal",
+        "urine",
+        "bowel",
+        "immobile",
+        "bed",
+        "accident",
+        "trauma"
+      ],
+      "clinical": "No syncope; no abdominal, urinary or bowel symptoms; no recent immobilisation; no chest, back or neck trauma",
+      "lay": "No, nothing like that. I haven't passed out, my stomach and toilet are fine, I haven't been laid up in bed, and I haven't had any accidents."
+    },
+    {
+      "id": "pmh_none",
+      "category": "past medical history",
+      "importance": "supporting",
+      "keywords": [
+        "conditions",
+        "medical",
+        "illnesses",
+        "hospital",
+        "surgery",
+        "operations",
+        "history"
+      ],
+      "clinical": "No medical conditions, hospitalisations or surgeries",
+      "lay": "No, I've been healthy. No hospital stays, no operations."
+    },
+    {
+      "id": "immunisations",
+      "category": "past medical history",
+      "importance": "supporting",
+      "keywords": [
+        "vaccines",
+        "vaccinations",
+        "immunizations",
+        "immunisations",
+        "shots"
+      ],
+      "clinical": "Immunisations up to date",
+      "lay": "They're all up to date."
+    },
+    {
+      "id": "medication_none",
+      "category": "medication",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "medicine",
+        "pills",
+        "tablets",
+        "take",
+        "prescribed",
+        "counter"
+      ],
+      "clinical": "No regular prescribed or over-the-counter medication",
+      "lay": "No, I don't take anything regularly."
+    },
+    {
+      "id": "allergies_none",
+      "category": "allergies",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "allergic"
+      ],
+      "clinical": "No known drug allergies",
+      "lay": "None that I know of."
+    },
+    {
+      "id": "fh_father_mi",
+      "category": "family history",
+      "importance": "key",
+      "keywords": [
+        "family",
+        "heart",
+        "attack",
+        "father",
+        "dad",
+        "parents"
+      ],
+      "clinical": "Father had a myocardial infarction at age 45",
+      "lay": "Actually, yes. My dad had a heart attack when he was 45."
+    },
+    {
+      "id": "fh_cholesterol",
+      "category": "family history",
+      "importance": "supporting",
+      "keywords": [
+        "cholesterol"
+      ],
+      "clinical": "Father probably had high cholesterol",
+      "lay": "I think my dad had cholesterol problems."
+    },
+    {
+      "id": "fh_negative",
+      "category": "family history",
+      "importance": "supporting",
+      "keywords": [
+        "stroke",
+        "cancer",
+        "cancers"
+      ],
+      "clinical": "No family history of stroke or cancer",
+      "lay": "No strokes or cancer in the family that I know of."
+    },
+    {
+      "id": "living",
+      "category": "social history",
+      "importance": "supporting",
+      "keywords": [
+        "live",
+        "living",
+        "home",
+        "alone",
+        "situation"
+      ],
+      "clinical": "Lives alone in an apartment",
+      "lay": "I live in an apartment by myself."
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "importance": "supporting",
+      "keywords": [
+        "work",
+        "job",
+        "living",
+        "financially",
+        "occupation"
+      ],
+      "clinical": "Works as an accountant",
+      "lay": "I'm an accountant."
+    },
+    {
+      "id": "smoking",
+      "category": "social history",
+      "importance": "key",
+      "keywords": [
+        "smoke",
+        "smoking",
+        "cigarettes",
+        "tobacco",
+        "pack"
+      ],
+      "clinical": "Smokes about 1 pack/day for 10-15 years",
+      "lay": "I do. About a pack a day, for the last ten or fifteen years."
+    },
+    {
+      "id": "cannabis",
+      "category": "social history",
+      "importance": "supporting",
+      "keywords": [
+        "cannabis",
+        "marijuana",
+        "weed",
+        "pot"
+      ],
+      "clinical": "Occasional cannabis, a small amount per week",
+      "lay": "Sometimes. Not that much, just a little each week."
+    },
+    {
+      "id": "other_drugs",
+      "category": "social history",
+      "importance": "supporting",
+      "keywords": [
+        "drugs",
+        "cocaine",
+        "meth",
+        "opioids",
+        "inject",
+        "iv",
+        "recreational"
+      ],
+      "clinical": "No other recreational drugs; never used IV drugs",
+      "lay": "No, nothing else. I've never injected anything."
+    },
+    {
+      "id": "alcohol",
+      "category": "social history",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drink",
+        "drinks",
+        "beer",
+        "wine"
+      ],
+      "clinical": "1-2 drinks per day, about 10 per week",
+      "lay": "One or two drinks a day, so about ten a week."
+    },
+    {
+      "id": "diet_exercise",
+      "category": "social history",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "eat",
+        "food",
+        "exercise",
+        "run",
+        "active",
+        "sport"
+      ],
+      "clinical": "Tries to eat healthily at dinner, eats out for most lunches; runs 30 minutes every other day",
+      "lay": "I try to eat healthy for dinner, but I eat out for most lunches. And I run for about half an hour every other day."
+    },
+    {
+      "id": "concern_heart",
+      "category": "ideas, concerns, expectations",
+      "importance": "key",
+      "keywords": [
+        "worried",
+        "concern",
+        "concerned",
+        "scared",
+        "think",
+        "worry"
+      ],
+      "clinical": "Worried it is his heart, given his father's heart attack at 45",
+      "lay": "Honestly, with what happened to my dad... I'm scared it's my heart."
+    },
+    {
+      "id": "expectation",
+      "category": "ideas, concerns, expectations",
+      "importance": "supporting",
+      "keywords": [
+        "expect",
+        "hoping",
+        "hope",
+        "want",
+        "today"
+      ],
+      "clinical": "Wants to know whether it is serious and whether he needs tests",
+      "lay": "I just want to know if it's something serious, and if I need any tests."
+    }
+  ],
+  "key_points": [
+    {
+      "label": "Chest pain features",
+      "fact_ids": [
+        "chief_complaint",
+        "location",
+        "duration",
+        "character",
+        "positional",
+        "pleuritic"
+      ]
+    },
+    {
+      "label": "Shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath"
+      ]
+    },
+    {
+      "label": "Cardiac risk factors and concerns",
+      "fact_ids": [
+        "fh_father_mi",
+        "smoking",
+        "concern_heart"
+      ]
+    }
   ]
 }

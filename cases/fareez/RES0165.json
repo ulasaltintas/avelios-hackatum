@@ -25,21 +25,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of sore throat symptoms.",
       "lay": "I've had a sore throat for the past two days.",
-      "source_quote": "I've had a sore throat for the past two days."
+      "source_quote": "I've had a sore throat for the past two days.",
+      "importance": "key",
+      "key_reason": "The duration of sore throat is essential to characterize the main complaint and distinguish between acute and chronic causes."
     },
     {
       "id": "cough_duration",
       "category": "presenting complaint",
       "clinical": "Duration of cough symptoms.",
       "lay": "I developed the cough about a day ago.",
-      "source_quote": "I developed the cough, like about a day ago, a day and a half."
+      "source_quote": "I developed the cough, like about a day ago, a day and a half.",
+      "importance": "key",
+      "key_reason": "The duration of cough helps define the timeline and supports a viral etiology if acute and self-limited."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Character of cough.",
       "lay": "It's a dry cough.",
-      "source_quote": "It's a dry cough."
+      "source_quote": "It's a dry cough.",
+      "importance": "key",
+      "key_reason": "The character of the cough (dry vs productive) helps differentiate viral URTI from other causes such as bacterial infection or lower respiratory tract involvement."
     },
     {
       "id": "no_hemoptysis",
@@ -88,14 +94,18 @@
       "category": "negatives",
       "clinical": "Absence of shortness of breath.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is a key red flag exclusion, as its presence would suggest a more serious or lower respiratory tract process."
     },
     {
       "id": "no_chest_pain",
       "category": "negatives",
       "clinical": "Absence of chest pain.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of chest pain is important to rule out complications or alternative diagnoses such as pneumonia or cardiac causes."
     },
     {
       "id": "no_dizziness",
@@ -331,5 +341,33 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat and cough duration",
+      "fact_ids": [
+        "sore_throat_duration",
+        "cough_duration"
+      ]
+    },
+    {
+      "label": "Cough character",
+      "fact_ids": [
+        "cough_character"
+      ]
+    },
+    {
+      "label": "No shortness of breath or chest pain",
+      "fact_ids": [
+        "no_shortness_of_breath",
+        "no_chest_pain"
+      ]
+    }
+  ]
 }

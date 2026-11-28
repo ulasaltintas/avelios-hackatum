@@ -21,28 +21,36 @@
       "category": "presenting complaint",
       "clinical": "Duration of sore throat is four days.",
       "lay": "I've had this awful sore throat for the past four days.",
-      "source_quote": "I've had this awful sore throat for the past four days."
+      "source_quote": "I've had this awful sore throat for the past four days.",
+      "importance": "key",
+      "key_reason": "The duration of four days is essential to characterize the onset and course of the sore throat, which helps distinguish acute from chronic causes."
     },
     {
       "id": "sore_throat_character",
       "category": "presenting complaint",
       "clinical": "Character of sore throat is painful.",
       "lay": "It just hurts.",
-      "source_quote": "Oh it just hurts."
+      "source_quote": "Oh it just hurts.",
+      "importance": "key",
+      "key_reason": "The painful nature of the sore throat is a defining feature of pharyngitis and helps differentiate it from other throat complaints."
     },
     {
       "id": "difficulty_swallowing",
       "category": "presenting complaint",
       "clinical": "Difficulty swallowing solid foods.",
       "lay": "It's really hard for me to eat solid foods right now.",
-      "source_quote": "it's really hard for me to eat solid foods right now."
+      "source_quote": "it's really hard for me to eat solid foods right now.",
+      "importance": "key",
+      "key_reason": "Difficulty swallowing is a key symptom of pharyngitis and helps assess severity and functional impact."
     },
     {
       "id": "fever",
       "category": "presenting complaint",
       "clinical": "Patient thinks they are developing a fever.",
       "lay": "I think I'm developing a fever now.",
-      "source_quote": "I think I'm developing a fever now."
+      "source_quote": "I think I'm developing a fever now.",
+      "importance": "key",
+      "key_reason": "Fever is a common associated symptom in infectious pharyngitis and helps distinguish it from non-infectious causes."
     },
     {
       "id": "hoarseness",
@@ -56,14 +64,18 @@
       "category": "negatives",
       "clinical": "No runny nose reported.",
       "lay": "I don't have a runny nose.",
-      "source_quote": "No, no runny nose."
+      "source_quote": "No, no runny nose.",
+      "importance": "key",
+      "key_reason": "Absence of runny nose helps differentiate pharyngitis from viral upper respiratory infections like the common cold."
     },
     {
       "id": "no_cough",
       "category": "negatives",
       "clinical": "No cough reported.",
       "lay": "I don't have a cough.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of cough is important as it supports a diagnosis of streptococcal pharyngitis over viral causes, which often present with cough."
     },
     {
       "id": "no_difficulty_breathing",
@@ -326,5 +338,34 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Sore throat and swallowing difficulty",
+      "fact_ids": [
+        "sore_throat_duration",
+        "sore_throat_character",
+        "difficulty_swallowing"
+      ]
+    },
+    {
+      "label": "Fever symptoms",
+      "fact_ids": [
+        "fever"
+      ]
+    },
+    {
+      "label": "No cough or runny nose",
+      "fact_ids": [
+        "no_runny_nose",
+        "no_cough"
+      ]
+    }
+  ]
 }

@@ -21,7 +21,9 @@
       "category": "presenting complaint",
       "clinical": "Fall occurred while descending stairs.",
       "lay": "I had a fall just waking up coming down the stairs.",
-      "source_quote": "I had a fall just waking up coming down the stairs."
+      "source_quote": "I had a fall just waking up coming down the stairs.",
+      "importance": "key",
+      "key_reason": "A fall is the classic precipitating event for a hip fracture, especially in older adults."
     },
     {
       "id": "fall_time",
@@ -35,7 +37,9 @@
       "category": "presenting complaint",
       "clinical": "Pain localized to the right hip.",
       "lay": "It's the right hip.",
-      "source_quote": "It's the right hip."
+      "source_quote": "It's the right hip.",
+      "importance": "key",
+      "key_reason": "Severe, localized pain in the hip is a defining feature of hip fracture."
     },
     {
       "id": "pain_severity",
@@ -63,7 +67,9 @@
       "category": "presenting complaint",
       "clinical": "Patient unable to bear weight on the right leg.",
       "lay": "I can't even put any weight on it.",
-      "source_quote": "I can't even put any weight on it."
+      "source_quote": "I can't even put any weight on it.",
+      "importance": "key",
+      "key_reason": "Inability to bear weight on the affected leg is a key feature of hip fracture and helps distinguish it from less severe injuries."
     },
     {
       "id": "swelling",
@@ -280,7 +286,9 @@
       "category": "presenting complaint",
       "clinical": "Right leg appears to be outward turning.",
       "lay": "I think it's a bit, but look at it a bit, like outward turning.",
-      "source_quote": "I think it's a bit, but look at it a bit, like outward turning."
+      "source_quote": "I think it's a bit, but look at it a bit, like outward turning.",
+      "importance": "key",
+      "key_reason": "External rotation of the affected leg is a classic sign of hip fracture and helps differentiate it from soft tissue injuries."
     },
     {
       "id": "difficulty_standing",
@@ -333,5 +341,32 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Fall and injury mechanism",
+      "fact_ids": [
+        "fall_onset"
+      ]
+    },
+    {
+      "label": "Right hip pain and function",
+      "fact_ids": [
+        "right_hip_pain",
+        "weight_bearing"
+      ]
+    },
+    {
+      "label": "Right leg outward turning",
+      "fact_ids": [
+        "outward_turning_leg"
+      ]
+    }
+  ]
 }

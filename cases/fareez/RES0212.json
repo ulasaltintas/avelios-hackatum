@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Cough present for three months with recent worsening.",
       "lay": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away.",
-      "source_quote": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away."
+      "source_quote": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away.",
+      "importance": "key",
+      "key_reason": "A cough lasting three months with recent worsening is the central feature and defines the chronicity and possible progression of the illness."
     },
     {
       "id": "cough_worsening_duration",
       "category": "presenting complaint",
       "clinical": "Cough has worsened in the last three days.",
       "lay": "It's been really like gross and I've been coughing up this like gunk.",
-      "source_quote": "it's been really like gross and I've been coughing up this like gunk."
+      "source_quote": "it's been really like gross and I've been coughing up this like gunk.",
+      "importance": "key",
+      "key_reason": "Recent worsening over three days may indicate an acute exacerbation or secondary infection, important for management and diagnosis."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough produces greenish sputum.",
       "lay": "It's kind of like greenish.",
-      "source_quote": "It's kind of like greenish."
+      "source_quote": "It's kind of like greenish.",
+      "importance": "key",
+      "key_reason": "Productive cough with greenish sputum suggests an infectious or inflammatory process, which is key for bronchitis."
     },
     {
       "id": "cough_blood",
@@ -262,5 +268,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough duration and worsening",
+      "fact_ids": [
+        "cough_duration",
+        "cough_worsening_duration"
+      ]
+    },
+    {
+      "label": "Cough character: greenish sputum",
+      "fact_ids": [
+        "cough_character"
+      ]
+    }
+  ]
 }

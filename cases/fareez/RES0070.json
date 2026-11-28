@@ -24,7 +24,9 @@
       "category": "presenting complaint",
       "clinical": "Headache described as awful.",
       "lay": "It's horrible.",
-      "source_quote": "its horrible."
+      "source_quote": "its horrible.",
+      "importance": "key",
+      "key_reason": "The severe headache is a key presenting symptom and helps define the main complaint for this illness."
     },
     {
       "id": "headache_worsening",
@@ -80,14 +82,18 @@
       "category": "presenting complaint",
       "clinical": "Sore throat present.",
       "lay": "I've had a bit of a sore throat.",
-      "source_quote": "I've had a bit of a sore throat."
+      "source_quote": "I've had a bit of a sore throat.",
+      "importance": "key",
+      "key_reason": "Sore throat is a classic symptom of a viral upper respiratory infection and helps define the syndrome."
     },
     {
       "id": "cough_present",
       "category": "presenting complaint",
       "clinical": "Cough present.",
       "lay": "Yeah, but honestly the headache's been bothering me the most.",
-      "source_quote": "Yeah, but honestly the headache's been bothering me the most."
+      "source_quote": "Yeah, but honestly the headache's been bothering me the most.",
+      "importance": "key",
+      "key_reason": "Cough is a cardinal feature of viral upper respiratory infections and helps distinguish it from other causes of headache."
     },
     {
       "id": "fatigue_present",
@@ -108,14 +114,18 @@
       "category": "presenting complaint",
       "clinical": "Muscle aches present.",
       "lay": "A little bit.",
-      "source_quote": "A little bit."
+      "source_quote": "A little bit.",
+      "importance": "key",
+      "key_reason": "Muscle aches are common in viral infections and support the diagnosis of a viral syndrome."
     },
     {
       "id": "shortness_of_breath_present",
       "category": "presenting complaint",
       "clinical": "Shortness of breath reported.",
       "lay": "Maybe a little bit.",
-      "source_quote": "Maybe a little bit."
+      "source_quote": "Maybe a little bit.",
+      "importance": "key",
+      "key_reason": "Shortness of breath is a potential red flag that could indicate a more serious lower respiratory tract involvement or complication."
     },
     {
       "id": "headache_no_medication_effect",
@@ -250,5 +260,38 @@
       "body",
       "medication"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Severe headache",
+      "fact_ids": [
+        "headache_severity"
+      ]
+    },
+    {
+      "label": "Sore throat and cough",
+      "fact_ids": [
+        "sore_throat_present",
+        "cough_present"
+      ]
+    },
+    {
+      "label": "Muscle aches",
+      "fact_ids": [
+        "muscle_aches_present"
+      ]
+    },
+    {
+      "label": "Shortness of breath",
+      "fact_ids": [
+        "shortness_of_breath_present"
+      ]
+    }
+  ]
 }

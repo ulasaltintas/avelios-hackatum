@@ -23,28 +23,36 @@
       "category": "presenting complaint",
       "clinical": "Onset of dry cough.",
       "lay": "I've been coughing for the past 3 days.",
-      "source_quote": "I've been coughing."
+      "source_quote": "I've been coughing.",
+      "importance": "key",
+      "key_reason": "Onset of dry cough is a key presenting symptom for COVID-19 and helps establish the timeline of illness."
     },
     {
       "id": "dry_cough_character",
       "category": "presenting complaint",
       "clinical": "Character of cough is dry.",
       "lay": "It's always a dry cough.",
-      "source_quote": "Yeah, it's always a dry cough."
+      "source_quote": "Yeah, it's always a dry cough.",
+      "importance": "key",
+      "key_reason": "A dry (non-productive) cough is characteristic of COVID-19 and helps distinguish it from other respiratory infections."
     },
     {
       "id": "dry_cough_duration",
       "category": "presenting complaint",
       "clinical": "Duration of dry cough is 3 days.",
       "lay": "Like 3 days ago.",
-      "source_quote": "Uh, like 3 days ago."
+      "source_quote": "Uh, like 3 days ago.",
+      "importance": "key",
+      "key_reason": "The duration of cough (3 days) is important for assessing the stage and progression of the illness."
     },
     {
       "id": "fever_onset",
       "category": "presenting complaint",
       "clinical": "Onset of fever is this morning.",
       "lay": "I took my temp this morning and it was pretty high.",
-      "source_quote": "I took my temp in it It's pretty high. It was like 99 point like 9."
+      "source_quote": "I took my temp in it It's pretty high. It was like 99 point like 9.",
+      "importance": "key",
+      "key_reason": "Onset of fever is a cardinal symptom of COVID-19 and helps define the acute phase."
     },
     {
       "id": "fever",
@@ -65,7 +73,9 @@
       "category": "negatives",
       "clinical": "Absence of shortness of breath.",
       "lay": "No, I don't feel short of breath.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is crucial as its presence would indicate possible severe or complicated COVID-19 requiring urgent attention."
     },
     {
       "id": "no_chest_pain",
@@ -286,5 +296,33 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Dry cough details",
+      "fact_ids": [
+        "dry_cough_onset",
+        "dry_cough_character",
+        "dry_cough_duration"
+      ]
+    },
+    {
+      "label": "Fever onset",
+      "fact_ids": [
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "No shortness of breath",
+      "fact_ids": [
+        "no_shortness_of_breath"
+      ]
+    }
+  ]
 }

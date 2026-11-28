@@ -22,14 +22,18 @@
       "category": "presenting complaint",
       "clinical": "New-onset difficulty walking with ataxia.",
       "lay": "I've been having difficulty walking.",
-      "source_quote": "new-onset difficulty walking, described by her peers as 'appearing drunk'"
+      "source_quote": "new-onset difficulty walking, described by her peers as 'appearing drunk'",
+      "importance": "key",
+      "key_reason": "New-onset difficulty walking is a key presenting symptom of PML, reflecting neurological dysfunction."
     },
     {
       "id": "gait_ataxia",
       "category": "presenting complaint",
       "clinical": "Gait ataxia observed.",
       "lay": "I have gait ataxia.",
-      "source_quote": "Gait ataxia"
+      "source_quote": "Gait ataxia",
+      "importance": "key",
+      "key_reason": "Gait ataxia is a classic manifestation of PML due to demyelination affecting motor coordination."
     },
     {
       "id": "limb_ataxia",
@@ -57,7 +61,9 @@
       "category": "medication",
       "clinical": "Current treatment includes natalizumab for Crohn disease.",
       "lay": "I've been on natalizumab for the past year.",
-      "source_quote": "She has been on natalizumab for the past year."
+      "source_quote": "She has been on natalizumab for the past year.",
+      "importance": "key",
+      "key_reason": "Natalizumab is a major risk factor for PML due to its immunosuppressive effects, making this exposure crucial to elicit."
     },
     {
       "id": "no_known_allergies",
@@ -130,5 +136,26 @@
     "profile": [
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Walking and gait problems",
+      "fact_ids": [
+        "difficulty_walking",
+        "gait_ataxia"
+      ]
+    },
+    {
+      "label": "Natalizumab treatment for Crohn disease",
+      "fact_ids": [
+        "natalizumab_treatment"
+      ]
+    }
+  ]
 }

@@ -29,7 +29,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is one week.",
       "lay": "I've just had a cough for the past week.",
-      "source_quote": "I've just had a runny nose and a cough for the past uh week."
+      "source_quote": "I've just had a runny nose and a cough for the past uh week.",
+      "importance": "key",
+      "key_reason": "The duration of cough (one week) is essential to establish the timeline and differentiate acute self-limiting illnesses like the common cold from more serious or chronic conditions."
     },
     {
       "id": "cough_onset",
@@ -71,7 +73,9 @@
       "category": "presenting complaint",
       "clinical": "Duration of runny nose is one week.",
       "lay": "I've just had a runny nose for the past week.",
-      "source_quote": "I've just had a runny nose and a cough for the past uh week."
+      "source_quote": "I've just had a runny nose and a cough for the past uh week.",
+      "importance": "key",
+      "key_reason": "The duration of runny nose (one week) helps confirm the acute nature of the illness and supports a viral etiology such as the common cold."
     },
     {
       "id": "runny_nose_character",
@@ -85,7 +89,9 @@
       "category": "negatives",
       "clinical": "No shortness of breath reported.",
       "lay": "No, I don't think so.",
-      "source_quote": "Um no, no I don't think so."
+      "source_quote": "Um no, no I don't think so.",
+      "importance": "key",
+      "key_reason": "Absence of shortness of breath is crucial to rule out more serious lower respiratory tract involvement such as pneumonia or asthma exacerbation."
     },
     {
       "id": "wheezing",
@@ -99,7 +105,9 @@
       "category": "negatives",
       "clinical": "No fever reported.",
       "lay": "Uh no.",
-      "source_quote": "Uh no."
+      "source_quote": "Uh no.",
+      "importance": "key",
+      "key_reason": "Absence of fever helps distinguish the common cold from influenza or other more severe respiratory infections."
     },
     {
       "id": "fatigue",
@@ -262,5 +270,27 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough and runny nose for one week",
+      "fact_ids": [
+        "cough_duration",
+        "runny_nose_duration"
+      ]
+    },
+    {
+      "label": "No shortness of breath or fever",
+      "fact_ids": [
+        "shortness_of_breath",
+        "fever"
+      ]
+    }
+  ]
 }

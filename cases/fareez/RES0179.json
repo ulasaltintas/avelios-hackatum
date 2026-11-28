@@ -28,7 +28,9 @@
       "category": "presenting complaint",
       "clinical": "Chronic cough lasting six months.",
       "lay": "I've had this cough. It's been going on now for like last six months or so.",
-      "source_quote": "P: Uh, I've had this cough. It's been going on now for like last six months or so and been losing some weight as well."
+      "source_quote": "P: Uh, I've had this cough. It's been going on now for like last six months or so and been losing some weight as well.",
+      "importance": "key",
+      "key_reason": "A chronic cough lasting six months is a cardinal symptom of lung cancer and is essential to establish the chronicity and seriousness of the complaint."
     },
     {
       "id": "cough_character",
@@ -42,14 +44,18 @@
       "category": "presenting complaint",
       "clinical": "Shortness of breath worsening over the last six months.",
       "lay": "The shortness of breath has been getting a bit worse over the last six months.",
-      "source_quote": "P: Uhm, I have, yeah the shortness of breath has been like similarly getting a bit worse over the last, over the last six months."
+      "source_quote": "P: Uhm, I have, yeah the shortness of breath has been like similarly getting a bit worse over the last, over the last six months.",
+      "importance": "key",
+      "key_reason": "Progressive shortness of breath over six months suggests a chronic and potentially serious pulmonary process such as lung cancer."
     },
     {
       "id": "chest_pain_character",
       "category": "presenting complaint",
       "clinical": "Dull, aching chest pain on the right side.",
       "lay": "I've had this kind of like dull kind of aching pain on the right side of my chest.",
-      "source_quote": "P: Uh, yeah, I've had this kind of like dull kind of aching pain that, that I've had kind of work just on the right side of my chest."
+      "source_quote": "P: Uh, yeah, I've had this kind of like dull kind of aching pain that, that I've had kind of work just on the right side of my chest.",
+      "importance": "key",
+      "key_reason": "Dull, aching chest pain is a common presenting feature of lung cancer, especially if persistent and localized."
     },
     {
       "id": "chest_pain_location",
@@ -63,7 +69,9 @@
       "category": "presenting complaint",
       "clinical": "Chest pain is always present.",
       "lay": "It's always there.",
-      "source_quote": "P: It's always there."
+      "source_quote": "P: It's always there.",
+      "importance": "key",
+      "key_reason": "Persistent chest pain is concerning for malignancy invading local structures and is a key symptom to elicit."
     },
     {
       "id": "no_hemoptysis",
@@ -245,14 +253,18 @@
       "category": "family history",
       "clinical": "Family history of lung cancer.",
       "lay": "I think like my uncle had lung cancer and I think I've had a couple of family members who had lung cancer actually, but they've all been smokers.",
-      "source_quote": "P: Uhm, I think like my uncle had lung cancer and it, and I think I've had a couple of member family members about who had lung cancer actually, but they've well, they've all been smokers."
+      "source_quote": "P: Uhm, I think like my uncle had lung cancer and it, and I think I've had a couple of member family members about who had lung cancer actually, but they've well, they've all been smokers.",
+      "importance": "key",
+      "key_reason": "A family history of lung cancer increases the patient's risk and is important to differentiate from other causes of chronic cough and chest pain."
     },
     {
       "id": "smoking",
       "category": "social history",
       "clinical": "Smokes about a pack per day for approximately 60 years.",
       "lay": "I smoke about a pack per day and I guess probably even smoking now for, I mean, I guess like 60 years almost, maybe longer.",
-      "source_quote": "P: I smoke about a pack per day and I guess probably even smoking now for, I mean, I, I guess like 60 years almost, maybe longer."
+      "source_quote": "P: I smoke about a pack per day and I guess probably even smoking now for, I mean, I, I guess like 60 years almost, maybe longer.",
+      "importance": "key",
+      "key_reason": "A 60 pack-year smoking history is the most significant risk factor for lung cancer and must be established."
     },
     {
       "id": "alcohol_use",
@@ -326,5 +338,34 @@
       "allergies",
       "body"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Chronic cough and breathlessness",
+      "fact_ids": [
+        "cough_duration",
+        "shortness_of_breath_duration"
+      ]
+    },
+    {
+      "label": "Persistent right-sided dull chest pain",
+      "fact_ids": [
+        "chest_pain_character",
+        "chest_pain_persistent"
+      ]
+    },
+    {
+      "label": "Family and smoking risk factors",
+      "fact_ids": [
+        "family_history_lung_cancer",
+        "smoking"
+      ]
+    }
+  ]
 }

@@ -21,21 +21,27 @@
       "category": "presenting complaint",
       "clinical": "Duration of cough is two weeks.",
       "lay": "I've had this cough for the past two weeks.",
-      "source_quote": "I've had, I've had this cough for the past two weeks."
+      "source_quote": "I've had, I've had this cough for the past two weeks.",
+      "importance": "key",
+      "key_reason": "A cough lasting two weeks is the defining feature of acute bronchitis and distinguishes it from acute upper respiratory infections."
     },
     {
       "id": "cough_character",
       "category": "presenting complaint",
       "clinical": "Cough is mostly dry with occasional phlegm.",
       "lay": "It's mostly dry, but just sometimes there's like a little bit of phlegm.",
-      "source_quote": "I'm it's mostly dry, but just sometimes there's like a little bit, I guess, yeah, the flat little bit of phlegm."
+      "source_quote": "I'm it's mostly dry, but just sometimes there's like a little bit, I guess, yeah, the flat little bit of phlegm.",
+      "importance": "key",
+      "key_reason": "A mostly dry cough with occasional phlegm is typical for acute bronchitis and helps differentiate it from pneumonia or chronic conditions."
     },
     {
       "id": "phlegm_color",
       "category": "presenting complaint",
       "clinical": "Phlegm is whitish or clear.",
       "lay": "It's like whitish, sometimes it's clear.",
-      "source_quote": "It's like whitish, sometimes it's clear."
+      "source_quote": "It's like whitish, sometimes it's clear.",
+      "importance": "key",
+      "key_reason": "Whitish or clear phlegm supports a non-bacterial cause and helps rule out pneumonia or bacterial infection, which often present with green or yellow sputum."
     },
     {
       "id": "no_green_phlegm",
@@ -63,7 +69,9 @@
       "category": "presenting complaint",
       "clinical": "Occasional wheezing present with cough.",
       "lay": "Sometimes, yeah.",
-      "source_quote": "Sometimes, yeah."
+      "source_quote": "Sometimes, yeah.",
+      "importance": "key",
+      "key_reason": "Wheezing is a common feature in acute bronchitis and helps distinguish it from simple viral upper respiratory infections."
     },
     {
       "id": "chest_pain_onset",
@@ -126,7 +134,9 @@
       "category": "negatives",
       "clinical": "No fevers reported.",
       "lay": "No.",
-      "source_quote": "No."
+      "source_quote": "No.",
+      "importance": "key",
+      "key_reason": "Absence of fever makes pneumonia or influenza less likely and supports a diagnosis of acute bronchitis."
     },
     {
       "id": "no_weight_loss",
@@ -410,5 +420,38 @@
       "body",
       "occupation"
     ]
-  }
+  },
+  "key_facts_marked": {
+    "by": "scripts/mark_key_facts.py",
+    "model": "gpt-4.1",
+    "date": "2026-11-28",
+    "verified": true
+  },
+  "key_points": [
+    {
+      "label": "Cough duration and character",
+      "fact_ids": [
+        "cough_duration",
+        "cough_character"
+      ]
+    },
+    {
+      "label": "Phlegm color",
+      "fact_ids": [
+        "phlegm_color"
+      ]
+    },
+    {
+      "label": "Wheezing",
+      "fact_ids": [
+        "wheezing"
+      ]
+    },
+    {
+      "label": "No fever",
+      "fact_ids": [
+        "no_fever"
+      ]
+    }
+  ]
 }
