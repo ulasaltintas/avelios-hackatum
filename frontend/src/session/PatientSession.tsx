@@ -572,9 +572,24 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
                 onClick={askHint}
                 disabled={hintBusy || scoring}
                 title="Stuck? A nudge about what to ask next (3 per consultation)"
-                className="text-sm font-medium text-amber-200/80 transition hover:text-amber-100 disabled:opacity-40"
+                aria-label={hintsLeft === 0 ? 'No hints left' : `Hint, ${hintsLeft} of 3 left`}
+                className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-medium transition disabled:opacity-40 ${
+                  hintsLeft === 0
+                    ? 'border-white/10 text-white/45 hover:text-white/70'
+                    : 'border-amber-300/30 bg-amber-300/10 text-amber-100 hover:border-amber-300/60 hover:bg-amber-300/20'
+                }`}
               >
-                {hintsLeft === 0 ? 'Hint (none left)' : `Hint (${hintsLeft} left)`}
+                <span aria-hidden className={hintsLeft === 0 ? 'opacity-50 grayscale' : ''}>
+                  💡
+                </span>
+                {hintsLeft === 0 ? 'No hints left' : 'Hint'}
+                {hintsLeft > 0 && (
+                  <span aria-hidden className="flex gap-1">
+                    {[0, 1, 2].map((i) => (
+                      <span key={i} className={`h-1.5 w-1.5 rounded-full ${i < hintsLeft ? 'bg-amber-300' : 'bg-white/15'}`} />
+                    ))}
+                  </span>
+                )}
               </button>
               {messages.length > 1 && (
                 <button
