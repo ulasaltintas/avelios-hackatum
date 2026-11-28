@@ -73,6 +73,15 @@ Every OpenAI call should go through `traced_chat` in `tracing.py`. It logs token
 python tracing.py
 ```
 
+### Conversation history & feedback
+
+`session_log.py` records every turn (`turn`, `speaker`, `t_start`/`t_end`, `text`, `facts_revealed`, `emotional_cue`, `patient_emotion`, `interrupted_by_student`). Patient turns are labelled by a cheap background LLM call, so they add no latency. It is not wired into `patient.py` yet: the patient loop calls `rec.add_turn(...)` per turn and `rec.finish()` at the end (see the module docstring). `finish()` writes `logs/sessions/<session_id>.json` with the `session` info, the full `history` and a `performance_eval` block: fact coverage per category, 1–5 scores (questioning technique, empathy/rapport, emotion handling, structure, clear language), which emotional moments the student handled, strengths, improvements and written feedback.
+
+```bash
+python session_log.py                       # report for the latest session
+python session_log.py logs/sessions/<id>.json --regenerate   # re-run only the feedback call
+```
+
 ### Frontend (React + Vite + Tailwind)
 
 ```bash
