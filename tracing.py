@@ -31,6 +31,27 @@ PRICES = {
 }
 
 
+def log_voice_usage(*, kind, model, session_id=None, tags=None, text="", credits=None, audio_bytes=None):
+    """Log one ElevenLabs call (voice.py). ElevenLabs bills in credits, not dollars, so cost_usd stays null."""
+    _write({
+        "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "session_id": session_id,
+        "model": model,
+        "tags": {**(tags or {}), "voice": kind},
+        "input_tokens": 0,
+        "cached_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": None,
+        "elevenlabs_credits": credits,
+        "audio_bytes": audio_bytes,
+        "first_token_s": None,
+        "total_s": None,
+        "messages": [],
+        "reply": text,
+        "error": None,
+    })
+
+
 def new_session_id() -> str:
     return uuid.uuid4().hex[:12]
 
@@ -125,13 +146,18 @@ def summary(path: Path = LOG_PATH):
         return
     records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
     total = sum(r["cost_usd"] or 0 for r in records)
-    unpriced = sum(1 for r in records if r["cost_usd"] is None and not r.get("error"))
+    voice = [r for r in records if "voice" in (r.get("tags") or {})]
+    unpriced = sum(1 for r in records if r["cost_usd"] is None and not r.get("error") and r not in voice)
 
     print(f"Calls:    {len(records)}  ({sum(1 for r in records if r.get('error'))} errors)")
     print(f"Sessions: {len({r['session_id'] for r in records})}")
     print(f"Spend:    ${total:.4f} of ${BUDGET_USD:.0f}  ({total / BUDGET_USD:.2%})")
     if unpriced:
         print(f"          ({unpriced} calls on models without a price in PRICES - not counted)")
+    if voice:
+        credits = sum(r.get("elevenlabs_credits") or 0 for r in voice)
+        print(f"Voice:    {len(voice)} ElevenLabs calls, ~{credits:,.0f} text-to-speech credits "
+              "(speech-to-text billed separately)")
 
     by_model = {}
     for r in records:
@@ -145,7 +171,7 @@ def summary(path: Path = LOG_PATH):
         print(f"  {model:<24} {n:>5} calls  ${cost:.4f}  in {tin:,} / out {tout:,} tokens")
 
     ttft = [r["first_token_s"] for r in records if r["first_token_s"] is not None]
-    totals = [r["total_s"] for r in records if not r.get("error")]
+    totals = [r["total_s"] for r in records if not r.get("error") and r["total_s"] is not None]
     if ttft:
         print("\nLatency (s):")
         print(f"  first token  avg {sum(ttft) / len(ttft):.2f}  p95 {_percentile(ttft, 0.95):.2f}")

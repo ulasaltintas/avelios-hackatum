@@ -12,7 +12,8 @@ export async function createSession(prefs: Preferences): Promise<SessionInfo> {
   const res = await fetch('/api/session', {
     method: 'POST',
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify(prefs),
+    // Testing: open the app with ?case=RES0017 to always get that case.
+    body: JSON.stringify({ ...prefs, case_id: new URLSearchParams(location.search).get('case') }),
   })
   if (!res.ok) throw new Error(`Could not start a patient (${res.status})`)
   return res.json()
