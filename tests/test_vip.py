@@ -121,6 +121,8 @@ class FakeOpenAI(BaseHTTPRequestHandler):
             "communication_checklist": {  # feedback/checklist.py: every point "yes", citing turn 1
                 "items": {item_id: {"evidence_turns": [1], "rating": "yes", "comment": "ok"}
                           for item_id, *_ in CHECKLIST_ITEMS}},
+            "diagnosis_check": {"evidence_turns": [], "stated": "", "verdict": "not_stated",
+                                "explanation": "You did not tell the patient what you think is wrong."},
             "replay_judgement": {"turns": [], "summary": "fine"},
         }[name]
         usage = {"prompt_tokens": 1000, "completion_tokens": 50}
@@ -411,7 +413,8 @@ class ServerTests(unittest.TestCase):
         base = f"http://127.0.0.1:{server.server_address[1]}"
         try:
             _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "chatty"})
-            post(base, "/api/turn", {"session_id": s["session_id"], "text": "Where is the pain?", "speak": False})
+            for q in ("Where is the pain?", "When did it start?", "Anything else?"):
+                post(base, "/api/turn", {"session_id": s["session_id"], "text": q, "speak": False})
             request = urllib.request.Request(base + "/api/end",
                                              json.dumps({"session_id": s["session_id"], "stream": True}).encode(),
                                              {"Content-Type": "application/json"})
@@ -421,9 +424,10 @@ class ServerTests(unittest.TestCase):
                 events = [json.loads(line) for line in r.read().decode().splitlines() if line.strip()]
             took = time.perf_counter() - began
             self.assertEqual("steps", events[0]["type"])
-            self.assertEqual(["facts", "feedback", "communication"], [st["id"] for st in events[0]["steps"]])
+            self.assertEqual(["facts", "feedback", "communication", "diagnosis"], [st["id"] for st in events[0]["steps"]])
             done_steps = [e["step"] for e in events if e["type"] == "step_done"]
-            self.assertEqual({"facts", "feedback", "communication"}, set(done_steps))
+            self.assertEqual({"facts", "feedback", "communication", "diagnosis"}, set(done_steps))
+            self.assertEqual("not_stated", events[-1]["diagnosis_check"]["verdict"])
             self.assertEqual("done", events[-1]["type"])
             self.assertEqual(12, len(events[-1]["communication"]["checklist"]))
             self.assertIsNone(events[-1]["feedback_note"])
@@ -452,10 +456,13 @@ class ServerTests(unittest.TestCase):
             self.assertEqual(1, t["newly_revealed"])  # the unknown id was dropped
             self.assertEqual({"stt", "llm", "tts", "total"}, set(t["timings_ms"]))
             self.assertGreater(t["turn_cost_usd"], 0)
+            for q in ("When did it start?", "Anything else?"):  # 3 questions: enough to be evaluated
+                post(base, "/api/turn", {"session_id": s["session_id"], "text": q, "speak": False})
             _, end = post(base, "/api/end", {"session_id": s["session_id"]})
+            self.assertFalse(end["too_short"])
             self.assertEqual(["Good opening"], end["feedback"]["strengths"])
             self.assertNotIn("overall", end["feedback"])  # no written summary any more
-            self.assertEqual(["doctor", "patient"], [t["role"] for t in end["conversation"]])  # transcript download
+            self.assertEqual(["doctor", "patient"] * 3, [t["role"] for t in end["conversation"]])  # transcript download
             # evidence-checked scoring: quotes verified, invented evidence thrown out, partial = half credit
             self.assertEqual("evidence", end["coverage_method"])
             cats = {c["category"]: c for c in end["coverage"]["categories"]}
@@ -511,7 +518,9 @@ class ServerTests(unittest.TestCase):
             saved_path = Path(end["saved_to"])
             self.assertEqual(vip_server.RESULTS_DIR, saved_path.parent)
             saved_result = json.loads(saved_path.read_text(encoding="utf-8"))
-            self.assertEqual(["Good opening"], saved_result["feedback"]["strengths"])
+            self.assertTrue(saved_result["too_short"])  # one turn: too little conversation to evaluate
+            self.assertIsNone(saved_result["feedback"])
+            self.assertIn("Too little conversation", saved_result["feedback_note"])
             self.assertEqual("Thank you, goodbye.", saved_result["conversation"][-2]["text"])
             self.assertIn("coverage", saved_result)
         finally:

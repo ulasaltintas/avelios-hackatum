@@ -251,7 +251,12 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
   const comm = r.communication?.total ? r.communication : null
   const points = r.coverage?.key_points ?? []
   const fb = r.feedback
-  if (fb || comm || points.length) {
+  if (r.too_short) {  // fewer than 3 questions: no feedback, just say why
+    room(40)
+    y += 10
+    para('Too little conversation to give feedback: ask the patient at least 3 questions to get feedback on your '
+      + 'history taking, communication and diagnosis.', PAGE.margin, width, 10, 'italic', MUTED)
+  } else if (fb || comm || points.length) {
     doc.addPage()
     y = PAGE.margin
     text('FEEDBACK', PAGE.margin, 9, 'bold', TEAL)
@@ -267,6 +272,11 @@ export async function downloadTranscriptPdf(r: Results, session: SessionInfo): P
       stats.push(['Key points found', `${found} of ${points.length}${partly ? ` (+${partly} partly)` : ''}`])
     }
     if (comm) stats.push(['Communication', `${comm.total.yes} of ${comm.total.applicable} points`])
+    const check = r.diagnosis_check
+    if (check) {
+      const verdict = { correct: 'Correct', partly: 'Partly right', incorrect: 'Incorrect', not_stated: 'Not given' }[check.verdict]
+      stats.push(['Your diagnosis', check.stated ? `${verdict} - you said "${check.stated}"` : verdict])
+    }
     if (stats.length) {
       panel('Summary', stats)
       y += 12

@@ -24,7 +24,8 @@ from urllib.parse import parse_qs, urlsplit
 from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, list_cases, list_dataset_cases,
                     list_personas, persona_summary)
 from .config import ROOT, Settings, get_settings
-from feedback import ask_checklist, assess_coverage, coverage, llm_feedback, score_checklist
+from feedback import (MIN_STUDENT_TURNS, ask_checklist, assess_coverage, coverage, judge_diagnosis, llm_feedback,
+                      score_checklist)
 from .prompts import DIFFICULTY
 from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pick_identity
 from .openai_api import OpenAIClient, OpenAIError, trace_context
@@ -472,11 +473,12 @@ class App:
                             session.undo(leftover[1])
 
     # The slow LLM steps of the results screen, in the order the UI lists them. The communication checklist
-    # runs in parallel with the other two, so the wait is about (facts + feedback), not the sum of all three.
+    # and the diagnosis check run in parallel with the other two, so the wait is about (facts + feedback).
     END_STEPS = [
         {"id": "facts", "label": "Checking which facts you uncovered"},
         {"id": "feedback", "label": "Writing your teacher's feedback"},
         {"id": "communication", "label": "Scoring your communication"},
+        {"id": "diagnosis", "label": "Checking your diagnosis"},
     ]
 
     def end(self, body: dict) -> dict:
@@ -489,7 +491,8 @@ class App:
         Lets the UI show real progress during the ~30-60 s of LLM calls."""
         session = self._session(body)
         history, _ = session.snapshot()
-        will_score = self.client is not None and any(t["role"] == "doctor" for t in history)
+        will_score = (self.client is not None
+                      and sum(t["role"] == "doctor" for t in history) >= MIN_STUDENT_TURNS)
         start()
         lock = threading.Lock()  # the checklist reports from its own thread
 
@@ -509,12 +512,13 @@ class App:
         result = {"coverage": coverage(case, revealed), "coverage_method": "live",
                   "diagnosis": case.get("diagnosis"), "turns": sum(t["role"] == "doctor" for t in history),
                   "avg_turn_ms": round(sum(session.turn_ms) / len(session.turn_ms)) if session.turn_ms else None,
-                  "feedback": None, "communication": None, "feedback_note": None}
+                  "feedback": None, "communication": None, "diagnosis_check": None, "feedback_note": None}
+        result["too_short"] = result["turns"] < MIN_STUDENT_TURNS
         notes = []
         if self.client is None:
             notes.append("Written feedback and evidence-checked scoring need an API key (mock mode).")
-        elif result["turns"] == 0:
-            notes.append("Ask the patient a few questions first.")
+        elif result["too_short"]:  # too little conversation to evaluate: no feedback, no LLM calls
+            notes.append(f"Too little conversation to give feedback: ask at least {MIN_STUDENT_TURNS} questions.")
         else:
             judge, assessment = self.settings.judge_model, None
 
@@ -525,8 +529,16 @@ class App:
                 finally:
                     progress("communication")
 
-            with ThreadPoolExecutor(max_workers=1) as pool:
+            def check_diagnosis():  # did the student tell the patient the right diagnosis (feedback/diagnosis.py)
+                try:
+                    with _traced(session):
+                        return judge_diagnosis(self.client, judge, case.get("diagnosis"), history)
+                finally:
+                    progress("diagnosis")
+
+            with ThreadPoolExecutor(max_workers=2) as pool:
                 checklist_call = pool.submit(ask)
+                diagnosis_call = pool.submit(check_diagnosis)
                 try:  # first the verified checklist, so the written feedback can agree with it
                     assessment, cost = assess_coverage(self.client, judge, case, history)
                     result["coverage"], result["coverage_method"] = coverage(case, assessment), "evidence"
@@ -547,6 +559,11 @@ class App:
                     session.cost_usd += cost
                 except Exception as err:  # noqa: BLE001
                     notes.append(f"Communication scoring failed ({_msg(err)}).")
+                try:
+                    result["diagnosis_check"] = diagnosis_call.result()
+                    session.cost_usd += (result["diagnosis_check"] or {}).get("cost_usd", 0.0)
+                except Exception as err:  # noqa: BLE001
+                    notes.append(f"The diagnosis check failed ({_msg(err)}).")
         result["feedback_note"] = " ".join(notes) or None
         result["session_cost_usd"] = session.cost_usd
         result["saved_to"] = self._save_result(session, result)

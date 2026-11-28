@@ -254,7 +254,8 @@ class ServerFixes(unittest.TestCase):
     def test_end_falls_back_when_the_fact_check_breaks(self):  # finding: network errors / hidden notes
         _, s = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious",
                                                  "speak": False})
-        post(self.base, "/api/turn", {"session_id": s["session_id"], "text": "Where is it?", "speak": False})
+        for q in ("Where is it?", "When did it start?", "Anything else?"):  # enough to be evaluated
+            post(self.base, "/api/turn", {"session_id": s["session_id"], "text": q, "speak": False})
         original = vip_server.assess_coverage
 
         def broken(*args, **kwargs):
@@ -272,7 +273,8 @@ class ServerFixes(unittest.TestCase):
     def test_feedback_sees_the_verified_checklist(self):  # finding: feedback contradicting the checklist
         _, s = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious",
                                                  "speak": False})
-        post(self.base, "/api/turn", {"session_id": s["session_id"], "text": "Where is it?", "speak": False})
+        for q in ("Where is it?", "When did it start?", "Anything else?"):  # enough to be evaluated
+            post(self.base, "/api/turn", {"session_id": s["session_id"], "text": q, "speak": False})
         post(self.base, "/api/end", {"session_id": s["session_id"]})
         prompt = next(json.loads(c["body"]) for c in FakeOpenAI.calls if c["path"].endswith("/chat/completions")
                       and json.loads(c["body"])["response_format"]["json_schema"]["name"] == "history_feedback")

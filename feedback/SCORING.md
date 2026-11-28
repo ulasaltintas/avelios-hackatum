@@ -218,6 +218,18 @@ consultation, well under a cent on `gpt-4o-mini`.
 
 ---
 
+### 4.3 Diagnosis check and minimum length
+
+- **Did the student tell the patient the right diagnosis?** (`feedback/diagnosis.py`) One small LLM call, in
+  parallel with the checklist, reads the transcript and the case diagnosis and answers: what the student told
+  the patient (in their words), and a verdict: correct / partly / incorrect / not given. Questions ("Do you
+  have asthma?") don't count. Code checks the evidence: what the student "said" must be in one of their turns,
+  otherwise the verdict is "not given". Shown as the "Your diagnosis" card; the case diagnosis itself stays
+  behind the reveal button.
+- **Too little conversation:** with fewer than 3 student questions (`feedback.MIN_STUDENT_TURNS`) there is no
+  evaluation and no LLM call: the results screen says "Too little conversation to give feedback" instead of
+  showing scores, and the PDF has no feedback pages.
+
 ## 5. Showing the scoring is reliable
 
 The slide-9 challenge was to show the system works "beyond one lucky demo run". The plan copies the

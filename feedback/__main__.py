@@ -27,7 +27,8 @@ from vip.openai_api import OpenAIClient, trace_context
 from vip.patient import facts_restated
 from vip.prompts import EMOTIONS
 
-from . import ask_checklist, assess_coverage, coverage, evaluate_session, score_checklist
+from . import (MIN_STUDENT_TURNS, ask_checklist, assess_coverage, coverage, evaluate_session, judge_diagnosis,
+               score_checklist)
 from .report import print_report
 
 RESULTS_DIR = ROOT / "logs" / "results"  # the same folder vip/server.py saves every consultation to
@@ -94,6 +95,10 @@ def simulate(args) -> dict:
     history = parse_script(sys.stdin)
     if not history:
         raise SystemExit("No turns given.")
+    asked = sum(e["role"] == "doctor" for e in history)
+    if asked < MIN_STUDENT_TURNS:  # the same rule as the app: too little conversation, no feedback
+        raise SystemExit(f"Too little conversation to give feedback: {asked} student turn(s), "
+                         f"at least {MIN_STUDENT_TURNS} needed.")
     settings = get_settings()
     client = _client(settings, args.fixed_feedback)
     stamp = time.strftime("%Y%m%d-%H%M%S")
@@ -112,8 +117,13 @@ def simulate(args) -> dict:
         with trace_context(session_id, **tags):  # tracing tags are per thread
             return ask_checklist(client, settings.judge_model, history, fixed=client is None)
 
-    with ThreadPoolExecutor(max_workers=1) as pool, trace_context(session_id, **tags):
+    def check_diagnosis():
+        with trace_context(session_id, **tags):
+            return judge_diagnosis(client, settings.judge_model, case.get("diagnosis"), history, fixed=client is None)
+
+    with ThreadPoolExecutor(max_workers=2) as pool, trace_context(session_id, **tags):
         checklist_call = pool.submit(ask)
+        diagnosis_call = pool.submit(check_diagnosis)
         if client:
             assessment, cost = assess_coverage(client, settings.judge_model, case, history)
             cov, method = coverage(case, assessment), "evidence"
@@ -121,13 +131,15 @@ def simulate(args) -> dict:
             cov, method = coverage(case, revealed), "live"
         raw, checklist_cost = checklist_call.result()
         comm = score_checklist(history, raw, checklist_cost, fixed=client is None)
+        diagnosis_check = diagnosis_call.result()
     path = RESULTS_DIR / f"{stamp}_simulated_{case['case_id']}.json"
     record = {
         "saved_at": time.strftime("%Y-%m-%d %H:%M:%S"), "session_id": session_id, "case_id": case["case_id"],
         "patient": case["patient"], "persona": args.persona, "source": "simulate", "coverage": cov,
         "coverage_method": method, "diagnosis": case.get("diagnosis"),
         "turns": sum(e["role"] == "doctor" for e in history), "feedback": None, "communication": comm,
-        "feedback_note": None, "session_cost_usd": cost + comm["cost_usd"],
+        "diagnosis_check": diagnosis_check, "too_short": False, "feedback_note": None,
+        "session_cost_usd": cost + comm["cost_usd"] + (diagnosis_check or {}).get("cost_usd", 0.0),
         "saved_to": path.relative_to(ROOT).as_posix(), "conversation": history, "revealed_fact_ids": revealed,
     }
     _save(record, path)

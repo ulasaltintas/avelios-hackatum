@@ -224,3 +224,49 @@ class KeyPointTests(unittest.TestCase):
         from feedback import coverage
         case = {"facts": self.CASE["facts"]}
         self.assertEqual(4, len(coverage(case, [])["key_points"]))
+
+
+class DiagnosisTests(unittest.TestCase):
+    TALK = [
+        {"role": "doctor", "text": "What brings you in?"},
+        {"role": "patient", "text": "I can't stop wheezing.", "emotion": "worried"},
+        {"role": "doctor", "text": "Do you have asthma?"},
+        {"role": "patient", "text": "Not that I know of.", "emotion": "neutral"},
+        {"role": "doctor", "text": "I think this sounds like asthma, so we'll try an inhaler.", "emotion": None},
+    ]
+
+    class Client:
+        def __init__(self, answer):
+            self.answer, self.calls = answer, []
+
+        def chat_json(self, model, messages, name, schema, temperature=0.7, max_tokens=None):
+            self.calls.append(name)
+            return self.answer, {"prompt_tokens": 500, "completion_tokens": 50}
+
+    def judge(self, answer, diagnosis="Asthma"):
+        from feedback import judge_diagnosis
+        return judge_diagnosis(self.Client(answer), "m", diagnosis, self.TALK)
+
+    def test_correct_with_evidence(self):
+        result = self.judge({"evidence_turns": [5], "stated": "asthma", "verdict": "correct", "explanation": "you named it."})
+        self.assertEqual(("correct", [5]), (result["verdict"], result["evidence_turns"]))
+        self.assertEqual("You named it.", result["explanation"])
+
+    def test_forgotten_turn_is_found_from_the_words(self):
+        result = self.judge({"evidence_turns": [], "stated": "sounds like asthma", "verdict": "correct", "explanation": "x"})
+        self.assertEqual([5], result["evidence_turns"])
+
+    def test_invented_diagnosis_does_not_count(self):
+        result = self.judge({"evidence_turns": [], "stated": "a chest infection", "verdict": "partly", "explanation": "x"})
+        self.assertEqual(("not_stated", ""), (result["verdict"], result["stated"]))
+
+    def test_a_question_cited_as_evidence_still_needs_a_stated_diagnosis(self):
+        result = self.judge({"evidence_turns": [3], "stated": "", "verdict": "correct", "explanation": "x"})
+        self.assertEqual("not_stated", result["verdict"])
+
+    def test_no_case_diagnosis_no_check(self):
+        self.assertIsNone(self.judge({}, diagnosis=None))
+
+    def test_minimum_conversation_length(self):
+        from feedback import MIN_STUDENT_TURNS
+        self.assertEqual(3, MIN_STUDENT_TURNS)
