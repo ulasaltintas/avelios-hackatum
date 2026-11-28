@@ -9,6 +9,8 @@ import {
   type Results,
   type SessionInfo,
   type Status,
+  type Hint,
+  getHint,
 } from './api'
 import { AudioMeter } from './meter'
 import Orb, { type OrbState } from './Orb'
@@ -55,6 +57,8 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [listening, setListening] = useState(false)
   const [speaking, setSpeaking] = useState(false)
   const [results, setResults] = useState<Results | null>(null)
+  const [hint, setHint] = useState<Hint | null>(null) // the last hint, or the warning once all 3 are used
+  const [hintBusy, setHintBusy] = useState(false)
   const [scoring, setScoring] = useState(false)
   const [reportProgress, setReportProgress] = useState<Progress | null>(null) // steps of the report being written
   const [view, setView] = useState<View>(() => remembered('vip.view', ['chat', 'orb'] as const, 'chat'))
@@ -78,6 +82,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     setMessages([])
     setEnded(false)
     setResults(null)
+    setHint(null)
     setEmotion('neutral')
     try {
       const st = status ?? (await getStatus())
@@ -203,6 +208,18 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     if (!text || !session || busy || ended || listening) return
     setInput('')
     send({ text })
+  }
+
+  async function askHint() {
+    if (!session || hintBusy) return
+    setHintBusy(true)
+    try {
+      setHint(await getHint(session.session_id))
+    } catch (err) {
+      setError(err instanceof Error ? err.message : String(err))
+    } finally {
+      setHintBusy(false)
+    }
   }
 
   async function finish() {
@@ -505,22 +522,85 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
             </button>
           </div>
         )}
-        {session && !ended && messages.length > 1 && (
+        {session && !ended && (
           <div
             className={
               view === 'chat'
-                ? 'mx-auto -mt-2 max-w-3xl px-4 pb-3 text-right sm:px-8'
+                ? 'mx-auto -mt-2 max-w-3xl px-4 pb-3 sm:px-8'
                 : 'mx-auto max-w-3xl px-4 pt-2 pb-6 text-center sm:px-8'
             }
           >
-            <button
-              type="button"
-              onClick={finish}
-              disabled={busy || scoring}
-              className="text-sm font-medium text-white/50 transition hover:text-mint disabled:opacity-40"
-            >
-              {scoring ? 'Writing feedback…' : 'End consultation and get feedback'}
-            </button>
+            {hint && (
+              <div
+                role="status"
+                className={`mb-3 rounded-2xl border px-4 py-3 text-left text-sm ${
+                  hint.limit_reached
+                    ? 'border-rose/40 bg-rose/10 text-white/90'
+                    : 'border-amber-300/30 bg-amber-300/10 text-amber-50'
+                }`}
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div className="space-y-1.5">
+                    {hint.limit_reached ? (
+                      <>
+                        <p className="font-semibold text-rose">{hint.message}</p>
+                        <p className="text-white/75">{hint.fix}</p>
+                        {hint.study && (
+                          <p className="text-white/75">
+                            Study the condition this patient has: <span className="font-semibold">{hint.study.condition}</span>
+                            {hint.study.url && (
+                              <>
+                                {' '}
+                                (
+                                <a href={hint.study.url} target="_blank" rel="noreferrer" className="text-mint underline">
+                                  MedlinePlus
+                                </a>
+                                )
+                              </>
+                            )}
+                            .
+                          </p>
+                        )}
+                      </>
+                    ) : (
+                      <p>
+                        <span className="font-semibold">Hint {hint.used} of 3: </span>
+                        {hint.hint}
+                      </p>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setHint(null)}
+                    aria-label="Close hint"
+                    className="shrink-0 text-white/50 hover:text-white"
+                  >
+                    ×
+                  </button>
+                </div>
+              </div>
+            )}
+            <div className={`flex items-center gap-4 ${view === 'chat' ? 'justify-end' : 'justify-center'}`}>
+              <button
+                type="button"
+                onClick={askHint}
+                disabled={hintBusy || scoring}
+                title="Stuck? A nudge about what to ask next (3 per consultation)"
+                className="text-sm font-medium text-amber-200/80 transition hover:text-amber-100 disabled:opacity-40"
+              >
+                {hint?.limit_reached || hint?.left === 0 ? 'Hint (none left)' : `Hint (${hint ? hint.left : 3} left)`}
+              </button>
+              {messages.length > 1 && (
+                <button
+                  type="button"
+                  onClick={finish}
+                  disabled={busy || scoring}
+                  className="text-sm font-medium text-white/50 transition hover:text-mint disabled:opacity-40"
+                >
+                  {scoring ? 'Writing feedback…' : 'End consultation and get feedback'}
+                </button>
+              )}
+            </div>
           </div>
         )}
       </form>

@@ -107,6 +107,21 @@ export type ReportProgress = { steps: ReportStep[]; done: string[] }
  * End the consultation and get the results. The server streams one event as each step finishes
  * (vip/server.py end_stream), so onProgress can show real progress during the 30-60 s of LLM calls.
  */
+export type Hint = {
+  hint?: string
+  used: number
+  left: number
+  limit_reached?: boolean
+  message?: string
+  fix?: string
+  study?: { condition: string; url: string | null } | null
+}
+
+/** A nudge for a stuck student (at most 3 per consultation), or the warning once they are used up. */
+export function getHint(sessionId: string): Promise<Hint> {
+  return post('/api/hint', { session_id: sessionId })
+}
+
 export async function endSession(sessionId: string, onProgress?: (p: ReportProgress) => void): Promise<Results> {
   const res = await fetch('/api/end', {
     method: 'POST',

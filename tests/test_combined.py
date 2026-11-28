@@ -240,6 +240,33 @@ class ReactOnboardingTests(unittest.TestCase):
         _, real = post(self.base, "/api/session", {"specialties": ["cardiology"], "personalities": []})
         self.assertTrue(real["real"])  # the plain "New patient" stays a real interview
 
+    def test_three_hints_then_a_warning_with_what_to_study(self):
+        _, s = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious"})
+        sid = s["session_id"]
+        hints = [post(self.base, "/api/hint", {"session_id": sid})[1] for _ in range(3)]
+        self.assertEqual([1, 2, 3], [h["used"] for h in hints])
+        self.assertEqual(3, len({h["hint"] for h in hints}))  # three different nudges
+        self.assertTrue(all("chest" not in h["hint"].lower() or "ask" in h["hint"].lower() for h in hints))
+        code, warn = post(self.base, "/api/hint", {"session_id": sid})
+        self.assertEqual(200, code)
+        self.assertTrue(warn["limit_reached"])
+        self.assertIn("used all 3 hints", warn["message"])
+        self.assertIn("structured history", warn["fix"])
+        self.assertTrue(warn["study"]["condition"])
+        self.assertEqual(3, post(self.base, "/api/end", {"session_id": sid})[1]["hints_used"])
+
+    def test_hints_point_at_what_is_missing_without_answers(self):
+        from vip.hints import next_hint
+        case = {"speaker": "patient", "facts": [
+            {"id": "onset", "category": "presenting complaint", "clinical": "Started 3 days ago", "lay": "x", "importance": "key"},
+            {"id": "meds", "category": "medication", "clinical": "Takes amlodipine", "lay": "x", "importance": "key"},
+            {"id": "fh", "category": "family history", "clinical": "Father had a stroke", "lay": "x"}]}
+        self.assertEqual("Ask when it started and how it has changed since.", next_hint(case, [], []))
+        self.assertIn("medicines", next_hint(case, ["onset"], []))
+        self.assertNotIn("amlodipine", next_hint(case, ["onset"], []).lower())  # never the answer
+        self.assertIn("family", next_hint(case, ["onset", "meds"], []))
+        self.assertIsNone(next_hint(case, ["onset", "meds", "fh"], []))
+
     def test_reply_text_streams_when_asked(self):
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
         settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
