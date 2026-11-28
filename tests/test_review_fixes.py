@@ -214,7 +214,7 @@ class ServerFixes(unittest.TestCase):
     def setUp(self):
         FakeOpenAI.calls = []
         self.fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
-        settings = replace(get_settings(), api_key="test-key", port=0,
+        settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
                            base_url=f"http://127.0.0.1:{self.fake.server_address[1]}/v1")
         self.server = start(make_server(settings))
         self.app = vip_server.Handler.app

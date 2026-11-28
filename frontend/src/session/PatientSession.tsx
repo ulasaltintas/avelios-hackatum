@@ -47,7 +47,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
       setStatus(st)
       if (!recorder.current)
         recorder.current = new Recorder(
-          st.voice === 'openai',
+          st.voice !== 'browser', // the server hears and speaks (ElevenLabs or OpenAI)
           (heard) => sendRef.current(heard),
           (message) => setError(message),
           (interim) => setInput(interim),
@@ -88,7 +88,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
       interrupted = prev.heard.join(' ')
       setLast(interrupted ? `${interrupted} —` : '—')
     }
-    const voiced = voiceOn && status?.voice === 'openai'
+    const voiced = voiceOn && !!status && status.voice !== 'browser'
     const turn = { heard: [] as string[], full: '', finished: false }
     current.current = turn
     setBusy(true)

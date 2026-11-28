@@ -142,8 +142,11 @@ class App:
     # -- endpoints -------------------------------------------------------
     def status(self) -> dict:
         s = self.settings
-        return {"mode": "mock" if s.mock else "openai", "voice": "browser" if s.mock else "openai",
-                "models": None if s.mock else {"chat": s.chat_model, "stt": s.stt_model, "tts": s.tts_model}}
+        eleven = s.voice_provider == "elevenlabs"
+        stt = s.elevenlabs_stt_model if eleven else s.stt_model
+        tts = s.elevenlabs_tts_model if eleven else s.tts_model
+        return {"mode": "mock" if s.mock else "openai", "voice": "browser" if s.mock else s.voice_provider,
+                "models": None if s.mock else {"chat": s.chat_model, "stt": stt, "tts": tts}}
 
     def list_cases(self) -> dict:
         real_counts = {}
@@ -221,6 +224,8 @@ class App:
         session.turn_ms = []
         if self.client is not None:  # open connections now, so the first question doesn't wait for them
             self.turn_pool.submit(self.client.warm, 2)
+        if hasattr(self.voice, "warm"):  # ElevenLabs: get this patient's voice ready
+            self.turn_pool.submit(self.voice.warm, case)
         mood = session.start()  # the patient waits: the doctor speaks first
         with self.lock:
             now = time.time()

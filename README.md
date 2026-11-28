@@ -79,8 +79,10 @@ and to test the patient against real interviews (`scripts/replay_test.py`).
 
 - **Python 3.10+, standard library only.** No `pip install`: the server, the OpenAI calls and the tests all
   use the standard library.
-- **OpenAI API:** a chat model with JSON-schema output for the patient (default `gpt-4o-mini`),
-  `gpt-4o-mini-transcribe` for speech-to-text, `gpt-4o-mini-tts` for the emotional voice.
+- **OpenAI API:** a chat model with JSON-schema output for the patient (default `gpt-4o-mini`).
+- **ElevenLabs API (voice):** Scribe (`scribe_v1`) hears the doctor; `eleven_v4_turbo` speaks with a voice matched
+  to the patient's gender and age (young / adult / older). Used whenever `ELEVENLABS_API_KEY` is set; without it
+  (or with `VIP_VOICE=openai`) the voice falls back to `gpt-4o-mini-transcribe` and `gpt-4o-mini-tts`.
 - **Browser UI:** HTML + vanilla JS, styled with Tailwind (loaded from a CDN, so the page needs internet for
   full styling) plus custom CSS animations. Push-to-talk (hold the mic or Space), with a text fallback.
 - **Mock mode:** with no API key the app still runs: a simple offline keyword-matching patient (one of the two

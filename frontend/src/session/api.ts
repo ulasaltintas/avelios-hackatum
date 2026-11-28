@@ -2,7 +2,7 @@ import type { Preferences } from '../onboarding/options'
 
 // The Python server (python run.py, vip/server.py). The Vite dev server proxies /api to it.
 
-export type Status = { mode: 'mock' | 'openai'; voice: 'browser' | 'openai' }
+export type Status = { mode: 'mock' | 'openai'; voice: 'browser' | 'openai' | 'elevenlabs' }
 
 export type SessionInfo = {
   session_id: string
