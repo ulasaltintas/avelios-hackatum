@@ -14,10 +14,11 @@ type Step = (typeof STEPS)[number]
 type Props = {
   initial?: Preferences | null
   onComplete: (prefs: Preferences) => void
+  startAt?: Step // 'specialties' when the student changes their preferences: no welcome screen
 }
 
-export default function Onboarding({ initial, onComplete }: Props) {
-  const [step, setStep] = useState<Step>('welcome')
+export default function Onboarding({ initial, onComplete, startAt = 'welcome' }: Props) {
+  const [step, setStep] = useState<Step>(startAt)
   const [prefs, setPrefs] = useState<Preferences>(initial ?? DEFAULT_PREFERENCES)
 
   const index = STEPS.indexOf(step)

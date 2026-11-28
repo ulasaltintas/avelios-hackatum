@@ -44,7 +44,15 @@ const EMOJI: Record<string, string> = {
   irritated: '😠', sad: '😢', relieved: '😌', amused: '😄',
 }
 
-export default function PatientSession({ prefs, onEditPreferences }: { prefs: Preferences; onEditPreferences: () => void }) {
+export default function PatientSession({
+  prefs,
+  onEditPreferences,
+  onHome,
+}: {
+  prefs: Preferences
+  onEditPreferences: () => void
+  onHome: () => void
+}) {
   const [status, setStatus] = useState<Status | null>(null)
   const [session, setSession] = useState<SessionInfo | null>(null)
   const [messages, setMessages] = useState<Message[]>([])
@@ -370,6 +378,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
         onNext={() => start()}
         onRetry={() => start(false, true)}
         onEditPreferences={onEditPreferences}
+        onHome={onHome}
       />
     )
   }
@@ -435,6 +444,13 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
               className="rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white/80 transition hover:border-mint/40 hover:text-mint disabled:opacity-40"
             >
               {generating ? 'Writing…' : 'Generate patient'}
+            </button>
+            <button
+              onClick={onHome}
+              title="Back to the start screen"
+              className="rounded-full px-4 py-2 text-sm font-medium text-white/70 transition hover:bg-white/5 hover:text-white"
+            >
+              Home
             </button>
             <button
               onClick={onEditPreferences}

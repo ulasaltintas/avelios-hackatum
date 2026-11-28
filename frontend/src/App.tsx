@@ -11,6 +11,8 @@ export default function App() {
     linkedCase() ? (loadPreferences() ?? DEFAULT_PREFERENCES) : null,
   )
   const [teacher, setTeacher] = useState(() => window.location.hash === '#teacher')
+  // where the setup opens: the start screen, or straight at the categories (from "Preferences")
+  const [setupStart, setSetupStart] = useState<'welcome' | 'specialties'>('welcome')
 
   useEffect(() => {
     const onHash = () => setTeacher(window.location.hash === '#teacher')
@@ -23,6 +25,8 @@ export default function App() {
   if (!prefs) {
     return (
       <Onboarding
+        key={setupStart}
+        startAt={setupStart}
         initial={loadPreferences()}
         onComplete={(p) => {
           savePreferences(p)
@@ -32,5 +36,17 @@ export default function App() {
     )
   }
 
-  return <PatientSession prefs={prefs} onEditPreferences={() => setPrefs(null)} />
+  return (
+    <PatientSession
+      prefs={prefs}
+      onEditPreferences={() => {
+        setSetupStart('specialties')
+        setPrefs(null)
+      }}
+      onHome={() => {
+        setSetupStart('welcome')
+        setPrefs(null)
+      }}
+    />
+  )
 }

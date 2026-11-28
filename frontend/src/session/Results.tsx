@@ -13,6 +13,7 @@ export default function ResultsView({
   onNext,
   onRetry,
   onEditPreferences,
+  onHome,
 }: {
   results: Results
   session: SessionInfo
@@ -20,6 +21,7 @@ export default function ResultsView({
   onNext: () => void
   onRetry: () => void
   onEditPreferences: () => void
+  onHome: () => void
 }) {
   const c = r.coverage
   const f = r.feedback
@@ -69,6 +71,13 @@ export default function ResultsView({
               className="rounded-full bg-mint px-6 py-2.5 text-sm font-semibold text-navy-950 transition hover:bg-mint-soft"
             >
               Next patient
+            </button>
+            <button
+              onClick={onHome}
+              title="Back to the start screen"
+              className="rounded-full px-4 py-2 text-sm font-medium text-white/70 transition hover:bg-white/5 hover:text-white"
+            >
+              Home
             </button>
             <button
               onClick={onEditPreferences}
