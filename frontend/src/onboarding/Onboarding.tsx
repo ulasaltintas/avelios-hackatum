@@ -215,7 +215,7 @@ function Wordmark() {
     <div className="flex items-center gap-2.5">
       <Logo className="h-9 w-9 drop-shadow-[0_6px_20px_rgb(29_233_182/0.35)]" />
       <span className="text-lg font-bold tracking-tight">Anamnesis</span>
-      <span className="hidden text-sm text-white/40 sm:inline">History-taking practice</span>
+      <span className="hidden text-sm text-white/40 sm:inline">Virtual patients for history-taking</span>
     </div>
   )
 }
