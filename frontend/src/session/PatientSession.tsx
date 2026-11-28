@@ -60,6 +60,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const [view, setView] = useState<View>(() => remembered('vip.view', ['chat', 'orb'] as const, 'chat'))
   const [subtitles, setSubtitles] = useState(() => remembered('vip.subtitles', ['on', 'off'] as const, 'on') === 'on')
   const meter = useRef(new AudioMeter())
+  const [generating, setGenerating] = useState(false) // writing a brand-new patient (10-30 s)
   const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
   const bottom = useRef<HTMLDivElement>(null)
   const player = useRef(new Player())
@@ -68,7 +69,8 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const current = useRef<{ heard: string[]; full: string; finished: boolean } | null>(null)
   const sendRef = useRef<(input: Heard) => void>(() => {})
 
-  async function start() {
+  async function start(generate = false) {
+    setGenerating(generate)
     player.current.stop()
     current.current = null
     setError(null)
@@ -83,14 +85,22 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
       if (!recorder.current)
         recorder.current = new Recorder(
           st.voice !== 'browser', // the server hears and speaks (ElevenLabs or OpenAI)
-          (heard) => sendRef.current(heard),
-          (message) => setError(message),
+          (heard) => {
+            setListening(false)
+            sendRef.current(heard)
+          },
+          (message) => {
+            setListening(false)
+            setError(message)
+          },
           (interim) => setInput(interim),
         )
-      const s = await createSession(prefs)
+      const s = await createSession(prefs, generate)
       setSession(s) // the doctor speaks first, so the chat starts empty
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e))
+    } finally {
+      setGenerating(false)
     }
   }
 
@@ -190,7 +200,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     e.preventDefault()
     if (view === 'orb') meter.current.unlock()
     const text = input.trim()
-    if (!text || !session || busy || ended) return
+    if (!text || !session || busy || ended || listening) return
     setInput('')
     send({ text })
   }
@@ -199,6 +209,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     if (!session) return
     player.current.stop()
     recorder.current?.release()
+    setListening(false)
     setScoring(true)
     setReportProgress(null)
     setError(null)
@@ -213,45 +224,33 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
     }
   }
 
-  const talk = {
-    down: () => {
-      if (!session || ended || busy) return
-      if (view === 'orb') meter.current.unlock() // a press: the browser now allows audio processing
-      setListening(true)
-      recorder.current?.start()
-    },
-    up: () => {
+  function toggleTalk() {
+    if (listening) {
       setListening(false)
       recorder.current?.stop()
-    },
+      return
+    }
+    if (!session || ended || busy || !recorder.current) return
+    if (view === 'orb') meter.current.unlock()
+    setError(null)
+    setListening(true)
+    recorder.current.start()
   }
 
-  // Orb view: hold Space to talk (not while typing in the text box).
-  const talkRef = useRef(talk)
+  const talkRef = useRef(toggleTalk)
   useEffect(() => {
-    talkRef.current = talk // the Space-key listener calls the latest talk handlers
+    talkRef.current = toggleTalk
   })
   useEffect(() => {
     if (view !== 'orb') return
-    let held = false
-    const typing = (e: KeyboardEvent) => e.target instanceof Element && e.target.closest('input, textarea') !== null
-    const down = (e: KeyboardEvent) => {
-      if (e.code !== 'Space' || e.repeat || typing(e)) return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.code !== 'Space' || e.defaultPrevented) return
+      if (e.target instanceof Element && e.target.closest('button, input, textarea, select, a[href], [contenteditable]')) return
       e.preventDefault()
-      held = true
-      talkRef.current.down()
+      if (!e.repeat) talkRef.current()
     }
-    const up = (e: KeyboardEvent) => {
-      if (e.code !== 'Space' || !held) return
-      held = false
-      talkRef.current.up()
-    }
-    window.addEventListener('keydown', down)
-    window.addEventListener('keyup', up)
-    return () => {
-      window.removeEventListener('keydown', down)
-      window.removeEventListener('keyup', up)
-    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
   }, [view])
 
   function switchView(next: View) {
@@ -269,18 +268,18 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   const lastDoctor = [...messages].reverse().find((m) => m.role === 'doctor')?.text
   const lastPatient = [...messages].reverse().find((m) => m.role === 'patient')?.text
   const orbHint = !session
-    ? 'Finding your patient…'
+    ? generating ? 'Writing a new patient…' : 'Finding your patient…'
     : ended
       ? 'Consultation ended'
       : listening
-        ? 'Listening… let go to send'
+        ? 'Listening… press again to send'
         : speaking
-          ? 'Speaking… hold to interrupt'
+          ? 'Speaking… press to interrupt'
           : busy
             ? 'Thinking…'
             : messages.length === 0
-              ? 'Hold the orb (or Space) and say hello'
-              : 'Hold the orb (or Space) to talk'
+              ? 'Press the orb (or Space) and say hello'
+              : 'Press the orb (or Space) to talk'
 
   const p = session?.patient
   const carer = session && session.speaker.toLowerCase() !== 'patient'
@@ -300,7 +299,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
                     {scoring ? 'Writing feedback…' : 'See your feedback'}
                   </button>
                   <button
-                    onClick={start}
+                    onClick={() => start()}
                     disabled={scoring}
                     className="rounded-full border border-mint/40 px-5 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
                   >
@@ -318,7 +317,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
   )
 
   if (results && session) {
-    return <ResultsView results={results} session={session} onNext={start} onEditPreferences={onEditPreferences} />
+    return <ResultsView results={results} session={session} onNext={() => start()} onEditPreferences={onEditPreferences} />
   }
 
   return (
@@ -329,7 +328,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-3 px-4 py-4 sm:px-8">
           <div className="min-w-0 flex-1 basis-64">
             <h1 className="text-lg font-semibold">
-              {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : 'Finding your patient…'}
+              {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : generating ? 'Writing a new patient… (10-30 s)' : 'Finding your patient…'}
             </h1>
             {session && (
               <p className="text-sm text-white/50">
@@ -369,11 +368,19 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
               </button>
             )}
             <button
-              onClick={start}
-              disabled={busy || scoring}
+              onClick={() => start()}
+              disabled={busy || scoring || generating}
               className="rounded-full border border-mint/40 px-4 py-2 text-sm font-medium text-mint transition hover:bg-mint/10 disabled:opacity-40"
             >
               New patient
+            </button>
+            <button
+              onClick={() => start(true)}
+              disabled={busy || scoring || generating}
+              title="A brand-new patient written for you in your chosen areas (10-30 s; a small OpenAI cost)"
+              className="rounded-full border border-white/15 px-4 py-2 text-sm font-medium text-white/80 transition hover:border-mint/40 hover:text-mint disabled:opacity-40"
+            >
+              {generating ? 'Writing…' : 'Generate patient'}
             </button>
             <button
               onClick={onEditPreferences}
@@ -423,9 +430,8 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
         <Orb
           state={orbState}
           level={orbLevel}
-          onPressStart={talk.down}
-          onPressEnd={talk.up}
-          disabled={!session || ended || (busy && !speaking)}
+          onClick={toggleTalk}
+          disabled={!session || ended || (busy && !speaking && !listening)}
         />
         <p className="text-sm font-medium text-white/60" aria-live="polite">
           {orbHint}
@@ -457,15 +463,10 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
           <div className="mx-auto flex max-w-3xl gap-2 px-4 py-4 sm:px-8">
             <button
               type="button"
-              onPointerDown={(e) => {
-                e.preventDefault()
-                talk.down()
-              }}
-              onPointerUp={talk.up}
-              onPointerLeave={() => listening && talk.up()}
-              disabled={!session || ended || busy}
-              aria-label="Hold to talk"
-              title="Hold to talk"
+              onClick={toggleTalk}
+              disabled={!session || ended || (busy && !listening)}
+              aria-label={listening ? 'Stop recording' : 'Press to talk'}
+              title={listening ? 'Stop recording' : 'Press to talk'}
               className={`grid h-12 w-12 shrink-0 place-items-center rounded-full border transition disabled:opacity-40 ${
                 listening
                   ? 'border-mint bg-mint text-navy-950 shadow-[0_0_0_6px_rgb(29_233_182/0.2)]'
@@ -486,7 +487,7 @@ export default function PatientSession({ prefs, onEditPreferences }: { prefs: Pr
                   : ended
                     ? 'Consultation ended'
                     : listening
-                      ? 'Listening… let go to send'
+                      ? 'Listening… press again to send'
                       : messages.length === 0
                         ? 'Say hello to the patient…'
                         : 'Ask the patient a question…'

@@ -107,15 +107,15 @@
       <div id="leaving" class="leaving" hidden>👋 The patient is leaving. Preparing your results...</div>
       <div class="space-y-3 border-t border-slate-100 bg-white/60 p-4 sm:p-5">
         <div class="flex items-center gap-3">
-          <button id="talk-btn" class="mic-btn" aria-label="Hold to talk">🎙️</button>
+          <button id="talk-btn" class="mic-btn" aria-label="Press to talk" title="Press to talk">🎙️</button>
           <form id="text-form" class="flex flex-1 gap-2">
             <input id="text-input" class="input" autocomplete="off"
-                   placeholder="Hold the mic (or Space) to talk, or type here...">
+                   placeholder="Press the mic (or Space) to talk, or type here...">
             <button type="submit" class="btn-send">Send</button>
           </form>
         </div>
         <div class="flex items-center justify-between gap-4 text-xs text-slate-400">
-          <span>Hold 🎙️ or Space to talk · talking interrupts the patient · say goodbye to finish</span>
+          <span>Press 🎙️ or Space to talk, then press again to send · talking interrupts the patient · say goodbye to finish</span>
           <button id="end" class="shrink-0 font-semibold text-rose-500 transition hover:text-rose-700">End consultation</button>
         </div>
         <p id="error" class="text-sm font-medium text-rose-600" hidden></p>

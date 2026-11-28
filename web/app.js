@@ -1,13 +1,13 @@
-// VIP browser client: patient generation, push-to-talk, playback, auto-ending, results.
+// VIP browser client: patient generation, press-to-talk, playback, auto-ending, results.
 "use strict";
 
 const $ = (id) => document.getElementById(id);
 const state = {
   status: null, personas: [], specialty: "any", persona: "random", sessionId: null, patient: null,
-  busy: false, listening: false, ending: false, stream: null, recorder: null, chunks: [],
+  busy: false, listening: false, ending: false, stream: null, recorder: null, microphoneRequest: null,
   recognition: null, heard: "", turns: 0, turnMs: [],
   playlist: [], playing: null, idleWaiters: [], readTimer: null, playDone: null, utterance: null,
-  ready: false, via: null, identity: null,
+  ready: false, identity: null,
   source: "real", difficulty: "realistic", realCounts: {},
 };
 
@@ -406,23 +406,54 @@ async function* readEvents(res) {
   }
 }
 
-async function startListening(via) {
+function setListening(listening) {
+  state.listening = listening;
+  const button = $("talk-btn");
+  const label = listening ? "Stop recording" : "Press to talk";
+  button.classList.toggle("listening", listening);
+  button.setAttribute("aria-label", label);
+  button.title = label;
+}
+
+async function startListening() {
   if (state.listening || state.ending || !state.sessionId) return;
   interrupt(); // talking over the patient cuts them off
   showError("");
-  // Mark as listening BEFORE any await: if the button is released while the browser is still asking for
-  // microphone permission, stopListening() sees it and we don't start recording afterwards.
-  state.listening = true; state.via = via;
-  $("talk-btn").classList.add("listening");
+  setListening(true);
   try {
     if (state.status.voice !== "browser") {
-      if (!state.stream) state.stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      if (!state.listening) { showError("Microphone ready. Hold the button while you speak."); return; }
+      if (!state.stream) {
+        const request = state.microphoneRequest ?? navigator.mediaDevices.getUserMedia({ audio: true });
+        state.microphoneRequest = request;
+        try {
+          const stream = await request;
+          if (state.microphoneRequest !== request) {
+            if (state.stream !== stream) stream.getTracks().forEach((track) => track.stop());
+            return;
+          }
+          state.stream = stream;
+        } finally {
+          if (state.microphoneRequest === request) state.microphoneRequest = null;
+        }
+      }
+      if (!state.listening || state.recorder) return;
       const mime = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4"].find((m) => MediaRecorder.isTypeSupported(m));
       state.recorder = new MediaRecorder(state.stream, mime ? { mimeType: mime } : undefined);
-      state.chunks = [];
-      state.recorder.ondataavailable = (e) => e.data.size && state.chunks.push(e.data);
-      state.recorder.start();
+      const recorder = state.recorder;
+      const chunks = [];
+      recorder.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+      recorder.onstop = async () => {
+        const blob = new Blob(chunks, { type: recorder.mimeType });
+        if (blob.size < 1500) return showError("That was too short. Press to talk and try again.");
+        const ext = recorder.mimeType.includes("mp4") ? "mp4" : "webm";
+        const b64 = await new Promise((resolve) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result.split(",")[1]);
+          reader.readAsDataURL(blob);
+        });
+        sendTurn({ audio_b64: b64, audio_name: `speech.${ext}` });
+      };
+      recorder.start();
     } else {
       const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
       if (!Recognition) throw new Error("This browser has no speech recognition. Use Chrome or Edge, or type instead.");
@@ -435,11 +466,11 @@ async function startListening(via) {
         $("text-input").value = state.heard;
       };
       recognition.onerror = (e) => { failed = e.error; };
-      // Runs once when recognition ends, whether the student let go or the browser stopped it early.
+      // Runs once when recognition ends, whether the student pressed stop or the browser stopped it early.
       recognition.onend = () => {
         if (state.recognition !== recognition) return;
         state.recognition = null;
-        if (state.listening) { state.listening = false; $("talk-btn").classList.remove("listening"); }
+        setListening(false);
         const text = (state.heard || $("text-input").value).trim();
         $("text-input").value = "";
         if (text) sendTurn({ text });
@@ -450,30 +481,17 @@ async function startListening(via) {
       recognition.start();
     }
   } catch (err) {
-    state.listening = false;
-    $("talk-btn").classList.remove("listening");
+    setListening(false);
     showError(err.name === "NotAllowedError" ? "Microphone access was blocked. Allow it in the browser and try again." : err.message);
   }
 }
 
-function stopListening(via) {
-  if (!state.listening || (via && state.via && via !== state.via)) return;  // mouse leaving doesn't stop Space
-  state.listening = false;
-  $("talk-btn").classList.remove("listening");
+function stopListening() {
+  if (!state.listening) return;
+  setListening(false);
   if (state.recorder) {
     const recorder = state.recorder;
     state.recorder = null;
-    recorder.onstop = async () => {
-      const blob = new Blob(state.chunks, { type: recorder.mimeType });
-      if (blob.size < 1500) return showError("That was too short. Hold the mic while you speak.");
-      const ext = recorder.mimeType.includes("mp4") ? "mp4" : "webm";
-      const b64 = await new Promise((resolve) => {
-        const reader = new FileReader();
-        reader.onload = () => resolve(reader.result.split(",")[1]);
-        reader.readAsDataURL(blob);
-      });
-      sendTurn({ audio_b64: b64, audio_name: `speech.${ext}` });
-    };
     recorder.stop();
   } else if (state.recognition) {
     state.recognition.stop();  // its onend sends what was heard
@@ -522,7 +540,7 @@ async function startSession() {
     setBusy(false);
     // The doctor opens the consultation: the patient waits until the student speaks.
     setEmotion(resp.emotion);
-    $("log").append(el("p", "waiting-hint", `${p.name} is waiting for you. Greet them to begin (hold the mic or type).`));
+    $("log").append(el("p", "waiting-hint", `${p.name} is waiting for you. Greet them to begin (press the mic or type).`));
     $("text-input").focus();
   } catch (err) {
     alert(`Could not create a patient: ${err.message}`);
@@ -536,6 +554,13 @@ async function startSession() {
 async function endSession() {
   if (!state.sessionId) return;
   stopPlayback();
+  state.ending = true;
+  if (state.recorder) state.recorder.onstop = null;
+  const recognition = state.recognition;
+  state.recognition = null;
+  stopListening();
+  recognition?.stop();
+  state.microphoneRequest = null;
   setBusy(true);
   $("end").textContent = "Writing feedback...";
   try {
@@ -720,21 +745,17 @@ $("text-form").onsubmit = (e) => {
   const text = $("text-input").value.trim();
   if (text && !state.ending) { $("text-input").value = ""; interrupt(); sendTurn({ text }); }
 };
-const talk = $("talk-btn");
-talk.addEventListener("pointerdown", (e) => { e.preventDefault(); startListening("pointer"); });
-talk.addEventListener("pointerup", () => stopListening("pointer"));
-talk.addEventListener("pointerleave", () => stopListening("pointer"));
-// Space is push-to-talk, except while typing or when another button/field has focus (Space works it).
-const spaceIsTalk = () => {
-  const a = document.activeElement;
-  const otherControl = a && a !== talk && ["INPUT", "TEXTAREA", "SELECT", "BUTTON"].includes(a.tagName);
-  return !$("talk").hidden && !otherControl;
-};
+function toggleTalk() {
+  if (state.listening) stopListening();
+  else startListening();
+}
+
+$("talk-btn").addEventListener("click", toggleTalk);
 document.addEventListener("keydown", (e) => {
-  if (e.code === "Space" && !e.repeat && spaceIsTalk()) { e.preventDefault(); startListening("key"); }
-});
-document.addEventListener("keyup", (e) => {
-  if (e.code === "Space" && state.via === "key") { e.preventDefault(); stopListening("key"); }
+  if (e.code !== "Space" || e.defaultPrevented || $("talk").hidden) return;
+  if (e.target instanceof Element && e.target.closest("button, input, textarea, select, a[href], [contenteditable]")) return;
+  e.preventDefault();
+  if (!e.repeat) toggleTalk();
 });
 if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => {};
 init();
