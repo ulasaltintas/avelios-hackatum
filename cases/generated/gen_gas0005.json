@@ -1,0 +1,220 @@
+{
+  "case_id": "gen_gas0005",
+  "diagnosis": "Gastroenteritis, likely viral; differential includes COVID-19 and foodborne illness.",
+  "patient": {
+    "name": "Liam Johnson",
+    "age": 6,
+    "gender": "male",
+    "occupation": "student"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "stomach_ache",
+      "category": "presenting complaint",
+      "clinical": "abdominal pain",
+      "lay": "he's been having this stomach ache",
+      "importance": "key",
+      "keywords": [
+        "stomach ache",
+        "abdominal pain",
+        "belly pain"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "category": "presenting complaint",
+      "clinical": "vomiting episodes",
+      "lay": "he's vomited in total six times over the last two days",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "nausea",
+        "puking"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "presenting complaint",
+      "clinical": "fever",
+      "lay": "yesterday he also developed a fever",
+      "importance": "key",
+      "keywords": [
+        "fever",
+        "temperature",
+        "chills"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "category": "presenting complaint",
+      "clinical": "diarrhea",
+      "lay": "he's had to go probably even just in the last day, probably around like six or seven times",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "watery stools",
+        "bowel movements"
+      ]
+    },
+    {
+      "id": "irritability",
+      "category": "presenting complaint",
+      "clinical": "behavioral changes",
+      "lay": "he was a bit just irritable and just not himself",
+      "importance": "supporting",
+      "keywords": [
+        "irritability",
+        "behavior changes",
+        "not himself"
+      ]
+    },
+    {
+      "id": "chills",
+      "category": "presenting complaint",
+      "clinical": "chills",
+      "lay": "he was having chills",
+      "importance": "supporting",
+      "keywords": [
+        "chills",
+        "cold",
+        "feeling cold"
+      ]
+    },
+    {
+      "id": "no_blood_in_vomit",
+      "category": "negatives",
+      "clinical": "no blood or bile in vomit",
+      "lay": "I didn't notice any blood and I didn't notice any green material",
+      "importance": "supporting",
+      "keywords": [
+        "vomit",
+        "blood",
+        "bile"
+      ]
+    },
+    {
+      "id": "no_headaches",
+      "category": "negatives",
+      "clinical": "no headaches reported",
+      "lay": "not that I know",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "pain",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "no known allergies",
+      "lay": "not anything that we know of yet",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "reactions",
+        "sensitivity"
+      ]
+    },
+    {
+      "id": "no_previous_conditions",
+      "category": "past medical history",
+      "clinical": "no significant past medical history",
+      "lay": "no nothing like that",
+      "importance": "supporting",
+      "keywords": [
+        "medical history",
+        "previous conditions",
+        "health issues"
+      ]
+    },
+    {
+      "id": "immunizations_up_to_date",
+      "category": "past medical history",
+      "clinical": "immunizations are up to date",
+      "lay": "immunizations all up to date",
+      "importance": "supporting",
+      "keywords": [
+        "immunizations",
+        "vaccinations",
+        "health check"
+      ]
+    },
+    {
+      "id": "normal_birth_history",
+      "category": "past medical history",
+      "clinical": "normal birth history",
+      "lay": "it was a normal vaginal delivery, uh no issues",
+      "importance": "supporting",
+      "keywords": [
+        "birth history",
+        "delivery",
+        "pregnancy"
+      ]
+    },
+    {
+      "id": "living_with_family",
+      "category": "social history",
+      "clinical": "lives with parents and siblings",
+      "lay": "he's living with myself, his mother and my husband, and he has two older siblings",
+      "importance": "supporting",
+      "keywords": [
+        "family",
+        "living situation",
+        "siblings"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "social history",
+      "clinical": "no recent travel history",
+      "lay": "we've been at home",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent trips",
+        "home"
+      ]
+    },
+    {
+      "id": "no_smoking_in_home",
+      "category": "social history",
+      "clinical": "no smoking in the home",
+      "lay": "we don't smoke",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "home environment",
+        "health risks"
+      ]
+    },
+    {
+      "id": "no_pets",
+      "category": "social history",
+      "clinical": "no pets in the home",
+      "lay": "no pets",
+      "importance": "supporting",
+      "keywords": [
+        "pets",
+        "animals",
+        "home environment"
+      ]
+    },
+    {
+      "id": "no_family_history_of_bowel_disease",
+      "category": "family history",
+      "clinical": "no family history of bowel diseases",
+      "lay": "no history of any kind of bowel diseases",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "bowel disease",
+        "Crohn's disease"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GAS0005 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GAS0005.txt",
+  "reviewed": false
+}

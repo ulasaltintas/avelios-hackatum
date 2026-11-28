@@ -1,0 +1,136 @@
+{
+  "case_id": "gen_gas0004",
+  "diagnosis": "Acute gastroenteritis; differential: food poisoning, viral infection",
+  "patient": {
+    "name": "Emily Johnson",
+    "age": 20,
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "Diarrhea for three to four days",
+      "lay": "I've been having diarrhea for the past three to four days.",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "duration",
+        "days"
+      ]
+    },
+    {
+      "id": "diarrhea_frequency",
+      "category": "presenting complaint",
+      "clinical": "Episodes of diarrhea every hour",
+      "lay": "I'm going every hour.",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "frequency",
+        "episodes"
+      ]
+    },
+    {
+      "id": "stool_consistency",
+      "category": "presenting complaint",
+      "clinical": "Stools mostly loose",
+      "lay": "I think they've all been loose actually.",
+      "importance": "key",
+      "keywords": [
+        "stool",
+        "consistency",
+        "loose"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Cramping abdominal pain present",
+      "lay": "I do have a bit of a cramp now since yesterday. It hurts sometimes.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "cramps",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "presenting complaint",
+      "clinical": "Nausea and vomiting present",
+      "lay": "I have actually, but it's not been as bad as the diarrhea. I did vomit, I think twice yesterday.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "eating_habits",
+      "category": "presenting complaint",
+      "clinical": "Decreased appetite since onset of symptoms",
+      "lay": "I have been eating less specially since yesterday.",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating",
+        "food intake"
+      ]
+    },
+    {
+      "id": "recent_restaurant_visit",
+      "category": "social history",
+      "clinical": "Visited a new restaurant five days ago",
+      "lay": "I did go to a new restaurant 5 days ago.",
+      "importance": "supporting",
+      "keywords": [
+        "restaurant",
+        "food",
+        "recent visit"
+      ]
+    },
+    {
+      "id": "asthma_history",
+      "category": "past medical history",
+      "clinical": "History of asthma",
+      "lay": "I have asthma.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "medical history",
+        "chronic conditions"
+      ]
+    },
+    {
+      "id": "family_history_appendicitis",
+      "category": "family history",
+      "clinical": "Brother had appendicitis",
+      "lay": "My brother had appendicitis when he was young.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "appendicitis",
+        "brother"
+      ]
+    },
+    {
+      "id": "hydration_efforts",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Increased fluid intake to prevent dehydration",
+      "lay": "I was just trying to drink a lot of water, 'cause I know that I can get dehydrated.",
+      "importance": "supporting",
+      "keywords": [
+        "hydration",
+        "water",
+        "dehydration"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GAS0004 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GAS0004.txt",
+  "reviewed": false
+}

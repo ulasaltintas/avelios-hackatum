@@ -1,0 +1,315 @@
+{
+  "case_id": "gen_gen0001",
+  "diagnosis": "Urinary tract infection (UTI)",
+  "patient": {
+    "name": "Emily Johnson",
+    "age": 30,
+    "gender": "female",
+    "occupation": "bank employee"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "bladder_infection",
+      "category": "presenting complaint",
+      "clinical": "Suspected bladder infection.",
+      "lay": "I feel like I might have a bladder infection.",
+      "importance": "key",
+      "keywords": [
+        "bladder infection",
+        "urinary symptoms",
+        "burning sensation"
+      ]
+    },
+    {
+      "id": "burning_urination",
+      "category": "presenting complaint",
+      "clinical": "Experiencing burning sensation during urination.",
+      "lay": "I feel like a little bit of burning when I go to the bathroom.",
+      "importance": "key",
+      "keywords": [
+        "burning",
+        "urination",
+        "pain"
+      ]
+    },
+    {
+      "id": "urinary_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased urinary frequency.",
+      "lay": "I have to go like a lot right now.",
+      "importance": "key",
+      "keywords": [
+        "frequent urination",
+        "urgency"
+      ]
+    },
+    {
+      "id": "menstrual_cycle",
+      "category": "presenting complaint",
+      "clinical": "Menstrual cycle irregularity noted.",
+      "lay": "I'm not super irregular, but I sometimes have like basically it's like I alternate sometimes.",
+      "importance": "supporting",
+      "keywords": [
+        "menstrual cycle",
+        "irregularity"
+      ]
+    },
+    {
+      "id": "last_period",
+      "category": "presenting complaint",
+      "clinical": "Last menstrual period was two weeks ago.",
+      "lay": "Like 2 weeks ago.",
+      "importance": "supporting",
+      "keywords": [
+        "last period",
+        "menstrual history"
+      ]
+    },
+    {
+      "id": "previous_uti",
+      "category": "past medical history",
+      "clinical": "History of urinary tract infections.",
+      "lay": "I had one like 3 months ago maybe.",
+      "importance": "key",
+      "keywords": [
+        "previous UTI",
+        "history of infections"
+      ]
+    },
+    {
+      "id": "overactive_bladder",
+      "category": "past medical history",
+      "clinical": "History of overactive bladder.",
+      "lay": "I always have an overactive bladder and I always have to go pretty frequently.",
+      "importance": "key",
+      "keywords": [
+        "overactive bladder",
+        "urinary urgency"
+      ]
+    },
+    {
+      "id": "cloudy_urine",
+      "category": "presenting complaint",
+      "clinical": "Noticed cloudy urine.",
+      "lay": "It maybe looked like a little cloudy.",
+      "importance": "supporting",
+      "keywords": [
+        "cloudy urine",
+        "urine appearance"
+      ]
+    },
+    {
+      "id": "pain_back",
+      "category": "negatives",
+      "clinical": "No pain in the back or ribs.",
+      "lay": "Not that I can think of.",
+      "importance": "supporting",
+      "keywords": [
+        "back pain",
+        "rib pain"
+      ]
+    },
+    {
+      "id": "visual_changes",
+      "category": "negatives",
+      "clinical": "No visual changes in the genital area.",
+      "lay": "No, not that I can think of.",
+      "importance": "supporting",
+      "keywords": [
+        "visual changes",
+        "genital area"
+      ]
+    },
+    {
+      "id": "sexual_activity",
+      "category": "negatives",
+      "clinical": "Not currently sexually active.",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "sexual activity",
+        "partners"
+      ]
+    },
+    {
+      "id": "numbness",
+      "category": "negatives",
+      "clinical": "No numbness around the buttocks region.",
+      "lay": "Oh yeah, I can feel everything.",
+      "importance": "supporting",
+      "keywords": [
+        "numbness",
+        "buttocks"
+      ]
+    },
+    {
+      "id": "bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements are normal.",
+      "lay": "No, nothing, pretty normal.",
+      "importance": "supporting",
+      "keywords": [
+        "bowel movements",
+        "stool"
+      ]
+    },
+    {
+      "id": "tiredness",
+      "category": "presenting complaint",
+      "clinical": "Feeling a little tired.",
+      "lay": "I feel I feel a little tired.",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "hot_flashes",
+      "category": "presenting complaint",
+      "clinical": "Felt a little hot recently.",
+      "lay": "Felt like a little hot yesterday.",
+      "importance": "supporting",
+      "keywords": [
+        "hot flashes",
+        "temperature"
+      ]
+    },
+    {
+      "id": "swelling",
+      "category": "negatives",
+      "clinical": "No swelling in the body.",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "swelling",
+        "edema"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "negatives",
+      "clinical": "No significant allergies reported.",
+      "lay": "No, nothing like that.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "drug allergies"
+      ]
+    },
+    {
+      "id": "asthma",
+      "category": "past medical history",
+      "clinical": "History of asthma, with inhaler.",
+      "lay": "Yeah, like I honestly don't feel like I have it very much now, but I still have like I still have the inhaler.",
+      "importance": "supporting",
+      "keywords": [
+        "asthma",
+        "inhaler"
+      ]
+    },
+    {
+      "id": "birth_control",
+      "category": "past medical history",
+      "clinical": "History of taking birth control pills.",
+      "lay": "I used to take birth control, like the pill but like I just I don't have a boyfriend right now.",
+      "importance": "supporting",
+      "keywords": [
+        "birth control",
+        "contraception"
+      ]
+    },
+    {
+      "id": "appendectomy",
+      "category": "past medical history",
+      "clinical": "Appendectomy at age 24.",
+      "lay": "I had my appendix out when I was 24.",
+      "importance": "supporting",
+      "keywords": [
+        "appendectomy",
+        "surgery history"
+      ]
+    },
+    {
+      "id": "location",
+      "category": "social history",
+      "clinical": "Resides in London.",
+      "lay": "Yeah yeah I do.",
+      "importance": "supporting",
+      "keywords": [
+        "location",
+        "residence"
+      ]
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Works at a bank.",
+      "lay": "I work at a bank.",
+      "importance": "supporting",
+      "keywords": [
+        "occupation",
+        "employment"
+      ]
+    },
+    {
+      "id": "children",
+      "category": "social history",
+      "clinical": "No children.",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "children",
+        "family"
+      ]
+    },
+    {
+      "id": "sick_contacts",
+      "category": "negatives",
+      "clinical": "No sick contacts reported.",
+      "lay": "Uh no.",
+      "importance": "supporting",
+      "keywords": [
+        "sick contacts",
+        "exposure"
+      ]
+    },
+    {
+      "id": "recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel.",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent travel"
+      ]
+    },
+    {
+      "id": "flushness",
+      "category": "negatives",
+      "clinical": "No rash, but noted flushness.",
+      "lay": "I saw my mom earlier and she said I looked like a little flushed but it's not not like a rash or anything.",
+      "importance": "supporting",
+      "keywords": [
+        "flushness",
+        "skin changes"
+      ]
+    },
+    {
+      "id": "puffiness",
+      "category": "negatives",
+      "clinical": "No puffiness around the eyes.",
+      "lay": "No, nothing like that.",
+      "importance": "supporting",
+      "keywords": [
+        "puffiness",
+        "eyes"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GEN0001 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GEN0001.txt",
+  "reviewed": false
+}

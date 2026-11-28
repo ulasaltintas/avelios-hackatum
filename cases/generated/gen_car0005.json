@@ -1,0 +1,302 @@
+{
+  "case_id": "gen_car0005",
+  "diagnosis": "Non-cardiac chest pain, likely related to stress; differential diagnoses include musculoskeletal pain and gastroesophageal reflux disease (GERD). Inferred from the transcript.",
+  "patient": {
+    "name": "Emily Johnson",
+    "age": 35,
+    "gender": "female",
+    "occupation": "office worker"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Chest pain duration of two weeks.",
+      "lay": "This chest pain has just been coming on for the last couple of weeks now.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "duration",
+        "two weeks"
+      ]
+    },
+    {
+      "id": "chest_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Chest discomfort located on the left side.",
+      "lay": "I'm just feeling this chest discomfort, sort of over on the left side.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "location",
+        "left side"
+      ]
+    },
+    {
+      "id": "chest_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain described as sharp.",
+      "lay": "It feels pretty sharp.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "character",
+        "sharp"
+      ]
+    },
+    {
+      "id": "chest_pain_pattern",
+      "category": "presenting complaint",
+      "clinical": "Chest pain episodes come and go, lasting 20-30 minutes.",
+      "lay": "It comes and goes. I would say it might last for um 20-30 minutes at a time and then it goes away.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "pattern",
+        "20-30 minutes"
+      ]
+    },
+    {
+      "id": "chest_pain_frequency",
+      "category": "presenting complaint",
+      "clinical": "Chest pain episodes occurred 2-3 times in the last two weeks.",
+      "lay": "It's happened about two or three times during the 2 weeks.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "frequency",
+        "2-3 times"
+      ]
+    },
+    {
+      "id": "chest_pain_severity",
+      "category": "presenting complaint",
+      "clinical": "Chest pain rated 4 out of 10.",
+      "lay": "I would say a 4 out of 10.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "severity",
+        "4 out of 10"
+      ]
+    },
+    {
+      "id": "stress_history",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Increased stress due to personal issues over the last couple of years.",
+      "lay": "The last couple of years have been a lot more stressful because of those issues in my personal life.",
+      "importance": "supporting",
+      "keywords": [
+        "stress",
+        "personal issues",
+        "history"
+      ]
+    },
+    {
+      "id": "pain_relief_attempts",
+      "category": "medication",
+      "clinical": "Tried Advil, Tylenol, and Tums for pain relief without effect.",
+      "lay": "I've tried some Advil, some Tylenol and actually some Tums as well, and it hasn't really helped.",
+      "importance": "supporting",
+      "keywords": [
+        "pain relief",
+        "Advil",
+        "Tylenol",
+        "Tums"
+      ]
+    },
+    {
+      "id": "pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "Chest pain episodes occur mostly at work or while driving.",
+      "lay": "I feel like it happens most of the time when I'm either at work or or driving.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "triggers",
+        "work",
+        "driving"
+      ]
+    },
+    {
+      "id": "previous_health_status",
+      "category": "past medical history",
+      "clinical": "Previously healthy, no chronic conditions.",
+      "lay": "No, previously healthy.",
+      "importance": "supporting",
+      "keywords": [
+        "health status",
+        "previously healthy",
+        "chronic conditions"
+      ]
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting during pain episodes.",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "negatives"
+      ]
+    },
+    {
+      "id": "difficulty_breathing",
+      "category": "negatives",
+      "clinical": "No difficulty breathing during pain episodes.",
+      "lay": "No, I haven't.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty breathing",
+        "negatives"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fevers reported.",
+      "lay": "Uh, no, no fevers.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "negatives"
+      ]
+    },
+    {
+      "id": "contact_with_sick_people",
+      "category": "negatives",
+      "clinical": "No recent contact with sick individuals.",
+      "lay": "Uhm, no, I haven't.",
+      "importance": "supporting",
+      "keywords": [
+        "contact",
+        "sick people",
+        "negatives"
+      ]
+    },
+    {
+      "id": "travel_history",
+      "category": "negatives",
+      "clinical": "No travel outside of Canada recently.",
+      "lay": "No, I've been home.",
+      "importance": "supporting",
+      "keywords": [
+        "travel history",
+        "Canada",
+        "negatives"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "No regular medications, only over-the-counter pain relievers.",
+      "lay": "Uhm, I do not, no medications, just the Tylenol and Advil I tried for the pain.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "over-the-counter",
+        "pain relievers"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No allergies.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "negatives"
+      ]
+    },
+    {
+      "id": "family_history_heart_disease",
+      "category": "family history",
+      "clinical": "Father had a heart attack at age 60.",
+      "lay": "Yeah, my father had a heart attack when he was 60 just last year.",
+      "importance": "key",
+      "keywords": [
+        "family history",
+        "heart attack",
+        "father"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smokes half a pack to a pack of cigarettes per day, trying to quit.",
+      "lay": "Yeah, I smoke about half a pack to a pack per day. I've been trying to quit.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "quit"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks one or two glasses of wine on weekends.",
+      "lay": "Um, I do, but, uh, I'll have maybe one or two glasses of wine on the weekend.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "weekends"
+      ]
+    },
+    {
+      "id": "exercise_frequency",
+      "category": "social history",
+      "clinical": "Exercises 3-4 days per week with running or cycling.",
+      "lay": "Yeah, actually, I'll either do some running or cycling, probably three or four days per week.",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "frequency",
+        "running",
+        "cycling"
+      ]
+    },
+    {
+      "id": "high_blood_pressure_history",
+      "category": "negatives",
+      "clinical": "No history of high blood pressure.",
+      "lay": "No, I've never been told I've I've had high blood pressure.",
+      "importance": "supporting",
+      "keywords": [
+        "high blood pressure",
+        "negatives"
+      ]
+    },
+    {
+      "id": "high_cholesterol_history",
+      "category": "negatives",
+      "clinical": "No history of high cholesterol, never tested.",
+      "lay": "I haven't, but I've actually never been tested either.",
+      "importance": "supporting",
+      "keywords": [
+        "high cholesterol",
+        "negatives",
+        "never tested"
+      ]
+    },
+    {
+      "id": "heartburn_history",
+      "category": "negatives",
+      "clinical": "No history of heartburn.",
+      "lay": "Uh. I don't think so, no.",
+      "importance": "supporting",
+      "keywords": [
+        "heartburn",
+        "negatives"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE CAR0005 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\CAR0005.txt",
+  "reviewed": false
+}

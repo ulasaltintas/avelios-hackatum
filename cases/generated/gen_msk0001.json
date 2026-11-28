@@ -1,0 +1,498 @@
+{
+  "case_id": "gen_msk0001",
+  "diagnosis": "Acute low back pain with possible radiculopathy; differential diagnoses include lumbar strain, herniated disc, and sciatica.",
+  "patient": {
+    "name": "John Smith",
+    "age": 65,
+    "gender": "male",
+    "occupation": "retired school teacher"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "low_back_pain",
+      "category": "presenting complaint",
+      "clinical": "Low back pain",
+      "lay": "Low back pain.",
+      "importance": "key",
+      "keywords": [
+        "low back pain"
+      ]
+    },
+    {
+      "id": "location_of_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to lower back",
+      "lay": "The pain's just right in the lower back.",
+      "importance": "key",
+      "keywords": [
+        "lower back",
+        "location of pain"
+      ]
+    },
+    {
+      "id": "onset_of_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain started yesterday while unloading groceries",
+      "lay": "It started yesterday, I was unloading groceries from my pickup truck when it suddenly started.",
+      "importance": "key",
+      "keywords": [
+        "onset",
+        "when pain started"
+      ]
+    },
+    {
+      "id": "pain_characteristics",
+      "category": "presenting complaint",
+      "clinical": "Stabbing pain in lower back",
+      "lay": "It feels like it's stabbing just right in my lower back.",
+      "importance": "key",
+      "keywords": [
+        "pain characteristics",
+        "stabbing pain"
+      ]
+    },
+    {
+      "id": "pain_scale",
+      "category": "presenting complaint",
+      "clinical": "Pain rated 2 out of 10 when sitting still",
+      "lay": "If I'm sitting, uh completely still like like I am right now, it's a 2 out of 10.",
+      "importance": "supporting",
+      "keywords": [
+        "pain scale",
+        "pain rating"
+      ]
+    },
+    {
+      "id": "pain_aggravation",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with movement, bending, or coughing",
+      "lay": "Anytime I move or bend my back or uh even cough it it worsens the pain significantly.",
+      "importance": "key",
+      "keywords": [
+        "pain aggravation",
+        "worsening factors"
+      ]
+    },
+    {
+      "id": "pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain unchanged since onset",
+      "lay": "No, it's been this same awful pain this whole time.",
+      "importance": "supporting",
+      "keywords": [
+        "pain duration",
+        "change in pain"
+      ]
+    },
+    {
+      "id": "previous_back_pain",
+      "category": "past medical history",
+      "clinical": "History of back pain but not like this",
+      "lay": "I've had back pain uh over the years, but nothing like this before.",
+      "importance": "supporting",
+      "keywords": [
+        "previous back pain",
+        "history of back pain"
+      ]
+    },
+    {
+      "id": "radiation_of_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain radiates into right leg",
+      "lay": "I also feel the pain uh into my right leg.",
+      "importance": "key",
+      "keywords": [
+        "radiation of pain",
+        "pain in leg"
+      ]
+    },
+    {
+      "id": "leg_pain_characteristics",
+      "category": "presenting complaint",
+      "clinical": "Aching pain in right leg",
+      "lay": "It's it's a, uh, an aching pain.",
+      "importance": "supporting",
+      "keywords": [
+        "leg pain",
+        "pain characteristics in leg"
+      ]
+    },
+    {
+      "id": "other_symptoms",
+      "category": "negatives",
+      "clinical": "No other symptoms reported",
+      "lay": "Uh no it's just the uh the low back pain.",
+      "importance": "supporting",
+      "keywords": [
+        "other symptoms",
+        "associated symptoms"
+      ]
+    },
+    {
+      "id": "trauma_history",
+      "category": "negatives",
+      "clinical": "No history of trauma to back",
+      "lay": "No, I can't remember any injuries like that in the past.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma history",
+        "back injury"
+      ]
+    },
+    {
+      "id": "fever_chills_night_sweats",
+      "category": "negatives",
+      "clinical": "No fever, chills, or night sweats",
+      "lay": "Um no fever, uh no chills, no night sweats.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "night sweats"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "negatives",
+      "clinical": "No fatigue reported",
+      "lay": "Uh no, I've been OK recently.",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "skin_changes",
+      "category": "negatives",
+      "clinical": "No skin changes or rashes",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "skin changes",
+        "rashes"
+      ]
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No joint pain reported",
+      "lay": "Uh just the back pain.",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "pain in joints"
+      ]
+    },
+    {
+      "id": "respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No respiratory symptoms",
+      "lay": "Uh no.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "runny nose"
+      ]
+    },
+    {
+      "id": "bowel_movements",
+      "category": "negatives",
+      "clinical": "Bowel movements regular",
+      "lay": "Nothing like that, been regular.",
+      "importance": "supporting",
+      "keywords": [
+        "bowel movements",
+        "diarrhea",
+        "constipation"
+      ]
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems reported",
+      "lay": "Uh no, nothing to report there.",
+      "importance": "supporting",
+      "keywords": [
+        "urinary problems",
+        "incontinence"
+      ]
+    },
+    {
+      "id": "appetite",
+      "category": "negatives",
+      "clinical": "Appetite normal",
+      "lay": "Uh appetite's been normal.",
+      "importance": "supporting",
+      "keywords": [
+        "appetite",
+        "eating habits"
+      ]
+    },
+    {
+      "id": "weight_changes",
+      "category": "negatives",
+      "clinical": "No significant weight changes",
+      "lay": "No, the weight's been about the same.",
+      "importance": "supporting",
+      "keywords": [
+        "weight changes",
+        "weight loss",
+        "weight gain"
+      ]
+    },
+    {
+      "id": "recent_infections",
+      "category": "negatives",
+      "clinical": "No recent infections",
+      "lay": "No, I've been feeling well otherwise.",
+      "importance": "supporting",
+      "keywords": [
+        "infections",
+        "recent illness"
+      ]
+    },
+    {
+      "id": "numbness_tingling",
+      "category": "negatives",
+      "clinical": "No numbness or tingling",
+      "lay": "Uh no numbness or tingling.",
+      "importance": "supporting",
+      "keywords": [
+        "numbness",
+        "tingling"
+      ]
+    },
+    {
+      "id": "muscle_weakness",
+      "category": "negatives",
+      "clinical": "No muscle weakness",
+      "lay": "Uh no muscle weakness.",
+      "importance": "supporting",
+      "keywords": [
+        "muscle weakness"
+      ]
+    },
+    {
+      "id": "erectile_dysfunction",
+      "category": "negatives",
+      "clinical": "No concerns with erectile dysfunction",
+      "lay": "Uh no concerns with uh erectile dysfunction.",
+      "importance": "supporting",
+      "keywords": [
+        "erectile dysfunction"
+      ]
+    },
+    {
+      "id": "incontinence",
+      "category": "negatives",
+      "clinical": "No bowel or bladder incontinence",
+      "lay": "Uh no, I haven't had any problems with bowel or bladder incontinence.",
+      "importance": "supporting",
+      "keywords": [
+        "incontinence",
+        "accidents"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "Type 2 diabetes diagnosed",
+      "lay": "Uh type 2 diabetes.",
+      "importance": "key",
+      "keywords": [
+        "past medical history",
+        "diabetes"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Insulin for diabetes",
+      "lay": "Uh I, um insulin for diabetes.",
+      "importance": "key",
+      "keywords": [
+        "medications",
+        "insulin"
+      ]
+    },
+    {
+      "id": "other_medications",
+      "category": "medication",
+      "clinical": "Tylenol for back pain",
+      "lay": "Uh just been taking Tylenol for the the back pain.",
+      "importance": "supporting",
+      "keywords": [
+        "Tylenol",
+        "pain medication"
+      ]
+    },
+    {
+      "id": "medication_effectiveness",
+      "category": "medication",
+      "clinical": "Tylenol provides minimal relief",
+      "lay": "Uh maybe it's taking the edge off a little bit, but it hasn't done too much uh to help the pain.",
+      "importance": "supporting",
+      "keywords": [
+        "medication effectiveness",
+        "pain relief"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known allergies",
+      "lay": "Uh nope.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies"
+      ]
+    },
+    {
+      "id": "previous_surgeries",
+      "category": "past medical history",
+      "clinical": "Hemorrhoids removed three years ago",
+      "lay": "Uh I had hemorrhoids removed three years ago.",
+      "importance": "supporting",
+      "keywords": [
+        "previous surgeries",
+        "surgery history"
+      ]
+    },
+    {
+      "id": "hospitalizations",
+      "category": "negatives",
+      "clinical": "No previous hospitalizations",
+      "lay": "Uh no, it was just day surgery.",
+      "importance": "supporting",
+      "keywords": [
+        "hospitalizations",
+        "surgery"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Father had prostate cancer",
+      "lay": "Uh my father had prostate cancer.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "cancer"
+      ]
+    },
+    {
+      "id": "social_history_work",
+      "category": "social history",
+      "clinical": "Retired school teacher",
+      "lay": "Uh I'm a retired school teacher.",
+      "importance": "supporting",
+      "keywords": [
+        "occupation",
+        "work history"
+      ]
+    },
+    {
+      "id": "social_history_living",
+      "category": "social history",
+      "clinical": "Lives alone in a house",
+      "lay": "I live alone um in a in a house uh not too far from here, actually.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "home"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use",
+      "lay": "Um occasionally uh maybe I'll have a glass of red wine on the weekend or something like that, but uh not too often.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol use",
+        "drinking habits"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smokes a pack of cigarettes per day for 40 years",
+      "lay": "Uh, I've smoked um yeah, I smoke a pack of cigarettes uh per day. About 40 years.",
+      "importance": "key",
+      "keywords": [
+        "smoking history",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "negatives",
+      "clinical": "Never used recreational drugs",
+      "lay": "Uh never.",
+      "importance": "supporting",
+      "keywords": [
+        "recreational drugs"
+      ]
+    },
+    {
+      "id": "diet",
+      "category": "social history",
+      "clinical": "Balanced diet with home cooked meals",
+      "lay": "I feel like it's uh pretty normal, mostly home cooked meals with some variety, vegetable, vegetables, other meats, and fish. I would say it's pretty balanced.",
+      "importance": "supporting",
+      "keywords": [
+        "diet",
+        "eating habits"
+      ]
+    },
+    {
+      "id": "sexual_activity",
+      "category": "social history",
+      "clinical": "Currently sexually active with girlfriend",
+      "lay": "Yes, I am. Just my girlfriend recently.",
+      "importance": "supporting",
+      "keywords": [
+        "sexual activity",
+        "relationships"
+      ]
+    },
+    {
+      "id": "new_partners",
+      "category": "negatives",
+      "clinical": "No new sexual partners recently",
+      "lay": "Uh no new partners, um just my girlfriend.",
+      "importance": "supporting",
+      "keywords": [
+        "new partners",
+        "sexual history"
+      ]
+    },
+    {
+      "id": "past_sexual_partners",
+      "category": "social history",
+      "clinical": "Had two sexual partners in the past year",
+      "lay": "Uh yes, I have, um um two women over the past year.",
+      "importance": "supporting",
+      "keywords": [
+        "past partners",
+        "sexual history"
+      ]
+    },
+    {
+      "id": "protection_use",
+      "category": "social history",
+      "clinical": "Always uses condoms for protection",
+      "lay": "Yes, always use uh condoms.",
+      "importance": "supporting",
+      "keywords": [
+        "protection",
+        "condoms"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE MSK0001 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\MSK0001.txt",
+  "reviewed": false
+}

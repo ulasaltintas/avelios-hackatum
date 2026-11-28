@@ -125,6 +125,11 @@ With an API key you also get written feedback with the structured history you to
 | Command | What it does | Cost |
 |---|---|---|
 | `python -m unittest discover -s tests -v` | Offline tests, including the full OpenAI path against a fake API | free |
+| `python scripts/evaluate.py` | Checks the patient against the challenge requirements (latency, selective disclosure, consistency incl. a 48-turn conversation, turn-taking, personality, naturalness) with pass/fail criteria; writes `reports/eval_*.md` with every transcript in the `.json` | ~$0.07 |
+| `python scripts/evaluate.py --mock` | The same evaluation as an offline smoke test (no judge) | free |
+| `python scripts/evaluate.py --sample --small --sample-turns 20` | Replays 10 real Fareez interviews (all six areas) against cases extracted from them; reports per interview, separating patient mistakes from case-file gaps (needs the case files: `extract_cases.py --ids ...`) | ~$0.10 |
+| `python scripts/evaluate.py --sample --only CAR0005 MSK0001` | The same for just a few interviews (cheap re-checks after a fix) | ~$0.01 each |
+| `python scripts/evaluate.py --rescore reports/eval_sample_X.json` | Re-scores a saved sample run with the current rules | free |
 | `python scripts/extract_cases.py --dry-run` | Estimates the cost of turning all Fareez transcripts into cases | free |
 | `python scripts/extract_cases.py --ids CAR0002 RES0005` | Creates case files in `cases/generated/` (marked unreviewed) | ~$0.002 each |
 | `python scripts/replay_test.py --case chest_pain_marcus` | Asks the patient the real doctor's questions from CAR0001 and reports contradictions, invented facts, over-sharing, jargon and latency to `reports/` | ~$0.05 |

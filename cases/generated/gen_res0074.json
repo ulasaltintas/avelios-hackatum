@@ -1,0 +1,256 @@
+{
+  "case_id": "gen_res0074",
+  "diagnosis": "Viral pharyngitis with gastrointestinal symptoms; differential includes COVID-19, influenza, and gastroenteritis.",
+  "patient": {
+    "name": "John Smith",
+    "age": 35,
+    "gender": "male",
+    "occupation": "office worker"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "sore_throat_duration",
+      "category": "presenting complaint",
+      "clinical": "sore throat started 5 days ago",
+      "lay": "I've just been feeling a bit off over the last week. First I started having like, just a scratchy throat and that was probably I think 5 days ago that happened.",
+      "importance": "key",
+      "keywords": [
+        "sore throat",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "diarrhea_duration",
+      "category": "presenting complaint",
+      "clinical": "diarrhea started 3 days ago",
+      "lay": "over the last 3 days I've been having diarrhea",
+      "importance": "key",
+      "keywords": [
+        "diarrhea",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "muscle_aches_duration",
+      "category": "presenting complaint",
+      "clinical": "muscle aches started 3 days ago",
+      "lay": "that started just 3 days ago. I remember waking up and my thighs were hurting",
+      "importance": "key",
+      "keywords": [
+        "muscle aches",
+        "duration",
+        "onset"
+      ]
+    },
+    {
+      "id": "appetite_change",
+      "category": "presenting complaint",
+      "clinical": "decreased appetite",
+      "lay": "my appetite's been a bit less over the last few days just because of how much it hurts.",
+      "importance": "key",
+      "keywords": [
+        "appetite",
+        "change",
+        "eating less"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "increased fatigue",
+      "lay": "I definitely feel a lot more tired.",
+      "importance": "key",
+      "keywords": [
+        "fatigue",
+        "energy",
+        "tiredness"
+      ]
+    },
+    {
+      "id": "no_fever_chills",
+      "category": "negatives",
+      "clinical": "no fever or chills",
+      "lay": "No, not that I've noticed.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "no_headache",
+      "category": "negatives",
+      "clinical": "no headache",
+      "lay": "Uh, no.",
+      "importance": "supporting",
+      "keywords": [
+        "headache",
+        "symptoms",
+        "pain"
+      ]
+    },
+    {
+      "id": "no_cough",
+      "category": "negatives",
+      "clinical": "no cough",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms",
+        "respiratory"
+      ]
+    },
+    {
+      "id": "no_nausea_vomiting",
+      "category": "negatives",
+      "clinical": "no nausea or vomiting",
+      "lay": "No, not really.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "history of high blood pressure",
+      "lay": "I have high blood pressure and high cholesterol.",
+      "importance": "supporting",
+      "keywords": [
+        "high blood pressure",
+        "medical history",
+        "hypertension"
+      ]
+    },
+    {
+      "id": "high_cholesterol",
+      "category": "past medical history",
+      "clinical": "history of high cholesterol",
+      "lay": "I have high blood pressure and high cholesterol.",
+      "importance": "supporting",
+      "keywords": [
+        "high cholesterol",
+        "medical history",
+        "lipids"
+      ]
+    },
+    {
+      "id": "appendectomy",
+      "category": "past medical history",
+      "clinical": "appendectomy in teens",
+      "lay": "I had my appendix removed but that's it.",
+      "importance": "supporting",
+      "keywords": [
+        "appendectomy",
+        "surgery",
+        "medical history"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "taking Crestor and Ramipril",
+      "lay": "For the cholesterol I'm taking this medication called Crestor. For the high blood pressure I'm taking this medication called Ramipril.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "Crestor",
+        "Ramipril"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "no known drug allergies",
+      "lay": "No, not that I know of.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medications",
+        "history"
+      ]
+    },
+    {
+      "id": "family_event",
+      "category": "social history",
+      "clinical": "attended family event 2 weeks ago",
+      "lay": "just two weeks ago I did attend a family event",
+      "importance": "supporting",
+      "keywords": [
+        "family event",
+        "contact",
+        "social history"
+      ]
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "lives with wife and son",
+      "lay": "I currently live with my wife and son.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "household"
+      ]
+    },
+    {
+      "id": "no_smoking",
+      "category": "social history",
+      "clinical": "non-smoker",
+      "lay": "No, I don't smoke.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "tobacco",
+        "habits"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "drinks alcohol occasionally",
+      "lay": "maybe a one or two beers a week.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "drinking",
+        "habits"
+      ]
+    },
+    {
+      "id": "no_family_conditions",
+      "category": "family history",
+      "clinical": "no family history of heart or lung conditions",
+      "lay": "No, no, not that I know of.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "heart conditions",
+        "lung conditions"
+      ]
+    },
+    {
+      "id": "father_cancer",
+      "category": "family history",
+      "clinical": "father has skin cancer",
+      "lay": "my father has. It's not the bad skin cancer, it's the one where they can just zap it off.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "cancer",
+        "father"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE RES0074 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\RES0074.txt",
+  "reviewed": false
+}

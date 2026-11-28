@@ -110,7 +110,8 @@ class GeneratorFixes(unittest.TestCase):
             Path(tmp, "invalid.json").write_text(json.dumps(bad))
             self.assertEqual({}, list_cases([Path(tmp)]))  # skipped, not crashed
         session = PatientSession(dict(MARCUS, opening_line=""), PERSONAS["anxious"], MockBrain())
-        self.assertEqual("Hi, doctor.", session.start()["reply"])
+        self.assertEqual({"emotion": "anxious"}, session.start())  # the doctor speaks first: nothing said yet
+        self.assertEqual([], session.history)
 
 
 # --------------------------------------------------------------- streaming --
@@ -163,7 +164,7 @@ class ScoringFixes(unittest.TestCase):
         answer = session.ask("Do you smoke?")
         self.assertIn("smoking", session.revealed)
         session.undo(answer)
-        self.assertEqual(1, len(session.history))
+        self.assertEqual(0, len(session.history))  # the doctor speaks first, so nothing is left
         self.assertNotIn("smoking", session.revealed)
 
 
@@ -290,10 +291,10 @@ class ServerFixes(unittest.TestCase):
         self.assertIn("Could not reach", events[-1]["error"])
         session = self.app.sessions[s["session_id"]]
         for _ in range(50):  # the patient's answer may still be arriving in the background
-            if len(session.history) == 1:
+            if len(session.history) == 0:
                 break
             time.sleep(0.1)
-        self.assertEqual(1, len(session.history))  # only the opening line: the unheard turn was taken back
+        self.assertEqual(0, len(session.history))  # the unheard turn was taken back (the doctor speaks first)
 
     def test_file_name_cannot_inject_form_fields(self):  # finding: unsafe file name
         _, s = post(self.base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious",

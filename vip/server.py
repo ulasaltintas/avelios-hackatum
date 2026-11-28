@@ -153,7 +153,9 @@ class App:
         session = PatientSession(case, persona, self.brain)
         session.cost_usd += case.get("_generation_cost", 0.0)
         session.turn_ms = []
-        opening = session.start()
+        if self.client is not None:  # open connections now, so the first question doesn't wait for them
+            self.turn_pool.submit(self.client.warm, 2)
+        mood = session.start()  # the patient waits: the doctor speaks first
         with self.lock:
             now = time.time()
             for sid in [k for k, v in self.sessions.items() if now - v.created > SESSION_TTL]:
@@ -163,11 +165,12 @@ class App:
         return {"session_id": session.id,
                 "patient": {"name": p["name"], "age": p["age"], "gender": p["gender"], "occupation": p["occupation"]},
                 "specialty": SPECIALTIES.get(case.get("specialty"), "General"),
-                "persona": persona_summary(persona), "opening": opening,
-                **self._speak(session, opening["reply"], opening["emotion"], body.get("speak", True))}
+                "persona": persona_summary(persona), "emotion": mood["emotion"]}
 
     def _hear(self, session: PatientSession, body: dict, timings: dict) -> tuple[str, float]:
         """The student's question as text (transcribing audio if sent). Returns (text, cost)."""
+        if isinstance(body.get("interrupted_heard"), str):  # the student cut the last reply off
+            session.mark_interrupted(body["interrupted_heard"])
         text, cost = (body.get("text") or "").strip(), 0.0
         if body.get("audio_b64"):
             if not self.voice:
@@ -277,8 +280,8 @@ class App:
                     if not want_voice:
                         expected = 0
                     elif first:  # sentence one is already being spoken; never speak it twice
-                        at = reply.find(first["text"])
-                        rest = (reply[at + len(first["text"]):] if at >= 0 else reply[len(first["text"]):]).strip()
+                        at = reply.lower().find(first["text"].lower())  # the final text may add "Like I said, "
+                        rest = reply[at + len(first["text"]):].strip() if at >= 0 else ""
                         expected = 2 if rest else 1
                         if rest:
                             self.turn_pool.submit(speak, 1, rest, answer["emotion"], answer["delivery"])

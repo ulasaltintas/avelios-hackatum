@@ -134,9 +134,17 @@ function addRow(role, text, emotion) {
 
 function setBusy(busy) {
   state.busy = busy;
-  const off = busy || state.ending;
-  for (const id of ["talk-btn", "end", "text-input"]) $(id).disabled = off;
-  $("text-form").querySelector("button").disabled = off;
+  $("end").disabled = busy || state.ending;
+  // Talking and typing stay possible while the patient answers: that is how a student interrupts.
+  for (const id of ["talk-btn", "text-input"]) $(id).disabled = state.ending;
+  $("text-form").querySelector("button").disabled = state.ending;
+}
+
+// The student starts talking or typing while the patient is still answering: stop the patient now.
+function interrupt() {
+  const turn = state.current;
+  if (turn && !turn.finished) turn.cut = true;
+  stopPlayback();
 }
 
 function updateStats(resp) {
@@ -249,9 +257,23 @@ function play(resp, text, emotion) {
 }
 
 // ------------------------------------------------------------- talking --
-async function sendTurn(payload) {
-  if (state.busy || state.ending) return;
+// Turns run one after another: a question asked while the patient is still answering waits for that
+// (interrupted) turn to finish on the server, then goes out with what the student actually heard.
+function sendTurn(payload) {
+  if (state.ending) return Promise.resolve();
+  state.chain = (state.chain || Promise.resolve()).then(() => runTurn(payload)).catch(() => {});
+  return state.chain;
+}
+
+async function runTurn(payload) {
+  if (state.ending || !state.sessionId) return;
+  const voiced = $("speak").checked && state.status.voice === "openai";
+  const turn = { heard: [], cut: false, finished: false };
+  const heardBefore = state.pendingHeard;
+  state.pendingHeard = null;
+  state.current = turn;
   setBusy(true); showError("");
+  document.querySelector(".waiting-hint")?.remove();  // the conversation has started
   if (payload.text) addRow("doctor", payload.text);
   const thinking = addRow("patient", null);
   let replyRow = null, resp = null, gotAudio = false;
@@ -262,8 +284,8 @@ async function sendTurn(payload) {
   try {
     const res = await fetch("/api/turn", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ session_id: state.sessionId, stream: true,
-        speak: $("speak").checked && state.status.voice === "openai", ...payload }),
+      body: JSON.stringify({ session_id: state.sessionId, stream: true, speak: voiced,
+        ...(heardBefore !== null && heardBefore !== undefined ? { interrupted_heard: heardBefore } : {}), ...payload }),
     });
     if (!res.ok) {
       const data = await res.json().catch(() => ({}));
@@ -273,9 +295,10 @@ async function sendTurn(payload) {
       if (ev.type === "transcript" && !payload.text) {
         $("log").insertBefore(addRow("doctor", ev.text), thinking);
       } else if (ev.type === "audio") {
+        if (turn.cut) continue;  // the student already interrupted: don't play the rest
         gotAudio = true;  // show each piece's words as it starts playing
         enqueue(`data:${ev.mime};base64,${ev.audio_b64}`, {
-          onStart: () => showReply(replyRow ? `${replyRow.querySelector(".bubble").lastChild.textContent} ${ev.text}`.trim() : ev.text, ev.emotion),
+          onStart: () => { turn.heard.push(ev.text); showReply(turn.heard.join(" "), ev.emotion); },
         });
       } else if (ev.type === "done") {
         resp = ev;
@@ -284,17 +307,24 @@ async function sendTurn(payload) {
       }
     }
     if (!resp) throw new Error("The connection ended before the patient finished.");
-    if (!gotAudio) showReply(resp.reply, resp.emotion);
-    else whenIdle().then(() => showReply(resp.reply, resp.emotion));  // full text once played (or interrupted)
+    if (!voiced) showReply(resp.reply, resp.emotion);  // text mode: the student reads the whole reply
     setEmotion(resp.emotion);
     state.turns += 1; state.turnMs.push(resp.timings_ms.first_audio ?? resp.timings_ms.total);
     showTimings(resp); updateStats(resp);
-    if (resp.ending) {
+    const spoken = gotAudio ? whenIdle() : (voiced ? Promise.resolve() : play(resp, resp.reply, resp.emotion));
+    spoken.then(() => {
+      if (voiced && turn.cut) {  // cut off: show and remember only what was heard
+        const heard = turn.heard.join(" ");
+        state.pendingHeard = heard;
+        showReply(heard ? `${heard} —` : "—", resp.emotion);
+      } else {
+        showReply(resp.reply, resp.emotion);
+      }
+      turn.finished = true;
+    });
+    if (resp.ending && !turn.cut) {
       state.ending = true;
       $("leaving").hidden = false;
-    }
-    const spoken = gotAudio ? whenIdle() : play(resp, resp.reply, resp.emotion);
-    if (resp.ending) {
       await Promise.race([spoken, sleep(15000)]);
       await sleep(700);
       await endSession();
@@ -335,8 +365,8 @@ async function* readEvents(res) {
 }
 
 async function startListening(via) {
-  if (state.busy || state.listening || state.ending || !state.sessionId) return;
-  stopPlayback(); // the student interrupts the patient
+  if (state.listening || state.ending || !state.sessionId) return;
+  interrupt(); // talking over the patient cuts them off
   showError("");
   // Mark as listening BEFORE any await: if the button is released while the browser is still asking for
   // microphone permission, stopListening() sees it and we don't start recording afterwards.
@@ -425,7 +455,8 @@ async function startSession() {
       speak: $("speak").checked && state.status.voice === "openai",
     });
     stopPlayback();
-    Object.assign(state, { sessionId: resp.session_id, patient: resp.patient, ending: false, turns: 0, turnMs: [] });
+    Object.assign(state, { sessionId: resp.session_id, patient: resp.patient, ending: false, turns: 0, turnMs: [],
+      chain: Promise.resolve(), current: null, pendingHeard: null });
     const p = resp.patient;
     $("avatar").textContent = initials(p.name);
     $("patient-name").textContent = p.name;
@@ -440,9 +471,9 @@ async function startSession() {
     updateStats();
     show("talk");
     setBusy(false);
-    addRow("patient", resp.opening.reply, resp.opening.emotion);
-    setEmotion(resp.opening.emotion);
-    play(resp, resp.opening.reply, resp.opening.emotion);
+    // The doctor opens the consultation: the patient waits until the student speaks.
+    setEmotion(resp.emotion);
+    $("log").append(el("p", "waiting-hint", `${p.name} is waiting for you. Greet them to begin (hold the mic or type).`));
     $("text-input").focus();
   } catch (err) {
     alert(`Could not create a patient: ${err.message}`);
@@ -637,7 +668,7 @@ $("reveal").onclick = () => { $("diagnosis").classList.add("shown"); $("reveal")
 $("text-form").onsubmit = (e) => {
   e.preventDefault();
   const text = $("text-input").value.trim();
-  if (text && !state.busy && !state.ending) { $("text-input").value = ""; stopPlayback(); sendTurn({ text }); }
+  if (text && !state.ending) { $("text-input").value = ""; interrupt(); sendTurn({ text }); }
 };
 const talk = $("talk-btn");
 talk.addEventListener("pointerdown", (e) => { e.preventDefault(); startListening("pointer"); });

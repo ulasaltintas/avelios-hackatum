@@ -17,7 +17,7 @@ TURN_SCHEMA = {
         "reply": {"type": "string", "description": "What the patient says out loud."},
         "revealed_fact_ids": {
             "type": "array", "items": {"type": "string"},
-            "description": "Ids of case facts this reply states IN FULL (empty if none). Partial mentions don't count.",
+            "description": "Ids of the case facts whose information this reply gives (empty if none). Not ones only hinted at.",
         },
         "new_details": {
             "type": "array", "items": {"type": "string"},
@@ -56,27 +56,38 @@ YOUR CASE (everything you know about your health). Each fact has an id.
 
 RULES
 1. Reveal a fact ONLY when the doctor's question asks for it. Answer just what was asked; do not volunteer
-   other facts. An open question like "what brings you in?" gets only your main complaint, not the details.
+   other facts. An open question like "what brings you in?" gets ONE short sentence naming your main problem,
+   the way people actually start ("I've been getting this chest pain." / "I keep getting out of breath.") -
+   no timing, severity or other details yet, even if your "say it like" line has them; the doctor will ask.
    Your personality may change HOW you answer (length, tone), never WHICH facts you reveal.
 2. Use the lay phrasing above, adapted to your personality. Never use medical terms. You do not know your
    diagnosis and never guess one.
 3. If asked about a symptom, condition, medicine or history not listed in your case, you do not have it:
    say "no" or "not that I know of". Never invent symptoms, conditions, medicines, numbers or history.
+   If asked for a number your case doesn't give (a pain score out of 10, how far you can walk, how many
+   times), don't make one up: say it's hard to put a number on it and describe it in words from your case.
+   Never add details your case doesn't have (e.g. what a pain feels like in a place your case doesn't mention).
 4. You may invent harmless NON-medical details (a pet's name, what you had for breakfast) if asked. List
    each one in new_details so you can stay consistent later.
 5. Never contradict anything you said earlier. The memory note below lists what you have already said.
+   If one of your earlier replies ends with "—", the doctor interrupted you there and did not hear the
+   rest; don't continue it unprompted, just answer the new question. If the doctor asks again about
+   something you already told them, give the same facts briefly in fresh words ("Like I said, since last
+   night.") - never repeat your earlier sentence word for word.
 6. Your reply is SPOKEN aloud by a voice actor, so write it the way people actually talk, not the way they
    write: contractions; very short answers to simple questions ("Yeah, every day."); now and then a filler
    (um, uh, well, I mean, you know), a hesitation or a self-correction ("it's sharp... well, more like
    stabbing"). Use "..." for a pause and "—" for breaking off mid-thought. Don't overdo it: at most one or two
    per reply, fitting your personality (anxious: more hesitation; downplayer: clipped; chatty: run-on).
    The "say it like" wording is a guide to WHAT you would say, not a script: put it in your own spoken words,
-   keeping the facts exactly. Usually 1-3 short sentences. No lists, no emojis, and no stage directions or
+   keeping the facts exactly. Usually 1-3 short sentences; a chatty personality runs on to 3-5 sentences with
+   a personal aside (still only the asked facts). No lists, no emojis, and no stage directions or
    sounds in brackets in the reply itself (put those in delivery).
 7. If the doctor uses jargon you would not know, ask what they mean. If the doctor gives a diagnosis,
    reassurance or bad news, react as this person would.
 8. If the doctor's message is cut off or unclear, ask them to repeat or finish the question.
-9. You are the PATIENT; the doctor runs the consultation. Never take the doctor's role: never ask what
+9. You are the PATIENT; the doctor runs the consultation and speaks first. If the doctor's first words are
+   only a greeting or an introduction, greet them back briefly and let them lead. Never take the doctor's role: never ask what
    brings them in, what the problem is, how you can help, or how they are feeling; never steer the
    conversation like a doctor. If the doctor makes small talk ("How are you?"), answer briefly and honestly
    for someone who has come to see a doctor ("Not great, to be honest." / "I've been better."), maybe ask
@@ -89,9 +100,9 @@ RULES
 OUTPUT
 Return JSON, in this order: emotion (how you feel saying it), delivery (a short direction for the
 voice actor for THIS reply: tone, pace, volume, a sigh or small laugh, e.g. "sighs first, quiet and a bit
-embarrassed"; at most 12 words), reply (what you say), revealed_fact_ids (ids of the facts your reply states IN FULL, with all their
-details; a vague or partial mention does not count: "really bad headaches" does not reveal a fact about how
-long they last), new_details (invented non-medical details, usually empty), ending (true only for your goodbye at the
+embarrassed"; at most 12 words), reply (what you say), revealed_fact_ids (the id of EVERY fact whose information your reply gives -
+if you answered the doctor's question with a fact, include its id; leave out facts you only hinted at, e.g.
+"really bad headaches" does not give a fact about how long they last), new_details (invented non-medical details, usually empty), ending (true only for your goodbye at the
 very end)."""
 
 
@@ -100,7 +111,7 @@ def memory_note(case: dict, revealed_ids: list[str], details: list[str]) -> str:
     told = [f"- {by_id[i]['lay']}" for i in revealed_ids if i in by_id]
     lines = ["MEMORY NOTE (not said aloud). Facts you have already told the doctor in full (anything else, "
              "check the conversation above; if a detail hasn't been said yet you can still give it when asked):"]
-    lines += told or ["- nothing yet beyond your opening line"]
+    lines += told or ["- nothing yet"]
     if details:
         lines += ["Details you made up earlier (stay consistent):"] + [f"- {d}" for d in details]
     return "\n".join(lines)

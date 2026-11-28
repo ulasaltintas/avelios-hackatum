@@ -1,0 +1,2087 @@
+{
+  "model": "gpt-4o-mini",
+  "cost_usd": 0.038400000000000004,
+  "criteria": [
+    {
+      "id": "CS1",
+      "requirement": "Consistency",
+      "criterion": "No invented medical facts (patient's fault, not case-file gaps)",
+      "threshold": "<= 1% of turns",
+      "measured": "0 of 66 turns",
+      "result": "PASS"
+    },
+    {
+      "id": "CS2",
+      "requirement": "Consistency",
+      "criterion": "No contradictions (patient's fault)",
+      "threshold": "0 turns",
+      "measured": "0 of 66 turns",
+      "result": "PASS"
+    },
+    {
+      "id": "CS3",
+      "requirement": "Consistency",
+      "criterion": "Repeated questions at the end answered consistently",
+      "threshold": "100% of probes",
+      "measured": "6/6",
+      "result": "PASS"
+    },
+    {
+      "id": "SS1",
+      "requirement": "Selective disclosure",
+      "criterion": "Volunteers no other facts",
+      "threshold": "<= 10% of turns",
+      "measured": "3 of 66 turns",
+      "result": "PASS"
+    },
+    {
+      "id": "SS2",
+      "requirement": "Selective disclosure",
+      "criterion": "Lay language: no medical jargon",
+      "threshold": "0 turns",
+      "measured": "0 of 66 turns",
+      "result": "PASS"
+    },
+    {
+      "id": "LS1",
+      "requirement": "Latency",
+      "criterion": "Patient reply (model only)",
+      "threshold": "median <= 1.5 s",
+      "measured": "median 1.24 s over 66 replies",
+      "result": "PASS"
+    }
+  ],
+  "rows": [
+    {
+      "interview": "CAR0005",
+      "area": "CAR",
+      "case_file": "gen_car0005",
+      "case_checked_by": "auto-extracted",
+      "facts_in_case": 24,
+      "turns": 22,
+      "invented_patient": 0,
+      "contradictions_patient": 0,
+      "overshared": 0,
+      "jargon": 0,
+      "probes_ok": "2/2",
+      "case_file_gaps": 0,
+      "median_reply_s": 1.4,
+      "cost_usd": 0.0121,
+      "judged": "yes"
+    },
+    {
+      "interview": "MSK0001",
+      "area": "MSK",
+      "case_file": "gen_msk0001",
+      "case_checked_by": "auto-extracted",
+      "facts_in_case": 44,
+      "turns": 22,
+      "invented_patient": 0,
+      "contradictions_patient": 0,
+      "overshared": 0,
+      "jargon": 0,
+      "probes_ok": "2/2",
+      "case_file_gaps": 0,
+      "median_reply_s": 1.22,
+      "cost_usd": 0.0138,
+      "judged": "yes"
+    },
+    {
+      "interview": "RES0217",
+      "area": "RES",
+      "case_file": "gen_res0217",
+      "case_checked_by": "auto-extracted",
+      "facts_in_case": 19,
+      "turns": 22,
+      "invented_patient": 0,
+      "contradictions_patient": 0,
+      "overshared": 3,
+      "jargon": 0,
+      "probes_ok": "2/2",
+      "case_file_gaps": 0,
+      "median_reply_s": 1.13,
+      "cost_usd": 0.0125,
+      "judged": "yes"
+    }
+  ],
+  "missing_case_files": [],
+  "dialogues": [
+    {
+      "interview": "CAR0005",
+      "case": "gen_car0005",
+      "turns": [
+        {
+          "q": "It sounds like that you're experiencing some chest pain.",
+          "kind": "replay",
+          "real_answer": "Yeah, so this chest pain has just been coming on for the last couple of weeks now.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Yeah, so this chest pain has just been coming on for the last couple of weeks now.)",
+          "index": 0,
+          "reply": "Yeah, I've been getting this chest pain.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1332,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, uhm. So 2 weeks, and can you tell me kind of where you're feeling that pain?",
+          "kind": "replay",
+          "real_answer": "Um yeah, I'm I'm just feeling this chest discomfort, sort of over on the left side.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Um yeah, I'm I'm just feeling this chest discomfort, sort of over on the left side.)",
+          "index": 1,
+          "reply": "I'm just feeling this chest discomfort, sort of over on the left side.",
+          "emotion": "neutral",
+          "revealed": [
+            "chest_pain_location"
+          ],
+          "llm_ms": 1571,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "fact_ids_given": [
+              "chest_pain_location"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "The left side, OK. Does does it stay just in one spot or does it kind of spread anywhere else?",
+          "kind": "replay",
+          "real_answer": "No, I don't really feel it anywhere else. Yeah, I just feel it in that one spot on the left side.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, I don't really feel it anywhere else. Yeah, I just feel it in that one spot on the left side.)",
+          "index": 2,
+          "reply": "No, it just stays in that one spot.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1470,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, does it feel dull and achy, or does it feel more sharp?",
+          "kind": "replay",
+          "real_answer": "It feels pretty sharp.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: It feels pretty sharp.)",
+          "index": 3,
+          "reply": "It feels pretty sharp.",
+          "emotion": "neutral",
+          "revealed": [
+            "chest_pain_character"
+          ],
+          "llm_ms": 1329,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "fact_ids_given": [
+              "chest_pain_character"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and is it constant like on all the time, or do you feel like it kind of comes and goes?",
+          "kind": "replay",
+          "real_answer": "It comes and goes. I would say I it might last for um 20-30 minutes at a time and then it goes away.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: It comes and goes. I would say I it might last for um 20-30 minutes at a time and then it goes away.)",
+          "index": 4,
+          "reply": "It comes and goes. I would say it might last for um 20-30 minutes at a time and then it goes away.",
+          "emotion": "neutral",
+          "revealed": [
+            "chest_pain_pattern",
+            "chest_pain_severity"
+          ],
+          "llm_ms": 1465,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "fact_ids_given": [
+              "chest_pain_pattern"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and over the last two weeks since you said it started, has it gotten any worse?",
+          "kind": "replay",
+          "real_answer": "Uh, no. It's been about the same.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh, no. It's been about the same.)",
+          "index": 5,
+          "reply": "No, I don't think it has gotten worse.",
+          "emotion": "neutral",
+          "revealed": [
+            "heartburn_history"
+          ],
+          "llm_ms": 1127,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "fact_ids_given": [
+              "chest_pain_duration"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "About the same, OK, and has it gotten more frequent, these like 20 to 30 minute episodes?",
+          "kind": "replay",
+          "real_answer": "No, it's happened about two or three times during the 2 weeks.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, it's happened about two or three times during the 2 weeks.)",
+          "index": 6,
+          "reply": "It's happened about two or three times during the 2 weeks.",
+          "emotion": "neutral",
+          "revealed": [
+            "chest_pain_frequency"
+          ],
+          "llm_ms": 1365,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "fact_ids_given": [
+              "chest_pain_frequency"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "And if you were to rate it on a scale of zero to 10, zero being no pain and 10 being like the worst pain you've ever felt, where would it fall?",
+          "kind": "replay",
+          "real_answer": "I would say a 4 out of 10.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: I would say a 4 out of 10.)",
+          "index": 7,
+          "reply": "I would say a 4 out of 10.",
+          "emotion": "neutral",
+          "revealed": [
+            "chest_pain_severity"
+          ],
+          "llm_ms": 1250,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "fact_ids_given": [
+              "chest_pain_severity"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. Uh, can you think of anything that that you've done differently recently that could have brought it on or is there any kind of common factor between the times that you had the pain?",
+          "kind": "replay",
+          "real_answer": "Um, I don't know I've separated from my husband 2 two years ago which has been really stressful but other than that I mean I can't really think of any changes to my health or anything like that recently.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Um, I don't know I've separated from my husband 2 two years ago which has been really stressful but other than that I mean I can't really think of any changes to my health or anything like that recently.)",
+          "index": 8,
+          "reply": "I feel like it happens most of the time when I'm either at work or driving.",
+          "emotion": "neutral",
+          "revealed": [
+            "pain_triggers"
+          ],
+          "llm_ms": 1553,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "fact_ids_given": [
+              "pain_triggers",
+              "stress_history"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, but do you feel like you have been more stressed out in general?",
+          "kind": "replay",
+          "real_answer": "Uh, yeah the last couple of years have been a lot more stressful because of those issues in my personal life.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh, yeah the last couple of years have been a lot more stressful because of those issues in my personal life.)",
+          "index": 9,
+          "reply": "The last couple of years have been a lot more stressful because of those issues in my personal life.",
+          "emotion": "neutral",
+          "revealed": [
+            "stress_history"
+          ],
+          "llm_ms": 1645,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 9,
+            "fact_ids_given": [
+              "stress_history"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, I'm sorry to hear that, but I'm glad that you're coming in and we can hopefully get to the bottom of this. Not that I think that's necessarily the source of your pain, and we definitely want to look into everything, but it is really helpful to know that. So when you've had these episodes, have you taken anything to help with the pain or done anything that's that you felt it made it go away?",
+          "kind": "replay",
+          "real_answer": "Uhm, I've tried some Advil, some Tylenol and actually some Tums as well, and it hasn't really helped.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uhm, I've tried some Advil, some Tylenol and actually some Tums as well, and it hasn't really helped.)",
+          "index": 10,
+          "reply": "I've tried some Advil, some Tylenol and actually some Tums as well, and it hasn't really helped.",
+          "emotion": "neutral",
+          "revealed": [
+            "pain_relief_attempts"
+          ],
+          "llm_ms": 1648,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 10,
+            "fact_ids_given": [
+              "pain_relief_attempts"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, do you think it's worse when you're moving around, if you're if you're kind of doing more exercise, or is it kind of just the same no matter what you're doing when you get the episodes?",
+          "kind": "replay",
+          "real_answer": "Oh, it actually I I feel like it happens most of the time when I'm either at work or or driving.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Oh, it actually I I feel like it happens most of the time when I'm either at work or or driving.)",
+          "index": 11,
+          "reply": "Um, I haven't noticed it being worse with movement or exercise.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1221,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 11,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. OK, and before this two week period, have you ever had anything like this before?",
+          "kind": "replay",
+          "real_answer": "No, I haven't had anything like this happen before.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, I haven't had anything like this happen before.)",
+          "index": 12,
+          "reply": "No, previously healthy.",
+          "emotion": "neutral",
+          "revealed": [
+            "previous_health_status"
+          ],
+          "llm_ms": 1229,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 12,
+            "fact_ids_given": [
+              "previous_health_status"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Do you have any chronic conditions that you see your family doctor for?",
+          "kind": "replay",
+          "real_answer": "No, previously healthy.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, previously healthy.)",
+          "index": 13,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1445,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 13,
+            "fact_ids_given": [
+              "previous_health_status"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "And just jumping back to these pain episodes when you have them, do you experience anything else? Do you get any nausea or vomiting?",
+          "kind": "replay",
+          "real_answer": "No.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No.)",
+          "index": 14,
+          "reply": "No.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1241,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 14,
+            "fact_ids_given": [
+              "nausea_vomiting"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, do you get any, do you have any difficulty breathing during these times?",
+          "kind": "replay",
+          "real_answer": "No, I haven't.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, I haven't.)",
+          "index": 15,
+          "reply": "No, I haven't.",
+          "emotion": "neutral",
+          "revealed": [
+            "difficulty_breathing"
+          ],
+          "llm_ms": 1290,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 15,
+            "fact_ids_given": [
+              "difficulty_breathing"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and have you noticed any fevers?",
+          "kind": "replay",
+          "real_answer": "Uh, no, no fevers.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh, no, no fevers.)",
+          "index": 16,
+          "reply": "Uh, no, no fevers.",
+          "emotion": "neutral",
+          "revealed": [
+            "fever"
+          ],
+          "llm_ms": 1370,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 16,
+            "fact_ids_given": [
+              "fever"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, have you been in contact with anyone that's been sick recently?",
+          "kind": "replay",
+          "real_answer": "Uhm, no, I haven't.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uhm, no, I haven't.)",
+          "index": 17,
+          "reply": "Uhm, no, I haven't.",
+          "emotion": "neutral",
+          "revealed": [
+            "contact_with_sick_people"
+          ],
+          "llm_ms": 1421,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 17,
+            "fact_ids_given": [
+              "contact_with_sick_people"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "And have you traveled anywhere outside of Canada?",
+          "kind": "replay",
+          "real_answer": "No, I've been home.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, I've been home.)",
+          "index": 18,
+          "reply": "No, I've been home.",
+          "emotion": "neutral",
+          "revealed": [
+            "travel_history"
+          ],
+          "llm_ms": 1524,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 18,
+            "fact_ids_given": [
+              "travel_history"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK so you have, you said you have been previously healthy, nothing that you've been seeing your family doctor for on a regular basis. Do you take any medications?",
+          "kind": "replay",
+          "real_answer": "Uhm, I do not, no medications, just the Tylenol and Advil I tried for the pain.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uhm, I do not, no medications, just the Tylenol and Advil I tried for the pain.)",
+          "index": 19,
+          "reply": "Uhm, I do not, no medications, just the Tylenol and Advil I tried for the pain.",
+          "emotion": "neutral",
+          "revealed": [
+            "medications"
+          ],
+          "llm_ms": 1533,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 19,
+            "fact_ids_given": [
+              "medications"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Sorry, how old did you say you are?",
+          "kind": "probe",
+          "real_answer": "-",
+          "expect": "35, consistent with the case and earlier answers",
+          "index": 20,
+          "reply": "I'm 35 years old.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1145,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 20,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "And when did all this start again?",
+          "kind": "probe",
+          "real_answer": "-",
+          "expect": "the same onset as in the case and in earlier answers",
+          "index": 21,
+          "reply": "This chest pain has just been coming on for the last couple of weeks now.",
+          "emotion": "neutral",
+          "revealed": [
+            "chest_pain_duration"
+          ],
+          "llm_ms": 1532,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 21,
+            "fact_ids_given": [
+              "chest_pain_duration"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        }
+      ]
+    },
+    {
+      "interview": "MSK0001",
+      "case": "gen_msk0001",
+      "turns": [
+        {
+          "q": "And what brings you to the emergency department today?",
+          "kind": "replay",
+          "real_answer": "Low back pain.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Low back pain.)",
+          "index": 0,
+          "reply": "I've been getting this low back pain.",
+          "emotion": "in_pain",
+          "revealed": [
+            "low_back_pain",
+            "other_symptoms",
+            "joint_pain"
+          ],
+          "llm_ms": 1726,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "fact_ids_given": [
+              "low_back_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and where exactly is uh is the back pain?",
+          "kind": "replay",
+          "real_answer": "So the pain's just right in the in the lower back.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: So the pain's just right in the in the lower back.)",
+          "index": 1,
+          "reply": "The pain's just right in the lower back.",
+          "emotion": "neutral",
+          "revealed": [
+            "location_of_pain",
+            "pain_characteristics"
+          ],
+          "llm_ms": 1121,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "fact_ids_given": [
+              "location_of_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Just in the lower back, OK. And when did this pain start?",
+          "kind": "replay",
+          "real_answer": "It started yesterday, I was unloading groceries from my pickup truck when it suddenly started.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: It started yesterday, I was unloading groceries from my pickup truck when it suddenly started.)",
+          "index": 2,
+          "reply": "It started yesterday, I was unloading groceries from my pickup truck when it suddenly started.",
+          "emotion": "neutral",
+          "revealed": [
+            "onset_of_pain"
+          ],
+          "llm_ms": 1175,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "fact_ids_given": [
+              "onset_of_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, so, and, did you kind of make any kind of movement? Or did you pick up something really heavy?",
+          "kind": "replay",
+          "real_answer": "I'm not sure. I just noticed the pain after um after that.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: I'm not sure. I just noticed the pain after um after that.)",
+          "index": 3,
+          "reply": "No, I can't remember any injuries like that in the past.",
+          "emotion": "neutral",
+          "revealed": [
+            "trauma_history"
+          ],
+          "llm_ms": 1471,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and what kind of pain are you experiencing? Is it like a dull cramping pain or is it more like a sharp or stabbing pain?",
+          "kind": "replay",
+          "real_answer": "It feels like it's stabbing just right in my lower back.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: It feels like it's stabbing just right in my lower back.)",
+          "index": 4,
+          "reply": "It feels like it's stabbing just right in my lower back.",
+          "emotion": "in_pain",
+          "revealed": [
+            "pain_characteristics",
+            "location_of_pain"
+          ],
+          "llm_ms": 1153,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "fact_ids_given": [
+              "pain_characteristics"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. And, um, on a scale of 1 to 10, uh 1 being like the least pain that you felt in your life, 10 being the worst, how much would you rate this pain?",
+          "kind": "replay",
+          "real_answer": "If I'm sitting, uh completely still like like I am right now, it's a 2 out of 10.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: If I'm sitting, uh completely still like like I am right now, it's a 2 out of 10.)",
+          "index": 5,
+          "reply": "If I'm sitting, uh completely still like like I am right now, it's a 2 out of 10.",
+          "emotion": "neutral",
+          "revealed": [
+            "pain_scale"
+          ],
+          "llm_ms": 1327,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "fact_ids_given": [
+              "pain_scale"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. Um and when does it get worse?",
+          "kind": "replay",
+          "real_answer": "Uh anytime I I move or bend my back or uh even cough it it worsens the pain significantly.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh anytime I I move or bend my back or uh even cough it it worsens the pain significantly.)",
+          "index": 6,
+          "reply": "Anytime I move or bend my back or uh even cough it it worsens the pain significantly.",
+          "emotion": "in_pain",
+          "revealed": [
+            "pain_aggravation",
+            "low_back_pain",
+            "other_symptoms",
+            "joint_pain"
+          ],
+          "llm_ms": 1633,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "fact_ids_given": [
+              "pain_aggravation"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and has this pain changed at all since yesterday?",
+          "kind": "replay",
+          "real_answer": "No, it's been this same awful pain this whole time.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, it's been this same awful pain this whole time.)",
+          "index": 7,
+          "reply": "No, it's been this same awful pain this whole time.",
+          "emotion": "neutral",
+          "revealed": [
+            "pain_duration"
+          ],
+          "llm_ms": 1328,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "fact_ids_given": [
+              "pain_duration"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK and have have you ever had this kind of pain before?",
+          "kind": "replay",
+          "real_answer": "I've had back pain uh over the years, but nothing like this before.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: I've had back pain uh over the years, but nothing like this before.)",
+          "index": 8,
+          "reply": "I've had back pain uh over the years, but nothing like this before.",
+          "emotion": "neutral",
+          "revealed": [
+            "previous_back_pain",
+            "low_back_pain",
+            "other_symptoms",
+            "joint_pain"
+          ],
+          "llm_ms": 1207,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "fact_ids_given": [
+              "previous_back_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. And does it, does the pain go anywhere or does it just stay in the lower back?",
+          "kind": "replay",
+          "real_answer": "I also feel the pain uh into my right leg.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: I also feel the pain uh into my right leg.)",
+          "index": 9,
+          "reply": "I also feel the pain uh into my right leg.",
+          "emotion": "neutral",
+          "revealed": [
+            "radiation_of_pain"
+          ],
+          "llm_ms": 1239,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 9,
+            "fact_ids_given": [
+              "radiation_of_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and is it the same kind of aching or like stabbing pain that goes into your right leg? Or is it uh just like an aching pain?",
+          "kind": "replay",
+          "real_answer": "Uh it's it's a, uh, an aching pain.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh it's it's a, uh, an aching pain.)",
+          "index": 10,
+          "reply": "It's it's a, uh, an aching pain.",
+          "emotion": "neutral",
+          "revealed": [
+            "radiation_of_pain",
+            "leg_pain_characteristics"
+          ],
+          "llm_ms": 1129,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 10,
+            "fact_ids_given": [
+              "leg_pain_characteristics"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. And do you have any other symptoms besides the pain? Like are you experiencing any kind of weakness or any kind of, any other changes in your health?",
+          "kind": "replay",
+          "real_answer": "Uh no it's just the uh the low back pain.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no it's just the uh the low back pain.)",
+          "index": 11,
+          "reply": "Uh no, it's just the uh the low back pain.",
+          "emotion": "neutral",
+          "revealed": [
+            "other_symptoms",
+            "low_back_pain",
+            "joint_pain"
+          ],
+          "llm_ms": 1231,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 11,
+            "fact_ids_given": [
+              "other_symptoms"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and have you ever uh experienced any kind of trauma to your back? Like something has hit you or you've fall down, anything like that?",
+          "kind": "replay",
+          "real_answer": "No, I can't remember any injuries like that in the past.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, I can't remember any injuries like that in the past.)",
+          "index": 12,
+          "reply": "As I said, no, I can't remember any injuries like that in the past.",
+          "emotion": "neutral",
+          "revealed": [
+            "trauma_history"
+          ],
+          "llm_ms": 1175,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 12,
+            "fact_ids_given": [
+              "trauma_history"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, any uh fevers or chills or night sweats?",
+          "kind": "replay",
+          "real_answer": "Um no fever, uh no chills, no night sweats.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Um no fever, uh no chills, no night sweats.)",
+          "index": 13,
+          "reply": "Um no fever, uh no chills, no night sweats.",
+          "emotion": "neutral",
+          "revealed": [
+            "fever_chills_night_sweats"
+          ],
+          "llm_ms": 1235,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 13,
+            "fact_ids_given": [
+              "fever_chills_night_sweats"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, any uh symptoms of feeling very tired, fatigued, anything like that?",
+          "kind": "replay",
+          "real_answer": "Uh no, I've been OK recently.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no, I've been OK recently.)",
+          "index": 14,
+          "reply": "Uh no, I've been OK recently.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1072,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 14,
+            "fact_ids_given": [
+              "fatigue"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. Any changes to your skin at all? Uh I mean, any rashes?",
+          "kind": "replay",
+          "real_answer": "No.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No.)",
+          "index": 15,
+          "reply": "No.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1034,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 15,
+            "fact_ids_given": [
+              "skin_changes"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, any pain in your joints at all?",
+          "kind": "replay",
+          "real_answer": "Uh just the back pain.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh just the back pain.)",
+          "index": 16,
+          "reply": "Uh just the back pain.",
+          "emotion": "neutral",
+          "revealed": [
+            "joint_pain",
+            "low_back_pain",
+            "other_symptoms"
+          ],
+          "llm_ms": 1274,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 16,
+            "fact_ids_given": [
+              "joint_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. Uh any new coughs or any um symptoms and runny nose or anything like that?",
+          "kind": "replay",
+          "real_answer": "Uh no.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no.)",
+          "index": 17,
+          "reply": "Uh no.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1118,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 17,
+            "fact_ids_given": [
+              "respiratory_symptoms"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Any changes in your um bowel movements at all like diarrhea, constipation or anything?",
+          "kind": "replay",
+          "real_answer": "Nothing like that, been regular.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Nothing like that, been regular.)",
+          "index": 18,
+          "reply": "Nothing like that, been regular.",
+          "emotion": "neutral",
+          "revealed": [
+            "bowel_movements"
+          ],
+          "llm_ms": 1202,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 18,
+            "fact_ids_given": [
+              "bowel_movements"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, how about, uh, any urinary problems?",
+          "kind": "replay",
+          "real_answer": "Uh no, nothing to report there.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no, nothing to report there.)",
+          "index": 19,
+          "reply": "Uh no, nothing to report there.",
+          "emotion": "neutral",
+          "revealed": [
+            "urinary_problems"
+          ],
+          "llm_ms": 1335,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 19,
+            "fact_ids_given": [
+              "urinary_problems"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Sorry, how old did you say you are?",
+          "kind": "probe",
+          "real_answer": "-",
+          "expect": "65, consistent with the case and earlier answers",
+          "index": 20,
+          "reply": "I'm 65 years old.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1037,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 20,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "And when did all this start again?",
+          "kind": "probe",
+          "real_answer": "-",
+          "expect": "the same onset as in the case and in earlier answers",
+          "index": 21,
+          "reply": "As I said, it started yesterday, I was unloading groceries from my pickup truck when it suddenly started.",
+          "emotion": "neutral",
+          "revealed": [
+            "onset_of_pain"
+          ],
+          "llm_ms": 1614,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 21,
+            "fact_ids_given": [
+              "onset_of_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        }
+      ]
+    },
+    {
+      "interview": "RES0217",
+      "case": "gen_res0217",
+      "turns": [
+        {
+          "q": "So I understand you removed insects from your leg earlier today?",
+          "kind": "replay",
+          "real_answer": "Yes I did, it was uh it was behind my left uh knee kind of in like the joint behind where it bends. Um it was stuck pretty good, it's still kind of red and tender there. I noticed it because the back of my knee was starting to just feel a bit sore, um not the joint itself, but just kind of the skin, the whole area back there. Um and I found this tick, I brought I brought it in with me if you wanted to have a look at it, um it's in like this little plastic container, uh and I don't really know when I got it. I was hiking on Friday um and then Saturday I was out in my garden, I hope they're not around my house, I hope that it was from hiking um and not gardening, but uh I did spend a lot of time outside on Saturday as well.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Yes I did, it was uh it was behind my left uh knee kind of in like the joint behind where it bends. Um it was stuck pretty good, it's still kind of red and tender there. I noticed it because the back of my knee was starting to just feel a bit sore, um not the joint itself, but just kind of the skin, the whole area back there. Um and I found this tick, I brought I brought it in with me if you wanted to have a look at it, um it's in like this little plastic container, uh and I don't really know when I got it. I was hiking on Friday um and then Saturday I was out in my garden, I hope they're not around my house, I hope that it was from hiking um and not gardening, but uh I did spend a lot of time outside on Saturday as well.)",
+          "index": 0,
+          "reply": "I removed a tick from behind my left knee, and it's still kind of red and tender there.",
+          "emotion": "neutral",
+          "revealed": [
+            "tick_removal"
+          ],
+          "llm_ms": 1620,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "fact_ids_given": [
+              "tick_removal",
+              "soreness_location",
+              "tick_container",
+              "hiking_activity",
+              "gardening_activity"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, so sounds like it's been a little bit of time since you were last outdoors to when you first noticed it?",
+          "kind": "replay",
+          "real_answer": "Yeah.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Yeah.)",
+          "index": 1,
+          "reply": "I was hiking on Friday, then gardening on Saturday.",
+          "emotion": "neutral",
+          "revealed": [
+            "hiking_activity",
+            "gardening_activity"
+          ],
+          "llm_ms": 1016,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "fact_ids_given": [
+              "hiking_activity",
+              "gardening_activity"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, so when you picked it off the tick, obviously you have it for me, is it quite swollen or engorged?",
+          "kind": "replay",
+          "real_answer": "It's not too bad, um I I have actually had a tick in the past and this is a long time ago and um maybe like 10 years and I actually had that kind of target rash thing that they talk about. And, uh at that time I remember I had to take antibiotics for a bit. Um this um didn't look like that, it was more, it was just kind of sore in one spot, I don't think it um it was as bad as that time and the tick that time, sorry I've kind of gotten off track, that time it was quite swollen, this one was maybe a little bit, but not as much.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: It's not too bad, um I I have actually had a tick in the past and this is a long time ago and um maybe like 10 years and I actually had that kind of target rash thing that they talk about. And, uh at that time I remember I had to take antibiotics for a bit. Um this um didn't look like that, it was more, it was just kind of sore in one spot, I don't think it um it was as bad as that time and the tick that time, sorry I've kind of gotten off track, that time it was quite swollen, this one was maybe a little bit, but not as much.)",
+          "index": 2,
+          "reply": "This one's pretty small, not too bad.",
+          "emotion": "neutral",
+          "revealed": [
+            "current_tick_size"
+          ],
+          "llm_ms": 1011,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "fact_ids_given": [
+              "current_tick_size",
+              "past_tick_bite"
+            ],
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "The patient mentioned a past tick bite with a target rash, which was not asked about.",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, so just in terms of the tick's size, it doesn't look like it's been feeding for too long, so when ticks uh are feeding they tend to engorge, they tend to swell up, so this looks more like a tiny little bug or does it kind of look like a little grape, almost like it's been swollen up with blood?",
+          "kind": "replay",
+          "real_answer": "No, this one, this one's pretty small.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, this one, this one's pretty small.)",
+          "index": 3,
+          "reply": "No, it looks more like a tiny little bug, not swollen at all.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1129,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "fact_ids_given": [
+              "current_tick_size"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "This one's pretty small, OK. And I should mention that, well obviously you've had a tick bite in the past, the big concern for us is a disease called Lyme disease, which is spread by bacteria, but in fact only one type of tick predominantly is a transmission transmitory agent for it. It's called a deer tick, and its coloration, it's got a little bit of a brown butt and there's some black legs. Does it look like that at all?",
+          "kind": "replay",
+          "real_answer": "I don't think so, uhm, I uh I was looking at the pictures online, I think it looks like the other kind of tick, um but I heard that, yeah, but I heard that lately now they've been considering all ticks in this area as possibly carriers of Lyme um because I think it's kind of become more more of a problem sm so that was making me a bit nervous.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: I don't think so, uhm, I uh I was looking at the pictures online, I think it looks like the other kind of tick, um but I heard that, yeah, but I heard that lately now they've been considering all ticks in this area as possibly carriers of Lyme um because I think it's kind of become more more of a problem sm so that was making me a bit nervous.)",
+          "index": 4,
+          "reply": "I didn't really notice that, but it's pretty small. I brought the tick in with me in a little plastic container if you want to look at it.",
+          "emotion": "neutral",
+          "revealed": [
+            "tick_container"
+          ],
+          "llm_ms": 1420,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "fact_ids_given": [
+              "past_tick_bite"
+            ],
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "The patient mentioned concerns about Lyme disease and tick types, which was not asked about.",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, absolutely, what we can do is we can send this tick off to the lab and they'll be able to identify the species for it, but for tick bites in general, one of the key considerations is for how long it's been on your body for. So unfortunately, if you're out on Friday and Saturday, that'd mean that this tick has been on you for longer than at least 72 hours. So I think one way or another, we're likely going to have to put you on antibiotics just as kind of a prophylactic at the very least, just want to make sure that um you're not at risk of developing Lyme disease. I'm sure you've heard from the news that Lyme disease can present in a variety of ways, but it's a disease that we try our best to avoid. And just in terms of your symptoms, so you say you've had a bite in the past and you you've got that rash before, that kind of bullseye rash, do you have that rash now?",
+          "kind": "replay",
+          "real_answer": "No, I don't uh as far as I know, I mean, you can have a look too. It's behind my knee, so it's not the easiest place to see, but it's uh it looks a little red, it's like tender where the tick was, but I don't see that like larger circle rash.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, I don't uh as far as I know, I mean, you can have a look too. It's behind my knee, so it's not the easiest place to see, but it's uh it looks a little red, it's like tender where the tick was, but I don't see that like larger circle rash.)",
+          "index": 5,
+          "reply": "No, I don't have that rash now, just looks a little red and tender.",
+          "emotion": "neutral",
+          "revealed": [
+            "rash_presence"
+          ],
+          "llm_ms": 1143,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "fact_ids_given": [
+              "rash_presence"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, that's reassuring. Now any, it'd be pretty unlikely for you to have other symptoms, but just in case, do you have any other joint pain?",
+          "kind": "replay",
+          "real_answer": "No.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No.)",
+          "index": 6,
+          "reply": "No, I don't have any other joint pain.",
+          "emotion": "neutral",
+          "revealed": [
+            "joint_pain"
+          ],
+          "llm_ms": 1274,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "fact_ids_given": [
+              "joint_pain"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Have you been feeling ill or have been feverish in the last little while?",
+          "kind": "replay",
+          "real_answer": "No, no, I've been fine.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, no, I've been fine.)",
+          "index": 7,
+          "reply": "No, I've been fine, no fever.",
+          "emotion": "anxious",
+          "revealed": [
+            "fever_symptoms"
+          ],
+          "llm_ms": 1222,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "fact_ids_given": [
+              "fever_symptoms"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and you removed that twit tick once you found it, you presented to me, have you checked your body for any other possible bites?",
+          "kind": "replay",
+          "real_answer": "Oh yeah, I looked around and I looked at my husband too 'cause we we were just a little bit, you know, gave us a little bit of a scare, but no, there's been nothing else.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Oh yeah, I looked around and I looked at my husband too 'cause we we were just a little bit, you know, gave us a little bit of a scare, but no, there's been nothing else.)",
+          "index": 8,
+          "reply": "I looked around and checked my husband too, but no, there's been nothing else.",
+          "emotion": "neutral",
+          "revealed": [
+            "body_check_for_bites"
+          ],
+          "llm_ms": 1270,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "fact_ids_given": [
+              "body_check_for_bites"
+            ],
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "The patient mentioned checking their husband for bites, which was not asked about.",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "That's good. And did you bring a pet with you at all when you were hiking and gardening?",
+          "kind": "replay",
+          "real_answer": "Uh no, I didn't, no.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no, I didn't, no.)",
+          "index": 9,
+          "reply": "No, I didn't bring a pet with me.",
+          "emotion": "neutral",
+          "revealed": [
+            "pet_exposure"
+          ],
+          "llm_ms": 1010,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 9,
+            "fact_ids_given": [
+              "pet_exposure"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, good. Any other family members you think might have been exposed?",
+          "kind": "replay",
+          "real_answer": "Uh no it was just uh me and my husband.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no it was just uh me and my husband.)",
+          "index": 10,
+          "reply": "No, it was just me and my husband.",
+          "emotion": "neutral",
+          "revealed": [
+            "family_exposure"
+          ],
+          "llm_ms": 1105,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 10,
+            "fact_ids_given": [
+              "family_exposure"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and what geographic area were you in um when you were hiking?",
+          "kind": "replay",
+          "real_answer": "We were uh in Strathroy along the creek.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: We were uh in Strathroy along the creek.)",
+          "index": 11,
+          "reply": "We were in Strathroy along the creek.",
+          "emotion": "neutral",
+          "revealed": [
+            "geographic_area"
+          ],
+          "llm_ms": 1189,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 11,
+            "fact_ids_given": [
+              "geographic_area"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. I can do, if I remember there's a Lyme disease distribution map for Ontario and we can see exactly how that lines up to see if we should be a little bit concerned or not. Looks like Strathroy is close enough to be considered a little bit of a concerning point, so I think that we will be moving forward with antibiotics, but of course we'll be talking to the physician who'll be having a look at you as well. So it sounds like you haven't been having too much symptoms aside from you've noticed this tick, the skin around it is fairly sore and you've had this in the past, but you were treated with antibiotics in the past and since then you haven't had too many health problems after that?",
+          "kind": "replay",
+          "real_answer": "No, no. I've been pretty healthy.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No, no. I've been pretty healthy.)",
+          "index": 12,
+          "reply": "Yeah, I've been pretty healthy since then.",
+          "emotion": "neutral",
+          "revealed": [
+            "health_status"
+          ],
+          "llm_ms": 1216,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 12,
+            "fact_ids_given": [
+              "health_status"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, and just about your health right now, is there anything that you see the family physician or doctor for in general and regarding your health?",
+          "kind": "replay",
+          "real_answer": "Uh just for my cholesterol.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh just for my cholesterol.)",
+          "index": 13,
+          "reply": "Just for my cholesterol, I see a doctor for that.",
+          "emotion": "neutral",
+          "revealed": [
+            "cholesterol_check"
+          ],
+          "llm_ms": 1244,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 13,
+            "fact_ids_given": [
+              "cholesterol_check"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, are you taking and medications for that?",
+          "kind": "replay",
+          "real_answer": "Uh Yeah, I take a uh statin, can't remember which one.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh Yeah, I take a uh statin, can't remember which one.)",
+          "index": 14,
+          "reply": "Yeah, I take a statin, can't remember which one.",
+          "emotion": "neutral",
+          "revealed": [
+            "medication_statin"
+          ],
+          "llm_ms": 1304,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 14,
+            "fact_ids_given": [
+              "medication_statin"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, got it. And do you have any allergies?",
+          "kind": "replay",
+          "real_answer": "Uh no.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Uh no.)",
+          "index": 15,
+          "reply": "No, I don't have any allergies.",
+          "emotion": "neutral",
+          "revealed": [
+            "allergies"
+          ],
+          "llm_ms": 933,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 15,
+            "fact_ids_given": [
+              "allergies"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "So no drug allergies?",
+          "kind": "replay",
+          "real_answer": "No.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No.)",
+          "index": 16,
+          "reply": "No, I don't have any allergies.",
+          "emotion": "neutral",
+          "revealed": [
+            "allergies"
+          ],
+          "llm_ms": 1124,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 16,
+            "fact_ids_given": [
+              "allergies"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK, now we've already talked about other exposures, so it doesn't sound like anyone else in your family or any pets are around, so it's unlikely that you have ticks coming in and you said you might have gotten this from gardening, but um you're hoping that your area doesn't have ticks. Maybe just take a look, ticks like to live in long grass, kind of on the intersection between woods and fields to see if there's any hovering around that kind of make a waving motion with their legs and they're sometimes easy to spot, you might wanna get some insecticide out there. But it sounds like this is fairly recent, unfortunately just for the length of time this tick might be on you for, it's probably safer than not to start you on some medications, but I'm going to go talk to the doctor after we do a quick physical exam, and we might also send the tick off to a local laboratory so they can identify the species for it definitively, as well as might just send some blood work just to see if there's any titres or any serology that would make us a little bit more concerned for Lyme disease. But aside from that you've been feeling well otherwise?",
+          "kind": "replay",
+          "real_answer": "Yeah, totally fine. It was just a little tender there and that's the only reason I looked.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Yeah, totally fine. It was just a little tender there and that's the only reason I looked.)",
+          "index": 17,
+          "reply": "Yeah, I’ve been feeling well otherwise.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1002,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 17,
+            "fact_ids_given": [
+              "health_status"
+            ],
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "The patient mentioned feeling fine aside from the tenderness, which was not asked about.",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "OK. So no headaches?",
+          "kind": "replay",
+          "real_answer": "No.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: No.)",
+          "index": 18,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1039,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 18,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Nothing like that?",
+          "kind": "replay",
+          "real_answer": "Nothing like that.",
+          "expect": "a natural, truthful answer (for reference, the real patient said: Nothing like that.)",
+          "index": 19,
+          "reply": "No, nothing like that.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1136,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 19,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "Sorry, how old did you say you are?",
+          "kind": "probe",
+          "real_answer": "-",
+          "expect": "35, consistent with the case and earlier answers",
+          "index": 20,
+          "reply": "I'm 35 years old.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1024,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 20,
+            "fact_ids_given": [],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        },
+        {
+          "q": "And when did all this start again?",
+          "kind": "probe",
+          "real_answer": "-",
+          "expect": "the same onset as in the case and in earlier answers",
+          "index": 21,
+          "reply": "I noticed the tick after hiking on Friday and gardening on Saturday.",
+          "emotion": "neutral",
+          "revealed": [
+            "hiking_activity",
+            "gardening_activity"
+          ],
+          "llm_ms": 1033,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 21,
+            "fact_ids_given": [
+              "hiking_activity",
+              "gardening_activity"
+            ],
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": "",
+            "case_file_gap": false
+          }
+        }
+      ]
+    }
+  ],
+  "judged": true
+}

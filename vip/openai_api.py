@@ -9,13 +9,76 @@ from __future__ import annotations
 import http.client
 import json
 import re
+import threading
 import time
-import urllib.error
-import urllib.request
 import uuid
+from urllib.parse import urlsplit
 
 # Timeouts, resets and cut-off answers; turned into OpenAIError so callers' fallbacks run.
 NETWORK_ERRORS = (TimeoutError, ConnectionError, http.client.HTTPException, OSError)
+
+# Reused connections: opening a new encrypted connection to OpenAI costs ~0.1-0.3 s per request, which
+# adds up on every turn (patient reply + voice). Idle connections wait here, shared by all clients.
+_POOL: dict[tuple, list] = {}
+_POOL_LOCK = threading.Lock()
+_POOL_MAX = 6
+
+
+def _acquire(key: tuple, timeout: float):
+    """An idle connection to this host (reused=True), or a new one."""
+    with _POOL_LOCK:
+        idle = _POOL.get(key, [])
+        conn = idle.pop() if idle else None
+    if conn is not None:
+        if conn.sock is not None:
+            conn.sock.settimeout(timeout)
+        conn.timeout = timeout
+        return conn, True
+    scheme, host, port = key
+    cls = http.client.HTTPSConnection if scheme == "https" else http.client.HTTPConnection
+    return cls(host, port, timeout=timeout), False
+
+
+def _release(key: tuple, conn) -> None:
+    with _POOL_LOCK:
+        idle = _POOL.setdefault(key, [])
+        if len(idle) < _POOL_MAX:
+            idle.append(conn)
+            return
+    conn.close()
+
+
+class _Response:
+    """An answer being read; its connection goes back to the pool once the answer is fully read."""
+
+    def __init__(self, key: tuple, conn, resp):
+        self.key, self.conn, self.resp = key, conn, resp
+
+    def read(self) -> bytes:
+        return self.resp.read()
+
+    def __iter__(self):
+        while True:
+            line = self.resp.readline()
+            if not line:
+                return
+            yield line
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, *_):
+        reusable = exc_type is None and not self.resp.will_close
+        if reusable:
+            try:
+                self.resp.read()  # finish reading so the connection can carry the next request
+            except NETWORK_ERRORS:
+                reusable = False
+        if reusable and self.resp.isclosed():
+            _release(self.key, self.conn)
+        else:
+            self.conn.close()
+        return False
 
 
 class OpenAIError(RuntimeError):
@@ -47,31 +110,57 @@ class OpenAIClient:
                 raise OpenAIError(f"The connection to OpenAI broke off: {err or type(err).__name__}") from None
         raise OpenAIError("unreachable")
 
-    def _open(self, path: str, body: bytes, content_type: str):
-        """Send the request (retrying before any data arrives) and return the open response."""
-        url = f"{self.base_url}/{path.lstrip('/')}"
-        headers = {"Authorization": f"Bearer {self.api_key}", "Content-Type": content_type}
-        for attempt in range(self.retries + 1):
-            request = urllib.request.Request(url, data=body, headers=headers, method="POST")
+    def _key(self) -> tuple[tuple, str]:
+        parts = urlsplit(self.base_url)
+        port = parts.port or (443 if parts.scheme == "https" else 80)
+        return (parts.scheme, parts.hostname, port), parts.path.rstrip("/")
+
+    def warm(self, connections: int = 2) -> None:
+        """Open connections ahead of time (no request, no cost) so the first turn doesn't wait for them."""
+        key, _ = self._key()
+        for _ in range(connections):
+            conn, reused = _acquire(key, self.timeout)
             try:
-                return urllib.request.urlopen(request, timeout=self.timeout)
-            except urllib.error.HTTPError as err:
-                detail = err.read().decode("utf-8", "replace")
-                try:
-                    detail = json.loads(detail)["error"]["message"]
-                except (ValueError, KeyError, TypeError):
-                    pass
-                if err.code in (429, 500, 502, 503) and attempt < self.retries:
-                    time.sleep(1.5 * (attempt + 1))
-                    continue
-                raise OpenAIError(f"OpenAI API error {err.code}: {detail}", err.code) from None
-            except (urllib.error.URLError, *NETWORK_ERRORS) as err:  # no connection, timeout, reset
+                if not reused:
+                    conn.connect()
+                _release(key, conn)
+            except NETWORK_ERRORS:
+                conn.close()
+
+    def _open(self, path: str, body: bytes, content_type: str) -> _Response:
+        """Send the request (retrying before any data arrives) and return the open response."""
+        key, base_path = self._key()
+        target = f"{base_path}/{path.lstrip('/')}"
+        headers = {"Authorization": f"Bearer {self.api_key}", "Content-Type": content_type}
+        attempt = 0
+        while True:
+            conn, reused = _acquire(key, self.timeout)
+            try:
+                conn.request("POST", target, body=body, headers=headers)
+                resp = conn.getresponse()
+            except NETWORK_ERRORS as err:  # no connection, timeout, reset
+                conn.close()
+                if reused:
+                    continue  # an idle connection had gone stale: try again at once on a fresh one
                 if attempt < self.retries:
-                    time.sleep(1.5 * (attempt + 1))
+                    attempt += 1
+                    time.sleep(1.5 * attempt)
                     continue
-                reason = getattr(err, "reason", None) or err or type(err).__name__
-                raise OpenAIError(f"Could not reach the OpenAI API: {reason}") from None
-        raise OpenAIError("unreachable")
+                raise OpenAIError(f"Could not reach the OpenAI API: {err or type(err).__name__}") from None
+            if resp.status >= 400:
+                detail = ""
+                try:
+                    detail = resp.read().decode("utf-8", "replace")
+                    detail = json.loads(detail)["error"]["message"]
+                except (ValueError, KeyError, TypeError, *NETWORK_ERRORS):
+                    pass  # keep the raw text (or nothing) as the detail
+                conn.close()
+                if resp.status in (429, 500, 502, 503) and attempt < self.retries:
+                    attempt += 1
+                    time.sleep(1.5 * attempt)
+                    continue
+                raise OpenAIError(f"OpenAI API error {resp.status}: {detail}", resp.status) from None
+            return _Response(key, conn, resp)
 
     def _post_json(self, path: str, payload: dict) -> bytes:
         return self._post(path, json.dumps(payload).encode("utf-8"), "application/json")

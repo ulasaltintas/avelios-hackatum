@@ -1,0 +1,136 @@
+{
+  "case_id": "gen_gas0002",
+  "diagnosis": "Cholecystitis; differential: Gallstones, Peptic ulcer disease",
+  "patient": {
+    "name": "Emily Johnson",
+    "age": 35,
+    "gender": "female",
+    "occupation": "bank consultant"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "abdominal_pain",
+      "category": "presenting complaint",
+      "clinical": "Severe pain in the upper right abdomen",
+      "lay": "I've been having this pain right in my abdomen. It's kind of like in the upper right area.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "upper right",
+        "severe pain"
+      ]
+    },
+    {
+      "id": "pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain duration of a few days, worsened in the last few hours",
+      "lay": "It's been going on for the last few days and it got worse today.",
+      "importance": "key",
+      "keywords": [
+        "pain duration",
+        "worsening pain",
+        "few days"
+      ]
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Sharp pain",
+      "lay": "I would describe it as like a sharp pain.",
+      "importance": "key",
+      "keywords": [
+        "sharp pain",
+        "pain quality",
+        "pain description"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea present, no vomiting",
+      "lay": "I've had some nausea over the past few days, but I haven't vomited anything.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "associated symptoms"
+      ]
+    },
+    {
+      "id": "pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain onset after a meal",
+      "lay": "I think it started after just three days ago after I had a meal.",
+      "importance": "supporting",
+      "keywords": [
+        "pain onset",
+        "after meal",
+        "meal related"
+      ]
+    },
+    {
+      "id": "energy_levels",
+      "category": "presenting complaint",
+      "clinical": "Decreased energy levels due to pain",
+      "lay": "I've been pretty drained from the pain but otherwise over the last few days it hasn't affected me too much.",
+      "importance": "supporting",
+      "keywords": [
+        "energy levels",
+        "fatigue",
+        "pain impact"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history, advised to lose weight",
+      "lay": "I think the only thing is my doctor told me that I should lose some weight.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "weight loss",
+        "medical conditions"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Occasional use of antacids",
+      "lay": "Sometimes I take like some antacids when I get heartburn.",
+      "importance": "supporting",
+      "keywords": [
+        "antacids",
+        "medications",
+        "heartburn"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of gallstones and stroke",
+      "lay": "My mother does have gallstones. My father died of a stroke when he was in his 60s.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "gallstones",
+        "stroke"
+      ]
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and two children",
+      "lay": "I'm living with my two children and my partner.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "home"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GAS0002 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GAS0002.txt",
+  "reviewed": false
+}

@@ -1,0 +1,136 @@
+{
+  "case_id": "gen_gas0003",
+  "diagnosis": "Acute cholecystitis; differential diagnoses include biliary colic, pancreatitis.",
+  "patient": {
+    "name": "Alex Johnson",
+    "age": 30,
+    "gender": "male",
+    "occupation": "unemployed"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "pain_belly",
+      "category": "presenting complaint",
+      "clinical": "Abdominal pain localized to the right upper quadrant.",
+      "lay": "I have a pain in my belly, mostly up here on the right side.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "belly pain",
+        "right side"
+      ]
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Aching pain, constant for the last 5-6 hours.",
+      "lay": "It's an aching pain that's been constant for the past five to six hours.",
+      "importance": "key",
+      "keywords": [
+        "aching pain",
+        "constant pain",
+        "pain duration"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Mild nausea without vomiting.",
+      "lay": "I am a little nauseous, but I haven't vomited yet.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "gastrointestinal symptoms"
+      ]
+    },
+    {
+      "id": "pain_onset",
+      "category": "presenting complaint",
+      "clinical": "Pain onset approximately 8 hours ago.",
+      "lay": "It started about 8 hours ago.",
+      "importance": "key",
+      "keywords": [
+        "pain onset",
+        "time of pain",
+        "duration"
+      ]
+    },
+    {
+      "id": "eating_worsens_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens after eating, especially fatty foods.",
+      "lay": "Eating sometimes makes it worse, especially after something fatty.",
+      "importance": "key",
+      "keywords": [
+        "eating",
+        "fatty foods",
+        "pain worsening"
+      ]
+    },
+    {
+      "id": "diabetes",
+      "category": "past medical history",
+      "clinical": "History of diabetes, managed with metformin.",
+      "lay": "I do have diabetes, I take metformin.",
+      "importance": "supporting",
+      "keywords": [
+        "diabetes",
+        "metformin",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hospitalizations",
+      "category": "past medical history",
+      "clinical": "No previous hospitalizations.",
+      "lay": "I've never been hospitalized, I've been very healthy.",
+      "importance": "supporting",
+      "keywords": [
+        "hospitalization",
+        "medical history",
+        "health status"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known drug or environmental allergies.",
+      "lay": "I don't have any allergies.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medications",
+        "environmental"
+      ]
+    },
+    {
+      "id": "family_history_heart_attack",
+      "category": "family history",
+      "clinical": "Father had a heart attack in his 60s.",
+      "lay": "My dad had a heart attack when he was in his 60s.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "heart attack",
+        "genetic risks"
+      ]
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment, currently unemployed due to COVID.",
+      "lay": "I live in an apartment, I live alone and I'm laid off because of COVID.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "employment",
+        "COVID-19"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GAS0003 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GAS0003.txt",
+  "reviewed": false
+}

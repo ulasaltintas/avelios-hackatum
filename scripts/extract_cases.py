@@ -28,6 +28,11 @@ OUT_DIR = ROOT / "cases" / "generated"
 INSTRUCTIONS = f"""You convert a transcript of a simulated medical interview (D = doctor, P = patient) into a case
 file for a virtual patient. Rules:
 - Facts must come ONLY from what the patient says in the transcript. Never add symptoms, history or numbers.
+- Be COMPLETE: capture EVERY piece of information the patient gives, so the virtual patient can answer every
+  question the doctor asked the same way. Go through the transcript answer by answer. Include every number
+  (pain score, distances, durations, doses, test results), what each pain feels like in each place, what makes
+  it better or worse, every current and past condition, every medicine, every concern, and every "yes" to a
+  symptom question. Typically 20-40 facts.
 - One fact per distinct piece of information. Group pertinent negatives (e.g. "no fever, chills or night sweats").
 - "clinical": short clinical wording. "lay": how this patient would say it, close to their own words, first person.
 - "category": one of {CATEGORIES}.

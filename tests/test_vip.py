@@ -407,7 +407,7 @@ class ServerTests(unittest.TestCase):
         try:
             self.assertEqual("openai", get(base, "/api/status")["mode"])
             _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "chatty"})
-            self.assertEqual(b"ID3-fake-mp3", base64.b64decode(s["audio_b64"]))
+            self.assertNotIn("audio_b64", s)  # the doctor speaks first: no patient opening line
             code, t = post(base, "/api/turn", {"session_id": s["session_id"],
                                                "audio_b64": base64.b64encode(b"webm-bytes").decode()})
             self.assertEqual(200, code, t)
@@ -434,8 +434,7 @@ class ServerTests(unittest.TestCase):
             self.assertTrue(all(c["auth"] == "Bearer test-key" for c in FakeOpenAI.calls))
             speech = [json.loads(c["body"]) for c in FakeOpenAI.calls if c["path"].endswith("/audio/speech")]
             self.assertIn("Marcus Hale", speech[0]["instructions"])
-            self.assertIn("For this line: winces, short breaths, quiet.", speech[1]["instructions"])
-            self.assertEqual(speech[0]["voice"], speech[1]["voice"])  # one voice for the whole talk
+            self.assertIn("For this line: winces, short breaths, quiet.", speech[0]["instructions"])
             patient_call = next(c for c in chat if c["response_format"]["json_schema"]["name"] == "patient_turn")
             self.assertIn("SPOKEN aloud", patient_call["messages"][0]["content"])
             stt = next(c["body"] for c in FakeOpenAI.calls if c["path"].endswith("/audio/transcriptions"))

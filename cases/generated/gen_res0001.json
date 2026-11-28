@@ -1,0 +1,327 @@
+{
+  "case_id": "gen_res0001",
+  "diagnosis": "Possible pulmonary embolism; differential diagnoses include pneumonia, pleuritis.",
+  "patient": {
+    "name": "Jen",
+    "age": 52,
+    "gender": "female",
+    "occupation": "administrator at a bank"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "chest_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain in chest for just over a week",
+      "lay": "I've just had this pain in my chest for just over a week now",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "duration",
+        "week"
+      ]
+    },
+    {
+      "id": "trouble_breathing",
+      "category": "presenting complaint",
+      "clinical": "Trouble breathing associated with chest pain",
+      "lay": "it's caused me to have trouble breathing",
+      "importance": "key",
+      "keywords": [
+        "trouble breathing",
+        "chest pain"
+      ]
+    },
+    {
+      "id": "pain_start_date",
+      "category": "presenting complaint",
+      "clinical": "Pain started approximately 8 days ago",
+      "lay": "I think maybe 8 days ago",
+      "importance": "key",
+      "keywords": [
+        "pain start",
+        "duration",
+        "days"
+      ]
+    },
+    {
+      "id": "constant_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain is constant but worsens with deep breaths",
+      "lay": "It is, but it's definitely worse that um, it's the breathing that's been bothering me a lot more",
+      "importance": "key",
+      "keywords": [
+        "constant pain",
+        "breathing",
+        "worse"
+      ]
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "Chest pain is sharp",
+      "lay": "I say it's sharp",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "sharp",
+        "character"
+      ]
+    },
+    {
+      "id": "pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain lasts around 15-20 minutes",
+      "lay": "Around 15-20 minutes. It goes away over time",
+      "importance": "supporting",
+      "keywords": [
+        "pain duration",
+        "chest pain",
+        "time"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_rest",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath not present at rest",
+      "lay": "No if I take a break or sit down to rest then I can usually catch my breath",
+      "importance": "supporting",
+      "keywords": [
+        "shortness of breath",
+        "rest",
+        "exertion"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_exertion",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath occurs with exertion",
+      "lay": "I'm finding it, I'm I'm short of breath",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "exertion",
+        "walking"
+      ]
+    },
+    {
+      "id": "shortness_of_breath_severity",
+      "category": "presenting complaint",
+      "clinical": "Shortness of breath severity rated 7-8 on exertion",
+      "lay": "I would say when I'm exerting myself, it could get up to like a 7 or 8",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "severity",
+        "scale"
+      ]
+    },
+    {
+      "id": "walking_distance_before_rest",
+      "category": "presenting complaint",
+      "clinical": "Can walk approximately 100 meters before needing to rest",
+      "lay": "I would say maybe 100 meters",
+      "importance": "supporting",
+      "keywords": [
+        "walking distance",
+        "rest",
+        "exertion"
+      ]
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Still has a cough",
+      "lay": "I still have a cough",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "present",
+        "duration"
+      ]
+    },
+    {
+      "id": "cough_blood",
+      "category": "negatives",
+      "clinical": "No blood in cough",
+      "lay": "I haven't noticed any blood",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "blood",
+        "sputum"
+      ]
+    },
+    {
+      "id": "sputum",
+      "category": "negatives",
+      "clinical": "No sputum production",
+      "lay": "No sputum",
+      "importance": "supporting",
+      "keywords": [
+        "sputum",
+        "cough",
+        "production"
+      ]
+    },
+    {
+      "id": "wheezing",
+      "category": "negatives",
+      "clinical": "No wheezing",
+      "lay": "Oh no wheezing",
+      "importance": "supporting",
+      "keywords": [
+        "wheezing",
+        "breathing",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "palpitations",
+      "category": "presenting complaint",
+      "clinical": "Felt heart racing with exertion",
+      "lay": "I did feel like that a little bit. Especially when I was moving a little bit more",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "heart racing",
+        "exertion"
+      ]
+    },
+    {
+      "id": "calf_pain",
+      "category": "presenting complaint",
+      "clinical": "Left leg is sore",
+      "lay": "my left leg's actually a little bit sore",
+      "importance": "supporting",
+      "keywords": [
+        "calf pain",
+        "sore",
+        "leg"
+      ]
+    },
+    {
+      "id": "swelling",
+      "category": "negatives",
+      "clinical": "No swelling noted in calf",
+      "lay": "I don't see any swelling there",
+      "importance": "supporting",
+      "keywords": [
+        "swelling",
+        "calf",
+        "pain"
+      ]
+    },
+    {
+      "id": "hysterectomy",
+      "category": "past medical history",
+      "clinical": "Had a hysterectomy a few weeks ago",
+      "lay": "I did have a hysterectomy a few weeks ago",
+      "importance": "supporting",
+      "keywords": [
+        "hysterectomy",
+        "surgery",
+        "medical history"
+      ]
+    },
+    {
+      "id": "hysterectomy_reason",
+      "category": "past medical history",
+      "clinical": "Hysterectomy due to bleeding from fibroids",
+      "lay": "I was having a lot of bleeding",
+      "importance": "supporting",
+      "keywords": [
+        "hysterectomy",
+        "reason",
+        "fibroids"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Tried Tylenol and Advil for pain",
+      "lay": "I've tried some Tylenol and Advil for the pain throughout this week",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "Tylenol",
+        "Advil"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies",
+      "lay": "no allergies to medications",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "medications",
+        "none"
+      ]
+    },
+    {
+      "id": "family_history_heart",
+      "category": "family history",
+      "clinical": "Family history of heart attack in mother at age 56",
+      "lay": "my mom had a heart attack when she was 56",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "heart attack",
+        "mother"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smokes half a pack of cigarettes per day",
+      "lay": "I smoke, I may be about half a pack of cigarettes per day",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Drinks a glass of wine on weekends",
+      "lay": "may be a glass of wine on the weekends",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "use",
+        "weekends"
+      ]
+    },
+    {
+      "id": "immunizations",
+      "category": "negatives",
+      "clinical": "Up to date with immunizations",
+      "lay": "I am yeah",
+      "importance": "supporting",
+      "keywords": [
+        "immunizations",
+        "up to date",
+        "vaccines"
+      ]
+    },
+    {
+      "id": "travel_history",
+      "category": "social history",
+      "clinical": "No recent travel",
+      "lay": "I can't remember the last vacation",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "history",
+        "recent"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE RES0001 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\RES0001.txt",
+  "reviewed": false
+}

@@ -35,6 +35,39 @@ def drop_doctor_questions(reply: str) -> str:
     return " ".join(kept)
 
 
+_FILLER = set("""i i'm im i've ive me my a an the and or but so to of in on at it it's its is was be been have has
+had do does did not no yes yeah just really bit about that this there they for with when what like um uh well
+maybe any know actually you your oh""".split())
+
+
+def _content_words(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9']+", text.lower().replace("’", "'")) if w not in _FILLER and len(w) > 2}
+
+
+def facts_restated(reply: str, facts: list[dict]) -> list[str]:
+    """Facts whose own wording the reply clearly repeats. Backs up the model's tagging, which it often forgets."""
+    words = _content_words(reply)
+    found = []
+    for fact in facts:
+        key = _content_words(fact["lay"])
+        if (len(key) >= 3 and len(key & words) >= 0.6 * len(key)) or (len(key) == 2 and key <= words):
+            found.append(fact["id"])
+    return found
+
+
+_REPEAT_LEADS = ["Like I said, ", "As I said, ", "Yeah, like I said, "]
+
+
+def mark_repeat(reply: str, earlier: list[str]) -> str:
+    """A word-for-word repeat of an earlier answer sounds robotic; people say "like I said" instead."""
+    norm = lambda s: " ".join(re.findall(r"[a-z0-9']+", s.lower().replace("’", "'")))  # noqa: E731
+    if len(reply.split()) < 7 or norm(reply) not in {norm(t) for t in earlier}:
+        return reply
+    lead = _REPEAT_LEADS[len(earlier) % len(_REPEAT_LEADS)]
+    keep_capital = reply.startswith(("I ", "I'", "I’"))
+    return lead + (reply if keep_capital else reply[0].lower() + reply[1:])
+
+
 class PatientSession:
     def __init__(self, case: dict, persona: dict, brain):
         self.id = uuid.uuid4().hex
@@ -54,10 +87,9 @@ class PatientSession:
         return {f["id"] for f in self.case["facts"]}
 
     def start(self) -> dict:
-        text = str(self.case.get("opening_line") or "").strip() or "Hi, doctor."
-        emotion = self.persona.get("default_emotion", "neutral")
-        self.history.append({"role": "patient", "text": text, "emotion": emotion})
-        return {"reply": text, "emotion": emotion}
+        """The doctor opens the consultation: the patient waits silently until spoken to.
+        Returns only the patient's starting mood (for the avatar)."""
+        return {"emotion": self.persona.get("default_emotion", "neutral")}
 
     def ask(self, question: str, on_text=None) -> dict:
         """on_text(json_so_far) is called while the reply is written, if the brain can stream.
@@ -79,20 +111,23 @@ class PatientSession:
         raw_reply = str(result.get("reply", "")).strip()
         reply = drop_doctor_questions(raw_reply) or (
             "Sorry... what would you like to know?" if raw_reply else "Sorry, could you say that again?")
+        reply = mark_repeat(reply, [t["text"] for t in self.history if t["role"] == "patient"])
         emotion = result.get("emotion") if result.get("emotion") in EMOTIONS else "neutral"
-        ids = [i for i in result.get("revealed_fact_ids", []) if i in self.fact_ids]
+        tagged = [i for i in result.get("revealed_fact_ids", []) if i in self.fact_ids]
+        ids = list(dict.fromkeys(tagged + facts_restated(reply, self.case["facts"])))
         newly = [i for i in dict.fromkeys(ids) if i not in self.revealed]
         self.revealed += newly
         added = [d for d in dict.fromkeys(result.get("new_details", [])) if d and d not in self.details]
         self.details += added
 
         self.history.append({"role": "doctor", "text": question})
-        self.history.append({"role": "patient", "text": reply, "emotion": emotion})
+        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly})
         cost = chat_cost(model, usage)
         self.cost_usd += cost
         return {
             "reply": reply, "emotion": emotion, "revealed_fact_ids": ids, "newly_revealed": newly,
             "details_added": added, "ending": bool(result.get("ending")),
+            "role_slip_removed": reply != raw_reply and bool(DOCTOR_QUESTIONS.search(raw_reply)),
             "delivery": str(result.get("delivery", "")).strip()[:200],
             "jargon": find_jargon(reply), "llm_ms": llm_ms, "usage": usage, "cost_usd": cost,
         }
@@ -105,6 +140,26 @@ class PatientSession:
                 del self.history[-2:]
                 self.revealed = [i for i in self.revealed if i not in answer["newly_revealed"]]
                 self.details = [d for d in self.details if d not in answer.get("details_added", [])]
+
+    def mark_interrupted(self, heard: str) -> None:
+        """The doctor cut the patient's last reply off: keep only what they heard, ending in a dash.
+
+        Facts that were never heard do not count as revealed, and the patient knows it was cut off
+        (the dash), so it can pick the point up again later without repeating itself.
+        """
+        with self.lock:
+            last = self.history[-1] if len(self.history) >= 2 else None
+            if not last or last["role"] != "patient" or last.get("interrupted"):
+                return
+            heard = " ".join(heard.split())
+            if heard and " ".join(last["text"].split()).startswith(heard) and len(heard) >= len(last["text"]) - 1:
+                return  # everything was heard after all
+            last["interrupted"] = True
+            if heard:
+                last["text"] = f"{heard} —"
+            else:
+                last["text"] = "—"
+                self.revealed = [i for i in self.revealed if i not in last.get("revealed", [])]
 
     def snapshot(self) -> tuple[list[dict], list[str]]:
         """A consistent copy of the conversation and revealed facts (for scoring at the end)."""

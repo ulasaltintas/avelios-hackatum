@@ -1,0 +1,246 @@
+{
+  "case_id": "gen_der0001",
+  "diagnosis": "Possible cellulitis or skin infection; differential diagnoses include diabetic ulcer, contact dermatitis.",
+  "patient": {
+    "name": "John Smith",
+    "age": 45,
+    "gender": "male",
+    "occupation": "accountant"
+  },
+  "opening_line": "Hey Doc, I'm a 45 year old man coming in, I'm worried there's a little old rash on my leg that I'm getting nervous about.",
+  "facts": [
+    {
+      "id": "rash_on_leg",
+      "category": "presenting complaint",
+      "clinical": "Rash on right ankle.",
+      "lay": "There's a little old rash on my leg.",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "leg",
+        "ankle"
+      ]
+    },
+    {
+      "id": "pain_level",
+      "category": "presenting complaint",
+      "clinical": "Pain present, worse with movement.",
+      "lay": "It hurts more than anything.",
+      "importance": "key",
+      "keywords": [
+        "pain",
+        "hurt"
+      ]
+    },
+    {
+      "id": "duration_of_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Symptoms have been present for one week; pain started yesterday.",
+      "lay": "It's been looking weird for about a week, but only started hurting yesterday.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "symptoms",
+        "week"
+      ]
+    },
+    {
+      "id": "appearance_of_rash",
+      "category": "presenting complaint",
+      "clinical": "Rash is swollen, red, and has scabs.",
+      "lay": "It looks swollen, bigger, and meaner. It's red and turning more red, with scabs.",
+      "importance": "key",
+      "keywords": [
+        "appearance",
+        "swollen",
+        "red"
+      ]
+    },
+    {
+      "id": "diabetes_history",
+      "category": "past medical history",
+      "clinical": "Patient has diabetes.",
+      "lay": "I've got diabetes and I'm not exactly the best with it.",
+      "importance": "key",
+      "keywords": [
+        "diabetes",
+        "history"
+      ]
+    },
+    {
+      "id": "ulcers_history",
+      "category": "past medical history",
+      "clinical": "Patient has occasional ulcers; currently has an ulcer on left heel.",
+      "lay": "I've had occasional ulcers and I think I've got an ulcer on my left heel.",
+      "importance": "supporting",
+      "keywords": [
+        "ulcers",
+        "history"
+      ]
+    },
+    {
+      "id": "sugar_control",
+      "category": "past medical history",
+      "clinical": "Last A1C was approximately 9.",
+      "lay": "Last time I measured it was pretty bad, my A1C was like 9 something.",
+      "importance": "supporting",
+      "keywords": [
+        "A1C",
+        "sugar control"
+      ]
+    },
+    {
+      "id": "overall_health",
+      "category": "negatives",
+      "clinical": "No difficulty breathing or chest pain.",
+      "lay": "No, I don't have any difficulty breathing or chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "breathing",
+        "chest pain"
+      ]
+    },
+    {
+      "id": "new_symptoms",
+      "category": "presenting complaint",
+      "clinical": "Patient feels hot and has white discharge from the rash.",
+      "lay": "I feel a little hot, and it started leaking white stuff from one of the scabs.",
+      "importance": "supporting",
+      "keywords": [
+        "new symptoms",
+        "hot",
+        "leaking"
+      ]
+    },
+    {
+      "id": "pain_on_touch",
+      "category": "presenting complaint",
+      "clinical": "Pain is worse with movement, not with touch.",
+      "lay": "It doesn't hurt so much when I touch it, but when I walk and flex it, it doesn't like that.",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "touch",
+        "movement"
+      ]
+    },
+    {
+      "id": "chronic_conditions",
+      "category": "past medical history",
+      "clinical": "Patient has high cholesterol and asthma as a child.",
+      "lay": "I see the family doc about cholesterol and I had asthma as a kid.",
+      "importance": "supporting",
+      "keywords": [
+        "cholesterol",
+        "asthma"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Taking rosuvastatin and metformin; three diabetes medications total.",
+      "lay": "I'm taking 4 pills right now, one for cholesterol, metformin is one of them.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "rosuvastatin",
+        "metformin"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergic to penicillin; causes facial swelling and breathing difficulty.",
+      "lay": "Yeah, I do actually. Penicillin, can't take that. My face got bloated and I was having a hard time breathing.",
+      "importance": "supporting",
+      "keywords": [
+        "allergy",
+        "penicillin"
+      ]
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "Had sinus surgery in teens due to sinusitis.",
+      "lay": "I had my sinuses done when I was a teen because of bad sinusitis.",
+      "importance": "supporting",
+      "keywords": [
+        "surgery",
+        "sinusitis"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of diabetes and high blood pressure.",
+      "lay": "Mom's side has diabetes, high blood pressure, cholesterol.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "diabetes",
+        "high blood pressure"
+      ]
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "Lives in town, sees kids every two weeks, currently unemployed but has own business.",
+      "lay": "I live in town. I see my kids every two weeks. I'm currently unemployed and looking for work, I have my own business.",
+      "importance": "supporting",
+      "keywords": [
+        "social history",
+        "children",
+        "employment"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Smokes occasionally, about 2 packs a week recently.",
+      "lay": "Yeah, I smoke once in a while, maybe like 2 packs a week.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks alcohol, about a 2-4 per week, mainly on weekends.",
+      "lay": "Yeah, I drink maybe a 2-4 on average a week, mainly on the weekend.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption"
+      ]
+    },
+    {
+      "id": "energy_levels",
+      "category": "negatives",
+      "clinical": "Feels tired and hungry, less energy lately.",
+      "lay": "I've gained more, feel hungry, sometimes just tired.",
+      "importance": "supporting",
+      "keywords": [
+        "energy",
+        "tired",
+        "hungry"
+      ]
+    },
+    {
+      "id": "sensation_loss",
+      "category": "negatives",
+      "clinical": "Dull ache in the ankle, less feeling in feet over the years.",
+      "lay": "It kind of is like a dull ache sometimes when I touch it, but I feel less on my feet compared to what I did previously.",
+      "importance": "supporting",
+      "keywords": [
+        "sensation",
+        "loss",
+        "feet"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE DER0001 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\DER0001.txt",
+  "reviewed": false
+}

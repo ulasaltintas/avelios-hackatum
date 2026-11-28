@@ -98,7 +98,8 @@ class Voice:
 
     def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "") -> dict:
         started = time.perf_counter()
+        # WAV: OpenAI's recommended format for the fastest speech (no MP3 encoding step); same price.
         audio = self.client.speech(text, self.settings.tts_model, pick_voice(case, persona),
-                                   voice_instructions(case, persona, emotion, delivery))
-        return {"audio": audio, "mime": "audio/mpeg", "ms": round((time.perf_counter() - started) * 1000),
+                                   voice_instructions(case, persona, emotion, delivery), response_format="wav")
+        return {"audio": audio, "mime": "audio/wav", "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": tts_cost(self.settings.tts_model, text)}

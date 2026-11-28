@@ -1,0 +1,232 @@
+{
+  "case_id": "gen_car0004",
+  "diagnosis": "Chest pain likely due to costochondritis; differential includes anxiety and musculoskeletal pain.",
+  "patient": {
+    "name": "Alex Johnson",
+    "age": 25,
+    "gender": "male",
+    "occupation": "student, part-time postman"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "sharp_chest_pain",
+      "category": "presenting complaint",
+      "clinical": "sharp pain in chest",
+      "lay": "I'm just having this really sharp pain in my chest",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "sharp pain",
+        "heart attack"
+      ]
+    },
+    {
+      "id": "pain_duration",
+      "category": "presenting complaint",
+      "clinical": "pain started 3 days ago",
+      "lay": "So about 3 days ago.",
+      "importance": "key",
+      "keywords": [
+        "pain duration",
+        "when started",
+        "3 days ago"
+      ]
+    },
+    {
+      "id": "pain_characteristics",
+      "category": "presenting complaint",
+      "clinical": "sharp pain",
+      "lay": "I would say it's a sharp pain.",
+      "importance": "key",
+      "keywords": [
+        "pain type",
+        "sharp pain",
+        "description"
+      ]
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "pain localized to the area over the heart",
+      "lay": "It's kind of right here, right over my heart I think.",
+      "importance": "key",
+      "keywords": [
+        "pain location",
+        "over heart",
+        "chest area"
+      ]
+    },
+    {
+      "id": "pain_triggers",
+      "category": "presenting complaint",
+      "clinical": "pain worsens with coughing or lying down",
+      "lay": "it's usually worse when I'm coughing or laying down.",
+      "importance": "key",
+      "keywords": [
+        "pain triggers",
+        "coughing",
+        "lying down"
+      ]
+    },
+    {
+      "id": "pain_relief",
+      "category": "presenting complaint",
+      "clinical": "pain improves with leaning forward",
+      "lay": "When I lean forward, it actually does get better.",
+      "importance": "key",
+      "keywords": [
+        "pain relief",
+        "leaning forward",
+        "improvement"
+      ]
+    },
+    {
+      "id": "pain_radiation",
+      "category": "presenting complaint",
+      "clinical": "pain radiates to the neck",
+      "lay": "I think it kind of goes to my neck sometimes.",
+      "importance": "supporting",
+      "keywords": [
+        "pain radiation",
+        "to neck",
+        "chest pain"
+      ]
+    },
+    {
+      "id": "other_symptoms_negatives",
+      "category": "negatives",
+      "clinical": "no shortness of breath, dizziness, palpitations",
+      "lay": "No, I don't.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "dizziness",
+        "palpitations"
+      ]
+    },
+    {
+      "id": "recent_illness",
+      "category": "past medical history",
+      "clinical": "recent flu with fever and cough",
+      "lay": "I did have a flu last week. I had a fever, had a runny nose.",
+      "importance": "supporting",
+      "keywords": [
+        "recent illness",
+        "flu",
+        "fever"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "no significant past medical history",
+      "lay": "No. I'm a pretty healthy 25 year old.",
+      "importance": "key",
+      "keywords": [
+        "past medical history",
+        "healthy",
+        "no conditions"
+      ]
+    },
+    {
+      "id": "medication",
+      "category": "medication",
+      "clinical": "occasionally takes Tylenol",
+      "lay": "I sometimes take Tylenol.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "Tylenol",
+        "pain relief"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "no known allergies",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "none",
+        "no allergies"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "father had a heart attack two weeks ago",
+      "lay": "my father, he had a heart attack two weeks ago and he passed away.",
+      "importance": "key",
+      "keywords": [
+        "family history",
+        "heart attack",
+        "father"
+      ]
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "student studying engineering",
+      "lay": "I'm studying engineering at Western.",
+      "importance": "supporting",
+      "keywords": [
+        "student",
+        "engineering",
+        "school"
+      ]
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "lives with mother",
+      "lay": "I live with my parents, well my mom now, in a house.",
+      "importance": "supporting",
+      "keywords": [
+        "living arrangement",
+        "with parents",
+        "home"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "occasional alcohol use",
+      "lay": "I drink occasionally, maybe one or two drinks on the weekends.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol use",
+        "occasionally",
+        "weekends"
+      ]
+    },
+    {
+      "id": "drug_use",
+      "category": "social history",
+      "clinical": "no recreational drug use",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "drug use",
+        "none",
+        "no drugs"
+      ]
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "non-smoker",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "non-smoker",
+        "tobacco"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE CAR0004 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\CAR0004.txt",
+  "reviewed": false
+}

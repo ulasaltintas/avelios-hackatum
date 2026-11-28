@@ -1,0 +1,478 @@
+{
+  "case_id": "gen_msk0050",
+  "diagnosis": "Carpal Tunnel Syndrome, inferred from the transcript.",
+  "patient": {
+    "name": "Emily Johnson",
+    "age": 26,
+    "gender": "female",
+    "occupation": "grad student"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "numbness_right_hand",
+      "category": "presenting complaint",
+      "clinical": "Numbness in right hand",
+      "lay": "I've had some numbness in my right hand.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "right hand"
+      ]
+    },
+    {
+      "id": "numbness_duration",
+      "category": "presenting complaint",
+      "clinical": "Numbness has been present for 1-2 months",
+      "lay": "It's been pretty gradual, I would say over the past month or two months.",
+      "importance": "key",
+      "keywords": [
+        "duration",
+        "numbness"
+      ]
+    },
+    {
+      "id": "numbness_worsening",
+      "category": "presenting complaint",
+      "clinical": "Numbness is worse now than at the start",
+      "lay": "The numbness is definitely worse now than it was at the start.",
+      "importance": "key",
+      "keywords": [
+        "worsening",
+        "numbness"
+      ]
+    },
+    {
+      "id": "numbness_location",
+      "category": "presenting complaint",
+      "clinical": "Numbness worst in thumb and index finger",
+      "lay": "It's the worst on my thumb and index finger.",
+      "importance": "key",
+      "keywords": [
+        "location",
+        "numbness"
+      ]
+    },
+    {
+      "id": "mild_numbness_other_fingers",
+      "category": "presenting complaint",
+      "clinical": "Mild numbness in middle and ring fingers",
+      "lay": "There is a little bit on my middle and ring finger, but it's very very mild.",
+      "importance": "supporting",
+      "keywords": [
+        "other fingers",
+        "numbness"
+      ]
+    },
+    {
+      "id": "symptoms_constant",
+      "category": "presenting complaint",
+      "clinical": "Symptoms are somewhat constant",
+      "lay": "I would say it's somewhat constant.",
+      "importance": "supporting",
+      "keywords": [
+        "constant",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "symptoms_worse_activities",
+      "category": "presenting complaint",
+      "clinical": "Symptoms worse when holding steering wheel, using phone, reading",
+      "lay": "It's worse when I'm trying to hold the steering wheel or using my phone, or reading a book.",
+      "importance": "supporting",
+      "keywords": [
+        "worse",
+        "activities"
+      ]
+    },
+    {
+      "id": "relief_methods",
+      "category": "presenting complaint",
+      "clinical": "Shaking out hand and applying pressure helps",
+      "lay": "I shake out my hand or try to put pressure on those numb areas.",
+      "importance": "supporting",
+      "keywords": [
+        "relief",
+        "methods"
+      ]
+    },
+    {
+      "id": "tingling_sensation",
+      "category": "presenting complaint",
+      "clinical": "Describes pain as tingling sensation",
+      "lay": "The pain is more like a tingling sensation.",
+      "importance": "supporting",
+      "keywords": [
+        "tingling",
+        "sensation"
+      ]
+    },
+    {
+      "id": "difficulty_holding_items",
+      "category": "presenting complaint",
+      "clinical": "Difficulty holding items in right hand",
+      "lay": "It's hard for me to hold things in my right hand.",
+      "importance": "supporting",
+      "keywords": [
+        "difficulty",
+        "holding items"
+      ]
+    },
+    {
+      "id": "dropping_items",
+      "category": "presenting complaint",
+      "clinical": "Dropping items from right hand",
+      "lay": "Sometimes I find it'll just fall out of my hand.",
+      "importance": "supporting",
+      "keywords": [
+        "dropping",
+        "items"
+      ]
+    },
+    {
+      "id": "radiation_symptoms",
+      "category": "negatives",
+      "clinical": "No radiation of symptoms to forearm or shoulder",
+      "lay": "No, I don't think so.",
+      "importance": "supporting",
+      "keywords": [
+        "radiation",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "neck_pain",
+      "category": "negatives",
+      "clinical": "No neck pain",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "neck pain",
+        "negatives"
+      ]
+    },
+    {
+      "id": "trauma_history",
+      "category": "negatives",
+      "clinical": "No trauma or injuries to wrist or hand",
+      "lay": "No, nothing that I can think of.",
+      "importance": "supporting",
+      "keywords": [
+        "trauma",
+        "injuries"
+      ]
+    },
+    {
+      "id": "weight_loss",
+      "category": "negatives",
+      "clinical": "No recent weight loss",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "weight loss",
+        "negatives"
+      ]
+    },
+    {
+      "id": "fever_chills",
+      "category": "negatives",
+      "clinical": "No fevers or chills",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills"
+      ]
+    },
+    {
+      "id": "night_sweats",
+      "category": "negatives",
+      "clinical": "No night sweats",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "night sweats",
+        "negatives"
+      ]
+    },
+    {
+      "id": "vision_hearing_changes",
+      "category": "negatives",
+      "clinical": "No changes to vision or hearing",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "vision",
+        "hearing"
+      ]
+    },
+    {
+      "id": "senses_changes",
+      "category": "negatives",
+      "clinical": "No changes to smell or taste",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "senses",
+        "changes"
+      ]
+    },
+    {
+      "id": "respiratory_symptoms",
+      "category": "negatives",
+      "clinical": "No cough or shortness of breath",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "shortness of breath"
+      ]
+    },
+    {
+      "id": "chest_symptoms",
+      "category": "negatives",
+      "clinical": "No chest pain or palpitations",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "chest pain",
+        "palpitations"
+      ]
+    },
+    {
+      "id": "dizziness",
+      "category": "negatives",
+      "clinical": "No lightheadedness or dizziness",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "dizziness",
+        "lightheadedness"
+      ]
+    },
+    {
+      "id": "nausea_vomiting",
+      "category": "negatives",
+      "clinical": "No nausea or vomiting",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "category": "negatives",
+      "clinical": "No abdominal pain",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "abdominal pain",
+        "negatives"
+      ]
+    },
+    {
+      "id": "urinary_problems",
+      "category": "negatives",
+      "clinical": "No urinary problems",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "urinary problems",
+        "negatives"
+      ]
+    },
+    {
+      "id": "bowel_changes",
+      "category": "negatives",
+      "clinical": "No changes to bowel movements",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "bowel changes",
+        "negatives"
+      ]
+    },
+    {
+      "id": "hair_nail_changes",
+      "category": "negatives",
+      "clinical": "No changes to hair or nails",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "hair changes",
+        "nail changes"
+      ]
+    },
+    {
+      "id": "skin_rashes",
+      "category": "negatives",
+      "clinical": "No skin rashes",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "skin rashes",
+        "negatives"
+      ]
+    },
+    {
+      "id": "joint_pain_swelling",
+      "category": "negatives",
+      "clinical": "No joint pain or swelling",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "swelling"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of childhood asthma",
+      "lay": "When I was younger I had like childhood asthma but nothing since.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "asthma"
+      ]
+    },
+    {
+      "id": "current_medications",
+      "category": "medication",
+      "clinical": "No current medications",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "current medications",
+        "none"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known allergies",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "none"
+      ]
+    },
+    {
+      "id": "surgeries_hospitalizations",
+      "category": "negatives",
+      "clinical": "No surgeries or hospitalizations",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "surgeries",
+        "hospitalizations"
+      ]
+    },
+    {
+      "id": "living_arrangements",
+      "category": "social history",
+      "clinical": "Lives with boyfriend in rented basement apartment",
+      "lay": "I live with my boyfriend and we live in a rented basement apartment downtown.",
+      "importance": "supporting",
+      "keywords": [
+        "living arrangements",
+        "boyfriend"
+      ]
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Grad student",
+      "lay": "I am a grad student.",
+      "importance": "supporting",
+      "keywords": [
+        "occupation",
+        "grad student"
+      ]
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Does not smoke cigarettes",
+      "lay": "I don't.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Drinks wine once a week",
+      "lay": "I'll have a glass of wine once a week.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption"
+      ]
+    },
+    {
+      "id": "recreational_drugs",
+      "category": "social history",
+      "clinical": "Does not use recreational drugs",
+      "lay": "No.",
+      "importance": "supporting",
+      "keywords": [
+        "recreational drugs",
+        "none"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of rheumatoid arthritis",
+      "lay": "There's rheumatoid arthritis in the family, but that's about it.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "rheumatoid arthritis"
+      ]
+    },
+    {
+      "id": "muscle_atrophy",
+      "category": "negatives",
+      "clinical": "Atrophy noted in the fleshy part of the thumb",
+      "lay": "The fleshy part of your thumb just above your wrist seems to be atrophied compared to my left hand.",
+      "importance": "supporting",
+      "keywords": [
+        "muscle atrophy",
+        "thumb"
+      ]
+    },
+    {
+      "id": "tinel_test",
+      "category": "presenting complaint",
+      "clinical": "Positive Tinel's test",
+      "lay": "That causes the tingling.",
+      "importance": "supporting",
+      "keywords": [
+        "Tinel's test",
+        "positive"
+      ]
+    },
+    {
+      "id": "phalen_test",
+      "category": "presenting complaint",
+      "clinical": "Positive Phalen's test",
+      "lay": "I guess a little bit of tingling.",
+      "importance": "supporting",
+      "keywords": [
+        "Phalen's test",
+        "positive"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE MSK0050 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\MSK0050.txt",
+  "reviewed": false
+}

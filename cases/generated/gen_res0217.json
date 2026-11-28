@@ -1,0 +1,244 @@
+{
+  "case_id": "gen_res0217",
+  "diagnosis": "Tick bite with concern for Lyme disease, prophylactic antibiotics indicated; differential includes other tick-borne diseases.",
+  "patient": {
+    "name": "Jean Smith",
+    "age": 35,
+    "gender": "female",
+    "occupation": "gardener"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "tick_removal",
+      "category": "presenting complaint",
+      "clinical": "Tick removed from behind left knee, area red and tender.",
+      "lay": "I removed a tick from behind my left knee, and it's still kind of red and tender there.",
+      "importance": "key",
+      "keywords": [
+        "tick removal",
+        "red",
+        "tender"
+      ]
+    },
+    {
+      "id": "soreness_location",
+      "category": "presenting complaint",
+      "clinical": "Soreness in the skin behind the knee, not in the joint.",
+      "lay": "The back of my knee was starting to feel a bit sore, but not the joint itself, just the skin.",
+      "importance": "key",
+      "keywords": [
+        "soreness",
+        "knee",
+        "skin"
+      ]
+    },
+    {
+      "id": "tick_container",
+      "category": "presenting complaint",
+      "clinical": "Tick brought in a plastic container for examination.",
+      "lay": "I brought the tick in with me in a little plastic container if you want to look at it.",
+      "importance": "supporting",
+      "keywords": [
+        "tick",
+        "container",
+        "examination"
+      ]
+    },
+    {
+      "id": "hiking_activity",
+      "category": "social history",
+      "clinical": "Hiking activity on Friday prior to tick discovery.",
+      "lay": "I was hiking on Friday.",
+      "importance": "supporting",
+      "keywords": [
+        "hiking",
+        "Friday",
+        "outdoor activity"
+      ]
+    },
+    {
+      "id": "gardening_activity",
+      "category": "social history",
+      "clinical": "Gardening activity on Saturday after hiking.",
+      "lay": "On Saturday I was out in my garden.",
+      "importance": "supporting",
+      "keywords": [
+        "gardening",
+        "Saturday",
+        "outdoor activity"
+      ]
+    },
+    {
+      "id": "tick_exposure_concern",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concern about ticks being around the house.",
+      "lay": "I hope they're not around my house, I hope it was from hiking and not gardening.",
+      "importance": "supporting",
+      "keywords": [
+        "ticks",
+        "concern",
+        "house"
+      ]
+    },
+    {
+      "id": "past_tick_bite",
+      "category": "past medical history",
+      "clinical": "History of tick bite with target rash and antibiotic treatment.",
+      "lay": "I've had a tick in the past and I had that kind of target rash thing, and I took antibiotics for it.",
+      "importance": "key",
+      "keywords": [
+        "past tick bite",
+        "target rash",
+        "antibiotics"
+      ]
+    },
+    {
+      "id": "current_tick_size",
+      "category": "presenting complaint",
+      "clinical": "Current tick is small, not engorged.",
+      "lay": "This one's pretty small, not too bad.",
+      "importance": "supporting",
+      "keywords": [
+        "tick size",
+        "small",
+        "not engorged"
+      ]
+    },
+    {
+      "id": "rash_presence",
+      "category": "negatives",
+      "clinical": "No current rash present at the tick bite site.",
+      "lay": "No, I don't have that rash now, just looks a little red and tender.",
+      "importance": "key",
+      "keywords": [
+        "rash",
+        "present",
+        "tick bite"
+      ]
+    },
+    {
+      "id": "joint_pain",
+      "category": "negatives",
+      "clinical": "No additional joint pain reported.",
+      "lay": "No, I don't have any other joint pain.",
+      "importance": "supporting",
+      "keywords": [
+        "joint pain",
+        "negatives",
+        "none"
+      ]
+    },
+    {
+      "id": "fever_symptoms",
+      "category": "negatives",
+      "clinical": "No fever or illness reported.",
+      "lay": "No, I've been fine, no fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "illness",
+        "negatives"
+      ]
+    },
+    {
+      "id": "body_check_for_bites",
+      "category": "presenting complaint",
+      "clinical": "Checked body for other possible bites, none found.",
+      "lay": "I looked around and checked my husband too, but no, there's been nothing else.",
+      "importance": "supporting",
+      "keywords": [
+        "body check",
+        "bites",
+        "none"
+      ]
+    },
+    {
+      "id": "pet_exposure",
+      "category": "negatives",
+      "clinical": "No pets brought during hiking or gardening.",
+      "lay": "No, I didn't bring a pet with me.",
+      "importance": "supporting",
+      "keywords": [
+        "pets",
+        "exposure",
+        "negatives"
+      ]
+    },
+    {
+      "id": "family_exposure",
+      "category": "negatives",
+      "clinical": "No other family members exposed to ticks.",
+      "lay": "No, it was just me and my husband.",
+      "importance": "supporting",
+      "keywords": [
+        "family",
+        "exposure",
+        "negatives"
+      ]
+    },
+    {
+      "id": "geographic_area",
+      "category": "social history",
+      "clinical": "Hiking location was Strathroy along the creek.",
+      "lay": "We were in Strathroy along the creek.",
+      "importance": "supporting",
+      "keywords": [
+        "geographic area",
+        "Strathroy",
+        "hiking"
+      ]
+    },
+    {
+      "id": "health_status",
+      "category": "negatives",
+      "clinical": "Generally healthy since past tick bite.",
+      "lay": "I've been pretty healthy since then.",
+      "importance": "supporting",
+      "keywords": [
+        "health status",
+        "healthy",
+        "negatives"
+      ]
+    },
+    {
+      "id": "cholesterol_check",
+      "category": "past medical history",
+      "clinical": "Regular check for cholesterol.",
+      "lay": "Just for my cholesterol, I see a doctor for that.",
+      "importance": "supporting",
+      "keywords": [
+        "cholesterol",
+        "check",
+        "doctor"
+      ]
+    },
+    {
+      "id": "medication_statin",
+      "category": "medication",
+      "clinical": "Taking a statin for cholesterol, specific type unknown.",
+      "lay": "Yeah, I take a statin, can't remember which one.",
+      "importance": "supporting",
+      "keywords": [
+        "medication",
+        "statin",
+        "cholesterol"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies.",
+      "lay": "No, I don't have any allergies.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "negatives",
+        "none"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE RES0217 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\RES0217.txt",
+  "reviewed": false
+}
