@@ -1,0 +1,179 @@
+{
+  "case_id": "T485393",
+  "source": "teacher",
+  "teacher_prompt": "40 year old male with severe leg pain diarrhea and nausea. Medical background of smoking daily and no history of family background no asthma or anything.",
+  "speaker": "patient",
+  "diagnosis": "gastroenteritis",
+  "specialty": "gastrointestinal",
+  "patient": {
+    "name": "Cenk Tosun",
+    "age": 40,
+    "gender": "male",
+    "occupation": "office worker",
+    "height_cm": 174,
+    "weight_kg": 85,
+    "handedness": "right"
+  },
+  "facts": [
+    {
+      "id": "severe_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "severe leg pain",
+      "lay": "I've been having really bad pain in my legs, it's quite severe, like a 7 out of 10.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "diarrhea",
+      "category": "presenting complaint",
+      "clinical": "diarrhea",
+      "lay": "I've also been having diarrhea for the past couple of days.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "nausea",
+      "lay": "And I've been feeling nauseous, especially after eating.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "onset_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "onset of leg pain over the past week",
+      "lay": "The leg pain started about a week ago, and it's been getting worse.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "site_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "site of leg pain in both legs",
+      "lay": "The pain is in both of my legs, mostly in the thighs.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "character_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "character of leg pain is sharp",
+      "lay": "The pain feels sharp and stabbing at times.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "timing_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "leg pain is constant",
+      "lay": "It's pretty much constant, but it gets worse when I walk around.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "better_worse_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "walking makes leg pain worse",
+      "lay": "Walking makes the pain in my legs a lot worse.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "severity_leg_pain",
+      "category": "presenting complaint",
+      "clinical": "severity of leg pain is 7/10",
+      "lay": "I would rate the pain as a 7 out of 10.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "smoking daily",
+      "lay": "I smoke daily, about a pack a day.",
+      "importance": "supporting"
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "no significant family history",
+      "lay": "There's no significant family history of illnesses, as far as I know.",
+      "importance": "supporting"
+    },
+    {
+      "id": "asthma_history",
+      "category": "negatives",
+      "clinical": "no history of asthma",
+      "lay": "I don't have asthma or any breathing problems.",
+      "importance": "supporting"
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "not currently taking any medications",
+      "lay": "I'm not on any medications right now.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "no known allergies",
+      "lay": "I don't have any known allergies.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "works in an office",
+      "lay": "I work in an office, so I sit a lot during the day.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "drinks alcohol occasionally",
+      "lay": "I drink alcohol occasionally, maybe on weekends.",
+      "importance": "supporting",
+      "added_by_ai": true
+    },
+    {
+      "id": "ideas_concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "concerned about leg pain and gastrointestinal symptoms",
+      "lay": "I'm really worried about this leg pain and the diarrhea. I just want to know what's going on.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "expectations",
+      "category": "ideas, concerns, expectations",
+      "clinical": "expecting a diagnosis and treatment plan",
+      "lay": "I hope to get a diagnosis and some treatment for this.",
+      "importance": "key",
+      "added_by_ai": true
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with partner and children (default: not covered in the source).",
+      "lay": "I live with my partner and the kids.",
+      "importance": "supporting",
+      "generated": true
+    }
+  ],
+  "opening_line": "Hello, doctor.",
+  "personality": "sceptical",
+  "generated": {
+    "history": [
+      "living"
+    ],
+    "clinical_background": [],
+    "profile": [
+      "body"
+    ]
+  }
+}
