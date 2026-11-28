@@ -244,6 +244,28 @@ class PipelineTests(unittest.TestCase):
         self.assertGreaterEqual(age_years(case["patient"]["age"]), 16)  # speaks for themselves: an adult
         self.assertGreater(cost, 0)
 
+    def test_invented_names_are_varied_and_real_ones_kept(self):
+        from collections import Counter
+        names = Counter(c["patient"]["name"] for c in DATASET.values())
+        self.assertGreater(len(names), 50)
+        self.assertLess(names.most_common(1)[0][1], 15)  # was: Alex 77, Emily 77, John 68
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / "t.txt"
+            src.write_text("D: Hi, what's your name?\nP: I'm Ahmet. I've had a cough.\n")
+            base = {"case_id": "X9", "source_transcript": str(src), "facts": [], "opening_line": "Hi."}
+            kept = {**base, "patient": {"name": "Ahmet", "age": "40", "gender": "male", "occupation": "x"}}
+            self.assertIsNone(fill_missing.pick_name(kept, random.Random(1)))
+            made_up = {**base, "patient": {"name": "Emily", "age": "40", "gender": "male", "occupation": "x"},
+                       "facts": [{"category": "allergies", "clinical": "NKDA", "lay": "Emily has no allergies."}]}
+            self.assertIn("name", fill_missing.fill_case(made_up))
+            new = made_up["patient"]["name"]
+            self.assertIn(new, fill_missing.NAMES["male"])
+            self.assertEqual(f"{new} has no allergies.", made_up["facts"][0]["lay"])
+            self.assertEqual([], fill_missing.fill_case(made_up))  # idempotent
+        gone = {"case_id": "X8", "source_transcript": "data/missing.txt",
+                "patient": {"name": "Alex", "gender": "male"}, "facts": []}
+        self.assertIsNone(fill_missing.pick_name(gone, random.Random(1)))  # no source: can't tell, keep it
+
     def test_carer_gender_from_pronouns(self):
         case = {"case_id": "Y", "speaker": "mother of the patient", "patient": {"gender": "null"},
                 "facts": [{"clinical": "x", "lay": "She has had a fever and her cough is worse."}]}
