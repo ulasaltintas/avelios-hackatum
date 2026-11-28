@@ -315,7 +315,9 @@ def main() -> None:
     ap.add_argument("--ids", nargs="*", help="only these case ids")
     ap.add_argument("--limit", type=int, help="at most this many cases")
     ap.add_argument("--dry-run", action="store_true", help="show the choices, write nothing to the case files")
-    ap.add_argument("--model", default="gpt-4.1", help="model for both calls (default: gpt-4.1, for accuracy)")
+    ap.add_argument("--model", default=None,
+                    help="model for both calls (default: OPENAI_MODEL from .env, gpt-4o-mini; pass e.g. gpt-4.1 "
+                         "only on purpose, it costs much more)")
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--relabel", action="store_true",
                     help="label key facts from the patient's answer and remove duplicates, then regroup")
@@ -325,6 +327,7 @@ def main() -> None:
     if settings.mock:
         raise SystemExit("Needs OPENAI_API_KEY.")
     client = OpenAIClient(settings.api_key, settings.base_url)
+    args.model = args.model or settings.chat_model  # the team's model from .env, like every other script
     todo = []
     for directory in CASE_DIRS:
         for path in sorted(directory.glob("*.json")):
