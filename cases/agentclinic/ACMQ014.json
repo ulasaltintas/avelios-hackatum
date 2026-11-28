@@ -32,7 +32,8 @@
         "nausea",
         "infant",
         "symptoms"
-      ]
+      ],
+      "key_label": "Bilious vomiting"
     },
     {
       "id": "no_meconium_passed",
@@ -46,7 +47,8 @@
         "bowel movement",
         "infant",
         "constipation"
-      ]
+      ],
+      "key_label": "No meconium passed since birth"
     },
     {
       "id": "abdominal_distension",
@@ -60,7 +62,8 @@
         "swelling",
         "infant",
         "symptoms"
-      ]
+      ],
+      "key_label": "Abdominal distension"
     },
     {
       "id": "signs_of_distress",
@@ -214,17 +217,18 @@
   },
   "key_points": [
     {
-      "label": "Vomiting and abdominal distension",
+      "label": "Vomiting: bilious",
       "fact_ids": [
-        "bilious_vomiting",
-        "abdominal_distension"
+        "bilious_vomiting"
       ]
     },
     {
-      "label": "Delayed meconium passage",
+      "label": "Bowel: no meconium, distension",
       "fact_ids": [
-        "no_meconium_passed"
+        "no_meconium_passed",
+        "abdominal_distension"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

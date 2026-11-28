@@ -58,7 +58,8 @@
       "lay": "I've been feeling really cold throughout the day for the last few days as well.",
       "source_quote": "I also felt really cold throughout the day for the last few days as well.",
       "importance": "key",
-      "key_reason": "Several days of fever is a key presenting feature of COVID-19 and helps define the acute infectious process."
+      "key_reason": "Several days of fever is a key presenting feature of COVID-19 and helps define the acute infectious process.",
+      "key_label": "Fever: several days"
     },
     {
       "id": "fever_temperature",
@@ -74,7 +75,8 @@
       "lay": "No, no cough.",
       "source_quote": "No, no cough.",
       "importance": "key",
-      "key_reason": "Absence of cough helps distinguish this presentation from typical influenza or other respiratory viral infections, which usually present with cough."
+      "key_reason": "Absence of cough helps distinguish this presentation from typical influenza or other respiratory viral infections, which usually present with cough.",
+      "key_label": "No cough"
     },
     {
       "id": "no_runny_nose",
@@ -97,7 +99,8 @@
       "lay": "I do actually feel like I, like I am losing my smell today.",
       "source_quote": "I do actually feel like I, like I am losing my smell today.",
       "importance": "key",
-      "key_reason": "Loss or change in sense of smell is a hallmark symptom that strongly suggests COVID-19 over other viral illnesses or causes of headache and fever."
+      "key_reason": "Loss or change in sense of smell is a hallmark symptom that strongly suggests COVID-19 over other viral illnesses or causes of headache and fever.",
+      "key_label": "Smell changes: losing smell today"
     },
     {
       "id": "no_breathing_difficulties",
@@ -106,7 +109,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "It is essential to ask about breathing difficulties as their presence would indicate possible severe COVID-19 or another serious respiratory illness requiring urgent intervention."
+      "key_reason": "It is essential to ask about breathing difficulties as their presence would indicate possible severe COVID-19 or another serious respiratory illness requiring urgent intervention.",
+      "key_label": "No breathing difficulties"
     },
     {
       "id": "no_chest_pain",
@@ -185,7 +189,8 @@
       "lay": "I have uh, type 2 diabetes.",
       "source_quote": "Yes, so I have uh, type 2 diabetes.",
       "importance": "key",
-      "key_reason": "Type 2 diabetes is a significant risk factor for severe COVID-19 and influences both diagnostic suspicion and management."
+      "key_reason": "Type 2 diabetes is a significant risk factor for severe COVID-19 and influences both diagnostic suspicion and management.",
+      "key_label": "Type 2 diabetes"
     },
     {
       "id": "metformin_medication",
@@ -322,14 +327,14 @@
   },
   "key_points": [
     {
-      "label": "Fever and smell changes",
+      "label": "Fever and smell loss",
       "fact_ids": [
         "fever_duration",
         "smell_changes"
       ]
     },
     {
-      "label": "No cough or breathing difficulties",
+      "label": "No cough or breathing issues",
       "fact_ids": [
         "no_cough",
         "no_breathing_difficulties"
@@ -341,5 +346,6 @@
         "type_2_diabetes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

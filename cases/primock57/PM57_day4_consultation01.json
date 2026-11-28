@@ -32,7 +32,8 @@
         "pain",
         "onset",
         "duration"
-      ]
+      ],
+      "key_label": "Chest discomfort"
     },
     {
       "id": "chest_discomfort_onset",
@@ -46,7 +47,8 @@
         "duration",
         "time",
         "hours"
-      ]
+      ],
+      "key_label": "Onset: a couple of hours ago"
     },
     {
       "id": "chest_discomfort_character",
@@ -60,7 +62,8 @@
         "pressure",
         "pain",
         "discomfort"
-      ]
+      ],
+      "key_label": "Character: pressure, not pain"
     },
     {
       "id": "chest_discomfort_severity",
@@ -74,7 +77,8 @@
         "rating",
         "scale",
         "pain"
-      ]
+      ],
+      "key_label": "Severity: 7/10"
     },
     {
       "id": "shortness_of_breath",
@@ -88,7 +92,8 @@
         "breathing",
         "difficulty",
         "symptoms"
-      ]
+      ],
+      "key_label": "Shortness of breath"
     },
     {
       "id": "nausea",
@@ -240,7 +245,7 @@
   },
   "key_points": [
     {
-      "label": "Chest discomfort: onset, character, severity",
+      "label": "Chest discomfort: pressure, severe, recent onset",
       "fact_ids": [
         "chest_discomfort",
         "chest_discomfort_onset",
@@ -254,5 +259,6 @@
         "shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

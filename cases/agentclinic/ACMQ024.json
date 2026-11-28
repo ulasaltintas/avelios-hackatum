@@ -31,7 +31,8 @@
         "duration",
         "frequency",
         "chronic"
-      ]
+      ],
+      "key_label": "Chronic diarrhea: most days for four months"
     },
     {
       "id": "lower_abdominal_discomfort",
@@ -44,7 +45,8 @@
         "abdominal pain",
         "discomfort",
         "cramping"
-      ]
+      ],
+      "key_label": "Lower abdominal discomfort and cramping"
     },
     {
       "id": "cramping_relieved_by_diarrhea",
@@ -70,7 +72,8 @@
         "urgency",
         "bowel movement",
         "need to go"
-      ]
+      ],
+      "key_label": "Urgency before bowel movements"
     },
     {
       "id": "mucus_discharge",
@@ -242,17 +245,23 @@
   },
   "key_points": [
     {
-      "label": "Chronic diarrhea and urgency",
+      "label": "Chronic diarrhea",
       "fact_ids": [
-        "chronic_diarrhea_duration",
-        "sensation_of_urgency"
+        "chronic_diarrhea_duration"
       ]
     },
     {
-      "label": "Lower abdominal discomfort with bowel movements",
+      "label": "Lower abdominal discomfort and cramping",
       "fact_ids": [
         "lower_abdominal_discomfort"
       ]
+    },
+    {
+      "label": "Urgency before bowel movements",
+      "fact_ids": [
+        "sensation_of_urgency"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

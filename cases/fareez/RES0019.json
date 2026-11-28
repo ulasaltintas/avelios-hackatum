@@ -26,7 +26,8 @@
       "lay": "The headache started about 3 days ago.",
       "source_quote": "So they started about 3 days ago.",
       "importance": "key",
-      "key_reason": "The onset of headache 3 days ago is essential to establish the acute nature of the illness, which is typical for viral infections."
+      "key_reason": "The onset of headache 3 days ago is essential to establish the acute nature of the illness, which is typical for viral infections.",
+      "key_label": "Headache onset: about 3 days ago"
     },
     {
       "id": "headache_duration",
@@ -119,7 +120,8 @@
       "lay": "I just feel hot.",
       "source_quote": "I just feel hot.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral infections and helps distinguish them from non-infectious causes of headache."
+      "key_reason": "Fever is a cardinal symptom of viral infections and helps distinguish them from non-infectious causes of headache.",
+      "key_label": "Feels hot"
     },
     {
       "id": "brain_fog",
@@ -142,7 +144,8 @@
       "lay": "I would say I am significantly more tired than I used to be.",
       "source_quote": "Yes, I would say I am significantly more tired than I used to be.",
       "importance": "key",
-      "key_reason": "Significant fatigue is a typical systemic symptom of viral infections and helps differentiate from primary headache syndromes."
+      "key_reason": "Significant fatigue is a typical systemic symptom of viral infections and helps differentiate from primary headache syndromes.",
+      "key_label": "Significant fatigue"
     },
     {
       "id": "sleep_quality",
@@ -158,7 +161,8 @@
       "lay": "Some muscle aches, I would say mostly in my arms and just my legs, yeah.",
       "source_quote": "Some muscle aches, I would say mostly in my arms and just my legs, yeah.",
       "importance": "key",
-      "key_reason": "Muscle aches (myalgia) are a common feature of viral infections and support the diagnosis."
+      "key_reason": "Muscle aches (myalgia) are a common feature of viral infections and support the diagnosis.",
+      "key_label": "Muscle aches: arms and legs"
     },
     {
       "id": "cough",
@@ -430,13 +434,13 @@
   },
   "key_points": [
     {
-      "label": "Headache onset 3 days ago",
+      "label": "Headache for 3 days",
       "fact_ids": [
         "headache_onset"
       ]
     },
     {
-      "label": "Fever and feeling hot",
+      "label": "Feverish",
       "fact_ids": [
         "fever"
       ]
@@ -453,5 +457,6 @@
         "muscle_aches"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

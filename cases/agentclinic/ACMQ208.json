@@ -34,7 +34,8 @@
         "sole",
         "right foot",
         "exercise"
-      ]
+      ],
+      "key_label": "Tingling pain right foot sole: 6 weeks"
     },
     {
       "id": "calf_cramps_exercise",
@@ -48,7 +49,8 @@
         "incline",
         "exercise",
         "treadmill"
-      ]
+      ],
+      "key_label": "Right calf cramps with incline exercise"
     },
     {
       "id": "pain_resolution_rest",
@@ -61,7 +63,8 @@
         "pain",
         "resolution",
         "rest"
-      ]
+      ],
+      "key_label": "Pain subsides after rest"
     },
     {
       "id": "smoking_history",
@@ -172,17 +175,13 @@
   },
   "key_points": [
     {
-      "label": "Exercise-induced right leg pain",
+      "label": "Right leg pain and exercise intolerance",
       "fact_ids": [
         "tingling_pain_duration",
-        "calf_cramps_exercise"
-      ]
-    },
-    {
-      "label": "Pain relieved by rest",
-      "fact_ids": [
+        "calf_cramps_exercise",
         "pain_resolution_rest"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

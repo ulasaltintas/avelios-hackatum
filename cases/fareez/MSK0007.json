@@ -289,7 +289,8 @@
       "lay": "I do repetitive tasks at work.",
       "source_quote": "I do.",
       "importance": "key",
-      "key_reason": "Repetitive tasks, especially involving wrist flexion and pronation, are a key risk factor for developing medial epicondylitis."
+      "key_reason": "Repetitive tasks, especially involving wrist flexion and pronation, are a key risk factor for developing medial epicondylitis.",
+      "key_label": "Repetitive tasks at work"
     },
     {
       "id": "pain_after_work",
@@ -375,7 +376,8 @@
       "lay": "I do.",
       "source_quote": "I do.",
       "importance": "key",
-      "key_reason": "Pain localized to the medial elbow is the hallmark of medial epicondylitis and essential for diagnosis."
+      "key_reason": "Pain localized to the medial elbow is the hallmark of medial epicondylitis and essential for diagnosis.",
+      "key_label": "Pain on medial elbow with palpation"
     },
     {
       "id": "pain_with_pronation",
@@ -391,7 +393,8 @@
       "lay": "Wrist flexion yeah. That hurts too.",
       "source_quote": "Wrist flexion yeah. That hurts too.",
       "importance": "key",
-      "key_reason": "Pain with resisted wrist flexion is a classic finding in medial epicondylitis and helps distinguish it from other elbow pathologies."
+      "key_reason": "Pain with resisted wrist flexion is a classic finding in medial epicondylitis and helps distinguish it from other elbow pathologies.",
+      "key_label": "Pain with resisted wrist flexion"
     },
     {
       "id": "pain_with_passive_wrist_extension",
@@ -438,17 +441,18 @@
   },
   "key_points": [
     {
-      "label": "Elbow pain and tenderness",
+      "label": "Work-related repetitive tasks",
+      "fact_ids": [
+        "repetitive_tasks"
+      ]
+    },
+    {
+      "label": "Medial elbow pain and wrist flexion pain",
       "fact_ids": [
         "pain_on_medial_elbow",
         "pain_with_wrist_flexion"
       ]
-    },
-    {
-      "label": "Repetitive work tasks",
-      "fact_ids": [
-        "repetitive_tasks"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

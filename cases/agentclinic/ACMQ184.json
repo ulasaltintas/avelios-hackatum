@@ -32,7 +32,8 @@
         "kickboxing",
         "left side",
         "acute"
-      ]
+      ],
+      "key_label": "Onset: sudden left-sided abdominal pain"
     },
     {
       "id": "guarding",
@@ -45,7 +46,8 @@
         "guarding",
         "tenderness",
         "abdominal exam"
-      ]
+      ],
+      "key_label": "Guarding: abdominal tenderness on touch"
     },
     {
       "id": "no_recent_fever",
@@ -260,11 +262,17 @@
   },
   "key_points": [
     {
-      "label": "Left abdominal pain onset and guarding",
+      "label": "Sudden left abdominal pain",
       "fact_ids": [
-        "left_abdominal_pain_onset",
+        "left_abdominal_pain_onset"
+      ]
+    },
+    {
+      "label": "Abdominal tenderness and guarding",
+      "fact_ids": [
         "guarding"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -27,7 +27,8 @@
       "lay": "I've just had some diarrhea for the last three days.",
       "source_quote": "I've just had some diarrhea for the last three days.",
       "importance": "key",
-      "key_reason": "The duration of diarrhea (3 days) is essential to establish the acute nature of the illness, which is typical for gastroenteritis."
+      "key_reason": "The duration of diarrhea (3 days) is essential to establish the acute nature of the illness, which is typical for gastroenteritis.",
+      "key_label": "Diarrhea duration: 3 days"
     },
     {
       "id": "diarrhea_character",
@@ -36,7 +37,8 @@
       "lay": "It's like loose and watery stool.",
       "source_quote": "it's like loose and watery stool.",
       "importance": "key",
-      "key_reason": "Loose and watery stools are characteristic of gastroenteritis and help distinguish it from other causes of diarrhea such as inflammatory bowel disease."
+      "key_reason": "Loose and watery stools are characteristic of gastroenteritis and help distinguish it from other causes of diarrhea such as inflammatory bowel disease.",
+      "key_label": "Stool character: loose and watery"
     },
     {
       "id": "diarrhea_frequency",
@@ -45,7 +47,8 @@
       "lay": "I'm going to the toilet probably like six or seven times a day.",
       "source_quote": "probably like six or seven times a day?",
       "importance": "key",
-      "key_reason": "High frequency (6-7 times/day) supports the diagnosis of acute infectious diarrhea and helps assess severity and risk of dehydration."
+      "key_reason": "High frequency (6-7 times/day) supports the diagnosis of acute infectious diarrhea and helps assess severity and risk of dehydration.",
+      "key_label": "Stool frequency: 6-7 times a day"
     },
     {
       "id": "abdominal_pain_location",
@@ -110,7 +113,8 @@
       "lay": "I've been able to hold down fluids.",
       "source_quote": "I've been able to hold down fluids.",
       "importance": "key",
-      "key_reason": "Ability to hold down fluids is crucial to rule out severe dehydration, a potential complication of gastroenteritis."
+      "key_reason": "Ability to hold down fluids is crucial to rule out severe dehydration, a potential complication of gastroenteritis.",
+      "key_label": "Able to hold down fluids"
     },
     {
       "id": "food_intake",
@@ -126,7 +130,8 @@
       "lay": "I had takeaway about four days ago.",
       "source_quote": "I had takeaway about four days ago.",
       "importance": "key",
-      "key_reason": "Recent consumption of takeaway food is a key risk factor for infectious gastroenteritis due to potential foodborne pathogens."
+      "key_reason": "Recent consumption of takeaway food is a key risk factor for infectious gastroenteritis due to potential foodborne pathogens.",
+      "key_label": "Takeaway food 4 days ago"
     },
     {
       "id": "trigger_location",
@@ -142,7 +147,8 @@
       "lay": "No, no blood, yeah, just watery and loose stool.",
       "source_quote": "No, no blood, yeah, just watery and loose stool.",
       "importance": "key",
-      "key_reason": "Absence of blood in stool helps distinguish non-dysenteric gastroenteritis from more serious causes like bacterial dysentery or inflammatory bowel disease."
+      "key_reason": "Absence of blood in stool helps distinguish non-dysenteric gastroenteritis from more serious causes like bacterial dysentery or inflammatory bowel disease.",
+      "key_label": "No blood in stool"
     },
     {
       "id": "no_blood_in_vomit",
@@ -270,20 +276,31 @@
   },
   "key_points": [
     {
-      "label": "Diarrhea details",
+      "label": "Diarrhea: 3 days, loose, watery, frequent",
       "fact_ids": [
         "diarrhea_duration",
         "diarrhea_character",
-        "diarrhea_frequency",
-        "no_blood_in_stool"
+        "diarrhea_frequency"
       ]
     },
     {
-      "label": "Fluid intake and triggers",
+      "label": "Hydration: able to hold down fluids",
       "fact_ids": [
-        "fluid_intake",
+        "fluid_intake"
+      ]
+    },
+    {
+      "label": "Trigger: recent takeaway food",
+      "fact_ids": [
         "trigger_takeaway"
       ]
+    },
+    {
+      "label": "No blood in stool",
+      "fact_ids": [
+        "no_blood_in_stool"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -28,7 +28,8 @@
       "lay": "I've had a cough for the past five years, but over the past three days it's gotten a lot worse.",
       "source_quote": "I've had a cough for the past five years, but over the past three days it's gotten a lot worse.",
       "importance": "key",
-      "key_reason": "A chronic cough for 5 years is a defining feature of COPD and distinguishes it from acute respiratory illnesses."
+      "key_reason": "A chronic cough for 5 years is a defining feature of COPD and distinguishes it from acute respiratory illnesses.",
+      "key_label": "Chronic cough for 5 years, worse 3 days"
     },
     {
       "id": "cough_onset",
@@ -37,7 +38,8 @@
       "lay": "Over the past three days it's gotten a lot worse.",
       "source_quote": "Over the past three days it's gotten a lot worse.",
       "importance": "key",
-      "key_reason": "Recent worsening of cough over three days is key for identifying an acute exacerbation on top of chronic disease."
+      "key_reason": "Recent worsening of cough over three days is key for identifying an acute exacerbation on top of chronic disease.",
+      "key_label": "Cough worsened over past 3 days"
     },
     {
       "id": "cough_triggers",
@@ -60,7 +62,8 @@
       "lay": "It looks yellow and sometimes even green.",
       "source_quote": "It looks yellow and sometimes even green.",
       "importance": "key",
-      "key_reason": "Change to yellow/green sputum suggests infective exacerbation, distinguishing it from stable COPD or non-infective causes."
+      "key_reason": "Change to yellow/green sputum suggests infective exacerbation, distinguishing it from stable COPD or non-infective causes.",
+      "key_label": "Sputum: yellow, sometimes green"
     },
     {
       "id": "sputum_previous_color",
@@ -83,7 +86,8 @@
       "lay": "Walking, doing day to day things has made me feel a little bit more short of breath than I used to feel.",
       "source_quote": "Walking, doing day to day things has made me feel a little bit more short of breath than I used to feel.",
       "importance": "key",
-      "key_reason": "Shortness of breath with daily activities is a hallmark symptom of COPD exacerbation and helps assess severity."
+      "key_reason": "Shortness of breath with daily activities is a hallmark symptom of COPD exacerbation and helps assess severity.",
+      "key_label": "Shortness of breath with daily activities"
     },
     {
       "id": "fatigue",
@@ -330,7 +334,8 @@
       "lay": "I used to smoke a pack a day for 45 years, but I stopped two years ago.",
       "source_quote": "I smoked a pack a day and I smoked for 45 years, but I stopped two years ago.",
       "importance": "key",
-      "key_reason": "A heavy smoking history is the most important risk factor for COPD and supports the diagnosis."
+      "key_reason": "A heavy smoking history is the most important risk factor for COPD and supports the diagnosis.",
+      "key_label": "Former smoker: 45 pack-years, quit 2 years ago"
     },
     {
       "id": "chemical_exposure",
@@ -414,14 +419,14 @@
   },
   "key_points": [
     {
-      "label": "Cough history and recent worsening",
+      "label": "Cough: chronic, worsened recently",
       "fact_ids": [
         "cough_duration",
         "cough_onset"
       ]
     },
     {
-      "label": "Sputum color changes",
+      "label": "Sputum: yellow or green",
       "fact_ids": [
         "sputum_color"
       ]
@@ -433,10 +438,11 @@
       ]
     },
     {
-      "label": "Long-term smoking history",
+      "label": "Smoking history: 45 pack-years, quit",
       "fact_ids": [
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

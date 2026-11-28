@@ -30,7 +30,8 @@
         "abdominal cramps",
         "onset",
         "sudden"
-      ]
+      ],
+      "key_label": "Abdominal cramps: sudden onset"
     },
     {
       "id": "nausea_onset",
@@ -42,7 +43,8 @@
       "keywords": [
         "nausea",
         "symptoms"
-      ]
+      ],
+      "key_label": "Nausea"
     },
     {
       "id": "vomiting_onset",
@@ -54,7 +56,8 @@
       "keywords": [
         "vomiting",
         "symptoms"
-      ]
+      ],
+      "key_label": "Vomiting"
     },
     {
       "id": "diarrhea_onset",
@@ -66,7 +69,8 @@
       "keywords": [
         "diarrhea",
         "symptoms"
-      ]
+      ],
+      "key_label": "Diarrhea"
     },
     {
       "id": "food_intake",
@@ -78,7 +82,8 @@
       "keywords": [
         "food intake",
         "reheated food"
-      ]
+      ],
+      "key_label": "Ate reheated food about an hour before symptoms"
     },
     {
       "id": "no_fever",
@@ -259,7 +264,7 @@
   },
   "key_points": [
     {
-      "label": "Gastrointestinal symptoms onset",
+      "label": "Gastrointestinal symptoms: cramps, nausea, vomiting, diarrhea",
       "fact_ids": [
         "abdominal_cramps_onset",
         "nausea_onset",
@@ -273,5 +278,6 @@
         "food_intake"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

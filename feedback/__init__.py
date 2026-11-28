@@ -3,10 +3,10 @@
 diagnosis (diagnosis.py). See feedback/SCORING.md."""
 from .checklist import ask_checklist, evaluate_session, score_checklist
 from .diagnosis import judge_diagnosis
-from .coverage import assess_coverage, assessment_from_revealed, coverage, evidence_ok, quote_found
+from .coverage import assess_coverage, assessment_from_revealed, coverage, evidence_ok, key_facts, quote_found
 from .written import llm_feedback
 
-__all__ = ["ask_checklist", "assess_coverage", "assessment_from_revealed", "coverage", "evidence_ok",
+__all__ = ["ask_checklist", "assess_coverage", "assessment_from_revealed", "coverage", "evidence_ok", "key_facts",
            "evaluate_session", "judge_diagnosis", "llm_feedback", "quote_found", "score_checklist",
            "MIN_STUDENT_TURNS"]
 

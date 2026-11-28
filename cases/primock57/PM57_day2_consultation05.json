@@ -45,7 +45,8 @@
         "pins and needles",
         "right hand",
         "symptoms"
-      ]
+      ],
+      "key_label": "Numbness and pins and needles: right hand"
     },
     {
       "id": "right_hand_symptoms",
@@ -59,7 +60,8 @@
         "symptoms",
         "weakness",
         "numbness"
-      ]
+      ],
+      "key_label": "Right hand and arm weakness"
     },
     {
       "id": "episodes_frequency",
@@ -73,7 +75,8 @@
         "episodes",
         "symptoms",
         "daily"
-      ]
+      ],
+      "key_label": "Episodes frequency: now a couple times a day"
     },
     {
       "id": "weakness_leg",
@@ -222,23 +225,19 @@
   },
   "key_points": [
     {
-      "label": "Right hand numbness and tingling",
+      "label": "Right hand sensory and motor symptoms",
       "fact_ids": [
         "numbness_pins_and_needles",
         "right_hand_symptoms"
       ]
     },
     {
-      "label": "Symptoms started 1.5-2 months ago",
+      "label": "Symptoms onset and frequency",
       "fact_ids": [
-        "symptoms_onset"
-      ]
-    },
-    {
-      "label": "Episodes now more frequent",
-      "fact_ids": [
+        "symptoms_onset",
         "episodes_frequency"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

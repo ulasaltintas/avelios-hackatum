@@ -25,7 +25,8 @@
       "lay": "I started to not feel well yesterday and woke up with a fever this morning.",
       "source_quote": "yesterday, right after leaving work I started to not feel well and this morning I woke up with fever",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral upper respiratory infections and its onset helps define the illness timeline."
+      "key_reason": "Fever is a cardinal symptom of viral upper respiratory infections and its onset helps define the illness timeline.",
+      "key_label": "Fever onset: this morning after not feeling well yesterday"
     },
     {
       "id": "fever_measurement",
@@ -76,7 +77,8 @@
       "lay": "My nose has been runny. I started noticing that a little bit yesterday too.",
       "source_quote": "Yeah, my nose has been, been runny. I started noticing, noticing that a little bit yesterday too actually.",
       "importance": "key",
-      "key_reason": "Acute onset of runny nose is a key feature of the common cold and helps distinguish it from other causes of fever."
+      "key_reason": "Acute onset of runny nose is a key feature of the common cold and helps distinguish it from other causes of fever.",
+      "key_label": "Runny nose onset: yesterday"
     },
     {
       "id": "runny_nose_character",
@@ -85,7 +87,8 @@
       "lay": "It's pretty runny and clear.",
       "source_quote": "It's pretty runny in in. Yeah, it's pretty running clear.",
       "importance": "key",
-      "key_reason": "Clear nasal discharge is typical of viral infections like the common cold and helps differentiate from bacterial sinusitis or allergic rhinitis."
+      "key_reason": "Clear nasal discharge is typical of viral infections like the common cold and helps differentiate from bacterial sinusitis or allergic rhinitis.",
+      "key_label": "Runny nose: clear discharge"
     },
     {
       "id": "itchy_nose",
@@ -108,7 +111,8 @@
       "lay": "I don't have a cough.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of cough helps distinguish the common cold from other respiratory infections such as influenza or COVID-19."
+      "key_reason": "Absence of cough helps distinguish the common cold from other respiratory infections such as influenza or COVID-19.",
+      "key_label": "No cough"
     },
     {
       "id": "no_sore_throat",
@@ -124,7 +128,8 @@
       "lay": "I don't have any difficulties with breathing.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Excluding breathing difficulties is essential to rule out more serious lower respiratory tract infections or complications."
+      "key_reason": "Excluding breathing difficulties is essential to rule out more serious lower respiratory tract infections or complications.",
+      "key_label": "No breathing difficulties"
     },
     {
       "id": "no_chest_pain",
@@ -325,7 +330,7 @@
       ]
     },
     {
-      "label": "Runny nose is clear discharge",
+      "label": "Runny nose character",
       "fact_ids": [
         "runny_nose_character"
       ]
@@ -337,5 +342,6 @@
         "no_breathing_difficulties"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

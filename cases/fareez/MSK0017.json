@@ -37,7 +37,8 @@
       "lay": "It's just kind of right in the lower back.",
       "source_quote": "it's just kind of right in the lower back.",
       "importance": "key",
-      "key_reason": "Lower back location is essential to define the anatomical site and supports mechanical back pain diagnosis."
+      "key_reason": "Lower back location is essential to define the anatomical site and supports mechanical back pain diagnosis.",
+      "key_label": "Lower back pain"
     },
     {
       "id": "back_pain_character",
@@ -67,7 +68,8 @@
       "lay": "It certainly gets worse if I am moving.",
       "source_quote": "it certainly gets worse if I am moving.",
       "importance": "key",
-      "key_reason": "Pain triggered by movement is characteristic of mechanical back pain and helps distinguish it from inflammatory or visceral causes."
+      "key_reason": "Pain triggered by movement is characteristic of mechanical back pain and helps distinguish it from inflammatory or visceral causes.",
+      "key_label": "Pain worse with movement"
     },
     {
       "id": "back_pain_relief",
@@ -76,7 +78,8 @@
       "lay": "Better would just be uh resting.",
       "source_quote": "Um better would just be uh resting.",
       "importance": "key",
-      "key_reason": "Relief with rest is typical of mechanical back pain and helps differentiate it from pain due to infection or malignancy, which is often unrelieved by rest."
+      "key_reason": "Relief with rest is typical of mechanical back pain and helps differentiate it from pain due to infection or malignancy, which is often unrelieved by rest.",
+      "key_label": "Pain relieved by rest"
     },
     {
       "id": "work_limitation",
@@ -99,7 +102,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "No, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of numbness is important to rule out nerve root or spinal cord involvement, which would suggest a more serious cause than mechanical pain."
+      "key_reason": "Absence of numbness is important to rule out nerve root or spinal cord involvement, which would suggest a more serious cause than mechanical pain.",
+      "key_label": "No numbness"
     },
     {
       "id": "no_muscle_weakness",
@@ -353,7 +357,8 @@
       "lay": "No, no numbness in the groin area.",
       "source_quote": "No, no numbness in the groin area.",
       "importance": "key",
-      "key_reason": "No groin numbness helps exclude cauda equina syndrome, a surgical emergency that must not be missed."
+      "key_reason": "No groin numbness helps exclude cauda equina syndrome, a surgical emergency that must not be missed.",
+      "key_label": "No groin numbness"
     },
     {
       "id": "no_red_flags",
@@ -416,7 +421,7 @@
   },
   "key_points": [
     {
-      "label": "Lower back pain: movement and rest effects",
+      "label": "Back pain features and triggers",
       "fact_ids": [
         "back_pain_location",
         "back_pain_triggers",
@@ -424,11 +429,12 @@
       ]
     },
     {
-      "label": "No numbness or groin symptoms",
+      "label": "No numbness symptoms",
       "fact_ids": [
         "no_numbness",
         "no_groin_numbness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

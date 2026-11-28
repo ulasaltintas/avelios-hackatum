@@ -27,8 +27,8 @@ from vip.openai_api import OpenAIClient, trace_context
 from vip.patient import facts_restated
 from vip.prompts import EMOTIONS
 
-from . import (MIN_STUDENT_TURNS, ask_checklist, assess_coverage, coverage, evaluate_session, judge_diagnosis,
-               score_checklist)
+from . import (MIN_STUDENT_TURNS, ask_checklist, assess_coverage, assessment_from_revealed, coverage,
+               evaluate_session, judge_diagnosis, score_checklist)
 from .report import print_report
 
 RESULTS_DIR = ROOT / "logs" / "results"  # the same folder vip/server.py saves every consultation to
@@ -125,13 +125,14 @@ def simulate(args) -> dict:
         checklist_call = pool.submit(ask)
         diagnosis_call = pool.submit(check_diagnosis)
         if client:
-            assessment, cost = assess_coverage(client, settings.judge_model, case, history)
-            cov, method = coverage(case, assessment), "evidence"
+            checked, cost = assess_coverage(client, settings.judge_model, case, history, only_key=True)
+            cov, method = coverage(case, {**assessment_from_revealed(case, revealed), **checked}), "evidence"
         else:
             cov, method = coverage(case, revealed), "live"
         raw, checklist_cost = checklist_call.result()
-        comm = score_checklist(history, raw, checklist_cost, fixed=client is None)
         diagnosis_check = diagnosis_call.result()
+        comm = score_checklist(history, raw, checklist_cost, fixed=client is None,
+                               diagnosis_names=[case.get("diagnosis"), (diagnosis_check or {}).get("stated")])
     path = RESULTS_DIR / f"{stamp}_simulated_{case['case_id']}.json"
     record = {
         "saved_at": time.strftime("%Y-%m-%d %H:%M:%S"), "session_id": session_id, "case_id": case["case_id"],
@@ -153,8 +154,9 @@ def regenerate(path: Path, fixed: bool) -> dict:
     # check the runtime of this evaluate session part
     start_time = time.time()
     with trace_context(record.get("session_id"), app="feedback-cli", case=record.get("case_id")):
+        names = [record.get("diagnosis"), (record.get("diagnosis_check") or {}).get("stated")]
         record["communication"] = evaluate_session(client, settings.judge_model, record.get("conversation", []),
-                                                   fixed=client is None)
+                                                   fixed=client is None, diagnosis_names=names)
     run_time = time.time() - start_time
     print(f"--------Runtime of evaluating session: {run_time}-------- ")
     _save(record, path)

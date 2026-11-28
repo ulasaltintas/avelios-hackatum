@@ -31,7 +31,8 @@
         "duration",
         "chronic",
         "energy levels"
-      ]
+      ],
+      "key_label": "Fatigue: 2 months duration"
     },
     {
       "id": "abdominal_pain",
@@ -45,7 +46,8 @@
         "location",
         "episodes",
         "severity"
-      ]
+      ],
+      "key_label": "Lower abdominal pain: episodic"
     },
     {
       "id": "stress_at_work",
@@ -73,7 +75,8 @@
         "diagnostic laparoscopy",
         "concern",
         "belief"
-      ]
+      ],
+      "key_label": "Cancer concern: strong belief and request for laparoscopy"
     },
     {
       "id": "peptic_ulcer_history",
@@ -173,22 +176,18 @@
   },
   "key_points": [
     {
-      "label": "Chronic fatigue",
+      "label": "Fatigue and abdominal pain",
       "fact_ids": [
-        "fatigue_duration"
-      ]
-    },
-    {
-      "label": "Lower abdominal pain episodes",
-      "fact_ids": [
+        "fatigue_duration",
         "abdominal_pain"
       ]
     },
     {
-      "label": "Strong cancer belief",
+      "label": "Strong cancer concern and request",
       "fact_ids": [
         "cancer_concern"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -23,7 +23,8 @@
       "lay": "The cough started around a week ago.",
       "source_quote": "Yeah, around a week ago OK",
       "importance": "key",
-      "key_reason": "The onset of cough a week ago is essential to establish the timeline and acute nature of the illness, which is typical for viral respiratory infections."
+      "key_reason": "The onset of cough a week ago is essential to establish the timeline and acute nature of the illness, which is typical for viral respiratory infections.",
+      "key_label": "Cough onset: a week ago"
     },
     {
       "id": "fever_onset",
@@ -32,7 +33,8 @@
       "lay": "The fever started two to three days ago.",
       "source_quote": "the fever started two to three days ago.",
       "importance": "key",
-      "key_reason": "Fever starting two to three days ago is a key symptom that supports an infectious etiology, such as a viral infection."
+      "key_reason": "Fever starting two to three days ago is a key symptom that supports an infectious etiology, such as a viral infection.",
+      "key_label": "Fever onset: two to three days ago"
     },
     {
       "id": "cough_duration",
@@ -55,7 +57,8 @@
       "lay": "It's more like a wet cough. I'm definitely bringing up some sputum.",
       "source_quote": "It's more like a wet cough. I'm definitely bringing up some some sputum.",
       "importance": "key",
-      "key_reason": "A wet cough with sputum production helps characterize the respiratory tract involvement and distinguishes from dry coughs seen in some other conditions."
+      "key_reason": "A wet cough with sputum production helps characterize the respiratory tract involvement and distinguishes from dry coughs seen in some other conditions.",
+      "key_label": "Cough: wet with sputum"
     },
     {
       "id": "sputum_color",
@@ -134,7 +137,8 @@
       "lay": "No, no.",
       "source_quote": "No, no.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is important as its presence would be a red flag for more severe or complicated infection (e.g., pneumonia or COVID-19 complications)."
+      "key_reason": "Absence of shortness of breath is important as its presence would be a red flag for more severe or complicated infection (e.g., pneumonia or COVID-19 complications).",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_wheezing",
@@ -227,7 +231,8 @@
       "lay": "My wife was actually just sick last week, but she recovered.",
       "source_quote": "My wife was actually just sick last week, but she recovered.",
       "importance": "key",
-      "key_reason": "Recent close contact with a sick person (wife with fever and cough) is a decisive risk factor for acquiring a viral infection."
+      "key_reason": "Recent close contact with a sick person (wife with fever and cough) is a decisive risk factor for acquiring a viral infection.",
+      "key_label": "Contact with sick person: wife sick last week"
     },
     {
       "id": "wife_covid_test_negative",
@@ -386,7 +391,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: wet, with sputum, 1 week onset",
+      "label": "Cough: wet, started a week ago",
       "fact_ids": [
         "cough_onset",
         "cough_character"
@@ -405,10 +410,11 @@
       ]
     },
     {
-      "label": "Contact: wife sick with similar symptoms",
+      "label": "Contact with sick person",
       "fact_ids": [
         "contact_with_sick_person"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -23,7 +23,8 @@
       "lay": "I've had this terrible fever for the past three days.",
       "source_quote": "I've had this terrible fever for the past three days um and just before that I had a stuffy nose um and I had a sore throat, well I still do, um and it's just not going away, so I thought I should just come in and see if I have covid or what it is.",
       "importance": "key",
-      "key_reason": "Fever for three days is a key presenting symptom that helps define the illness and its timeline."
+      "key_reason": "Fever for three days is a key presenting symptom that helps define the illness and its timeline.",
+      "key_label": "Fever: 3 days"
     },
     {
       "id": "stuffy_nose_onset",
@@ -32,7 +33,8 @@
       "lay": "It started with a stuffy nose.",
       "source_quote": "Yes.",
       "importance": "key",
-      "key_reason": "Onset of stuffy nose before fever is typical for viral URTI and helps distinguish it from other causes of fever."
+      "key_reason": "Onset of stuffy nose before fever is typical for viral URTI and helps distinguish it from other causes of fever.",
+      "key_label": "Stuffy nose started before fever"
     },
     {
       "id": "fever_progression",
@@ -48,7 +50,8 @@
       "lay": "I still have a sore throat.",
       "source_quote": "I had a sore throat, well I still do.",
       "importance": "key",
-      "key_reason": "Sore throat is a classic symptom of viral upper respiratory infections and helps define the syndrome."
+      "key_reason": "Sore throat is a classic symptom of viral upper respiratory infections and helps define the syndrome.",
+      "key_label": "Sore throat present"
     },
     {
       "id": "muscle_ache_duration",
@@ -85,7 +88,8 @@
       "lay": "No, I don't have neck stiffness.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of neck stiffness is important to rule out meningitis, a dangerous alternative diagnosis."
+      "key_reason": "Absence of neck stiffness is important to rule out meningitis, a dangerous alternative diagnosis.",
+      "key_label": "No neck stiffness"
     },
     {
       "id": "no_headaches",
@@ -101,7 +105,8 @@
       "lay": "No cough.",
       "source_quote": "No cough.",
       "importance": "key",
-      "key_reason": "Absence of cough helps distinguish this from other respiratory infections such as bronchitis or COVID-19."
+      "key_reason": "Absence of cough helps distinguish this from other respiratory infections such as bronchitis or COVID-19.",
+      "key_label": "No cough"
     },
     {
       "id": "no_abdominal_pain",
@@ -350,10 +355,11 @@
       ]
     },
     {
-      "label": "Husband with similar symptoms",
+      "label": "Husband has similar symptoms",
       "fact_ids": [
         "husband_symptoms"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

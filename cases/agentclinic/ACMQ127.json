@@ -32,7 +32,8 @@
         "onset",
         "right breast",
         "size"
-      ]
+      ],
+      "key_label": "Breast mass onset: three weeks ago"
     },
     {
       "id": "breast_mass_size",
@@ -45,7 +46,8 @@
         "breast mass",
         "size",
         "unchanged"
-      ]
+      ],
+      "key_label": "Breast mass size: unchanged"
     },
     {
       "id": "no_additional_complaints",
@@ -214,11 +216,12 @@
   },
   "key_points": [
     {
-      "label": "Breast mass: painless, stable size",
+      "label": "Breast mass onset and stability",
       "fact_ids": [
         "breast_mass_onset",
         "breast_mass_size"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

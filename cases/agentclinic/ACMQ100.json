@@ -31,7 +31,8 @@
         "duration",
         "progressive",
         "generalized"
-      ]
+      ],
+      "key_label": "Fatigue: for two months"
     },
     {
       "id": "fatigue_progression",
@@ -44,7 +45,8 @@
         "fatigue",
         "worsening",
         "progression"
-      ]
+      ],
+      "key_label": "Fatigue: progressively worsening"
     },
     {
       "id": "pale_skin",
@@ -215,11 +217,12 @@
   },
   "key_points": [
     {
-      "label": "Progressive worsening fatigue",
+      "label": "Fatigue duration and progression",
       "fact_ids": [
         "generalized_fatigue_duration",
         "fatigue_progression"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

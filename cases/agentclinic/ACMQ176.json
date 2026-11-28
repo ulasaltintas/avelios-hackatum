@@ -31,7 +31,8 @@
         "discomfort",
         "pain",
         "duration"
-      ]
+      ],
+      "key_label": "Epigastric discomfort: 2 hours"
     },
     {
       "id": "postprandial_pain",
@@ -45,7 +46,8 @@
         "pain",
         "eating",
         "meals"
-      ]
+      ],
+      "key_label": "Pain after meals"
     },
     {
       "id": "weight_loss",
@@ -58,7 +60,8 @@
         "weight loss",
         "unintentional",
         "meal avoidance"
-      ]
+      ],
+      "key_label": "Weight loss from meal avoidance"
     },
     {
       "id": "smoking",
@@ -210,7 +213,7 @@
   },
   "key_points": [
     {
-      "label": "Epigastric pain and timing",
+      "label": "Epigastric pain features",
       "fact_ids": [
         "epigastric_discomfort_duration",
         "postprandial_pain"
@@ -222,5 +225,6 @@
         "weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

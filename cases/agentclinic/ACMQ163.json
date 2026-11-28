@@ -31,7 +31,8 @@
         "painless",
         "nonpruritic",
         "thigh"
-      ]
+      ],
+      "key_label": "Skin lesion: painless, nonpruritic, right thigh"
     },
     {
       "id": "skin_lesion_duration",
@@ -44,7 +45,8 @@
         "duration",
         "1 month",
         "history"
-      ]
+      ],
+      "key_label": "Skin lesion duration: 1 month"
     },
     {
       "id": "skin_lesion_growth",
@@ -57,7 +59,8 @@
         "increase in size",
         "growth",
         "size change"
-      ]
+      ],
+      "key_label": "Skin lesion growth: slowly increased in size"
     },
     {
       "id": "no_significant_medical_history",
@@ -227,12 +230,13 @@
   },
   "key_points": [
     {
-      "label": "Right thigh skin lesion details",
+      "label": "Skin lesion features and history",
       "fact_ids": [
         "skin_lesion_onset",
         "skin_lesion_duration",
         "skin_lesion_growth"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

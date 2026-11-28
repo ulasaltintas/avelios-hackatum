@@ -32,7 +32,8 @@
         "eyes",
         "skin",
         "duration"
-      ]
+      ],
+      "key_label": "Yellowing: increasing for 2 weeks"
     },
     {
       "id": "pale_stools",
@@ -47,7 +48,8 @@
         "stool",
         "liver",
         "function"
-      ]
+      ],
+      "key_label": "Pale stools"
     },
     {
       "id": "breastfeeding_history",
@@ -176,16 +178,12 @@
   },
   "key_points": [
     {
-      "label": "Jaundice progression",
+      "label": "Jaundice and stool changes",
       "fact_ids": [
-        "yellowing_duration"
-      ]
-    },
-    {
-      "label": "Pale stools",
-      "fact_ids": [
+        "yellowing_duration",
         "pale_stools"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

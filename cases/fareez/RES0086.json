@@ -58,7 +58,8 @@
       "lay": "I've noticed it in the last, I would say two months.",
       "source_quote": "So yeah, in the last, I would say two months I've noticed it.",
       "importance": "key",
-      "key_reason": "The return of asthma symptoms in the last two months is essential to establish the presenting complaint and its timeline."
+      "key_reason": "The return of asthma symptoms in the last two months is essential to establish the presenting complaint and its timeline.",
+      "key_label": "Symptoms onset: last two months"
     },
     {
       "id": "shortness_breath_exercise",
@@ -67,7 +68,8 @@
       "lay": "Whenever I'm doing something like going to the gym or exercising, I do get that shortness of breath.",
       "source_quote": "whenever I'm doing something like going to the gym or exercising, I do get that shortness of breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath during exercise is a classic presenting feature of asthma and helps define the main complaint."
+      "key_reason": "Shortness of breath during exercise is a classic presenting feature of asthma and helps define the main complaint.",
+      "key_label": "Shortness of breath with exercise"
     },
     {
       "id": "throat_closing",
@@ -90,7 +92,8 @@
       "lay": "Mainly during like, if I'm running or still, with exercise, I feel myself wheezing.",
       "source_quote": "Mainly during like, if I'm running or still, with exercise, I feel myself wheezing.",
       "importance": "key",
-      "key_reason": "Wheezing specifically triggered by exercise is highly suggestive of asthma and helps distinguish it from other causes of exertional dyspnea."
+      "key_reason": "Wheezing specifically triggered by exercise is highly suggestive of asthma and helps distinguish it from other causes of exertional dyspnea.",
+      "key_label": "Wheezing with exercise"
     },
     {
       "id": "symptoms_resolve_rest",
@@ -99,7 +102,8 @@
       "lay": "I just have to kind of sit down and relax for a bit and then it goes away on its own.",
       "source_quote": "Yeah, yeah, so I just have to kind of sit down and relax for a bit and then it goes away on its own.",
       "importance": "key",
-      "key_reason": "Resolution of symptoms with rest after exercise supports a diagnosis of exercise-induced asthma and helps differentiate from cardiac or other respiratory conditions."
+      "key_reason": "Resolution of symptoms with rest after exercise supports a diagnosis of exercise-induced asthma and helps differentiate from cardiac or other respiratory conditions.",
+      "key_label": "Symptoms resolve with rest"
     },
     {
       "id": "symptoms_duration",
@@ -150,7 +154,8 @@
       "lay": "No, just when I'm exercising, especially running.",
       "source_quote": "No, just when I'm exercising, especially running.",
       "importance": "key",
-      "key_reason": "Absence of nocturnal symptoms helps distinguish exercise-induced asthma from poorly controlled persistent asthma, which often presents with nighttime symptoms."
+      "key_reason": "Absence of nocturnal symptoms helps distinguish exercise-induced asthma from poorly controlled persistent asthma, which often presents with nighttime symptoms.",
+      "key_label": "No night or lying down symptoms"
     },
     {
       "id": "no_dizziness",
@@ -348,10 +353,11 @@
       ]
     },
     {
-      "label": "Recent symptom recurrence",
+      "label": "Symptoms for two months",
       "fact_ids": [
         "symptoms_onset"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

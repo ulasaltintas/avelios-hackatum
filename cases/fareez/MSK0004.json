@@ -23,7 +23,8 @@
       "lay": "It was just yesterday that it happened.",
       "source_quote": "Yeah it was just just yesterday that it happened.",
       "importance": "key",
-      "key_reason": "The acute onset of pain following an injury is essential to establish a traumatic cause such as a sprain."
+      "key_reason": "The acute onset of pain following an injury is essential to establish a traumatic cause such as a sprain.",
+      "key_label": "Onset: yesterday"
     },
     {
       "id": "ankle_injury_mechanism",
@@ -32,7 +33,8 @@
       "lay": "I think I stepped on something and I feel like I inverted my ankle.",
       "source_quote": "I think I stepped on something and it it really hurts.",
       "importance": "key",
-      "key_reason": "A twisting injury while running is classic for an ankle sprain and helps distinguish it from atraumatic causes."
+      "key_reason": "A twisting injury while running is classic for an ankle sprain and helps distinguish it from atraumatic causes.",
+      "key_label": "Mechanism: inversion while running"
     },
     {
       "id": "ankle_pain_character",
@@ -48,7 +50,8 @@
       "lay": "It hurts on the right side of the right ankle.",
       "source_quote": "Yeah, exactly.",
       "importance": "key",
-      "key_reason": "Localization of pain to the lateral ankle is typical for a sprain and helps differentiate from other injuries (e.g., medial injuries or referred pain)."
+      "key_reason": "Localization of pain to the lateral ankle is typical for a sprain and helps differentiate from other injuries (e.g., medial injuries or referred pain).",
+      "key_label": "Pain location: right side of right ankle"
     },
     {
       "id": "ankle_pain_duration",
@@ -71,7 +74,8 @@
       "lay": "It gets worse if I move my ankle or if I'm standing on it.",
       "source_quote": "It gets worse really to if if I move my ankle or if I'm standing on it.",
       "importance": "key",
-      "key_reason": "Pain that worsens with movement or weight-bearing is characteristic of a musculoskeletal injury like a sprain and helps distinguish from non-mechanical causes."
+      "key_reason": "Pain that worsens with movement or weight-bearing is characteristic of a musculoskeletal injury like a sprain and helps distinguish from non-mechanical causes.",
+      "key_label": "Aggravation: movement or weight-bearing"
     },
     {
       "id": "ankle_pain_relief",
@@ -273,18 +277,19 @@
   },
   "key_points": [
     {
-      "label": "Ankle injury details",
+      "label": "Ankle injury onset and mechanism",
       "fact_ids": [
         "ankle_injury_onset",
         "ankle_injury_mechanism"
       ]
     },
     {
-      "label": "Right ankle pain features",
+      "label": "Right ankle pain and aggravation",
       "fact_ids": [
         "ankle_pain_location",
         "ankle_pain_aggravation"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -25,7 +25,8 @@
       "lay": "I've had this cough, ongoing now for the last three days.",
       "source_quote": "I've had this cough, ongoing now for the last three days.",
       "importance": "key",
-      "key_reason": "The acute onset of cough (three days) is a key presenting symptom for COVID-19 and helps distinguish it from chronic respiratory conditions."
+      "key_reason": "The acute onset of cough (three days) is a key presenting symptom for COVID-19 and helps distinguish it from chronic respiratory conditions.",
+      "key_label": "Cough: three days"
     },
     {
       "id": "shortness_of_breath_onset",
@@ -34,7 +35,8 @@
       "lay": "The shortness of breath started probably about two days ago.",
       "source_quote": "That started probably about two days ago.",
       "importance": "key",
-      "key_reason": "Shortness of breath developing acutely is a main complaint and important for assessing severity and possible COVID-19 pneumonia."
+      "key_reason": "Shortness of breath developing acutely is a main complaint and important for assessing severity and possible COVID-19 pneumonia.",
+      "key_label": "Shortness of breath: started two days ago"
     },
     {
       "id": "cough_character",
@@ -78,7 +80,8 @@
       "lay": "I have like, a chest tightness.",
       "source_quote": "Yeah, I have like, a chest tightness.",
       "importance": "key",
-      "key_reason": "Chest tightness, especially with exertion, is a red flag for possible lower respiratory tract involvement or hypoxia in COVID-19."
+      "key_reason": "Chest tightness, especially with exertion, is a red flag for possible lower respiratory tract involvement or hypoxia in COVID-19.",
+      "key_label": "Chest tightness, worse with exertion"
     },
     {
       "id": "chest_tightness_onset",
@@ -129,7 +132,8 @@
       "lay": "I haven't been able to smell very well.",
       "source_quote": "Yeah, I haven't been able to smell very well.",
       "importance": "key",
-      "key_reason": "Acute loss of smell is a discriminating feature that strongly suggests COVID-19 over other respiratory infections."
+      "key_reason": "Acute loss of smell is a discriminating feature that strongly suggests COVID-19 over other respiratory infections.",
+      "key_label": "Loss of smell: within last two days"
     },
     {
       "id": "muscle_aches",
@@ -222,7 +226,8 @@
       "lay": "No, I don't have anything like that.",
       "source_quote": "No, I don't have anything like that.",
       "importance": "key",
-      "key_reason": "Absence of runny nose or sore throat helps distinguish COVID-19 from other viral upper respiratory tract infections like the common cold."
+      "key_reason": "Absence of runny nose or sore throat helps distinguish COVID-19 from other viral upper respiratory tract infections like the common cold.",
+      "key_label": "No runny nose or sore throat"
     },
     {
       "id": "no_changes_bowel_movements",
@@ -341,7 +346,7 @@
   },
   "key_points": [
     {
-      "label": "Respiratory symptoms and duration",
+      "label": "Respiratory symptoms and chest tightness",
       "fact_ids": [
         "cough_duration",
         "shortness_of_breath_onset",
@@ -360,5 +365,6 @@
         "no_runny_nose_sore_throat"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -25,7 +25,8 @@
       "lay": "The grunting started today.",
       "source_quote": "the grunting started today, like, I think he was a bit on the warmer side last night as well, more irritable last night, but the grunting started this morning.",
       "importance": "key",
-      "key_reason": "Grunting is a sign of respiratory distress in infants and is a key presenting feature in bronchiolitis."
+      "key_reason": "Grunting is a sign of respiratory distress in infants and is a key presenting feature in bronchiolitis.",
+      "key_label": "Onset of grunting: started today"
     },
     {
       "id": "irritability",
@@ -41,7 +42,8 @@
       "lay": "Yeah, I would say with the grunting there is some coughing in between as well.",
       "source_quote": "Uhm, yeah, I would say with the grunting there is some coughing in between as well.",
       "importance": "key",
-      "key_reason": "Cough is a cardinal symptom of bronchiolitis and helps distinguish it from other causes of respiratory distress."
+      "key_reason": "Cough is a cardinal symptom of bronchiolitis and helps distinguish it from other causes of respiratory distress.",
+      "key_label": "Coughing with grunting"
     },
     {
       "id": "spit_ups",
@@ -92,7 +94,8 @@
       "lay": "It's been difficult.",
       "source_quote": "Yeah, it's it's been difficult.",
       "importance": "key",
-      "key_reason": "Feeding difficulty in infants with respiratory symptoms is a red flag for severe disease and risk of dehydration or respiratory failure."
+      "key_reason": "Feeding difficulty in infants with respiratory symptoms is a red flag for severe disease and risk of dehydration or respiratory failure.",
+      "key_label": "Feeding difficulty"
     },
     {
       "id": "breastfeeding",
@@ -157,7 +160,8 @@
       "lay": "He was born premature at 36 weeks.",
       "source_quote": "Yeah, so, uh, healthy but he was born premature at 36 weeks.",
       "importance": "key",
-      "key_reason": "Prematurity is a significant risk factor for severe bronchiolitis and complications."
+      "key_reason": "Prematurity is a significant risk factor for severe bronchiolitis and complications.",
+      "key_label": "Premature birth: 36 weeks"
     },
     {
       "id": "no_complications_after_birth",
@@ -322,7 +326,7 @@
   },
   "key_points": [
     {
-      "label": "Breathing and cough symptoms",
+      "label": "Respiratory symptoms: grunting and cough",
       "fact_ids": [
         "grunting_noise_onset",
         "coughing"
@@ -340,5 +344,6 @@
         "premature_birth"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

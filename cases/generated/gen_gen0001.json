@@ -19,7 +19,8 @@
         "bladder infection",
         "urinary symptoms",
         "burning sensation"
-      ]
+      ],
+      "key_label": "Bladder infection: patient suspects infection"
     },
     {
       "id": "burning_urination",
@@ -31,7 +32,8 @@
         "burning",
         "urination",
         "pain"
-      ]
+      ],
+      "key_label": "Burning urination: mild burning when urinating"
     },
     {
       "id": "urinary_frequency",
@@ -42,7 +44,8 @@
       "keywords": [
         "frequent urination",
         "urgency"
-      ]
+      ],
+      "key_label": "Urinary frequency: increased recently"
     },
     {
       "id": "menstrual_cycle",
@@ -75,7 +78,8 @@
       "keywords": [
         "previous UTI",
         "history of infections"
-      ]
+      ],
+      "key_label": "Previous UTI: about 3 months ago"
     },
     {
       "id": "overactive_bladder",
@@ -86,7 +90,8 @@
       "keywords": [
         "overactive bladder",
         "urinary urgency"
-      ]
+      ],
+      "key_label": "Overactive bladder: always frequent urination"
     },
     {
       "id": "cloudy_urine",
@@ -314,7 +319,7 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Urinary symptoms: burning and frequency",
+      "label": "Urinary symptoms: burning and increased frequency",
       "fact_ids": [
         "burning_urination",
         "urinary_frequency"
@@ -328,5 +333,6 @@
         "overactive_bladder"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

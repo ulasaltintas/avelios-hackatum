@@ -32,7 +32,8 @@
       "lay": "It's been about two weeks.",
       "source_quote": "Yeah, ever since I got back from Mexico it's been yeah so about about two weeks.",
       "importance": "key",
-      "key_reason": "A two-week persistent cough is a key presenting feature that requires explanation and is typical in asthma history-taking."
+      "key_reason": "A two-week persistent cough is a key presenting feature that requires explanation and is typical in asthma history-taking.",
+      "key_label": "Cough duration: about two weeks"
     },
     {
       "id": "cough_character",
@@ -62,7 +63,8 @@
       "lay": "If I'm exercising or if it's really cold outside, it might get worse.",
       "source_quote": "I guess if I'm exercising or if it's if it's really cold outside, it might get worse.",
       "importance": "key",
-      "key_reason": "Worsening of cough with exercise and cold weather is highly suggestive of asthma and helps distinguish it from other causes of cough."
+      "key_reason": "Worsening of cough with exercise and cold weather is highly suggestive of asthma and helps distinguish it from other causes of cough.",
+      "key_label": "Cough triggers: exercise and cold weather"
     },
     {
       "id": "cough_severity",
@@ -99,7 +101,8 @@
       "lay": "Maybe years ago when I was in elementary school, but nothing for the last few years.",
       "source_quote": "Uh, maybe years ago when I like when I was in elementary school, but nothing for the last few years.",
       "importance": "key",
-      "key_reason": "A history of similar episodes in childhood suggests a predisposition to asthma and supports the diagnosis."
+      "key_reason": "A history of similar episodes in childhood suggests a predisposition to asthma and supports the diagnosis.",
+      "key_label": "Previous similar episodes: childhood only"
     },
     {
       "id": "cough_frequency",
@@ -241,7 +244,8 @@
       "lay": "I would say about two or three nights a week over these last two weeks.",
       "source_quote": "I would say about two or three nights a week over these last two weeks.",
       "importance": "key",
-      "key_reason": "Nocturnal symptoms (waking at night due to cough) are characteristic of asthma and help differentiate it from other respiratory conditions."
+      "key_reason": "Nocturnal symptoms (waking at night due to cough) are characteristic of asthma and help differentiate it from other respiratory conditions.",
+      "key_label": "Night waking: cough 2-3 times a week"
     },
     {
       "id": "weight_stable",
@@ -299,7 +303,8 @@
       "lay": "I'm allergic to pollen and some other environmental allergies as well.",
       "source_quote": "Uhm yeah, I think I have, I'm allergic to pollen and some other environmental and allergies as well.",
       "importance": "key",
-      "key_reason": "Allergy to pollen and environmental allergens is a strong risk factor for asthma and supports an atopic background."
+      "key_reason": "Allergy to pollen and environmental allergens is a strong risk factor for asthma and supports an atopic background.",
+      "key_label": "Pollen allergy: present"
     },
     {
       "id": "occasional_wheezing",
@@ -308,7 +313,8 @@
       "lay": "I do notice a wheeze.",
       "source_quote": "Uh occasionally yeah, there, though I do notice a wheeze.",
       "importance": "key",
-      "key_reason": "Wheezing is a classic symptom of asthma and helps distinguish it from other causes of chronic cough."
+      "key_reason": "Wheezing is a classic symptom of asthma and helps distinguish it from other causes of chronic cough.",
+      "key_label": "Occasional wheezing with cough"
     },
     {
       "id": "no_hospitalizations",
@@ -448,21 +454,17 @@
       "fact_ids": [
         "cough_duration",
         "cough_triggers",
-        "cough_night_waking"
-      ]
-    },
-    {
-      "label": "Asthma history and symptoms",
-      "fact_ids": [
-        "previous_similar_episodes",
+        "cough_night_waking",
         "occasional_wheezing"
       ]
     },
     {
-      "label": "Allergy history",
+      "label": "Allergy and past episodes",
       "fact_ids": [
-        "pollen_allergy"
+        "pollen_allergy",
+        "previous_similar_episodes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

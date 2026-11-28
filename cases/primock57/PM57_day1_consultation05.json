@@ -31,7 +31,8 @@
         "onset",
         "tummy",
         "symptoms"
-      ]
+      ],
+      "key_label": "Abdominal pain"
     },
     {
       "id": "tummy_pain_duration",
@@ -44,7 +45,8 @@
         "duration",
         "two days",
         "abdominal pain"
-      ]
+      ],
+      "key_label": "Duration: about two days"
     },
     {
       "id": "tummy_pain_location",
@@ -57,7 +59,8 @@
         "location",
         "belly button",
         "pain"
-      ]
+      ],
+      "key_label": "Location: below belly button"
     },
     {
       "id": "tummy_pain_character",
@@ -70,7 +73,8 @@
         "character",
         "burning",
         "pain"
-      ]
+      ],
+      "key_label": "Character: burning pain"
     },
     {
       "id": "tummy_pain_severity",
@@ -83,7 +87,8 @@
         "severity",
         "constant",
         "worsening"
-      ]
+      ],
+      "key_label": "Severity: constant, worsening"
     },
     {
       "id": "pink_urine",
@@ -96,7 +101,8 @@
         "urine",
         "pink",
         "symptoms"
-      ]
+      ],
+      "key_label": "Pink urine"
     },
     {
       "id": "nausea",
@@ -232,7 +238,7 @@
   },
   "key_points": [
     {
-      "label": "Suprapubic pain, burning, worsening",
+      "label": "Abdominal pain details",
       "fact_ids": [
         "tummy_pain_onset",
         "tummy_pain_duration",
@@ -242,10 +248,11 @@
       ]
     },
     {
-      "label": "Pink urine present",
+      "label": "Pink urine",
       "fact_ids": [
         "pink_urine"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

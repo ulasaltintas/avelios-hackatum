@@ -47,7 +47,8 @@
       "lay": "His asthma has been really bad over the past few days.",
       "source_quote": "my son Dave who's 5 years old, who comes to the clinic quite often, has uh, his asthma has been really bad over the past few days.",
       "importance": "key",
-      "key_reason": "Recent worsening of asthma symptoms is essential to establish the acute exacerbation and its timeline."
+      "key_reason": "Recent worsening of asthma symptoms is essential to establish the acute exacerbation and its timeline.",
+      "key_label": "Asthma worse for past few days"
     },
     {
       "id": "wheezing",
@@ -56,7 +57,8 @@
       "lay": "He's just having this wheezing that just doesn't go away.",
       "source_quote": "he's just having this wheezing that just doesn't go away, like, I can actually hear it, it's frightening.",
       "importance": "key",
-      "key_reason": "Wheezing is a cardinal symptom of asthma exacerbation and helps confirm the diagnosis."
+      "key_reason": "Wheezing is a cardinal symptom of asthma exacerbation and helps confirm the diagnosis.",
+      "key_label": "Persistent wheezing"
     },
     {
       "id": "difficulty_sleeping",
@@ -93,7 +95,8 @@
       "lay": "He said that he was having some difficulty breathing.",
       "source_quote": "he said that he was having some difficulty breathing.",
       "importance": "key",
-      "key_reason": "Shortness of breath is a key symptom indicating severity and respiratory compromise in asthma exacerbation."
+      "key_reason": "Shortness of breath is a key symptom indicating severity and respiratory compromise in asthma exacerbation.",
+      "key_label": "Shortness of breath"
     },
     {
       "id": "breathlessness_when_eating",
@@ -102,7 +105,8 @@
       "lay": "He gets a little bit breathless when he's eating.",
       "source_quote": "he just gets a little bit breathless when he's eating.",
       "importance": "key",
-      "key_reason": "Breathlessness during eating suggests significant respiratory distress and risk of impending respiratory failure."
+      "key_reason": "Breathlessness during eating suggests significant respiratory distress and risk of impending respiratory failure.",
+      "key_label": "Breathless when eating"
     },
     {
       "id": "breathlessness_when_crying",
@@ -283,19 +287,20 @@
   },
   "key_points": [
     {
-      "label": "Asthma symptom worsening",
+      "label": "Breathing symptoms and severity",
       "fact_ids": [
         "asthma_exacerbation_duration",
-        "inhaler_use_frequency"
-      ]
-    },
-    {
-      "label": "Breathing difficulties and wheeze",
-      "fact_ids": [
         "wheezing",
         "shortness_of_breath",
         "breathlessness_when_eating"
       ]
+    },
+    {
+      "label": "Increased inhaler use",
+      "fact_ids": [
+        "inhaler_use_frequency"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

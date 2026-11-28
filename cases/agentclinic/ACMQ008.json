@@ -30,7 +30,8 @@
         "heart murmur",
         "continuous",
         "examination"
-      ]
+      ],
+      "key_label": "Continuous heart murmur"
     },
     {
       "id": "bluish_macules",
@@ -43,7 +44,8 @@
         "bluish macules",
         "skin",
         "pressure"
-      ]
+      ],
+      "key_label": "Bluish macules: non-blanching"
     },
     {
       "id": "cloudy_lenses",
@@ -56,7 +58,8 @@
         "cloudy lenses",
         "eyes",
         "examination"
-      ]
+      ],
+      "key_label": "Cloudy lenses: both eyes"
     },
     {
       "id": "failed_auditory_screening",
@@ -69,7 +72,8 @@
         "auditory screening",
         "hearing test",
         "failure"
-      ]
+      ],
+      "key_label": "Failed auditory screening"
     },
     {
       "id": "no_prenatal_care",
@@ -187,18 +191,29 @@
   },
   "key_points": [
     {
-      "label": "Cardiac and skin findings",
+      "label": "Cardiac murmur",
       "fact_ids": [
-        "continuous_heart_murmur",
+        "continuous_heart_murmur"
+      ]
+    },
+    {
+      "label": "Skin findings: bluish macules",
+      "fact_ids": [
         "bluish_macules"
       ]
     },
     {
-      "label": "Eye and hearing abnormalities",
+      "label": "Eye findings: cloudy lenses",
       "fact_ids": [
-        "cloudy_lenses",
+        "cloudy_lenses"
+      ]
+    },
+    {
+      "label": "Hearing: failed screening",
+      "fact_ids": [
         "failed_auditory_screening"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

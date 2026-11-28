@@ -23,7 +23,8 @@
       "lay": "She's had this hoarse voice for the past two or three days.",
       "source_quote": "she's had this hoarse voice for the past like two or three days.",
       "importance": "key",
-      "key_reason": "Hoarseness is the cardinal symptom of laryngitis, and its duration helps distinguish acute from chronic causes."
+      "key_reason": "Hoarseness is the cardinal symptom of laryngitis, and its duration helps distinguish acute from chronic causes.",
+      "key_label": "Hoarse voice: past two or three days"
     },
     {
       "id": "hoarse_voice_worsening",
@@ -46,7 +47,8 @@
       "lay": "It was more of a dry cough.",
       "source_quote": "It was more of a dry cough.",
       "importance": "key",
-      "key_reason": "A barking or harsh cough is characteristic of laryngitis (especially croup in children) and helps differentiate it from other causes of hoarseness or cough."
+      "key_reason": "A barking or harsh cough is characteristic of laryngitis (especially croup in children) and helps differentiate it from other causes of hoarseness or cough.",
+      "key_label": "Cough: dry"
     },
     {
       "id": "cough_resolution",
@@ -125,7 +127,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "No, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is crucial to rule out airway compromise, which can be a life-threatening complication in pediatric laryngitis."
+      "key_reason": "Absence of shortness of breath is crucial to rule out airway compromise, which can be a life-threatening complication in pediatric laryngitis.",
+      "key_label": "Shortness of breath: absent"
     },
     {
       "id": "no_chest_pain",
@@ -315,7 +318,7 @@
       ]
     },
     {
-      "label": "Cough character",
+      "label": "Dry cough",
       "fact_ids": [
         "cough_character"
       ]
@@ -326,5 +329,6 @@
         "no_shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

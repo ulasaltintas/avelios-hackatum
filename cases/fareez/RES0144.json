@@ -55,7 +55,8 @@
       "lay": "It seems like he's really trying to breathe more.",
       "source_quote": "It seems like that like this really trying to breathe more.",
       "importance": "key",
-      "key_reason": "Difficulty in breathing is the cardinal presenting symptom of bronchiolitis and is essential to establish the diagnosis."
+      "key_reason": "Difficulty in breathing is the cardinal presenting symptom of bronchiolitis and is essential to establish the diagnosis.",
+      "key_label": "Breathing difficulty: really trying to breathe more"
     },
     {
       "id": "chest_movement_increased",
@@ -64,7 +65,8 @@
       "lay": "I see his chest moving a lot more.",
       "source_quote": "I see moving a lot more.",
       "importance": "key",
-      "key_reason": "Increased chest movement (signs of respiratory distress) helps distinguish bronchiolitis from less severe respiratory illnesses."
+      "key_reason": "Increased chest movement (signs of respiratory distress) helps distinguish bronchiolitis from less severe respiratory illnesses.",
+      "key_label": "Chest movement: increased"
     },
     {
       "id": "sleep_difficulty",
@@ -87,7 +89,8 @@
       "lay": "Today it's been really hard to get him to feed.",
       "source_quote": "Today it's been really hard to get him to feed.",
       "importance": "key",
-      "key_reason": "Feeding difficulty is a key feature in infants with bronchiolitis and helps assess severity and risk of dehydration."
+      "key_reason": "Feeding difficulty is a key feature in infants with bronchiolitis and helps assess severity and risk of dehydration.",
+      "key_label": "Feeding difficulty: hard to feed today"
     },
     {
       "id": "feeding_attempts",
@@ -180,7 +183,8 @@
       "lay": "He hasn't had much to eat and or drink over the past or today.",
       "source_quote": "He hasn't had much to eat and or drink over the past or today.",
       "importance": "key",
-      "key_reason": "Signs of dehydration are a red flag in infants with bronchiolitis and indicate the need for urgent intervention."
+      "key_reason": "Signs of dehydration are a red flag in infants with bronchiolitis and indicate the need for urgent intervention.",
+      "key_label": "Hydration: not much to eat or drink today"
     },
     {
       "id": "pregnancy_complications",
@@ -196,7 +200,8 @@
       "lay": "He was premature by two weeks, so I think he was born at 35 and four days.",
       "source_quote": "he was premature by two weeks, so I think he was born at 35 and four days.",
       "importance": "key",
-      "key_reason": "Prematurity is a major risk factor for severe bronchiolitis and influences management and prognosis."
+      "key_reason": "Prematurity is a major risk factor for severe bronchiolitis and influences management and prognosis.",
+      "key_label": "Prematurity: born at 35 weeks and 4 days"
     },
     {
       "id": "respiratory_issue_birth",
@@ -350,24 +355,25 @@
   },
   "key_points": [
     {
-      "label": "Breathing difficulty and increased chest movement",
+      "label": "Breathing difficulty and increased effort",
       "fact_ids": [
         "breathing_difficulty",
         "chest_movement_increased"
       ]
     },
     {
-      "label": "Feeding difficulty and possible dehydration",
+      "label": "Feeding and hydration problems",
       "fact_ids": [
         "feeding_difficulty",
         "hydration_status"
       ]
     },
     {
-      "label": "Premature birth history",
+      "label": "History of prematurity",
       "fact_ids": [
         "prematurity"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

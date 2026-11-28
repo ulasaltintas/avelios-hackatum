@@ -25,7 +25,8 @@
       "lay": "The cough started four days ago.",
       "source_quote": "I've had, a fever and a cough that started just like four days ago.",
       "importance": "key",
-      "key_reason": "The onset and duration of cough are essential to establish the timeline and acute nature of the illness, which is typical for a viral URI."
+      "key_reason": "The onset and duration of cough are essential to establish the timeline and acute nature of the illness, which is typical for a viral URI.",
+      "key_label": "Cough onset: four days ago"
     },
     {
       "id": "fever_onset",
@@ -34,7 +35,8 @@
       "lay": "I think, like, last night was when I checked, it was high, like over thirty eight.",
       "source_quote": "I think, like, last night was when I checked, it was high, like over thirty eight.",
       "importance": "key",
-      "key_reason": "Recent onset of fever helps confirm an acute infectious process, supporting a viral etiology."
+      "key_reason": "Recent onset of fever helps confirm an acute infectious process, supporting a viral etiology.",
+      "key_label": "Fever onset: last night"
     },
     {
       "id": "fever_high",
@@ -85,7 +87,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of breathing difficulties is crucial to rule out more serious conditions like pneumonia or asthma exacerbation."
+      "key_reason": "Absence of breathing difficulties is crucial to rule out more serious conditions like pneumonia or asthma exacerbation.",
+      "key_label": "No breathing difficulties"
     },
     {
       "id": "wheezing",
@@ -108,7 +111,8 @@
       "lay": "My nose has been a little bit runny.",
       "source_quote": "Yeah, my nose has been a little bit runny.",
       "importance": "key",
-      "key_reason": "Runny nose is a classic symptom of viral upper respiratory infections and helps distinguish from lower respiratory or non-infectious causes."
+      "key_reason": "Runny nose is a classic symptom of viral upper respiratory infections and helps distinguish from lower respiratory or non-infectious causes.",
+      "key_label": "Runny nose"
     },
     {
       "id": "runny_nose_onset",
@@ -208,7 +212,8 @@
       "lay": "She's been fatigued since coming back.",
       "source_quote": "She's been fatigued since coming back.",
       "importance": "key",
-      "key_reason": "Recent contact with a symptomatic person increases the likelihood of a contagious viral infection."
+      "key_reason": "Recent contact with a symptomatic person increases the likelihood of a contagious viral infection.",
+      "key_label": "Contact with sick person: girlfriend fatigued after trip"
     },
     {
       "id": "travel_history",
@@ -315,10 +320,11 @@
       ]
     },
     {
-      "label": "Contact with unwell person",
+      "label": "Contact with sick person",
       "fact_ids": [
         "contact_with_sick_person"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

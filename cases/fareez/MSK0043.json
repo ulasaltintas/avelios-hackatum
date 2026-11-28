@@ -23,7 +23,8 @@
       "lay": "It started within the last few hours.",
       "source_quote": "It started within the last few hours.",
       "importance": "key",
-      "key_reason": "Acute onset of joint pain is characteristic of septic arthritis and helps distinguish it from chronic arthropathies."
+      "key_reason": "Acute onset of joint pain is characteristic of septic arthritis and helps distinguish it from chronic arthropathies.",
+      "key_label": "Onset of knee pain: within last few hours"
     },
     {
       "id": "knee_swelling",
@@ -32,7 +33,8 @@
       "lay": "My knee's swollen.",
       "source_quote": "my knee's swollen.",
       "importance": "key",
-      "key_reason": "Joint swelling is a cardinal feature of septic arthritis and is necessary to establish the diagnosis."
+      "key_reason": "Joint swelling is a cardinal feature of septic arthritis and is necessary to establish the diagnosis.",
+      "key_label": "Left knee swelling"
     },
     {
       "id": "knee_pain_character",
@@ -76,7 +78,8 @@
       "lay": "It's really red.",
       "source_quote": "It is, yeah, it's really red.",
       "importance": "key",
-      "key_reason": "Redness over the joint is a key sign of inflammation and infection, supporting septic arthritis."
+      "key_reason": "Redness over the joint is a key sign of inflammation and infection, supporting septic arthritis.",
+      "key_label": "Left knee redness"
     },
     {
       "id": "knee_warmth",
@@ -85,7 +88,8 @@
       "lay": "And warm as well.",
       "source_quote": "And warm as well.",
       "importance": "key",
-      "key_reason": "Warmth of the joint is a classic finding in septic arthritis and helps differentiate it from non-inflammatory causes."
+      "key_reason": "Warmth of the joint is a classic finding in septic arthritis and helps differentiate it from non-inflammatory causes.",
+      "key_label": "Left knee warmth"
     },
     {
       "id": "feverish_symptoms",
@@ -101,7 +105,8 @@
       "lay": "It started within the last day.",
       "source_quote": "Uh, just like, today, it's kind of, yeah, it started within the last day.",
       "importance": "key",
-      "key_reason": "Fever is a systemic sign of infection and its acute onset is a red flag for septic arthritis."
+      "key_reason": "Fever is a systemic sign of infection and its acute onset is a red flag for septic arthritis.",
+      "key_label": "Onset of fever: within last day"
     },
     {
       "id": "no_other_joint_symptoms",
@@ -208,7 +213,8 @@
       "lay": "About two days ago was the last time.",
       "source_quote": "Uh, yeah I, about uh, about two days ago was the last time.",
       "importance": "key",
-      "key_reason": "Recent IV drug use is a major risk factor for septic arthritis due to the risk of hematogenous spread of bacteria."
+      "key_reason": "Recent IV drug use is a major risk factor for septic arthritis due to the risk of hematogenous spread of bacteria.",
+      "key_label": "Last IV drug use: 2 days ago"
     },
     {
       "id": "marijuana_use",
@@ -311,7 +317,7 @@
   },
   "key_points": [
     {
-      "label": "Knee symptoms: acute pain, swelling, redness, warmth",
+      "label": "Acute knee symptoms",
       "fact_ids": [
         "knee_pain_onset",
         "knee_swelling",
@@ -320,16 +326,17 @@
       ]
     },
     {
-      "label": "Fever: onset within last day",
+      "label": "Recent fever",
       "fact_ids": [
         "fever_onset"
       ]
     },
     {
-      "label": "IV drug use: last used two days ago",
+      "label": "Recent IV drug use",
       "fact_ids": [
         "recent_iv_drug_use"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

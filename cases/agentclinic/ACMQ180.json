@@ -30,7 +30,8 @@
         "confusion",
         "disorientation",
         "awareness"
-      ]
+      ],
+      "key_label": "Altered mental status: feeling really out of it"
     },
     {
       "id": "paranoia",
@@ -43,7 +44,8 @@
         "fear",
         "suspicion",
         "delusions"
-      ]
+      ],
+      "key_label": "Paranoia: thinks people are watching"
     },
     {
       "id": "attempted_assault",
@@ -56,7 +58,8 @@
         "aggression",
         "violence",
         "behavior"
-      ]
+      ],
+      "key_label": "Attempted assault: tried to hit someone"
     },
     {
       "id": "somnolence",
@@ -69,7 +72,8 @@
         "drowsiness",
         "sleepiness",
         "alertness"
-      ]
+      ],
+      "key_label": "Somnolence: wants to sleep all the time"
     },
     {
       "id": "non_responsive",
@@ -82,7 +86,8 @@
         "unresponsive",
         "awareness",
         "consciousness"
-      ]
+      ],
+      "key_label": "Non-responsive: can't respond to anyone right now"
     },
     {
       "id": "autonomic_dysregulation",
@@ -231,7 +236,7 @@
   },
   "key_points": [
     {
-      "label": "Mental status and consciousness changes",
+      "label": "Mental status changes",
       "fact_ids": [
         "altered_mental_status",
         "somnolence",
@@ -239,11 +244,12 @@
       ]
     },
     {
-      "label": "Behavioral and psychiatric symptoms",
+      "label": "Behavioral disturbances",
       "fact_ids": [
         "paranoia",
         "attempted_assault"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

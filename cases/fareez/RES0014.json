@@ -37,7 +37,8 @@
       "lay": "I feel it like a lot of the time.",
       "source_quote": "I feel it like a lot of the time.",
       "importance": "key",
-      "key_reason": "Asthma is characterized by recurrent episodes of breathlessness, so establishing the frequency is essential for diagnosis."
+      "key_reason": "Asthma is characterized by recurrent episodes of breathlessness, so establishing the frequency is essential for diagnosis.",
+      "key_label": "Breathlessness frequency: a lot of the time"
     },
     {
       "id": "breathlessness_triggers",
@@ -46,7 +47,8 @@
       "lay": "Especially outside when I'm in the cold or at night.",
       "source_quote": "especially outside when I'm in the cold or at at night.",
       "importance": "key",
-      "key_reason": "Identifying triggers (such as exercise, allergens, or cold air) is key for asthma, as it helps distinguish it from other causes of breathlessness like cardiac or infectious etiologies."
+      "key_reason": "Identifying triggers (such as exercise, allergens, or cold air) is key for asthma, as it helps distinguish it from other causes of breathlessness like cardiac or infectious etiologies.",
+      "key_label": "Breathlessness triggers: outside in cold or at night"
     },
     {
       "id": "breathlessness_duration_of_symptoms",
@@ -104,7 +106,8 @@
       "lay": "Yeah, I would say so.",
       "source_quote": "I would say so.",
       "importance": "key",
-      "key_reason": "Cough that is triggered by specific exposures (e.g., allergens, exercise) is typical of asthma and helps differentiate it from infectious or chronic coughs."
+      "key_reason": "Cough that is triggered by specific exposures (e.g., allergens, exercise) is typical of asthma and helps differentiate it from infectious or chronic coughs.",
+      "key_label": "Cough triggers: yes"
     },
     {
       "id": "no_hemoptysis",
@@ -281,7 +284,8 @@
       "lay": "I do remember my doctors saying I have hay fever before.",
       "source_quote": "I do remember my doctors saying I have hay fever before.",
       "importance": "key",
-      "key_reason": "A personal history of hay fever (atopy) is a strong risk factor for asthma and supports the diagnosis."
+      "key_reason": "A personal history of hay fever (atopy) is a strong risk factor for asthma and supports the diagnosis.",
+      "key_label": "Hay fever history: yes"
     },
     {
       "id": "no_recent_surgeries",
@@ -325,7 +329,8 @@
       "lay": "My sister, I think she they were saying she might have asthma.",
       "source_quote": "My sister, I think she they were saying she might have asthma.",
       "importance": "key",
-      "key_reason": "A family history of asthma increases the likelihood of asthma in this patient and is a decisive risk factor."
+      "key_reason": "A family history of asthma increases the likelihood of asthma in this patient and is a decisive risk factor.",
+      "key_label": "Sister has possible asthma"
     },
     {
       "id": "no_recent_contact_with_sick_people",
@@ -435,24 +440,25 @@
   },
   "key_points": [
     {
-      "label": "Breathlessness: frequency and triggers",
+      "label": "Breathlessness: frequent, triggered by cold/night",
       "fact_ids": [
         "breathlessness_frequency",
         "breathlessness_triggers"
       ]
     },
     {
-      "label": "Cough: triggers",
+      "label": "Cough: triggered by various factors",
       "fact_ids": [
         "cough_triggers"
       ]
     },
     {
-      "label": "Allergy and family history",
+      "label": "Allergy and family asthma history",
       "fact_ids": [
         "hay_fever_history",
         "sister_asthma"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

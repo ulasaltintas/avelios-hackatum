@@ -23,7 +23,8 @@
       "lay": "I've had worsening shortness of breath for the past couple of days.",
       "source_quote": "I've had, uh, worsening, uhm, shortness of breath, uhm, for the past couple of days.",
       "importance": "key",
-      "key_reason": "Acute worsening of shortness of breath is the cardinal symptom of heart failure exacerbation and must be established."
+      "key_reason": "Acute worsening of shortness of breath is the cardinal symptom of heart failure exacerbation and must be established.",
+      "key_label": "Shortness of breath: worsened over past couple of days"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -67,7 +68,8 @@
       "lay": "It's gotten worse over the past, one month.",
       "source_quote": "It's gotten worse over the past, one month.",
       "importance": "key",
-      "key_reason": "Worsening peripheral edema is a key feature of fluid overload in heart failure exacerbation."
+      "key_reason": "Worsening peripheral edema is a key feature of fluid overload in heart failure exacerbation.",
+      "key_label": "Swelling: worsened over past month"
     },
     {
       "id": "weight_change",
@@ -118,7 +120,8 @@
       "lay": "Not recently, I had that about two months ago, but that got better.",
       "source_quote": "Not recently, I had that about two months ago, but that got better.",
       "importance": "key",
-      "key_reason": "Absence of infectious symptoms helps distinguish heart failure exacerbation from respiratory infections as a cause of dyspnea."
+      "key_reason": "Absence of infectious symptoms helps distinguish heart failure exacerbation from respiratory infections as a cause of dyspnea.",
+      "key_label": "No recent infectious symptoms"
     },
     {
       "id": "urinary_incontinence",
@@ -141,7 +144,8 @@
       "lay": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure.",
       "source_quote": "Yeah, I have uh, heart, heart failure and uh, had two heart attacks and have high cholesterol, high blood pressure.",
       "importance": "key",
-      "key_reason": "A known history of heart failure is essential to support the diagnosis of an exacerbation."
+      "key_reason": "A known history of heart failure is essential to support the diagnosis of an exacerbation.",
+      "key_label": "History: heart failure, two heart attacks, high cholesterol, hypertension"
     },
     {
       "id": "overweight",
@@ -281,16 +285,17 @@
       ]
     },
     {
-      "label": "No recent infection symptoms",
+      "label": "No recent infection",
       "fact_ids": [
         "no_infectious_symptoms"
       ]
     },
     {
-      "label": "History of heart and vascular disease",
+      "label": "Cardiac history",
       "fact_ids": [
         "heart_failure_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

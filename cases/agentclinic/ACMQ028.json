@@ -31,7 +31,8 @@
         "duration",
         "chronic",
         "insidious onset"
-      ]
+      ],
+      "key_label": "Left shoulder pain: 2 months"
     },
     {
       "id": "pain_worsens_with_motion",
@@ -45,7 +46,8 @@
         "worsening",
         "motion",
         "activity"
-      ]
+      ],
+      "key_label": "Pain worsens with shoulder movement"
     },
     {
       "id": "pain_disrupts_sleep",
@@ -58,7 +60,8 @@
         "pain",
         "sleep",
         "disruption"
-      ]
+      ],
+      "key_label": "Pain disrupts sleep"
     },
     {
       "id": "difficulty_with_daily_activities",
@@ -72,7 +75,8 @@
         "difficulty",
         "brushing hair",
         "dressing"
-      ]
+      ],
+      "key_label": "Difficulty with brushing hair and dressing"
     },
     {
       "id": "no_neck_pain",
@@ -210,23 +214,14 @@
   },
   "key_points": [
     {
-      "label": "Chronic left shoulder pain",
+      "label": "Left shoulder pain and function",
       "fact_ids": [
-        "left_shoulder_pain_duration"
-      ]
-    },
-    {
-      "label": "Pain worse with movement and sleep",
-      "fact_ids": [
+        "left_shoulder_pain_duration",
         "pain_worsens_with_motion",
-        "pain_disrupts_sleep"
-      ]
-    },
-    {
-      "label": "Difficulty with daily activities",
-      "fact_ids": [
+        "pain_disrupts_sleep",
         "difficulty_with_daily_activities"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

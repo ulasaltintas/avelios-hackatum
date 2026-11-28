@@ -23,7 +23,8 @@
       "lay": "He had a fever that started two days ago.",
       "source_quote": "he had a fever that started two days ago",
       "importance": "key",
-      "key_reason": "Fever onset is a key presenting symptom of pneumonia and helps establish the timeline and acuity of illness."
+      "key_reason": "Fever onset is a key presenting symptom of pneumonia and helps establish the timeline and acuity of illness.",
+      "key_label": "Fever: started two days ago"
     },
     {
       "id": "cough_onset",
@@ -32,7 +33,8 @@
       "lay": "Since then he's had a cough that started as well.",
       "source_quote": "he's had a cough that started as well",
       "importance": "key",
-      "key_reason": "Cough onset is essential as it is a cardinal symptom of pneumonia and helps differentiate from other febrile illnesses."
+      "key_reason": "Cough onset is essential as it is a cardinal symptom of pneumonia and helps differentiate from other febrile illnesses.",
+      "key_label": "Cough: started after fever"
     },
     {
       "id": "shortness_of_breath_onset",
@@ -41,7 +43,8 @@
       "lay": "He's been short of breath.",
       "source_quote": "he's been short of breath",
       "importance": "key",
-      "key_reason": "Shortness of breath onset is crucial as it indicates lower respiratory tract involvement, supporting the diagnosis of pneumonia."
+      "key_reason": "Shortness of breath onset is crucial as it indicates lower respiratory tract involvement, supporting the diagnosis of pneumonia.",
+      "key_label": "Shortness of breath"
     },
     {
       "id": "fever_temperature",
@@ -239,7 +242,8 @@
       "lay": "He has a younger sister that goes to daycare and she was sick last week.",
       "source_quote": "he has a younger sister that goes to daycare and she was sick last week.",
       "importance": "key",
-      "key_reason": "Contact with a sick person is a decisive risk factor for community-acquired pneumonia, especially in young children."
+      "key_reason": "Contact with a sick person is a decisive risk factor for community-acquired pneumonia, especially in young children.",
+      "key_label": "Contact with sick sister from daycare"
     },
     {
       "id": "sister_fever",
@@ -328,18 +332,29 @@
   },
   "key_points": [
     {
-      "label": "Fever, cough, and breathlessness onset",
+      "label": "Fever onset two days ago",
       "fact_ids": [
-        "fever_onset",
-        "cough_onset",
+        "fever_onset"
+      ]
+    },
+    {
+      "label": "Cough started after fever",
+      "fact_ids": [
+        "cough_onset"
+      ]
+    },
+    {
+      "label": "Shortness of breath present",
+      "fact_ids": [
         "shortness_of_breath_onset"
       ]
     },
     {
-      "label": "Contact with sick person",
+      "label": "Contact with sick sister",
       "fact_ids": [
         "contact_with_sick_person"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

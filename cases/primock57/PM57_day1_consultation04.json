@@ -31,7 +31,8 @@
         "duration",
         "onset",
         "symptoms"
-      ]
+      ],
+      "key_label": "Sore throat: four days"
     },
     {
       "id": "sore_throat_character",
@@ -44,7 +45,8 @@
         "sore throat",
         "pain",
         "character"
-      ]
+      ],
+      "key_label": "Sore throat: painful initially"
     },
     {
       "id": "sore_throat_swallowing_pain",
@@ -57,7 +59,8 @@
         "pain",
         "swallowing",
         "difficulty"
-      ]
+      ],
+      "key_label": "Painful swallowing: one to two days"
     },
     {
       "id": "runny_nose",
@@ -70,7 +73,8 @@
         "runny nose",
         "congestion",
         "discharge"
-      ]
+      ],
+      "key_label": "Runny nose with congestion"
     },
     {
       "id": "cough_onset",
@@ -83,7 +87,8 @@
         "cough",
         "onset",
         "duration"
-      ]
+      ],
+      "key_label": "Cough onset: one day ago"
     },
     {
       "id": "cough_character",
@@ -96,7 +101,8 @@
         "cough",
         "dry",
         "constant"
-      ]
+      ],
+      "key_label": "Dry, constant cough"
     },
     {
       "id": "night_sweats",
@@ -109,7 +115,8 @@
         "night sweats",
         "duration",
         "symptoms"
-      ]
+      ],
+      "key_label": "Night sweats: four days"
     },
     {
       "id": "fever_initial",
@@ -249,23 +256,24 @@
       ]
     },
     {
-      "label": "Nasal congestion and runny nose",
+      "label": "Nasal congestion",
       "fact_ids": [
         "runny_nose"
       ]
     },
     {
-      "label": "Recent dry, constant cough",
+      "label": "Recent dry cough",
       "fact_ids": [
         "cough_onset",
         "cough_character"
       ]
     },
     {
-      "label": "Night sweats for four days",
+      "label": "Night sweats",
       "fact_ids": [
         "night_sweats"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

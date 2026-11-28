@@ -31,7 +31,8 @@
         "onset",
         "duration",
         "appearance"
-      ]
+      ],
+      "key_label": "Rash onset: 1 day ago"
     },
     {
       "id": "rash_character",
@@ -45,7 +46,8 @@
         "character",
         "erythematous",
         "base"
-      ]
+      ],
+      "key_label": "Rash character: erythematous base"
     },
     {
       "id": "rash_distribution",
@@ -59,7 +61,8 @@
         "distribution",
         "trunk",
         "extremities"
-      ]
+      ],
+      "key_label": "Rash distribution: trunk and extremities"
     },
     {
       "id": "rash_sparing",
@@ -73,7 +76,8 @@
         "sparing",
         "palms",
         "soles"
-      ]
+      ],
+      "key_label": "Rash sparing: palms and soles"
     },
     {
       "id": "no_other_abnormalities",
@@ -189,7 +193,7 @@
   },
   "key_points": [
     {
-      "label": "Rash features and distribution",
+      "label": "Rash onset and features",
       "fact_ids": [
         "rash_onset",
         "rash_character",
@@ -197,5 +201,6 @@
         "rash_sparing"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

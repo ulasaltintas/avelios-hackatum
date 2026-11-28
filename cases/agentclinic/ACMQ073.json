@@ -34,7 +34,8 @@
         "newborn",
         "discoloration",
         "onset"
-      ]
+      ],
+      "key_label": "Yellow discoloration started on face"
     },
     {
       "id": "yellow_discoloration_spread",
@@ -49,7 +50,8 @@
         "trunk",
         "newborn",
         "discoloration"
-      ]
+      ],
+      "key_label": "Yellow discoloration spread to trunk"
     },
     {
       "id": "scleral_icterus",
@@ -63,7 +65,8 @@
         "yellow eyes",
         "jaundice",
         "newborn"
-      ]
+      ],
+      "key_label": "Scleral icterus present"
     },
     {
       "id": "breastfeeding_frequency",
@@ -212,12 +215,18 @@
   },
   "key_points": [
     {
-      "label": "Neonatal jaundice onset and spread",
+      "label": "Jaundice onset and progression",
       "fact_ids": [
         "yellow_discoloration_onset",
-        "yellow_discoloration_spread",
+        "yellow_discoloration_spread"
+      ]
+    },
+    {
+      "label": "Scleral icterus present",
+      "fact_ids": [
         "scleral_icterus"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

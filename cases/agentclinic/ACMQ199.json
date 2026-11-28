@@ -34,7 +34,8 @@
         "productive cough",
         "duration",
         "symptom"
-      ]
+      ],
+      "key_label": "Productive cough: 12 hours"
     },
     {
       "id": "right_chest_pain",
@@ -47,7 +48,8 @@
         "chest pain",
         "right side",
         "inspiration"
-      ]
+      ],
+      "key_label": "Right-sided chest pain: worse on inspiration"
     },
     {
       "id": "hypotension_post_op",
@@ -162,16 +164,12 @@
   },
   "key_points": [
     {
-      "label": "Cough: productive, 12 hours duration",
+      "label": "Cough and chest pain",
       "fact_ids": [
-        "productive_cough_duration"
-      ]
-    },
-    {
-      "label": "Chest pain: right-sided, worse on inspiration",
-      "fact_ids": [
+        "productive_cough_duration",
         "right_chest_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

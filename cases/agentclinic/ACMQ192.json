@@ -30,7 +30,8 @@
         "confusion",
         "mental status",
         "cognition"
-      ]
+      ],
+      "key_label": "Altered mental status: confusion"
     },
     {
       "id": "inability_to_verbalize_symptoms",
@@ -43,7 +44,8 @@
         "verbalize",
         "communication",
         "symptoms"
-      ]
+      ],
+      "key_label": "Difficulty verbalizing symptoms"
     },
     {
       "id": "fever",
@@ -56,7 +58,8 @@
         "fever",
         "temperature",
         "infection"
-      ]
+      ],
+      "key_label": "Fever: 102°F"
     },
     {
       "id": "discomfort_right_upper_quadrant",
@@ -69,7 +72,8 @@
         "abdominal pain",
         "right upper quadrant",
         "palpation"
-      ]
+      ],
+      "key_label": "Right upper quadrant tenderness"
     },
     {
       "id": "chronic_illness_history",
@@ -174,16 +178,17 @@
       ]
     },
     {
-      "label": "Fever suggesting infection or inflammation",
+      "label": "Fever",
       "fact_ids": [
         "fever"
       ]
     },
     {
-      "label": "Right upper quadrant abdominal tenderness",
+      "label": "Right upper quadrant tenderness",
       "fact_ids": [
         "discomfort_right_upper_quadrant"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

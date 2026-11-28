@@ -26,7 +26,8 @@
       "lay": "I also had a fever for the last two days as well.",
       "source_quote": "I also had a fever for the last two days as well.",
       "importance": "key",
-      "key_reason": "Fever of acute onset is a cardinal symptom of group A strep pharyngitis and helps define the illness timeline."
+      "key_reason": "Fever of acute onset is a cardinal symptom of group A strep pharyngitis and helps define the illness timeline.",
+      "key_label": "Fever: for two days"
     },
     {
       "id": "pain_with_solids",
@@ -49,7 +50,8 @@
       "lay": "Yeah, I've noticed some redness.",
       "source_quote": "Yeah, I've noticed some redness.",
       "importance": "key",
-      "key_reason": "Redness in the throat is a key localizing symptom of pharyngitis and supports the diagnosis."
+      "key_reason": "Redness in the throat is a key localizing symptom of pharyngitis and supports the diagnosis.",
+      "key_label": "Throat redness"
     },
     {
       "id": "throat_swelling",
@@ -58,7 +60,8 @@
       "lay": "Yeah, it definitely looks angry.",
       "source_quote": "Yeah, it definitely looks angry.",
       "importance": "key",
-      "key_reason": "Swelling in the throat is a typical finding in streptococcal pharyngitis and helps confirm the site of infection."
+      "key_reason": "Swelling in the throat is a typical finding in streptococcal pharyngitis and helps confirm the site of infection.",
+      "key_label": "Throat swelling"
     },
     {
       "id": "neck_swelling",
@@ -67,7 +70,8 @@
       "lay": "I feel kind of like some swelling and lumps.",
       "source_quote": "I feel kind of like some swelling and lumps.",
       "importance": "key",
-      "key_reason": "Neck swelling (likely lymphadenopathy) is a classic feature of group A strep pharyngitis and distinguishes it from viral causes."
+      "key_reason": "Neck swelling (likely lymphadenopathy) is a classic feature of group A strep pharyngitis and distinguishes it from viral causes.",
+      "key_label": "Neck swelling and lumps"
     },
     {
       "id": "fever_with_chills",
@@ -125,7 +129,8 @@
       "lay": "I'm not really having any cough or runny nose, it's just a sore throat.",
       "source_quote": "I'm not really having any cough or runny nose, it's just a sore throat.",
       "importance": "key",
-      "key_reason": "Absence of runny nose helps distinguish group A strep pharyngitis from viral upper respiratory infections, which commonly present with rhinorrhea."
+      "key_reason": "Absence of runny nose helps distinguish group A strep pharyngitis from viral upper respiratory infections, which commonly present with rhinorrhea.",
+      "key_label": "No runny nose"
     },
     {
       "id": "runny_nose_duration",
@@ -141,7 +146,8 @@
       "lay": "No, no cough right now.",
       "source_quote": "No, no cough right now.",
       "importance": "key",
-      "key_reason": "Absence of cough is a key discriminating feature, as cough is uncommon in group A strep pharyngitis but common in viral pharyngitis."
+      "key_reason": "Absence of cough is a key discriminating feature, as cough is uncommon in group A strep pharyngitis but common in viral pharyngitis.",
+      "key_label": "No cough"
     },
     {
       "id": "no_changes_smell_taste",
@@ -392,24 +398,20 @@
       ]
     },
     {
-      "label": "Throat redness and swelling",
+      "label": "Throat and neck findings",
       "fact_ids": [
         "throat_redness",
-        "throat_swelling"
-      ]
-    },
-    {
-      "label": "Neck swelling and lumps",
-      "fact_ids": [
+        "throat_swelling",
         "neck_swelling"
       ]
     },
     {
-      "label": "No runny nose or cough",
+      "label": "No respiratory symptoms",
       "fact_ids": [
         "no_runny_nose_current",
         "no_cough_current"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

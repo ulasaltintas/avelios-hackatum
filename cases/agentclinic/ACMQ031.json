@@ -34,7 +34,8 @@
         "onset",
         "newborn",
         "respiratory rate"
-      ]
+      ],
+      "key_label": "Respiratory distress since birth"
     },
     {
       "id": "retractions",
@@ -48,7 +49,8 @@
         "chest",
         "breathing",
         "distress"
-      ]
+      ],
+      "key_label": "Intercostal and subcostal retractions"
     },
     {
       "id": "peripheral_cyanosis",
@@ -62,7 +64,8 @@
         "blue",
         "oxygenation",
         "newborn"
-      ]
+      ],
+      "key_label": "Peripheral cyanosis: hands and feet blue"
     },
     {
       "id": "premature_birth",
@@ -169,22 +172,18 @@
   },
   "key_points": [
     {
-      "label": "Respiratory distress after birth",
+      "label": "Respiratory distress since birth",
       "fact_ids": [
         "respiratory_distress_onset"
       ]
     },
     {
-      "label": "Retractions observed",
+      "label": "Retractions and peripheral cyanosis",
       "fact_ids": [
-        "retractions"
-      ]
-    },
-    {
-      "label": "Peripheral cyanosis present",
-      "fact_ids": [
+        "retractions",
         "peripheral_cyanosis"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -31,7 +31,8 @@
         "duration",
         "progressive",
         "left leg"
-      ]
+      ],
+      "key_label": "Left leg pain: progressive, 2 months"
     },
     {
       "id": "sleep_interference",
@@ -44,7 +45,8 @@
         "sleep",
         "interference",
         "pain"
-      ]
+      ],
+      "key_label": "Pain interfering with sleep"
     },
     {
       "id": "growing_pains_treatment",
@@ -236,11 +238,17 @@
   },
   "key_points": [
     {
-      "label": "Left leg pain and sleep impact",
+      "label": "Left leg pain, progressive, 2 months",
       "fact_ids": [
-        "left_leg_pain_duration",
+        "left_leg_pain_duration"
+      ]
+    },
+    {
+      "label": "Pain interfering with sleep",
+      "fact_ids": [
         "sleep_interference"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

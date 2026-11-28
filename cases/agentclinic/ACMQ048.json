@@ -34,7 +34,8 @@
         "joint pain",
         "osteoarthritis",
         "activity"
-      ]
+      ],
+      "key_label": "Left great toe pain"
     },
     {
       "id": "pain_worsens_with_activity",
@@ -49,7 +50,8 @@
         "osteoarthritis",
         "joint pain",
         "movement"
-      ]
+      ],
+      "key_label": "Pain worsens with activity"
     },
     {
       "id": "pain_improves_with_rest",
@@ -64,7 +66,8 @@
         "osteoarthritis",
         "joint pain",
         "relief"
-      ]
+      ],
+      "key_label": "Pain improves with rest"
     },
     {
       "id": "symptoms_progressively_worse",
@@ -79,7 +82,8 @@
         "osteoarthritis",
         "joint pain",
         "years"
-      ]
+      ],
+      "key_label": "Symptoms progressively worse over several years"
     },
     {
       "id": "obesity",
@@ -249,17 +253,18 @@
       ]
     },
     {
-      "label": "Pain worsens with activity, improves with rest",
+      "label": "Pain worse with activity, better with rest",
       "fact_ids": [
         "pain_worsens_with_activity",
         "pain_improves_with_rest"
       ]
     },
     {
-      "label": "Symptoms progressively worsening",
+      "label": "Symptoms worsening over years",
       "fact_ids": [
         "symptoms_progressively_worse"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

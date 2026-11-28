@@ -23,7 +23,8 @@
       "lay": "He's had a fever for the last two days.",
       "source_quote": "These symptoms have been going on now for the last two days.",
       "importance": "key",
-      "key_reason": "Fever for two days is a key presenting symptom and helps define the acute nature of the illness."
+      "key_reason": "Fever for two days is a key presenting symptom and helps define the acute nature of the illness.",
+      "key_label": "Fever: two days"
     },
     {
       "id": "cough_duration",
@@ -32,7 +33,8 @@
       "lay": "The cough started two days ago.",
       "source_quote": "I think the cough and runny nose started 1st.",
       "importance": "key",
-      "key_reason": "Cough for two days is a main complaint and helps establish the timeline and acute onset typical of viral infections."
+      "key_reason": "Cough for two days is a main complaint and helps establish the timeline and acute onset typical of viral infections.",
+      "key_label": "Cough: two days"
     },
     {
       "id": "runny_nose_duration",
@@ -41,7 +43,8 @@
       "lay": "The runny nose started two days ago.",
       "source_quote": "I think the cough and runny nose started 1st.",
       "importance": "key",
-      "key_reason": "Runny nose for two days is a main complaint and supports an upper respiratory viral etiology."
+      "key_reason": "Runny nose for two days is a main complaint and supports an upper respiratory viral etiology.",
+      "key_label": "Runny nose: two days"
     },
     {
       "id": "fever_onset",
@@ -71,7 +74,8 @@
       "lay": "His breathing has been good.",
       "source_quote": "No, his breathing has been been good.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is crucial to rule out more serious lower respiratory tract involvement or respiratory distress."
+      "key_reason": "Absence of shortness of breath is crucial to rule out more serious lower respiratory tract involvement or respiratory distress.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "no_wheezing",
@@ -94,7 +98,8 @@
       "lay": "I measured it, it was 38 point 8.",
       "source_quote": "I did. Yeah it was 38 point, ah point 8.",
       "importance": "key",
-      "key_reason": "Measured fever of 38.8°C confirms the presence of fever and helps assess severity."
+      "key_reason": "Measured fever of 38.8°C confirms the presence of fever and helps assess severity.",
+      "key_label": "Fever measured at 38.8°C"
     },
     {
       "id": "clear_runny_nose",
@@ -352,14 +357,14 @@
   },
   "key_points": [
     {
-      "label": "Fever details",
+      "label": "Fever for two days, 38.8°C",
       "fact_ids": [
         "fever_duration",
         "fever_measurement"
       ]
     },
     {
-      "label": "Cough and runny nose duration",
+      "label": "Cough and runny nose for two days",
       "fact_ids": [
         "cough_duration",
         "runny_nose_duration"
@@ -371,5 +376,6 @@
         "no_shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

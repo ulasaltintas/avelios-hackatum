@@ -32,7 +32,8 @@
         "onset",
         "scalp",
         "forehead"
-      ]
+      ],
+      "key_label": "Rash onset: several weeks"
     },
     {
       "id": "rash_character",
@@ -46,7 +47,8 @@
         "character",
         "erythematous",
         "scaly"
-      ]
+      ],
+      "key_label": "Rash: erythematous patches, greasy yellow scales"
     },
     {
       "id": "rash_worse_cold_weather",
@@ -59,7 +61,8 @@
         "rash",
         "triggers",
         "cold weather"
-      ]
+      ],
+      "key_label": "Rash worse in cold weather"
     },
     {
       "id": "father_psoriasis",
@@ -195,7 +198,7 @@
   },
   "key_points": [
     {
-      "label": "Rash duration and features",
+      "label": "Rash onset and appearance",
       "fact_ids": [
         "rash_onset",
         "rash_character"
@@ -207,5 +210,6 @@
         "rash_worse_cold_weather"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

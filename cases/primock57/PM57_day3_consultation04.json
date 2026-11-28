@@ -32,7 +32,8 @@
         "tightness",
         "chest",
         "onset"
-      ]
+      ],
+      "key_label": "Chest tightness onset: 2-3 days ago with running"
     },
     {
       "id": "shortness_of_breath",
@@ -45,7 +46,8 @@
         "shortness of breath",
         "walking",
         "briskly"
-      ]
+      ],
+      "key_label": "Shortness of breath with brisk walking"
     },
     {
       "id": "wheezing",
@@ -58,7 +60,8 @@
         "wheezing",
         "coughing",
         "symptoms"
-      ]
+      ],
+      "key_label": "Wheezing: mild"
     },
     {
       "id": "coughing",
@@ -123,7 +126,8 @@
         "medication",
         "inhaler",
         "asthma"
-      ]
+      ],
+      "key_label": "Salbutamol as needed, Clenil twice daily"
     },
     {
       "id": "no_allergies",
@@ -213,7 +217,7 @@
   },
   "key_points": [
     {
-      "label": "Breathing symptoms: tightness, SOB, wheezing",
+      "label": "Breathing symptoms and triggers",
       "fact_ids": [
         "tightness_onset",
         "shortness_of_breath",
@@ -221,10 +225,11 @@
       ]
     },
     {
-      "label": "Asthma medications: Salbutamol, Clenil",
+      "label": "Asthma medication regimen",
       "fact_ids": [
         "medication_use"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

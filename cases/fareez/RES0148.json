@@ -25,7 +25,8 @@
       "lay": "I've had a cough for the past three days.",
       "source_quote": "I've had um I've had a cough for the past um three days",
       "importance": "key",
-      "key_reason": "New cough onset is the primary presenting symptom and essential for defining the main complaint in an upper respiratory infection."
+      "key_reason": "New cough onset is the primary presenting symptom and essential for defining the main complaint in an upper respiratory infection.",
+      "key_label": "Cough onset: past three days"
     },
     {
       "id": "fever_onset",
@@ -34,7 +35,8 @@
       "lay": "I also developed a fever.",
       "source_quote": "I also developed a fever, um I think, so I checked it yesterday night, it was um 38.",
       "importance": "key",
-      "key_reason": "Fever onset is a key feature of many respiratory infections and helps define the acuity and infectious nature of the illness."
+      "key_reason": "Fever onset is a key feature of many respiratory infections and helps define the acuity and infectious nature of the illness.",
+      "key_label": "Fever onset: after cough"
     },
     {
       "id": "fever_duration",
@@ -64,7 +66,8 @@
       "lay": "It's a new cough.",
       "source_quote": "It's a new cough.",
       "importance": "key",
-      "key_reason": "Dry cough helps distinguish upper respiratory infection from lower respiratory or productive infections like pneumonia or bronchitis."
+      "key_reason": "Dry cough helps distinguish upper respiratory infection from lower respiratory or productive infections like pneumonia or bronchitis.",
+      "key_label": "Dry cough"
     },
     {
       "id": "sputum",
@@ -87,7 +90,8 @@
       "lay": "I haven't had any shortness of breath.",
       "source_quote": "Uhm no, I haven't.",
       "importance": "key",
-      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement or complications."
+      "key_reason": "Absence of shortness of breath is important to rule out more serious lower respiratory tract involvement or complications.",
+      "key_label": "No shortness of breath"
     },
     {
       "id": "wheezing",
@@ -352,14 +356,14 @@
   },
   "key_points": [
     {
-      "label": "Cough: new, dry",
+      "label": "Cough: dry, started 3 days ago",
       "fact_ids": [
         "cough_onset",
         "cough_character"
       ]
     },
     {
-      "label": "Fever: recent onset",
+      "label": "Fever: began after cough",
       "fact_ids": [
         "fever_onset"
       ]
@@ -370,5 +374,6 @@
         "shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -34,7 +34,8 @@
         "loss of consciousness",
         "baseball",
         "pitching"
-      ]
+      ],
+      "key_label": "Loss of consciousness during physical activity"
     },
     {
       "id": "recovery_after_cpr",
@@ -47,7 +48,8 @@
         "CPR",
         "recovery",
         "consciousness"
-      ]
+      ],
+      "key_label": "Regained consciousness after CPR"
     },
     {
       "id": "no_history_of_injury",
@@ -173,11 +175,12 @@
   },
   "key_points": [
     {
-      "label": "Collapse and resuscitation",
+      "label": "Collapse and recovery after CPR",
       "fact_ids": [
         "loss_of_consciousness",
         "recovery_after_cpr"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

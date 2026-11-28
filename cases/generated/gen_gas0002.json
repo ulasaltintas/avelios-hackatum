@@ -19,7 +19,8 @@
         "abdominal pain",
         "upper right",
         "severe pain"
-      ]
+      ],
+      "key_label": "Upper right abdominal pain"
     },
     {
       "id": "pain_duration",
@@ -31,7 +32,8 @@
         "pain duration",
         "worsening pain",
         "few days"
-      ]
+      ],
+      "key_label": "Pain duration: a few days, worse today"
     },
     {
       "id": "pain_character",
@@ -43,7 +45,8 @@
         "sharp pain",
         "pain quality",
         "pain description"
-      ]
+      ],
+      "key_label": "Sharp pain"
     },
     {
       "id": "nausea",
@@ -55,7 +58,8 @@
         "nausea",
         "vomiting",
         "associated symptoms"
-      ]
+      ],
+      "key_label": "Nausea without vomiting"
     },
     {
       "id": "pain_onset",
@@ -135,7 +139,7 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Right upper abdominal pain",
+      "label": "Right upper abdominal pain, sharp, worsening",
       "fact_ids": [
         "abdominal_pain",
         "pain_duration",
@@ -148,5 +152,6 @@
         "nausea"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

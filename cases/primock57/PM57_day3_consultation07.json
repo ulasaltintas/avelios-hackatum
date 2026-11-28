@@ -31,7 +31,8 @@
         "rash",
         "sore",
         "red"
-      ]
+      ],
+      "key_label": "Onset: past few days"
     },
     {
       "id": "rash_location",
@@ -45,7 +46,8 @@
         "chest",
         "arms",
         "elbows"
-      ]
+      ],
+      "key_label": "Rash: chest, hands, arms, inside elbows"
     },
     {
       "id": "itchiness",
@@ -59,7 +61,8 @@
         "dry",
         "rash",
         "skin"
-      ]
+      ],
+      "key_label": "Itchy rash"
     },
     {
       "id": "eczema_history",
@@ -72,7 +75,8 @@
         "eczema",
         "history",
         "skin condition"
-      ]
+      ],
+      "key_label": "History of eczema"
     },
     {
       "id": "worsening_symptoms",
@@ -86,7 +90,8 @@
         "symptoms",
         "eczema",
         "rash"
-      ]
+      ],
+      "key_label": "Worsening symptoms: past few days"
     },
     {
       "id": "no_allergies",
@@ -230,24 +235,25 @@
   },
   "key_points": [
     {
-      "label": "Rash onset, location, and worsening",
+      "label": "Rash onset and worsening",
       "fact_ids": [
         "skin_problem_onset",
-        "rash_location",
         "worsening_symptoms"
       ]
     },
     {
-      "label": "Itchy rash",
+      "label": "Rash location and itchiness",
       "fact_ids": [
+        "rash_location",
         "itchiness"
       ]
     },
     {
-      "label": "History of eczema",
+      "label": "Previous eczema history",
       "fact_ids": [
         "eczema_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

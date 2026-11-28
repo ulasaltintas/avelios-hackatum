@@ -51,7 +51,8 @@
       "lay": "The diarrhea started just two days ago.",
       "source_quote": "The diarrhea started just two days ago.",
       "importance": "key",
-      "key_reason": "Acute onset of diarrhea is a defining feature of viral gastroenteritis and helps distinguish it from chronic causes."
+      "key_reason": "Acute onset of diarrhea is a defining feature of viral gastroenteritis and helps distinguish it from chronic causes.",
+      "key_label": "Onset: diarrhea started 2 days ago"
     },
     {
       "id": "diarrhea_frequency",
@@ -60,7 +61,8 @@
       "lay": "I'm having to go like almost 8 to 10 times in the last two days.",
       "source_quote": "I'm having to go like almost 8 to 10 times in the last two days.",
       "importance": "key",
-      "key_reason": "High frequency of diarrhea (8-10 times in 2 days) is characteristic of acute gastroenteritis and important for assessing severity and risk of dehydration."
+      "key_reason": "High frequency of diarrhea (8-10 times in 2 days) is characteristic of acute gastroenteritis and important for assessing severity and risk of dehydration.",
+      "key_label": "Frequency: 8-10 episodes in 2 days"
     },
     {
       "id": "diarrhea_character",
@@ -69,7 +71,8 @@
       "lay": "Yeah, it's mostly watery.",
       "source_quote": "Yeah, it's mostly watery.",
       "importance": "key",
-      "key_reason": "Watery stool is typical of viral gastroenteritis and helps distinguish it from bacterial or inflammatory causes, which often present with bloody or mucoid stools."
+      "key_reason": "Watery stool is typical of viral gastroenteritis and helps distinguish it from bacterial or inflammatory causes, which often present with bloody or mucoid stools.",
+      "key_label": "Stool character: mostly watery"
     },
     {
       "id": "diarrhea_blood",
@@ -78,7 +81,8 @@
       "lay": "No blood.",
       "source_quote": "No blood.",
       "importance": "key",
-      "key_reason": "Absence of blood in stool helps rule out invasive bacterial or inflammatory causes, supporting a viral etiology."
+      "key_reason": "Absence of blood in stool helps rule out invasive bacterial or inflammatory causes, supporting a viral etiology.",
+      "key_label": "Blood in stool: none"
     },
     {
       "id": "headache_onset",
@@ -308,5 +312,6 @@
         "diarrhea_blood"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

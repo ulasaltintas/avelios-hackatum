@@ -50,7 +50,8 @@
       "lay": "It's mostly the movements at my wrist, if I'm bending my wrist down, I can feel it, or if I'm having to pick things up or hold heavy objects at work.",
       "source_quote": "Um, so like, really it's mostly the movements at my wrist, if I'm bending my wrist down, uh I can I can feel it, or um if I'm having to pick things up or hold heavy objects at work.",
       "importance": "key",
-      "key_reason": "Pain that worsens with wrist movements and lifting is characteristic of lateral epicondylitis and helps differentiate it from other causes of elbow pain."
+      "key_reason": "Pain that worsens with wrist movements and lifting is characteristic of lateral epicondylitis and helps differentiate it from other causes of elbow pain.",
+      "key_label": "Pain triggers: wrist movement, lifting heavy objects"
     },
     {
       "id": "elbow_pain_relief",
@@ -66,7 +67,8 @@
       "lay": "I kinda just feel it right over that one spot.",
       "source_quote": "Uh no, I kinda just feel it right over that that one spot.",
       "importance": "key",
-      "key_reason": "Pain localized to the lateral aspect of the elbow is the hallmark of lateral epicondylitis and distinguishes it from other elbow pathologies."
+      "key_reason": "Pain localized to the lateral aspect of the elbow is the hallmark of lateral epicondylitis and distinguishes it from other elbow pathologies.",
+      "key_label": "Pain location: lateral right elbow"
     },
     {
       "id": "elbow_pain_radiation",
@@ -110,7 +112,8 @@
       "lay": "I have full range of motion of both the elbow and hand.",
       "source_quote": "I am, yeah, I I have full range of motion of both the elbow and uh hand.",
       "importance": "key",
-      "key_reason": "Full range of motion suggests a non-articular process and helps rule out joint effusion or intra-articular pathology."
+      "key_reason": "Full range of motion suggests a non-articular process and helps rule out joint effusion or intra-articular pathology.",
+      "key_label": "Full range of motion: right arm and hand"
     },
     {
       "id": "elbow_pain_impact_on_work",
@@ -244,17 +247,18 @@
   },
   "key_points": [
     {
-      "label": "Elbow pain: lateral, worse with movement/lifting",
+      "label": "Elbow pain: lateral, triggered by movement/lifting",
       "fact_ids": [
         "elbow_pain_triggers",
         "elbow_pain_location"
       ]
     },
     {
-      "label": "Full range of motion in arm/hand",
+      "label": "Full right arm/hand motion preserved",
       "fact_ids": [
         "elbow_full_range_motion"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

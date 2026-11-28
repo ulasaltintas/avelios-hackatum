@@ -31,7 +31,8 @@
         "duration",
         "tiredness",
         "energy levels"
-      ]
+      ],
+      "key_label": "Extreme fatigue: 2 days"
     },
     {
       "id": "yellowing_of_skin",
@@ -45,7 +46,8 @@
         "skin color",
         "yellowing",
         "symptoms"
-      ]
+      ],
+      "key_label": "Yellowing of skin"
     },
     {
       "id": "no_fever",
@@ -205,16 +207,12 @@
   },
   "key_points": [
     {
-      "label": "Fatigue for 2 days",
+      "label": "Fatigue and jaundice",
       "fact_ids": [
-        "extreme_fatigue_duration"
-      ]
-    },
-    {
-      "label": "Yellowing of skin",
-      "fact_ids": [
+        "extreme_fatigue_duration",
         "yellowing_of_skin"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

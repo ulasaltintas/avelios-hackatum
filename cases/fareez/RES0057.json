@@ -25,7 +25,8 @@
       "lay": "The cough started about 3 days ago.",
       "source_quote": "Oh, so the cough started about 3 days ago.",
       "importance": "key",
-      "key_reason": "The acute onset of cough is the primary presenting symptom and is essential for characterizing the illness as a possible viral respiratory infection."
+      "key_reason": "The acute onset of cough is the primary presenting symptom and is essential for characterizing the illness as a possible viral respiratory infection.",
+      "key_label": "Cough onset: 3 days ago"
     },
     {
       "id": "shortness_of_breath_onset",
@@ -34,7 +35,8 @@
       "lay": "The shortness of breath has come on since then.",
       "source_quote": "Yeah, the shortness of breath has come on since then.",
       "importance": "key",
-      "key_reason": "Shortness of breath starting at the same time as the cough helps define the extent and severity of the respiratory involvement."
+      "key_reason": "Shortness of breath starting at the same time as the cough helps define the extent and severity of the respiratory involvement.",
+      "key_label": "Shortness of breath onset: 3 days ago"
     },
     {
       "id": "shortness_of_breath_exacerbation_cough",
@@ -127,7 +129,8 @@
       "lay": "Both the cough and the shortness of breath has been getting worse over these last few days.",
       "source_quote": "Yes, I would say, but both the cough and the shortness of breath has been getting worse over these last few days.",
       "importance": "key",
-      "key_reason": "Worsening symptoms over several days may indicate progression or complications, which is important to identify in any respiratory illness."
+      "key_reason": "Worsening symptoms over several days may indicate progression or complications, which is important to identify in any respiratory illness.",
+      "key_label": "Cough and shortness of breath worsening"
     },
     {
       "id": "feverish",
@@ -150,7 +153,8 @@
       "lay": "My nose is a little bit congested, but not really running.",
       "source_quote": "I don't know maybe my nose is a little bit congested, but not really running.",
       "importance": "key",
-      "key_reason": "Nasal congestion is a classic symptom of viral upper respiratory infections and helps distinguish it from lower respiratory or non-infectious causes."
+      "key_reason": "Nasal congestion is a classic symptom of viral upper respiratory infections and helps distinguish it from lower respiratory or non-infectious causes.",
+      "key_label": "Nasal congestion"
     },
     {
       "id": "no_change_smell",
@@ -194,7 +198,8 @@
       "lay": "Yeah, I have asthma.",
       "source_quote": "Yeah, I have asthma.",
       "importance": "key",
-      "key_reason": "A history of asthma is a key risk factor for complications or atypical presentations of respiratory infections in young adults."
+      "key_reason": "A history of asthma is a key risk factor for complications or atypical presentations of respiratory infections in young adults.",
+      "key_label": "History of asthma"
     },
     {
       "id": "gerd",
@@ -345,7 +350,7 @@
   },
   "key_points": [
     {
-      "label": "Cough and breathlessness onset and worsening",
+      "label": "Cough and breathlessness: onset and worsening",
       "fact_ids": [
         "cough_onset",
         "shortness_of_breath_onset",
@@ -364,5 +369,6 @@
         "asthma"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

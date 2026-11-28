@@ -31,7 +31,8 @@
       "lay": "I've had this cough for the past week or so.",
       "source_quote": "I've had this cough um and some shortness of breath.",
       "importance": "key",
-      "key_reason": "A cough of one week duration is a cardinal symptom of pneumonia and helps establish the timeline of illness."
+      "key_reason": "A cough of one week duration is a cardinal symptom of pneumonia and helps establish the timeline of illness.",
+      "key_label": "Cough duration: about one week"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -61,7 +62,8 @@
       "lay": "It was a dry cough at first, but now I'm seeing some phlegm and it looks kind of yellow.",
       "source_quote": "Um it was it was a dry cough at first, but now I'm seeing some phlegm um and it looks kind of yellow.",
       "importance": "key",
-      "key_reason": "A cough that has become productive with yellow phlegm suggests a bacterial lower respiratory tract infection, distinguishing pneumonia from viral or non-infective causes."
+      "key_reason": "A cough that has become productive with yellow phlegm suggests a bacterial lower respiratory tract infection, distinguishing pneumonia from viral or non-infective causes.",
+      "key_label": "Cough: now productive with yellow phlegm"
     },
     {
       "id": "cough_severity",
@@ -77,7 +79,8 @@
       "lay": "I checked my temperature and it was like 38.5 this morning.",
       "source_quote": "Um I did I it was like 38.5 this morning.",
       "importance": "key",
-      "key_reason": "A measured fever of 38.5°C is a key feature of pneumonia, supporting the diagnosis of an acute infectious process."
+      "key_reason": "A measured fever of 38.5°C is a key feature of pneumonia, supporting the diagnosis of an acute infectious process.",
+      "key_label": "Fever: 38.5°C measured"
     },
     {
       "id": "confusion_onset",
@@ -86,7 +89,8 @@
       "lay": "That started about yesterday morning.",
       "source_quote": "That started about um, I think like yesterday morning.",
       "importance": "key",
-      "key_reason": "New-onset confusion is a red flag in pneumonia, indicating possible severe infection or sepsis, especially in older adults."
+      "key_reason": "New-onset confusion is a red flag in pneumonia, indicating possible severe infection or sepsis, especially in older adults.",
+      "key_label": "Confusion onset: about one day ago"
     },
     {
       "id": "confusion_character",
@@ -165,7 +169,8 @@
       "lay": "I have diabetes, for which I am on insulin.",
       "source_quote": "I have diabetes, for which I am on insulin.",
       "importance": "key",
-      "key_reason": "Diabetes is a significant risk factor for pneumonia and its complications, making it essential to identify in the history."
+      "key_reason": "Diabetes is a significant risk factor for pneumonia and its complications, making it essential to identify in the history.",
+      "key_label": "Diabetes: on insulin"
     },
     {
       "id": "hypothyroid",
@@ -310,16 +315,21 @@
   },
   "key_points": [
     {
-      "label": "Cough history and character",
+      "label": "Cough and sputum",
       "fact_ids": [
         "cough_duration",
         "cough_character"
       ]
     },
     {
-      "label": "Fever and confusion",
+      "label": "Fever",
       "fact_ids": [
-        "fever_measurement",
+        "fever_measurement"
+      ]
+    },
+    {
+      "label": "Confusion onset",
+      "fact_ids": [
         "confusion_onset"
       ]
     },
@@ -329,5 +339,6 @@
         "diabetes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

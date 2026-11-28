@@ -37,7 +37,8 @@
       "lay": "Today I also noticed I'm coughing up some blood.",
       "source_quote": "today morning I also noticed I'm coughing up some blood.",
       "importance": "key",
-      "key_reason": "Hemoptysis (coughing up blood) is a key presenting symptom of pulmonary tuberculosis and is a red flag that must be identified."
+      "key_reason": "Hemoptysis (coughing up blood) is a key presenting symptom of pulmonary tuberculosis and is a red flag that must be identified.",
+      "key_label": "Hemoptysis onset: today"
     },
     {
       "id": "dry_cough",
@@ -81,7 +82,8 @@
       "lay": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months.",
       "source_quote": "I've kind of noticed this weight change, probably lost around 15 pounds within the last few months.",
       "importance": "key",
-      "key_reason": "Chronic, unexplained weight loss is a classic constitutional symptom of tuberculosis and helps distinguish it from acute respiratory infections."
+      "key_reason": "Chronic, unexplained weight loss is a classic constitutional symptom of tuberculosis and helps distinguish it from acute respiratory infections.",
+      "key_label": "Weight loss duration: last few months"
     },
     {
       "id": "weight_loss_amount",
@@ -300,7 +302,8 @@
       "lay": "This year has just been the Philippines.",
       "source_quote": "So this year has just been the Philippines.",
       "importance": "key",
-      "key_reason": "Recent travel to the Philippines is a decisive risk factor as TB prevalence is high in this region, increasing the likelihood of exposure."
+      "key_reason": "Recent travel to the Philippines is a decisive risk factor as TB prevalence is high in this region, increasing the likelihood of exposure.",
+      "key_label": "Recent travel: Philippines this year"
     },
     {
       "id": "fh_none_known",
@@ -393,5 +396,6 @@
         "recent_travel_philippines"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

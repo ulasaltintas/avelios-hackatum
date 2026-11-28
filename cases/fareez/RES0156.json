@@ -23,7 +23,8 @@
       "lay": "She's had this cough for several months.",
       "source_quote": "over these last uh several months she's had this uh this cough",
       "importance": "key",
-      "key_reason": "A chronic cough lasting several months is a key presenting feature of asthma in children."
+      "key_reason": "A chronic cough lasting several months is a key presenting feature of asthma in children.",
+      "key_label": "Cough: several months"
     },
     {
       "id": "cough_onset",
@@ -46,7 +47,8 @@
       "lay": "Sometimes she'll have a wheeze as well.",
       "source_quote": "sometimes will have a wheeze as well",
       "importance": "key",
-      "key_reason": "Wheezing during cough episodes is a classic symptom of asthma and helps distinguish it from other causes of chronic cough."
+      "key_reason": "Wheezing during cough episodes is a classic symptom of asthma and helps distinguish it from other causes of chronic cough.",
+      "key_label": "Wheezing with cough"
     },
     {
       "id": "shortness_of_breath",
@@ -55,7 +57,8 @@
       "lay": "She has some shortness of breath.",
       "source_quote": "yeah she she has some shortness of breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath during episodes is a cardinal symptom of asthma and indicates airway involvement."
+      "key_reason": "Shortness of breath during episodes is a cardinal symptom of asthma and indicates airway involvement.",
+      "key_label": "Shortness of breath with cough"
     },
     {
       "id": "cough_triggers_exertion",
@@ -64,7 +67,8 @@
       "lay": "The first time I was made aware of it was in gym class after some exercise.",
       "source_quote": "the like the first time that um that I was made aware of it was yeah in in gym class so it would've been after some exercise.",
       "importance": "key",
-      "key_reason": "Cough triggered by exertion is highly suggestive of asthma and helps differentiate it from other causes of cough."
+      "key_reason": "Cough triggered by exertion is highly suggestive of asthma and helps differentiate it from other causes of cough.",
+      "key_label": "Cough triggered by exertion"
     },
     {
       "id": "cough_triggers_dust",
@@ -87,7 +91,8 @@
       "lay": "Sometimes she'll get a cough at night time too.",
       "source_quote": "sometimes she'll get a cough at night time too.",
       "importance": "key",
-      "key_reason": "Nocturnal cough is characteristic of asthma and helps distinguish it from other respiratory conditions."
+      "key_reason": "Nocturnal cough is characteristic of asthma and helps distinguish it from other respiratory conditions.",
+      "key_label": "Cough at night"
     },
     {
       "id": "no_sputum",
@@ -215,7 +220,8 @@
       "lay": "She does get symptoms that uh kind of change with um seasons, like she'll get a runny nose and some itchy eyes.",
       "source_quote": "she does get symptoms that uh kind of change with um seasons, like she'll get a runny nose and some itchy eyes.",
       "importance": "key",
-      "key_reason": "A history of seasonal allergies is a strong risk factor for asthma and supports the diagnosis."
+      "key_reason": "A history of seasonal allergies is a strong risk factor for asthma and supports the diagnosis.",
+      "key_label": "Seasonal allergies: runny nose, itchy eyes"
     },
     {
       "id": "allergy_medication",
@@ -325,18 +331,13 @@
   },
   "key_points": [
     {
-      "label": "Cough features and triggers",
+      "label": "Cough and associated symptoms",
       "fact_ids": [
         "cough_duration",
+        "wheezing",
+        "shortness_of_breath",
         "cough_triggers_exertion",
         "cough_night"
-      ]
-    },
-    {
-      "label": "Wheezing and shortness of breath",
-      "fact_ids": [
-        "wheezing",
-        "shortness_of_breath"
       ]
     },
     {
@@ -345,5 +346,6 @@
         "seasonal_allergies"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

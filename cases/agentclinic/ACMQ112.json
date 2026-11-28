@@ -30,7 +30,8 @@
         "loss of consciousness",
         "fainting",
         "syncope"
-      ]
+      ],
+      "key_label": "Loss of consciousness: experienced episode"
     },
     {
       "id": "diaphoresis",
@@ -43,7 +44,8 @@
         "sweating",
         "diaphoresis",
         "symptoms"
-      ]
+      ],
+      "key_label": "Diaphoresis before syncope"
     },
     {
       "id": "pale_appearance",
@@ -240,11 +242,17 @@
   },
   "key_points": [
     {
-      "label": "Loss of consciousness and diaphoresis",
+      "label": "Loss of consciousness episode",
       "fact_ids": [
-        "loss_of_consciousness_onset",
+        "loss_of_consciousness_onset"
+      ]
+    },
+    {
+      "label": "Diaphoresis before syncope",
+      "fact_ids": [
         "diaphoresis"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

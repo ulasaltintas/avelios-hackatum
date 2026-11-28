@@ -37,7 +37,8 @@
       "lay": "It's now radiating down to my right leg.",
       "source_quote": "it's now radiating down to my right leg.",
       "importance": "key",
-      "key_reason": "Radiating pain down the right leg is the hallmark symptom of sciatica and distinguishes it from simple back pain."
+      "key_reason": "Radiating pain down the right leg is the hallmark symptom of sciatica and distinguishes it from simple back pain.",
+      "key_label": "Radiating pain: down to right leg"
     },
     {
       "id": "radiating_pain_duration",
@@ -95,7 +96,8 @@
       "lay": "Yeah, a little bit of tingling.",
       "source_quote": "Um a little, a little bit of tingling. Yeah, a little bit of tingling.",
       "importance": "key",
-      "key_reason": "Tingling in the right leg suggests nerve involvement, supporting the diagnosis of sciatica."
+      "key_reason": "Tingling in the right leg suggests nerve involvement, supporting the diagnosis of sciatica.",
+      "key_label": "Tingling: right leg"
     },
     {
       "id": "numbness",
@@ -111,7 +113,8 @@
       "lay": "I'm finding it hard to walk.",
       "source_quote": "I'm finding it hard to walk.",
       "importance": "key",
-      "key_reason": "Muscle weakness and difficulty walking may indicate significant nerve compression, which is a red flag requiring urgent assessment."
+      "key_reason": "Muscle weakness and difficulty walking may indicate significant nerve compression, which is a red flag requiring urgent assessment.",
+      "key_label": "Muscle weakness: finding it hard to walk"
     },
     {
       "id": "limping",
@@ -211,7 +214,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Asking about bowel changes is essential to rule out cauda equina syndrome, a surgical emergency that can mimic sciatica."
+      "key_reason": "Asking about bowel changes is essential to rule out cauda equina syndrome, a surgical emergency that can mimic sciatica.",
+      "key_label": "Bowel changes: none reported"
     },
     {
       "id": "urinary_problems",
@@ -220,7 +224,8 @@
       "lay": "Nope.",
       "source_quote": "Nope.",
       "importance": "key",
-      "key_reason": "Urinary problems must be excluded to rule out cauda equina syndrome, which can present with similar symptoms but requires urgent intervention."
+      "key_reason": "Urinary problems must be excluded to rule out cauda equina syndrome, which can present with similar symptoms but requires urgent intervention.",
+      "key_label": "Urinary problems: none reported"
     },
     {
       "id": "fecal_incontinence",
@@ -293,7 +298,7 @@
       ]
     },
     {
-      "label": "Right leg muscle weakness",
+      "label": "Difficulty walking",
       "fact_ids": [
         "muscle_weakness"
       ]
@@ -305,5 +310,6 @@
         "urinary_problems"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

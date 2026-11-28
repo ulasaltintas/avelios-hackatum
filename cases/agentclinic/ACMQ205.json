@@ -31,7 +31,8 @@
         "discomfort",
         "pain",
         "duration"
-      ]
+      ],
+      "key_label": "Epigastric discomfort: 2 hours duration"
     },
     {
       "id": "pain_post_meals",
@@ -44,7 +45,8 @@
         "pain",
         "post-meal",
         "episodes"
-      ]
+      ],
+      "key_label": "Pain episodes: mostly after meals"
     },
     {
       "id": "pain_subsides_after_eating",
@@ -57,7 +59,8 @@
         "pain",
         "subsides",
         "eating"
-      ]
+      ],
+      "key_label": "Pain subsides: several hours after eating"
     },
     {
       "id": "weight_loss",
@@ -70,7 +73,8 @@
         "weight loss",
         "avoidance",
         "eating"
-      ]
+      ],
+      "key_label": "Weight loss: due to avoiding eating"
     },
     {
       "id": "no_changes_bowel_habits",
@@ -200,7 +204,7 @@
   },
   "key_points": [
     {
-      "label": "Epigastric pain timing and duration",
+      "label": "Epigastric pain timing and relief",
       "fact_ids": [
         "epigastric_discomfort_duration",
         "pain_post_meals",
@@ -208,10 +212,11 @@
       ]
     },
     {
-      "label": "Weight loss from reduced intake",
+      "label": "Weight loss from eating avoidance",
       "fact_ids": [
         "weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

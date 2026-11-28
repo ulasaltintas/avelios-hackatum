@@ -34,7 +34,8 @@
         "time",
         "started",
         "morning"
-      ]
+      ],
+      "key_label": "Onset: this morning"
     },
     {
       "id": "headache_location",
@@ -49,7 +50,8 @@
         "side",
         "head",
         "pain"
-      ]
+      ],
+      "key_label": "Headache location: left side only"
     },
     {
       "id": "headache_severity",
@@ -64,7 +66,8 @@
         "1 to 10",
         "how bad",
         "pain level"
-      ]
+      ],
+      "key_label": "Severity: 6/10"
     },
     {
       "id": "nausea_vomiting",
@@ -79,7 +82,8 @@
         "sick",
         "feel sick",
         "nauseous"
-      ]
+      ],
+      "key_label": "Nausea with vomiting: vomited twice"
     },
     {
       "id": "no_previous_headaches",
@@ -229,7 +233,7 @@
   },
   "key_points": [
     {
-      "label": "Headache: sudden, left-sided, moderate pain",
+      "label": "Headache: left-sided, onset this morning, 6/10",
       "fact_ids": [
         "headache_onset",
         "headache_location",
@@ -237,10 +241,11 @@
       ]
     },
     {
-      "label": "Nausea and vomiting present",
+      "label": "Nausea and vomiting: vomited twice",
       "fact_ids": [
         "nausea_vomiting"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

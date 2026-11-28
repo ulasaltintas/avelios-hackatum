@@ -32,7 +32,8 @@
         "right side",
         "respiratory",
         "pleuritic"
-      ]
+      ],
+      "key_label": "Right-sided chest pain worse on inspiration"
     },
     {
       "id": "productive_cough_duration",
@@ -47,7 +48,8 @@
         "duration",
         "respiratory",
         "symptoms"
-      ]
+      ],
+      "key_label": "Productive cough: 12 hours"
     },
     {
       "id": "fever_onset",
@@ -62,7 +64,8 @@
         "surgery",
         "infection",
         "symptoms"
-      ]
+      ],
+      "key_label": "Fever since 3 days after surgery"
     },
     {
       "id": "chills_onset",
@@ -234,16 +237,17 @@
       ]
     },
     {
-      "label": "Recent productive cough",
+      "label": "Productive cough for 12 hours",
       "fact_ids": [
         "productive_cough_duration"
       ]
     },
     {
-      "label": "Fever post-surgery",
+      "label": "Fever since 3 days post-op",
       "fact_ids": [
         "fever_onset"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

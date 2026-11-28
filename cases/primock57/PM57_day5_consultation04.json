@@ -32,7 +32,8 @@
         "abdominal pain",
         "onset",
         "when did it start"
-      ]
+      ],
+      "key_label": "Onset: a few days ago"
     },
     {
       "id": "abdominal_pain_location",
@@ -45,7 +46,8 @@
         "location",
         "abdomen",
         "where is the pain"
-      ]
+      ],
+      "key_label": "Location: lower abdomen"
     },
     {
       "id": "abdominal_pain_character",
@@ -58,7 +60,8 @@
         "character",
         "constant",
         "worsening"
-      ]
+      ],
+      "key_label": "Character: constant, worsening"
     },
     {
       "id": "abdominal_pain_severity",
@@ -84,7 +87,8 @@
         "vaginal bleeding",
         "light bleeding",
         "menstrual history"
-      ]
+      ],
+      "key_label": "Vaginal bleeding: light"
     },
     {
       "id": "constipation_history",
@@ -230,7 +234,7 @@
   },
   "key_points": [
     {
-      "label": "Abdominal pain details",
+      "label": "Abdominal pain: onset, location, character, severity",
       "fact_ids": [
         "abdominal_pain_onset",
         "abdominal_pain_location",
@@ -239,10 +243,11 @@
       ]
     },
     {
-      "label": "Vaginal bleeding",
+      "label": "Vaginal bleeding: light",
       "fact_ids": [
         "vaginal_bleeding"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

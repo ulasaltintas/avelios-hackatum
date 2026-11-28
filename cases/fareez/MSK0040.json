@@ -72,7 +72,8 @@
       "lay": "I fell during a tackle motion type thing.",
       "source_quote": "I fell during a tackle motion type thing.",
       "importance": "key",
-      "key_reason": "A clear history of trauma (rugby tackle) is essential as it establishes the context for an acute ankle injury such as a sprain."
+      "key_reason": "A clear history of trauma (rugby tackle) is essential as it establishes the context for an acute ankle injury such as a sprain.",
+      "key_label": "Injury: fell during rugby tackle"
     },
     {
       "id": "ankle_injury_mechanism",
@@ -81,7 +82,8 @@
       "lay": "My foot kind of pointed inwards as I fell.",
       "source_quote": "my foot kind of in, pointed inwards as I fell.",
       "importance": "key",
-      "key_reason": "The mechanism of injury (foot turned inwards) is classic for a lateral ankle sprain and helps distinguish it from other injuries like fractures or medial sprains."
+      "key_reason": "The mechanism of injury (foot turned inwards) is classic for a lateral ankle sprain and helps distinguish it from other injuries like fractures or medial sprains.",
+      "key_label": "Mechanism: foot turned inwards during fall"
     },
     {
       "id": "ankle_pain_immediate",
@@ -104,7 +106,8 @@
       "lay": "I can walk, but it is very painful.",
       "source_quote": "I can walk um, but. It is very painful.",
       "importance": "key",
-      "key_reason": "Ability to walk (even with pain) is a key red flag for excluding more serious injuries such as fractures, as inability to bear weight may indicate the need for further imaging."
+      "key_reason": "Ability to walk (even with pain) is a key red flag for excluding more serious injuries such as fractures, as inability to bear weight may indicate the need for further imaging.",
+      "key_label": "Walking: possible but very painful"
     },
     {
       "id": "walking_hopping",
@@ -435,7 +438,8 @@
       "lay": "There's a lot of pain on the lateral malleolus.",
       "source_quote": "there's a lot of pain on the lateral malleolus.",
       "importance": "key",
-      "key_reason": "Pain localized to the lateral malleolus is characteristic of a lateral ankle sprain and helps rule out injuries to other structures (e.g., medial malleolus, midfoot)."
+      "key_reason": "Pain localized to the lateral malleolus is characteristic of a lateral ankle sprain and helps rule out injuries to other structures (e.g., medial malleolus, midfoot).",
+      "key_label": "Lateral malleolus pain: significant on palpation"
     },
     {
       "id": "pain_medial_malleolus",
@@ -444,7 +448,8 @@
       "lay": "No, no pain there.",
       "source_quote": "No, no pain there.",
       "importance": "key",
-      "key_reason": "Absence of pain on the medial malleolus helps rule out a medial ankle injury or fracture, supporting the diagnosis of a lateral ankle sprain."
+      "key_reason": "Absence of pain on the medial malleolus helps rule out a medial ankle injury or fracture, supporting the diagnosis of a lateral ankle sprain.",
+      "key_label": "Medial malleolus pain: none on palpation"
     },
     {
       "id": "pain_top_of_foot",
@@ -567,19 +572,25 @@
   },
   "key_points": [
     {
-      "label": "Injury mechanism and trauma",
+      "label": "Injury and mechanism",
       "fact_ids": [
         "ankle_injury_trauma",
         "ankle_injury_mechanism"
       ]
     },
     {
-      "label": "Walking ability and pain",
+      "label": "Walking ability",
       "fact_ids": [
-        "walking_ability",
+        "walking_ability"
+      ]
+    },
+    {
+      "label": "Ankle pain location",
+      "fact_ids": [
         "pain_lateral_malleolus",
         "pain_medial_malleolus"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

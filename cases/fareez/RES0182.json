@@ -23,7 +23,8 @@
       "lay": "I've lost about 30 pounds in the past like 8 months.",
       "source_quote": "I've lost about 30 pounds in the past, past like 8 months.",
       "importance": "key",
-      "key_reason": "Chronic, unintentional weight loss is a classic constitutional symptom of tuberculosis and is important for diagnosis."
+      "key_reason": "Chronic, unintentional weight loss is a classic constitutional symptom of tuberculosis and is important for diagnosis.",
+      "key_label": "Weight loss: 30 pounds over 8 months"
     },
     {
       "id": "weight_loss_attempt",
@@ -53,7 +54,8 @@
       "lay": "Uh yeah it's yeah, there's sputum for sure and it looks bloody.",
       "source_quote": "Uh yeah it's yeah, there's sputum for sure and it looks bloody.",
       "importance": "key",
-      "key_reason": "Hemoptysis (coughing up blood-stained sputum) is a key presenting feature of pulmonary tuberculosis and must be elicited."
+      "key_reason": "Hemoptysis (coughing up blood-stained sputum) is a key presenting feature of pulmonary tuberculosis and must be elicited.",
+      "key_label": "Blood-stained sputum"
     },
     {
       "id": "hemoptysis_frequency",
@@ -62,7 +64,8 @@
       "lay": "Like every time I cough, it's about the size of a teaspoon.",
       "source_quote": "Like every time I cough, it's about the size of a teaspoon.",
       "importance": "key",
-      "key_reason": "Frequent hemoptysis is a red flag for severe or cavitary pulmonary disease and possible life-threatening hemorrhage."
+      "key_reason": "Frequent hemoptysis is a red flag for severe or cavitary pulmonary disease and possible life-threatening hemorrhage.",
+      "key_label": "Hemoptysis: every cough, teaspoon amount"
     },
     {
       "id": "cough_triggers",
@@ -260,7 +263,8 @@
       "lay": "I moved here a year back from Sri Lanka.",
       "source_quote": "I moved here a year back from Sri Lanka.",
       "importance": "key",
-      "key_reason": "Recent immigration from Sri Lanka, a TB-endemic country, is a decisive risk factor for tuberculosis in this patient."
+      "key_reason": "Recent immigration from Sri Lanka, a TB-endemic country, is a decisive risk factor for tuberculosis in this patient.",
+      "key_label": "Moved from Sri Lanka a year ago"
     },
     {
       "id": "tuberculosis_family_history",
@@ -384,13 +388,13 @@
   },
   "key_points": [
     {
-      "label": "Weight loss duration",
+      "label": "Weight loss over 8 months",
       "fact_ids": [
         "weight_loss_duration"
       ]
     },
     {
-      "label": "Coughing up blood",
+      "label": "Blood-stained sputum and hemoptysis",
       "fact_ids": [
         "sputum_blood",
         "hemoptysis_frequency"
@@ -402,5 +406,6 @@
         "move_from"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

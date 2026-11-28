@@ -30,7 +30,8 @@
         "hematuria",
         "blood in urine",
         "urinary symptoms"
-      ]
+      ],
+      "key_label": "Hematuria: visible blood in urine"
     },
     {
       "id": "right_flank_pain",
@@ -43,7 +44,8 @@
         "flank pain",
         "right side",
         "pain"
-      ]
+      ],
+      "key_label": "Right flank discomfort"
     },
     {
       "id": "no_recent_trauma",
@@ -265,11 +267,17 @@
   },
   "key_points": [
     {
-      "label": "Hematuria and right flank pain",
+      "label": "Hematuria: visible blood in urine",
       "fact_ids": [
-        "hematuria",
+        "hematuria"
+      ]
+    },
+    {
+      "label": "Right flank discomfort",
+      "fact_ids": [
         "right_flank_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

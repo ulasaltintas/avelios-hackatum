@@ -30,7 +30,8 @@
         "confusion",
         "communication",
         "mental status"
-      ]
+      ],
+      "key_label": "Altered mental status: confused, can't communicate well"
     },
     {
       "id": "elevated_temperature",
@@ -69,7 +70,8 @@
         "hospice",
         "chronic illness",
         "care"
-      ]
+      ],
+      "key_label": "Home hospice care"
     },
     {
       "id": "no_gallbladder_history",
@@ -158,16 +160,17 @@
   },
   "key_points": [
     {
-      "label": "Confusion and altered mental status",
+      "label": "Altered mental status",
       "fact_ids": [
         "altered_mental_status"
       ]
     },
     {
-      "label": "Chronic illness, on hospice care",
+      "label": "Home hospice care",
       "fact_ids": [
         "hospice_care"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

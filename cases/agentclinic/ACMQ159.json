@@ -30,7 +30,8 @@
         "weakness",
         "fatigue",
         "energy levels"
-      ]
+      ],
+      "key_label": "Generalized weakness: past few months"
     },
     {
       "id": "unintentional_weight_loss",
@@ -43,7 +44,8 @@
         "weight loss",
         "appetite",
         "nutrition"
-      ]
+      ],
+      "key_label": "Unintentional weight loss"
     },
     {
       "id": "no_recent_infections",
@@ -191,16 +193,12 @@
   },
   "key_points": [
     {
-      "label": "Generalized weakness",
+      "label": "Generalized weakness and weight loss",
       "fact_ids": [
-        "generalized_weakness"
-      ]
-    },
-    {
-      "label": "Unintentional weight loss",
-      "fact_ids": [
+        "generalized_weakness",
         "unintentional_weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

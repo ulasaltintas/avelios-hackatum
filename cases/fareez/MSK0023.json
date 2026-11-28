@@ -25,7 +25,8 @@
       "lay": "It started almost immediately after I was playing basketball.",
       "source_quote": "it started almost immediately after I was I was playing basketball on the high school team",
       "importance": "key",
-      "key_reason": "The acute onset of knee pain after a specific activity is essential to establish the temporal relationship to trauma."
+      "key_reason": "The acute onset of knee pain after a specific activity is essential to establish the temporal relationship to trauma.",
+      "key_label": "Onset: immediately after playing basketball"
     },
     {
       "id": "knee_pain_mechanism",
@@ -34,7 +35,8 @@
       "lay": "I jumped up for a rebound and when I landed I heard a pop of my left knee.",
       "source_quote": "I jumped up for a rebound and I, when I landed I heard a pop of my my left knee",
       "importance": "key",
-      "key_reason": "A non-contact twisting or jumping/landing mechanism is classic for ACL injury and helps distinguish it from other knee injuries."
+      "key_reason": "A non-contact twisting or jumping/landing mechanism is classic for ACL injury and helps distinguish it from other knee injuries.",
+      "key_label": "Mechanism: jumped for rebound, heard pop on landing"
     },
     {
       "id": "knee_pain_duration",
@@ -71,7 +73,8 @@
       "lay": "It's gotten pretty swollen since then.",
       "source_quote": "It's gotten pretty swollen since then.",
       "importance": "key",
-      "key_reason": "Rapid onset swelling (hemarthrosis) is a key feature of ACL injury and helps differentiate it from less severe ligament or meniscal injuries."
+      "key_reason": "Rapid onset swelling (hemarthrosis) is a key feature of ACL injury and helps differentiate it from less severe ligament or meniscal injuries.",
+      "key_label": "Knee swelling: developed since injury"
     },
     {
       "id": "knee_bruising",
@@ -309,17 +312,18 @@
   },
   "key_points": [
     {
-      "label": "Knee pain after activity and injury",
+      "label": "Knee pain and injury mechanism",
       "fact_ids": [
         "knee_pain_onset",
         "knee_pain_mechanism"
       ]
     },
     {
-      "label": "Knee swelling present",
+      "label": "Knee swelling after injury",
       "fact_ids": [
         "knee_swelling"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

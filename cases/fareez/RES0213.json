@@ -25,7 +25,8 @@
       "lay": "It's been uncomfortable for like a week and a half.",
       "source_quote": "it's it's been just very uncomfortable, like it just felt a little odd for like a week and a half.",
       "importance": "key",
-      "key_reason": "Onset of chest pain is essential to establish the presenting complaint and guide further assessment."
+      "key_reason": "Onset of chest pain is essential to establish the presenting complaint and guide further assessment.",
+      "key_label": "Onset: about a week and a half ago"
     },
     {
       "id": "chest_pain_character",
@@ -34,7 +35,8 @@
       "lay": "It's kind of like a very sharp, strong pain when I take a deep breath.",
       "source_quote": "it's kind of like a very sharp, strong pain uh when I take a deep breath.",
       "importance": "key",
-      "key_reason": "The sharp and strong character of the pain helps distinguish musculoskeletal causes like costochondritis from cardiac or pleuritic pain."
+      "key_reason": "The sharp and strong character of the pain helps distinguish musculoskeletal causes like costochondritis from cardiac or pleuritic pain.",
+      "key_label": "Character: very sharp, strong pain with deep breath"
     },
     {
       "id": "chest_pain_duration",
@@ -43,7 +45,8 @@
       "lay": "These chest pains last for about 20 minutes.",
       "source_quote": "these chest pains last for about 20 minutes.",
       "importance": "key",
-      "key_reason": "Duration of pain episodes (about 20 minutes) is important as prolonged or persistent pain may suggest more serious pathology."
+      "key_reason": "Duration of pain episodes (about 20 minutes) is important as prolonged or persistent pain may suggest more serious pathology.",
+      "key_label": "Duration: about 20 minutes per episode"
     },
     {
       "id": "chest_pain_triggers",
@@ -59,7 +62,8 @@
       "lay": "It doesn't get worse with exercise.",
       "source_quote": "Uh I don't think so.",
       "importance": "key",
-      "key_reason": "Pain not worsening with exercise helps differentiate costochondritis from angina or other cardiac causes, which are typically exertional."
+      "key_reason": "Pain not worsening with exercise helps differentiate costochondritis from angina or other cardiac causes, which are typically exertional.",
+      "key_label": "Exercise: pain does not worsen"
     },
     {
       "id": "chest_pain_frequencies",
@@ -75,7 +79,8 @@
       "lay": "No, nothing that I can think of.",
       "source_quote": "Uh no, nothing that I can think of.",
       "importance": "key",
-      "key_reason": "Absence of recent trauma or injury helps rule out musculoskeletal pain due to rib fracture or contusion, supporting a diagnosis of costochondritis."
+      "key_reason": "Absence of recent trauma or injury helps rule out musculoskeletal pain due to rib fracture or contusion, supporting a diagnosis of costochondritis.",
+      "key_label": "No recent accidents or injuries"
     },
     {
       "id": "no_fever",
@@ -199,7 +204,7 @@
   },
   "key_points": [
     {
-      "label": "Chest pain features",
+      "label": "Chest pain features and triggers",
       "fact_ids": [
         "chest_pain_onset",
         "chest_pain_character",
@@ -213,5 +218,6 @@
         "no_accidents_injuries"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

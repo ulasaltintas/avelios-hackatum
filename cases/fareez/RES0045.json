@@ -23,7 +23,8 @@
       "lay": "My cough started about 4 days ago.",
       "source_quote": "I've had a cough that started like 4 days ago.",
       "importance": "key",
-      "key_reason": "The acute onset of cough is essential to establish the presenting complaint and its timeline, which is typical for a viral illness."
+      "key_reason": "The acute onset of cough is essential to establish the presenting complaint and its timeline, which is typical for a viral illness.",
+      "key_label": "Cough onset: 4 days ago"
     },
     {
       "id": "cough_duration",
@@ -60,7 +61,8 @@
       "lay": "It's mostly dry.",
       "source_quote": "It's it's mostly dry.",
       "importance": "key",
-      "key_reason": "A dry cough helps distinguish viral illness from bacterial infections or other causes like asthma or COPD, which may present with productive cough or wheeze."
+      "key_reason": "A dry cough helps distinguish viral illness from bacterial infections or other causes like asthma or COPD, which may present with productive cough or wheeze.",
+      "key_label": "Cough character: mostly dry"
     },
     {
       "id": "no_sputum",
@@ -146,7 +148,8 @@
       "lay": "Yeah, I've definitely noticed some difficulty breathing.",
       "source_quote": "Yeah, I've definitely noticed some difficulty breathing, um yeah.",
       "importance": "key",
-      "key_reason": "Difficulty breathing is a red flag that may indicate a more severe or complicated viral illness requiring urgent attention."
+      "key_reason": "Difficulty breathing is a red flag that may indicate a more severe or complicated viral illness requiring urgent attention.",
+      "key_label": "Difficulty breathing"
     },
     {
       "id": "no_chest_pain",
@@ -211,7 +214,8 @@
       "lay": "I feel like I haven't been able to smell as well.",
       "source_quote": "I just uh, I feel like I haven't been able to smell as well.",
       "importance": "key",
-      "key_reason": "Change in smell (anosmia) is particularly associated with certain viral illnesses (e.g., COVID-19) and helps differentiate from other causes of cough."
+      "key_reason": "Change in smell (anosmia) is particularly associated with certain viral illnesses (e.g., COVID-19) and helps differentiate from other causes of cough.",
+      "key_label": "Change in smell: last 2 days"
     },
     {
       "id": "change_in_taste",
@@ -227,7 +231,8 @@
       "lay": "I've had a fever um or I felt hot anyway.",
       "source_quote": "I've had a fever um or I felt hot anyway.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral respiratory infections and helps support the diagnosis."
+      "key_reason": "Fever is a cardinal symptom of viral respiratory infections and helps support the diagnosis.",
+      "key_label": "Fever or feeling hot"
     },
     {
       "id": "no_weight_loss",
@@ -448,16 +453,17 @@
       ]
     },
     {
-      "label": "Smell: recent change in smell",
+      "label": "Smell: change in last 2 days",
       "fact_ids": [
         "change_in_smell"
       ]
     },
     {
-      "label": "Fever: reported feeling hot",
+      "label": "Fever: feeling hot or feverish",
       "fact_ids": [
         "fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

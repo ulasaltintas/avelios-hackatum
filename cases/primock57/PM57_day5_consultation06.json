@@ -30,7 +30,8 @@
         "diarrhoea",
         "onset",
         "duration"
-      ]
+      ],
+      "key_label": "Diarrhoea onset: three days ago"
     },
     {
       "id": "diarrhoea_character",
@@ -43,7 +44,8 @@
         "diarrhoea",
         "character",
         "watery"
-      ]
+      ],
+      "key_label": "Diarrhoea character: very loose, started watery"
     },
     {
       "id": "diarrhoea_frequency",
@@ -56,7 +58,8 @@
         "diarrhoea",
         "frequency",
         "toilet visits"
-      ]
+      ],
+      "key_label": "Diarrhoea frequency: at least four times today"
     },
     {
       "id": "fever",
@@ -69,7 +72,8 @@
         "fever",
         "temperature",
         "feeling hot"
-      ]
+      ],
+      "key_label": "Fever: running a serious temperature"
     },
     {
       "id": "vomiting",
@@ -82,7 +86,8 @@
         "vomiting",
         "nausea",
         "unable to keep food down"
-      ]
+      ],
+      "key_label": "Vomiting: can't keep anything down"
     },
     {
       "id": "abdominal_pain",
@@ -230,11 +235,17 @@
       ]
     },
     {
-      "label": "Fever and vomiting present",
+      "label": "Fever: high temperature",
       "fact_ids": [
-        "fever",
+        "fever"
+      ]
+    },
+    {
+      "label": "Vomiting: persistent, unable to tolerate intake",
+      "fact_ids": [
         "vomiting"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

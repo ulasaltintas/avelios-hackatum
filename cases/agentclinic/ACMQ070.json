@@ -30,7 +30,8 @@
         "confusion",
         "onset",
         "acute"
-      ]
+      ],
+      "key_label": "Confusion onset: this morning"
     },
     {
       "id": "abdominal_pain",
@@ -43,7 +44,8 @@
         "abdominal pain",
         "symptom",
         "complaint"
-      ]
+      ],
+      "key_label": "Abdominal pain"
     },
     {
       "id": "diarrhea",
@@ -56,7 +58,8 @@
         "diarrhea",
         "symptom",
         "complaint"
-      ]
+      ],
+      "key_label": "Diarrhea"
     },
     {
       "id": "fatigue",
@@ -69,7 +72,8 @@
         "fatigue",
         "symptom",
         "complaint"
-      ]
+      ],
+      "key_label": "Fatigue"
     },
     {
       "id": "vomiting",
@@ -82,7 +86,8 @@
         "vomiting",
         "symptom",
         "complaint"
-      ]
+      ],
+      "key_label": "Vomiting: 3 times"
     },
     {
       "id": "no_fever",
@@ -206,13 +211,13 @@
   },
   "key_points": [
     {
-      "label": "Acute confusion",
+      "label": "Confusion since this morning",
       "fact_ids": [
         "confusion_onset"
       ]
     },
     {
-      "label": "Gastrointestinal symptoms: pain, diarrhea, vomiting",
+      "label": "Abdominal pain, vomiting, diarrhea",
       "fact_ids": [
         "abdominal_pain",
         "diarrhea",
@@ -225,5 +230,6 @@
         "fatigue"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

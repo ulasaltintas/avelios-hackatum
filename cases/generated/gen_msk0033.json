@@ -19,7 +19,8 @@
         "knee pain",
         "duration",
         "weeks"
-      ]
+      ],
+      "key_label": "Knee pain for a few weeks"
     },
     {
       "id": "knee_pain_location",
@@ -31,7 +32,8 @@
         "knee pain",
         "location",
         "below kneecap"
-      ]
+      ],
+      "key_label": "Pain below the kneecap"
     },
     {
       "id": "knee_pain_character",
@@ -43,7 +45,8 @@
         "pain character",
         "aching",
         "sharp"
-      ]
+      ],
+      "key_label": "Aching knee pain"
     },
     {
       "id": "knee_pain_exacerbation",
@@ -55,7 +58,8 @@
         "pain exacerbation",
         "activity",
         "basketball"
-      ]
+      ],
+      "key_label": "Pain worsens with activity"
     },
     {
       "id": "knee_pain_side",
@@ -67,7 +71,8 @@
         "knee pain",
         "right side",
         "location"
-      ]
+      ],
+      "key_label": "Right knee pain"
     },
     {
       "id": "pain_with_activity",
@@ -79,7 +84,8 @@
         "pain",
         "running",
         "jumping"
-      ]
+      ],
+      "key_label": "Pain with running and jumping"
     },
     {
       "id": "previous_knee_issues",
@@ -91,7 +97,8 @@
         "previous issues",
         "knee",
         "history"
-      ]
+      ],
+      "key_label": "No previous knee issues"
     },
     {
       "id": "other_symptoms",
@@ -103,7 +110,8 @@
         "symptoms",
         "numbness",
         "weakness"
-      ]
+      ],
+      "key_label": "No numbness, tingling, or weakness"
     },
     {
       "id": "medications_taken",
@@ -211,11 +219,12 @@
       ]
     },
     {
-      "label": "No previous knee or neurological issues",
+      "label": "No previous knee or neuro issues",
       "fact_ids": [
         "previous_knee_issues",
         "other_symptoms"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

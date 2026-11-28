@@ -46,7 +46,8 @@
       "lay": "It's worse when I take a deep breath.",
       "source_quote": "it's worse when I, when I take a deep breath then I really feel it.",
       "importance": "key",
-      "key_reason": "Pleuritic chest pain (worse with deep breaths and walking) is a classic feature of pulmonary embolism and helps distinguish it from other causes of chest pain."
+      "key_reason": "Pleuritic chest pain (worse with deep breaths and walking) is a classic feature of pulmonary embolism and helps distinguish it from other causes of chest pain.",
+      "key_label": "Pain worse with deep breath"
     },
     {
       "id": "shortness_of_breath",
@@ -55,7 +56,8 @@
       "lay": "I've been just feeling kind of out of breath.",
       "source_quote": "I've been just feeling kind of out of breath.",
       "importance": "key",
-      "key_reason": "Acute onset shortness of breath is a key presenting symptom of pulmonary embolism and is essential to elicit."
+      "key_reason": "Acute onset shortness of breath is a key presenting symptom of pulmonary embolism and is essential to elicit.",
+      "key_label": "Shortness of breath"
     },
     {
       "id": "chest_pain_worsening_with_activity",
@@ -162,7 +164,8 @@
       "lay": "I had a hysterectomy maybe like a month ago now.",
       "source_quote": "I had a hysterectomy. Weeks ago, maybe like maybe like a month ago now.",
       "importance": "key",
-      "key_reason": "Recent major surgery (hysterectomy one month ago) is a significant risk factor for venous thromboembolism, including pulmonary embolism."
+      "key_reason": "Recent major surgery (hysterectomy one month ago) is a significant risk factor for venous thromboembolism, including pulmonary embolism.",
+      "key_label": "Hysterectomy about one month ago"
     },
     {
       "id": "no_other_surgeries",
@@ -263,7 +266,7 @@
   },
   "key_points": [
     {
-      "label": "Chest pain and breathing symptoms",
+      "label": "Breathing and chest pain symptoms",
       "fact_ids": [
         "chest_pain_severity",
         "shortness_of_breath"
@@ -275,5 +278,6 @@
         "hysterectomy"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -24,8 +24,8 @@ from urllib.parse import parse_qs, urlsplit
 from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, list_cases, list_dataset_cases,
                     list_personas, persona_summary)
 from .config import ROOT, Settings, get_settings
-from feedback import (MIN_STUDENT_TURNS, ask_checklist, assess_coverage, coverage, judge_diagnosis, llm_feedback,
-                      score_checklist)
+from feedback import (MIN_STUDENT_TURNS, ask_checklist, assess_coverage, assessment_from_revealed, coverage,
+                      judge_diagnosis, llm_feedback, score_checklist)
 from .prompts import DIFFICULTY
 from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pick_identity
 from .openai_api import OpenAIClient, OpenAIError, trace_context
@@ -474,12 +474,13 @@ class App:
                             session.undo(leftover[1])
 
     # The slow LLM steps of the results screen, in the order the UI lists them. The communication checklist
-    # and the diagnosis check run in parallel with the other two, so the wait is about (facts + feedback).
+    # and the diagnosis check run in parallel with the fact check; the written feedback comes last because it
+    # reads all three results (so it never contradicts them). The wait is about (facts + feedback).
     END_STEPS = [
         {"id": "facts", "label": "Checking which facts you uncovered"},
-        {"id": "feedback", "label": "Writing your teacher's feedback"},
         {"id": "communication", "label": "Scoring your communication"},
         {"id": "diagnosis", "label": "Checking your diagnosis"},
+        {"id": "feedback", "label": "Writing your teacher's feedback"},
     ]
 
     def hint(self, body: dict) -> dict:
@@ -506,7 +507,7 @@ class App:
 
     def end_stream(self, body: dict, start, write) -> None:
         """The results screen, streamed: the steps that will run, one event as each finishes, then done.
-        Lets the UI show real progress during the ~30-60 s of LLM calls."""
+        Lets the UI show real progress during the ~15-30 s of LLM calls."""
         session = self._session(body)
         history, _ = session.snapshot()
         will_score = (self.client is not None
@@ -558,31 +559,34 @@ class App:
             with ThreadPoolExecutor(max_workers=2) as pool:
                 checklist_call = pool.submit(ask)
                 diagnosis_call = pool.submit(check_diagnosis)
-                try:  # first the verified checklist, so the written feedback can agree with it
-                    assessment, cost = assess_coverage(self.client, judge, case, history)
+                try:  # the fact check (key facts only), while the checklist and the diagnosis check run alongside
+                    checked, cost = assess_coverage(self.client, judge, case, history, only_key=True)
+                    assessment = {**assessment_from_revealed(case, revealed), **checked}  # other facts: live estimate
                     result["coverage"], result["coverage_method"] = coverage(case, assessment), "evidence"
                     session.cost_usd += cost
                 except Exception as err:  # noqa: BLE001 - fall back to the live estimate
                     notes.append(f"The evidence check failed, so the facts below are the live estimate ({_msg(err)}).")
                 progress("facts")
-                try:
-                    fb = llm_feedback(self.client, judge, case, history, assessment)
-                    result["feedback"] = fb["feedback"]
-                    session.cost_usd += fb["cost_usd"]
-                except Exception as err:  # noqa: BLE001
-                    notes.append(f"Written feedback failed ({_msg(err)}).")
-                progress("feedback")
-                try:
-                    raw, cost = checklist_call.result()
-                    result["communication"] = score_checklist(history, raw, cost)
-                    session.cost_usd += cost
-                except Exception as err:  # noqa: BLE001
-                    notes.append(f"Communication scoring failed ({_msg(err)}).")
-                try:
+                try:  # first the diagnosis check: naming a diagnosis is not counted as jargon
                     result["diagnosis_check"] = diagnosis_call.result()
                     session.cost_usd += (result["diagnosis_check"] or {}).get("cost_usd", 0.0)
                 except Exception as err:  # noqa: BLE001
                     notes.append(f"The diagnosis check failed ({_msg(err)}).")
+                try:
+                    raw, cost = checklist_call.result()
+                    names = [case.get("diagnosis"), (result["diagnosis_check"] or {}).get("stated")]
+                    result["communication"] = score_checklist(history, raw, cost, diagnosis_names=names)
+                    session.cost_usd += cost
+                except Exception as err:  # noqa: BLE001
+                    notes.append(f"Communication scoring failed ({_msg(err)}).")
+            try:  # last: the written feedback sees the verified facts, checklist and diagnosis, so it agrees with them
+                fb = llm_feedback(self.client, judge, case, history, assessment, checklist=result["communication"],
+                                  diagnosis_check=result["diagnosis_check"])
+                result["feedback"] = fb["feedback"]
+                session.cost_usd += fb["cost_usd"]
+            except Exception as err:  # noqa: BLE001
+                notes.append(f"Written feedback failed ({_msg(err)}).")
+            progress("feedback")
         result["feedback_note"] = " ".join(notes) or None
         result["session_cost_usd"] = session.cost_usd
         result["saved_to"] = self._save_result(session, result)

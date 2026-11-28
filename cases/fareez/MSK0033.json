@@ -30,7 +30,8 @@
       "lay": "It's kind of right at the, I could feel it right below my kneecap.",
       "source_quote": "It's kind of right at the, I could feel it right below my kneecap.",
       "importance": "key",
-      "key_reason": "Pain localized just below the kneecap is characteristic of patellar tendonitis and helps distinguish it from other causes of knee pain."
+      "key_reason": "Pain localized just below the kneecap is characteristic of patellar tendonitis and helps distinguish it from other causes of knee pain.",
+      "key_label": "Pain below kneecap"
     },
     {
       "id": "knee_pain_character",
@@ -53,7 +54,8 @@
       "lay": "It's mostly if I'm like doing activities like running or jumping, doing like strenuous stuff like that.",
       "source_quote": "But it's mostly if I'm like doing activities like running or jumping, doing like strenuous stuff like that.",
       "importance": "key",
-      "key_reason": "Pain that worsens with activity, especially running and jumping, is typical for patellar tendonitis and helps differentiate it from inflammatory or traumatic causes."
+      "key_reason": "Pain that worsens with activity, especially running and jumping, is typical for patellar tendonitis and helps differentiate it from inflammatory or traumatic causes.",
+      "key_label": "Pain worse with running and jumping"
     },
     {
       "id": "knee_pain_onset",
@@ -174,7 +176,8 @@
       "lay": "I play on the, uh soccer team and the basketball team.",
       "source_quote": "And, uh, I play on the, uh soccer team and the basketball team.",
       "importance": "key",
-      "key_reason": "Participation in sports involving running and jumping is a key risk factor for developing patellar tendonitis, especially in adolescents."
+      "key_reason": "Participation in sports involving running and jumping is a key risk factor for developing patellar tendonitis, especially in adolescents.",
+      "key_label": "Plays soccer and basketball"
     },
     {
       "id": "living_situation",
@@ -225,7 +228,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of swelling or redness helps rule out infectious or inflammatory causes of knee pain, supporting a diagnosis of patellar tendonitis."
+      "key_reason": "Absence of swelling or redness helps rule out infectious or inflammatory causes of knee pain, supporting a diagnosis of patellar tendonitis.",
+      "key_label": "No knee swelling or redness"
     },
     {
       "id": "no_pain_in_ankle_or_hips",
@@ -313,23 +317,24 @@
   },
   "key_points": [
     {
-      "label": "Knee pain below kneecap, activity-related",
+      "label": "Knee pain features and triggers",
       "fact_ids": [
         "knee_pain_location",
         "knee_pain_triggers"
       ]
     },
     {
-      "label": "Active in soccer and basketball",
+      "label": "Sports participation",
       "fact_ids": [
         "sports_participation"
       ]
     },
     {
-      "label": "No knee swelling or redness",
+      "label": "No swelling or redness",
       "fact_ids": [
         "no_swelling_or_redness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -30,7 +30,8 @@
         "skin lesions",
         "onset",
         "infancy"
-      ]
+      ],
+      "key_label": "Skin lesions since 2 months old"
     },
     {
       "id": "skin_lesions_character",
@@ -43,7 +44,8 @@
         "skin lesions",
         "pus",
         "character"
-      ]
+      ],
+      "key_label": "Skin lesions: some secreting pus"
     },
     {
       "id": "respiratory_infections",
@@ -55,7 +57,8 @@
       "keywords": [
         "respiratory infections",
         "frequency"
-      ]
+      ],
+      "key_label": "Frequent respiratory tract infections"
     },
     {
       "id": "enlarged_lymph_nodes",
@@ -92,7 +95,8 @@
         "failure to thrive",
         "growth",
         "percentiles"
-      ]
+      ],
+      "key_label": "Failure to thrive: 5th percentile length, 10th weight"
     },
     {
       "id": "daycare_attendance",
@@ -210,23 +214,24 @@
   },
   "key_points": [
     {
-      "label": "Skin lesions: recurrent, varied, some with pus",
+      "label": "Skin lesions: chronic, some with pus",
       "fact_ids": [
         "skin_lesions_onset",
         "skin_lesions_character"
       ]
     },
     {
-      "label": "Frequent respiratory tract infections",
+      "label": "Frequent respiratory infections",
       "fact_ids": [
         "respiratory_infections"
       ]
     },
     {
-      "label": "Failure to thrive: low growth percentiles",
+      "label": "Growth: failure to thrive",
       "fact_ids": [
         "failure_to_thrive"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

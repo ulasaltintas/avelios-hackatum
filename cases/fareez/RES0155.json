@@ -23,7 +23,8 @@
       "lay": "I've had worsening shortness of breath over the past five days.",
       "source_quote": "Yeah, so over this past five days I've had um worsening shortness of breath...",
       "importance": "key",
-      "key_reason": "Acute or subacute worsening of shortness of breath is the cardinal symptom of a COPD exacerbation and must be established."
+      "key_reason": "Acute or subacute worsening of shortness of breath is the cardinal symptom of a COPD exacerbation and must be established.",
+      "key_label": "Shortness of breath: worsening over 5 days"
     },
     {
       "id": "chest_discomfort_onset",
@@ -39,7 +40,8 @@
       "lay": "This cough has been getting worse over the past five days.",
       "source_quote": "...and this cough that that's been getting worse as well.",
       "importance": "key",
-      "key_reason": "New or worsening cough is a key feature of a COPD exacerbation and helps distinguish it from stable COPD."
+      "key_reason": "New or worsening cough is a key feature of a COPD exacerbation and helps distinguish it from stable COPD.",
+      "key_label": "Cough: worsening over 5 days"
     },
     {
       "id": "sputum_color",
@@ -48,7 +50,8 @@
       "lay": "I'm bringing up yellowish or greenish sputum.",
       "source_quote": "...I'm bringing up sputum uh pretty much um like every time I'm coughing up I'm bringing up some yellowish or greenish uh sputum.",
       "importance": "key",
-      "key_reason": "Change in sputum color (yellow/green) suggests infective exacerbation, distinguishing it from non-infective causes or baseline symptoms."
+      "key_reason": "Change in sputum color (yellow/green) suggests infective exacerbation, distinguishing it from non-infective causes or baseline symptoms.",
+      "key_label": "Sputum color: yellowish or greenish"
     },
     {
       "id": "sputum_amount",
@@ -337,23 +340,24 @@
   },
   "key_points": [
     {
-      "label": "Breathing and cough symptoms onset",
+      "label": "Breathing and cough worsening 5 days",
       "fact_ids": [
         "shortness_of_breath_onset",
         "cough_onset"
       ]
     },
     {
-      "label": "Sputum color change",
+      "label": "Sputum yellow or green",
       "fact_ids": [
         "sputum_color"
       ]
     },
     {
-      "label": "Long-term smoking history",
+      "label": "Long-term heavy smoking",
       "fact_ids": [
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -26,8 +26,8 @@
       "clinical": "Onset of sore throat symptoms.",
       "lay": "My sore throat started a week ago.",
       "source_quote": "I've just been feeling um, like I have this really sore throat for the last uh, week.",
-      "importance": "key",
-      "key_reason": "The onset of sore throat is essential to establish the presenting complaint and timeline for strep throat."
+      "importance": "supporting",
+      "key_duplicate_of": "sore_throat_duration"
     },
     {
       "id": "sore_throat_duration",
@@ -36,7 +36,8 @@
       "lay": "I've had this sore throat for a week.",
       "source_quote": "I've just been feeling um, like I have this really sore throat for the last uh, week.",
       "importance": "key",
-      "key_reason": "Duration helps distinguish acute bacterial pharyngitis (like strep) from chronic or viral causes."
+      "key_reason": "Duration helps distinguish acute bacterial pharyngitis (like strep) from chronic or viral causes.",
+      "key_label": "Sore throat: for a week"
     },
     {
       "id": "chills_duration",
@@ -59,7 +60,8 @@
       "lay": "I do get some pain when swallowing.",
       "source_quote": "I definitely feel like uh, I do get some pain ones following, but it may be just with the sore throat.",
       "importance": "key",
-      "key_reason": "Pain on swallowing is a key symptom of strep throat and helps define the severity and nature of the complaint."
+      "key_reason": "Pain on swallowing is a key symptom of strep throat and helps define the severity and nature of the complaint.",
+      "key_label": "Pain when swallowing"
     },
     {
       "id": "no_headaches",
@@ -75,7 +77,8 @@
       "lay": "I don't have a stuffy nose.",
       "source_quote": "Uh no, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of nasal symptoms helps distinguish strep throat from viral upper respiratory infections."
+      "key_reason": "Absence of nasal symptoms helps distinguish strep throat from viral upper respiratory infections.",
+      "key_label": "No stuffy nose"
     },
     {
       "id": "no_runny_nose",
@@ -175,7 +178,8 @@
       "lay": "My boyfriend had similar symptoms a few weeks ago.",
       "source_quote": "Um my, my boyfriend, he kind of had similar symptoms, I would say a few weeks ago.",
       "importance": "key",
-      "key_reason": "Recent exposure to someone with similar symptoms increases the likelihood of infectious (including strep) etiology."
+      "key_reason": "Recent exposure to someone with similar symptoms increases the likelihood of infectious (including strep) etiology.",
+      "key_label": "Recent exposure: boyfriend had similar symptoms weeks ago"
     },
     {
       "id": "boyfriend_no_doctor_visit",
@@ -271,20 +275,14 @@
   },
   "key_points": [
     {
-      "label": "Sore throat onset and duration",
+      "label": "Sore throat and swallowing pain",
       "fact_ids": [
-        "sore_throat_onset",
-        "sore_throat_duration"
-      ]
-    },
-    {
-      "label": "Pain on swallowing",
-      "fact_ids": [
+        "sore_throat_duration",
         "pain_when_swallowing"
       ]
     },
     {
-      "label": "No stuffy nose",
+      "label": "No nasal congestion",
       "fact_ids": [
         "no_stuffy_nose"
       ]
@@ -295,5 +293,6 @@
         "recent_exposure_to_sick_person"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -30,7 +30,8 @@
         "diarrhoea",
         "duration",
         "three days"
-      ]
+      ],
+      "key_label": "Diarrhoea duration: three days"
     },
     {
       "id": "diarrhoea_frequency",
@@ -43,7 +44,8 @@
         "diarrhoea",
         "frequency",
         "toilet visits"
-      ]
+      ],
+      "key_label": "Diarrhoea frequency: five to six times daily"
     },
     {
       "id": "diarrhoea_character",
@@ -57,7 +59,8 @@
         "character",
         "watery",
         "loose"
-      ]
+      ],
+      "key_label": "Stool character: watery and loose"
     },
     {
       "id": "vomiting_onset",
@@ -96,7 +99,8 @@
         "dehydration",
         "fluid intake",
         "thirst"
-      ]
+      ],
+      "key_label": "Dehydration symptoms: feels dehydrated, reduced intake"
     },
     {
       "id": "appetite_reduction",
@@ -222,7 +226,7 @@
   },
   "key_points": [
     {
-      "label": "Diarrhoea: 3 days, frequent, watery",
+      "label": "Diarrhoea: 3 days, watery, frequent",
       "fact_ids": [
         "diarrhoea_duration",
         "diarrhoea_frequency",
@@ -230,10 +234,11 @@
       ]
     },
     {
-      "label": "Dehydration: thirsty, reduced intake",
+      "label": "Dehydration: symptoms and reduced intake",
       "fact_ids": [
         "dehydration_symptoms"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

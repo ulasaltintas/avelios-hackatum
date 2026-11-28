@@ -25,7 +25,8 @@
       "lay": "He started coughing two days ago.",
       "source_quote": "It’s been happening for the past two days.",
       "importance": "key",
-      "key_reason": "Acute onset of cough is a key presenting feature of bronchiolitis and helps define the timeline of illness."
+      "key_reason": "Acute onset of cough is a key presenting feature of bronchiolitis and helps define the timeline of illness.",
+      "key_label": "Cough onset: two days ago"
     },
     {
       "id": "fever_onset",
@@ -34,7 +35,8 @@
       "lay": "He had a fever starting two days ago.",
       "source_quote": "It seemed like he had a fever.",
       "importance": "key",
-      "key_reason": "Fever starting with the cough is important for characterizing the acute infectious process typical of bronchiolitis."
+      "key_reason": "Fever starting with the cough is important for characterizing the acute infectious process typical of bronchiolitis.",
+      "key_label": "Fever onset: two days ago"
     },
     {
       "id": "cough_character",
@@ -71,7 +73,8 @@
       "lay": "He sounds slightly wheezy.",
       "source_quote": "I would say he sounds slightly wheezy.",
       "importance": "key",
-      "key_reason": "Wheezing is a hallmark of bronchiolitis and helps distinguish it from other causes of cough and fever in infants."
+      "key_reason": "Wheezing is a hallmark of bronchiolitis and helps distinguish it from other causes of cough and fever in infants.",
+      "key_label": "Breathing: slight wheezing"
     },
     {
       "id": "no_whistling",
@@ -87,7 +90,8 @@
       "lay": "He hasn't gone through as many wet diapers as he normally does.",
       "source_quote": "He hasn't gone through as many wet diapers as he normally does.",
       "importance": "key",
-      "key_reason": "Reduced wet diapers indicate possible dehydration, a serious complication in infants with bronchiolitis."
+      "key_reason": "Reduced wet diapers indicate possible dehydration, a serious complication in infants with bronchiolitis.",
+      "key_label": "Wet diapers: fewer than normal"
     },
     {
       "id": "appetite",
@@ -96,7 +100,8 @@
       "lay": "His appetite hasn't been the greatest.",
       "source_quote": "Um not the greatest, no.",
       "importance": "key",
-      "key_reason": "Decreased feeding is a red flag in infants and may indicate worsening respiratory distress or risk of dehydration."
+      "key_reason": "Decreased feeding is a red flag in infants and may indicate worsening respiratory distress or risk of dehydration.",
+      "key_label": "Appetite: decreased"
     },
     {
       "id": "behavior",
@@ -338,7 +343,7 @@
       ]
     },
     {
-      "label": "Noisy breathing (wheezing)",
+      "label": "Noisy breathing",
       "fact_ids": [
         "breathing_noisy"
       ]
@@ -350,5 +355,6 @@
         "appetite"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

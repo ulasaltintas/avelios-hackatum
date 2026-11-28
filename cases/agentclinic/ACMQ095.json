@@ -32,7 +32,8 @@
         "duration",
         "healing",
         "chronic"
-      ]
+      ],
+      "key_label": "Right lower leg wound: 6 months"
     },
     {
       "id": "chronic_leg_swelling_duration",
@@ -47,7 +48,8 @@
         "duration",
         "chronic",
         "venous"
-      ]
+      ],
+      "key_label": "Chronic leg swelling: over 10 years"
     },
     {
       "id": "deep_vein_thrombosis_history",
@@ -62,7 +64,8 @@
         "leg",
         "thrombosis",
         "venous"
-      ]
+      ],
+      "key_label": "Right leg DVT: 5 years ago"
     },
     {
       "id": "family_history_leg_problems",
@@ -212,9 +215,14 @@
   },
   "key_points": [
     {
-      "label": "Chronic right leg wound and swelling",
+      "label": "Chronic right leg wound",
       "fact_ids": [
-        "large_wound_duration",
+        "large_wound_duration"
+      ]
+    },
+    {
+      "label": "Longstanding right leg swelling",
+      "fact_ids": [
         "chronic_leg_swelling_duration"
       ]
     },
@@ -224,5 +232,6 @@
         "deep_vein_thrombosis_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

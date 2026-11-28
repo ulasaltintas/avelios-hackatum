@@ -32,7 +32,8 @@
         "chest discomfort",
         "onset",
         "gardening"
-      ]
+      ],
+      "key_label": "Onset: during mild physical exertion"
     },
     {
       "id": "chest_discomfort_character",
@@ -45,7 +46,8 @@
         "chest pressure",
         "character",
         "sensation"
-      ]
+      ],
+      "key_label": "Chest discomfort: diffuse pressure sensation"
     },
     {
       "id": "nausea",
@@ -58,7 +60,8 @@
         "nausea",
         "vomiting",
         "symptoms"
-      ]
+      ],
+      "key_label": "Nausea: without vomiting"
     },
     {
       "id": "sweating",
@@ -84,7 +87,8 @@
         "pain radiation",
         "left arm",
         "shoulder"
-      ]
+      ],
+      "key_label": "Pain radiation: left arm and shoulder"
     },
     {
       "id": "no_previous_episodes",
@@ -97,7 +101,8 @@
         "previous episodes",
         "history",
         "chest discomfort"
-      ]
+      ],
+      "key_label": "No previous episodes of chest discomfort"
     },
     {
       "id": "smoking",
@@ -211,20 +216,16 @@
       "fact_ids": [
         "chest_discomfort_onset",
         "chest_discomfort_character",
-        "pain_radiation"
+        "pain_radiation",
+        "no_previous_episodes"
       ]
     },
     {
-      "label": "Associated nausea",
+      "label": "Nausea without vomiting",
       "fact_ids": [
         "nausea"
       ]
-    },
-    {
-      "label": "No prior similar episodes",
-      "fact_ids": [
-        "no_previous_episodes"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

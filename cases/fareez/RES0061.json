@@ -25,7 +25,8 @@
       "lay": "I've been feeling nauseous for the last five days.",
       "source_quote": "Well, I feel like maybe the last five days I just haven't been feeling so good and I haven't really felt like eating.",
       "importance": "key",
-      "key_reason": "Nausea for five days is a key presenting symptom of viral gastroenteritis and helps define the onset and duration of illness."
+      "key_reason": "Nausea for five days is a key presenting symptom of viral gastroenteritis and helps define the onset and duration of illness.",
+      "key_label": "Nausea duration: five days"
     },
     {
       "id": "vomiting_duration",
@@ -34,7 +35,8 @@
       "lay": "I've thrown up a few times in the last two days.",
       "source_quote": "But these last two days I've been really nauseous and I've thrown up a few times.",
       "importance": "key",
-      "key_reason": "Vomiting for two days is a core feature of viral gastroenteritis and helps distinguish it from other causes of nausea alone."
+      "key_reason": "Vomiting for two days is a core feature of viral gastroenteritis and helps distinguish it from other causes of nausea alone.",
+      "key_label": "Vomiting duration: two days"
     },
     {
       "id": "vomiting_frequency",
@@ -43,7 +45,8 @@
       "lay": "Yesterday I threw up like three or four times and then again today I threw up like two or three times.",
       "source_quote": "Mostly nauseous, but yeah, yesterday I threw up like three or four times and then again today I threw up like two or three times.",
       "importance": "key",
-      "key_reason": "The frequency of vomiting (multiple times per day) is important for assessing severity and risk of dehydration in gastroenteritis."
+      "key_reason": "The frequency of vomiting (multiple times per day) is important for assessing severity and risk of dehydration in gastroenteritis.",
+      "key_label": "Vomiting frequency: 3-4 times yesterday, 2-3 times today"
     },
     {
       "id": "no_hemoptysis",
@@ -66,7 +69,8 @@
       "lay": "No, I haven't noticed anything there.",
       "source_quote": "Umm, no, I haven't noticed anything there.",
       "importance": "key",
-      "key_reason": "Absence of diarrhea is notable, as most viral gastroenteritis presents with diarrhea; this helps distinguish from typical presentations and other GI illnesses."
+      "key_reason": "Absence of diarrhea is notable, as most viral gastroenteritis presents with diarrhea; this helps distinguish from typical presentations and other GI illnesses.",
+      "key_label": "No diarrhea"
     },
     {
       "id": "no_constipation",
@@ -285,7 +289,8 @@
       "lay": "I did and the last time I checked it was a few days ago and at that time I didn't have a fever.",
       "source_quote": "Uh, I did and the last time I checked it was a few days ago and at that time I didn't have a fever.",
       "importance": "key",
-      "key_reason": "Lack of fever helps differentiate viral gastroenteritis from other infectious or inflammatory causes that typically present with fever."
+      "key_reason": "Lack of fever helps differentiate viral gastroenteritis from other infectious or inflammatory causes that typically present with fever.",
+      "key_label": "No fever"
     },
     {
       "id": "hospitalization_history",
@@ -450,5 +455,6 @@
         "no_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

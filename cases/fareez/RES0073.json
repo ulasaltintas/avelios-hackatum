@@ -44,7 +44,8 @@
       "lay": "The congestion got really bad in the last three days.",
       "source_quote": "Yeah, so just in the last three days when the congestion got really bad.",
       "importance": "key",
-      "key_reason": "Prolonged nasal congestion (typically >10 days) is important for distinguishing bacterial sinusitis from viral rhinosinusitis, which usually resolves sooner."
+      "key_reason": "Prolonged nasal congestion (typically >10 days) is important for distinguishing bacterial sinusitis from viral rhinosinusitis, which usually resolves sooner.",
+      "key_label": "Nasal congestion: worsened over last 3 days"
     },
     {
       "id": "facial_pressure_onset",
@@ -60,7 +61,8 @@
       "lay": "I've been getting a lot of pain there as well.",
       "source_quote": "And now over the last two days I've been just feeling so much pressure around my nose and around my jaw so I've been getting a lot of pain there as well.",
       "importance": "key",
-      "key_reason": "Facial pain is a cardinal symptom of bacterial sinusitis and helps distinguish it from simple viral upper respiratory infections."
+      "key_reason": "Facial pain is a cardinal symptom of bacterial sinusitis and helps distinguish it from simple viral upper respiratory infections.",
+      "key_label": "Facial pain"
     },
     {
       "id": "nasal_discharge",
@@ -83,7 +85,8 @@
       "lay": "It's fairly clear and sometimes a bit white.",
       "source_quote": "Uh, it's fairly clear and sometimes, like a bit white.",
       "importance": "key",
-      "key_reason": "Purulent (thick, colored) nasal discharge is a key feature that helps differentiate bacterial sinusitis from viral or allergic causes."
+      "key_reason": "Purulent (thick, colored) nasal discharge is a key feature that helps differentiate bacterial sinusitis from viral or allergic causes.",
+      "key_label": "Nasal discharge: clear to white"
     },
     {
       "id": "nasal_obstruction",
@@ -427,9 +430,10 @@
   },
   "key_points": [
     {
-      "label": "Nasal congestion duration",
+      "label": "Nasal symptoms and duration",
       "fact_ids": [
-        "congestion_duration"
+        "congestion_duration",
+        "nasal_discharge_character"
       ]
     },
     {
@@ -437,12 +441,7 @@
       "fact_ids": [
         "facial_pain_onset"
       ]
-    },
-    {
-      "label": "Nasal discharge character",
-      "fact_ids": [
-        "nasal_discharge_character"
-      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -25,7 +25,8 @@
       "lay": "It's been going on for 4 or 5 days now.",
       "source_quote": "I've just had a real like a real bad cough. Umm, it's been going on for 4 or 5 days now umm, and I'm just, I'm having some trouble breathing.",
       "importance": "key",
-      "key_reason": "The duration of cough (4-5 days) is essential to establish the acute onset typical of pneumonia."
+      "key_reason": "The duration of cough (4-5 days) is essential to establish the acute onset typical of pneumonia.",
+      "key_label": "Cough duration: 4-5 days"
     },
     {
       "id": "shortness_of_breath",
@@ -34,7 +35,8 @@
       "lay": "I just overall I just feel like yeah, I'm I'm short of breath.",
       "source_quote": "Yeah, yeah, I just overall I just feel like yeah, I'm I'm short of breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath is a key symptom indicating lower respiratory tract involvement, which is typical in pneumonia."
+      "key_reason": "Shortness of breath is a key symptom indicating lower respiratory tract involvement, which is typical in pneumonia.",
+      "key_label": "Shortness of breath"
     },
     {
       "id": "cough_character",
@@ -43,7 +45,8 @@
       "lay": "I'm coughing up like gunky green stuff.",
       "source_quote": "I'm coughing up like gunky green stuff.",
       "importance": "key",
-      "key_reason": "A productive cough with green sputum suggests a bacterial lower respiratory tract infection, supporting pneumonia over other causes."
+      "key_reason": "A productive cough with green sputum suggests a bacterial lower respiratory tract infection, supporting pneumonia over other causes.",
+      "key_label": "Productive cough: green sputum"
     },
     {
       "id": "fever",
@@ -52,7 +55,8 @@
       "lay": "I feel like I've probably had a fever the last couple nights.",
       "source_quote": "I feel like I've I've probably had a fever the last couple nights.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of pneumonia and helps distinguish it from non-infective causes of cough."
+      "key_reason": "Fever is a cardinal symptom of pneumonia and helps distinguish it from non-infective causes of cough.",
+      "key_label": "Fever: last couple of nights"
     },
     {
       "id": "chest_pain",
@@ -61,7 +65,8 @@
       "lay": "Feels a little like it hurts a little bit, like when I breathe in.",
       "source_quote": "Feels a little like it hurts a little bit, like when I when I breathe in.",
       "importance": "key",
-      "key_reason": "Pleuritic chest pain (pain on breathing in) is a classic feature of pneumonia and helps differentiate it from upper respiratory infections."
+      "key_reason": "Pleuritic chest pain (pain on breathing in) is a classic feature of pneumonia and helps differentiate it from upper respiratory infections.",
+      "key_label": "Chest pain: mild, on inspiration"
     },
     {
       "id": "fatigue",
@@ -293,10 +298,11 @@
       ]
     },
     {
-      "label": "Fever: recent night fevers",
+      "label": "Fever: last couple of nights",
       "fact_ids": [
         "fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

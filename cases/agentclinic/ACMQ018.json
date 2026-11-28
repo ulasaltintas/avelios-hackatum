@@ -30,7 +30,8 @@
         "skin lesion",
         "duration",
         "onset"
-      ]
+      ],
+      "key_label": "Skin lesion: present for 1 month"
     },
     {
       "id": "skin_lesion_character",
@@ -43,7 +44,8 @@
         "lesion character",
         "size",
         "progression"
-      ]
+      ],
+      "key_label": "Lesion character: started as small red spot, increased in size"
     },
     {
       "id": "ant_bite_history",
@@ -69,7 +71,8 @@
         "pain",
         "ulcer",
         "lesion"
-      ]
+      ],
+      "key_label": "Painful ulcerative lesion: right leg"
     },
     {
       "id": "central_necrotic_base",
@@ -258,17 +261,13 @@
   },
   "key_points": [
     {
-      "label": "Skin lesion onset and progression",
+      "label": "Chronic, enlarging painful leg ulcer",
       "fact_ids": [
         "skin_lesion_onset",
-        "skin_lesion_character"
-      ]
-    },
-    {
-      "label": "Painful ulcer on right leg",
-      "fact_ids": [
+        "skin_lesion_character",
         "painful_ulcer"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

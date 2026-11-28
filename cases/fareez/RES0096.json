@@ -31,7 +31,8 @@
       "lay": "I've just been feeling very short of breath recently.",
       "source_quote": "P: Uh, I have just been feeling very short of breath recently.",
       "importance": "key",
-      "key_reason": "Recent onset of shortness of breath is the primary presenting symptom and is essential for identifying an acute exacerbation."
+      "key_reason": "Recent onset of shortness of breath is the primary presenting symptom and is essential for identifying an acute exacerbation.",
+      "key_label": "Shortness of breath: recent onset"
     },
     {
       "id": "shortness_of_breath_activity",
@@ -47,7 +48,8 @@
       "lay": "I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now.",
       "source_quote": "P: I've had a cough for a while, the past five, ten years, but I feel that it's been a little bit more frequent now.",
       "importance": "key",
-      "key_reason": "A chronic cough with recent increase in frequency is characteristic of COPD and helps distinguish an exacerbation from other acute respiratory illnesses."
+      "key_reason": "A chronic cough with recent increase in frequency is characteristic of COPD and helps distinguish an exacerbation from other acute respiratory illnesses.",
+      "key_label": "Cough: chronic, increased frequency recently"
     },
     {
       "id": "cough_sputum",
@@ -56,7 +58,8 @@
       "lay": "Most of the times, yes.",
       "source_quote": "P: Most of the times, yes.",
       "importance": "key",
-      "key_reason": "Sputum production is a key feature of COPD exacerbation and helps differentiate it from other causes of cough."
+      "key_reason": "Sputum production is a key feature of COPD exacerbation and helps differentiate it from other causes of cough.",
+      "key_label": "Cough sputum: usually present"
     },
     {
       "id": "cough_change",
@@ -191,7 +194,8 @@
       "lay": "Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol.",
       "source_quote": "P: Yeah, I've been diagnosed with COPD, with, uh, high blood pressure and high cholesterol.",
       "importance": "key",
-      "key_reason": "A known history of COPD is crucial for diagnosing an exacerbation rather than a new respiratory condition."
+      "key_reason": "A known history of COPD is crucial for diagnosing an exacerbation rather than a new respiratory condition.",
+      "key_label": "Previous conditions: COPD, hypertension, hyperlipidemia"
     },
     {
       "id": "medication_lipitor",
@@ -207,7 +211,8 @@
       "lay": "I only have two cigarettes a day.",
       "source_quote": "P: I've got it down quite a bit. I only have two cigarettes a day.",
       "importance": "key",
-      "key_reason": "Current smoking is a major risk factor for COPD and its exacerbations, making it essential to elicit."
+      "key_reason": "Current smoking is a major risk factor for COPD and its exacerbations, making it essential to elicit.",
+      "key_label": "Smoking: 2 cigarettes per day"
     },
     {
       "id": "alcohol_use",
@@ -296,5 +301,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -27,7 +27,8 @@
       "lay": "It's just in my left shoulder.",
       "source_quote": "Just in my left shoulder.",
       "importance": "key",
-      "key_reason": "Pain localized to the left shoulder is essential to establish the anatomical site affected in rotator cuff impingement."
+      "key_reason": "Pain localized to the left shoulder is essential to establish the anatomical site affected in rotator cuff impingement.",
+      "key_label": "Left shoulder pain"
     },
     {
       "id": "shoulder_pain_onset",
@@ -57,7 +58,8 @@
       "lay": "If I just carry anything with my left arm or if I have to lift anything or place it on my shoulder like it really hurts.",
       "source_quote": "If I just if I carry anything with my left arm or if I have to lift anything or place it on my shoulder like it really hurts.",
       "importance": "key",
-      "key_reason": "Pain worsened by lifting or carrying objects is characteristic of rotator cuff impingement and helps distinguish it from other causes of shoulder pain."
+      "key_reason": "Pain worsened by lifting or carrying objects is characteristic of rotator cuff impingement and helps distinguish it from other causes of shoulder pain.",
+      "key_label": "Pain with lifting or carrying left arm"
     },
     {
       "id": "shoulder_pain_relief",
@@ -80,7 +82,8 @@
       "lay": "I did have some issues with the same shoulder, which is why I kind of stopped playing tennis.",
       "source_quote": "I did have some issues with the same shoulder, which is why I kind of stopped playing tennis.",
       "importance": "key",
-      "key_reason": "A history of overuse injury to the shoulder is a significant risk factor for developing rotator cuff impingement."
+      "key_reason": "A history of overuse injury to the shoulder is a significant risk factor for developing rotator cuff impingement.",
+      "key_label": "Previous left shoulder overuse injury"
     },
     {
       "id": "no_trauma",
@@ -215,7 +218,8 @@
       "lay": "It's been pretty painful like I kind of wake up every time I accidentally go on to my left side.",
       "source_quote": "It's been pretty painful like I kind of wake up every time I accidentally go on to my left side.",
       "importance": "key",
-      "key_reason": "Pain that worsens at night when lying on the affected side is a classic feature of rotator cuff impingement and helps differentiate it from other shoulder pathologies."
+      "key_reason": "Pain that worsens at night when lying on the affected side is a classic feature of rotator cuff impingement and helps differentiate it from other shoulder pathologies.",
+      "key_label": "Pain when lying on left side at night"
     },
     {
       "id": "decreased_range_of_motion",
@@ -224,7 +228,8 @@
       "lay": "It does hurt like when I try to lift my arm up.",
       "source_quote": "It does hurt like when I try to lift my arm up.",
       "importance": "key",
-      "key_reason": "Decreased range of motion is a key functional impairment in rotator cuff impingement and must be elicited."
+      "key_reason": "Decreased range of motion is a key functional impairment in rotator cuff impingement and must be elicited.",
+      "key_label": "Decreased left shoulder range of motion"
     },
     {
       "id": "no_altered_sensation",
@@ -308,21 +313,22 @@
       "label": "Left shoulder pain and triggers",
       "fact_ids": [
         "shoulder_pain_location",
-        "shoulder_pain_triggers",
-        "sleep_pain"
+        "shoulder_pain_triggers"
       ]
     },
     {
-      "label": "History of left shoulder overuse",
+      "label": "Previous left shoulder overuse injury",
       "fact_ids": [
         "shoulder_pain_previous_injury"
       ]
     },
     {
-      "label": "Reduced left shoulder movement",
+      "label": "Pain at night and limited movement",
       "fact_ids": [
+        "sleep_pain",
         "decreased_range_of_motion"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

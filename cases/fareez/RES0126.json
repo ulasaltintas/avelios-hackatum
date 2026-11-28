@@ -23,7 +23,8 @@
       "lay": "Shortness of breath started about two months ago.",
       "source_quote": "About two months ago.",
       "importance": "key",
-      "key_reason": "The onset of shortness of breath is essential to characterize the acute change that defines a COPD exacerbation."
+      "key_reason": "The onset of shortness of breath is essential to characterize the acute change that defines a COPD exacerbation.",
+      "key_label": "Shortness of breath onset: about two months ago"
     },
     {
       "id": "shortness_of_breath_duration",
@@ -46,7 +47,8 @@
       "lay": "The cough has gotten worse.",
       "source_quote": "the cough is gotten worse.",
       "importance": "key",
-      "key_reason": "Worsening of cough is a cardinal symptom of COPD exacerbation and helps distinguish it from stable COPD."
+      "key_reason": "Worsening of cough is a cardinal symptom of COPD exacerbation and helps distinguish it from stable COPD.",
+      "key_label": "Cough worsening"
     },
     {
       "id": "sputum_color",
@@ -55,7 +57,8 @@
       "lay": "The sputum is pink in color.",
       "source_quote": "it's pink in color.",
       "importance": "key",
-      "key_reason": "Change in sputum color (especially to purulent) is a key feature of infective COPD exacerbation and helps differentiate from non-infective causes."
+      "key_reason": "Change in sputum color (especially to purulent) is a key feature of infective COPD exacerbation and helps differentiate from non-infective causes.",
+      "key_label": "Sputum color: pink"
     },
     {
       "id": "hemoptysis",
@@ -64,7 +67,8 @@
       "lay": "Sometimes I cough up streaks of blood.",
       "source_quote": "Streaks of blood here and there.",
       "importance": "key",
-      "key_reason": "Hemoptysis is a red flag that may indicate a more serious underlying pathology such as infection, malignancy, or pulmonary embolism."
+      "key_reason": "Hemoptysis is a red flag that may indicate a more serious underlying pathology such as infection, malignancy, or pulmonary embolism.",
+      "key_label": "Hemoptysis: streaks of blood in sputum"
     },
     {
       "id": "shortness_of_breath_constant",
@@ -122,7 +126,8 @@
       "lay": "I have a mild fever.",
       "source_quote": "I have a mild fever.",
       "importance": "key",
-      "key_reason": "Fever suggests an infective trigger for the exacerbation and helps distinguish from non-infective causes of breathlessness."
+      "key_reason": "Fever suggests an infective trigger for the exacerbation and helps distinguish from non-infective causes of breathlessness.",
+      "key_label": "Fever: mild"
     },
     {
       "id": "fever_onset",
@@ -159,7 +164,8 @@
       "lay": "I smoke a pack a day.",
       "source_quote": "I smoke, I smoke a pack a day.",
       "importance": "key",
-      "key_reason": "Smoking is the most important risk factor for COPD and its exacerbations, and must be established in the history."
+      "key_reason": "Smoking is the most important risk factor for COPD and its exacerbations, and must be established in the history.",
+      "key_label": "Smoking: a pack a day"
     },
     {
       "id": "smoking_duration",
@@ -279,5 +285,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

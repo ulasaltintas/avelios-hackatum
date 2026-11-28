@@ -30,7 +30,8 @@
       "lay": "I think it started probably like around 10 days ago.",
       "source_quote": "P: The cough, I think it started uh probably like around 10 days ago.",
       "importance": "key",
-      "key_reason": "The onset of cough 10 days ago is essential to establish the timeline and acute nature of the illness."
+      "key_reason": "The onset of cough 10 days ago is essential to establish the timeline and acute nature of the illness.",
+      "key_label": "Cough onset: around 10 days ago"
     },
     {
       "id": "cough_duration",
@@ -46,7 +47,8 @@
       "lay": "It's more just like, I'm not bringing anything up, it's more like a dry cough.",
       "source_quote": "P: Um, yeah I would say it's getting a little bit harsh. It's more just like, I'm not bringing anything up, it's more like a dry cough.",
       "importance": "key",
-      "key_reason": "A dry, worsening cough helps characterize the respiratory symptoms typical of many viral illnesses."
+      "key_reason": "A dry, worsening cough helps characterize the respiratory symptoms typical of many viral illnesses.",
+      "key_label": "Cough character: dry, getting harsher"
     },
     {
       "id": "cough_severity",
@@ -62,7 +64,8 @@
       "lay": "That just started in the last uh I think 3 days.",
       "source_quote": "P: That just started in the last uh I think 3 days.",
       "importance": "key",
-      "key_reason": "The development of shortness of breath 3 days ago is a key symptom that may indicate progression or severity of the illness."
+      "key_reason": "The development of shortness of breath 3 days ago is a key symptom that may indicate progression or severity of the illness.",
+      "key_label": "Shortness of breath onset: 3 days ago"
     },
     {
       "id": "shortness_of_breath_severity",
@@ -78,7 +81,8 @@
       "lay": "I think it also started in like, I would say, for the last three days I've been getting uh diarrhea.",
       "source_quote": "P: Yes, I think it also started in like, I would say, for the last three days I've been getting uh diarrhea.",
       "importance": "key",
-      "key_reason": "The onset of bowel changes 3 days ago is important as it suggests a systemic or gastrointestinal component, which can occur in viral illnesses."
+      "key_reason": "The onset of bowel changes 3 days ago is important as it suggests a systemic or gastrointestinal component, which can occur in viral illnesses.",
+      "key_label": "Bowel changes onset: 3 days ago"
     },
     {
       "id": "bowel_changes_frequency",
@@ -94,7 +98,8 @@
       "lay": "It's mostly liquid.",
       "source_quote": "P: Like a little bit, but it's mostly liquidy.",
       "importance": "key",
-      "key_reason": "Liquid, frequent stools are a defining feature of the gastrointestinal symptoms and help distinguish viral gastroenteritis from other causes."
+      "key_reason": "Liquid, frequent stools are a defining feature of the gastrointestinal symptoms and help distinguish viral gastroenteritis from other causes.",
+      "key_label": "Stool mostly liquid"
     },
     {
       "id": "no_hemoptysis",
@@ -187,7 +192,8 @@
       "lay": "I do have diabetes.",
       "source_quote": "P: Uh, so I do have diabetes and high blood pressure.",
       "importance": "key",
-      "key_reason": "A history of diabetes is a significant risk factor for complications from viral illnesses and may influence management decisions."
+      "key_reason": "A history of diabetes is a significant risk factor for complications from viral illnesses and may influence management decisions.",
+      "key_label": "History of diabetes"
     },
     {
       "id": "hypertension",
@@ -323,7 +329,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: dry, harsher, 10 days duration",
+      "label": "Cough: dry, harsher, 10 days onset",
       "fact_ids": [
         "cough_onset",
         "cough_character"
@@ -348,5 +354,6 @@
         "diabetes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

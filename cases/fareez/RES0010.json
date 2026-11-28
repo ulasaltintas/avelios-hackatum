@@ -23,7 +23,8 @@
       "lay": "It started last night.",
       "source_quote": "Yeah, so I have like a really sore throat, started last night.",
       "importance": "key",
-      "key_reason": "Establishing the onset of sore throat is essential to characterize the main complaint and guide differential diagnosis."
+      "key_reason": "Establishing the onset of sore throat is essential to characterize the main complaint and guide differential diagnosis.",
+      "key_label": "Onset: last night"
     },
     {
       "id": "sore_throat_duration",
@@ -31,8 +32,8 @@
       "clinical": "Duration of sore throat symptoms.",
       "lay": "I've had it for one night.",
       "source_quote": "Yeah, I just I think it's getting worse.",
-      "importance": "key",
-      "key_reason": "Duration helps distinguish between acute and chronic causes of sore throat, which is key for diagnosis and management."
+      "importance": "supporting",
+      "key_duplicate_of": "sore_throat_onset"
     },
     {
       "id": "sore_throat_character",
@@ -41,7 +42,8 @@
       "lay": "It's at the back of my throat and it's kind of burning.",
       "source_quote": "It's at the back of my throat and it's kind of burning.",
       "importance": "key",
-      "key_reason": "The character of the sore throat (e.g., severity, burning, scratchy) helps differentiate viral from bacterial or other causes."
+      "key_reason": "The character of the sore throat (e.g., severity, burning, scratchy) helps differentiate viral from bacterial or other causes.",
+      "key_label": "Sore throat: burning at back of throat"
     },
     {
       "id": "difficulty_swallowing",
@@ -50,7 +52,8 @@
       "lay": "It hurts when I swallow.",
       "source_quote": "I said it hurts when I swallow, right.",
       "importance": "key",
-      "key_reason": "Difficulty swallowing is a core symptom that can indicate severity and help distinguish pharyngitis from other conditions."
+      "key_reason": "Difficulty swallowing is a core symptom that can indicate severity and help distinguish pharyngitis from other conditions.",
+      "key_label": "Painful swallowing"
     },
     {
       "id": "hoarse_voice",
@@ -122,7 +125,8 @@
       "lay": "I think when I first got here, they took my temperature and said it was like pretty high.",
       "source_quote": "I think when I first got here, they took my temperature and said it was like it was like pretty high.",
       "importance": "key",
-      "key_reason": "Fever is a common associated symptom in pharyngitis and helps assess the likelihood of infection."
+      "key_reason": "Fever is a common associated symptom in pharyngitis and helps assess the likelihood of infection.",
+      "key_label": "Fever: high temperature on arrival"
     },
     {
       "id": "mild_belly_soreness",
@@ -194,7 +198,8 @@
       "lay": "My girlfriend said that her throat was feeling a little sore.",
       "source_quote": "Uh, my my girlfriend said that she was kind of, that her throat was feeling a little sore.",
       "importance": "key",
-      "key_reason": "Recent contact with a person with a sore throat is a key risk factor for infectious pharyngitis, supporting the diagnosis."
+      "key_reason": "Recent contact with a person with a sore throat is a key risk factor for infectious pharyngitis, supporting the diagnosis.",
+      "key_label": "Contact: girlfriend with sore throat"
     },
     {
       "id": "no_recent_travel",
@@ -318,12 +323,11 @@
       "label": "Sore throat details",
       "fact_ids": [
         "sore_throat_onset",
-        "sore_throat_duration",
         "sore_throat_character"
       ]
     },
     {
-      "label": "Difficulty swallowing",
+      "label": "Painful swallowing",
       "fact_ids": [
         "difficulty_swallowing"
       ]
@@ -340,5 +344,6 @@
         "contact_with_sick_person"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

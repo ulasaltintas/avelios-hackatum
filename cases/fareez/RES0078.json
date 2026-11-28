@@ -23,7 +23,8 @@
       "lay": "It started about three or four days ago.",
       "source_quote": "It started about, like, three or four days ago.",
       "importance": "key",
-      "key_reason": "The onset of breathing difficulties is essential to establish the acute nature of the illness and is a cardinal symptom in acute bronchitis."
+      "key_reason": "The onset of breathing difficulties is essential to establish the acute nature of the illness and is a cardinal symptom in acute bronchitis.",
+      "key_label": "Breathing difficulties: started about three or four days ago"
     },
     {
       "id": "breathing_difficulties_duration",
@@ -46,7 +47,8 @@
       "lay": "I've had a cough as well, over these last few days.",
       "source_quote": "I did have a, uh, yeah, I've had a cough as well, over these last few days.",
       "importance": "key",
-      "key_reason": "Cough is the hallmark symptom of acute bronchitis and must be elicited to support the diagnosis."
+      "key_reason": "Cough is the hallmark symptom of acute bronchitis and must be elicited to support the diagnosis.",
+      "key_label": "Cough: present for last few days"
     },
     {
       "id": "cough_character",
@@ -55,7 +57,8 @@
       "lay": "I've been bringing up some whitish sputum.",
       "source_quote": "I've been bringing up, some, like, uh, whitish sputum.",
       "importance": "key",
-      "key_reason": "A productive cough with whitish or clear sputum helps distinguish acute bronchitis from other causes of cough such as pneumonia (which may have purulent sputum) or asthma (which is often dry)."
+      "key_reason": "A productive cough with whitish or clear sputum helps distinguish acute bronchitis from other causes of cough such as pneumonia (which may have purulent sputum) or asthma (which is often dry).",
+      "key_label": "Cough: whitish sputum"
     },
     {
       "id": "sputum_color",
@@ -127,7 +130,8 @@
       "lay": "Deep breathing hurts.",
       "source_quote": "Deep breathing hurts?",
       "importance": "key",
-      "key_reason": "Chest pain that worsens with deep breathing suggests pleuritic pain, which can occur in acute bronchitis and helps differentiate from cardiac causes."
+      "key_reason": "Chest pain that worsens with deep breathing suggests pleuritic pain, which can occur in acute bronchitis and helps differentiate from cardiac causes.",
+      "key_label": "Chest pain: worse with deep breathing"
     },
     {
       "id": "sore_throat_present",
@@ -143,7 +147,8 @@
       "lay": "I have felt hot but no chills.",
       "source_quote": "I have felt hot but no chills.",
       "importance": "key",
-      "key_reason": "Fever is a common feature in acute bronchitis and helps distinguish it from non-infective causes of cough and chest pain."
+      "key_reason": "Fever is a common feature in acute bronchitis and helps distinguish it from non-infective causes of cough and chest pain.",
+      "key_label": "Feverish feeling: hot, no chills"
     },
     {
       "id": "fatigue_present",
@@ -362,5 +367,6 @@
         "fever_present"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

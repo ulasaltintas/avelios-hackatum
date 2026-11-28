@@ -32,7 +32,8 @@
         "history",
         "symptoms",
         "energy"
-      ]
+      ],
+      "key_label": "Fatigue: 6 months"
     },
     {
       "id": "weight_loss",
@@ -47,7 +48,8 @@
         "duration",
         "amount",
         "symptoms"
-      ]
+      ],
+      "key_label": "Weight loss: 5 kg over 6 months"
     },
     {
       "id": "good_appetite",
@@ -209,11 +211,12 @@
   },
   "key_points": [
     {
-      "label": "Fatigue and weight loss over 6 months",
+      "label": "Fatigue and weight loss",
       "fact_ids": [
         "fatigue_duration",
         "weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

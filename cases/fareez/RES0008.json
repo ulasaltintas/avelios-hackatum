@@ -25,7 +25,8 @@
       "lay": "I just started to not feel so well and I've been having this cough.",
       "source_quote": "I just started to not feel so well and I've been having this cough and trouble breathing.",
       "importance": "key",
-      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
+      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions.",
+      "key_label": "Cough: started a few days ago"
     },
     {
       "id": "cough_duration",
@@ -48,7 +49,8 @@
       "lay": "It's like a dark greenish yellow colour.",
       "source_quote": "It's like a dark greenish yellow colour.",
       "importance": "key",
-      "key_reason": "Dark greenish yellow sputum suggests a bacterial infection, supporting pneumonia over non-infective causes of cough."
+      "key_reason": "Dark greenish yellow sputum suggests a bacterial infection, supporting pneumonia over non-infective causes of cough.",
+      "key_label": "Sputum color: dark greenish yellow"
     },
     {
       "id": "pain_onset",
@@ -78,7 +80,8 @@
       "lay": "I would say more so when I cough or if I'm like taking a big breath.",
       "source_quote": "I would say more so when I cough or if I'm like taking a big breath.",
       "importance": "key",
-      "key_reason": "Pleuritic chest pain (worse with coughing or deep breaths) is characteristic of pneumonia with pleural involvement and helps distinguish it from cardiac or musculoskeletal pain."
+      "key_reason": "Pleuritic chest pain (worse with coughing or deep breaths) is characteristic of pneumonia with pleural involvement and helps distinguish it from cardiac or musculoskeletal pain.",
+      "key_label": "Pain triggers: worse with cough or deep breath"
     },
     {
       "id": "pain_activity",
@@ -94,7 +97,8 @@
       "lay": "I checked my temperature earlier today and it was like 38.6.",
       "source_quote": "I checked my temperature earlier today and it was like 38.6 so that was one of the reasons why I wanted to come in actually.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of pneumonia and helps differentiate it from non-infective respiratory conditions."
+      "key_reason": "Fever is a cardinal symptom of pneumonia and helps differentiate it from non-infective respiratory conditions.",
+      "key_label": "Fever: 38.6°C"
     },
     {
       "id": "smoking",
@@ -126,7 +130,8 @@
       "lay": "Um yeah, I have type 2 diabetes.",
       "source_quote": "Um yeah, I have type 2 diabetes.",
       "importance": "key",
-      "key_reason": "Diabetes is a significant risk factor for pneumonia due to impaired immune response."
+      "key_reason": "Diabetes is a significant risk factor for pneumonia due to impaired immune response.",
+      "key_label": "Type 2 diabetes"
     },
     {
       "id": "diabetes_medication",
@@ -250,5 +255,6 @@
         "diabetes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

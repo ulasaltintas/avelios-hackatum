@@ -35,7 +35,8 @@
         "itching",
         "skin",
         "symptoms"
-      ]
+      ],
+      "key_label": "Generalized rash: 3 days"
     },
     {
       "id": "severe_itching",
@@ -50,7 +51,8 @@
         "skin",
         "rash",
         "symptoms"
-      ]
+      ],
+      "key_label": "Severe itching with rash"
     },
     {
       "id": "difficulty_sleeping",
@@ -272,11 +274,12 @@
   },
   "key_points": [
     {
-      "label": "Rash and itching",
+      "label": "Rash duration and itching",
       "fact_ids": [
         "generalized_rash_duration",
         "severe_itching"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

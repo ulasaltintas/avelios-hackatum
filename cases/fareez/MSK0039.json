@@ -23,7 +23,8 @@
       "lay": "I think I broke my leg or something.",
       "source_quote": "I think I broke my leg or something.",
       "importance": "key",
-      "key_reason": "Acute onset of leg injury is essential to establish the traumatic nature of the event, which is typical for a tibial fracture."
+      "key_reason": "Acute onset of leg injury is essential to establish the traumatic nature of the event, which is typical for a tibial fracture.",
+      "key_label": "Acute leg injury"
     },
     {
       "id": "leg_injury_duration",
@@ -39,7 +40,8 @@
       "lay": "My foot slipped and got caught in my dress and I fell down and twisted my leg.",
       "source_quote": "my foot uh slipped right onto, it got caught in my dress and it just kind of slipped and I I felt right on my, my leg kind of twisted and I fell down.",
       "importance": "key",
-      "key_reason": "The mechanism of injury (slipping and twisting during dance) is crucial as it suggests a high-risk event for a fracture and helps differentiate from atraumatic causes of leg pain."
+      "key_reason": "The mechanism of injury (slipping and twisting during dance) is crucial as it suggests a high-risk event for a fracture and helps differentiate from atraumatic causes of leg pain.",
+      "key_label": "Mechanism: slipped, fell, twisted leg in dance class"
     },
     {
       "id": "leg_injury_weight_bearing",
@@ -48,7 +50,8 @@
       "lay": "No, not really. I had to come in the ambulance.",
       "source_quote": "No, not really. I I had to come in the ambulance.",
       "importance": "key",
-      "key_reason": "Inability to bear weight is a key discriminating feature for a significant bony injury such as a tibial fracture, as opposed to a soft tissue injury."
+      "key_reason": "Inability to bear weight is a key discriminating feature for a significant bony injury such as a tibial fracture, as opposed to a soft tissue injury.",
+      "key_label": "Unable to bear weight on injured leg"
     },
     {
       "id": "leg_injury_location",
@@ -57,7 +60,8 @@
       "lay": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg.",
       "source_quote": "It's pretty much my whole lower leg is painful, but I think where it looks like it broke is like the middle part of my lower leg.",
       "importance": "key",
-      "key_reason": "Pain localized to the mid-shaft of the lower leg helps pinpoint the likely site of fracture and distinguishes it from injuries to the ankle, knee, or soft tissues."
+      "key_reason": "Pain localized to the mid-shaft of the lower leg helps pinpoint the likely site of fracture and distinguishes it from injuries to the ankle, knee, or soft tissues.",
+      "key_label": "Pain: middle lower leg"
     },
     {
       "id": "leg_injury_pain_character",
@@ -87,7 +91,8 @@
       "lay": "I do feel some numbness, tingling just below where it happened.",
       "source_quote": "I do feel some numbness, tingling just below where it happened.",
       "importance": "key",
-      "key_reason": "Numbness and tingling below the injury site is a red flag for possible neurovascular compromise, which is a limb-threatening complication of tibial fractures."
+      "key_reason": "Numbness and tingling below the injury site is a red flag for possible neurovascular compromise, which is a limb-threatening complication of tibial fractures.",
+      "key_label": "Numbness, tingling below injury site"
     },
     {
       "id": "no_other_pain",
@@ -365,7 +370,7 @@
       ]
     },
     {
-      "label": "Pain and weight bearing",
+      "label": "Pain, weight bearing, and location",
       "fact_ids": [
         "leg_injury_weight_bearing",
         "leg_injury_location"
@@ -377,5 +382,6 @@
         "leg_injury_numbness"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

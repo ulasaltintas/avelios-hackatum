@@ -23,7 +23,8 @@
       "lay": "The runny nose started first.",
       "source_quote": "I think the runny nose is what, what started first.",
       "importance": "key",
-      "key_reason": "Onset of runny nose is a key presenting feature of a viral upper respiratory infection and helps define the main complaint."
+      "key_reason": "Onset of runny nose is a key presenting feature of a viral upper respiratory infection and helps define the main complaint.",
+      "key_label": "Runny nose started first"
     },
     {
       "id": "sneezing_onset",
@@ -39,7 +40,8 @@
       "lay": "She did start to cough actually after that.",
       "source_quote": "Yeah, so she she did start to cough actually after that.",
       "importance": "key",
-      "key_reason": "Onset of dry cough is a core symptom of viral URTI and helps distinguish it from other causes of cough."
+      "key_reason": "Onset of dry cough is a core symptom of viral URTI and helps distinguish it from other causes of cough.",
+      "key_label": "Dry cough started after runny nose"
     },
     {
       "id": "dry_cough_duration",
@@ -83,7 +85,8 @@
       "lay": "She did feel a bit warm to touch.",
       "source_quote": "she did feel a bit warm to touch and has looked a bit flushed in her face.",
       "importance": "key",
-      "key_reason": "Presence or absence of fever is important for assessing the severity and nature of the infection and helps differentiate viral from some bacterial causes."
+      "key_reason": "Presence or absence of fever is important for assessing the severity and nature of the infection and helps differentiate viral from some bacterial causes.",
+      "key_label": "Felt a bit warm to touch"
     },
     {
       "id": "irritability",
@@ -113,7 +116,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "No, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of productive cough (no green/yellow sputum or blood) helps distinguish viral URTI from bacterial infections or pneumonia."
+      "key_reason": "Absence of productive cough (no green/yellow sputum or blood) helps distinguish viral URTI from bacterial infections or pneumonia.",
+      "key_label": "No coughing up green, yellow, or blood"
     },
     {
       "id": "no_fever",
@@ -297,23 +301,29 @@
   },
   "key_points": [
     {
-      "label": "Runny nose onset",
+      "label": "Runny nose started first",
       "fact_ids": [
         "runny_nose_onset"
       ]
     },
     {
-      "label": "Dry cough onset, not productive",
+      "label": "Dry cough followed runny nose",
       "fact_ids": [
-        "dry_cough_onset",
-        "no_coughing_up_material"
+        "dry_cough_onset"
       ]
     },
     {
-      "label": "Fever present",
+      "label": "Feverish sensation",
       "fact_ids": [
         "fever"
       ]
+    },
+    {
+      "label": "No productive cough",
+      "fact_ids": [
+        "no_coughing_up_material"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

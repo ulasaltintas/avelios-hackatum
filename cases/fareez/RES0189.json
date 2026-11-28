@@ -28,7 +28,8 @@
       "lay": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath.",
       "source_quote": "I've been having a lot of trouble in the last two weeks of especially this past week of just a lot of shortness of breath.",
       "importance": "key",
-      "key_reason": "Worsening shortness of breath over two weeks is the cardinal symptom of a COPD exacerbation."
+      "key_reason": "Worsening shortness of breath over two weeks is the cardinal symptom of a COPD exacerbation.",
+      "key_label": "Shortness of breath: 2 weeks, worse in last week"
     },
     {
       "id": "cough_duration",
@@ -37,7 +38,8 @@
       "lay": "I'm getting a lot of coughing as well and producing a lot of material.",
       "source_quote": "I'm getting a lot of coughing as well and producing a lot of material.",
       "importance": "key",
-      "key_reason": "Worsening cough over two weeks is a key feature of a COPD exacerbation and helps distinguish it from stable COPD."
+      "key_reason": "Worsening cough over two weeks is a key feature of a COPD exacerbation and helps distinguish it from stable COPD.",
+      "key_label": "Cough: 2 weeks, worse in last week"
     },
     {
       "id": "sputum_color_change",
@@ -46,7 +48,8 @@
       "lay": "Usually the color is like clear to whitish but right now it's a bit more yellow.",
       "source_quote": "Usually the color is like clear to whitish but right now it's a bit more yellow.",
       "importance": "key",
-      "key_reason": "Change in sputum color from clear to yellow suggests an infective trigger for the COPD exacerbation."
+      "key_reason": "Change in sputum color from clear to yellow suggests an infective trigger for the COPD exacerbation.",
+      "key_label": "Sputum color: now yellow, was clear/white"
     },
     {
       "id": "shortness_of_breath_onset",
@@ -230,7 +233,8 @@
       "lay": "I was diagnosed with COPD in my 60s. Probably like 10 years ago.",
       "source_quote": "I was diagnosed with COPD in my 60s. Probably like 10 years ago.",
       "importance": "key",
-      "key_reason": "A prior diagnosis of COPD is essential to confirm this is an exacerbation rather than a new respiratory illness."
+      "key_reason": "A prior diagnosis of COPD is essential to confirm this is an exacerbation rather than a new respiratory illness.",
+      "key_label": "COPD diagnosed about 10 years ago"
     },
     {
       "id": "past_medical_history_high_blood_pressure",
@@ -316,7 +320,8 @@
       "lay": "Probably at least 45 years.",
       "source_quote": "Probably at least 45 years.",
       "importance": "key",
-      "key_reason": "A long history of smoking is the primary risk factor for COPD and its exacerbations."
+      "key_reason": "A long history of smoking is the primary risk factor for COPD and its exacerbations.",
+      "key_label": "Smoking duration: about 45 years"
     },
     {
       "id": "no_family_lung_conditions",
@@ -388,5 +393,6 @@
         "smoking_duration"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

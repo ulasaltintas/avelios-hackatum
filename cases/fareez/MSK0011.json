@@ -31,7 +31,8 @@
       "lay": "Yeah it started hurting right away.",
       "source_quote": "P: Yeah it started hurting right away.",
       "importance": "key",
-      "key_reason": "Immediate onset of pain after trauma is crucial for diagnosing an acute fracture."
+      "key_reason": "Immediate onset of pain after trauma is crucial for diagnosing an acute fracture.",
+      "key_label": "Onset: pain started immediately after fall"
     },
     {
       "id": "wrist_pain_character",
@@ -40,7 +41,8 @@
       "lay": "I have a sharp pain right at my wrist, mostly at the base of my thumb.",
       "source_quote": "P: Um so I have a sharp pain right at my wrist. I kind of. I feel it mostly at the base of my thumb.",
       "importance": "key",
-      "key_reason": "Sharp pain at the base of the thumb localizes the injury and supports the suspicion of a fracture, particularly of the distal radius or scaphoid."
+      "key_reason": "Sharp pain at the base of the thumb localizes the injury and supports the suspicion of a fracture, particularly of the distal radius or scaphoid.",
+      "key_label": "Wrist pain: sharp, base of thumb"
     },
     {
       "id": "wrist_pain_severity",
@@ -49,7 +51,8 @@
       "lay": "If I'm not moving it around, it's a three, but if I move it, it goes up to like a 9 out of 10.",
       "source_quote": "P: If I'm not moving it around, it's a three, but if I move it, it goes up to like a 9 out of 10.",
       "importance": "key",
-      "key_reason": "Severe pain on movement is typical of a fracture and helps distinguish it from minor soft tissue injuries."
+      "key_reason": "Severe pain on movement is typical of a fracture and helps distinguish it from minor soft tissue injuries.",
+      "key_label": "Severity: 3/10 at rest, 9/10 on movement"
     },
     {
       "id": "wrist_injury_time",
@@ -72,7 +75,8 @@
       "lay": "No, nothing like that.",
       "source_quote": "P: No, nothing like that.",
       "importance": "key",
-      "key_reason": "Absence of neurological symptoms (no pins and needles or numbness) is essential to rule out acute nerve injury or compartment syndrome."
+      "key_reason": "Absence of neurological symptoms (no pins and needles or numbness) is essential to rule out acute nerve injury or compartment syndrome.",
+      "key_label": "No pins and needles or numbness in hands"
     },
     {
       "id": "no_other_symptoms",
@@ -189,7 +193,7 @@
   },
   "key_points": [
     {
-      "label": "Wrist pain onset, character, severity",
+      "label": "Wrist pain details",
       "fact_ids": [
         "wrist_pain_duration",
         "wrist_pain_character",
@@ -197,10 +201,11 @@
       ]
     },
     {
-      "label": "No sensory symptoms in hands",
+      "label": "No sensory symptoms",
       "fact_ids": [
         "no_pins_and_needles"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

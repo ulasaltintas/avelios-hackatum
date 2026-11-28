@@ -23,7 +23,8 @@
       "lay": "He was making these grunting noises yesterday night.",
       "source_quote": "I noticed that he was making these grunting noises and I did notice that he was a bit warm yesterday as well.",
       "importance": "key",
-      "key_reason": "Grunting is a sign of respiratory distress in infants and is a key presenting symptom of pneumonia."
+      "key_reason": "Grunting is a sign of respiratory distress in infants and is a key presenting symptom of pneumonia.",
+      "key_label": "Grunting noises: since yesterday night"
     },
     {
       "id": "fever_onset",
@@ -32,7 +33,8 @@
       "lay": "He was a bit warm yesterday.",
       "source_quote": "I did notice that he was a bit warm yesterday as well.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal feature of pneumonia and helps distinguish it from non-infectious causes of respiratory distress."
+      "key_reason": "Fever is a cardinal feature of pneumonia and helps distinguish it from non-infectious causes of respiratory distress.",
+      "key_label": "Fever: since yesterday"
     },
     {
       "id": "irritability_onset",
@@ -62,7 +64,8 @@
       "lay": "His chest is moving a lot more when he's taking a breath in.",
       "source_quote": "he's kind of like his chest is moving a lot more when he's taking a breath in.",
       "importance": "key",
-      "key_reason": "Increased chest movement (retractions) is a sign of lower respiratory tract involvement, helping to distinguish pneumonia from upper respiratory infections."
+      "key_reason": "Increased chest movement (retractions) is a sign of lower respiratory tract involvement, helping to distinguish pneumonia from upper respiratory infections.",
+      "key_label": "Increased chest movement with breathing"
     },
     {
       "id": "fever_temperature",
@@ -190,7 +193,8 @@
       "lay": "Today he's not really taking anything in.",
       "source_quote": "Uh no, today he's not really taking anything in, like very fussy, very hard to feed him today.",
       "importance": "key",
-      "key_reason": "Poor feeding or drinking in infants with pneumonia is a red flag for severe illness and risk of dehydration."
+      "key_reason": "Poor feeding or drinking in infants with pneumonia is a red flag for severe illness and risk of dehydration.",
+      "key_label": "Not eating or drinking today"
     },
     {
       "id": "crying",
@@ -220,7 +224,8 @@
       "lay": "He's had all his immunizations so far.",
       "source_quote": "Yeah, oh he had all his immunizations so far.",
       "importance": "key",
-      "key_reason": "Incomplete immunization increases the risk of bacterial pneumonia in infants."
+      "key_reason": "Incomplete immunization increases the risk of bacterial pneumonia in infants.",
+      "key_label": "Immunizations up to date"
     },
     {
       "id": "allergies",
@@ -380,7 +385,7 @@
       ]
     },
     {
-      "label": "Eating and drinking status",
+      "label": "Poor oral intake",
       "fact_ids": [
         "eating_drinking"
       ]
@@ -391,5 +396,6 @@
         "immunizations"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

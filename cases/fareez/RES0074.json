@@ -25,7 +25,8 @@
       "lay": "My sore throat started about 5 days ago.",
       "source_quote": "I'd say like 5 days ago it started.",
       "importance": "key",
-      "key_reason": "The onset of sore throat is essential to establish the presenting complaint and its timeline, which is key for diagnosing viral pharyngitis."
+      "key_reason": "The onset of sore throat is essential to establish the presenting complaint and its timeline, which is key for diagnosing viral pharyngitis.",
+      "key_label": "Onset: about 5 days ago"
     },
     {
       "id": "sore_throat_character",
@@ -34,7 +35,8 @@
       "lay": "It first began like kind of a tickle, but now it hurts a lot to swallow food.",
       "source_quote": "it first began like kind of a tickle, but now it's more like, even swallowing food hurts a lot.",
       "importance": "key",
-      "key_reason": "The character of the sore throat helps distinguish viral pharyngitis from other causes such as bacterial pharyngitis or non-infectious etiologies."
+      "key_reason": "The character of the sore throat helps distinguish viral pharyngitis from other causes such as bacterial pharyngitis or non-infectious etiologies.",
+      "key_label": "Sore throat: started as tickle, now hurts to swallow"
     },
     {
       "id": "diarrhea_onset",
@@ -85,7 +87,8 @@
       "lay": "I haven't noticed any neck swelling.",
       "source_quote": "Uh, no, not really.",
       "importance": "key",
-      "key_reason": "Absence of neck swelling helps rule out more serious causes such as peritonsillar abscess or bacterial lymphadenitis."
+      "key_reason": "Absence of neck swelling helps rule out more serious causes such as peritonsillar abscess or bacterial lymphadenitis.",
+      "key_label": "No neck swelling"
     },
     {
       "id": "no_redness_throat",
@@ -129,7 +132,8 @@
       "lay": "Not that I've noticed.",
       "source_quote": "No, not that I've noticed.",
       "importance": "key",
-      "key_reason": "Absence of fever makes bacterial pharyngitis (e.g., streptococcal) less likely and supports a viral etiology."
+      "key_reason": "Absence of fever makes bacterial pharyngitis (e.g., streptococcal) less likely and supports a viral etiology.",
+      "key_label": "No fever"
     },
     {
       "id": "no_headaches",
@@ -410,7 +414,7 @@
   },
   "key_points": [
     {
-      "label": "Sore throat details",
+      "label": "Sore throat onset and character",
       "fact_ids": [
         "sore_throat_onset",
         "sore_throat_character"
@@ -423,5 +427,6 @@
         "no_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

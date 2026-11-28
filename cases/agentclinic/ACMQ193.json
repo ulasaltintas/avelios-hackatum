@@ -30,7 +30,8 @@
         "cough",
         "duration",
         "chronic"
-      ]
+      ],
+      "key_label": "Chronic cough: 3 months"
     },
     {
       "id": "difficulty_walking_stairs",
@@ -43,7 +44,8 @@
         "difficulty",
         "stairs",
         "walking"
-      ]
+      ],
+      "key_label": "Difficulty walking up stairs: progressively worsening"
     },
     {
       "id": "weight_loss",
@@ -56,7 +58,8 @@
         "weight loss",
         "duration",
         "amount"
-      ]
+      ],
+      "key_label": "Weight loss: 4.6 kg over 6 months"
     },
     {
       "id": "improvement_post_exercise",
@@ -177,16 +180,17 @@
       ]
     },
     {
-      "label": "Progressive leg weakness",
+      "label": "Progressive difficulty walking up stairs",
       "fact_ids": [
         "difficulty_walking_stairs"
       ]
     },
     {
-      "label": "Unintentional weight loss",
+      "label": "Weight loss over 6 months",
       "fact_ids": [
         "weight_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

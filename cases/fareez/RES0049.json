@@ -23,7 +23,8 @@
       "lay": "My cough started about a week ago.",
       "source_quote": "I, I've been having just over the last week my cough that's been getting worse.",
       "importance": "key",
-      "key_reason": "The onset of cough is the main presenting complaint and is essential for establishing the timeline of the illness."
+      "key_reason": "The onset of cough is the main presenting complaint and is essential for establishing the timeline of the illness.",
+      "key_label": "Cough onset: about a week ago"
     },
     {
       "id": "cough_duration",
@@ -39,7 +40,8 @@
       "lay": "I've had a fever at least three times in the last week.",
       "source_quote": "I think I've had a fever at least three times in the last week.",
       "importance": "key",
-      "key_reason": "Fever is a key symptom of COVID-19 and helps define the acute infectious process."
+      "key_reason": "Fever is a key symptom of COVID-19 and helps define the acute infectious process.",
+      "key_label": "Fever: intermittent over last week"
     },
     {
       "id": "loss_of_taste_onset",
@@ -48,7 +50,8 @@
       "lay": "I started having a loss of taste just yesterday.",
       "source_quote": "I started having a loss of taste and smell so that got me really worried.",
       "importance": "key",
-      "key_reason": "Sudden loss of taste is highly discriminating for COVID-19 compared to other respiratory illnesses."
+      "key_reason": "Sudden loss of taste is highly discriminating for COVID-19 compared to other respiratory illnesses.",
+      "key_label": "Loss of taste onset: yesterday"
     },
     {
       "id": "loss_of_smell_onset",
@@ -57,7 +60,8 @@
       "lay": "I kind of lost my smell around the evening yesterday.",
       "source_quote": "I kind of lost around the evening.",
       "importance": "key",
-      "key_reason": "Sudden loss of smell is a hallmark symptom that strongly suggests COVID-19 over other causes of cough and fever."
+      "key_reason": "Sudden loss of smell is a hallmark symptom that strongly suggests COVID-19 over other causes of cough and fever.",
+      "key_label": "Loss of smell onset: yesterday evening"
     },
     {
       "id": "cough_character",
@@ -364,7 +368,7 @@
   },
   "key_points": [
     {
-      "label": "Cough and fever duration",
+      "label": "Respiratory and fever symptoms for 1 week",
       "fact_ids": [
         "cough_onset",
         "fever_onset"
@@ -377,5 +381,6 @@
         "loss_of_smell_onset"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

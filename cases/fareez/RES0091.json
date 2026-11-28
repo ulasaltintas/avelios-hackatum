@@ -23,7 +23,8 @@
       "lay": "I've had this runny nose for the past week and a half.",
       "source_quote": "I've had this runny nose for the past week and a half.",
       "importance": "key",
-      "key_reason": "Duration of runny nose (1.5 weeks) is essential to characterize the main complaint and distinguish between acute and chronic causes."
+      "key_reason": "Duration of runny nose (1.5 weeks) is essential to characterize the main complaint and distinguish between acute and chronic causes.",
+      "key_label": "Runny nose duration: 1.5 weeks"
     },
     {
       "id": "stuffy_nose_onset",
@@ -60,7 +61,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of fever supports a viral or allergic etiology over a bacterial infection, which is more likely to present with fever."
+      "key_reason": "Absence of fever supports a viral or allergic etiology over a bacterial infection, which is more likely to present with fever.",
+      "key_label": "Fever: absent"
     },
     {
       "id": "clear_nasal_discharge",
@@ -69,7 +71,8 @@
       "lay": "No, it's clear.",
       "source_quote": "No, it's clear.",
       "importance": "key",
-      "key_reason": "Clear nasal discharge helps differentiate viral rhinitis from bacterial sinusitis or allergic rhinitis, which may have different discharge characteristics."
+      "key_reason": "Clear nasal discharge helps differentiate viral rhinitis from bacterial sinusitis or allergic rhinitis, which may have different discharge characteristics.",
+      "key_label": "Nasal discharge: clear"
     },
     {
       "id": "no_hemoptysis",
@@ -330,5 +333,6 @@
         "no_fever"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

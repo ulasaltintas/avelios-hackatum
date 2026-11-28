@@ -19,7 +19,8 @@
         "rash",
         "leg",
         "ankle"
-      ]
+      ],
+      "key_label": "Rash on right ankle"
     },
     {
       "id": "pain_level",
@@ -30,7 +31,8 @@
       "keywords": [
         "pain",
         "hurt"
-      ]
+      ],
+      "key_label": "Pain worse with movement"
     },
     {
       "id": "duration_of_symptoms",
@@ -42,7 +44,8 @@
         "duration",
         "symptoms",
         "week"
-      ]
+      ],
+      "key_label": "Symptoms for 1 week, pain since yesterday"
     },
     {
       "id": "appearance_of_rash",
@@ -54,7 +57,8 @@
         "appearance",
         "swollen",
         "red"
-      ]
+      ],
+      "key_label": "Rash swollen, red, with scabs"
     },
     {
       "id": "diabetes_history",
@@ -65,7 +69,8 @@
       "keywords": [
         "diabetes",
         "history"
-      ]
+      ],
+      "key_label": "Diabetes history"
     },
     {
       "id": "ulcers_history",
@@ -245,27 +250,17 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Rash on right ankle",
+      "label": "Rash on right ankle, swollen and red",
       "fact_ids": [
-        "rash_on_leg"
-      ]
-    },
-    {
-      "label": "Pain worse with movement",
-      "fact_ids": [
-        "pain_level"
-      ]
-    },
-    {
-      "label": "One week of symptoms, pain since yesterday",
-      "fact_ids": [
-        "duration_of_symptoms"
-      ]
-    },
-    {
-      "label": "Rash is swollen, red, with scabs",
-      "fact_ids": [
+        "rash_on_leg",
         "appearance_of_rash"
+      ]
+    },
+    {
+      "label": "Pain worse with movement, recent onset",
+      "fact_ids": [
+        "pain_level",
+        "duration_of_symptoms"
       ]
     },
     {
@@ -274,5 +269,6 @@
         "diabetes_history"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -32,7 +32,8 @@
       "lay": "The pain is stabbing, but also it feels really tight in my chest.",
       "source_quote": "It's stabbing, but also it feels really really tight in my chest.",
       "importance": "key",
-      "key_reason": "Stabbing and tight pain helps differentiate between cardiac, pleuritic, and musculoskeletal causes."
+      "key_reason": "Stabbing and tight pain helps differentiate between cardiac, pleuritic, and musculoskeletal causes.",
+      "key_label": "Chest pain: stabbing and tight"
     },
     {
       "id": "chest_pain_severity",
@@ -48,7 +49,8 @@
       "lay": "It started this morning just right after I got out of bed.",
       "source_quote": "It started this morning just right after I got out of bed.",
       "importance": "key",
-      "key_reason": "Acute onset of chest pain is crucial for distinguishing emergent causes such as pulmonary embolism, myocardial infarction, or pneumothorax."
+      "key_reason": "Acute onset of chest pain is crucial for distinguishing emergent causes such as pulmonary embolism, myocardial infarction, or pneumothorax.",
+      "key_label": "Onset: this morning after getting out of bed"
     },
     {
       "id": "chest_pain_duration",
@@ -92,7 +94,8 @@
       "lay": "It's a sharp stabbing pain.",
       "source_quote": "It's a sharp stabbing pain.",
       "importance": "key",
-      "key_reason": "Pain that worsens with inspiration suggests a pleuritic process such as pulmonary embolism or pericarditis rather than typical angina."
+      "key_reason": "Pain that worsens with inspiration suggests a pleuritic process such as pulmonary embolism or pericarditis rather than typical angina.",
+      "key_label": "Pain with breathing in: sharp stabbing"
     },
     {
       "id": "shortness_of_breath",
@@ -101,7 +104,8 @@
       "lay": "I'm having a hard time breathing.",
       "source_quote": "I'm having a hard time breathing.",
       "importance": "key",
-      "key_reason": "Associated dyspnea is a red flag for serious cardiopulmonary pathology like PE or acute coronary syndrome."
+      "key_reason": "Associated dyspnea is a red flag for serious cardiopulmonary pathology like PE or acute coronary syndrome.",
+      "key_label": "Shortness of breath: difficulty breathing"
     },
     {
       "id": "recent_travel",
@@ -110,7 +114,8 @@
       "lay": "I was in Italy for the past three weeks actually, just got back last night.",
       "source_quote": "I was in in Italy for the past three weeks actually, just got back last night.",
       "importance": "key",
-      "key_reason": "Recent long-haul travel is a major risk factor for venous thromboembolism, raising suspicion for pulmonary embolism."
+      "key_reason": "Recent long-haul travel is a major risk factor for venous thromboembolism, raising suspicion for pulmonary embolism.",
+      "key_label": "Recent travel: Italy for three weeks, returned last night"
     },
     {
       "id": "chills",
@@ -182,7 +187,8 @@
       "lay": "I take a daily birth control pill.",
       "source_quote": "Yeah, I take a daily birth control pill.",
       "importance": "key",
-      "key_reason": "Use of estrogen-containing birth control increases the risk of thromboembolic events, which is highly relevant in a young woman with acute chest pain."
+      "key_reason": "Use of estrogen-containing birth control increases the risk of thromboembolic events, which is highly relevant in a young woman with acute chest pain.",
+      "key_label": "Birth control: daily pill for two years"
     },
     {
       "id": "multi_vitamins",
@@ -336,11 +342,12 @@
       ]
     },
     {
-      "label": "Recent travel and birth control use",
+      "label": "Recent travel and birth control",
       "fact_ids": [
         "recent_travel",
         "birth_control"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

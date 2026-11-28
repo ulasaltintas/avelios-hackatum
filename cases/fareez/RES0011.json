@@ -29,7 +29,8 @@
       "lay": "It's just everywhere. It's not like I can't move. I'm just really, really tired.",
       "source_quote": "It's just everywhere. It's it's not like I can't move. I'm just really, really tired.",
       "importance": "key",
-      "key_reason": "Generalized weakness is a key presenting symptom that helps define the acute illness and its impact."
+      "key_reason": "Generalized weakness is a key presenting symptom that helps define the acute illness and its impact.",
+      "key_label": "Generalized weakness: really tired everywhere"
     },
     {
       "id": "sleeping_pattern",
@@ -45,7 +46,8 @@
       "lay": "Probably about a week ago.",
       "source_quote": "Probably probably about a week ago.",
       "importance": "key",
-      "key_reason": "The onset of sore throat is important to establish the timeline and acuity of the viral illness."
+      "key_reason": "The onset of sore throat is important to establish the timeline and acuity of the viral illness.",
+      "key_label": "Sore throat onset: about a week ago"
     },
     {
       "id": "sore_throat_severity",
@@ -110,7 +112,8 @@
       "lay": "Maybe a little bit, but not like too noticeable.",
       "source_quote": "Maybe maybe a little bit, but not like too noticeable.",
       "importance": "key",
-      "key_reason": "Runny nose is a typical symptom of viral upper respiratory infections and helps support the diagnosis."
+      "key_reason": "Runny nose is a typical symptom of viral upper respiratory infections and helps support the diagnosis.",
+      "key_label": "Runny nose: mild, not too noticeable"
     },
     {
       "id": "headaches",
@@ -182,7 +185,8 @@
       "lay": "I feel kind of achy all over but not in like one particular spot.",
       "source_quote": "I feel kind of achy all over but not in like one particular spot.",
       "importance": "key",
-      "key_reason": "Generalized muscle aches are common in viral infections and help distinguish from other causes of sore throat or weakness."
+      "key_reason": "Generalized muscle aches are common in viral infections and help distinguish from other causes of sore throat or weakness.",
+      "key_label": "Generalized muscle aches: achy all over"
     },
     {
       "id": "past_medical_history",
@@ -343,23 +347,24 @@
   },
   "key_points": [
     {
-      "label": "General weakness and muscle aches",
+      "label": "Generalized weakness and muscle aches",
       "fact_ids": [
         "general_weakness",
         "muscle_aches"
       ]
     },
     {
-      "label": "Sore throat onset",
+      "label": "Sore throat for one week",
       "fact_ids": [
         "sore_throat_onset"
       ]
     },
     {
-      "label": "Runny nose symptoms",
+      "label": "Mild runny nose",
       "fact_ids": [
         "runny_nose"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

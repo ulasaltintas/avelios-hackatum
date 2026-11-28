@@ -19,7 +19,8 @@
         "abdominal pain",
         "belly pain",
         "right side"
-      ]
+      ],
+      "key_label": "Right upper quadrant abdominal pain"
     },
     {
       "id": "pain_character",
@@ -31,7 +32,8 @@
         "aching pain",
         "constant pain",
         "pain duration"
-      ]
+      ],
+      "key_label": "Aching, constant pain for 5-6 hours"
     },
     {
       "id": "nausea",
@@ -55,7 +57,8 @@
         "pain onset",
         "time of pain",
         "duration"
-      ]
+      ],
+      "key_label": "Pain onset: about 8 hours ago"
     },
     {
       "id": "eating_worsens_pain",
@@ -67,7 +70,8 @@
         "eating",
         "fatty foods",
         "pain worsening"
-      ]
+      ],
+      "key_label": "Pain worsens after eating fatty foods"
     },
     {
       "id": "diabetes",
@@ -135,7 +139,7 @@
   "reviewed": false,
   "key_points": [
     {
-      "label": "Right upper quadrant abdominal pain",
+      "label": "Abdominal pain features",
       "fact_ids": [
         "pain_belly",
         "pain_character",
@@ -143,5 +147,6 @@
         "eating_worsens_pain"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

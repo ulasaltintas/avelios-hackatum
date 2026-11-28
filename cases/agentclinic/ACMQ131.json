@@ -31,7 +31,8 @@
         "focus",
         "attention",
         "performance"
-      ]
+      ],
+      "key_label": "Difficulty concentrating at work"
     },
     {
       "id": "fatigue",
@@ -45,7 +46,8 @@
         "tiredness",
         "energy",
         "sleep"
-      ]
+      ],
+      "key_label": "Constant tiredness despite getting up early"
     },
     {
       "id": "decreased_interest",
@@ -59,7 +61,8 @@
         "activities",
         "hobbies",
         "anhedonia"
-      ]
+      ],
+      "key_label": "Lost interest in dance classes"
     },
     {
       "id": "changes_in_sleep_patterns",
@@ -237,17 +240,23 @@
   },
   "key_points": [
     {
-      "label": "Cognitive and mood symptoms",
+      "label": "Cognitive and work difficulties",
       "fact_ids": [
-        "difficulty_concentrating",
-        "decreased_interest"
+        "difficulty_concentrating"
       ]
     },
     {
-      "label": "Persistent fatigue",
+      "label": "Persistent tiredness",
       "fact_ids": [
         "fatigue"
       ]
+    },
+    {
+      "label": "Loss of interest in activities",
+      "fact_ids": [
+        "decreased_interest"
+      ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

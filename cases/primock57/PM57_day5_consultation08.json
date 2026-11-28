@@ -31,7 +31,8 @@
         "duration",
         "recent",
         "history"
-      ]
+      ],
+      "key_label": "Wheezing: 2-3 days"
     },
     {
       "id": "short_of_breath",
@@ -44,7 +45,8 @@
         "shortness of breath",
         "breathing difficulty",
         "symptoms"
-      ]
+      ],
+      "key_label": "Shortness of breath"
     },
     {
       "id": "cough",
@@ -57,7 +59,8 @@
         "cough",
         "symptoms",
         "frequency"
-      ]
+      ],
+      "key_label": "Cough present"
     },
     {
       "id": "fever",
@@ -70,7 +73,8 @@
         "fever",
         "temperature",
         "symptoms"
-      ]
+      ],
+      "key_label": "Fever: 37°C"
     },
     {
       "id": "asthma_history",
@@ -83,7 +87,8 @@
         "asthma",
         "history",
         "childhood"
-      ]
+      ],
+      "key_label": "Asthma history: childhood, significant symptoms"
     },
     {
       "id": "asthma_medication",
@@ -96,7 +101,8 @@
         "salbutamol",
         "inhaler",
         "medication"
-      ]
+      ],
+      "key_label": "Salbutamol inhaler: occasional use"
     },
     {
       "id": "no_chest_pain",
@@ -214,7 +220,7 @@
   },
   "key_points": [
     {
-      "label": "Wheeze, cough, and shortness of breath",
+      "label": "Breathing symptoms: wheeze, shortness of breath, cough",
       "fact_ids": [
         "wheeze_duration",
         "short_of_breath",
@@ -222,17 +228,18 @@
       ]
     },
     {
-      "label": "Fever present",
+      "label": "Fever: mild (37°C)",
       "fact_ids": [
         "fever"
       ]
     },
     {
-      "label": "Asthma history and medication",
+      "label": "Asthma history and medication use",
       "fact_ids": [
         "asthma_history",
         "asthma_medication"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

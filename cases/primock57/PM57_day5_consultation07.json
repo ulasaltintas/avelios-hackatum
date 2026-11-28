@@ -30,7 +30,8 @@
         "cough",
         "onset",
         "duration"
-      ]
+      ],
+      "key_label": "Cough onset: five days ago"
     },
     {
       "id": "dry_cough",
@@ -43,7 +44,8 @@
         "dry",
         "cough",
         "character"
-      ]
+      ],
+      "key_label": "Dry cough"
     },
     {
       "id": "cough_frequency",
@@ -56,7 +58,8 @@
         "cough",
         "frequency",
         "interval"
-      ]
+      ],
+      "key_label": "Cough frequency: every 20-30 minutes"
     },
     {
       "id": "no_phlegm",
@@ -69,7 +72,8 @@
         "sputum",
         "phlegm",
         "cough"
-      ]
+      ],
+      "key_label": "No sputum production"
     },
     {
       "id": "no_chest_pain",
@@ -82,7 +86,8 @@
         "chest pain",
         "discomfort",
         "symptoms"
-      ]
+      ],
+      "key_label": "No chest pain"
     },
     {
       "id": "no_shortness_of_breath",
@@ -95,7 +100,8 @@
         "shortness of breath",
         "breathing",
         "difficulty"
-      ]
+      ],
+      "key_label": "No shortness of breath"
     },
     {
       "id": "constant_nasal_streaming",
@@ -108,7 +114,8 @@
         "nasal discharge",
         "runny nose",
         "symptoms"
-      ]
+      ],
+      "key_label": "Constant nasal streaming"
     },
     {
       "id": "feeling_hot",
@@ -234,7 +241,7 @@
   },
   "key_points": [
     {
-      "label": "Cough: onset, dry, frequent, no phlegm",
+      "label": "Cough: dry, frequent, no phlegm, 5 days",
       "fact_ids": [
         "cough_onset",
         "dry_cough",
@@ -250,10 +257,11 @@
       ]
     },
     {
-      "label": "Constant nasal discharge",
+      "label": "Constant nasal streaming",
       "fact_ids": [
         "constant_nasal_streaming"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

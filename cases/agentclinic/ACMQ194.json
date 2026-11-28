@@ -32,7 +32,8 @@
         "rest",
         "onset",
         "substernal"
-      ]
+      ],
+      "key_label": "Chest pain: sudden onset, substernal, worse with inspiration"
     },
     {
       "id": "shortness_of_breath",
@@ -45,7 +46,8 @@
         "shortness of breath",
         "dyspnea",
         "breathing difficulty"
-      ]
+      ],
+      "key_label": "Shortness of breath"
     },
     {
       "id": "nonproductive_cough",
@@ -234,11 +236,17 @@
   },
   "key_points": [
     {
-      "label": "Chest pain and breathing symptoms",
+      "label": "Chest pain: sudden, substernal, worse on inspiration",
       "fact_ids": [
-        "chest_pain_onset",
+        "chest_pain_onset"
+      ]
+    },
+    {
+      "label": "Shortness of breath",
+      "fact_ids": [
         "shortness_of_breath"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

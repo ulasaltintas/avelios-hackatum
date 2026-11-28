@@ -23,7 +23,8 @@
       "lay": "I've been having this sore throat for the last three or four days.",
       "source_quote": "I've been um just having this just sore throat for the last uh let's say three or four days.",
       "importance": "key",
-      "key_reason": "The duration of sore throat is essential to establish the timeline and acuity of the illness, which is key for diagnosing pharyngitis."
+      "key_reason": "The duration of sore throat is essential to establish the timeline and acuity of the illness, which is key for diagnosing pharyngitis.",
+      "key_label": "Sore throat: 3-4 days"
     },
     {
       "id": "pain_with_swallowing",
@@ -32,7 +33,8 @@
       "lay": "I've noticed a little bit of pain with swallowing, especially solids.",
       "source_quote": "I've noticed uh with swallowing especially solids as well.",
       "importance": "key",
-      "key_reason": "Odynophagia (pain with swallowing) is a cardinal symptom of pharyngitis and helps localize the infection to the oropharynx."
+      "key_reason": "Odynophagia (pain with swallowing) is a cardinal symptom of pharyngitis and helps localize the infection to the oropharynx.",
+      "key_label": "Pain with swallowing: especially solids"
     },
     {
       "id": "hoarseness",
@@ -48,7 +50,8 @@
       "lay": "I've actually noticed a little bit of neck swelling just right at the front.",
       "source_quote": "I have actually noticed like a little bit of neck swelling just right at the front on both.",
       "importance": "key",
-      "key_reason": "Neck swelling suggests lymphadenopathy, which is a key feature of bacterial pharyngitis and helps differentiate it from other causes of sore throat."
+      "key_reason": "Neck swelling suggests lymphadenopathy, which is a key feature of bacterial pharyngitis and helps differentiate it from other causes of sore throat.",
+      "key_label": "Neck swelling: front of neck"
     },
     {
       "id": "neck_swelling_side",
@@ -64,7 +67,8 @@
       "lay": "I've had a fever in the last day.",
       "source_quote": "I have had a fever in the last day like I've been feeling warm.",
       "importance": "key",
-      "key_reason": "Fever is a systemic sign of infection and, in combination with sore throat, supports a diagnosis of bacterial pharyngitis."
+      "key_reason": "Fever is a systemic sign of infection and, in combination with sore throat, supports a diagnosis of bacterial pharyngitis.",
+      "key_label": "Fever: last day"
     },
     {
       "id": "no_cough",
@@ -73,7 +77,8 @@
       "lay": "I haven't had a cough at all.",
       "source_quote": "Uh no, I haven't had a cough at all.",
       "importance": "key",
-      "key_reason": "Absence of cough is a classic Centor criterion that helps distinguish bacterial (especially streptococcal) pharyngitis from viral causes."
+      "key_reason": "Absence of cough is a classic Centor criterion that helps distinguish bacterial (especially streptococcal) pharyngitis from viral causes.",
+      "key_label": "No cough"
     },
     {
       "id": "no_headaches",
@@ -370,7 +375,7 @@
       ]
     },
     {
-      "label": "Fever for two days",
+      "label": "Fever",
       "fact_ids": [
         "fever_duration"
       ]
@@ -381,5 +386,6 @@
         "no_cough"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

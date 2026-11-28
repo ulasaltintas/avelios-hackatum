@@ -25,7 +25,8 @@
       "lay": "It started with just like a headache and cough four days ago.",
       "source_quote": "It started with just like a headache and cough four days ago.",
       "importance": "key",
-      "key_reason": "The onset of headache is essential to characterize the presenting complaint and helps distinguish between acute and chronic causes."
+      "key_reason": "The onset of headache is essential to characterize the presenting complaint and helps distinguish between acute and chronic causes.",
+      "key_label": "Headache onset: 4 days ago"
     },
     {
       "id": "headache_duration",
@@ -183,7 +184,8 @@
       "lay": "I feel like a little bit. I've been kind of losing my smell over the last I would say one day.",
       "source_quote": "I feel like a little bit. I've been kind of losing my smell over the last I would say one day.",
       "importance": "key",
-      "key_reason": "Loss of smell is a discriminating feature that strongly suggests a viral etiology, particularly COVID-19, over other causes of headache and cough."
+      "key_reason": "Loss of smell is a discriminating feature that strongly suggests a viral etiology, particularly COVID-19, over other causes of headache and cough.",
+      "key_label": "Loss of smell: started 1 day ago"
     },
     {
       "id": "no_dizziness_fainting",
@@ -345,22 +347,18 @@
   },
   "key_points": [
     {
-      "label": "Headache onset",
+      "label": "Headache and cough onset",
       "fact_ids": [
-        "headache_onset"
-      ]
-    },
-    {
-      "label": "Cough onset",
-      "fact_ids": [
+        "headache_onset",
         "cough_onset"
       ]
     },
     {
-      "label": "Loss of smell",
+      "label": "Loss of smell onset",
       "fact_ids": [
         "smell_loss"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

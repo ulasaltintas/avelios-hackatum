@@ -23,7 +23,8 @@
       "lay": "I think yesterday night I developed a fever.",
       "source_quote": "I think yesterday night I developed a fever.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of viral illness and its onset is essential to characterize the acute nature of the illness."
+      "key_reason": "Fever is a cardinal symptom of viral illness and its onset is essential to characterize the acute nature of the illness.",
+      "key_label": "Fever onset: yesterday night"
     },
     {
       "id": "cough_onset",
@@ -32,7 +33,8 @@
       "lay": "The cough started two days ago.",
       "source_quote": "Two days ago.",
       "importance": "key",
-      "key_reason": "Cough is a key presenting symptom in many viral illnesses and its onset helps define the timeline and possible infectious etiology."
+      "key_reason": "Cough is a key presenting symptom in many viral illnesses and its onset helps define the timeline and possible infectious etiology.",
+      "key_label": "Cough onset: two days ago"
     },
     {
       "id": "dry_cough",
@@ -41,7 +43,8 @@
       "lay": "It's kind of dry cough nothing.",
       "source_quote": "No, it's kind of dry cough nothing.",
       "importance": "key",
-      "key_reason": "A dry cough helps distinguish viral respiratory infections from bacterial or other causes that may present with productive cough."
+      "key_reason": "A dry cough helps distinguish viral respiratory infections from bacterial or other causes that may present with productive cough.",
+      "key_label": "Dry cough"
     },
     {
       "id": "chills",
@@ -64,7 +67,8 @@
       "lay": "Foods have just been tasting a little bland since yesterday.",
       "source_quote": "I kind of just foods have just been tasting little bland, since yesterday.",
       "importance": "key",
-      "key_reason": "Loss of taste is a discriminating symptom, particularly relevant for certain viral illnesses such as COVID-19, and helps differentiate from other causes of fever and cough."
+      "key_reason": "Loss of taste is a discriminating symptom, particularly relevant for certain viral illnesses such as COVID-19, and helps differentiate from other causes of fever and cough.",
+      "key_label": "Loss of taste: foods taste bland since yesterday"
     },
     {
       "id": "wheezing",
@@ -294,23 +298,24 @@
   },
   "key_points": [
     {
-      "label": "Fever onset",
+      "label": "Fever onset last night",
       "fact_ids": [
         "fever_onset"
       ]
     },
     {
-      "label": "Cough onset and character",
+      "label": "Cough for two days, dry",
       "fact_ids": [
         "cough_onset",
         "dry_cough"
       ]
     },
     {
-      "label": "Loss of taste",
+      "label": "Loss of taste since yesterday",
       "fact_ids": [
         "loss_of_taste"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

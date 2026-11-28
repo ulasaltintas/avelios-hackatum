@@ -31,7 +31,8 @@
         "duration",
         "progressive",
         "history"
-      ]
+      ],
+      "key_label": "Shortness of breath: for one month"
     },
     {
       "id": "fatigue",
@@ -45,7 +46,8 @@
         "symptom",
         "energy",
         "tiredness"
-      ]
+      ],
+      "key_label": "Fatigue with shortness of breath"
     },
     {
       "id": "dizziness_on_exertion",
@@ -59,7 +61,8 @@
         "exertion",
         "symptom",
         "lightheadedness"
-      ]
+      ],
+      "key_label": "Dizziness on exertion"
     },
     {
       "id": "stairs_limit",
@@ -73,7 +76,8 @@
         "limit",
         "shortness of breath",
         "exertion"
-      ]
+      ],
+      "key_label": "Stairs: limited to one flight by symptoms"
     },
     {
       "id": "smoking",
@@ -200,18 +204,19 @@
   },
   "key_points": [
     {
-      "label": "Breathlessness and exercise intolerance",
+      "label": "Breathlessness and fatigue",
       "fact_ids": [
         "shortness_of_breath_duration",
-        "stairs_limit"
+        "fatigue"
       ]
     },
     {
-      "label": "Fatigue and exertional dizziness",
+      "label": "Exertional dizziness and stair limitation",
       "fact_ids": [
-        "fatigue",
-        "dizziness_on_exertion"
+        "dizziness_on_exertion",
+        "stairs_limit"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

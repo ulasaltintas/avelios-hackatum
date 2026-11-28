@@ -23,7 +23,8 @@
       "lay": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away.",
       "source_quote": "I've honestly had a cough for like three months, it's just like sometimes it's like there, and sometimes it kind of goes away.",
       "importance": "key",
-      "key_reason": "A cough lasting three months with recent worsening is the central feature and defines the chronicity and possible progression of the illness."
+      "key_reason": "A cough lasting three months with recent worsening is the central feature and defines the chronicity and possible progression of the illness.",
+      "key_label": "Cough: present for three months"
     },
     {
       "id": "cough_worsening_duration",
@@ -32,7 +33,8 @@
       "lay": "It's been really like gross and I've been coughing up this like gunk.",
       "source_quote": "it's been really like gross and I've been coughing up this like gunk.",
       "importance": "key",
-      "key_reason": "Recent worsening over three days may indicate an acute exacerbation or secondary infection, important for management and diagnosis."
+      "key_reason": "Recent worsening over three days may indicate an acute exacerbation or secondary infection, important for management and diagnosis.",
+      "key_label": "Cough worsening: last three days"
     },
     {
       "id": "cough_character",
@@ -41,7 +43,8 @@
       "lay": "It's kind of like greenish.",
       "source_quote": "It's kind of like greenish.",
       "importance": "key",
-      "key_reason": "Productive cough with greenish sputum suggests an infectious or inflammatory process, which is key for bronchitis."
+      "key_reason": "Productive cough with greenish sputum suggests an infectious or inflammatory process, which is key for bronchitis.",
+      "key_label": "Cough sputum: greenish"
     },
     {
       "id": "cough_blood",
@@ -284,10 +287,11 @@
       ]
     },
     {
-      "label": "Cough character: greenish sputum",
+      "label": "Cough sputum character",
       "fact_ids": [
         "cough_character"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -51,7 +51,10 @@ ITEMS = [
      "your own question because the patient didn't understand it does NOT count. Answer n_a ONLY if no patient "
      "answer in the whole conversation was vague.", True),
     ("plain_language", "gathering", "Used plain language", "throughout",
-     "No unexplained medical jargon. 'no' if the student used a medical term the patient would not know, be linient thought, as long as it is not really technical, and it is words that non-medical educated people should know, then it is not jargon", False),
+     "No unexplained medical jargon in the student's questions and explanations. 'no' only for a technical "
+     "medical term that a person without medical training would not know (e.g. 'any dyspnoea?', 'does it "
+     "radiate?'). Be lenient: everyday words that non-medical people know are not jargon. Naming the diagnosis "
+     "when telling the patient what you think is wrong is fine (they need to hear its name).", False),
     ("ideas_concerns", "perspective", "Asked about ideas, concerns or expectations", "once",
      "Asks what the patient thinks is going on, what worries them, or what they hope for.", False),
     ("empathy", "perspective", "Showed empathy", "once",
@@ -219,8 +222,16 @@ def ask_checklist(client: OpenAIClient | None, model: str | None, history: list[
     return raw, chat_cost(model, usage)
 
 
-def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bool = False) -> dict:
-    """The fast part, all code: apply the rules and the jargon list, count the yes answers."""
+def _jargon_outside_diagnosis(text: str, names: str) -> list[str]:
+    """Jargon-list terms in the text, except those that are part of a diagnosis name: naming the diagnosis
+    to the patient is fine ("I think this is angina"), using medical terms to ask or explain is not."""
+    return [term for term in find_jargon(text) if term not in names]
+
+
+def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bool = False,
+                    diagnosis_names: list[str | None] | None = None) -> dict:
+    """The fast part, all code: apply the rules and the jargon list, count the yes answers.
+    diagnosis_names: the case diagnosis and what the student told the patient; their words aren't jargon."""
     turns = to_turns(history)
     has_student = any(t["speaker"] == "student" for t in turns)
     if has_student:
@@ -228,9 +239,16 @@ def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bo
     else:
         rated = {item_id: {"rating": "n_a", "evidence_turns": [], "comment": "There were no student turns to judge."}
                  for item_id, *_ in ITEMS}
-    jargon = find_jargon(" ".join(t["text"] for t in turns if t["speaker"] == "student"))
-    if jargon:  # the jargon list overrules the model: any hit is a "no"
-        cited = [t["turn"] for t in turns if t["speaker"] == "student" and find_jargon(t["text"])]
+    names = " ".join(n for n in (diagnosis_names or []) if n).lower()
+    plain = rated["plain_language"]
+    quoted = re.findall(r"['\"‘“]([^'\"‘’“”]{3,})['\"’”]", plain["comment"])
+    if plain["rating"] == "no" and names and quoted and all(_norm(q) in _norm(names) for q in quoted):
+        # the model only objected to the diagnosis's own name: naming the diagnosis is fine
+        rated["plain_language"] = {"rating": "yes", "evidence_turns": [],
+                                   "comment": "You used plain language (naming the diagnosis is fine)."}
+    jargon = _jargon_outside_diagnosis(" ".join(t["text"] for t in turns if t["speaker"] == "student"), names)
+    if jargon:  # the jargon list overrules the model: any hit outside a diagnosis name is a "no"
+        cited = [t["turn"] for t in turns if t["speaker"] == "student" and _jargon_outside_diagnosis(t["text"], names)]
         rated["plain_language"] = {"rating": "no", "evidence_turns": cited,
                                    "comment": f"You used medical terms without explaining them: {', '.join(jargon)}."}
 
@@ -253,11 +271,11 @@ def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bo
 
 
 def evaluate_session(client: OpenAIClient | None, model: str | None, history: list[dict],
-                     fixed: bool = False) -> dict:
+                     fixed: bool = False, diagnosis_names: list[str | None] | None = None) -> dict:
     """The communication checklist for one consultation (vip history format), in one go.
 
     fixed=True skips the LLM call (no client needed). Returns
     {"turns", "checklist", "sections", "total", "group_labels", "jargon_used", "cost_usd", "fixed"?}.
     """
     raw, cost = ask_checklist(client, model, history, fixed)
-    return score_checklist(history, raw, cost, fixed)
+    return score_checklist(history, raw, cost, fixed, diagnosis_names)

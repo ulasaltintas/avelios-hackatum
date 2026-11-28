@@ -31,7 +31,8 @@
         "duration",
         "acute",
         "severe"
-      ]
+      ],
+      "key_label": "Abdominal pain: severe, past hour"
     },
     {
       "id": "vomiting",
@@ -44,7 +45,8 @@
         "vomiting",
         "frequency",
         "episodes"
-      ]
+      ],
+      "key_label": "Vomiting: several times in last few hours"
     },
     {
       "id": "vomitus_color",
@@ -58,7 +60,8 @@
         "color",
         "brown/red",
         "gastrointestinal"
-      ]
+      ],
+      "key_label": "Vomitus color: brown/red"
     },
     {
       "id": "peptic_ulcer_history",
@@ -124,17 +127,18 @@
   },
   "key_points": [
     {
-      "label": "Acute abdominal pain",
+      "label": "Abdominal pain: severe, recent onset",
       "fact_ids": [
         "abdominal_pain_duration"
       ]
     },
     {
-      "label": "Vomiting with blood-stained vomitus",
+      "label": "Vomiting: frequent, brown/red color",
       "fact_ids": [
         "vomiting",
         "vomitus_color"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

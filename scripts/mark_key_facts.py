@@ -17,14 +17,23 @@ facts, e.g. "Breathing: worse on deep breath, short of breath") - the list the r
 runs for cases that already had key facts but no key points. A review report goes to
 reports/key_facts_<time>.md (+ .json).
 
+Labels and duplicates (one more call, also on its own with --relabel): many auto-extracted facts are labelled
+with a topic only ("onset of discomfort") or overlap ("acute onset chest discomfort"). Each key fact gets a
+"key_label" written from the patient's actual answer ("Onset: a couple of hours"), which the results screen
+shows; code keeps the old label if the new one has a number or time that is not in the case. A key fact that
+says the same as another key fact stops being key ("key_duplicate_of"), and the key points are regrouped.
+
   python scripts/mark_key_facts.py --dry-run --limit 5     # show what it would choose, write nothing
   python scripts/mark_key_facts.py --ids RES0119 CAR0001   # just these cases
   python scripts/mark_key_facts.py                         # every case without key facts (~$0.01 each)
+  python scripts/mark_key_facts.py --relabel --dry-run --ids PM57_day4_consultation01   # labels + duplicates
+  python scripts/mark_key_facts.py --relabel                # every case without key labels yet
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -85,9 +94,9 @@ def group(client: OpenAIClient, model: str, case: dict) -> tuple[list[dict], flo
     """Summarise the case's key facts into key points. Code makes sure every key fact is in exactly one point."""
     key = [f for f in case["facts"] if f.get("importance") == "key"]
     if len(key) <= 1:
-        return [{"label": f["clinical"].rstrip("."), "fact_ids": [f["id"]]} for f in key], 0.0
+        return [{"label": (f.get("key_label") or f["clinical"]).rstrip("."), "fact_ids": [f["id"]]} for f in key], 0.0
     ids = [f["id"] for f in key]
-    facts = "\n".join(f"- {f['id']} [{f['category']}] {f['clinical']}" for f in key)
+    facts = "\n".join(f"- {f['id']} [{f['category']}] {f.get('key_label') or f['clinical']}" for f in key)
     with trace_context(case["case_id"], app="mark-key-facts", case=case["case_id"]):
         result, usage = client.chat_json(model, [
             {"role": "system", "content": GROUP_PROMPT},
@@ -100,8 +109,98 @@ def group(client: OpenAIClient, model: str, case: dict) -> tuple[list[dict], flo
             points.append({"label": point["label"].strip().rstrip("."), "fact_ids": fact_ids})
             used.update(fact_ids)
     by_id = {f["id"]: f for f in key}
-    points += [{"label": by_id[i]["clinical"].rstrip("."), "fact_ids": [i]} for i in ids if i not in used]
+    points += [{"label": (by_id[i].get("key_label") or by_id[i]["clinical"]).rstrip("."), "fact_ids": [i]}
+               for i in ids if i not in used]
     return points, chat_cost(model, usage)
+
+
+LABEL_PROMPT = """You write the labels of the KEY facts of a simulated-patient case, for a medical student's
+feedback screen. Each fact has a clinical label (sometimes only a topic, like "onset of discomfort") and the
+patient's own answer from the case.
+- label: a short plain label (at most 10 words) that states the ACTUAL finding, combining the clinical label
+  and the patient's answer, as "Topic: finding" when that reads best ("Onset: a couple of hours ago",
+  "Character: pressure, not pain", "Severity: 7/10", "Rash: upper back, since last night"), or just the
+  finding ("Chest discomfort"). Keep every finding of the clinical label (location, side, timing) and add the
+  answer's specifics, but leave out what ANOTHER key fact states (if another fact is about the onset, this
+  label says "Chest discomfort", not "Chest discomfort: acute onset"): no two labels may overlap. Use ONLY
+  information in that fact's own label and answer; never add details. Keep numbers exactly.
+- same_as: the id of ANOTHER key fact if this fact's finding is already fully stated by that fact, i.e. a
+  duplicate ("pain for just over a week" and "pain started about 8 days ago" are the same duration);
+  otherwise "". A fact that only shares a topic is NOT a duplicate ("chest discomfort" and "onset of the
+  discomfort: a couple of hours" are different findings). Of two duplicates, mark the less specific one."""
+
+
+def _label_schema(ids: list[str]) -> dict:
+    return {"type": "object", "additionalProperties": False, "required": ["facts"], "properties": {"facts": {
+        "type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["id", "label", "same_as"],
+            "properties": {"id": {"type": "string", "enum": ids}, "label": {"type": "string"},
+                           "same_as": {"type": "string", "enum": ["", *ids]}}}}}}
+
+
+_NUMBER_WORDS = set("""zero one two three four five six seven eight nine ten eleven twelve fifteen twenty thirty
+forty fifty sixty seventy eighty ninety hundred half once twice couple few several second seconds minute minutes
+hour hours day days week weeks month months year years""".split())
+
+
+_DIGITS = {w: str(n) for n, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve".split())}
+_DIGITS.update({"fifteen": "15", "twenty": "20", "thirty": "30", "forty": "40", "fifty": "50", "sixty": "60",
+                "seventy": "70", "eighty": "80", "ninety": "90", "hundred": "100"})
+
+
+def _quantities(text: str) -> set[str]:
+    """Numbers and time words, with number words as digits ("seven out of ten" = "7/10"), plurals as singular."""
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    return {_DIGITS.get(w, w).removesuffix("s") if not w.isdigit() else w
+            for w in words if w.isdigit() or w in _NUMBER_WORDS}
+
+
+def label_key_facts(client: OpenAIClient, model: str, case: dict) -> tuple[dict, list[dict], float]:
+    """A label from the patient's actual answer for each key fact, and the key facts that duplicate another.
+    Returns ({id: label}, [{id, same_as}], cost). Code keeps the old label if the new one has a number or time
+    that is not in the fact's own label or answer, and never drops the last key fact."""
+    key = [f for f in case["facts"] if f.get("importance") == "key"]
+    if not key:
+        return {}, [], 0.0
+    ids = [f["id"] for f in key]
+    facts = "\n".join(f"- {f['id']}: {f['clinical']} | patient's answer: \"{(f.get('lay') or '').strip()}\""
+                      for f in key)
+    with trace_context(case["case_id"], app="mark-key-facts", case=case["case_id"]):
+        result, usage = client.chat_json(model, [
+            {"role": "system", "content": LABEL_PROMPT},
+            {"role": "user", "content": f"DIAGNOSIS: {case.get('diagnosis') or 'not given'}\n\nKEY FACTS\n{facts}"}],
+            "key_fact_labels", _label_schema(ids), temperature=0)
+    by_id = {f["id"]: f for f in key}
+    labels, dropped = {}, []
+    for item in result["facts"]:
+        f = by_id.get(item["id"])
+        label = item["label"].strip().rstrip(".")
+        if f and label and len(label.split()) <= 14 and \
+                _quantities(label) <= _quantities(f["clinical"] + " " + (f.get("lay") or "")):
+            labels[f["id"]] = label[:1].upper() + label[1:]
+    kept = set(ids)
+    for item in result["facts"]:  # a duplicate of a fact that itself stays key; at least one key fact remains
+        i, other = item["id"], item["same_as"]
+        if other and other != i and other in kept and i in kept and len(kept) > 1:
+            kept.discard(i)
+            dropped.append({"id": i, "same_as": other})
+    return labels, dropped, chat_cost(model, usage)
+
+
+def _apply_labels(case: dict, labels: dict, dropped: list[dict]) -> None:
+    same = {d["id"]: d["same_as"] for d in dropped}
+    for f in case["facts"]:
+        if f["id"] in same:
+            f["importance"], f["key_duplicate_of"] = "supporting", same[f["id"]]
+            f.pop("key_reason", None)
+            f.pop("key_label", None)
+        elif f["id"] in labels:
+            f["key_label"] = labels[f["id"]]
+    case["key_labels_done"] = time.strftime("%Y-%m-%d")
+
+
+def needs_labels(case: dict) -> bool:
+    return any(f.get("importance") == "key" for f in case.get("facts", [])) and not case.get("key_labels_done")
 
 
 def _pick_schema(ids: list[str]) -> dict:
@@ -218,6 +317,8 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true", help="show the choices, write nothing to the case files")
     ap.add_argument("--model", default="gpt-4.1", help="model for both calls (default: gpt-4.1, for accuracy)")
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--relabel", action="store_true",
+                    help="label key facts from the patient's answer and remove duplicates, then regroup")
     args = ap.parse_args()
 
     settings = get_settings()
@@ -231,17 +332,26 @@ def main() -> None:
                 case = json.loads(path.read_text(encoding="utf-8"))
             except (json.JSONDecodeError, OSError):
                 continue
-            if ("case_id" in case and (needs_marking(case) or needs_points(case))
-                    and (not args.ids or case["case_id"] in args.ids)):
+            wanted = (needs_labels(case) or (args.ids and case.get("key_labels_done"))) if args.relabel \
+                else (needs_marking(case) or needs_points(case))
+            if "case_id" in case and wanted and (not args.ids or case["case_id"] in args.ids):
                 todo.append((path, case))
     todo = todo[: args.limit] if args.limit else todo
-    print(f"{len(todo)} case(s) without key facts or key points; model {args.model}; "
+    print(f"{len(todo)} case(s) {'to label' if args.relabel else 'without key facts or key points'}; model {args.model}; "
           f"{'dry run' if args.dry_run else 'writing'}")
 
     def run(item):
         path, case = item
         try:
-            if needs_marking(case):
+            if args.relabel:
+                before = {f["id"]: f["clinical"] for f in case["facts"] if f.get("importance") == "key"}
+                labels, dropped, cost = label_key_facts(client, args.model, case)
+                _apply_labels(case, labels, dropped)
+                result = {"keys": [{"id": i, "kind": "label", "reason": f"{before[i]} -> {labels.get(i, '(kept)')}"}
+                                   for i in before if i not in {d["id"] for d in dropped}],
+                          "rejected": [{"id": d["id"], "check": f"duplicate of {d['same_as']}"} for d in dropped],
+                          "cost": cost}
+            elif needs_marking(case):
                 result = mark(client, args.model, case)
                 _apply_keys(case, result["keys"], args.model)
             else:  # key facts already there (from the case file): only summarise them

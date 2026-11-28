@@ -26,7 +26,8 @@
       "lay": "My cough started two days ago.",
       "source_quote": "I've had this, uh, this cough that it started two days ago",
       "importance": "key",
-      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions."
+      "key_reason": "Acute onset of cough is a key presenting feature of pneumonia and helps distinguish it from chronic respiratory conditions.",
+      "key_label": "Cough onset: two days ago"
     },
     {
       "id": "cough_duration",
@@ -42,7 +43,8 @@
       "lay": "I've been bringing up this rust colored sputum.",
       "source_quote": "I've been bringing up this rust colored sputum.",
       "importance": "key",
-      "key_reason": "Rust-colored sputum is classic for pneumococcal pneumonia and helps differentiate it from other causes of cough and sputum production."
+      "key_reason": "Rust-colored sputum is classic for pneumococcal pneumonia and helps differentiate it from other causes of cough and sputum production.",
+      "key_label": "Rust-colored sputum"
     },
     {
       "id": "sputum_amount",
@@ -65,7 +67,8 @@
       "lay": "Even right now it feels like I'm not able to get a full breath.",
       "source_quote": "it feels like I'm not able to get, I don't know, a full breath.",
       "importance": "key",
-      "key_reason": "Shortness of breath at rest indicates severe respiratory compromise and is a red flag for pneumonia severity."
+      "key_reason": "Shortness of breath at rest indicates severe respiratory compromise and is a red flag for pneumonia severity.",
+      "key_label": "Shortness of breath at rest"
     },
     {
       "id": "fever",
@@ -74,7 +77,8 @@
       "lay": "I checked my temperature this morning and it was 38.2.",
       "source_quote": "I checked my temperature this morning and it was 38.2.",
       "importance": "key",
-      "key_reason": "Fever is a cardinal symptom of pneumonia and supports an infectious etiology."
+      "key_reason": "Fever is a cardinal symptom of pneumonia and supports an infectious etiology.",
+      "key_label": "Fever: 38.2°C"
     },
     {
       "id": "chills",
@@ -321,7 +325,8 @@
       "lay": "I smoke about half a pack per day or maybe even less.",
       "source_quote": "I spoke about half a pack per day or maybe even less.",
       "importance": "key",
-      "key_reason": "Smoking is a major risk factor for pneumonia, especially in elderly patients."
+      "key_reason": "Smoking is a major risk factor for pneumonia, especially in elderly patients.",
+      "key_label": "Smoking: half pack per day"
     },
     {
       "id": "no_copd",
@@ -407,5 +412,6 @@
         "smoking"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

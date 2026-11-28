@@ -424,13 +424,20 @@ class ServerTests(unittest.TestCase):
                 events = [json.loads(line) for line in r.read().decode().splitlines() if line.strip()]
             took = time.perf_counter() - began
             self.assertEqual("steps", events[0]["type"])
-            self.assertEqual(["facts", "feedback", "communication", "diagnosis"], [st["id"] for st in events[0]["steps"]])
+            self.assertEqual(["facts", "communication", "diagnosis", "feedback"], [st["id"] for st in events[0]["steps"]])
             done_steps = [e["step"] for e in events if e["type"] == "step_done"]
             self.assertEqual({"facts", "feedback", "communication", "diagnosis"}, set(done_steps))
             self.assertEqual("not_stated", events[-1]["diagnosis_check"]["verdict"])
             self.assertEqual("done", events[-1]["type"])
             self.assertEqual(12, len(events[-1]["communication"]["checklist"]))
             self.assertIsNone(events[-1]["feedback_note"])
+            # the written feedback runs last and reads the verified checklist and diagnosis verdict
+            bodies = [json.loads(c["body"]) for c in FakeOpenAI.calls if c["path"].endswith("/chat/completions")]
+            written = next(b for b in bodies if b["response_format"]["json_schema"]["name"] == "history_feedback")
+            prompt = written["messages"][1]["content"]
+            self.assertIn("Communication checklist (verified)", prompt)
+            self.assertIn("- Greeted and introduced yourself", prompt)
+            self.assertIn("did NOT tell the patient", prompt)
             # both 0.6 s calls at once: well under the 1.2 s they would take one after the other
             self.assertLess(took, 1.1, f"end took {took:.2f}s: the checklist did not run in parallel")
         finally:

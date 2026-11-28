@@ -114,7 +114,7 @@ export type ReportProgress = { steps: ReportStep[]; done: string[] }
 
 /**
  * End the consultation and get the results. The server streams one event as each step finishes
- * (vip/server.py end_stream), so onProgress can show real progress during the 30-60 s of LLM calls.
+ * (vip/server.py end_stream), so onProgress can show real progress during the 15-30 s of LLM calls.
  */
 export type Hint = {
   hint?: string

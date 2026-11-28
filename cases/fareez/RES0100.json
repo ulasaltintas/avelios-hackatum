@@ -27,7 +27,8 @@
       "lay": "It started with a sore throat just five days ago.",
       "source_quote": "I've been having a few symptoms for the last I would say 5 days. So I've had, it started with a sore throat just five days ago.",
       "importance": "key",
-      "key_reason": "The onset of sore throat is essential as it is the primary presenting symptom in infectious mononucleosis and helps define the timeline of illness."
+      "key_reason": "The onset of sore throat is essential as it is the primary presenting symptom in infectious mononucleosis and helps define the timeline of illness.",
+      "key_label": "Sore throat: started five days ago"
     },
     {
       "id": "sore_throat_duration",
@@ -57,7 +58,8 @@
       "lay": "I started getting a fever four days ago.",
       "source_quote": "And then I started getting a fever four days ago.",
       "importance": "key",
-      "key_reason": "Fever is a key feature of infectious mononucleosis and its onset helps establish the acute nature of the illness."
+      "key_reason": "Fever is a key feature of infectious mononucleosis and its onset helps establish the acute nature of the illness.",
+      "key_label": "Fever: started four days ago"
     },
     {
       "id": "fever_duration",
@@ -87,7 +89,8 @@
       "lay": "I do have like these two lumps on the right side of my neck.",
       "source_quote": "I do have like these two lumps on the right side of my neck, like kind of right below the jaw.",
       "importance": "key",
-      "key_reason": "Neck swelling (lymphadenopathy) is a classic finding in infectious mononucleosis and helps distinguish it from other causes of sore throat such as viral pharyngitis or streptococcal infection."
+      "key_reason": "Neck swelling (lymphadenopathy) is a classic finding in infectious mononucleosis and helps distinguish it from other causes of sore throat such as viral pharyngitis or streptococcal infection.",
+      "key_label": "Neck lumps: two on right side"
     },
     {
       "id": "neck_lumps_pain",
@@ -103,7 +106,8 @@
       "lay": "I've been really tired over these last few days.",
       "source_quote": "Yeah, I've, I haven't really had much of an appetite, kind of just, I've skipped work, just trying to take it easy like just napping the whole day, as much as I can.",
       "importance": "key",
-      "key_reason": "Marked fatigue is a hallmark of infectious mononucleosis and helps differentiate it from other common upper respiratory infections."
+      "key_reason": "Marked fatigue is a hallmark of infectious mononucleosis and helps differentiate it from other common upper respiratory infections.",
+      "key_label": "Fatigue: over last few days"
     },
     {
       "id": "body_aches_onset",
@@ -126,7 +130,8 @@
       "lay": "I noticed a little bit of abdominal pain just yesterday.",
       "source_quote": "I also noticed a little bit of abdominal pain just, like on the upper, I would say upper left side.",
       "importance": "key",
-      "key_reason": "Abdominal pain may indicate splenic involvement (splenomegaly or risk of rupture), which is a serious complication of infectious mononucleosis and must be specifically asked about."
+      "key_reason": "Abdominal pain may indicate splenic involvement (splenomegaly or risk of rupture), which is a serious complication of infectious mononucleosis and must be specifically asked about.",
+      "key_label": "Abdominal pain: started yesterday"
     },
     {
       "id": "abdominal_pain_character",
@@ -436,11 +441,12 @@
       ]
     },
     {
-      "label": "Fatigue and abdominal pain onset",
+      "label": "Fatigue and abdominal pain",
       "fact_ids": [
         "fatigue",
         "abdominal_pain_onset"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

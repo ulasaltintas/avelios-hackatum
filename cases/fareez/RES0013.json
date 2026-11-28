@@ -25,7 +25,8 @@
       "lay": "It started last night.",
       "source_quote": "Well, like last night I kinda had like an ache on my chest, kind of like here like on the left.",
       "importance": "key",
-      "key_reason": "Acute onset of shortness of breath is a key presenting feature of pulmonary embolism and helps distinguish it from chronic causes."
+      "key_reason": "Acute onset of shortness of breath is a key presenting feature of pulmonary embolism and helps distinguish it from chronic causes.",
+      "key_label": "Shortness of breath onset: last night"
     },
     {
       "id": "chest_pain_onset",
@@ -34,7 +35,8 @@
       "lay": "I had like an ache on my chest, kind of like here like on the left.",
       "source_quote": "Well, like last night I kinda had like an ache on my chest, kind of like here like on the left.",
       "importance": "key",
-      "key_reason": "Sudden onset of chest pain is a classic symptom of pulmonary embolism and is important for diagnosis."
+      "key_reason": "Sudden onset of chest pain is a classic symptom of pulmonary embolism and is important for diagnosis.",
+      "key_label": "Chest pain location: left side"
     },
     {
       "id": "chest_pain_character",
@@ -43,7 +45,8 @@
       "lay": "When I breathe in, I get like an ache. And then if I breathe really deep it feels like a little sharp.",
       "source_quote": "Like when I breathe in, I get like and it's like an ache. And then if I breathe really deep it feels like a little sharp.",
       "importance": "key",
-      "key_reason": "Sharp, pleuritic chest pain is characteristic of pulmonary embolism and helps differentiate it from other causes of chest pain such as myocardial infarction."
+      "key_reason": "Sharp, pleuritic chest pain is characteristic of pulmonary embolism and helps differentiate it from other causes of chest pain such as myocardial infarction.",
+      "key_label": "Chest pain character: aching, sharp with deep breath"
     },
     {
       "id": "shortness_of_breath_severity",
@@ -237,17 +240,18 @@
   },
   "key_points": [
     {
-      "label": "Shortness of breath onset",
+      "label": "Shortness of breath onset last night",
       "fact_ids": [
         "shortness_of_breath_onset"
       ]
     },
     {
-      "label": "Chest pain onset and character",
+      "label": "Left-sided chest pain, aching, sharp on breath",
       "fact_ids": [
         "chest_pain_onset",
         "chest_pain_character"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

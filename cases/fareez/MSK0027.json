@@ -53,7 +53,8 @@
       "lay": "No.",
       "source_quote": "No.",
       "importance": "key",
-      "key_reason": "Absence of numbness or tingling excludes neurovascular compromise, which would be a red flag requiring urgent intervention."
+      "key_reason": "Absence of numbness or tingling excludes neurovascular compromise, which would be a red flag requiring urgent intervention.",
+      "key_label": "Numbness or tingling: none reported"
     },
     {
       "id": "muscle_weakness",
@@ -195,7 +196,8 @@
       "lay": "The elbows look fine, neither elbow appears red or swollen.",
       "source_quote": "The elbows look fine, neither elbow appears red or swollen.",
       "importance": "key",
-      "key_reason": "Absence of swelling or redness helps distinguish radial head subluxation from septic arthritis or fracture, which typically present with these signs."
+      "key_reason": "Absence of swelling or redness helps distinguish radial head subluxation from septic arthritis or fracture, which typically present with these signs.",
+      "key_label": "Elbow swelling or redness: none observed"
     },
     {
       "id": "elbow_examination_pain_with_touch",
@@ -225,7 +227,8 @@
       "lay": "I know her father was swinging her arms yesterday, They were playing in the park, so maybe.",
       "source_quote": "I know her father was swinging her arms yesterday, They were playing in the park, so maybe.",
       "importance": "key",
-      "key_reason": "A history of being swung by the arm is classic for radial head subluxation (nursemaid's elbow) and is essential for diagnosis."
+      "key_reason": "A history of being swung by the arm is classic for radial head subluxation (nursemaid's elbow) and is essential for diagnosis.",
+      "key_label": "Injury mechanism: swung by father"
     },
     {
       "id": "delivery_method",
@@ -328,17 +331,23 @@
   },
   "key_points": [
     {
-      "label": "Elbow injury mechanism",
+      "label": "No numbness or tingling",
       "fact_ids": [
-        "elbow_injury_mechanism"
+        "numbness_tingling"
       ]
     },
     {
-      "label": "No swelling, redness, numbness or tingling",
+      "label": "No elbow swelling or redness",
       "fact_ids": [
-        "elbow_examination_swelling_redness",
-        "numbness_tingling"
+        "elbow_examination_swelling_redness"
+      ]
+    },
+    {
+      "label": "Injury: swung by father",
+      "fact_ids": [
+        "elbow_injury_mechanism"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

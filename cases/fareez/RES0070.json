@@ -26,7 +26,8 @@
       "lay": "It's horrible.",
       "source_quote": "its horrible.",
       "importance": "key",
-      "key_reason": "The severe headache is a key presenting symptom and helps define the main complaint for this illness."
+      "key_reason": "The severe headache is a key presenting symptom and helps define the main complaint for this illness.",
+      "key_label": "Headache severity: horrible"
     },
     {
       "id": "headache_worsening",
@@ -84,7 +85,8 @@
       "lay": "I've had a bit of a sore throat.",
       "source_quote": "I've had a bit of a sore throat.",
       "importance": "key",
-      "key_reason": "Sore throat is a classic symptom of a viral upper respiratory infection and helps define the syndrome."
+      "key_reason": "Sore throat is a classic symptom of a viral upper respiratory infection and helps define the syndrome.",
+      "key_label": "Sore throat present"
     },
     {
       "id": "cough_present",
@@ -93,7 +95,8 @@
       "lay": "Yeah, but honestly the headache's been bothering me the most.",
       "source_quote": "Yeah, but honestly the headache's been bothering me the most.",
       "importance": "key",
-      "key_reason": "Cough is a cardinal feature of viral upper respiratory infections and helps distinguish it from other causes of headache."
+      "key_reason": "Cough is a cardinal feature of viral upper respiratory infections and helps distinguish it from other causes of headache.",
+      "key_label": "Cough present"
     },
     {
       "id": "fatigue_present",
@@ -116,7 +119,8 @@
       "lay": "A little bit.",
       "source_quote": "A little bit.",
       "importance": "key",
-      "key_reason": "Muscle aches are common in viral infections and support the diagnosis of a viral syndrome."
+      "key_reason": "Muscle aches are common in viral infections and support the diagnosis of a viral syndrome.",
+      "key_label": "Muscle aches present"
     },
     {
       "id": "shortness_of_breath_present",
@@ -125,7 +129,8 @@
       "lay": "Maybe a little bit.",
       "source_quote": "Maybe a little bit.",
       "importance": "key",
-      "key_reason": "Shortness of breath is a potential red flag that could indicate a more serious lower respiratory tract involvement or complication."
+      "key_reason": "Shortness of breath is a potential red flag that could indicate a more serious lower respiratory tract involvement or complication.",
+      "key_label": "Shortness of breath: a little bit"
     },
     {
       "id": "headache_no_medication_effect",
@@ -288,10 +293,11 @@
       ]
     },
     {
-      "label": "Shortness of breath",
+      "label": "Mild shortness of breath",
       "fact_ids": [
         "shortness_of_breath_present"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }

@@ -30,7 +30,8 @@
         "irritability",
         "mood changes",
         "behavior"
-      ]
+      ],
+      "key_label": "Irritability: increasing over past few weeks"
     },
     {
       "id": "paleness",
@@ -43,7 +44,8 @@
         "paleness",
         "skin color",
         "appearance"
-      ]
+      ],
+      "key_label": "Pallor: episodes"
     },
     {
       "id": "cyanotic_episodes",
@@ -56,7 +58,8 @@
         "cyanosis",
         "blue skin",
         "breathing issues"
-      ]
+      ],
+      "key_label": "Cyanosis: occasional episodes"
     },
     {
       "id": "heart_murmur_history",
@@ -227,22 +230,18 @@
   },
   "key_points": [
     {
-      "label": "Irritability over weeks",
+      "label": "Irritability duration",
       "fact_ids": [
         "irritability_duration"
       ]
     },
     {
-      "label": "Episodes of pallor",
+      "label": "Episodes of pallor and cyanosis",
       "fact_ids": [
-        "paleness"
-      ]
-    },
-    {
-      "label": "Occasional cyanosis",
-      "fact_ids": [
+        "paleness",
         "cyanotic_episodes"
       ]
     }
-  ]
+  ],
+  "key_labels_done": "2026-11-28"
 }
