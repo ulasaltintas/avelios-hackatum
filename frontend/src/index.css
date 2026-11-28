@@ -9,7 +9,10 @@
   --color-mint-soft: #7af5d6;
   --color-azure: #1463e6;
   --color-rose: #f06bd8;
-  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  /* Two roles: a characterful display face for headings, a calm humanist sans for everything else. */
+  --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 html,
@@ -21,31 +24,61 @@ body,
 body {
   margin: 0;
   background: var(--color-navy-950);
-  color: white;
+  color: #f4fbf9; /* white, tinted towards the mint so it sits in the palette */
   font-family: var(--font-sans);
+  line-height: 1.55;
+  letter-spacing: 0.005em; /* light text on dark: a touch of tracking */
   -webkit-font-smoothing: antialiased;
+  caret-color: var(--color-mint);
 }
 
-/* Deep navy with teal glows, in the spirit of the Avelios deck */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: rgb(29 233 182 / 0.3);
+  color: #ffffff;
+}
+
+/* One visible, on-palette focus ring for every control (keyboard only). */
+:focus-visible {
+  outline: 2px solid var(--color-mint);
+  outline-offset: 3px;
+  border-radius: 0.5rem;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(122 245 214 / 0.25) transparent;
+}
+
+/* Deep navy easing into the Avelios teal: one calm gradient, no glowing halos. */
 .bg-aurora {
-  background:
-    radial-gradient(ellipse 60% 50% at 85% 15%, rgb(29 233 182 / 0.35), transparent 70%),
-    radial-gradient(ellipse 55% 45% at 10% 95%, rgb(29 233 182 / 0.28), transparent 70%),
-    radial-gradient(ellipse 50% 60% at 60% 60%, rgb(20 99 230 / 0.18), transparent 70%),
-    linear-gradient(160deg, #020a24 0%, #04103a 55%, #032a3a 100%);
+  background: linear-gradient(165deg, #020a24 0%, #04103a 50%, #052a3c 100%);
+  background-attachment: fixed;
 }
 
+/* Emphasis by colour and weight, not gradient text. */
 .text-gradient {
-  background: linear-gradient(90deg, var(--color-mint) 0%, var(--color-mint-soft) 50%, #6fb5ff 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--color-mint);
 }
 
+/* The one authored entrance: content is visible from the first frame and only settles into place. */
 @keyframes rise {
   from {
-    opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -54,7 +87,7 @@ body {
 }
 
 .animate-rise {
-  animation: rise 0.45s ease-out both;
+  animation: rise 0.7s var(--ease-out-expo) both;
 }
 
 @keyframes wave {

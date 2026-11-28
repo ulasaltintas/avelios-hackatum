@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
+import Icon from '../Icon'
 import type { Preferences } from '../onboarding/options'
 import {
   createSession,
@@ -37,11 +38,6 @@ function remember(key: string, value: string) {
   } catch {
     // private window or blocked storage: the choice just isn't remembered
   }
-}
-
-const EMOJI: Record<string, string> = {
-  neutral: '😐', anxious: '😰', worried: '😟', in_pain: '😣', tired: '😴', embarrassed: '😳',
-  irritated: '😠', sad: '😢', relieved: '😌', amused: '😄',
 }
 
 export default function PatientSession({
@@ -363,7 +359,7 @@ export default function PatientSession({
             )}
             {error && (
               <p className="self-center rounded-xl bg-rose/15 px-4 py-2 text-sm text-rose">
-                {error} — is the API running? (`npm run dev` starts it)
+                {error} Is the server running? `npm run dev` starts it.
               </p>
             )}
     </>
@@ -394,9 +390,9 @@ export default function PatientSession({
               {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : generating ? 'Writing a new patient… (10-30 s)' : 'Finding your patient…'}
             </h1>
             {session && (
-              <p className="text-sm text-white/50">
+              <p className="text-sm text-white/65">
                 {carer ? `You are talking to the ${session.speaker}` : 'You are talking to the patient'} ·{' '}
-                {session.persona.label} · <span className={speaking ? 'text-mint' : ''}>{EMOJI[emotion] ?? '😐'}</span>
+                {session.persona.label} · <span className={speaking ? 'text-mint' : ''}>{(emotion || 'neutral').replace('_', ' ')}</span>
               </p>
             )}
           </div>
@@ -466,13 +462,13 @@ export default function PatientSession({
       <main className="flex-1 overflow-y-auto">
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-6 sm:px-8">
           {status?.mode === 'mock' && (
-            <p className="text-center text-sm text-white/50">
+            <p className="text-center text-sm text-white/65">
               Mock mode (no API key): the patient gives simple offline answers and nothing is spent.
             </p>
           )}
-          {session?.note && <p className="text-center text-sm text-white/50">{session.note}</p>}
+          {session?.note && <p className="text-center text-sm text-white/65">{session.note}</p>}
           {session && messages.length === 0 && (
-            <p className="text-center text-sm text-white/50">
+            <p className="text-center text-sm text-white/65">
               The patient has just sat down. You start: greet them or ask what brings them in. Type, or hold the mic
               to speak.
             </p>
@@ -486,7 +482,7 @@ export default function PatientSession({
                   : 'self-start border border-white/10 bg-navy-900/80 text-white'
               }`}
             >
-              {m.text || <span className="text-white/40">…</span>}
+              {m.text || <span className="text-white/60">…</span>}
             </div>
           ))}
           {endedAndError}
@@ -495,8 +491,8 @@ export default function PatientSession({
       </main>
       ) : (
       <main className="flex flex-1 flex-col items-center justify-center gap-6 overflow-y-auto px-4 py-6">
-        {status?.mode === 'mock' && <p className="text-center text-sm text-white/50">Mock mode (no API key)</p>}
-        {session?.note && <p className="text-center text-sm text-white/50">{session.note}</p>}
+        {status?.mode === 'mock' && <p className="text-center text-sm text-white/65">Mock mode (no API key)</p>}
+        {session?.note && <p className="text-center text-sm text-white/65">{session.note}</p>}
         <Orb
           state={orbState}
           emotion={emotion}
@@ -507,10 +503,10 @@ export default function PatientSession({
         <p className="text-sm font-medium text-white/60" aria-live="polite">
           {orbHint}
         </p>
-        {!voiceOn && <p className="text-xs text-white/40">Voice is off: the patient only answers in text.</p>}
+        {!voiceOn && <p className="text-xs text-white/60">Voice is off: the patient only answers in text.</p>}
         {subtitles && (
           <div className="flex min-h-24 w-full max-w-xl flex-col items-center gap-2 text-center">
-            {lastDoctor && <p className="text-sm text-white/45">You: {lastDoctor}</p>}
+            {lastDoctor && <p className="text-sm text-white/60">You: {lastDoctor}</p>}
             {lastPatient && <p className="text-lg leading-snug text-white">{lastPatient}</p>}
           </div>
         )}
@@ -519,7 +515,7 @@ export default function PatientSession({
           onClick={toggleSubtitles}
           aria-pressed={subtitles}
           className={`rounded-full border px-3 py-1 text-xs font-medium transition ${
-            subtitles ? 'border-mint/40 text-mint' : 'border-white/15 text-white/50 hover:text-white'
+            subtitles ? 'border-mint/40 text-mint' : 'border-white/15 text-white/65 hover:text-white'
           }`}
         >
           CC · Subtitles {subtitles ? 'on' : 'off'}
@@ -565,7 +561,7 @@ export default function PatientSession({
               }
               disabled={!session || ended}
               autoFocus
-              className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/40 focus:border-mint/60 focus:outline-none"
+              className="min-w-0 flex-1 rounded-full border border-white/15 bg-navy-900/80 px-5 py-3 text-white placeholder:text-white/60 focus:border-mint/60 focus:outline-none"
             />
             <button
               type="submit"
@@ -608,7 +604,7 @@ export default function PatientSession({
                     type="button"
                     onClick={() => setHint(null)}
                     aria-label="Close hint"
-                    className="shrink-0 text-white/50 hover:text-white"
+                    className="shrink-0 text-white/65 hover:text-white"
                   >
                     ×
                   </button>
@@ -624,13 +620,11 @@ export default function PatientSession({
                 aria-label={hintsLeft === 0 ? 'No hints left' : `Hint, ${hintsLeft} of 3 left`}
                 className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-medium transition disabled:opacity-40 ${
                   hintsLeft === 0
-                    ? 'border-white/10 text-white/45 hover:text-white/70'
+                    ? 'border-white/10 text-white/60 hover:text-white/70'
                     : 'border-amber-300/30 bg-amber-300/10 text-amber-100 hover:border-amber-300/60 hover:bg-amber-300/20'
                 }`}
               >
-                <span aria-hidden className={hintsLeft === 0 ? 'opacity-50 grayscale' : ''}>
-                  💡
-                </span>
+                <Icon name="bulb" className={`h-4 w-4 ${hintsLeft === 0 ? 'opacity-50' : 'text-amber-300'}`} />
                 {hintsLeft === 0 ? 'No hints left' : 'Hint'}
                 {hintsLeft > 0 && (
                   <span aria-hidden className="flex gap-1">
@@ -645,7 +639,7 @@ export default function PatientSession({
                   type="button"
                   onClick={finish}
                   disabled={busy || scoring}
-                  className="text-sm font-medium text-white/50 transition hover:text-mint disabled:opacity-40"
+                  className="text-sm font-medium text-white/65 transition hover:text-mint disabled:opacity-40"
                 >
                   {scoring ? 'Writing feedback…' : 'End consultation and get feedback'}
                 </button>

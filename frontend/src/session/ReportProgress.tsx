@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Icon from '../Icon'
 import type { ReportProgress as Progress } from './api'
 
 // The report takes about 10-25 s: the key-fact check, the communication checklist and the diagnosis check
@@ -29,12 +30,12 @@ export default function ReportProgress({ progress }: { progress: Progress | null
   const allDone = steps.length > 0 && done >= steps.length
 
   return (
-    <div className="fixed inset-0 z-20 grid place-items-center bg-navy-950/80 px-4 backdrop-blur-sm">
-      <div className="animate-rise w-full max-w-md rounded-2xl border border-white/10 bg-navy-900/90 p-6 shadow-2xl">
+    <div className="fixed inset-0 z-20 grid place-items-center bg-navy-950/80 px-4">
+      <div className="w-full max-w-md rounded-2xl border border-white/10 bg-navy-900/90 p-6 shadow-2xl">
         <h2 className="text-lg font-semibold">
           {allDone ? 'Putting your report together…' : 'Formulating your report…'}
         </h2>
-        <p className="mt-1 text-sm text-white/50">This usually takes 15-30 seconds.</p>
+        <p className="mt-1 text-sm text-white/65">This usually takes 15-30 seconds.</p>
 
         <div
           role="progressbar"
@@ -49,7 +50,7 @@ export default function ReportProgress({ progress }: { progress: Progress | null
             style={{ width: `${percent}%` }}
           />
         </div>
-        <div className="mt-2 flex justify-between text-xs text-white/40">
+        <div className="mt-2 flex justify-between text-xs text-white/60">
           <span>{percent}%</span>
           <span>{seconds}s</span>
         </div>
@@ -59,10 +60,10 @@ export default function ReportProgress({ progress }: { progress: Progress | null
             {steps.map((step) => {
               const finished = progress?.done.includes(step.id)
               return (
-                <li key={step.id} className={`flex items-center gap-3 ${finished ? 'text-white/80' : 'text-white/50'}`}>
+                <li key={step.id} className={`flex items-center gap-3 ${finished ? 'text-white/80' : 'text-white/65'}`}>
                   {finished ? (
-                    <span className="grid h-5 w-5 place-items-center rounded-full bg-mint text-xs font-bold text-navy-950">
-                      ✓
+                    <span className="grid h-5 w-5 place-items-center rounded-full bg-mint text-navy-950">
+                      <Icon name="check" className="h-3.5 w-3.5" />
                     </span>
                   ) : (
                     <span className="h-5 w-5 animate-spin rounded-full border-2 border-mint/30 border-t-mint" />

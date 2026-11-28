@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Icon from '../Icon'
 import Logo from '../Logo'
 
 // Patient Constructor: the teacher describes a patient, the AI writes the case, the teacher reviews the overview
@@ -108,7 +109,7 @@ export default function TeacherPage() {
           <a href="#" className="flex items-center gap-2.5">
             <Logo className="h-9 w-9" />
             <span className="text-lg font-bold tracking-tight">Anamnesis</span>
-            <span className="hidden text-sm text-white/40 sm:inline">Patient Constructor</span>
+            <span className="hidden text-sm text-white/60 sm:inline">Patient Constructor</span>
           </a>
           <a href="#" className="text-sm text-white/60 hover:text-white">
             Back to practice
@@ -139,7 +140,7 @@ export default function TeacherPage() {
                   type="button"
                   onClick={() => setMode(id)}
                   aria-pressed={mode === id}
-                  className={`rounded-2xl border p-3 text-left text-sm transition ${
+                  className={`flex flex-col items-start justify-start rounded-2xl border p-3 text-left text-sm transition ${
                     mode === id ? 'border-mint/70 bg-mint/10' : 'border-white/10 bg-navy-800/40 hover:border-white/25'
                   }`}
                 >
@@ -176,8 +177,8 @@ export default function TeacherPage() {
           {error && <p className="rounded-xl bg-rose/15 px-4 py-2 text-sm text-rose">{error}</p>}
 
           {draft && p && (
-            <section className="animate-rise space-y-4">
-              <div className="rounded-2xl border border-white/10 bg-navy-800/50 p-5 backdrop-blur">
+            <section className="space-y-4">
+              <div className="rounded-2xl border border-white/10 bg-navy-800/50 p-5">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <h2 className="text-xl font-bold">
@@ -197,14 +198,14 @@ export default function TeacherPage() {
                 <ul className="mt-4 space-y-1.5 text-sm">
                   {checks.map((c, i) => (
                     <li key={i} className={c.ok ? 'text-mint' : 'text-amber-300'}>
-                      {c.ok ? '✓' : '⚠'} {c.text}
+                      <Icon name={c.ok ? 'check' : 'alert'} className="mr-1.5 -mt-0.5 h-4 w-4" />{c.text}
                     </li>
                   ))}
                 </ul>
-                <p className="mt-3 text-xs text-white/45">
+                <p className="mt-3 text-xs text-white/60">
                   <span className="mr-3 inline-block h-2 w-2 rounded-full bg-mint" />from your description
                   <span className="mr-3 ml-4 inline-block h-2 w-2 rounded-full bg-white/40" />added by the AI
-                  <span className="mr-1 ml-4">🔒</span>hidden until asked well
+                  <Icon name="lock" className="mr-1 ml-4 -mt-0.5 h-3.5 w-3.5" />hidden until asked well
                 </p>
               </div>
 
@@ -222,11 +223,11 @@ export default function TeacherPage() {
                             <span className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${mine ? 'bg-mint' : 'bg-white/40'}`} />
                             <span>
                               <span className={mine ? 'text-white' : 'text-white/70'}>
-                                {f.hidden && '🔒 '}
+                                {f.hidden && <Icon name="lock" className="mr-1 -mt-0.5 h-3.5 w-3.5 text-amber-300" label="Hidden" />}
                                 {f.clinical.replace(/ \((default|added):.*\)\.?$/, '')}
                               </span>
                               {f.importance === 'key' && <span className="ml-2 text-xs text-mint">key</span>}
-                              <span className="block text-white/45 italic">"{f.lay}"</span>
+                              <span className="block text-white/60 italic">"{f.lay}"</span>
                             </span>
                           </li>
                         )
@@ -280,7 +281,7 @@ export default function TeacherPage() {
                   <li key={c.case_id} className="flex flex-wrap items-center justify-between gap-2 px-4 py-3">
                     <span>
                       <span className="font-medium">{c.name}</span>
-                      <span className="text-white/50"> · {c.age} · {c.gender} · {c.diagnosis} · {c.case_id}</span>
+                      <span className="text-white/65"> · {c.age} · {c.gender} · {c.diagnosis} · {c.case_id}</span>
                     </span>
                     <a href={c.link} className="text-mint hover:text-mint-soft">
                       Start this patient →

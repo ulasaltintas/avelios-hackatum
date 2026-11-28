@@ -49,7 +49,7 @@ export default function Onboarding({ initial, onComplete, startAt = 'welcome' }:
       <div className="mx-auto flex min-h-screen max-w-4xl flex-col px-4 py-6 sm:px-8 sm:py-10">
         <header className="flex items-center justify-between">
           <Wordmark />
-          <span className="text-sm text-white/50">
+          <span className="text-sm text-white/65">
             {step === 'done' ? 'Ready' : `Step ${index} of ${STEPS.length - 2}`}
           </span>
         </header>
@@ -138,11 +138,7 @@ function Welcome({ onStart }: { onStart: () => void }) {
 
       <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 pb-16 sm:px-8">
         <div className="animate-rise max-w-3xl">
-          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-mint/30 bg-mint/10 px-3 py-1 text-xs font-medium tracking-wide text-mint uppercase">
-            <span className="h-1.5 w-1.5 rounded-full bg-mint" />
-            Always ready to talk
-          </p>
-          <h1 className="text-4xl leading-[1.05] font-bold tracking-tight sm:text-6xl lg:text-7xl">
+          <h1 className="text-5xl leading-[1.02] font-extrabold sm:text-6xl lg:text-7xl">
             Your patient is <span className="text-gradient">waiting</span>.
           </h1>
           <p className="mt-6 max-w-xl text-lg text-white/70 sm:text-xl">
@@ -154,20 +150,20 @@ function Welcome({ onStart }: { onStart: () => void }) {
             <PrimaryButton onClick={onStart} large>
               Get started
             </PrimaryButton>
-            <span className="text-sm text-white/50">Takes about a minute</span>
+            <span className="text-sm text-white/65">Takes about a minute</span>
             <a href="#teacher" className="text-sm font-medium text-mint/80 hover:text-mint">
               Teacher? Create a patient →
             </a>
           </div>
         </div>
 
-        <div className="animate-rise mt-16 grid gap-4 sm:grid-cols-3" style={{ animationDelay: '0.15s' }}>
+        <div className="mt-16 grid gap-x-10 gap-y-6 border-t border-white/10 pt-8 sm:grid-cols-3">
           <Feature title="Real voice" text="Speak naturally. Interrupt, pause, change topic." />
           <Feature title="Real personalities" text="Two patients with the same illness never feel the same." />
           <Feature title="Facts on request" text="Nothing is handed to you. Ask well, learn more." />
         </div>
 
-        <p className="mt-12 max-w-3xl text-xs leading-relaxed text-white/45">
+        <p className="mt-12 max-w-3xl text-xs leading-relaxed text-white/60">
           Anamnesis is a training simulation for medical education. Patients are simulated and partly AI-generated, may
           contain errors, and are not medical advice.
         </p>
@@ -189,10 +185,10 @@ function Summary({ prefs }: { prefs: Preferences }) {
     <Section title="You're all set." subtitle="Here's your practice profile. You can change it any time.">
       <div className="flex flex-col items-start gap-8 sm:flex-row sm:items-center">
         <VoiceWave />
-        <dl className="w-full divide-y divide-white/10 rounded-2xl border border-white/10 bg-navy-800/50 backdrop-blur">
+        <dl className="w-full divide-y divide-white/10 rounded-2xl border border-white/10 bg-navy-800/50">
           {rows.map(([k, v]) => (
             <div key={k} className="flex flex-col gap-2 px-5 py-4 sm:flex-row sm:gap-6">
-              <dt className="w-32 shrink-0 text-sm text-white/50">{k}</dt>
+              <dt className="w-32 shrink-0 text-sm text-white/65">{k}</dt>
               <dd className="flex flex-wrap gap-1.5">
                 {v.map((x) => (
                   <span key={x} className="rounded-full bg-mint/10 px-2.5 py-0.5 text-sm text-mint-soft">
@@ -213,9 +209,9 @@ function Summary({ prefs }: { prefs: Preferences }) {
 function Wordmark() {
   return (
     <div className="flex items-center gap-2.5">
-      <Logo className="h-9 w-9 drop-shadow-[0_6px_20px_rgb(29_233_182/0.35)]" />
+      <Logo className="h-9 w-9" />
       <span className="text-lg font-bold tracking-tight">Anamnesis</span>
-      <span className="hidden text-sm text-white/40 sm:inline">Virtual patients for history-taking</span>
+      <span className="hidden text-sm text-white/60 sm:inline">Virtual patients for history-taking</span>
     </div>
   )
 }
@@ -276,7 +272,7 @@ function Choice({
       aria-pressed={selected}
       className={`group flex items-start gap-3 rounded-2xl border p-4 text-left transition ${
         selected
-          ? 'border-mint/70 bg-mint/10 shadow-[0_0_0_1px_rgb(29_233_182/0.4),0_8px_30px_-10px_rgb(29_233_182/0.5)]'
+          ? 'border-mint bg-mint/10'
           : 'border-white/10 bg-navy-800/40 hover:border-white/25 hover:bg-navy-800/70'
       }`}
     >
@@ -313,7 +309,7 @@ function Chip({ option, selected, onClick }: { option: Option; selected: boolean
       }`}
     >
       {option.label}
-      <span className={`ml-2 hidden sm:inline ${selected ? 'text-navy-950/60' : 'text-white/40'}`}>
+      <span className={`ml-2 hidden sm:inline ${selected ? 'text-navy-950/60' : 'text-white/60'}`}>
         {option.hint}
       </span>
     </button>
@@ -344,7 +340,7 @@ function PrimaryButton({
       type="button"
       onClick={onClick}
       disabled={disabled}
-      className={`rounded-full bg-mint font-semibold text-navy-950 shadow-[0_10px_40px_-10px_rgb(29_233_182/0.7)] transition hover:bg-mint-soft disabled:cursor-not-allowed disabled:opacity-35 disabled:shadow-none ${
+      className={`rounded-full bg-mint font-semibold text-navy-950 transition hover:bg-mint-soft active:translate-y-px disabled:cursor-not-allowed disabled:opacity-40 ${
         large ? 'px-8 py-4 text-base' : 'px-6 py-2.5 text-sm'
       }`}
     >
@@ -355,9 +351,9 @@ function PrimaryButton({
 
 function Feature({ title, text }: { title: string; text: string }) {
   return (
-    <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5 backdrop-blur">
-      <h3 className="font-semibold text-mint">{title}</h3>
-      <p className="mt-1.5 text-sm text-white/65">{text}</p>
+    <div>
+      <h3 className="text-lg font-semibold text-mint">{title}</h3>
+      <p className="mt-1 text-white/70">{text}</p>
     </div>
   )
 }

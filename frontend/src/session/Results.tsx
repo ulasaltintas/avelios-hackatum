@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react'
+import Icon from '../Icon'
 import type { CheckItem, Communication, Count, DiagnosisCheck, FactStatus, KeyPoint, Rating, Results, SessionInfo } from './api'
 import { downloadTranscriptPdf, uniqueQuote } from './transcriptPdf'
 
@@ -39,8 +40,7 @@ export default function ResultsView({
       <div className="mx-auto max-w-4xl px-4 py-6 sm:px-8 sm:py-10">
         <header className="flex flex-wrap items-end justify-between gap-3 border-b border-white/10 pb-5">
           <div>
-            <p className="text-xs font-semibold tracking-widest text-mint uppercase">Consultation report</p>
-            <h1 className="mt-1 text-2xl font-bold tracking-tight sm:text-3xl">
+            <h1 className="text-2xl font-bold sm:text-3xl">
               {p.name}, {p.age_text ?? `${p.age} years`}
             </h1>
             <p className="mt-1 text-sm text-white/55">
@@ -88,7 +88,7 @@ export default function ResultsView({
           </div>
         </header>
 
-        <main className="animate-rise mt-6 space-y-5">
+        <main className="mt-6 space-y-5">
           {previous && !tooShort && !previous.results.too_short && (
             <Progress before={previous.results} now={r} attempt={previous.attempt + 1} />
           )}
@@ -127,7 +127,7 @@ export default function ResultsView({
           {!tooShort && comm && <CommunicationCard comm={comm} />}
 
           {!tooShort && (
-          <section className="rounded-2xl border border-white/10 bg-navy-800/50 p-5 backdrop-blur">
+          <section className="rounded-2xl border border-white/10 bg-navy-800/50 p-5">
             <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
               <div className="flex flex-wrap items-center gap-2">
                 <SectionTitle>Key points</SectionTitle>
@@ -140,7 +140,7 @@ export default function ResultsView({
               {keyPoints.length > 0 && <Legend />}
             </div>
             {r.coverage_method !== 'evidence' && keyPoints.length > 0 && (
-              <p className="mt-1 text-xs text-white/40">Approximate: the patient's own tracking (mock mode or check failed).</p>
+              <p className="mt-1 text-xs text-white/60">Approximate: the patient's own tracking (mock mode or check failed).</p>
             )}
             {keyPoints.length ? (
               <ul className="mt-4 space-y-2 text-sm">
@@ -149,12 +149,12 @@ export default function ResultsView({
                 ))}
               </ul>
             ) : (
-              <p className="mt-2 text-sm text-white/50">Key facts haven't been defined for this case yet, so the history isn't scored.</p>
+              <p className="mt-2 text-sm text-white/65">Key facts haven't been defined for this case yet, so the history isn't scored.</p>
             )}
           </section>
           )}
 
-          <p className="px-1 text-xs leading-relaxed text-white/45">
+          <p className="px-1 text-xs leading-relaxed text-white/60">
             Practice feedback written by an AI, not a formal assessment of clinical skills. The patient was simulated
             and may contain errors.
           </p>
@@ -167,13 +167,13 @@ export default function ResultsView({
 // ---------------------------------------------------------------- pieces
 
 type MarkKind = 'found' | 'partly' | 'missedKey' | 'yes' | 'no' | 'na'
-const MARKS: Record<MarkKind, { sign: string; className: string; title: string }> = {
-  found: { sign: '✓', className: 'bg-mint text-navy-950', title: 'Found' },
+const MARKS: Record<MarkKind, { sign: ReactNode; className: string; title: string }> = {
+  found: { sign: <Icon name="check" className="h-3.5 w-3.5" />, className: 'bg-mint text-navy-950', title: 'Found' },
   partly: { sign: '½', className: 'bg-amber-300 text-navy-950', title: 'Partly' },
-  missedKey: { sign: '✗', className: 'bg-rose text-navy-950', title: 'Missed (key fact)' },
-  yes: { sign: '✓', className: 'bg-mint text-navy-950', title: 'Yes' },
-  no: { sign: '✗', className: 'bg-rose text-navy-950', title: 'No' },
-  na: { sign: '–', className: 'border border-white/20 text-white/40', title: 'Did not apply' },
+  missedKey: { sign: <Icon name="cross" className="h-3.5 w-3.5" />, className: 'bg-rose text-navy-950', title: 'Missed (key fact)' },
+  yes: { sign: <Icon name="check" className="h-3.5 w-3.5" />, className: 'bg-mint text-navy-950', title: 'Yes' },
+  no: { sign: <Icon name="cross" className="h-3.5 w-3.5" />, className: 'bg-rose text-navy-950', title: 'No' },
+  na: { sign: '–', className: 'border border-white/20 text-white/60', title: 'Did not apply' },
 }
 const RATING_MARK: Record<Rating, MarkKind> = { yes: 'yes', no: 'no', n_a: 'na' }
 
@@ -196,7 +196,7 @@ function SectionTitle({ children }: { children: ReactNode }) {
 
 function Legend() {
   return (
-    <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-white/50">
+    <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-white/65">
       {([['found', 'All found'], ['partly', 'Partly found'], ['missedKey', 'Missed']] as const).map(([k, text]) => (
         <span key={k} className="flex items-center gap-1.5">
           <Mark kind={k} /> {text}
@@ -208,7 +208,7 @@ function Legend() {
 
 function Chevron() {
   return (
-    <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden className="h-4 w-4 shrink-0 text-white/40 transition group-open:rotate-90">
+    <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden className="h-4 w-4 shrink-0 text-white/60 transition group-open:rotate-90">
       <path d="M7.2 4.2a1 1 0 0 1 1.4 0l5.1 5.1a1 1 0 0 1 0 1.4l-5.1 5.1a1 1 0 1 1-1.4-1.4L11.6 10 7.2 5.6a1 1 0 0 1 0-1.4Z" />
     </svg>
   )
@@ -240,10 +240,10 @@ function Bar({ fraction, tone = 'from-mint to-azure' }: { fraction: number; tone
 
 function Stat({ label, value, hint }: { label: string; value: string; hint?: string }) {
   return (
-    <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5 backdrop-blur">
-      <p className="text-sm text-white/50">{label}</p>
+    <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5">
+      <p className="text-sm text-white/65">{label}</p>
       <p className="text-gradient mt-1 text-4xl font-bold tabular-nums">{value}</p>
-      {hint && <p className="mt-1 text-xs text-white/40">{hint}</p>}
+      {hint && <p className="mt-1 text-xs text-white/60">{hint}</p>}
     </div>
   )
 }
@@ -291,8 +291,8 @@ function DiagnosisCard({ diagnosis, check = null }: { diagnosis: string | null; 
   const v = check ? VERDICT[check.verdict] : null
   const answer = diagnosis ? capitalise(diagnosis.trim()) : 'Not given for this case'
   return (
-    <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5 backdrop-blur">
-      <p className="text-sm text-white/50">Diagnosis</p>
+    <div className="rounded-2xl border border-white/10 bg-navy-800/40 p-5">
+      <p className="text-sm text-white/65">Diagnosis</p>
       {v && (
         <p className={`mt-1.5 flex items-center gap-2 text-2xl font-bold ${v.className}`}>
           <Mark kind={v.mark} />
@@ -341,7 +341,7 @@ function TrySaying({ text }: { text: string }) {
   return (
     <div className="mt-2 rounded-xl border border-mint/20 bg-mint/5 px-3 py-2">
       <p className="text-white/85">
-        <span className="mr-1 text-xs font-semibold tracking-wide text-mint uppercase">Try saying</span>
+        <span className="mr-1 font-semibold text-mint">Try saying:</span>
         <span className="italic">“{text}”</span>
       </p>
     </div>
@@ -367,7 +367,7 @@ function Progress({ before, now, attempt }: { before: Results; now: Results; att
   const db = dx(before), dn = dx(now)
   const rank = (v: string | null) => ['Not given', 'Incorrect', 'Partly right', 'Correct'].indexOf(v ?? '')
   if (db && dn) rows.push({ label: 'Diagnosis', from: db, to: dn, delta: rank(dn) - rank(db) })
-  const tone = (d: number) => (d > 0 ? 'text-mint' : d < 0 ? 'text-rose' : 'text-white/50')
+  const tone = (d: number) => (d > 0 ? 'text-mint' : d < 0 ? 'text-rose' : 'text-white/65')
   return (
     <section className="rounded-2xl border border-mint/30 bg-mint/[0.06] p-5">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -379,7 +379,7 @@ function Progress({ before, now, attempt }: { before: Results; now: Results; att
           <div key={row.label} className="rounded-xl bg-navy-900/50 px-4 py-3">
             <p className="text-xs text-white/55">{row.label}</p>
             <p className="mt-1 text-lg font-semibold">
-              <span className="text-white/45">{row.from}</span>
+              <span className="text-white/60">{row.from}</span>
               <span className="mx-2 text-white/35">→</span>
               <span className={tone(row.delta)}>{row.to}</span>
               {row.delta !== 0 && row.label !== 'Diagnosis' && (
@@ -392,13 +392,13 @@ function Progress({ before, now, attempt }: { before: Results; now: Results; att
       {(fixed.length > 0 || newlyFound.length > 0 || slipped.length > 0) && (
         <ul className="mt-4 space-y-1.5 text-sm">
           {fixed.map((c) => (
-            <li key={c.id} className="flex gap-2.5"><Mark kind="found" /><span><span className="text-white/90">{c.label}</span> <span className="text-white/45">· done this time</span></span></li>
+            <li key={c.id} className="flex gap-2.5"><Mark kind="found" /><span><span className="text-white/90">{c.label}</span> <span className="text-white/60">· done this time</span></span></li>
           ))}
           {newlyFound.map((k) => (
-            <li key={k.label} className="flex gap-2.5"><Mark kind="found" /><span><span className="text-white/90">{k.label}</span> <span className="text-white/45">· found this time</span></span></li>
+            <li key={k.label} className="flex gap-2.5"><Mark kind="found" /><span><span className="text-white/90">{k.label}</span> <span className="text-white/60">· found this time</span></span></li>
           ))}
           {slipped.map((c) => (
-            <li key={c.id} className="flex gap-2.5"><Mark kind="missedKey" /><span><span className="text-white/90">{c.label}</span> <span className="text-white/45">· done last time, missed now</span></span></li>
+            <li key={c.id} className="flex gap-2.5"><Mark kind="missedKey" /><span><span className="text-white/90">{c.label}</span> <span className="text-white/60">· done last time, missed now</span></span></li>
           ))}
         </ul>
       )}
@@ -413,7 +413,7 @@ function shareTone({ yes, applicable }: Count) {
 
 function CommunicationCard({ comm }: { comm: Communication }) {
   return (
-    <section className="rounded-2xl border border-white/10 bg-navy-800/50 p-2 backdrop-blur sm:p-3">
+    <section className="rounded-2xl border border-white/10 bg-navy-800/50 p-2 sm:p-3">
       <div className="flex flex-wrap items-center justify-between gap-2 px-3 pt-2 pb-1">
         <div className="flex flex-wrap items-center gap-2">
           <SectionTitle>Communication</SectionTitle>
@@ -447,7 +447,7 @@ function CommunicationCard({ comm }: { comm: Communication }) {
                   )}
                   <span className="w-10 shrink-0 text-right text-sm font-semibold tabular-nums">
                     {count.applicable ? count.yes : '–'}
-                    <span className="font-normal text-white/40">/{count.applicable}</span>
+                    <span className="font-normal text-white/60">/{count.applicable}</span>
                   </span>
                 </>
               }
@@ -472,18 +472,18 @@ function CheckRow({ item }: { item: CheckItem }) {
     <li className="flex gap-3">
       <Mark kind={RATING_MARK[item.rating]} />
       <div className="min-w-0">
-        <p className={item.rating === 'n_a' ? 'text-white/45' : 'text-white/85'}>{item.label}</p>
-        {item.comment && <p className="text-xs text-white/45">{item.comment}</p>}
+        <p className={item.rating === 'n_a' ? 'text-white/60' : 'text-white/85'}>{item.label}</p>
+        {item.comment && <p className="text-xs text-white/60">{item.comment}</p>}
       </div>
     </li>
   )
 }
 
 const POINT_MARK: Record<FactStatus, MarkKind> = { covered: 'found', partial: 'partly', not_covered: 'missedKey' }
-const FACT_SIGN: Record<FactStatus, { sign: string; className: string; title: string }> = {
-  covered: { sign: '✓', className: 'text-mint', title: 'You found this' },
+const FACT_SIGN: Record<FactStatus, { sign: ReactNode; className: string; title: string }> = {
+  covered: { sign: <Icon name="check" className="h-3.5 w-3.5" />, className: 'text-mint', title: 'You found this' },
   partial: { sign: '½', className: 'text-amber-300', title: 'Partly found' },
-  not_covered: { sign: '✗', className: 'text-rose', title: 'You missed this' },
+  not_covered: { sign: <Icon name="cross" className="h-3.5 w-3.5" />, className: 'text-rose', title: 'You missed this' },
 }
 
 /** One key point: its mark (✓ all of its facts came out, ½ some, ✗ none), how many came out, and each
@@ -498,7 +498,7 @@ function KeyPointItem({ point }: { point: KeyPoint }) {
         <Mark kind={POINT_MARK[point.status]} />
         <p className="min-w-0 flex-1 font-medium text-white/90">{capitalise(point.label)}</p>
         {many && point.found !== undefined && (
-          <span className="shrink-0 text-xs text-white/50 tabular-nums">
+          <span className="shrink-0 text-xs text-white/65 tabular-nums">
             <span className="font-semibold text-white/80">{point.found}</span> of {point.total} found
             {partly > 0 && <span className="text-amber-300/90"> · {partly} partly</span>}
           </span>
@@ -514,11 +514,11 @@ function KeyPointItem({ point }: { point: KeyPoint }) {
                   {s.sign}
                 </span>
                 <span className="min-w-0">
-                  <span className={fact.status === 'not_covered' ? 'text-white/50' : 'text-white/75'}>
+                  <span className={fact.status === 'not_covered' ? 'text-white/65' : 'text-white/75'}>
                     {capitalise(fact.clinical)}
                   </span>
                   {fact.status !== 'not_covered' && fact.evidence && (
-                    <span className="text-white/40 italic"> — “{uniqueQuote(fact.evidence)}”</span>
+                    <span className="text-white/60 italic">: “{uniqueQuote(fact.evidence)}”</span>
                   )}
                 </span>
               </li>
@@ -527,7 +527,7 @@ function KeyPointItem({ point }: { point: KeyPoint }) {
         </ul>
       ) : (
         point.status !== 'not_covered' &&
-        point.evidence.length > 0 && <p className="mt-1 pl-8 text-xs text-white/40 italic">“{uniqueQuote(point.evidence[0])}”</p>
+        point.evidence.length > 0 && <p className="mt-1 pl-8 text-xs text-white/60 italic">“{uniqueQuote(point.evidence[0])}”</p>
       )}
     </li>
   )
