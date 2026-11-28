@@ -246,6 +246,7 @@ def main():
     settings = get_settings()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="*", help="case ids, e.g. RES0001, PM57_day1_consultation01, ACMQ001")
+    ap.add_argument("--ids", dest="more_ids", nargs="*", default=[], help="the same, as an option")
     ap.add_argument("--source", choices=list(SOURCES), default="fareez")
     ap.add_argument("--input", type=Path, help="a folder of 'D: / P:' transcripts to use instead (source: fareez)")
     ap.add_argument("--limit", type=int)
@@ -257,6 +258,7 @@ def main():
 
     out = ROOT / "cases" / args.source
     items = list(fareez_items(args.input) if args.input else SOURCES[args.source]())
+    args.ids = list(args.ids) + list(args.more_ids)
     if args.ids:
         wanted = {i.upper() for i in args.ids}
         items = [i for i in items if i["case_id"].upper() in wanted

@@ -22,6 +22,9 @@ logs/
 # Old generated audio (no longer used; safe to delete)
 cache/
 
+# Downloaded datasets (recreate with: python scripts/fetch_transcripts.py)
+data/
+
 # Large data and recordings: keep datasets outside the repo
 *.wav
 *.mp3

@@ -8,7 +8,20 @@ const state = {
   recognition: null, heard: "", turns: 0, turnMs: [],
   playlist: [], playing: null, idleWaiters: [], readTimer: null, playDone: null, utterance: null,
   ready: false, via: null, identity: null,
+  source: "real", difficulty: "realistic", realCounts: {},
 };
+
+// Where the patient comes from. "real" is instant and every fact is quote-checked against a recorded
+// consultation; "generate" writes a brand-new patient (10-30 s).
+const SOURCES = [
+  { id: "real", label: "📚 Real interview", desc: "An instant patient from a real recorded consultation (Fareez, PriMock57, AgentClinic). Every fact is checked against what the real patient said." },
+  { id: "generate", label: "✨ Generate a new patient", desc: "A brand-new patient written for you in 10-30 seconds, checked and reviewed automatically." },
+];
+const DIFFICULTIES = [
+  { id: "gentle", label: "🌱 Gentle", desc: "The patient is open and shares related details readily." },
+  { id: "realistic", label: "🩺 Realistic", desc: "Facts come out when you ask the right questions." },
+  { id: "challenging", label: "🧗 Challenging", desc: "Vague and emotional at first; needs good questions, empathy and a reason before agreeing to tests." },
+];
 
 const EMOTIONS = { // emoji, colour, soft colour, browser-voice [rate, pitch]
   neutral: ["😐", "#6366f1", "#eef2ff", [1, 1]],
@@ -63,11 +76,34 @@ const initials = (name) => name.split(" ").map((p) => p[0]).join("").slice(0, 2)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // ---------------------------------------------------------------- setup --
+function renderChips(containerId, items, current, onPick) {
+  const box = $(containerId);
+  box.replaceChildren();
+  for (const item of items) {
+    const chip = el("button", `chip${item.id === current ? " active" : ""}`, item.label);
+    chip.type = "button";
+    chip.disabled = Boolean(item.disabled);
+    chip.onclick = () => onPick(item.id);
+    box.append(chip);
+  }
+}
+
 function renderChoices() {
+  const hasReal = (state.realCounts.any || 0) > 0;
+  if (!hasReal && state.source === "real") state.source = "generate";
+  renderChips("sources", SOURCES.map((s) => ({ ...s, disabled: s.id === "real" && !hasReal })), state.source,
+    (id) => { if (state.source !== id) { state.source = id; renderChoices(); loadIdentity(); } });
+  $("source-desc").textContent = (SOURCES.find((s) => s.id === state.source) || {}).desc || "";
+  renderChips("difficulties", DIFFICULTIES, state.difficulty, (id) => { state.difficulty = id; renderChoices(); });
+  $("difficulty-desc").textContent = (DIFFICULTIES.find((d) => d.id === state.difficulty) || {}).desc || "";
+  $("start").textContent = state.source === "real" ? "▶ Meet this patient" : "✨ Generate this patient and start";
+
   const specialties = $("specialties");
   specialties.replaceChildren();
   for (const s of state.specialties) {
-    const chip = el("button", `chip${s.id === state.specialty ? " active" : ""}`, `${SPECIALTY_EMOJI[s.id] || "🩺"} ${s.label}`);
+    const count = state.source === "real" ? state.realCounts[s.id] || 0 : null;
+    const label = `${SPECIALTY_EMOJI[s.id] || "🩺"} ${s.label}${count === null ? "" : ` · ${count}`}`;
+    const chip = el("button", `chip${s.id === state.specialty ? " active" : ""}`, label);
     chip.type = "button";
     chip.onclick = () => { if (state.specialty !== s.id) { state.specialty = s.id; renderChoices(); loadIdentity(); } };
     specialties.append(chip);
@@ -89,6 +125,11 @@ function renderChoices() {
 // The next patient's name, age and sex (picked by the server in code, free). Their condition, story and
 // mood are only generated when Start is clicked, fitting this person.
 async function loadIdentity() {
+  if (state.source === "real") {  // a real interview: the patient is picked when you start
+    state.identity = null;
+    $("next-patient").hidden = true;
+    return;
+  }
   try {
     state.identity = await api(`/api/identity?specialty=${encodeURIComponent(state.specialty)}`);
     const p = state.identity;
@@ -445,14 +486,16 @@ async function startSession() {
   $("start").disabled = true;
   $("generating").hidden = false;
   let i = 0;
+  const messages = state.source === "real" ? ["Bringing your patient in..."] : GEN_MESSAGES;
   const ticker = setInterval(() => {
-    i = Math.min(i + 1, GEN_MESSAGES.length - 1);
-    $("gen-text").textContent = GEN_MESSAGES[i];
+    i = Math.min(i + 1, messages.length - 1);
+    $("gen-text").textContent = messages[i];
   }, 1800);
-  $("gen-text").textContent = GEN_MESSAGES[0];
+  $("gen-text").textContent = messages[0];
   try {
     const resp = await api("/api/session", {
       specialty: state.specialty, persona_id: state.persona, identity: state.identity,
+      source: state.source, difficulty: state.difficulty,
       speak: $("speak").checked && state.status.voice === "openai",
     });
     stopPlayback();
@@ -461,11 +504,16 @@ async function startSession() {
     const p = resp.patient;
     $("avatar").textContent = initials(p.name);
     $("patient-name").textContent = p.name;
-    $("patient-meta").textContent = `${p.age}-year-old ${p.gender} · ${p.occupation}`;
+    const age = p.age_text ? `${p.age_text} old` : `${p.age}-year-old`;
+    $("patient-meta").textContent = [`${age} ${p.gender}`, p.occupation].filter(Boolean).join(" · ");
     $("patient-tags").replaceChildren(
       el("span", "tag", `${PERSONA_EMOJI[resp.persona.persona_id] || "🙂"} ${state.persona === "random" ? "Personality: hidden" : resp.persona.label}`),
       el("span", "tag", `${SPECIALTY_EMOJI[state.specialty] || "🩺"} ${state.specialty === "any" ? "Surprise case" : resp.specialty}`),
     );
+    if (resp.real) $("patient-tags").append(el("span", "tag", "📚 Real interview"));
+    if (resp.speaker && resp.speaker.toLowerCase() !== "patient") $("patient-tags").append(el("span", "tag", `👪 You're talking to the ${resp.speaker}`));
+    if (resp.difficulty && resp.difficulty !== "realistic") $("patient-tags").append(el("span", "tag", (DIFFICULTIES.find((d) => d.id === resp.difficulty) || {}).label || resp.difficulty));
+    if (resp.note) $("patient-tags").append(el("span", "tag", `ℹ️ ${resp.note}`));
     if (state.persona === "random") $("patient-tags").firstChild.textContent = "🎲 Personality: find out";
     $("log").replaceChildren(); $("timings").replaceChildren(); $("cost").textContent = "";
     $("leaving").hidden = true; $("stat-f").textContent = "0"; $("stat-t").textContent = "-";
@@ -647,6 +695,7 @@ async function init() {
     const options = await api("/api/cases");
     state.personas = options.personas;
     state.specialties = options.specialties;
+    state.realCounts = options.real_case_counts || {};
     const mock = state.status.mode === "mock";
     $("mode").textContent = mock ? "● mock mode (offline)" : `● live · ${state.status.models.chat}`;
     $("mode").classList.toggle("mock", mock);

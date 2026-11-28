@@ -105,13 +105,18 @@ Without an API key this starts in **mock mode**. For the real patient:
 
 ### Using it
 
-Pick an area of medicine (or "Surprise me") and a personality (or a random one), press **Generate a patient
-and start**, then hold the mic (or Space) while you speak, or type. Talking while the patient speaks
+Choose **Real interview** (the default: an instant patient from a recorded consultation, every fact checked
+against what the real patient said) or **Generate a new patient** (written for you in 10-30 s). Pick an area of
+medicine (or "Surprise me"; with real interviews each area shows how many cases it has), a personality (or a
+random one) and a difficulty (gentle, realistic or challenging), press start, then hold the mic (or Space)
+while you speak, or type. You start the conversation; the patient waits. In some real cases a parent answers
+for a child ("my daughter..."). Talking while the patient speaks
 interrupts them. To cut the wait, the reply is streamed: the first sentence is sent to the voice as soon as
 it is written, while the rest is still being generated, and the pieces play one after another in the same
 bubble. The avatar's colour and badge follow the patient's emotion. Under the chat you see the
 latency of each step (hearing, thinking, voice). When you close the consultation ("take care, goodbye"),
-the patient says goodbye and the results open by themselves; **End consultation** does the same at any time.
+the patient says goodbye and the results open by themselves (the goodbye is detected in code, so the
+consultation always really ends and later questions are refused; "Before you go, any questions?" does not end it); **End consultation** does the same at any time.
 Results show which facts you uncovered, the key ones you missed, the diagnosis (hidden until you reveal it),
 with each fact checked against the transcript when the talk ends: ✓ fully said (with the patient's quote),
 ◐ partly said (half credit, with what is missing), ✗ never came up. Quotes are verified in code, so the
@@ -130,14 +135,33 @@ With an API key you also get written feedback with the structured history you to
 | `python scripts/evaluate.py --sample --small --sample-turns 20` | Replays 10 real Fareez interviews (all six areas) against cases extracted from them; reports per interview, separating patient mistakes from case-file gaps (needs the case files: `extract_cases.py --ids ...`) | ~$0.10 |
 | `python scripts/evaluate.py --sample --only CAR0005 MSK0001` | The same for just a few interviews (cheap re-checks after a fix) | ~$0.01 each |
 | `python scripts/evaluate.py --rescore reports/eval_sample_X.json` | Re-scores a saved sample run with the current rules | free |
-| `python scripts/extract_cases.py --dry-run` | Estimates the cost of turning all Fareez transcripts into cases | free |
-| `python scripts/extract_cases.py --ids CAR0002 RES0005` | Creates case files in `cases/generated/` (marked unreviewed) | ~$0.002 each |
+| `python scripts/fetch_transcripts.py` | Downloads the three datasets (text only, never audio) into `data/` | free |
+| `python scripts/extract_cases.py --source primock57 --dry-run` | Counts and estimates the cost of turning a dataset (`fareez`, `primock57`, `agentclinic`) into case files | free |
+| `python scripts/extract_cases.py --source primock57` | Creates quote-checked case files in `cases/<dataset>/` (only the ones not done yet; `--overwrite` redoes them) | ~$0.0015 each |
+| `python scripts/fill_missing.py` | Fills a missing age, sex, occupation or allergy default (marked as generated, never medical facts) | free |
+| `python scripts/spend.py` | How much of the API budget the logs show as spent, and the student's wait per turn | free |
 | `python scripts/replay_test.py --case chest_pain_marcus` | Asks the patient the real doctor's questions from CAR0001 and reports contradictions, invented facts, over-sharing, jargon and latency to `reports/` | ~$0.05 |
 | `python scripts/replay_test.py --all-generated --limit 5` | Same for several generated cases | ~$0.1-0.3 |
 
 Costs are approximate list prices for `gpt-4o-mini`; check https://openai.com/api/pricing and edit
-`vip/config.py` if they change. The scripts expect the datasets in `D:\Avelios Dataset` (set
-`VIP_DATASET_DIR` in `.env` otherwise).
+`vip/config.py` if they change. The scripts read the datasets from `data/` (`scripts/fetch_transcripts.py`), or from
+`VIP_DATASET_DIR` if that folder is not there.
+
+### Datasets
+
+Real-interview cases are extracted from three datasets into `cases/<dataset>/` (committed, so nobody has to
+pay for them again). The raw downloads in `data/` are git-ignored.
+
+| Dataset | What | Licence | Cases |
+|---|---|---|---|
+| [Fareez et al. (2022)](https://doi.org/10.6084/m9.figshare.c.5545842.v1) | 272 simulated OSCE interviews, mostly respiratory | CC0 | `cases/fareez/` |
+| [PriMock57, Korfiatis et al. (2022)](https://github.com/babylonhealth/primock57) | 57 mock primary-care consultations | CC BY 4.0 | `cases/primock57/` |
+| [AgentClinic-MedQA, Schmidgall et al. (2024)](https://github.com/samuelschmidgall/agentclinic) | 215 OSCE-style patient cases | MIT | `cases/agentclinic/` |
+
+Every fact keeps a `source_quote` copied from the original and is dropped if the quote is not found there
+(the PriMock57 clinician note gives only the diagnosis and demographics, the AgentClinic answer key only the
+diagnosis). A missing age, sex or occupation and a missing allergy answer are filled in plausibly and
+listed under `generated` in the case file; medical history is never invented.
 
 ### Project layout
 
@@ -145,10 +169,12 @@ Costs are approximate list prices for `gpt-4o-mini`; check https://openai.com/ap
 run.py              start the server
 vip/                patient session, patient generator, prompts, OpenAI client, voice, feedback, web server
 web/                browser UI
-cases/              case files (asthma_daniel from the text-prototype branch, chest_pain_marcus from Fareez CAR0001)
-cases/generated/    cases created by scripts/extract_cases.py
+cases/              hand-checked case files (asthma_daniel, chest_pain_marcus from Fareez CAR0001)
+cases/<dataset>/    real-interview cases: fareez/, primock57/, agentclinic/ (scripts/extract_cases.py)
+cases/generated/    older auto-extracted cases and saved generated patients
+data/               downloaded datasets (git-ignored; scripts/fetch_transcripts.py)
 personas/           personalities
-scripts/            case extraction and replay testing
+scripts/            dataset download, case extraction and gap filling, evaluation, replay testing, spend
 tests/              offline tests
 ```
 

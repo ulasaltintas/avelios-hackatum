@@ -1,0 +1,170 @@
+"""Tests for what the combined branch adds (main's datasets and rules on top of the VIP prototype).
+Offline: no API key, no network."""
+from __future__ import annotations
+
+import json
+import random
+import sys
+import tempfile
+import unittest
+from dataclasses import replace
+from pathlib import Path
+
+from vip.cases import age_years, list_dataset_cases, list_personas, normalize_dataset_case, validate_case
+from vip.config import ROOT, get_settings
+from vip.patient import ConsultationEnded, MockBrain, PatientSession, is_goodbye
+from vip.prompts import DIFFICULTY, GOODBYE_NOTE, build_system_prompt
+from vip.server import make_server
+from vip.voice import _gender, voice_instructions
+
+sys.path.insert(0, str(ROOT / "scripts"))
+import extract_cases  # noqa: E402
+import fill_missing  # noqa: E402
+
+from test_vip import get, post, start  # noqa: E402
+
+DATASET = list_dataset_cases()
+PERSONAS = list_personas()
+
+
+def carer_case(**extra):
+    case = {"case_id": "X1", "speaker": "mother of the patient", "diagnosis": "bronchiolitis",
+            "patient": {"name": "Liam", "age": "3 months", "gender": "male", "occupation": None},
+            "opening_line": "Hi.", "facts": [{"id": "cough", "category": "presenting complaint",
+                                              "clinical": "Cough 2 days", "lay": "He's been coughing for two days."}]}
+    case.update(extra)
+    return normalize_dataset_case(case, "fareez")
+
+
+class DatasetCaseTests(unittest.TestCase):
+    def test_all_committed_dataset_cases_load_and_validate(self):
+        self.assertGreaterEqual(len(DATASET), 270)
+        for case in DATASET.values():
+            self.assertEqual([], validate_case(case), case["case_id"])
+            self.assertIsInstance(case["patient"]["age"], int)
+            self.assertIn(case["patient"]["gender"], ("female", "male"), case["case_id"])
+
+    def test_age_text_kept_only_where_it_matters(self):
+        self.assertEqual(0, age_years("2 and a half months"))
+        self.assertEqual(75, age_years("almost 75 years"))
+        self.assertEqual(52, age_years("52 years"))
+        c = carer_case()
+        self.assertEqual((0, "3 months"), (c["patient"]["age"], c["patient"]["age_text"]))
+        adult = normalize_dataset_case({"case_id": "RES9", "patient": {"name": "A", "age": "52", "gender": "f"},
+                                        "facts": []}, "fareez")
+        self.assertNotIn("age_text", adult["patient"])
+        self.assertEqual("respiratory", adult["specialty"])  # from the RES prefix
+
+    def test_carer_prompt_and_voice(self):
+        c = carer_case()
+        prompt = build_system_prompt(c, PERSONAS["anxious"])
+        self.assertIn("You are the mother of the patient", prompt)
+        self.assertIn("he/him", prompt)
+        self.assertIn("3 months old", prompt)
+        self.assertEqual("female", _gender(c))  # the mother speaks, not the baby
+        self.assertIn("talking to a doctor about Liam", voice_instructions(c, PERSONAS["anxious"], "worried"))
+
+    def test_difficulty_and_advice_rule_in_prompt(self):
+        case = next(iter(DATASET.values()))
+        self.assertIn("AGREE once the doctor gives a reason", build_system_prompt(case, PERSONAS["downplayer"]))
+        self.assertIn(DIFFICULTY["challenging"].strip(), build_system_prompt(case, PERSONAS["anxious"], "challenging"))
+        self.assertNotIn("DIFFICULTY:", build_system_prompt(case, PERSONAS["anxious"], "realistic"))
+
+
+class EndingTests(unittest.TestCase):
+    def test_goodbye_detection(self):
+        for text in ("Okay, take care!", "See you next week.", "Bye bye", "That's all for today, thanks.",
+                     "Alright, I'll see you in two weeks. Take care."):
+            self.assertTrue(is_goodbye(text), text)
+        for text in ("Before you go, do you have any questions?", "Do you take care of anyone at home?",
+                     "What brings you in?", "Okay.", "Is it okay if we see you next week?"):
+            self.assertFalse(is_goodbye(text), text)
+
+    def test_goodbye_ends_for_certain_and_locks(self):
+        class SilentBrain:  # a model that forgets to set ending
+            model = "fake"
+            sent = []
+
+            def respond(self, session, question):
+                self.sent.append(session.closing)
+                return {"reply": "Thanks, bye.", "emotion": "relieved", "revealed_fact_ids": [], "new_details": [],
+                        "ending": False, "delivery": ""}, {}, "fake"
+
+        brain = SilentBrain()
+        session = PatientSession(DATASET["RES0001"], PERSONAS["anxious"], brain)
+        self.assertFalse(session.ask("Any questions before you go?")["ending"])
+        answer = session.ask("Okay, take care.")
+        self.assertTrue(answer["ending"])          # code decided, although the model said False
+        self.assertEqual([False, True], brain.sent)  # the goodbye note went only with the last turn
+        with self.assertRaises(ConsultationEnded):
+            session.ask("One more thing")
+        session.undo(answer)                        # an unheard goodbye re-opens the consultation
+        self.assertFalse(session.ended)
+
+    def test_goodbye_note_sent_to_model(self):
+        from vip.patient import OpenAIBrain
+        session = PatientSession(DATASET["RES0001"], PERSONAS["anxious"], MockBrain())
+        session.closing = True
+        msgs = OpenAIBrain(None, "gpt-4o-mini").messages(session, "Bye now.")
+        self.assertEqual(GOODBYE_NOTE, msgs[-2]["content"])
+
+
+class ServerTests(unittest.TestCase):
+    def test_real_cases_difficulty_and_lock(self):
+        server = start(make_server(replace(get_settings(), api_key="", port=0)))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        try:
+            counts = get(base, "/api/cases")["real_case_counts"]
+            self.assertEqual(len(DATASET), counts["any"])
+            code, s = post(base, "/api/session", {"source": "real", "specialty": "respiratory",
+                                                  "persona_id": "sceptical", "difficulty": "challenging"})
+            self.assertEqual(200, code, s)
+            self.assertTrue(s["real"])
+            self.assertEqual("challenging", s["difficulty"])
+            code, t = post(base, "/api/turn", {"session_id": s["session_id"], "text": "Thanks, take care.", "speak": False})
+            self.assertTrue(t["ending"])
+            self.assertEqual(409, post(base, "/api/turn", {"session_id": s["session_id"], "text": "hi"})[0])
+            self.assertEqual(200, post(base, "/api/end", {"session_id": s["session_id"]})[0])  # results still work
+            self.assertEqual(400, post(base, "/api/session", {"source": "real", "difficulty": "impossible"})[0])
+            _, g = post(base, "/api/session", {"specialty": "respiratory"})  # API default: generate, as before
+            self.assertFalse(g["real"])
+        finally:
+            server.shutdown()
+
+
+class PipelineTests(unittest.TestCase):
+    def test_extraction_quote_check_dedupe_and_fill(self):
+        transcript = "D: What brings you in?\nP: I've had this cough for about 3 days.\nD: Any fever?\nP: No.\n"
+        item = {"case_id": "RES9999", "kind": "transcript", "input": transcript, "verify": transcript,
+                "source": "data/fareez/transcripts/RES9999.txt"}
+        fact = {"category": "presenting complaint", "clinical": "Cough 3/7", "lay": "I've had a cough for 3 days.",
+                "importance": "key", "keywords": ["cough"]}
+        reply = {"carer_speaking": False, "speaker": "patient", "diagnosis": "viral URTI", "diagnosis_source": "inferred",
+                 "specialty": "respiratory", "opening_line": "Hi.",
+                 "patient": {"name": "Alex", "age": None, "gender": "null", "occupation": None},
+                 "facts": [{"id": "cough", "source_quote": "this cough for about 3 days", **fact},
+                           {"id": "cough", "source_quote": "this cough for about 3 days", **fact},   # exact duplicate
+                           {"id": "made_up", "source_quote": "I smoke 20 a day", **fact}]}          # not in source
+
+        class FakeClient:
+            def chat_json(self, *a, **k):
+                return json.loads(json.dumps(reply)), {"prompt_tokens": 1000, "completion_tokens": 500}
+
+        case, cost, _ = extract_cases.extract(FakeClient(), "gpt-4o-mini", item)
+        self.assertEqual(["cough"], [f["id"] for f in case["facts"]])
+        self.assertEqual(["made_up"], case["dropped_facts"])
+        self.assertEqual("key", case["facts"][0]["importance"])
+        fill_missing.fill_case(case, {})
+        self.assertIn(case["patient"]["gender"], ("female", "male"))
+        self.assertTrue(case["generated"]["gender"] and case["generated"]["age"])
+        self.assertGreaterEqual(age_years(case["patient"]["age"]), 16)  # speaks for themselves: an adult
+        self.assertGreater(cost, 0)
+
+    def test_carer_gender_from_pronouns(self):
+        case = {"case_id": "Y", "speaker": "mother of the patient", "patient": {"gender": "null"},
+                "facts": [{"clinical": "x", "lay": "She has had a fever and her cough is worse."}]}
+        self.assertEqual("female", fill_missing.pick_gender(case, random.Random(1)))
+
+
+if __name__ == "__main__":
+    unittest.main()
