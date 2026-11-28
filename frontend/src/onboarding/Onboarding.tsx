@@ -161,6 +161,12 @@ function Welcome({ onStart }: { onStart: () => void }) {
           <Feature title="Real personalities" text="Two patients with the same illness never feel the same." />
           <Feature title="Facts on request" text="Nothing is handed to you. Ask well, learn more." />
         </div>
+
+        <p className="mt-12 max-w-3xl text-xs leading-relaxed text-white/45">
+          VIP is a training simulation for medical education. Patients are simulated and partly AI-generated, may
+          contain errors, and are not medical advice. Do not enter real patient information. Your voice and messages
+          are processed by OpenAI and ElevenLabs to run the conversation.
+        </p>
       </main>
     </div>
   )
