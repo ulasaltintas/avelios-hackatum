@@ -620,16 +620,26 @@ def _pron(case):
 
 def make_parent(case, rng):
     """The parent who brings the child: speaker and a profile (name, gender, age, job). Returns True if added."""
-    if case.get("carer"):
+    lay = " ".join(f["lay"] for f in case["facts"] if not f.get("generated"))
+    says = "male" if re.search(r"\bmy wife\b", lay, re.I) else "female" if re.search(r"\bmy husband\b", lay, re.I) else None
+    carer = case.get("carer")
+    if carer and (not says or carer["gender"] == says):
         return False
+    if carer:  # the parent's own words show the extraction picked the wrong parent: swap, keep the age and job
+        case["speaker"] = f"{'father' if says == 'male' else 'mother'} of the patient"
+        carer.update(relation="father" if says == "male" else "mother", gender=says,
+                     name=rng.choice([n for n in NAMES[says] if n != case["patient"].get("name")]))
+        return True
     speaker = str(case.get("speaker", "patient")).lower()
-    if re.search(r"\b(father|dad)\b", speaker):
+    if says:
+        gender = says
+    elif re.search(r"\b(father|dad)\b", speaker):
         gender = "male"
     elif re.search(r"\b(mother|mum|mom)\b", speaker):
         gender = "female"
     else:
         gender = "female" if rng.random() < 0.6 else "male"
-    if speaker == "patient" or not re.search(r"mother|father|mum|mom|dad|parent|carer|guardian", speaker):
+    if speaker == "patient" or says or not re.search(r"mother|father|mum|mom|dad|parent|carer|guardian", speaker):
         case["speaker"] = f"{'mother' if gender == 'female' else 'father'} of the patient"
     child_age = _age_number(case["patient"].get("age")) or 0
     name = rng.choice([n for n in NAMES[gender] if n != case["patient"].get("name")])

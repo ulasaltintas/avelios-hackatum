@@ -81,8 +81,13 @@ def problems(case: dict) -> list[str]:
     if age is not None and age < 16:
         if not carer:
             found.append(f"a {age}-year-old speaks for themselves")
-        if not (case.get("carer") or {}).get("name"):
+        carer_info = case.get("carer") or {}
+        if not carer_info.get("name"):
             found.append("a child without a parent profile")
+        lay = " ".join(f["lay"] for f in case["facts"])
+        if carer_info.get("relation") == "mother" and re.search(r"\bmy wife\b", lay, re.I) or \
+                carer_info.get("relation") == "father" and re.search(r"\bmy husband\b", lay, re.I):
+            found.append(f"the {carer_info['relation']} talks about 'my wife/husband'")
     return found
 
 
