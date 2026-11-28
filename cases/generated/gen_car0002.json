@@ -1,0 +1,184 @@
+{
+  "case_id": "gen_car0002",
+  "diagnosis": "Acute coronary syndrome; differential diagnoses include pulmonary embolism, aortic dissection, and costochondritis.",
+  "patient": {
+    "name": "Michael Johnson",
+    "age": 35,
+    "gender": "male",
+    "occupation": "bus driver"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "chest_pain",
+      "category": "presenting complaint",
+      "clinical": "chest pain",
+      "lay": "I have this pain in my chest.",
+      "importance": "key",
+      "keywords": [
+        "chest pain",
+        "pain location",
+        "pain onset"
+      ]
+    },
+    {
+      "id": "pain_location",
+      "category": "presenting complaint",
+      "clinical": "left-sided chest pain",
+      "lay": "It's just right over on the left side.",
+      "importance": "key",
+      "keywords": [
+        "pain location",
+        "left side",
+        "chest"
+      ]
+    },
+    {
+      "id": "pain_onset",
+      "category": "presenting complaint",
+      "clinical": "sudden onset of pain",
+      "lay": "It started just 30 minutes ago.",
+      "importance": "key",
+      "keywords": [
+        "pain onset",
+        "time",
+        "sudden"
+      ]
+    },
+    {
+      "id": "pain_exacerbation",
+      "category": "presenting complaint",
+      "clinical": "pain worsens with movement",
+      "lay": "I think it's a bit worse if I'm moving around or when I was walking in here.",
+      "importance": "key",
+      "keywords": [
+        "pain worsening",
+        "movement",
+        "exacerbation"
+      ]
+    },
+    {
+      "id": "pain_character",
+      "category": "presenting complaint",
+      "clinical": "dull pressure-like pain",
+      "lay": "It feels dull. I feel like there's a lot of pressure on my chest.",
+      "importance": "key",
+      "keywords": [
+        "pain description",
+        "dull",
+        "pressure"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "category": "presenting complaint",
+      "clinical": "shortness of breath",
+      "lay": "I've felt a little bit short of breath or having difficulty breathing since yesterday.",
+      "importance": "key",
+      "keywords": [
+        "shortness of breath",
+        "difficulty breathing",
+        "breathing"
+      ]
+    },
+    {
+      "id": "previous_chest_pain",
+      "category": "negatives",
+      "clinical": "no previous episodes of chest pain",
+      "lay": "I've never had any chest pain before.",
+      "importance": "key",
+      "keywords": [
+        "previous episodes",
+        "chest pain",
+        "history"
+      ]
+    },
+    {
+      "id": "chest_injury",
+      "category": "negatives",
+      "clinical": "no recent chest injury",
+      "lay": "My chest felt fine after that.",
+      "importance": "supporting",
+      "keywords": [
+        "chest injury",
+        "trauma",
+        "rugby"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "no fever or chills",
+      "lay": "No nausea or vomiting, but I do feel a little bit hot today.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "chills",
+        "temperature"
+      ]
+    },
+    {
+      "id": "high_blood_pressure",
+      "category": "past medical history",
+      "clinical": "history of high blood pressure",
+      "lay": "I've been told I have high cholesterol and high blood pressure.",
+      "importance": "supporting",
+      "keywords": [
+        "high blood pressure",
+        "medical history",
+        "hypertension"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "takes Lisinopril and Rosuvastatin",
+      "lay": "I do take medications for both blood pressure and cholesterol, Rosuvastatin and um Lisinopril.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "Lisinopril",
+        "Rosuvastatin"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "smokes half to a pack of cigarettes daily",
+      "lay": "I do yes. Been smoking for the last 20 years roughly.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "cigarettes",
+        "history"
+      ]
+    },
+    {
+      "id": "recreational_drug_use",
+      "category": "social history",
+      "clinical": "uses crystal meth a couple of times a month",
+      "lay": "I have used crystal meth in the past.",
+      "importance": "supporting",
+      "keywords": [
+        "recreational drugs",
+        "crystal meth",
+        "drug use"
+      ]
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "lives with parents",
+      "lay": "I live in a house with um, my parents.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family",
+        "household"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE CAR0002 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\CAR0002.txt",
+  "reviewed": false
+}

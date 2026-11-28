@@ -3,13 +3,12 @@ import {
   DEFAULT_PREFERENCES,
   DIFFICULTIES,
   PERSONALITIES,
-  SKILLS,
   SPECIALTIES,
   type Option,
   type Preferences,
 } from './options'
 
-const STEPS = ['welcome', 'specialties', 'skills', 'personality', 'done'] as const
+const STEPS = ['welcome', 'specialties', 'personality', 'done'] as const
 type Step = (typeof STEPS)[number]
 
 type Props = {
@@ -25,13 +24,13 @@ export default function Onboarding({ initial, onComplete }: Props) {
   const next = () => setStep(STEPS[Math.min(index + 1, STEPS.length - 1)])
   const back = () => setStep(STEPS[Math.max(index - 1, 0)])
 
-  const toggle = (key: 'specialties' | 'skills' | 'personalities', id: string) =>
+  const toggle = (key: 'specialties' | 'personalities', id: string) =>
     setPrefs((p) => ({
       ...p,
       [key]: p[key].includes(id) ? p[key].filter((x) => x !== id) : [...p[key], id],
     }))
 
-  const selectAll = (key: 'specialties' | 'skills' | 'personalities', options: Option[]) =>
+  const selectAll = (key: 'specialties' | 'personalities', options: Option[]) =>
     setPrefs((p) => ({
       ...p,
       [key]: p[key].length === options.length ? [] : options.map((o) => o.id),
@@ -41,7 +40,6 @@ export default function Onboarding({ initial, onComplete }: Props) {
 
   const canContinue =
     (step === 'specialties' && prefs.specialties.length > 0) ||
-    (step === 'skills' && prefs.skills.length > 0) ||
     step === 'personality' ||
     step === 'done'
 
@@ -77,30 +75,6 @@ export default function Onboarding({ initial, onComplete }: Props) {
                     selected={prefs.specialties.includes(o.id)}
                     onClick={() => toggle('specialties', o.id)}
                     italicHint
-                  />
-                ))}
-              </div>
-            </Section>
-          )}
-
-          {step === 'skills' && (
-            <Section
-              title="What do you want to practise?"
-              subtitle="We'll shape each conversation around these skills."
-              action={
-                <SelectAll
-                  all={prefs.skills.length === SKILLS.length}
-                  onClick={() => selectAll('skills', SKILLS)}
-                />
-              }
-            >
-              <div className="grid gap-3 sm:grid-cols-2">
-                {SKILLS.map((o) => (
-                  <Choice
-                    key={o.id}
-                    option={o}
-                    selected={prefs.skills.includes(o.id)}
-                    onClick={() => toggle('skills', o.id)}
                   />
                 ))}
               </div>
@@ -215,7 +189,6 @@ function Summary({ prefs }: { prefs: Preferences }) {
 
   const rows: [string, string[]][] = [
     ['Patients', label(SPECIALTIES, prefs.specialties)],
-    ['Skills', label(SKILLS, prefs.skills)],
     ['Personalities', prefs.personalities.length ? label(PERSONALITIES, prefs.personalities) : ['Surprise me']],
     ['Difficulty', label(DIFFICULTIES, [prefs.difficulty])],
   ]

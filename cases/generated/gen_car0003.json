@@ -1,0 +1,195 @@
+{
+  "case_id": "gen_car0003",
+  "diagnosis": "Congestive heart failure; differential diagnoses include COPD and pulmonary edema.",
+  "patient": {
+    "name": "John Smith",
+    "age": 65,
+    "gender": "male",
+    "occupation": "cashier"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "breathlessness_duration",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness for two months",
+      "lay": "I've just been feeling breathless and it's getting worse.",
+      "importance": "key",
+      "keywords": [
+        "breathlessness",
+        "duration",
+        "two months"
+      ]
+    },
+    {
+      "id": "breathlessness_trigger",
+      "category": "presenting complaint",
+      "clinical": "Exertion triggers breathlessness",
+      "lay": "It's worse when I walk more than 50 meters.",
+      "importance": "key",
+      "keywords": [
+        "breathlessness",
+        "exertion",
+        "trigger"
+      ]
+    },
+    {
+      "id": "cough",
+      "category": "presenting complaint",
+      "clinical": "Intermittent cough",
+      "lay": "I have a cough sometimes, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "frothy_sputum",
+      "category": "presenting complaint",
+      "clinical": "Frothy sputum production",
+      "lay": "I have this frothy sputum.",
+      "importance": "supporting",
+      "keywords": [
+        "sputum",
+        "frothy",
+        "cough"
+      ]
+    },
+    {
+      "id": "positional_breathlessness",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness worsens when lying flat",
+      "lay": "I'm basically gasping for air when I lay down.",
+      "importance": "key",
+      "keywords": [
+        "breathlessness",
+        "lying flat",
+        "positional"
+      ]
+    },
+    {
+      "id": "night_breathlessness",
+      "category": "presenting complaint",
+      "clinical": "Breathlessness worse at night",
+      "lay": "I guess it's worse at night because I'm laying down.",
+      "importance": "supporting",
+      "keywords": [
+        "night",
+        "breathlessness",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "category": "presenting complaint",
+      "clinical": "Increasing fatigue throughout the day",
+      "lay": "I would say so, yeah.",
+      "importance": "supporting",
+      "keywords": [
+        "fatigue",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "leg_swelling",
+      "category": "presenting complaint",
+      "clinical": "Swelling in legs",
+      "lay": "There is some swelling around my legs.",
+      "importance": "key",
+      "keywords": [
+        "swelling",
+        "legs",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "History of high blood pressure, diabetes, and high cholesterol",
+      "lay": "I have high blood pressure, diabetes and high cholesterol.",
+      "importance": "key",
+      "keywords": [
+        "high blood pressure",
+        "diabetes",
+        "cholesterol"
+      ]
+    },
+    {
+      "id": "heart_attack_history",
+      "category": "past medical history",
+      "clinical": "History of heart attack four years ago",
+      "lay": "Yeah, actually I had a heart attack four years ago.",
+      "importance": "key",
+      "keywords": [
+        "heart attack",
+        "history",
+        "medical"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Takes aspirin, ramipril, and simvastatin",
+      "lay": "I take aspirin, ramipril and simvastatin.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "aspirin",
+        "ramipril",
+        "simvastatin"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Father died of heart attack at age 60",
+      "lay": "My father died of a heart attack when he was 60.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "heart attack",
+        "father"
+      ]
+    },
+    {
+      "id": "social_history",
+      "category": "social history",
+      "clinical": "Lives alone in an apartment",
+      "lay": "I live by myself in an apartment.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "apartment",
+        "alone"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "social history",
+      "clinical": "Former smoker, 10 cigarettes a day for 40 years",
+      "lay": "I used to smoke 10 a day for like 40 years.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "former smoker"
+      ]
+    },
+    {
+      "id": "exercise_level",
+      "category": "social history",
+      "clinical": "Decreased exercise levels in the last two months",
+      "lay": "Yes, my exercise levels have gone down in the last two months.",
+      "importance": "supporting",
+      "keywords": [
+        "exercise",
+        "activity",
+        "decreased"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE CAR0003 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\CAR0003.txt",
+  "reviewed": false
+}

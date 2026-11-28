@@ -7,21 +7,23 @@ age breaks the header, the voice and the age-based onboarding filters, so we fil
   - occupation: fitting the age (school pupil, student, retired, a common job); skipped if any fact
                 mentions work, so it can't contradict the case
   - allergies:  a neutral "no known allergies" fact, only if nothing in the case mentions allergies
+  - gender:     when missing (or the text "null"): from clues in the case (pronouns used by a carer,
+                pregnancy/periods, prostate, "my wife"/"my husband"), else a seeded choice
 Medical history, medication, family history and symptoms are never invented.
 
 Every filled value is listed in case["generated"] and generated facts carry "generated": true, so the
 quote-checked facts stay separate (the replay test and feedback should score only those).
 Values are seeded by case id, so every machine gets the same result.
 
-Run: python fill_missing.py            # fill all case folders in place (idempotent)
-extract_cases.py also applies fill_case() to every new case before saving it.
+Run: python scripts/fill_missing.py    # fill all case folders in place (idempotent)
+scripts/extract_cases.py also applies fill_case() to every new case before saving it.
 """
 import json
 import random
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent.parent
 CASE_DIRS = ["fareez", "primock57", "agentclinic"]
 
 # Typical age range (years) by diagnosis keyword, used when no similar case has an age.
@@ -152,12 +154,35 @@ def pick_occupation(case, rng):
     return rng.choice(JOBS)
 
 
+_MISSING = {"", "null", "none", "unknown", "n/a", "not stated", "not mentioned"}
+FEMALE_CLUES = re.compile(r"\b(pregnan\w*|period|periods|menstrua\w*|hysterectomy|miscarriage|my husband|"
+                          r"breastfeed\w*|ovar\w*|uterus|vagina\w*)\b")
+MALE_CLUES = re.compile(r"\b(prostate|testic\w*|erectile|my wife)\b")
+
+
+def pick_gender(case, rng):
+    text = _text(case)
+    if str(case.get("speaker", "patient")).lower() != "patient":  # a carer talks ABOUT the patient
+        she = len(re.findall(r"\b(she|her|hers|daughter|girl)\b", text))
+        he = len(re.findall(r"\b(he|him|his|son|boy)\b", text))
+        if she != he:
+            return "female" if she > he else "male"
+    female, male = bool(FEMALE_CLUES.search(text)), bool(MALE_CLUES.search(text))
+    if female != male:
+        return "female" if female else "male"
+    return rng.choice(["female", "male"])
+
+
 def fill_case(case, ages_by_dx=None):
     """Fill missing age / occupation / allergies in place. Returns the list of fields filled."""
     rng = random.Random(case["case_id"])
     generated = case.setdefault("generated", {})
     filled = []
     p = case["patient"]
+    if str(p.get("gender") or "").strip().lower() in _MISSING:
+        p["gender"] = pick_gender(case, rng)
+        generated["gender"] = True
+        filled.append("gender")
     if not p.get("age"):
         p["age"] = pick_age(case, rng, ages_by_dx or {})
         generated["age"] = True
@@ -186,7 +211,7 @@ def main():
     paths = sorted(p for d in CASE_DIRS for p in (ROOT / "cases" / d).glob("*.json"))
     cases = {p: json.loads(p.read_text()) for p in paths}
     ages_by_dx = known_ages_by_diagnosis(cases.values())
-    counts = {"age": 0, "occupation": 0, "allergies": 0}
+    counts = {"gender": 0, "age": 0, "occupation": 0, "allergies": 0}
     for path, case in cases.items():
         filled = fill_case(case, ages_by_dx)
         for f in filled:

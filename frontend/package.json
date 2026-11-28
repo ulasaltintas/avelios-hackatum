@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently -k -n api,web -c cyan,magenta \"npm:dev:api\" \"npm:dev:web\"",
-    "dev:api": "cd .. && python dev_api.py",
+    "dev:api": "cd .. && (python3 run.py --port 8000 || python run.py --port 8000)",
     "dev:web": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",

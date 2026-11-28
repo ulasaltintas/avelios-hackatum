@@ -1,0 +1,210 @@
+"""Loading and validating case files and personalities.
+
+Case format (same as the text-prototype branch, plus optional fields):
+  case_id, diagnosis, patient{name, age, gender, occupation?}, opening_line,
+  facts[{id, category, clinical, lay, importance?, keywords?, source_quote?, generated?}],
+  source?, source_transcript?, reviewed?, speaker?, specialty?, generated?
+
+Dataset cases (cases/fareez|primock57|agentclinic, from scripts/extract_cases.py) store age as text
+("52 years", "3 months") and may name a carer as the speaker ("mother of the patient");
+normalize_dataset_case() turns them into the format above when they are loaded.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import re
+
+from .config import ROOT
+
+CASE_DIRS = [ROOT / "cases", ROOT / "cases" / "generated"]
+# Real-interview cases, one folder per dataset (see scripts/extract_cases.py).
+DATASETS = ["fareez", "primock57", "agentclinic"]
+DATASET_DIRS = [ROOT / "cases" / d for d in DATASETS]
+PERSONA_DIR = ROOT / "personas"
+
+CATEGORIES = [
+    "presenting complaint",
+    "negatives",
+    "past medical history",
+    "medication",
+    "allergies",
+    "family history",
+    "social history",
+    "ideas, concerns, expectations",
+]
+
+
+class CaseError(ValueError):
+    pass
+
+
+def validate_case(case: dict) -> list[str]:
+    errors = []
+    for key in ("case_id", "patient", "opening_line", "facts"):
+        if key not in case:
+            errors.append(f"missing '{key}'")
+    patient = case.get("patient", {})
+    if not isinstance(patient, dict):
+        errors.append("patient must be an object")
+        patient = {}
+    for key in ("name", "gender"):
+        if not isinstance(patient.get(key), str) or not patient.get(key, "").strip():
+            errors.append(f"patient missing '{key}'")
+    if patient.get("occupation") is not None and not isinstance(patient.get("occupation"), str):
+        errors.append("patient.occupation must be text")  # may be empty: babies, unknown jobs
+    if not isinstance(patient.get("age"), int) or isinstance(patient.get("age"), bool):
+        errors.append("patient.age must be a whole number")
+    if "opening_line" in case and (not isinstance(case["opening_line"], str) or not case["opening_line"].strip()):
+        errors.append("opening_line must not be empty")
+    facts = case.get("facts", [])
+    if not isinstance(facts, list) or not facts:
+        errors.append("facts must be a non-empty list")
+        facts = []
+    seen = set()
+    for i, fact in enumerate(facts):
+        if not isinstance(fact, dict):
+            errors.append(f"fact {i} must be an object")
+            continue
+        for key in ("id", "category", "clinical", "lay"):
+            if not isinstance(fact.get(key), str) or not fact.get(key).strip():
+                errors.append(f"fact {i} missing '{key}'")
+        if fact.get("id") in seen:
+            errors.append(f"duplicate fact id '{fact.get('id')}'")
+        seen.add(fact.get("id"))
+        if fact.get("category") and fact["category"] not in CATEGORIES:
+            errors.append(f"fact '{fact.get('id')}' has unknown category '{fact['category']}'")
+        if fact.get("importance", "supporting") not in ("key", "supporting"):
+            errors.append(f"fact '{fact.get('id')}' importance must be 'key' or 'supporting'")
+    return errors
+
+
+def validate_persona(persona: dict) -> list[str]:
+    return [f"missing '{k}'" for k in ("persona_id", "description", "speaking_style") if not persona.get(k)]
+
+
+def _load(path: Path, validator) -> dict:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    errors = validator(data)
+    if errors:
+        raise CaseError(f"{path.name}: " + "; ".join(errors))
+    return data
+
+
+def load_case(path: Path) -> dict:
+    return _load(Path(path), validate_case)
+
+
+def load_persona(path: Path) -> dict:
+    return _load(Path(path), validate_persona)
+
+
+def list_cases(dirs: list[Path] = CASE_DIRS) -> dict[str, dict]:
+    cases = {}
+    for directory in dirs:
+        for path in sorted(Path(directory).glob("*.json")):
+            try:
+                case = load_case(path)
+            except (CaseError, ValueError, OSError) as err:  # one broken file must not stop the server
+                print(f"Skipping case file {path.name}: {err}")
+                continue
+            case["_generated"] = directory.name == "generated"
+            cases[case["case_id"]] = case
+    return cases
+
+
+# Dataset "specialty" ids (as tagged by extract_cases.py) -> areas of medicine on the setup screen
+# (vip/generator.py SPECIALTIES). Fareez cases have no tag: their id prefix says it (RES0001).
+SPECIALTY_MAP = {"respiratory": "respiratory", "cardiology": "cardiovascular", "gastro": "gastrointestinal",
+                 "msk": "musculoskeletal", "neurology": "neurological", "psychiatry": "mental_health",
+                 "endocrine": "endocrine", "infectious": "infection_ent"}
+PREFIX_SPECIALTY = {"RES": "respiratory", "CAR": "cardiovascular", "GAS": "gastrointestinal",
+                    "MSK": "musculoskeletal"}
+
+
+def age_years(age) -> int | None:
+    """52 -> 52, "52 years" / "almost 75 years" -> 52 / 75, "3 months" -> 0, unknown -> None."""
+    if isinstance(age, int) and not isinstance(age, bool):
+        return age
+    m = re.search(r"(\d+)", str(age or ""))
+    if not m:
+        return None
+    return 0 if re.search(r"month|week|day", str(age), re.IGNORECASE) else int(m.group(1))
+
+
+def is_carer(case: dict) -> bool:
+    """Does a parent or carer answer for the patient (e.g. a baby's mother)?"""
+    return str(case.get("speaker", "patient")).strip().lower() != "patient"
+
+
+def age_label(patient: dict) -> str:
+    """'52-year-old' or, for text ages, '3 months old'."""
+    text = patient.get("age_text")
+    return f"{text} old" if text else f"{patient['age']}-year-old"
+
+
+def normalize_dataset_case(case: dict, dataset: str) -> dict:
+    """Make an extracted dataset case match the format above (whole-number age, area of medicine)."""
+    p = case.setdefault("patient", {})
+    if not isinstance(p.get("age"), int) or isinstance(p.get("age"), bool):
+        text = str(p.get("age") or "").strip()
+        p["age"] = age_years(text)
+        # Keep the words only where a plain number would lose meaning ("3 months", "almost 75 years").
+        if text and not re.fullmatch(r"\d+(\s*(years?|yrs?)(\s*old)?)?", text, re.IGNORECASE):
+            p["age_text"] = text
+    p["occupation"] = p.get("occupation") or ""
+    tag = case.get("specialty")
+    case["specialty"] = SPECIALTY_MAP.get(tag) or PREFIX_SPECIALTY.get(case.get("case_id", "")[:3])
+    case.setdefault("opening_line", "Hi, doctor.")  # unused (the doctor speaks first) but required
+    case["_dataset"] = dataset
+    return case
+
+
+# Youngest patient used. Younger patients in the datasets are spoken for by a parent, which confused the
+# patient model (a mother answering "I'm one year old"), so they are left out.
+MIN_PATIENT_AGE = 16
+
+
+def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = MIN_PATIENT_AGE) -> dict[str, dict]:
+    """The real-interview cases, ready to use: patients of min_age or older who speak for themselves.
+    A broken file is skipped, never fatal."""
+    cases = {}
+    for directory in dirs:
+        for path in sorted(Path(directory).glob("*.json")):
+            try:
+                case = normalize_dataset_case(json.loads(path.read_text(encoding="utf-8")), Path(directory).name)
+                errors = validate_case(case)
+                if errors:
+                    raise CaseError("; ".join(errors))
+            except (CaseError, ValueError, OSError) as err:
+                print(f"Skipping case file {path.name}: {err}")
+                continue
+            if case["patient"]["age"] < min_age or is_carer(case):
+                continue
+            cases[case["case_id"]] = case
+    return cases
+
+
+def list_personas(directory: Path = PERSONA_DIR) -> dict[str, dict]:
+    return {p["persona_id"]: p for p in (load_persona(path) for path in sorted(Path(directory).glob("*.json")))}
+
+
+def case_summary(case: dict) -> dict:
+    """What the UI may show before the talk: no diagnosis, no facts."""
+    p = case["patient"]
+    return {
+        "case_id": case["case_id"],
+        "label": f"{p['name']}, {p.get('age_text') or p['age']}, {p['gender']}",
+        "occupation": p["occupation"],
+        "generated": case.get("_generated", False),
+        "reviewed": case.get("reviewed", not case.get("_generated", False)),
+    }
+
+
+def persona_summary(persona: dict) -> dict:
+    return {
+        "persona_id": persona["persona_id"],
+        "label": persona.get("label", persona["persona_id"].replace("_", " ").title()),
+        "description": persona["description"],
+    }

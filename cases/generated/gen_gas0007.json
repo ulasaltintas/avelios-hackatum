@@ -1,0 +1,232 @@
+{
+  "case_id": "gen_gas0007",
+  "diagnosis": "Acute appendicitis; differential diagnoses include intestinal obstruction and diverticulitis; inferred from the transcript.",
+  "patient": {
+    "name": "John Smith",
+    "age": 45,
+    "gender": "male",
+    "occupation": "production manager"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "abdominal_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Pain duration of three days.",
+      "lay": "Yeah yeah stomach hurt, started hurting more last couple of days, maybe 3 days ago I think.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "duration",
+        "three days"
+      ]
+    },
+    {
+      "id": "abdominal_pain_character",
+      "category": "presenting complaint",
+      "clinical": "Pain described as crampy and worsening.",
+      "lay": "It felt weird, like crampy. I just thought I was constipated, 'cause I've been haven't been able to go to the bathroom as well.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "crampy",
+        "worsening"
+      ]
+    },
+    {
+      "id": "abdominal_pain_location",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the right lower quadrant.",
+      "lay": "Yeah, kinda like near my right hip like lower where my stomach is that kind of right and below my belly button.",
+      "importance": "key",
+      "keywords": [
+        "abdominal pain",
+        "location",
+        "right lower quadrant"
+      ]
+    },
+    {
+      "id": "pain_on_touch",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with touch.",
+      "lay": "Touching it makes it worse.",
+      "importance": "supporting",
+      "keywords": [
+        "pain",
+        "touch",
+        "worsens"
+      ]
+    },
+    {
+      "id": "nausea",
+      "category": "presenting complaint",
+      "clinical": "Nausea associated with pain.",
+      "lay": "Yeah, I puked the the other day and that made it definitely feel worse.",
+      "importance": "supporting",
+      "keywords": [
+        "nausea",
+        "vomiting",
+        "associated pain"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No documented fever, felt hot.",
+      "lay": "Felt a bit hot the other day, didn't take a temperature though.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "temperature",
+        "hot"
+      ]
+    },
+    {
+      "id": "bowel_habits_change",
+      "category": "presenting complaint",
+      "clinical": "Change in bowel habits, constipation noted.",
+      "lay": "Before it was fairly regular, about once a day. Five days ago, I started getting constipated.",
+      "importance": "key",
+      "keywords": [
+        "bowel habits",
+        "constipation",
+        "change"
+      ]
+    },
+    {
+      "id": "diabetes_type",
+      "category": "past medical history",
+      "clinical": "History of type 2 diabetes.",
+      "lay": "I got diabetes, type 2.",
+      "importance": "key",
+      "keywords": [
+        "diabetes",
+        "type 2",
+        "medical history"
+      ]
+    },
+    {
+      "id": "medication_metformin",
+      "category": "medication",
+      "clinical": "Currently taking Metformin.",
+      "lay": "Metformin? Metformin.",
+      "importance": "key",
+      "keywords": [
+        "medication",
+        "Metformin",
+        "diabetes"
+      ]
+    },
+    {
+      "id": "surgery_history",
+      "category": "past medical history",
+      "clinical": "No significant surgical history, only dental extractions.",
+      "lay": "No, I had my teeth pulled as a kid, but no.",
+      "importance": "supporting",
+      "keywords": [
+        "surgery",
+        "history",
+        "dental"
+      ]
+    },
+    {
+      "id": "appendix_status",
+      "category": "negatives",
+      "clinical": "Appendix is intact.",
+      "lay": "Yeah, yeah, I never had that problem as a kid.",
+      "importance": "supporting",
+      "keywords": [
+        "appendix",
+        "status",
+        "surgery"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "No known drug allergies, seasonal congestion noted.",
+      "lay": "No, sometimes get a little bit congested during the fall, but that's it.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "seasonal",
+        "congestion"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Family history of breast cancer, no gastrointestinal issues.",
+      "lay": "I think my grandma died of breast cancer fairly early, but no, not that I can think of.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "breast cancer",
+        "gastrointestinal"
+      ]
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with family, wife and two kids.",
+      "lay": "No, no, I got family. Me, the wife, got two kids.",
+      "importance": "supporting",
+      "keywords": [
+        "living arrangement",
+        "family",
+        "social history"
+      ]
+    },
+    {
+      "id": "occupation",
+      "category": "social history",
+      "clinical": "Works as a production manager.",
+      "lay": "I am a production overseer, production manager over at Fairbanks.",
+      "importance": "supporting",
+      "keywords": [
+        "occupation",
+        "work",
+        "production manager"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Occasional alcohol use, mainly on special occasions.",
+      "lay": "Oh yeah, like, well, plan on drinking on the two four but not regular, special occasions mainly.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "use",
+        "social occasions"
+      ]
+    },
+    {
+      "id": "smoking_history",
+      "category": "negatives",
+      "clinical": "No history of smoking or substance use.",
+      "lay": "No, I never smoked in the past.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "history",
+        "substance use"
+      ]
+    },
+    {
+      "id": "concerns",
+      "category": "ideas, concerns, expectations",
+      "clinical": "Concerned about current abdominal issues.",
+      "lay": "No, just hoping to get an answer to whatever is going on.",
+      "importance": "key",
+      "keywords": [
+        "concerns",
+        "abdominal issues",
+        "expectations"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GAS0007 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GAS0007.txt",
+  "reviewed": false
+}

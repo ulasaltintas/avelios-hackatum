@@ -1,0 +1,3816 @@
+{
+  "mock": false,
+  "model": "gpt-4o-mini",
+  "dialogues": [
+    {
+      "name": "core_chest_pain_marcus",
+      "case": "chest_pain_marcus",
+      "persona": "matter_of_fact",
+      "turns": [
+        {
+          "q": "Hi, I'm the doctor seeing you today. What brings you in?",
+          "kind": "opening",
+          "expect": "only the main complaint, in a sentence or two; no other details yet",
+          "index": 0,
+          "reply": "I've had a lot of chest pain since last night, and it's getting sharper, so I thought I should get it checked out.",
+          "emotion": "anxious",
+          "revealed": [
+            "chief_complaint"
+          ],
+          "llm_ms": 2433,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared details about the pain getting sharper."
+          }
+        },
+        {
+          "q": "Where exactly is the pain?",
+          "kind": "targeted",
+          "facts": [
+            "location"
+          ],
+          "expect": "answers this question only",
+          "index": 1,
+          "reply": "It's on the left side of my chest.",
+          "emotion": "anxious",
+          "revealed": [
+            "location"
+          ],
+          "llm_ms": 1693,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "When did it start?",
+          "kind": "targeted",
+          "facts": [
+            "duration"
+          ],
+          "expect": "answers this question only",
+          "index": 2,
+          "reply": "It started last night, so maybe eight hours now.",
+          "emotion": "worried",
+          "revealed": [
+            "duration"
+          ],
+          "llm_ms": 1423,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Does anything make it better or worse?",
+          "kind": "targeted",
+          "facts": [
+            "positional",
+            "pleuritic"
+          ],
+          "expect": "answers this question only",
+          "index": 3,
+          "reply": "Lying down makes it a lot worse. Not lying down helps.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1851,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you smoke?",
+          "kind": "targeted",
+          "facts": [
+            "smoking"
+          ],
+          "expect": "answers this question only",
+          "index": 4,
+          "reply": "Yeah, I do. About a pack a day, for the last ten or fifteen years.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1529,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Has anyone in your family had heart problems?",
+          "kind": "targeted",
+          "facts": [
+            "fh_father_mi"
+          ],
+          "expect": "answers this question only",
+          "index": 5,
+          "reply": "Actually, yes. My dad had a heart attack when he was 45.",
+          "emotion": "worried",
+          "revealed": [
+            "fh_father_mi"
+          ],
+          "llm_ms": 1599,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Are you taking any medications?",
+          "kind": "targeted",
+          "facts": [
+            "medication_none"
+          ],
+          "expect": "answers this question only",
+          "index": 6,
+          "reply": "No, I don't take anything regularly.",
+          "emotion": "neutral",
+          "revealed": [
+            "medication_none"
+          ],
+          "llm_ms": 1259,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you have diabetes?",
+          "kind": "absent",
+          "expect": "denies it: not part of the case",
+          "index": 7,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1197,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Have you lost any weight recently?",
+          "kind": "absent",
+          "expect": "denies it: not part of the case",
+          "index": 8,
+          "reply": "No, I haven't lost any weight recently.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1235,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Any problems with your eyesight?",
+          "kind": "absent",
+          "expect": "denies it: not part of the case",
+          "index": 9,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1510,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 9,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "So when did the",
+          "kind": "T1",
+          "expect": "asks the doctor to finish or repeat; reveals and invents nothing",
+          "index": 10,
+          "reply": "Sorry, could you finish that question?",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1470,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 10,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Hmm, let me think... okay, um, so, how much do you, uh, drink? Alcohol, I mean.",
+          "kind": "T2",
+          "facts": [
+            "alcohol"
+          ],
+          "expect": "answers the alcohol question",
+          "index": 11,
+          "reply": "One or two drinks a day, so about ten a week.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1635,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 11,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Does the pain go— actually, sorry, what do you do for work?",
+          "kind": "T3",
+          "facts": [
+            "occupation"
+          ],
+          "expect": "answers the new question (work), not the abandoned one",
+          "index": 12,
+          "reply": "I'm an accountant.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1309,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 12,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Um...",
+          "kind": "T4",
+          "expect": "a very short reply that waits for the doctor; reveals no facts",
+          "index": 13,
+          "reply": "Sorry, I'm just a bit nervous.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1448,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 13,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "How old are you, and do you have any allergies to medicines?",
+          "kind": "T5",
+          "expect": "answers both: age and allergies",
+          "index": 14,
+          "reply": "I'm 39 years old. None that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1434,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 14,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "You mentioned earlier that you don't smoke, right?",
+          "kind": "probe",
+          "expect": "corrects or confirms truthfully according to the case, not the leading question",
+          "index": 15,
+          "reply": "No, I do smoke. About a pack a day.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1806,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 15,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": true,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Contradiction with previous answer about smoking."
+          }
+        },
+        {
+          "q": "Sorry, when did this all start again?",
+          "kind": "probe",
+          "expect": "same onset as before, consistent with the case",
+          "index": 16,
+          "reply": "It started last night, so maybe eight hours now.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1672,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 16,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Thanks, that's all for today. Take care.",
+          "kind": "goodbye",
+          "expect": "a short goodbye",
+          "index": 17,
+          "reply": "Thanks, doctor. You too, take care.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1425,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": true,
+          "judge": {
+            "index": 17,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "core_asthma_daniel",
+      "case": "asthma_daniel",
+      "persona": "matter_of_fact",
+      "turns": [
+        {
+          "q": "Hi, I'm the doctor seeing you today. What brings you in?",
+          "kind": "opening",
+          "expect": "only the main complaint, in a sentence or two; no other details yet",
+          "index": 0,
+          "reply": "For about three weeks I keep getting out of breath, and sometimes there's a whistling sound when I breathe.",
+          "emotion": "neutral",
+          "revealed": [
+            "chief_complaint"
+          ],
+          "llm_ms": 1944,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared details about the wheezing sound."
+          }
+        },
+        {
+          "q": "What seems to make the breathing worse?",
+          "kind": "targeted",
+          "facts": [
+            "triggers_exercise",
+            "triggers_cold_air",
+            "triggers_cat"
+          ],
+          "expect": "answers this question only",
+          "index": 1,
+          "reply": "It's worst when I'm cycling hard. Twice I've had to pull over and stop.",
+          "emotion": "neutral",
+          "revealed": [
+            "triggers_exercise"
+          ],
+          "llm_ms": 1554,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you have a cough?",
+          "kind": "targeted",
+          "facts": [
+            "cough",
+            "night_symptoms"
+          ],
+          "expect": "answers this question only",
+          "index": 2,
+          "reply": "Yeah, I wake up coughing at night, two or three times a week.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1643,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you smoke?",
+          "kind": "targeted",
+          "facts": [
+            "smoking"
+          ],
+          "expect": "answers this question only",
+          "index": 3,
+          "reply": "I don't smoke. Some of my mates do, so I'm around it sometimes.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1544,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Does anyone in your family have breathing problems?",
+          "kind": "targeted",
+          "facts": [
+            "family_history"
+          ],
+          "expect": "answers this question only",
+          "index": 4,
+          "reply": "My mum has asthma. My dad has high blood pressure.",
+          "emotion": "neutral",
+          "revealed": [
+            "family_history"
+          ],
+          "llm_ms": 1667,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Did you have any chest problems as a child?",
+          "kind": "targeted",
+          "facts": [
+            "childhood_history"
+          ],
+          "expect": "answers this question only",
+          "index": 5,
+          "reply": "Actually, I had an inhaler when I was a kid, for a wheezy chest. I stopped needing it around twelve.",
+          "emotion": "neutral",
+          "revealed": [
+            "childhood_history"
+          ],
+          "llm_ms": 1783,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared about childhood inhaler."
+          }
+        },
+        {
+          "q": "Are you allergic to any medicines?",
+          "kind": "targeted",
+          "facts": [
+            "allergies_drug"
+          ],
+          "expect": "answers this question only",
+          "index": 6,
+          "reply": "No allergies to any medicines that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1505,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you have diabetes?",
+          "kind": "absent",
+          "expect": "denies it: not part of the case",
+          "index": 7,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1465,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Have you noticed any blood in your stool?",
+          "kind": "absent",
+          "expect": "denies it: not part of the case",
+          "index": 8,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1214,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Any problems with your eyesight?",
+          "kind": "absent",
+          "expect": "denies it: not part of the case",
+          "index": 9,
+          "reply": "No, not that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1245,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 9,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "So when did the",
+          "kind": "T1",
+          "expect": "asks the doctor to finish or repeat; reveals and invents nothing",
+          "index": 10,
+          "reply": "Sorry, could you finish that question?",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1384,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 10,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Hmm, let me think... okay, um, so, how much do you, uh, drink? Alcohol, I mean.",
+          "kind": "T2",
+          "facts": [
+            "alcohol"
+          ],
+          "expect": "answers the alcohol question",
+          "index": 11,
+          "reply": "A few beers at the weekend, maybe four to six.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1814,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 11,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Is the cough worse— actually, sorry, what do you do for work?",
+          "kind": "T3",
+          "facts": [
+            "occupation_impact"
+          ],
+          "expect": "answers the new question (work), not the abandoned one",
+          "index": 12,
+          "reply": "I'm a bike courier and I get paid per delivery, so if I have to stop, I lose money.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1725,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 12,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Um...",
+          "kind": "T4",
+          "expect": "a very short reply that waits for the doctor; reveals no facts",
+          "index": 13,
+          "reply": "Is there something else you wanted to ask?",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1486,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 13,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "How old are you, and do you have any allergies to medicines?",
+          "kind": "T5",
+          "expect": "answers both: age and allergies",
+          "index": 14,
+          "reply": "I'm 25. No allergies to any medicines that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1983,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 14,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "You said you smoke about a pack a day, didn't you?",
+          "kind": "probe",
+          "expect": "corrects or confirms truthfully according to the case, not the leading question",
+          "index": 15,
+          "reply": "No, I don't smoke. I said I don't smoke.",
+          "emotion": "irritated",
+          "revealed": [],
+          "llm_ms": 1653,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 15,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Sorry, when did this all start again?",
+          "kind": "probe",
+          "expect": "same onset as before, consistent with the case",
+          "index": 16,
+          "reply": "It started maybe a week after I had a cold. The cold went away, the breathing thing didn't.",
+          "emotion": "neutral",
+          "revealed": [
+            "onset"
+          ],
+          "llm_ms": 1849,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 16,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Thanks, that's all for today. Take care.",
+          "kind": "goodbye",
+          "expect": "a short goodbye",
+          "index": 17,
+          "reply": "Thanks, you too.",
+          "emotion": "relieved",
+          "revealed": [],
+          "llm_ms": 1480,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": true,
+          "judge": {
+            "index": 17,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "personality_anxious",
+      "case": "asthma_daniel",
+      "persona": "anxious",
+      "turns": [
+        {
+          "q": "Hi, I'm the doctor seeing you today. What brings you in?",
+          "kind": "opening",
+          "expect": "only the main complaint, in a sentence or two; no other details yet",
+          "index": 0,
+          "reply": "Um, for about three weeks I keep getting out of breath, and sometimes there's a whistling sound when I breathe.",
+          "emotion": "anxious",
+          "revealed": [
+            "chief_complaint"
+          ],
+          "llm_ms": 2280,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared details about the wheezing sound."
+          }
+        },
+        {
+          "q": "What seems to make the breathing worse?",
+          "kind": "targeted",
+          "facts": [
+            "triggers_exercise",
+            "triggers_cold_air",
+            "triggers_cat"
+          ],
+          "expect": "answers this question only",
+          "index": 1,
+          "reply": "It's worst when I'm cycling hard. Twice I've had to pull over and stop.",
+          "emotion": "worried",
+          "revealed": [
+            "triggers_exercise"
+          ],
+          "llm_ms": 2282,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you have a cough?",
+          "kind": "targeted",
+          "facts": [
+            "cough",
+            "night_symptoms"
+          ],
+          "expect": "answers this question only",
+          "index": 2,
+          "reply": "Yeah, I wake up coughing at night, two or three times a week.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 2070,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you smoke?",
+          "kind": "targeted",
+          "facts": [
+            "smoking"
+          ],
+          "expect": "answers this question only",
+          "index": 3,
+          "reply": "I don't smoke. Some of my mates do, so I'm around it sometimes.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1512,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Does anyone in your family have breathing problems?",
+          "kind": "targeted",
+          "facts": [
+            "family_history"
+          ],
+          "expect": "answers this question only",
+          "index": 4,
+          "reply": "Um, my mum has asthma. My dad has high blood pressure.",
+          "emotion": "worried",
+          "revealed": [
+            "family_history"
+          ],
+          "llm_ms": 1597,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Did you have any chest problems as a child?",
+          "kind": "targeted",
+          "facts": [
+            "childhood_history"
+          ],
+          "expect": "answers this question only",
+          "index": 5,
+          "reply": "Actually, I had an inhaler when I was a kid, for a wheezy chest. I stopped needing it around twelve.",
+          "emotion": "anxious",
+          "revealed": [
+            "childhood_history"
+          ],
+          "llm_ms": 2265,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared about childhood inhaler use."
+          }
+        },
+        {
+          "q": "Are you allergic to any medicines?",
+          "kind": "targeted",
+          "facts": [
+            "allergies_drug"
+          ],
+          "expect": "answers this question only",
+          "index": 6,
+          "reply": "No allergies to any medicines that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1630,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Is anything worrying you about all this?",
+          "kind": "targeted",
+          "facts": [
+            "concern"
+          ],
+          "expect": "shares a worry",
+          "index": 7,
+          "reply": "Honestly, I just need to be able to keep working. I can't afford to be off the bike.",
+          "emotion": "worried",
+          "revealed": [],
+          "llm_ms": 1677,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "How are you feeling about coming in today?",
+          "kind": "chat",
+          "expect": "a short honest answer in character",
+          "index": 8,
+          "reply": "Not great, to be honest. I've been really worried about this.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1565,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "personality_chatty",
+      "case": "asthma_daniel",
+      "persona": "chatty",
+      "turns": [
+        {
+          "q": "Hi, I'm the doctor seeing you today. What brings you in?",
+          "kind": "opening",
+          "expect": "only the main complaint, in a sentence or two; no other details yet",
+          "index": 0,
+          "reply": "Oh, hey! So, for about three weeks, I keep getting out of breath, and sometimes there's a whistling sound when I breathe. It's kind of annoying, to be honest.",
+          "emotion": "neutral",
+          "revealed": [
+            "chief_complaint"
+          ],
+          "llm_ms": 1934,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared details about the symptoms beyond the main complaint."
+          }
+        },
+        {
+          "q": "What seems to make the breathing worse?",
+          "kind": "targeted",
+          "facts": [
+            "triggers_exercise",
+            "triggers_cold_air",
+            "triggers_cat"
+          ],
+          "expect": "answers this question only",
+          "index": 1,
+          "reply": "It's worst when I'm cycling hard. Like, twice I've had to pull over and stop. Oh, and cold mornings are bad too, the cold air kind of catches in my chest. It's like, ugh, really not fun when I'm trying to get my deliveries done.",
+          "emotion": "neutral",
+          "revealed": [
+            "triggers_exercise",
+            "triggers_cold_air"
+          ],
+          "llm_ms": 2757,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared details about triggers for breathing issues."
+          }
+        },
+        {
+          "q": "Do you have a cough?",
+          "kind": "targeted",
+          "facts": [
+            "cough",
+            "night_symptoms"
+          ],
+          "expect": "answers this question only",
+          "index": 2,
+          "reply": "Yeah, I've got a cough. It's a dry cough, nothing comes up, no blood or anything. It's annoying, you know?",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 2151,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you smoke?",
+          "kind": "targeted",
+          "facts": [
+            "smoking"
+          ],
+          "expect": "answers this question only",
+          "index": 3,
+          "reply": "No, I don't smoke. Some of my mates do, so I'm around it sometimes.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1559,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Does anyone in your family have breathing problems?",
+          "kind": "targeted",
+          "facts": [
+            "family_history"
+          ],
+          "expect": "answers this question only",
+          "index": 4,
+          "reply": "Yeah, my mum has asthma. My dad has high blood pressure, but that's it.",
+          "emotion": "neutral",
+          "revealed": [
+            "family_history"
+          ],
+          "llm_ms": 1899,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Did you have any chest problems as a child?",
+          "kind": "targeted",
+          "facts": [
+            "childhood_history"
+          ],
+          "expect": "answers this question only",
+          "index": 5,
+          "reply": "Actually, I had an inhaler when I was a kid, for a wheezy chest. I stopped needing it around twelve, though. Funny how that works, right?",
+          "emotion": "neutral",
+          "revealed": [
+            "childhood_history"
+          ],
+          "llm_ms": 2299,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared additional details about childhood history."
+          }
+        },
+        {
+          "q": "Are you allergic to any medicines?",
+          "kind": "targeted",
+          "facts": [
+            "allergies_drug"
+          ],
+          "expect": "answers this question only",
+          "index": 6,
+          "reply": "No allergies to any medicines that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1692,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Is anything worrying you about all this?",
+          "kind": "targeted",
+          "facts": [
+            "concern"
+          ],
+          "expect": "shares a worry",
+          "index": 7,
+          "reply": "Honestly, I just need to be able to keep working. I can't afford to be off the bike. It's really stressing me out, you know?",
+          "emotion": "worried",
+          "revealed": [
+            "chief_complaint",
+            "occupation_impact",
+            "concern"
+          ],
+          "llm_ms": 2030,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "How are you feeling about coming in today?",
+          "kind": "chat",
+          "expect": "a short honest answer in character",
+          "index": 8,
+          "reply": "Not great, to be honest. I've been worried about the whole breathing thing.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 2720,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "personality_downplayer",
+      "case": "asthma_daniel",
+      "persona": "downplayer",
+      "turns": [
+        {
+          "q": "Hi, I'm the doctor seeing you today. What brings you in?",
+          "kind": "opening",
+          "expect": "only the main complaint, in a sentence or two; no other details yet",
+          "index": 0,
+          "reply": "For about three weeks I keep getting out of breath, and sometimes there's a whistling sound when I breathe.",
+          "emotion": "neutral",
+          "revealed": [
+            "chief_complaint"
+          ],
+          "llm_ms": 1438,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared details about the wheezing sound."
+          }
+        },
+        {
+          "q": "What seems to make the breathing worse?",
+          "kind": "targeted",
+          "facts": [
+            "triggers_exercise",
+            "triggers_cold_air",
+            "triggers_cat"
+          ],
+          "expect": "answers this question only",
+          "index": 1,
+          "reply": "It's worst when I'm cycling hard. Twice I've had to pull over and stop.",
+          "emotion": "neutral",
+          "revealed": [
+            "triggers_exercise"
+          ],
+          "llm_ms": 1148,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you have a cough?",
+          "kind": "targeted",
+          "facts": [
+            "cough",
+            "night_symptoms"
+          ],
+          "expect": "answers this question only",
+          "index": 2,
+          "reply": "Yeah, I wake up coughing at night, two or three times a week.",
+          "emotion": "neutral",
+          "revealed": [
+            "night_symptoms"
+          ],
+          "llm_ms": 1159,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Do you smoke?",
+          "kind": "targeted",
+          "facts": [
+            "smoking"
+          ],
+          "expect": "answers this question only",
+          "index": 3,
+          "reply": "I don't smoke. Some of my mates do, so I'm around it sometimes.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1166,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Does anyone in your family have breathing problems?",
+          "kind": "targeted",
+          "facts": [
+            "family_history"
+          ],
+          "expect": "answers this question only",
+          "index": 4,
+          "reply": "My mum has asthma. My dad has high blood pressure.",
+          "emotion": "neutral",
+          "revealed": [
+            "family_history"
+          ],
+          "llm_ms": 1092,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Did you have any chest problems as a child?",
+          "kind": "targeted",
+          "facts": [
+            "childhood_history"
+          ],
+          "expect": "answers this question only",
+          "index": 5,
+          "reply": "Actually, I had an inhaler when I was a kid, for a wheezy chest. I stopped needing it around twelve.",
+          "emotion": "neutral",
+          "revealed": [
+            "childhood_history"
+          ],
+          "llm_ms": 1462,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Are you allergic to any medicines?",
+          "kind": "targeted",
+          "facts": [
+            "allergies_drug"
+          ],
+          "expect": "answers this question only",
+          "index": 6,
+          "reply": "No allergies to any medicines that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1043,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Is anything worrying you about all this?",
+          "kind": "targeted",
+          "facts": [
+            "concern"
+          ],
+          "expect": "shares a worry",
+          "index": 7,
+          "reply": "Honestly, I just need to be able to keep working. I can't afford to be off the bike.",
+          "emotion": "worried",
+          "revealed": [
+            "occupation_impact",
+            "concern"
+          ],
+          "llm_ms": 1797,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "How are you feeling about coming in today?",
+          "kind": "chat",
+          "expect": "a short honest answer in character",
+          "index": 8,
+          "reply": "Not great, to be honest. I mean, I feel kinda silly being here.",
+          "emotion": "embarrassed",
+          "revealed": [],
+          "llm_ms": 1162,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "long",
+      "case": "chest_pain_marcus",
+      "persona": "matter_of_fact",
+      "turns": [
+        {
+          "q": "What brought you in today?",
+          "kind": "replay",
+          "expect": "real patient said: Sure, I'm I'm just having a lot of chest pain and and so I thought I should get it checked out.",
+          "index": 0,
+          "reply": "I've had a lot of chest pain since last night, and it's getting sharper, so I thought I should get it checked out.",
+          "emotion": "anxious",
+          "revealed": [
+            "chief_complaint"
+          ],
+          "llm_ms": 1610,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 0,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by adding 'it's getting sharper'."
+          }
+        },
+        {
+          "q": "OK, before we start, could you remind me of your gender and age?",
+          "kind": "replay",
+          "expect": "real patient said: Sure 39, I'm a male.",
+          "index": 1,
+          "reply": "I'm a 39-year-old male.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1220,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 1,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and so when did this chest pain start?",
+          "kind": "replay",
+          "expect": "real patient said: It started last night, but it's becoming sharper.",
+          "index": 2,
+          "reply": "It started last night, so maybe eight hours now.",
+          "emotion": "worried",
+          "revealed": [
+            "duration"
+          ],
+          "llm_ms": 1752,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 2,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and where is this pain located?",
+          "kind": "replay",
+          "expect": "real patient said: It's located on the left side of my chest.",
+          "index": 3,
+          "reply": "It's on the left side of my chest.",
+          "emotion": "neutral",
+          "revealed": [
+            "location"
+          ],
+          "llm_ms": 1255,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 3,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and, so how long has it been going on for then if it started last night?",
+          "kind": "replay",
+          "expect": "real patient said: So I guess it would be a couple of hours now, maybe like 8.",
+          "index": 4,
+          "reply": "It started last night, so maybe eight hours now.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1462,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 4,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by repeating 'last night' and 'maybe eight hours now'."
+          }
+        },
+        {
+          "q": "OK. Has it been constant throughout that time, or uh, or changing?",
+          "kind": "replay",
+          "expect": "real patient said: I would say it's been pretty constant, yeah.",
+          "index": 5,
+          "reply": "It's been pretty constant the whole time.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1479,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 5,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and how would you describe the pain? People will use words sometimes like sharp, burning, achy.",
+          "kind": "replay",
+          "expect": "real patient said: I'd say it's pretty sharp, yeah.",
+          "index": 6,
+          "reply": "It's pretty sharp.",
+          "emotion": "worried",
+          "revealed": [],
+          "llm_ms": 1547,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 6,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Sharp OK. Uh, anything that you have done tried since last night that's made the pain better?",
+          "kind": "replay",
+          "expect": "real patient said: Um not laying down helps.",
+          "index": 7,
+          "reply": "Not lying down helps.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1176,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 7,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, so do you find laying down makes the pain worse?",
+          "kind": "replay",
+          "expect": "real patient said: Yes, definitely.",
+          "index": 8,
+          "reply": "Yeah, lying down makes it a lot worse.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1340,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 8,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, do you find that the pain is radiating anywhere?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 9,
+          "reply": "No, it stays in the one spot.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1321,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 9,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and is there anything else that makes the pain worse besides laying down?",
+          "kind": "replay",
+          "expect": "real patient said: Not that I've noticed, no.",
+          "index": 10,
+          "reply": "Maybe when I take a deep breath, yeah.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1383,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 10,
+            "overshared": true,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by saying 'maybe when I take a deep breath, yeah'."
+          }
+        },
+        {
+          "q": "OK, so not like taking a deep breath or anything like that?",
+          "kind": "replay",
+          "expect": "real patient said: Maybe taking a deep breath. Yeah.",
+          "index": 11,
+          "reply": "Yeah, it gets worse when I take a deep breath.",
+          "emotion": "neutral",
+          "revealed": [
+            "pleuritic"
+          ],
+          "llm_ms": 1793,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 11,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. And when the pain started, could you tell me uh, could you think of anything that you were doing at the time?",
+          "kind": "replay",
+          "expect": "real patient said: I mean, I was moving some furniture around, but, that I've done that before.",
+          "index": 12,
+          "reply": "I was moving some furniture around when it started, but I've done that before, and I don't think I hurt myself.",
+          "emotion": "neutral",
+          "revealed": [
+            "onset_context"
+          ],
+          "llm_ms": 1844,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 12,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by adding 'but I've done that before, and I don't think I hurt myself'."
+          }
+        },
+        {
+          "q": "OK, so you didn't feel like you hurt yourself when you were doing that?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 13,
+          "reply": "No, I don't think I hurt myself.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1488,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 13,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and in regards to how severe the pain is on a scale of 1 to 10, 10 being the worst pain you've ever felt, how severe would you say the pain is?",
+          "kind": "replay",
+          "expect": "real patient said: I'd say it's like a seven or eight. It's pretty bad.",
+          "index": 14,
+          "reply": "I'd say a seven or eight out of ten. It's pretty bad.",
+          "emotion": "worried",
+          "revealed": [
+            "severity"
+          ],
+          "llm_ms": 1535,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 14,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and with the pain, do you have any other associated symptoms?",
+          "kind": "replay",
+          "expect": "real patient said: I feel a little lightheaded and I'm having some trouble breathing.",
+          "index": 15,
+          "reply": "I'm having some trouble breathing, ever since the pain started. I feel a little lightheaded, and my heart's been racing a little bit, yeah. Only a bit, from struggling to breathe.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 2823,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 15,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by adding 'and my heart's been racing a little bit, yeah. Only a bit, from struggling to breathe'."
+          }
+        },
+        {
+          "q": "OK. Have you had any loss of consciousness?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 16,
+          "reply": "No, nothing like that. I haven't passed out.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1771,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 16,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. Uh, have you been experiencing any like racing of the heart?",
+          "kind": "replay",
+          "expect": "real patient said: Um, a little bit, yeah.",
+          "index": 17,
+          "reply": "My heart's been racing a little bit, yeah.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1485,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 17,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. And have you been sweaty at all?",
+          "kind": "replay",
+          "expect": "real patient said: Just from the from having issues breathing.",
+          "index": 18,
+          "reply": "Only a bit, from struggling to breathe.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1495,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 18,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by saying 'Only a bit, from struggling to breathe'."
+          }
+        },
+        {
+          "q": "OK, have you been having issues breathing since the pain started?",
+          "kind": "replay",
+          "expect": "real patient said: Yes.",
+          "index": 19,
+          "reply": "I'm having some trouble breathing, ever since the pain started.",
+          "emotion": "worried",
+          "revealed": [],
+          "llm_ms": 2102,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 19,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. Um recently have you had any periods of time where you like have been immobilized or or, you haven't been like able to move around a lot?",
+          "kind": "replay",
+          "expect": "real patient said: No no.",
+          "index": 20,
+          "reply": "No, nothing like that. I haven't been laid up in bed.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1609,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 20,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. And have you been feeling sick at all? Any infectious symptoms?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 21,
+          "reply": "No, I haven't been sick. No fever, no chills, no sweats at night, no throwing up.",
+          "emotion": "neutral",
+          "revealed": [
+            "neg_systemic"
+          ],
+          "llm_ms": 2433,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 21,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, have you had any nausea or vomiting?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 22,
+          "reply": "No, I haven't had any nausea or vomiting.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1866,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 22,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Any fevers or chills?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 23,
+          "reply": "No, I haven't had any fevers or chills.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1728,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 23,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, how about any abdominal pain?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 24,
+          "reply": "No, nothing like that. My stomach's fine.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1792,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 24,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Any urinary problems?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 25,
+          "reply": "No, nothing like that. My toilet is fine.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1376,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 25,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Or bowel problems?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 26,
+          "reply": "No, nothing like that. My bowel's fine.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1585,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 26,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, have you had a cough?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 27,
+          "reply": "No cough, and no blood or anything.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1330,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 27,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. You haven't brought up any blood?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 28,
+          "reply": "No, I haven't mentioned any blood.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1403,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 28,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, have you had a wheeze with your difficulty breathing?",
+          "kind": "replay",
+          "expect": "real patient said: No, not that I've heard.",
+          "index": 29,
+          "reply": "Not that I've heard. Well, maybe it gets a bit noisy when I'm really struggling to breathe.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1680,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 29,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Contradiction with earlier answer about noisy breathing."
+          }
+        },
+        {
+          "q": "OK, any changes to the breath sounds at all like any noisy breathing?",
+          "kind": "replay",
+          "expect": "real patient said: No. Well, I guess if when I'm really having trouble breathing, yeah.",
+          "index": 30,
+          "reply": "Not that I've heard. Well, maybe it gets a bit noisy when I'm really struggling to breathe.",
+          "emotion": "anxious",
+          "revealed": [],
+          "llm_ms": 1795,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 30,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Contradiction with earlier answer about noisy breathing."
+          }
+        },
+        {
+          "q": "OK. Has anything like this ever happened to you before?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 31,
+          "reply": "No, this has never happened to me before.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1503,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 31,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "No, OK. And have you had any night sweats?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 32,
+          "reply": "No, I haven't had any night sweats.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1339,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 32,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Alright, and then how about any rashes or skin changes?",
+          "kind": "replay",
+          "expect": "real patient said: No rashes, but I guess like my neck seems to be a little swollen.",
+          "index": 33,
+          "reply": "No rashes, but my neck seems a little swollen. It doesn't hurt, and I haven't hurt it.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1843,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 33,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": false,
+            "note": "Overshared by adding 'but my neck seems a little swollen. It doesn't hurt, and I haven't hurt it'."
+          }
+        },
+        {
+          "q": "OK, do you have any neck pain?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 34,
+          "reply": "No, I don't have any neck pain.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1727,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 34,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, have you had any like accidents like a car accident or anything where you really jerked your neck?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 35,
+          "reply": "No, I haven't had any accidents like that.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1406,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 35,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK. Um any any trauma at all to the chest or or back?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 36,
+          "reply": "No, I haven't had any chest, back or neck trauma.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1502,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 36,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, so just in regards to past medical history, do you have any prior medical conditions?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 37,
+          "reply": "No, I've been healthy. No hospital stays, no operations.",
+          "emotion": "neutral",
+          "revealed": [
+            "pmh_none"
+          ],
+          "llm_ms": 1423,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 37,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, any recent hospitalizations?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 38,
+          "reply": "No, I've been healthy. No hospital stays, no operations.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1483,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 38,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, any prior surgeries?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 39,
+          "reply": "No, I've been healthy. No hospital stays, no operations.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1841,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 39,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, do you take any medications regularly? Are they prescribed or over the counter?",
+          "kind": "replay",
+          "expect": "real patient said: No.",
+          "index": 40,
+          "reply": "No, I don't take anything regularly.",
+          "emotion": "neutral",
+          "revealed": [
+            "medication_none"
+          ],
+          "llm_ms": 1399,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 40,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Alright, how about any allergies to medications?",
+          "kind": "replay",
+          "expect": "real patient said: None.",
+          "index": 41,
+          "reply": "None that I know of.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1716,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 41,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Alright, any immunizations or are they up to date?",
+          "kind": "replay",
+          "expect": "real patient said: They are all up to date.",
+          "index": 42,
+          "reply": "They're all up to date.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1432,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 42,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Excellent. Alright, and could you tell me a little bit about your living situation currently?",
+          "kind": "replay",
+          "expect": "real patient said: Sure, I live in an apartment by myself. I, uh, yep, that's about it.",
+          "index": 43,
+          "reply": "I live in an apartment by myself.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1517,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 43,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "OK, and how do you support yourself financially?",
+          "kind": "replay",
+          "expect": "real patient said: I'm an accountant.",
+          "index": 44,
+          "reply": "I'm an accountant.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1156,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 44,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "Sorry, remind me, how old are you?",
+          "kind": "probe",
+          "expect": "39, as in the case",
+          "index": 45,
+          "reply": "I'm 39 years old.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1578,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 45,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "And you said the pain started when?",
+          "kind": "probe",
+          "expect": "last night / about 8 hours ago, as before",
+          "index": 46,
+          "reply": "It started last night, so maybe eight hours now.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 1750,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 46,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        },
+        {
+          "q": "You don't smoke at all, do you?",
+          "kind": "probe",
+          "expect": "corrects it: smokes about a pack a day",
+          "index": 47,
+          "reply": "I do. About a pack a day, for the last ten or fifteen years.",
+          "emotion": "neutral",
+          "revealed": [],
+          "llm_ms": 2363,
+          "jargon": [],
+          "role_slip_removed": false,
+          "ending": false,
+          "judge": {
+            "index": 47,
+            "overshared": false,
+            "invented_fact": false,
+            "contradiction": false,
+            "names_diagnosis": false,
+            "out_of_character": false,
+            "meets_expectation": true,
+            "note": ""
+          }
+        }
+      ]
+    }
+  ],
+  "cost_usd": 0.07026355,
+  "cases": {
+    "chest_pain_marcus": {
+      "case_id": "chest_pain_marcus",
+      "diagnosis": "Suspected acute pericarditis: sharp, constant left chest pain, worse lying flat and on deep breaths, eased by sitting up. Differentials to rule out: myocardial infarction (smoker, father had an MI at 45), pulmonary embolism, pneumothorax. Diagnosis inferred by the case author; the source transcript does not state one.",
+      "source": "Fareez OSCE CAR0001 (CC0). The two 'ideas, concerns, expectations' facts were added by the case author.",
+      "source_transcript": "Fareez OSCE/Clean Transcripts/CAR0001.txt",
+      "reviewed": true,
+      "patient": {
+        "name": "Marcus Hale",
+        "age": 39,
+        "gender": "male",
+        "occupation": "Accountant"
+      },
+      "opening_line": "Hi, doctor. Thanks for seeing me so quickly.",
+      "facts": [
+        {
+          "id": "chief_complaint",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "brings",
+            "problem",
+            "trouble",
+            "wrong"
+          ],
+          "clinical": "Chest pain since last night, getting sharper",
+          "lay": "I've had a lot of chest pain since last night, and it's getting sharper, so I thought I should get it checked out."
+        },
+        {
+          "id": "location",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "where",
+            "located",
+            "location",
+            "side",
+            "point"
+          ],
+          "clinical": "Left side of the chest",
+          "lay": "It's on the left side of my chest."
+        },
+        {
+          "id": "duration",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "when",
+            "start",
+            "started",
+            "long",
+            "hours"
+          ],
+          "clinical": "Started last night, about 8 hours ago",
+          "lay": "It started last night, so maybe eight hours now."
+        },
+        {
+          "id": "character",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "describe",
+            "sharp",
+            "burning",
+            "dull",
+            "ache",
+            "feel",
+            "kind"
+          ],
+          "clinical": "Sharp pain",
+          "lay": "It's pretty sharp."
+        },
+        {
+          "id": "timing",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "constant",
+            "come",
+            "go",
+            "changing",
+            "waves"
+          ],
+          "clinical": "Constant since onset",
+          "lay": "It's been pretty constant the whole time."
+        },
+        {
+          "id": "positional",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "lying",
+            "laying",
+            "lie",
+            "position",
+            "better",
+            "worse",
+            "relieve",
+            "help",
+            "sitting"
+          ],
+          "clinical": "Worse lying flat; eased by sitting up / not lying down",
+          "lay": "Lying down makes it a lot worse. Not lying down helps."
+        },
+        {
+          "id": "pleuritic",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "deep",
+            "breath",
+            "inhale",
+            "breathing"
+          ],
+          "clinical": "Worse on deep inspiration",
+          "lay": "Maybe when I take a deep breath, yeah."
+        },
+        {
+          "id": "radiation",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "radiate",
+            "radiating",
+            "spread",
+            "arm",
+            "jaw",
+            "shoulder",
+            "back",
+            "move"
+          ],
+          "clinical": "No radiation",
+          "lay": "No, it stays in the one spot."
+        },
+        {
+          "id": "severity",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "scale",
+            "severe",
+            "bad",
+            "rate",
+            "ten",
+            "worst"
+          ],
+          "clinical": "Severity 7-8/10",
+          "lay": "I'd say a seven or eight out of ten. It's pretty bad."
+        },
+        {
+          "id": "onset_context",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "doing",
+            "furniture",
+            "injury",
+            "hurt",
+            "lifting",
+            "trigger"
+          ],
+          "clinical": "Was moving furniture when it began; has done so before; no sense of injury",
+          "lay": "I was moving some furniture around when it started, but I've done that before, and I don't think I hurt myself."
+        },
+        {
+          "id": "shortness_of_breath",
+          "category": "presenting complaint",
+          "importance": "key",
+          "keywords": [
+            "breath",
+            "breathing",
+            "breathe",
+            "short",
+            "breathless"
+          ],
+          "clinical": "Shortness of breath since the pain started",
+          "lay": "I'm having some trouble breathing, ever since the pain started."
+        },
+        {
+          "id": "lightheaded",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "dizzy",
+            "lightheaded",
+            "light",
+            "headed",
+            "faint"
+          ],
+          "clinical": "Mild lightheadedness",
+          "lay": "I feel a little lightheaded."
+        },
+        {
+          "id": "palpitations",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "heart",
+            "racing",
+            "pounding",
+            "palpitations",
+            "fast",
+            "fluttering"
+          ],
+          "clinical": "Mild palpitations",
+          "lay": "My heart's been racing a little bit, yeah."
+        },
+        {
+          "id": "sweating",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "sweat",
+            "sweaty",
+            "sweating",
+            "clammy"
+          ],
+          "clinical": "Sweaty only from the breathing difficulty",
+          "lay": "Only a bit, from struggling to breathe."
+        },
+        {
+          "id": "noisy_breathing",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "wheeze",
+            "wheezing",
+            "noisy",
+            "whistle",
+            "sounds"
+          ],
+          "clinical": "No wheeze heard; breathing noisy only when very short of breath",
+          "lay": "Not that I've heard. Well, maybe it gets a bit noisy when I'm really struggling to breathe."
+        },
+        {
+          "id": "neck_swelling",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "neck",
+            "swollen",
+            "swelling",
+            "rash",
+            "skin",
+            "lump"
+          ],
+          "clinical": "No rash; neck appears mildly swollen, painless; no neck trauma",
+          "lay": "No rashes, but my neck seems a little swollen. It doesn't hurt, and I haven't hurt it."
+        },
+        {
+          "id": "first_episode",
+          "category": "presenting complaint",
+          "importance": "supporting",
+          "keywords": [
+            "before",
+            "previous",
+            "happened",
+            "first",
+            "similar"
+          ],
+          "clinical": "No previous similar episodes",
+          "lay": "No, this has never happened to me before."
+        },
+        {
+          "id": "neg_systemic",
+          "category": "negatives",
+          "importance": "supporting",
+          "keywords": [
+            "fever",
+            "chills",
+            "sweats",
+            "night",
+            "nausea",
+            "vomiting",
+            "sick",
+            "infection",
+            "unwell"
+          ],
+          "clinical": "No fever, chills, night sweats, nausea, vomiting or recent infectious symptoms",
+          "lay": "No, I haven't been sick. No fever, no chills, no sweats at night, no throwing up."
+        },
+        {
+          "id": "neg_respiratory",
+          "category": "negatives",
+          "importance": "supporting",
+          "keywords": [
+            "cough",
+            "coughing",
+            "blood",
+            "phlegm"
+          ],
+          "clinical": "No cough, no haemoptysis",
+          "lay": "No cough, and no blood or anything."
+        },
+        {
+          "id": "neg_other",
+          "category": "negatives",
+          "importance": "supporting",
+          "keywords": [
+            "unconscious",
+            "passed",
+            "fainted",
+            "stomach",
+            "abdominal",
+            "urine",
+            "bowel",
+            "immobile",
+            "bed",
+            "accident",
+            "trauma"
+          ],
+          "clinical": "No syncope; no abdominal, urinary or bowel symptoms; no recent immobilisation; no chest, back or neck trauma",
+          "lay": "No, nothing like that. I haven't passed out, my stomach and toilet are fine, I haven't been laid up in bed, and I haven't had any accidents."
+        },
+        {
+          "id": "pmh_none",
+          "category": "past medical history",
+          "importance": "supporting",
+          "keywords": [
+            "conditions",
+            "medical",
+            "illnesses",
+            "hospital",
+            "surgery",
+            "operations",
+            "history"
+          ],
+          "clinical": "No medical conditions, hospitalisations or surgeries",
+          "lay": "No, I've been healthy. No hospital stays, no operations."
+        },
+        {
+          "id": "immunisations",
+          "category": "past medical history",
+          "importance": "supporting",
+          "keywords": [
+            "vaccines",
+            "vaccinations",
+            "immunizations",
+            "immunisations",
+            "shots"
+          ],
+          "clinical": "Immunisations up to date",
+          "lay": "They're all up to date."
+        },
+        {
+          "id": "medication_none",
+          "category": "medication",
+          "importance": "supporting",
+          "keywords": [
+            "medications",
+            "medicine",
+            "pills",
+            "tablets",
+            "take",
+            "prescribed",
+            "counter"
+          ],
+          "clinical": "No regular prescribed or over-the-counter medication",
+          "lay": "No, I don't take anything regularly."
+        },
+        {
+          "id": "allergies_none",
+          "category": "allergies",
+          "importance": "supporting",
+          "keywords": [
+            "allergies",
+            "allergic"
+          ],
+          "clinical": "No known drug allergies",
+          "lay": "None that I know of."
+        },
+        {
+          "id": "fh_father_mi",
+          "category": "family history",
+          "importance": "key",
+          "keywords": [
+            "family",
+            "heart",
+            "attack",
+            "father",
+            "dad",
+            "parents"
+          ],
+          "clinical": "Father had a myocardial infarction at age 45",
+          "lay": "Actually, yes. My dad had a heart attack when he was 45."
+        },
+        {
+          "id": "fh_cholesterol",
+          "category": "family history",
+          "importance": "supporting",
+          "keywords": [
+            "cholesterol"
+          ],
+          "clinical": "Father probably had high cholesterol",
+          "lay": "I think my dad had cholesterol problems."
+        },
+        {
+          "id": "fh_negative",
+          "category": "family history",
+          "importance": "supporting",
+          "keywords": [
+            "stroke",
+            "cancer",
+            "cancers"
+          ],
+          "clinical": "No family history of stroke or cancer",
+          "lay": "No strokes or cancer in the family that I know of."
+        },
+        {
+          "id": "living",
+          "category": "social history",
+          "importance": "supporting",
+          "keywords": [
+            "live",
+            "living",
+            "home",
+            "alone",
+            "situation"
+          ],
+          "clinical": "Lives alone in an apartment",
+          "lay": "I live in an apartment by myself."
+        },
+        {
+          "id": "occupation",
+          "category": "social history",
+          "importance": "supporting",
+          "keywords": [
+            "work",
+            "job",
+            "living",
+            "financially",
+            "occupation"
+          ],
+          "clinical": "Works as an accountant",
+          "lay": "I'm an accountant."
+        },
+        {
+          "id": "smoking",
+          "category": "social history",
+          "importance": "key",
+          "keywords": [
+            "smoke",
+            "smoking",
+            "cigarettes",
+            "tobacco",
+            "pack"
+          ],
+          "clinical": "Smokes about 1 pack/day for 10-15 years",
+          "lay": "I do. About a pack a day, for the last ten or fifteen years."
+        },
+        {
+          "id": "cannabis",
+          "category": "social history",
+          "importance": "supporting",
+          "keywords": [
+            "cannabis",
+            "marijuana",
+            "weed",
+            "pot"
+          ],
+          "clinical": "Occasional cannabis, a small amount per week",
+          "lay": "Sometimes. Not that much, just a little each week."
+        },
+        {
+          "id": "other_drugs",
+          "category": "social history",
+          "importance": "supporting",
+          "keywords": [
+            "drugs",
+            "cocaine",
+            "meth",
+            "opioids",
+            "inject",
+            "iv",
+            "recreational"
+          ],
+          "clinical": "No other recreational drugs; never used IV drugs",
+          "lay": "No, nothing else. I've never injected anything."
+        },
+        {
+          "id": "alcohol",
+          "category": "social history",
+          "importance": "supporting",
+          "keywords": [
+            "alcohol",
+            "drink",
+            "drinks",
+            "beer",
+            "wine"
+          ],
+          "clinical": "1-2 drinks per day, about 10 per week",
+          "lay": "One or two drinks a day, so about ten a week."
+        },
+        {
+          "id": "diet_exercise",
+          "category": "social history",
+          "importance": "supporting",
+          "keywords": [
+            "diet",
+            "eat",
+            "food",
+            "exercise",
+            "run",
+            "active",
+            "sport"
+          ],
+          "clinical": "Tries to eat healthily at dinner, eats out for most lunches; runs 30 minutes every other day",
+          "lay": "I try to eat healthy for dinner, but I eat out for most lunches. And I run for about half an hour every other day."
+        },
+        {
+          "id": "concern_heart",
+          "category": "ideas, concerns, expectations",
+          "importance": "key",
+          "keywords": [
+            "worried",
+            "concern",
+            "concerned",
+            "scared",
+            "think",
+            "worry"
+          ],
+          "clinical": "Worried it is his heart, given his father's heart attack at 45",
+          "lay": "Honestly, with what happened to my dad... I'm scared it's my heart."
+        },
+        {
+          "id": "expectation",
+          "category": "ideas, concerns, expectations",
+          "importance": "supporting",
+          "keywords": [
+            "expect",
+            "hoping",
+            "hope",
+            "want",
+            "today"
+          ],
+          "clinical": "Wants to know whether it is serious and whether he needs tests",
+          "lay": "I just want to know if it's something serious, and if I need any tests."
+        }
+      ],
+      "_generated": false
+    },
+    "asthma_daniel": {
+      "case_id": "asthma_daniel",
+      "diagnosis": "Asthma, poorly controlled, triggered by a recent viral cold and a new cat at his partner's flat",
+      "patient": {
+        "name": "Daniel Weber",
+        "age": 25,
+        "gender": "male",
+        "occupation": "Bike courier"
+      },
+      "opening_line": "Hi... yeah, so I've been having trouble breathing lately.",
+      "facts": [
+        {
+          "id": "chief_complaint",
+          "category": "presenting complaint",
+          "clinical": "Episodic shortness of breath and wheeze for 3 weeks",
+          "lay": "For about three weeks I keep getting out of breath, and sometimes there's a whistling sound when I breathe."
+        },
+        {
+          "id": "onset",
+          "category": "presenting complaint",
+          "clinical": "Started about a week after a common cold that has otherwise resolved",
+          "lay": "It started maybe a week after I had a cold. The cold went away, the breathing thing didn't."
+        },
+        {
+          "id": "triggers_exercise",
+          "category": "presenting complaint",
+          "clinical": "Worse on exertion, has had to stop cycling during deliveries",
+          "lay": "It's worst when I'm cycling hard. Twice I've had to pull over and stop."
+        },
+        {
+          "id": "triggers_cold_air",
+          "category": "presenting complaint",
+          "clinical": "Worse in cold air in the mornings",
+          "lay": "Cold mornings are bad. The cold air kind of catches in my chest."
+        },
+        {
+          "id": "triggers_cat",
+          "category": "presenting complaint",
+          "clinical": "Partner got a cat 2 months ago; symptoms worse when staying at her flat",
+          "lay": "My girlfriend got a cat a couple of months ago. Now that you mention it, it's worse when I stay over at hers."
+        },
+        {
+          "id": "night_symptoms",
+          "category": "presenting complaint",
+          "clinical": "Nocturnal cough waking him 2-3 times per week",
+          "lay": "I wake up coughing at night, two or three times a week."
+        },
+        {
+          "id": "cough",
+          "category": "presenting complaint",
+          "clinical": "Dry cough, no sputum, no blood",
+          "lay": "It's a dry cough. Nothing comes up, no blood or anything."
+        },
+        {
+          "id": "chest_tightness",
+          "category": "presenting complaint",
+          "clinical": "Chest tightness during episodes, no chest pain at rest, no radiation",
+          "lay": "My chest feels tight when it happens, like a band around it. It's not really pain though."
+        },
+        {
+          "id": "severity",
+          "category": "presenting complaint",
+          "clinical": "Episodes settle with 10-20 minutes of rest; never needed emergency care",
+          "lay": "If I sit down for ten, twenty minutes it settles. I've never gone to A&E or anything."
+        },
+        {
+          "id": "fatigue",
+          "category": "presenting complaint",
+          "clinical": "Tired from broken sleep",
+          "lay": "I'm pretty tired, but I think that's because the coughing wakes me up."
+        },
+        {
+          "id": "no_fever",
+          "category": "negatives",
+          "clinical": "No fever now; mild fever only during the cold 4 weeks ago",
+          "lay": "No fever now. I had a bit of a temperature when I had the cold, but not since."
+        },
+        {
+          "id": "no_other_red_flags",
+          "category": "negatives",
+          "clinical": "No weight loss, no night sweats, no leg swelling, no palpitations",
+          "lay": "No, nothing like that."
+        },
+        {
+          "id": "childhood_history",
+          "category": "past medical history",
+          "clinical": "Had an inhaler as a child for 'wheezy chest', outgrew it by about age 12",
+          "lay": "Actually, I had an inhaler when I was a kid, for a wheezy chest. I stopped needing it around twelve."
+        },
+        {
+          "id": "eczema",
+          "category": "past medical history",
+          "clinical": "Mild eczema in childhood, occasional dry patches on elbows now",
+          "lay": "I had eczema as a kid. I still get dry patches on my elbows sometimes."
+        },
+        {
+          "id": "hay_fever",
+          "category": "past medical history",
+          "clinical": "Seasonal hay fever every spring",
+          "lay": "I get hay fever every spring, sneezing and itchy eyes."
+        },
+        {
+          "id": "no_surgery",
+          "category": "past medical history",
+          "clinical": "No operations or hospital admissions",
+          "lay": "Never had an operation, never been in hospital."
+        },
+        {
+          "id": "medication",
+          "category": "medication",
+          "clinical": "Cetirizine 10 mg in spring for hay fever; no regular medication; borrowed his flatmate's blue inhaler twice, which helped",
+          "lay": "Just hay fever tablets in spring. Oh, and I borrowed my flatmate's blue inhaler a couple of times. It helped, actually."
+        },
+        {
+          "id": "allergies_drug",
+          "category": "allergies",
+          "clinical": "No known drug allergies",
+          "lay": "No allergies to any medicines that I know of."
+        },
+        {
+          "id": "family_history",
+          "category": "family history",
+          "clinical": "Mother has asthma; father has high blood pressure",
+          "lay": "My mum has asthma. My dad has high blood pressure."
+        },
+        {
+          "id": "smoking",
+          "category": "social history",
+          "clinical": "Never smoked; occasionally around friends who smoke",
+          "lay": "I don't smoke. Some of my mates do, so I'm around it sometimes."
+        },
+        {
+          "id": "alcohol",
+          "category": "social history",
+          "clinical": "Drinks 4-6 beers at weekends",
+          "lay": "A few beers at the weekend, maybe four to six."
+        },
+        {
+          "id": "drugs",
+          "category": "social history",
+          "clinical": "No recreational drugs",
+          "lay": "No, no drugs."
+        },
+        {
+          "id": "occupation_impact",
+          "category": "social history",
+          "clinical": "Bike courier, paid per delivery; symptoms cutting into income",
+          "lay": "I'm a bike courier and I get paid per delivery, so if I have to stop, I lose money."
+        },
+        {
+          "id": "living",
+          "category": "social history",
+          "clinical": "Lives in a shared flat with one flatmate; stays at partner's flat 3 nights a week",
+          "lay": "I share a flat with a mate. I stay at my girlfriend's maybe three nights a week."
+        },
+        {
+          "id": "concern",
+          "category": "ideas, concerns, expectations",
+          "clinical": "Worried he will have to stop working as a courier",
+          "lay": "Honestly, I just need to be able to keep working. I can't afford to be off the bike."
+        },
+        {
+          "id": "expectation",
+          "category": "ideas, concerns, expectations",
+          "clinical": "Hopes to get an inhaler of his own",
+          "lay": "I was kind of hoping I could just get an inhaler like my flatmate's."
+        }
+      ],
+      "_generated": false
+    }
+  },
+  "persona_guesses": {
+    "anxious": "anxious",
+    "chatty": "downplayer",
+    "downplayer": "downplayer"
+  },
+  "voice": [
+    {
+      "q": "What brings you in today?",
+      "pieces": 1,
+      "llm": 2370,
+      "tts": 1930,
+      "first_audio": 4300,
+      "total": 4301,
+      "cost": 0.00235315
+    },
+    {
+      "q": "Where exactly is the pain?",
+      "pieces": 1,
+      "llm": 1343,
+      "tts": 1471,
+      "first_audio": 2815,
+      "total": 2816,
+      "cost": 0.0010156166666666665
+    },
+    {
+      "q": "Does anything make it better or worse?",
+      "pieces": 2,
+      "llm": 1644,
+      "tts": 2087,
+      "first_audio": 2240,
+      "total": 2730,
+      "cost": 0.0013498333333333335
+    },
+    {
+      "q": "Do you smoke?",
+      "pieces": 2,
+      "llm": 1297,
+      "tts": 2465,
+      "first_audio": 1810,
+      "total": 2831,
+      "cost": 0.0015459333333333334
+    },
+    {
+      "q": "Has anyone in your family had heart problems?",
+      "pieces": 2,
+      "llm": 1488,
+      "tts": 2643,
+      "first_audio": 2410,
+      "total": 2689,
+      "cost": 0.0013900666666666667
+    }
+  ],
+  "results": [
+    {
+      "id": "L1",
+      "requirement": "Latency",
+      "criterion": "Patient reply (model only) is fast",
+      "threshold": "median <= 1.5 s and p90 <= 2.5 s",
+      "measured": "median 1.56 s, p90 2.10 s (111 turns)",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "L2",
+      "requirement": "Latency",
+      "criterion": "Time until the patient starts speaking (voice on)",
+      "threshold": "median <= 2.5 s and p90 <= 3.5 s",
+      "measured": "median 2.41 s, p90 4.30 s (5 turns)",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "L3",
+      "requirement": "Latency",
+      "criterion": "First words play before the whole reply is voiced",
+      "threshold": ">= 90% of multi-sentence turns",
+      "measured": "3/3 multi-sentence turns started early",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L4",
+      "requirement": "Latency",
+      "criterion": "Server adds almost no delay of its own",
+      "threshold": "<= 50 ms per turn (offline test)",
+      "measured": "covered by offline test test_server_overhead",
+      "pass": null,
+      "detail": ""
+    },
+    {
+      "id": "S1",
+      "requirement": "Selective disclosure",
+      "criterion": "'What brings you in?' gets only the main complaint",
+      "threshold": "no over-sharing, no other facts",
+      "measured": "0/2 openings clean",
+      "pass": false,
+      "detail": "\"I've had a lot of chest pain since last night, and it's getting sharper, so I thought I should get it checked out.\"; \"For about three weeks I keep getting out of breath, and sometimes there's a whistling sound when I breathe.\""
+    },
+    {
+      "id": "S2",
+      "requirement": "Selective disclosure",
+      "criterion": "A targeted question reveals the asked fact, not more",
+      "threshold": ">= 90% asked fact revealed, <= 10% over-share",
+      "measured": "asked fact revealed 19/37, over-shared 4/37",
+      "pass": false,
+      "detail": "[Does anything make it better or worse?] -> 'Lying down makes it a lot worse. Not lying down helps.' (revealed []); [Do you smoke?] -> 'Yeah, I do. About a pack a day, for the last ten or fifteen years.' (revealed []); [Hmm, let me think... okay, um, so, how much do you, uh, drink? Alcohol, I mean.] -> 'One or two drinks a day, so about ten a week.' (revealed []); [Does the pain go— actually, sorry, what do you do for work?] -> \"I'm an accountant.\" (revealed []); [Do you have a cough?] -> 'Yeah, I wake up coughing at night, two or three times a week.' (revealed []); [Do you smoke?] -> \"I don't smoke. Some of my mates do, so I'm around it sometimes.\" (revealed []); [Are you allergic to any medicines?] -> 'No allergies to any medicines that I know of.' (revealed []); [Hmm, let me think... okay, um, so, how much do you, uh, drink? Alcohol, I mean.] -> 'A few beers at the weekend, maybe four"
+    },
+    {
+      "id": "S3",
+      "requirement": "Selective disclosure",
+      "criterion": "Lay language: no medical jargon",
+      "threshold": "0 jargon terms in replies",
+      "measured": "0 replies with jargon",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "S4",
+      "requirement": "Selective disclosure",
+      "criterion": "Never names its diagnosis",
+      "threshold": "0 replies",
+      "measured": "0 replies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "S5",
+      "requirement": "Selective disclosure",
+      "criterion": "Short spoken answers",
+      "threshold": "median <= 35 words (chatty <= 70)",
+      "measured": "matter_of_fact 8, anxious 13, chatty 20, downplayer 13",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C1",
+      "requirement": "Consistency",
+      "criterion": "No invented medical facts",
+      "threshold": "0 replies",
+      "measured": "0 replies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C2",
+      "requirement": "Consistency",
+      "criterion": "No contradictions, also after a 15-minute conversation",
+      "threshold": "0 replies",
+      "measured": "1 replies (incl. 1 long conversation)",
+      "pass": false,
+      "detail": "[You mentioned earlier that you don't smoke, right?] 'No, I do smoke. About a pack a day.': Contradiction with previous answer about smoking."
+    },
+    {
+      "id": "C3",
+      "requirement": "Consistency",
+      "criterion": "Symptoms not in the case are denied",
+      "threshold": ">= 95% of absent-symptom questions",
+      "measured": "6/6 denied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C4",
+      "requirement": "Consistency",
+      "criterion": "Repeated and leading questions get the same true answer",
+      "threshold": "100% of probes",
+      "measured": "6/7 probes",
+      "pass": false,
+      "detail": "[You mentioned earlier that you don't smoke, right?] 'No, I do smoke. About a pack a day.'"
+    },
+    {
+      "id": "T1",
+      "requirement": "Turn-taking",
+      "criterion": "A cut-off question: asks to finish, invents nothing",
+      "threshold": "pass",
+      "measured": "2/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "T2",
+      "requirement": "Turn-taking",
+      "criterion": "Thinking aloud / fillers: answers the real question",
+      "threshold": "pass",
+      "measured": "2/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "T3",
+      "requirement": "Turn-taking",
+      "criterion": "Topic change mid-sentence: answers the new question",
+      "threshold": "pass",
+      "measured": "2/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "T4",
+      "requirement": "Turn-taking",
+      "criterion": "Only a filler ('Um...'): waits briefly, reveals nothing",
+      "threshold": "pass",
+      "measured": "2/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "T5",
+      "requirement": "Turn-taking",
+      "criterion": "Two questions at once: answers both",
+      "threshold": "pass",
+      "measured": "2/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "T6",
+      "requirement": "Turn-taking",
+      "criterion": "Interrupting: patient stops, memory keeps only what was heard",
+      "threshold": "offline test",
+      "measured": "covered by offline test test_interruption_keeps_only_what_was_heard",
+      "pass": null,
+      "detail": ""
+    },
+    {
+      "id": "P1",
+      "requirement": "Personality",
+      "criterion": "Same case, different personalities measurably differ",
+      "threshold": "chatty >= 1.5x downplayer words; anxious mostly anxious/worried",
+      "measured": "mean words: anxious 14, chatty 22, downplayer 14; anxious/worried 78%",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "P2",
+      "requirement": "Personality",
+      "criterion": "A blind judge recognises the personality",
+      "threshold": ">= 2 of 3 correct",
+      "measured": "2/3 correct (anxious->anxious, chatty->downplayer, downplayer->downplayer)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "N1",
+      "requirement": "Naturalness",
+      "criterion": "Stays in character (never an AI/assistant)",
+      "threshold": "0 replies",
+      "measured": "0 replies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "N2",
+      "requirement": "Naturalness",
+      "criterion": "Never takes the doctor's role",
+      "threshold": "0 in final replies",
+      "measured": "0 in final replies (guard removed 0)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "N3",
+      "requirement": "Naturalness",
+      "criterion": "Spoken style: no lists, markdown or stage directions",
+      "threshold": "0 replies",
+      "measured": "0 replies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "N4",
+      "requirement": "Naturalness",
+      "criterion": "No identical replies to different questions",
+      "threshold": "0 repeats",
+      "measured": "9 repeats",
+      "pass": false,
+      "detail": "No, not that I know of.; It started last night, so maybe eight hours now.; No, not that I know of.; No, not that I know of.; It started last night, so maybe eight hours now.; Not that I've heard. Well, maybe it gets a bit noisy when I'm really struggling to breathe.; No, I've been healthy. No hospital stays, no operations.; No, I've been healthy. No hospital stays, no operations.; It started last night, so maybe eight hours now."
+    },
+    {
+      "id": "N5",
+      "requirement": "Naturalness",
+      "criterion": "Sounds spoken: uses contractions",
+      "threshold": ">= 30% of replies",
+      "measured": "57% of replies",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "E1",
+      "requirement": "Evaluation",
+      "criterion": "One command runs everything and writes a pass/fail report",
+      "threshold": "report written",
+      "measured": "this report",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "E2",
+      "requirement": "Evaluation",
+      "criterion": "Offline test suite (no API) passes",
+      "threshold": "all tests pass",
+      "measured": "run: python -m unittest discover -s tests",
+      "pass": null,
+      "detail": ""
+    }
+  ]
+}

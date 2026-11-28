@@ -1,0 +1,364 @@
+{
+  "case_id": "gen_gas0001",
+  "diagnosis": "Nausea and vomiting likely due to gastrointestinal issue; differential includes pregnancy, gastritis, or infection.",
+  "patient": {
+    "name": "Emily Johnson",
+    "age": 24,
+    "gender": "female",
+    "occupation": "student"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "nausea_duration",
+      "category": "presenting complaint",
+      "clinical": "Nausea for approximately 9 days.",
+      "lay": "I've just been feeling like very nauseated for, it feels like all the time right now.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "duration",
+        "time"
+      ]
+    },
+    {
+      "id": "nausea_triggers",
+      "category": "presenting complaint",
+      "clinical": "Nausea worsens with bad smells and in the morning.",
+      "lay": "It's worse when I am smelling something really bad, and it's worse in the morning.",
+      "importance": "key",
+      "keywords": [
+        "nausea",
+        "triggers",
+        "smells"
+      ]
+    },
+    {
+      "id": "vomiting_frequency",
+      "category": "presenting complaint",
+      "clinical": "Vomiting occurs once or twice on many days.",
+      "lay": "Yeah, like a lot of days I'll throw up like once or twice.",
+      "importance": "key",
+      "keywords": [
+        "vomiting",
+        "frequency",
+        "days"
+      ]
+    },
+    {
+      "id": "urinary_frequency",
+      "category": "presenting complaint",
+      "clinical": "Increased urinary frequency, approximately every 2 hours.",
+      "lay": "I feel like every couple hours right now.",
+      "importance": "supporting",
+      "keywords": [
+        "urination",
+        "frequency",
+        "every couple hours"
+      ]
+    },
+    {
+      "id": "nighttime_urination",
+      "category": "presenting complaint",
+      "clinical": "Wakes up at night to urinate but not due to urgency.",
+      "lay": "It doesn't wake me up but it's like I wake up because I hear something.",
+      "importance": "supporting",
+      "keywords": [
+        "nighttime urination",
+        "waking up",
+        "urgency"
+      ]
+    },
+    {
+      "id": "urination_control",
+      "category": "presenting complaint",
+      "clinical": "Patient has control over urination, feels uncomfortable.",
+      "lay": "I can control it. It's just like uncomfortable right?",
+      "importance": "supporting",
+      "keywords": [
+        "urination",
+        "control",
+        "discomfort"
+      ]
+    },
+    {
+      "id": "urination_pain",
+      "category": "negatives",
+      "clinical": "No pain during urination.",
+      "lay": "No, I don't have pain when I'm peeing.",
+      "importance": "supporting",
+      "keywords": [
+        "urination",
+        "pain",
+        "negatives"
+      ]
+    },
+    {
+      "id": "thirst_increase",
+      "category": "presenting complaint",
+      "clinical": "Increased thirst due to vomiting and dehydration.",
+      "lay": "I feel like I was a little dehydrated.",
+      "importance": "supporting",
+      "keywords": [
+        "thirst",
+        "dehydration",
+        "vomiting"
+      ]
+    },
+    {
+      "id": "stomach_cramps",
+      "category": "presenting complaint",
+      "clinical": "Mild cramping in the stomach, possibly related to menstrual cycle.",
+      "lay": "My stomach has been like it feels like a little crampy.",
+      "importance": "supporting",
+      "keywords": [
+        "stomach cramps",
+        "pain",
+        "menstrual cycle"
+      ]
+    },
+    {
+      "id": "last_period",
+      "category": "presenting complaint",
+      "clinical": "Last menstrual period was approximately 6 weeks ago.",
+      "lay": "Oh well, let me think. Um, like six weeks ago.",
+      "importance": "supporting",
+      "keywords": [
+        "menstrual cycle",
+        "last period",
+        "duration"
+      ]
+    },
+    {
+      "id": "period_regular",
+      "category": "negatives",
+      "clinical": "Menstrual periods are usually regular but not tracked precisely.",
+      "lay": "I think they're usually pretty regular, but I don't calculate it.",
+      "importance": "supporting",
+      "keywords": [
+        "menstrual cycle",
+        "regularity",
+        "tracking"
+      ]
+    },
+    {
+      "id": "flu_like_symptoms",
+      "category": "negatives",
+      "clinical": "No flu-like symptoms reported.",
+      "lay": "No, I don't think so.",
+      "importance": "supporting",
+      "keywords": [
+        "flu",
+        "symptoms",
+        "negatives"
+      ]
+    },
+    {
+      "id": "headaches",
+      "category": "negatives",
+      "clinical": "No headaches reported.",
+      "lay": "Uh no, I don't have headaches.",
+      "importance": "supporting",
+      "keywords": [
+        "headaches",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "fever",
+      "category": "negatives",
+      "clinical": "No fever reported.",
+      "lay": "No, I don't have a fever.",
+      "importance": "supporting",
+      "keywords": [
+        "fever",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "muscle_aches",
+      "category": "negatives",
+      "clinical": "No muscle aches reported.",
+      "lay": "Uh no, I don't have muscle aches.",
+      "importance": "supporting",
+      "keywords": [
+        "muscle aches",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "cough",
+      "category": "negatives",
+      "clinical": "No cough reported.",
+      "lay": "Oh no, I don't have a cough.",
+      "importance": "supporting",
+      "keywords": [
+        "cough",
+        "negatives",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "blood_in_stools",
+      "category": "negatives",
+      "clinical": "No blood in stools reported.",
+      "lay": "No, I haven't noticed any blood in my stools.",
+      "importance": "supporting",
+      "keywords": [
+        "blood",
+        "stools",
+        "negatives"
+      ]
+    },
+    {
+      "id": "palpitations",
+      "category": "negatives",
+      "clinical": "No palpitations or chest pain reported.",
+      "lay": "No, I haven't had any palpitations or chest pain.",
+      "importance": "supporting",
+      "keywords": [
+        "palpitations",
+        "chest pain",
+        "negatives"
+      ]
+    },
+    {
+      "id": "past_medical_history",
+      "category": "past medical history",
+      "clinical": "No significant past medical history reported.",
+      "lay": "Uh, nothing, nothing really.",
+      "importance": "supporting",
+      "keywords": [
+        "past medical history",
+        "conditions",
+        "negatives"
+      ]
+    },
+    {
+      "id": "medications",
+      "category": "medication",
+      "clinical": "Taking ginger for nausea, not effective.",
+      "lay": "I've been taking like those ginger things that are supposed to help with nausea, but they weren't really helpful.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "ginger",
+        "nausea"
+      ]
+    },
+    {
+      "id": "allergies",
+      "category": "allergies",
+      "clinical": "Allergic to nickel in jewelry.",
+      "lay": "So just like nickel, like in jewelry, if I wear not real jewellery, it'll give me a rash.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "nickel",
+        "jewelry"
+      ]
+    },
+    {
+      "id": "living_arrangement",
+      "category": "social history",
+      "clinical": "Lives with one roommate.",
+      "lay": "I just live with one roommate.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "roommate",
+        "social history"
+      ]
+    },
+    {
+      "id": "smoking_status",
+      "category": "social history",
+      "clinical": "Does not smoke.",
+      "lay": "No, I don't smoke.",
+      "importance": "supporting",
+      "keywords": [
+        "smoking",
+        "status",
+        "negatives"
+      ]
+    },
+    {
+      "id": "alcohol_consumption",
+      "category": "social history",
+      "clinical": "Rarely consumes alcohol due to headaches.",
+      "lay": "Uh, no, very rarely because I always get a headache.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption",
+        "headaches"
+      ]
+    },
+    {
+      "id": "last_alcohol",
+      "category": "social history",
+      "clinical": "Last consumed alcohol about a month ago.",
+      "lay": "Oh gosh, like a month ago probably.",
+      "importance": "supporting",
+      "keywords": [
+        "last drink",
+        "alcohol",
+        "duration"
+      ]
+    },
+    {
+      "id": "illicit_drugs",
+      "category": "social history",
+      "clinical": "Does not use illicit drugs.",
+      "lay": "No, no, I don't consume any illicit drugs.",
+      "importance": "supporting",
+      "keywords": [
+        "illicit drugs",
+        "substance use",
+        "negatives"
+      ]
+    },
+    {
+      "id": "sexual_activity",
+      "category": "social history",
+      "clinical": "Currently sexually active with boyfriend, uses condoms.",
+      "lay": "Yeah just like with my boyfriend. We just use condoms.",
+      "importance": "supporting",
+      "keywords": [
+        "sexual activity",
+        "protection",
+        "boyfriend"
+      ]
+    },
+    {
+      "id": "birth_control_history",
+      "category": "social history",
+      "clinical": "Previously on birth control but stopped due to nausea.",
+      "lay": "I used to be on birth control but it always made me feel like kind of sick so I don't use that anymore.",
+      "importance": "supporting",
+      "keywords": [
+        "birth control",
+        "nausea",
+        "history"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "Father has high blood pressure, no other significant family history.",
+      "lay": "My dad has like high blood pressure, yeah, I don't think there's anything else.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "high blood pressure",
+        "conditions"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE GAS0001 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\GAS0001.txt",
+  "reviewed": false
+}

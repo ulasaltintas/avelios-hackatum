@@ -1,0 +1,173 @@
+{
+  "case_id": "gen_msk0017",
+  "diagnosis": "Mechanical back pain; differential diagnoses include muscle strain, herniated disc.",
+  "patient": {
+    "name": "John Smith",
+    "age": 35,
+    "gender": "male",
+    "occupation": "butcher"
+  },
+  "opening_line": "Hi, doctor.",
+  "facts": [
+    {
+      "id": "back_pain_duration",
+      "category": "presenting complaint",
+      "clinical": "Back pain for two weeks.",
+      "lay": "I've had this back pain that's been going on now for the last two weeks.",
+      "importance": "key",
+      "keywords": [
+        "back pain",
+        "duration",
+        "two weeks"
+      ]
+    },
+    {
+      "id": "lower_back_pain",
+      "category": "presenting complaint",
+      "clinical": "Pain localized to the lower back.",
+      "lay": "It's just kind of right in the lower back.",
+      "importance": "key",
+      "keywords": [
+        "lower back",
+        "pain location"
+      ]
+    },
+    {
+      "id": "pain_quality",
+      "category": "presenting complaint",
+      "clinical": "Sharp pain described.",
+      "lay": "I'd say I get kind of a sharp pain.",
+      "importance": "key",
+      "keywords": [
+        "pain quality",
+        "sharp pain"
+      ]
+    },
+    {
+      "id": "pain_aggravation",
+      "category": "presenting complaint",
+      "clinical": "Pain worsens with movement.",
+      "lay": "It certainly gets worse if I am moving.",
+      "importance": "key",
+      "keywords": [
+        "pain worse",
+        "movement",
+        "aggravation"
+      ]
+    },
+    {
+      "id": "pain_relief",
+      "category": "presenting complaint",
+      "clinical": "Pain relieved by rest.",
+      "lay": "Better would just be resting.",
+      "importance": "key",
+      "keywords": [
+        "pain relief",
+        "rest"
+      ]
+    },
+    {
+      "id": "work_activity",
+      "category": "social history",
+      "clinical": "Works in a butcher shop with heavy lifting.",
+      "lay": "I work at a butcher shop and we're always carrying heavy things.",
+      "importance": "key",
+      "keywords": [
+        "occupation",
+        "butcher shop",
+        "heavy lifting"
+      ]
+    },
+    {
+      "id": "previous_back_injury",
+      "category": "past medical history",
+      "clinical": "History of lower back pain.",
+      "lay": "I've hurt my lower back before like many years ago.",
+      "importance": "supporting",
+      "keywords": [
+        "previous injury",
+        "lower back pain"
+      ]
+    },
+    {
+      "id": "no_numbness_or_weakness",
+      "category": "negatives",
+      "clinical": "No numbness or tingling reported.",
+      "lay": "No, nothing like that.",
+      "importance": "key",
+      "keywords": [
+        "numbness",
+        "tingling"
+      ]
+    },
+    {
+      "id": "no_medications",
+      "category": "medication",
+      "clinical": "Not currently taking any medications.",
+      "lay": "I don't take any medications.",
+      "importance": "supporting",
+      "keywords": [
+        "medications",
+        "none"
+      ]
+    },
+    {
+      "id": "no_allergies",
+      "category": "allergies",
+      "clinical": "No known allergies.",
+      "lay": "No allergies.",
+      "importance": "supporting",
+      "keywords": [
+        "allergies",
+        "none"
+      ]
+    },
+    {
+      "id": "family_history",
+      "category": "family history",
+      "clinical": "No family history of muscular or skeletal issues.",
+      "lay": "No, nothing like that.",
+      "importance": "supporting",
+      "keywords": [
+        "family history",
+        "muscular issues"
+      ]
+    },
+    {
+      "id": "living_situation",
+      "category": "social history",
+      "clinical": "Lives with wife and son.",
+      "lay": "I live with my wife and our son who's in high school.",
+      "importance": "supporting",
+      "keywords": [
+        "living situation",
+        "family"
+      ]
+    },
+    {
+      "id": "alcohol_use",
+      "category": "social history",
+      "clinical": "Consumes alcohol on weekends.",
+      "lay": "I'll have a couple of beers on the weekend.",
+      "importance": "supporting",
+      "keywords": [
+        "alcohol",
+        "consumption"
+      ]
+    },
+    {
+      "id": "no_recent_travel",
+      "category": "negatives",
+      "clinical": "No recent travel history.",
+      "lay": "I haven't traveled anywhere.",
+      "importance": "supporting",
+      "keywords": [
+        "travel",
+        "recent"
+      ]
+    }
+  ],
+  "source": "Fareez OSCE MSK0017 (auto-extracted with gpt-4o-mini)",
+  "source_transcript": "D:\\Avelios Dataset\\Fareez OSCE\\Clean Transcripts\\MSK0017.txt",
+  "reviewed": false
+}

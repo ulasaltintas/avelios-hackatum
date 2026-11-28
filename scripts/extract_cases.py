@@ -1,39 +1,45 @@
-"""Turn dataset records into case files that patient.py and server.py can load.
+"""Turn dataset records into case files for the virtual patient.
 
-Sources (download first with: python fetch_transcripts.py):
+Sources (download first with: python scripts/fetch_transcripts.py, free):
   fareez       272 OSCE interview transcripts      -> cases/fareez/
   primock57    57 primary-care consultations       -> cases/primock57/
   agentclinic  215 AgentClinic-MedQA OSCE cases    -> cases/agentclinic/
 
-Run:
-  python extract_cases.py --source primock57 --dry-run   # count + cost estimate, no API calls
-  python extract_cases.py --source primock57             # all not yet extracted
-  python extract_cases.py --source agentclinic --limit 10
-  python extract_cases.py RES0001 RES0002                # specific ids (default source: fareez)
-Already-extracted cases are skipped, so reruns cost nothing. Runs in parallel (--workers).
-Every fact must quote its source text exactly; facts whose quote is not found are dropped.
+  python scripts/extract_cases.py --source primock57 --dry-run   # count + cost estimate, no API calls
+  python scripts/extract_cases.py --source primock57             # all not yet extracted (~$0.0015 each)
+  python scripts/extract_cases.py --source agentclinic --limit 10
+  python scripts/extract_cases.py RES0001 RES0002                # specific ids (default source: fareez)
+  python scripts/extract_cases.py --source fareez --overwrite    # redo existing files (e.g. new fields)
+
+Every fact must quote its source exactly; facts whose quote is not found are dropped. Missing
+non-medical details (age, occupation, an allergy default) are then filled by fill_missing.py and
+marked as generated. Each call's cost is appended to logs/extract.jsonl (see scripts/spend.py).
 """
+from __future__ import annotations
+
 import argparse
 import json
-import os
 import re
+import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from openai import OpenAI
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from fill_missing import fill_case, known_ages_by_diagnosis
-from patient import load_env
-from tracing import estimate_cost, traced_chat
+from fill_missing import fill_case, known_ages_by_diagnosis  # noqa: E402  (same folder)
+from vip.config import CHAT_PRICES_PER_1M, ROOT, chat_cost, get_settings  # noqa: E402
+from vip.generator import sanitize_fact_ids  # noqa: E402
+from vip.openai_api import OpenAIClient  # noqa: E402
 
-ROOT = Path(__file__).parent
 DATA = ROOT / "data"
+LOG = ROOT / "logs" / "extract.jsonl"
 
 CATEGORIES = [
     "presenting complaint", "negatives", "past medical history", "medication", "allergies",
     "family history", "social history", "ideas, concerns, expectations",
 ]
-# Matches the onboarding specialty ids in frontend/src/onboarding/options.ts (+ "other").
+# Stored in the case; vip/cases.py maps these onto the setup screen's areas of medicine.
 SPECIALTIES = ["cardiology", "respiratory", "gastro", "neurology", "psychiatry", "endocrine", "infectious",
                "msk", "womens-health", "emergency", "other"]
 
@@ -74,13 +80,15 @@ SCHEMA = {
             "items": {
                 "type": "object",
                 "additionalProperties": False,
-                "required": ["id", "category", "clinical", "lay", "source_quote"],
+                "required": ["id", "category", "clinical", "lay", "source_quote", "importance", "keywords"],
                 "properties": {
                     "id": {"type": "string"},
                     "category": {"type": "string", "enum": CATEGORIES},
                     "clinical": {"type": "string"},
                     "lay": {"type": "string"},
                     "source_quote": {"type": "string"},
+                    "importance": {"type": "string", "enum": ["key", "supporting"]},
+                    "keywords": {"type": "array", "items": {"type": "string"}},
                 },
             },
         },
@@ -99,6 +107,8 @@ RULES = """Rules:
   Never rephrase or add words like "no"/"denies". If one sentence lists several items ("denies chest pain,
   palpitations, or recent infections"), make one fact per item and quote just that item exactly
   (e.g. "palpitations").
+- importance: "key" for the 5-10 facts most important for the diagnosis; otherwise "supporting".
+- keywords: 3-8 words a doctor might use when asking about this fact.
 - patient.name: from the source; if never mentioned, pick a common first name fitting the gender.
   age / gender / occupation: from the source, or null if not mentioned.
 - speaker: who answers the doctor. "patient" if the patient speaks for themselves, otherwise who it is,
@@ -135,8 +145,8 @@ def _flatten(value):
     return str(value)
 
 
-def fareez_items():
-    for p in sorted((DATA / "fareez" / "transcripts").glob("*.txt")):
+def fareez_items(folder=None):
+    for p in sorted(Path(folder or DATA / "fareez" / "transcripts").glob("*.txt")):
         text = p.read_text(encoding="utf-8", errors="replace")
         yield {"case_id": p.stem, "kind": "transcript", "input": text, "verify": text,
                "source": f"data/fareez/transcripts/{p.name}"}
@@ -194,17 +204,24 @@ def system_prompt(kind):
     return INTRO[kind] + RULES
 
 
+def dedupe_facts(case):
+    """Drop exact duplicate facts, then make every fact id unique (the server rejects duplicates)."""
+    seen, unique = set(), []
+    for f in case["facts"]:
+        key = (f["id"], f["clinical"], f["lay"])
+        if key not in seen:
+            seen.add(key)
+            unique.append(f)
+    case["facts"] = unique
+    sanitize_fact_ids(case)
+
+
 def extract(client, model, item):
-    reply = traced_chat(
-        client,
-        model=model,
-        temperature=0,
-        messages=[{"role": "system", "content": system_prompt(item["kind"])},
-                  {"role": "user", "content": item["input"]}],
-        response_format={"type": "json_schema", "json_schema": {"name": "case", "strict": True, "schema": SCHEMA}},
-        tags={"app": "extract-cases", "case": item["case_id"]},
-    )
-    case = json.loads(reply)
+    """One API call -> a checked case file (dict) and its cost in USD."""
+    messages = [{"role": "system", "content": system_prompt(item["kind"])},
+                {"role": "user", "content": item["input"]}]
+    case, usage = client.chat_json(model, messages, "case", SCHEMA, temperature=0)
+    cost = chat_cost(model, usage)
     if not case.pop("carer_speaking"):
         case["speaker"] = "patient"
     elif case["speaker"].lower() == "patient":
@@ -213,69 +230,88 @@ def extract(client, model, item):
     text = norm(item["verify"])
     dropped = [f["id"] for f in case["facts"] if not quote_found(f["source_quote"], text, item["kind"])]
     case["facts"] = [f for f in case["facts"] if f["id"] not in dropped]
-    return {"case_id": item["case_id"], "source_transcript": item["source"], "dropped_facts": dropped, **case}
+    dedupe_facts(case)
+    case = {"case_id": item["case_id"], "source_transcript": item["source"], "reviewed": False,
+            "source": f"{item['case_id']} (auto-extracted with {model})", "dropped_facts": dropped, **case}
+    return case, cost, usage
+
+
+def _log(record):
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(record) + "\n")
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    settings = get_settings()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="*", help="case ids, e.g. RES0001, PM57_day1_consultation01, ACMQ001")
+    ap.add_argument("--ids", dest="more_ids", nargs="*", default=[], help="the same, as an option")
     ap.add_argument("--source", choices=list(SOURCES), default="fareez")
+    ap.add_argument("--input", type=Path, help="a folder of 'D: / P:' transcripts to use instead (source: fareez)")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--model", default=settings.chat_model)
+    ap.add_argument("--overwrite", action="store_true", help="redo cases that already have a file")
     ap.add_argument("--dry-run", action="store_true", help="count and estimate cost only; no API calls")
     args = ap.parse_args()
 
-    load_env()
-    model = os.environ.get("OPENAI_MODEL", "gpt-4o-mini")
     out = ROOT / "cases" / args.source
-
-    items = list(SOURCES[args.source]())
+    items = list(fareez_items(args.input) if args.input else SOURCES[args.source]())
+    args.ids = list(args.ids) + list(args.more_ids)
     if args.ids:
-        wanted = set(args.ids)
-        items = [i for i in items if i["case_id"] in wanted or i["case_id"].removeprefix("PM57_") in wanted]
-    todo = [i for i in items if not (out / f"{i['case_id']}.json").exists()]
+        wanted = {i.upper() for i in args.ids}
+        items = [i for i in items if i["case_id"].upper() in wanted
+                 or i["case_id"].removeprefix("PM57_").upper() in wanted]
+    todo = [i for i in items if args.overwrite or not (out / f"{i['case_id']}.json").exists()]
     if args.limit:
         todo = todo[: args.limit]
 
     if args.dry_run:
         tokens_in = sum((len(system_prompt(i["kind"])) + len(i["input"])) // 4 for i in todo)
         tokens_out = sum(EST_OUTPUT_TOKENS[i["kind"]] for i in todo)
-        cost = estimate_cost(model, tokens_in, 0, tokens_out)
-        print(f"{args.source}: {len(items)} records, {len(todo)} not yet extracted -> {out}")
-        print(f"Estimated with {model}: ~{tokens_in:,} input + ~{tokens_out:,} output tokens "
+        price_in, price_out = CHAT_PRICES_PER_1M.get(args.model, (0, 0))
+        cost = (tokens_in * price_in + tokens_out * price_out) / 1e6
+        kinds = {k: sum(1 for i in todo if i["kind"] == k) for k in ("transcript", "osce")}
+        what = ", ".join(f"{n} {'transcripts' if k == 'transcript' else 'OSCE cases'}" for k, n in kinds.items() if n)
+        print(f"{args.source}: {len(items)} records, {len(todo)} to extract ({what or 'nothing'}) -> {out}")
+        print(f"Estimated with {args.model}: ~{tokens_in:,} input + ~{tokens_out:,} output tokens "
               f"= ~${cost:.2f} (rough; no API calls made)")
         return
     if not items:
-        print(f"No {args.source} data found. Run: python fetch_transcripts.py {args.source}")
-        return
+        sys.exit(f"No {args.source} data found. Run: python scripts/fetch_transcripts.py {args.source}")
+    if settings.mock:
+        sys.exit("No OPENAI_API_KEY set: extraction needs the API (try --dry-run for a free estimate).")
 
-    client = OpenAI()
+    client = OpenAIClient(settings.api_key, settings.base_url)
     out.mkdir(parents=True, exist_ok=True)
-    print(f"Extracting {len(todo)} {args.source} case(s) with {model}")
-
     ages_by_dx = known_ages_by_diagnosis(
         json.loads(p.read_text()) for d in SOURCES for p in (ROOT / "cases" / d).glob("*.json"))
+    print(f"Extracting {len(todo)} {args.source} case(s) with {args.model}")
 
     def run(item):
-        case = extract(client, model, item)
+        case, cost, usage = extract(client, args.model, item)
         fill_case(case, ages_by_dx)  # plausible age / occupation / allergy default, marked as generated
         (out / f"{item['case_id']}.json").write_text(json.dumps(case, indent=2, ensure_ascii=False) + "\n")
-        return case
+        _log({"time": time.time(), "case": item["case_id"], "model": args.model, "usage": usage, "cost_usd": cost})
+        return case, cost
 
+    total = 0.0
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(run, i): i for i in todo}
         for fut in as_completed(futures):
             try:
-                case = fut.result()
+                case, cost = fut.result()
             except Exception as e:
                 print(f"{futures[fut]['case_id']}: FAILED {type(e).__name__}: {e}")
                 continue
+            total += cost
             bad = case["dropped_facts"]
-            flag = f"  (dropped {len(bad)} fact(s) with unverifiable quotes: {bad})" if bad else ""
-            print(f"{case['case_id']}: {len(case['facts'])} facts, dx={case['diagnosis']} "
+            flag = f"  (dropped {len(bad)} unverifiable: {bad})" if bad else ""
+            keys = sum(1 for f in case["facts"] if f.get("importance") == "key")
+            print(f"{case['case_id']}: {len(case['facts'])} facts ({keys} key), dx={case['diagnosis']} "
                   f"({case['diagnosis_source']}), {case['specialty']}, speaker={case['speaker']}{flag}")
-    if todo:
-        print("\nSpend so far: python tracing.py")
+    print(f"Done. Cost: ${total:.3f} (all spend: python scripts/spend.py)")
 
 
 if __name__ == "__main__":

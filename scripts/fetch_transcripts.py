@@ -1,7 +1,7 @@
 """Download the source datasets (text only, never audio). Free: no OpenAI calls.
 
-Run: python fetch_transcripts.py                # all sources
-     python fetch_transcripts.py primock57      # one source: fareez | primock57 | agentclinic
+Run: python scripts/fetch_transcripts.py                # all sources
+     python scripts/fetch_transcripts.py primock57      # one source: fareez | primock57 | agentclinic
 
 - fareez:      Fareez et al. (2022), 272 OSCE interview transcripts. https://doi.org/10.6084/m9.figshare.c.5545842.v1
                (CC0). One ~1 GB Data.zip with mp3 + text; HTTP range requests read only the text files.
@@ -19,7 +19,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-DATA = Path(__file__).parent / "data"
+DATA = Path(__file__).resolve().parent.parent / "data"
 
 FAREEZ_URL = "https://ndownloader.figshare.com/files/30598530"
 PRIMOCK_RAW = "https://raw.githubusercontent.com/babylonhealth/primock57/main"

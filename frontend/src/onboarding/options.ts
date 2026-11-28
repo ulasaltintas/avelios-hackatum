@@ -12,7 +12,6 @@ export type Difficulty = 'gentle' | 'realistic' | 'challenging'
 
 export type Preferences = {
   specialties: string[]
-  skills: string[]
   personalities: string[]
   difficulty: Difficulty
 }
@@ -27,19 +26,9 @@ export const SPECIALTIES: Option[] = [
   { id: 'endocrine', label: 'Endocrine & metabolic', hint: '"I\'m thirsty all the time."' },
   { id: 'infectious', label: 'Infectious disease', hint: '"I came back from holiday with a fever."' },
   { id: 'msk', label: 'Musculoskeletal', hint: '"My back went when I lifted a box."' },
-  { id: 'paediatrics', label: 'Paediatrics', hint: 'Talk to a worried parent' },
   { id: 'geriatrics', label: 'Geriatrics', hint: '"I keep forgetting my tablets."' },
   { id: 'womens-health', label: "Women's health", hint: '"My periods have changed."' },
   { id: 'emergency', label: 'Emergency', hint: 'Acute, time-pressured cases' },
-]
-
-export const SKILLS: Option[] = [
-  { id: 'history-taking', label: 'History taking', hint: 'Uncover the full story' },
-  { id: 'bad-news', label: 'Breaking bad news', hint: 'Deliver difficult results' },
-  { id: 'medication-review', label: 'Medication review', hint: 'Adherence and side effects' },
-  { id: 'lifestyle', label: 'Lifestyle counselling', hint: 'Smoking, alcohol, diet' },
-  { id: 'shared-decision', label: 'Shared decision-making', hint: 'Weigh options together' },
-  { id: 'de-escalation', label: 'Handling upset patients', hint: 'Stay calm under pressure' },
 ]
 
 export const PERSONALITIES: Option[] = [
@@ -59,7 +48,6 @@ export const DIFFICULTIES: { id: Difficulty; label: string; hint: string }[] = [
 
 export const DEFAULT_PREFERENCES: Preferences = {
   specialties: [],
-  skills: [],
   personalities: [],
   difficulty: 'realistic',
 }

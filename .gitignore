@@ -1,12 +1,37 @@
 .env
 __pycache__/
-logs/
-.venv/
-.claude/
 
-# Downloaded datasets: fareez, primock57, agentclinic (recreate with: python fetch_transcripts.py)
+# Secrets: keep every real .env file out of git; only the template is committed
+.env.*
+!.env.example
+
+# Python
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+*.log
+
+# Per-turn latency/cost logs written by the server
+logs/
+
+# Old generated audio (no longer used; safe to delete)
+cache/
+
+# Downloaded datasets (recreate with: python scripts/fetch_transcripts.py)
 data/
 
-# Generated patients (recreate with: python generate_case.py)
-cases/generated/
+# Large data and recordings: keep datasets outside the repo
+*.wav
+*.mp3
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
 .DS_Store
+Thumbs.db

@@ -1,0 +1,586 @@
+"""Local web server: the voice UI plus a small JSON API.
+
+Run:  python -m vip.server            (mock mode automatically if no API key)
+      python -m vip.server --mock     (force mock mode, spends nothing)
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import mimetypes
+import queue
+import random
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, list_cases, list_dataset_cases,
+                    list_personas, persona_summary)
+from .config import ROOT, Settings, get_settings
+from .feedback import assess_coverage, coverage, llm_feedback
+from .prompts import DIFFICULTY
+from .generator import SPECIALTIES, generate_case, mock_case, mock_identity, pick_identity
+from .openai_api import OpenAIClient, OpenAIError
+from .patient import DOCTOR_QUESTIONS, PatientSession, make_brain
+from .prompts import EMOTIONS
+from .streaming import first_sentence, partial_field
+from .voice import Voice
+
+WEB_DIR = ROOT / "web"
+LOG_PATH = ROOT / "logs" / "turns.jsonl"
+PATIENT_DIR = ROOT / "logs" / "patients"  # every generated case is saved here for review
+RESULTS_DIR = ROOT / "logs" / "results"   # every results screen, with the conversation
+MAX_BODY = 25 * 1024 * 1024
+SESSION_TTL = 3 * 3600
+# The React onboarding's personality ids that differ from the persona files.
+PERSONA_ALIASES = {"downplaying": "downplayer"}
+TURN_TIMEOUT = 200  # seconds; longer than one voice/chat call including its retries
+
+
+def _msg(err: BaseException) -> str:
+    return str(err) or type(err).__name__
+
+
+class ApiError(Exception):
+    def __init__(self, message: str, status: int = 400):
+        super().__init__(message)
+        self.status = status
+
+
+class App:
+    def __init__(self, settings: Settings):
+        self.settings = settings
+        self.cases = list_cases()
+        self.dataset_cases = list_dataset_cases()  # real-interview cases: instant, quote-checked
+        self.personas = list_personas()
+        self.brain = make_brain(settings)
+        self.voice = None if settings.mock else Voice(settings)
+        self.client = None if settings.mock else OpenAIClient(settings.api_key, settings.base_url)
+        self.sessions: dict[str, PatientSession] = {}
+        self.lock = threading.Lock()
+        self.rng = random.Random()
+        self.turn_pool = ThreadPoolExecutor(max_workers=8)   # streamed turns: thinking + voice pieces
+
+    # -- patient generation ----------------------------------------------
+    # Nothing is generated in the background: the next patient's name, age and sex are picked in code
+    # (free), and the LLM writes their story only when the student clicks Generate.
+    def identity(self, specialty: str) -> dict:
+        if self.client is None:
+            return mock_identity(list(self.cases.values()), self.rng)
+        return pick_identity(specialty, self.rng)
+
+    def new_patient(self, specialty: str, identity: dict | None) -> dict:
+        try:
+            if self.client is None:
+                case = mock_case(list(self.cases.values()), self.rng, identity)
+            else:
+                case, cost = generate_case(self.client, self.settings.gen_model, specialty, self.rng,
+                                           review_model=self.settings.judge_model, identity=identity)
+                case["_generation_cost"] = cost
+        except OpenAIError:
+            raise
+        except Exception as err:  # noqa: BLE001
+            raise OpenAIError(f"Could not create a patient: {_msg(err)}") from None
+        PATIENT_DIR.mkdir(parents=True, exist_ok=True)
+        (PATIENT_DIR / f"{case['case_id']}.json").write_text(
+            json.dumps(case, indent=2, ensure_ascii=False), encoding="utf-8")
+        return case
+
+    @staticmethod
+    def _clean_identity(raw) -> dict | None:
+        """The identity the page showed, if it is well-formed; otherwise None (a new one is picked)."""
+        if not isinstance(raw, dict):
+            return None
+        name, age, gender = raw.get("name"), raw.get("age"), raw.get("gender")
+        if (isinstance(name, str) and 0 < len(name.strip()) <= 60 and isinstance(age, int)
+                and not isinstance(age, bool) and 1 <= age <= 110 and gender in ("male", "female")):
+            return {"name": name.strip(), "age": age, "gender": gender}
+        return None
+
+    # -- helpers ---------------------------------------------------------
+    def _session(self, body: dict) -> PatientSession:
+        session_id = body.get("session_id")
+        with self.lock:
+            session = self.sessions.get(session_id) if isinstance(session_id, str) else None
+        if not session:
+            raise ApiError("Unknown or expired session. Start a new conversation.", 404)
+        return session
+
+    def _speak(self, session: PatientSession, text: str, emotion: str, want: bool, delivery: str = "") -> dict:
+        if not (self.voice and want):
+            return {}
+        spoken = self.voice.speak(text, session.case, session.persona, emotion, delivery)
+        session.cost_usd += spoken["cost_usd"]
+        return {"audio_b64": base64.b64encode(spoken["audio"]).decode(), "audio_mime": spoken["mime"],
+                "tts_ms": spoken["ms"], "tts_cost": spoken["cost_usd"]}
+
+    _log_lock = threading.Lock()
+
+    @classmethod
+    def _log(cls, entry: dict) -> None:
+        with cls._log_lock:  # one line at a time, even with several turns finishing together
+            LOG_PATH.parent.mkdir(exist_ok=True)
+            with LOG_PATH.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(entry) + "\n")
+
+    # -- endpoints -------------------------------------------------------
+    def status(self) -> dict:
+        s = self.settings
+        return {"mode": "mock" if s.mock else "openai", "voice": "browser" if s.mock else "openai",
+                "models": None if s.mock else {"chat": s.chat_model, "stt": s.stt_model, "tts": s.tts_model}}
+
+    def list_cases(self) -> dict:
+        real_counts = {}
+        for c in self.dataset_cases.values():
+            real_counts[c.get("specialty") or "other"] = real_counts.get(c.get("specialty") or "other", 0) + 1
+        return {"cases": [case_summary(c) for c in self.cases.values()],
+                "real_case_counts": {"any": len(self.dataset_cases), **real_counts},
+                "personas": [persona_summary(p) for p in self.personas.values()],
+                "specialties": [{"id": "any", "label": "Surprise me"}]
+                + [{"id": k, "label": v} for k, v in SPECIALTIES.items()]}
+
+    def real_case(self, specialty: str) -> tuple[dict | None, str | None]:
+        """A random real-interview case for this area (instant). Returns (case, note for the student)."""
+        pool = [c for c in self.dataset_cases.values() if specialty == "any" or c.get("specialty") == specialty]
+        if pool:
+            return self.rng.choice(pool), None
+        if not self.dataset_cases:
+            return None, None
+        note = f"No real interviews for {SPECIALTIES.get(specialty, specialty)} yet, so here is one from another area."
+        return self.rng.choice(list(self.dataset_cases.values())), note
+
+    def real_case_for(self, wanted: list[str]) -> tuple[dict | None, str | None]:
+        """A random real-interview case matching any of the onboarding's areas (none chosen = any).
+
+        Areas are main's onboarding ids (cardiology, gastro, ...) or this server's; geriatrics means a
+        patient of 65 or older. (No paediatrics: patients are MIN_PATIENT_AGE or older.)"""
+        areas = {SPECIALTY_MAP.get(w, w) for w in wanted}
+
+        def fits(case: dict) -> bool:
+            age = age_years(case["patient"].get("age_text") or case["patient"].get("age"))
+            return (case.get("specialty") in areas
+                    or ("geriatrics" in areas and age is not None and age >= 65))
+
+        pool = [c for c in self.dataset_cases.values() if not areas or fits(c)]
+        if pool:
+            return self.rng.choice(pool), None
+        if not self.dataset_cases:
+            return None, None
+        return (self.rng.choice(list(self.dataset_cases.values())),
+                "No real interviews for the areas you chose yet, so here is one from another area.")
+
+    def create_session(self, body: dict) -> dict:
+        persona_id = body.get("persona_id") or "random"
+        difficulty = body.get("difficulty") or "realistic"
+        if difficulty not in DIFFICULTY:
+            raise ApiError("Unknown difficulty.")
+        note = None
+        if isinstance(body.get("personalities"), list):  # the React onboarding: pick one of those chosen
+            chosen = [PERSONA_ALIASES.get(p, p) for p in body["personalities"]]
+            persona_id = self.rng.choice([p for p in chosen if p in self.personas] or sorted(self.personas))
+        if persona_id == "random":
+            persona_id = self.rng.choice(sorted(self.personas))
+        persona = self.personas.get(persona_id)
+        if body.get("case_id"):  # a fixed, bundled case (used by tests and replay)
+            case = self.cases.get(body["case_id"])
+        elif isinstance(body.get("specialties"), list):  # the React onboarding: several areas, real interviews
+            case, note = self.real_case_for([str(x) for x in body["specialties"]])
+            if case is None:
+                case = self.new_patient("any", None)
+        else:
+            specialty = body.get("specialty") or "any"
+            if specialty != "any" and specialty not in SPECIALTIES:
+                raise ApiError("Unknown specialty.")
+            # source "real": a real-interview case (instant; the setup screen's default).
+            # source "generate" (the API default, kept for older clients): a brand-new patient (10-30 s).
+            case = None
+            if body.get("source", "generate") == "real":
+                case, note = self.real_case(specialty)
+            if case is None:
+                case = self.new_patient(specialty, self._clean_identity(body.get("identity")))
+        if not case or not persona:
+            raise ApiError("Pick a valid patient case and personality.")
+        session = PatientSession(case, persona, self.brain, difficulty)
+        session.cost_usd += case.get("_generation_cost", 0.0)
+        session.turn_ms = []
+        if self.client is not None:  # open connections now, so the first question doesn't wait for them
+            self.turn_pool.submit(self.client.warm, 2)
+        mood = session.start()  # the patient waits: the doctor speaks first
+        with self.lock:
+            now = time.time()
+            for sid in [k for k, v in self.sessions.items() if now - v.created > SESSION_TTL]:
+                del self.sessions[sid]
+            self.sessions[session.id] = session
+        p = case["patient"]
+        return {"session_id": session.id, "note": note, "speaker": case.get("speaker", "patient"),
+                "real": "_dataset" in case, "difficulty": difficulty,
+                "patient": {"name": p["name"], "age": p["age"], "age_text": p.get("age_text"),
+                            "gender": p["gender"], "occupation": p.get("occupation") or ""},
+                "specialty": SPECIALTIES.get(case.get("specialty"), "General"),
+                "persona": persona_summary(persona), "emotion": mood["emotion"]}
+
+    def _hear(self, session: PatientSession, body: dict, timings: dict) -> tuple[str, float]:
+        """The student's question as text (transcribing audio if sent). Returns (text, cost)."""
+        if isinstance(body.get("interrupted_heard"), str):  # the student cut the last reply off
+            session.mark_interrupted(body["interrupted_heard"])
+        text, cost = (body.get("text") or "").strip(), 0.0
+        if body.get("audio_b64"):
+            if not self.voice:
+                raise ApiError("Server voice is off in mock mode; the browser sends text instead.")
+            heard = self.voice.transcribe(base64.b64decode(body["audio_b64"]), body.get("audio_name", "speech.webm"))
+            text, timings["stt"], cost = heard["text"], heard["ms"], heard["cost_usd"]
+            session.cost_usd += cost
+        if not text:
+            raise ApiError("I didn't catch any words. Try again, a little closer to the mic.")
+        return text, cost
+
+    def _finish(self, session: PatientSession, text: str, answer: dict, timings: dict, cost: float,
+                started: float) -> dict:
+        timings["total"] = round((time.perf_counter() - started) * 1000)
+        session.turn_ms.append(timings.get("first_audio", timings["total"]))  # what the student waited
+        self._log({"time": time.time(), "session": session.id, "case": session.case["case_id"],
+                   "persona": session.persona["persona_id"], "question": text, "reply": answer["reply"],
+                   "emotion": answer["emotion"], "delivery": answer["delivery"],
+                   "revealed": answer["revealed_fact_ids"], "jargon": answer["jargon"],
+                   "timings_ms": timings, "cost_usd": round(cost, 6), "usage": answer["usage"]})
+        return {"transcript": text, "reply": answer["reply"], "emotion": answer["emotion"],
+                "ending": answer["ending"], "facts_found": len(session.revealed),
+                "newly_revealed": len(answer["newly_revealed"]), "jargon": answer["jargon"],
+                "timings_ms": timings, "turn_cost_usd": cost, "session_cost_usd": session.cost_usd}
+
+    @staticmethod
+    def _open(session: PatientSession) -> PatientSession:
+        """Refuse questions once the doctor has closed the consultation (before spending on speech-to-text)."""
+        if session.ended:
+            raise ApiError("This consultation has ended. Start a new patient.", 409)
+        return session
+
+    def turn(self, body: dict) -> dict:
+        """One turn, answered in one piece (used by the tests and simple clients)."""
+        session = self._open(self._session(body))
+        started, timings = time.perf_counter(), {}
+        text, cost = self._hear(session, body, timings)
+        answer = session.ask(text)
+        timings["llm"] = answer["llm_ms"]
+        cost += answer["cost_usd"]
+        spoken = self._speak(session, answer["reply"], answer["emotion"], body.get("speak", True), answer["delivery"])
+        if spoken:
+            timings["tts"], cost = spoken.pop("tts_ms"), cost + spoken.pop("tts_cost")
+        return {**self._finish(session, text, answer, timings, cost, started), **spoken}
+
+    def turn_stream(self, body: dict, start, write) -> None:
+        """One turn, streamed as events: transcript, audio pieces in order, then done.
+
+        The reply is read while the model writes it; its first sentence goes to the voice right away
+        and the rest follows, so the patient starts talking about a second sooner. start() sends the
+        response headers (errors before it still get a normal error reply); write(event) sends one event.
+        """
+        session = self._open(self._session(body))
+        started, timings = time.perf_counter(), {}
+        text, cost = self._hear(session, body, timings)
+        start()
+        write({"type": "transcript", "text": text})
+        want_voice = bool(self.voice and body.get("speak", True))
+        want_text = not want_voice and bool(body.get("text_stream"))  # the reply's words as they are written
+        events: queue.Queue = queue.Queue()
+        first: dict = {}
+        cancelled = threading.Event()  # set if the turn fails or the browser goes away
+        gate = threading.Lock()        # makes "deliver the answer" vs "cancel the turn" one-or-the-other
+
+        def speak(seq: int, words: str, emotion: str, delivery: str) -> None:
+            if cancelled.is_set():
+                return  # nobody will hear it: don't spend on it
+            try:
+                spoken = self.voice.speak(words, session.case, session.persona, emotion, delivery)
+                events.put(("audio", seq, words, emotion, spoken))
+            except Exception as err:  # noqa: BLE001 - reported to the browser below
+                events.put(("error", err))
+
+        def on_text(so_far: str) -> None:  # runs while the model is still writing
+            if want_text:
+                reply, _ = partial_field(so_far, "reply")
+                if reply:
+                    events.put(("text", reply))
+                return
+            if first:
+                return
+            emotion, emotion_done = partial_field(so_far, "emotion")
+            delivery, delivery_done = partial_field(so_far, "delivery")
+            reply, _ = partial_field(so_far, "reply")
+            sentence = first_sentence(reply) if (reply and emotion_done and delivery_done) else None
+            if sentence and not DOCTOR_QUESTIONS.search(sentence):  # never speak a doctor's question early
+                first.update(text=sentence, emotion=emotion if emotion in EMOTIONS else "neutral", delivery=delivery)
+                self.turn_pool.submit(speak, 0, sentence, first["emotion"], delivery)
+
+        def think() -> None:
+            try:
+                answer = session.ask(text, on_text if (want_voice or want_text) else None)
+            except Exception as err:  # noqa: BLE001
+                events.put(("error", err))
+                return
+            with gate:
+                if cancelled.is_set():
+                    session.undo(answer)  # the student will never hear it: take it back
+                else:
+                    events.put(("answer", answer))
+
+        self.turn_pool.submit(think)
+        answer, delivered = None, False
+        try:
+            expected, emitted, ready, sent_text = None, 0, {}, ""
+            while expected is None or emitted < expected:
+                try:
+                    event = events.get(timeout=TURN_TIMEOUT)
+                except queue.Empty:
+                    raise OpenAIError("The patient took too long to answer (OpenAI did not respond in time). "
+                                      "Please ask again.") from None
+                if event[0] == "error":
+                    err = event[1]
+                    raise err if isinstance(err, (OpenAIError, ApiError)) else OpenAIError(_msg(err))
+                if event[0] == "text":
+                    if event[1] != sent_text:
+                        sent_text = event[1]
+                        write({"type": "text", "text": sent_text})
+                    continue
+                if event[0] == "answer":
+                    answer = event[1]
+                    timings["llm"] = answer["llm_ms"]
+                    cost += answer["cost_usd"]
+                    reply = answer["reply"]
+                    if not want_voice:
+                        expected = 0
+                    elif first:  # sentence one is already being spoken; never speak it twice
+                        at = reply.lower().find(first["text"].lower())  # the final text may add "Like I said, "
+                        rest = reply[at + len(first["text"]):].strip() if at >= 0 else ""
+                        expected = 2 if rest else 1
+                        if rest:
+                            self.turn_pool.submit(speak, 1, rest, answer["emotion"], answer["delivery"])
+                    else:  # one-sentence reply: speak it all
+                        expected = 1
+                        self.turn_pool.submit(speak, 0, reply, answer["emotion"], answer["delivery"])
+                elif event[0] == "audio":
+                    ready[event[1]] = event
+                while emitted in ready:  # send audio strictly in order
+                    _, seq, words, emotion, spoken = ready.pop(emitted)
+                    emitted += 1
+                    session.cost_usd += spoken["cost_usd"]
+                    cost += spoken["cost_usd"]
+                    timings["tts"] = timings.get("tts", 0) + spoken["ms"]
+                    timings.setdefault("first_audio", round((time.perf_counter() - started) * 1000))
+                    write({"type": "audio", "seq": seq, "text": words, "emotion": emotion, "mime": spoken["mime"],
+                           "audio_b64": base64.b64encode(spoken["audio"]).decode()})
+            write({"type": "done", **self._finish(session, text, answer, timings, cost, started)})
+            delivered = True
+        finally:
+            if not delivered:  # failed, timed out or the browser left: stop spending, take the turn back
+                with gate:
+                    cancelled.set()
+                    if answer is not None:
+                        session.undo(answer)
+                    while not events.empty():
+                        leftover = events.get_nowait()
+                        if leftover[0] == "answer":
+                            session.undo(leftover[1])
+
+    def end(self, body: dict) -> dict:
+        session = self._session(body)
+        case = session.case
+        history, revealed = session.snapshot()
+        result = {"coverage": coverage(case, revealed), "coverage_method": "live",
+                  "diagnosis": case.get("diagnosis"), "turns": sum(t["role"] == "doctor" for t in history),
+                  "avg_turn_ms": round(sum(session.turn_ms) / len(session.turn_ms)) if session.turn_ms else None,
+                  "feedback": None, "feedback_note": None}
+        notes = []
+        if self.client is None:
+            notes.append("Written feedback and evidence-checked scoring need an API key (mock mode).")
+        elif result["turns"] == 0:
+            notes.append("Ask the patient a few questions first.")
+        else:
+            judge, assessment = self.settings.judge_model, None
+            try:  # first the verified checklist, so the written feedback can agree with it
+                assessment, cost = assess_coverage(self.client, judge, case, history)
+                result["coverage"], result["coverage_method"] = coverage(case, assessment), "evidence"
+                session.cost_usd += cost
+            except Exception as err:  # noqa: BLE001 - fall back to the live estimate
+                notes.append(f"The evidence check failed, so the facts below are the live estimate ({_msg(err)}).")
+            try:
+                fb = llm_feedback(self.client, judge, case, history, assessment)
+                result["feedback"] = fb["feedback"]
+                session.cost_usd += fb["cost_usd"]
+            except Exception as err:  # noqa: BLE001
+                notes.append(f"Written feedback failed ({_msg(err)}).")
+        result["feedback_note"] = " ".join(notes) or None
+        result["session_cost_usd"] = session.cost_usd
+        result["saved_to"] = self._save_result(session, result)
+        return result
+
+    @staticmethod
+    def _save_result(session: PatientSession, result: dict) -> str | None:
+        """One JSON file per consultation; ending twice overwrites the same file."""
+        p = session.case["patient"]
+        stamp = time.strftime("%Y%m%d-%H%M%S", time.localtime(session.created))
+        name = "".join(ch if ch.isalnum() else "-" for ch in p["name"]).strip("-")
+        path = RESULTS_DIR / f"{stamp}_{name}_{session.id[:8]}.json"
+        record = {
+            "saved_at": time.strftime("%Y-%m-%d %H:%M:%S"), "session_id": session.id,
+            "case_id": session.case["case_id"], "patient": p, "persona": session.persona["persona_id"],
+            "specialty": session.case.get("specialty"), "source": session.case.get("source"), **result,
+        }
+        record["conversation"], record["revealed_fact_ids"] = session.snapshot()
+        try:
+            RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(record, indent=2, ensure_ascii=False), encoding="utf-8")
+        except OSError:
+            return None
+        return path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else str(path)
+
+
+class Handler(BaseHTTPRequestHandler):
+    app: App = None  # set in serve()
+    routes_post = {"/api/session": "create_session", "/api/turn": "turn", "/api/end": "end"}
+
+    def log_message(self, fmt, *args):  # quieter console
+        if "/api/" in (args[0] if args else ""):
+            super().log_message(fmt, *args)
+
+    def _send(self, status: int, body: bytes, content_type: str) -> None:
+        self.send_response(status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _json(self, status: int, data: dict) -> None:
+        self._send(status, json.dumps(data).encode("utf-8"), "application/json")
+
+    def _foreign(self) -> bool:
+        """True for a request started by another website: it must not be able to spend your API credit.
+
+        Browsers mark such requests (Sec-Fetch-Site: cross-site) and send their Origin; scripts and
+        tools like curl send neither and are allowed, as is this app's own page.
+        """
+        if self.headers.get("Sec-Fetch-Site", "").lower() == "cross-site":
+            return True
+        origin = self.headers.get("Origin")
+        return bool(origin) and (origin == "null" or urlsplit(origin).netloc != self.headers.get("Host", ""))
+
+    def do_GET(self):
+        path = self.path.split("?", 1)[0]
+        if path.startswith("/api/") and self._foreign():
+            return self._json(403, {"error": "Requests from other websites are not allowed."})
+        if path == "/api/status":
+            return self._json(200, self.app.status())
+        if path == "/api/cases":
+            return self._json(200, self.app.list_cases())
+        if path == "/api/identity":  # the next patient's name, age and sex: code only, costs nothing
+            specialty = parse_qs(urlsplit(self.path).query).get("specialty", ["any"])[0]
+            return self._json(200, self.app.identity(specialty if specialty in SPECIALTIES else "any"))
+        try:
+            file = (WEB_DIR / ("index.html" if path == "/" else path.lstrip("/"))).resolve()
+        except (ValueError, OSError):  # e.g. a NUL byte in the path
+            return self._json(404, {"error": "Not found"})
+        if WEB_DIR.resolve() not in file.parents or not file.is_file():
+            return self._json(404, {"error": "Not found"})
+        content_type = mimetypes.guess_type(file.name)[0] or "application/octet-stream"
+        if content_type.startswith("text/") or file.suffix == ".js":
+            content_type += "; charset=utf-8"
+        self._send(200, file.read_bytes(), content_type)
+
+    def do_POST(self):
+        method = self.routes_post.get(self.path.split("?", 1)[0])
+        if not method:
+            return self._json(404, {"error": "Not found"})
+        try:
+            length = int(self.headers.get("Content-Length", 0))
+        except ValueError:
+            length = -1
+        if length < 0:
+            return self._json(400, {"error": "Bad Content-Length."})
+        if length > MAX_BODY:
+            return self._json(413, {"error": "Request too large."})
+        raw = self.rfile.read(length)  # read it before refusing, so the client gets a clean answer
+        if self._foreign():
+            return self._json(403, {"error": "Requests from other websites are not allowed."})
+        # Requiring JSON also means a foreign page can't send a "simple" form/text request without the
+        # browser first asking permission (which this server never grants).
+        if self.headers.get("Content-Type", "").split(";")[0].strip().lower() != "application/json":
+            return self._json(415, {"error": "Send the request as application/json."})
+        try:
+            body = json.loads(raw or b"{}")
+            if not isinstance(body, dict):
+                raise ApiError("The request body must be a JSON object.")
+            if method == "turn" and body.get("stream"):
+                return self._stream_turn(body)
+            self._json(200, getattr(self.app, method)(body))
+        except ApiError as err:
+            self._json(err.status, {"error": str(err)})
+        except OpenAIError as err:
+            self._json(HTTPStatus.BAD_GATEWAY, {"error": str(err)})
+        except (ValueError, CaseError) as err:
+            self._json(400, {"error": f"Bad request: {err}"})
+        except Exception as err:  # noqa: BLE001 - always answer, never just drop the connection
+            try:
+                self._json(500, {"error": f"Server error: {_msg(err)}"})
+            except OSError:
+                pass
+
+    def _stream_turn(self, body: dict) -> None:
+        """Newline-delimited JSON events; errors before the stream starts get a normal error reply."""
+        started = False
+
+        def start():
+            nonlocal started
+            self.send_response(200)
+            self.send_header("Content-Type", "application/x-ndjson")
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            started = True
+
+        def write(event: dict):
+            self.wfile.write((json.dumps(event) + "\n").encode("utf-8"))
+            self.wfile.flush()
+
+        try:
+            self.app.turn_stream(body, start, write)
+        except Exception as err:  # noqa: BLE001
+            if not started:
+                raise
+            message = _msg(err) if isinstance(err, (ApiError, OpenAIError)) else f"Server error: {_msg(err)}"
+            try:
+                write({"type": "error", "error": message})
+            except OSError:
+                pass
+
+
+def make_server(settings: Settings, port: int | None = None) -> ThreadingHTTPServer:
+    Handler.app = App(settings)
+    return ThreadingHTTPServer((settings.host, settings.port if port is None else port), Handler)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="VIP virtual patient server")
+    parser.add_argument("--port", type=int)
+    parser.add_argument("--mock", action="store_true", help="ignore the API key and run offline")
+    args = parser.parse_args()
+    settings = get_settings()
+    if args.mock:
+        settings = replace(settings, api_key="")
+    server = make_server(settings, args.port)
+    host, port = server.server_address[:2]
+    mode = "MOCK (offline, no API key used)" if settings.mock else f"OpenAI ({settings.chat_model})"
+    print(f"VIP virtual patient running at http://{host}:{port}  [{mode}]  Ctrl+C to stop")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nStopped.")
+
+
+if __name__ == "__main__":
+    main()

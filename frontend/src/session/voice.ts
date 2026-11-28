@@ -1,100 +1,209 @@
-/**
- * Talking to the patient: push-to-talk recording, ElevenLabs transcription and the patient's spoken reply.
- * All ElevenLabs calls go through our server (/api/voice/*), so the API key never reaches the browser.
- */
+// Push-to-talk and the patient's voice. With an API key the server hears and speaks (OpenAI);
+// in mock mode the browser does both, so nothing is spent.
 
-const MIN_RECORDING_MS = 400 // shorter presses are treated as accidental
-const SILENCE_PEAK = 0.02 // recordings whose loudest sample stays below this are treated as silence
+/** Plays the reply's audio pieces one after another. */
+export class Player {
+  private queue: { src: string; onStart?: () => void }[] = []
+  private playing: HTMLAudioElement | null = null
+  private waiters: (() => void)[] = []
+  private utterance: SpeechSynthesisUtterance | null = null
+  onSpeaking: (on: boolean) => void = () => {}
 
-export type Recording = { blob: Blob; ms: number; silent: boolean }
-
-/** Microphone recorder. The mic permission is asked once and the stream is reused for every recording. */
-export class Recorder {
-  private stream: MediaStream | null = null
-  private analyser: AnalyserNode | null = null
-  private audioCtx: AudioContext | null = null
-  private recorder: MediaRecorder | null = null
-  private chunks: Blob[] = []
-  private startedAt = 0
-  private peak = 0
-  private meter = 0
-
-  async start() {
-    if (!this.stream) {
-      try {
-        this.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } })
-      } catch {
-        throw new Error('Microphone access was blocked. Allow the microphone for this page and press Talk again.')
-      }
-      this.audioCtx = new AudioContext()
-      this.analyser = this.audioCtx.createAnalyser()
-      this.audioCtx.createMediaStreamSource(this.stream).connect(this.analyser)
-    }
-    this.chunks = []
-    this.peak = 0
-    this.startedAt = Date.now()
-    this.recorder = new MediaRecorder(this.stream)
-    this.recorder.ondataavailable = (e) => e.data.size && this.chunks.push(e.data)
-    this.recorder.start()
-    const samples = new Float32Array(this.analyser!.fftSize)
-    this.meter = window.setInterval(() => {
-      this.analyser!.getFloatTimeDomainData(samples)
-      for (const s of samples) this.peak = Math.max(this.peak, Math.abs(s))
-    }, 50)
+  enqueue(src: string, onStart?: () => void) {
+    this.queue.push({ src, onStart })
+    this.pump()
   }
 
-  stop(): Promise<Recording> {
-    const recorder = this.recorder
-    clearInterval(this.meter)
+  /** Mock mode: the browser reads the reply aloud. */
+  say(text: string, gender: string) {
+    if (!window.speechSynthesis) return
+    this.stop()
+    const u = new SpeechSynthesisUtterance(text)
+    const voices = speechSynthesis.getVoices().filter((v) => v.lang.startsWith('en'))
+    const female = /female|aria|jenny|zira|samantha|susan|hazel|libby|sonia/i
+    const male = /\bmale|guy|david|mark|daniel|george|ryan|alex/i
+    const wantFemale = gender.toLowerCase().startsWith('f')
+    u.voice = voices.find((v) => (wantFemale ? female.test(v.name) : male.test(v.name) && !/female/i.test(v.name))) ?? voices[0] ?? null
+    const done = () => {
+      if (this.utterance !== u) return
+      this.utterance = null
+      this.onSpeaking(false)
+      this.notify()
+    }
+    u.onend = done
+    u.onerror = done
+    this.utterance = u // keep a reference: Chrome may drop it before it finishes
+    this.onSpeaking(true)
+    speechSynthesis.speak(u)
+  }
+
+  /** Resolves once everything queued has been played (or playback was stopped). */
+  whenIdle(): Promise<void> {
     return new Promise((resolve) => {
-      if (!recorder || recorder.state === 'inactive') return resolve({ blob: new Blob(), ms: 0, silent: true })
-      recorder.onstop = () => {
-        const ms = Date.now() - this.startedAt
-        resolve({
-          blob: new Blob(this.chunks, { type: recorder.mimeType || 'audio/webm' }),
-          ms,
-          silent: ms < MIN_RECORDING_MS || this.peak < SILENCE_PEAK,
-        })
-      }
-      recorder.stop()
+      if (!this.playing && !this.queue.length && !this.utterance) resolve()
+      else this.waiters.push(resolve)
     })
   }
 
-  close() {
-    clearInterval(this.meter)
-    if (this.recorder?.state === 'recording') this.recorder.stop()
-    this.stream?.getTracks().forEach((t) => t.stop())
-    this.audioCtx?.close()
-    this.stream = null
+  stop() {
+    this.queue = []
+    if (this.playing) {
+      const audio = this.playing
+      this.playing = null
+      audio.pause()
+    }
+    if (window.speechSynthesis) speechSynthesis.cancel()
+    this.utterance = null
+    this.onSpeaking(false)
+    this.notify()
+  }
+
+  private pump() {
+    if (this.playing) return
+    const item = this.queue.shift()
+    if (!item) {
+      this.onSpeaking(false)
+      this.notify()
+      return
+    }
+    const audio = new Audio(item.src)
+    this.playing = audio
+    item.onStart?.()
+    this.onSpeaking(true)
+    const next = () => {
+      if (this.playing === audio) {
+        this.playing = null
+        this.pump()
+      }
+    }
+    audio.onended = next
+    audio.onerror = next
+    audio.play().catch(next)
+  }
+
+  private notify() {
+    const waiters = this.waiters
+    this.waiters = []
+    waiters.forEach((w) => w())
   }
 }
 
-export async function transcribe(sessionId: string, blob: Blob): Promise<string> {
-  const res = await fetch(`/api/voice/transcribe?session_id=${encodeURIComponent(sessionId)}`, {
-    method: 'POST',
-    headers: { 'content-type': blob.type || 'audio/webm' },
-    body: blob,
-  })
-  if (!res.ok) throw new Error((await res.json().catch(() => null))?.detail ?? `Transcription failed (${res.status})`)
-  return (await res.json()).text
+export type Heard = { text: string } | { audio_b64: string; audio_name: string }
+
+type SpeechRecognitionLike = {
+  lang: string
+  continuous: boolean
+  interimResults: boolean
+  onresult: (e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void
+  onerror: (e: { error: string }) => void
+  onend: () => void
+  start: () => void
+  stop: () => void
 }
 
-/** Gets the patient's voice ready on ElevenLabs while the doctor is still speaking. */
-export function warmUp(sessionId: string) {
-  fetch('/api/voice/warmup', {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ session_id: sessionId }),
-  }).catch(() => {})
-}
+/** Hold to talk: start() when the button goes down, stop() when it comes up. */
+export class Recorder {
+  private stream: MediaStream | null = null
+  private recorder: MediaRecorder | null = null
+  private recognition: SpeechRecognitionLike | null = null
+  private listening = false
 
-/** Plays the patient's latest reply. Resolves when playback ends or is stopped. */
-export function playReply(sessionId: string, audio: HTMLAudioElement): Promise<void> {
-  audio.src = `/api/voice/speech?session_id=${encodeURIComponent(sessionId)}&t=${Date.now()}`
-  return new Promise((resolve, reject) => {
-    audio.onended = () => resolve()
-    audio.onpause = () => resolve() // stopped by the doctor (interrupt)
-    audio.onerror = () => reject(new Error('The patient could not speak (voice service error). The reply is shown as text.'))
-    audio.play().catch(reject)
-  })
+  private serverVoice: boolean
+  private onHeard: (heard: Heard) => void
+  private onError: (message: string) => void
+  private onInterim: (text: string) => void
+
+  constructor(
+    serverVoice: boolean,
+    onHeard: (heard: Heard) => void,
+    onError: (message: string) => void,
+    onInterim: (text: string) => void = () => {},
+  ) {
+    this.serverVoice = serverVoice
+    this.onHeard = onHeard
+    this.onError = onError
+    this.onInterim = onInterim
+  }
+
+  async start() {
+    if (this.listening) return
+    this.listening = true // before any await: a quick release during the permission prompt is seen
+    try {
+      if (this.serverVoice) {
+        if (!this.stream) this.stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+        if (!this.listening) return this.onError('Microphone ready. Hold the button while you speak.')
+        const mime = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4'].find((m) => MediaRecorder.isTypeSupported(m))
+        const recorder = new MediaRecorder(this.stream, mime ? { mimeType: mime } : undefined)
+        const chunks: Blob[] = []
+        recorder.ondataavailable = (e) => e.data.size && chunks.push(e.data)
+        recorder.onstop = async () => {
+          const blob = new Blob(chunks, { type: recorder.mimeType })
+          if (blob.size < 1500) return this.onError('That was too short. Hold the mic while you speak.')
+          const b64 = await new Promise<string>((resolve) => {
+            const reader = new FileReader()
+            reader.onload = () => resolve(String(reader.result).split(',')[1])
+            reader.readAsDataURL(blob)
+          })
+          this.onHeard({ audio_b64: b64, audio_name: `speech.${recorder.mimeType.includes('mp4') ? 'mp4' : 'webm'}` })
+        }
+        this.recorder = recorder
+        recorder.start()
+      } else {
+        const w = window as unknown as Record<string, new () => SpeechRecognitionLike>
+        const Recognition = w.SpeechRecognition || w.webkitSpeechRecognition
+        if (!Recognition) throw new Error('This browser has no speech recognition. Use Chrome or Edge, or type instead.')
+        const recognition = new Recognition()
+        recognition.lang = 'en-US'
+        recognition.continuous = true
+        recognition.interimResults = true
+        let heard = ''
+        let failed = ''
+        recognition.onresult = (e) => {
+          heard = Array.from(e.results).map((r) => r[0].transcript).join(' ').trim()
+          this.onInterim(heard)
+        }
+        recognition.onerror = (e) => {
+          failed = e.error
+        }
+        recognition.onend = () => {
+          if (this.recognition !== recognition) return
+          this.recognition = null
+          this.listening = false
+          this.onInterim('')
+          if (heard) this.onHeard({ text: heard })
+          else
+            this.onError(
+              failed === 'not-allowed'
+                ? 'Microphone access was blocked. Allow it in the browser and try again.'
+                : "I didn't catch anything. Try again or type.",
+            )
+        }
+        this.recognition = recognition
+        recognition.start()
+      }
+    } catch (err) {
+      this.listening = false
+      const e = err as Error
+      this.onError(e.name === 'NotAllowedError' ? 'Microphone access was blocked. Allow it in the browser and try again.' : e.message)
+    }
+  }
+
+  stop() {
+    if (!this.listening) return
+    this.listening = false
+    if (this.recorder) {
+      const r = this.recorder
+      this.recorder = null
+      r.stop() // its onstop sends the recording
+    } else if (this.recognition) {
+      this.recognition.stop() // its onend sends what was heard
+    }
+  }
+
+  /** Microphone off (after the consultation). */
+  release() {
+    this.stop()
+    this.stream?.getTracks().forEach((t) => t.stop())
+    this.stream = null
+  }
 }
