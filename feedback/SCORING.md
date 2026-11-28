@@ -171,10 +171,19 @@ SEGUE framework does. Emotional cues are not scored separately; empathy (point 9
   turns and counts as evidence only if it is really there;
 - n/a on point 6 (no vague answer came up) counts as a pass, shown green with "In this conversation, the
   patient never gave a vague answer."; n/a on any other point falls back to the rule's default;
-- point 7: any term from `vip/jargon.py` in a student turn is a "no", except terms that are part of a diagnosis
-  name (the case diagnosis, or what the student told the patient). If the model's "no" only quotes the
-  diagnosis's own name (e.g. "coarctation of the aorta"), it is overruled: naming the diagnosis is fine,
-  using medical terms to ask or explain ("any dyspnoea?") is not.
+- point 7 is decided by code. `vip/jargon.py` finds jargon in three layers: a list of terms with no telltale
+  word part (sputum, syncope, radiate), Greek and Latin word parts that catch unlisted terms (`-itis`,
+  `-algia`, `-phagia`, `-megaly`, `dys-`, `tachy-`, `haem-`, `hyper-`/`hypo-` + a body root, ...), and an
+  allow list of words with those parts that most people know (arthritis, diarrhoea, osteoporosis,
+  diagnosis). Abbreviations (SOB, LOC, PMH) count in capitals only. The model adds its `jargon_terms`,
+  which count only if the term really is in that student turn and looks medical (`looks_medical`: a
+  medical root such as cardi-, gastr-, neur-), so everyday words it over-flags ("pastilles", "vitamins")
+  never count. A term is fine if the student explained it ("any dysphagia, I mean trouble swallowing?"),
+  seen by code from "I mean", "which means", "(" right after it, or by the model's `plain_words`, which
+  must really be in that student turn or their next one. Terms in a diagnosis name (the case diagnosis,
+  or what the student told the patient) are not jargon: naming the diagnosis is fine, using medical
+  terms to ask or explain ("any dyspnoea?") is not. A model "no" that names no such term is overruled.
+  Checked on the 15,836 lay patient answers: every term it finds there is real jargon.
 
 **Score**: "yes" answers per section and in total, always out of 12 (e.g. **6 of 12**). No 1-5
 numbers and no overall grade beyond that count.

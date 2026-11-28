@@ -173,7 +173,7 @@ class ChecklistTests(unittest.TestCase):
         result = evaluate_session(FakeClient(), "m", asked, diagnosis_names=["Stable angina", "angina"])
         item = by_id(result)["plain_language"]
         self.assertEqual(("no", [5]), (item["rating"], item["evidence_turns"]))  # asking with jargon still counts
-        self.assertEqual(["dyspnoea"], result["jargon_used"])
+        self.assertEqual(["dyspnoea", "radiate"], result["jargon_used"])
 
     def test_model_objecting_only_to_the_diagnosis_name_is_overruled(self):
         history = [{"role": "doctor", "text": "What brings you in?"},
@@ -184,10 +184,56 @@ class ChecklistTests(unittest.TestCase):
                                            "comment": "You used the term 'Coarctation of the aorta' without explanation."})
         item = by_id(evaluate_session(FakeClient(only_name), "m", history, diagnosis_names=names))["plain_language"]
         self.assertEqual("yes", item["rating"])
-        other_term = answer(plain_language={"rating": "no", "evidence_turns": [3],
-                                            "comment": "You used 'aortic gradient' without explaining it."})
-        item = by_id(evaluate_session(FakeClient(other_term), "m", history, diagnosis_names=names))["plain_language"]
-        self.assertEqual("no", item["rating"])  # a different term still counts
+        other = history + [{"role": "patient", "text": "Oh.", "emotion": "worried"},
+                           {"role": "doctor", "text": "The aortic gradient explains the blood pressure."}]
+        item = by_id(evaluate_session(FakeClient(only_name), "m", other, diagnosis_names=names))["plain_language"]
+        self.assertEqual(("no", [5]), (item["rating"], item["evidence_turns"]))  # a different term still counts
+
+    def test_model_terms_count_only_if_they_look_medical(self):
+        history = [{"role": "doctor", "text": "Have you tried pastilles or vitamins?"},
+                   {"role": "patient", "text": "Yes, lozenges.", "emotion": "neutral"},
+                   {"role": "doctor", "text": "Any odd sensations, any formication?"}]
+        client = FakeClient(answer(plain_language={"rating": "no", "evidence_turns": [1],
+                                                   "comment": "You used 'pastilles'."}))
+        client.answer["jargon_terms"] = [{"turn": 1, "term": "pastilles", "plain_words": ""},
+                                         {"turn": 1, "term": "vitamins", "plain_words": ""}]
+        item = by_id(evaluate_session(client, "m", history[:1]))["plain_language"]
+        self.assertEqual(("yes", "You used plain language."), (item["rating"], item["comment"]))
+        # a term code doesn't know, flagged by the model, that has a medical root: counts
+        client.answer["jargon_terms"] = [{"turn": 3, "term": "neuropathic pain", "plain_words": ""}]
+        history[2]["text"] = "Is it neuropathic pain?"
+        result = evaluate_session(client, "m", history)
+        self.assertEqual(["neuropathic pain"], result["jargon_used"])
+        # a quote that isn't in that student turn doesn't count
+        client.answer["jargon_terms"] = [{"turn": 1, "term": "neuropathic pain", "plain_words": ""}]
+        self.assertEqual([], evaluate_session(client, "m", history[:1])["jargon_used"])
+
+    def test_word_parts_catch_unlisted_jargon(self):
+        history = [{"role": "doctor", "text": "Any dysphagia or haematemesis? Any SOB?"}]
+        result = evaluate_session(FakeClient(), "m", history)
+        self.assertEqual(["SOB", "dysphagia", "haematemesis"], result["jargon_used"])
+        history = [{"role": "doctor", "text": "Any arthritis, asthma or diarrhoea? Did you sob?"}]
+        self.assertEqual([], evaluate_session(FakeClient(), "m", history)["jargon_used"])
+
+    def test_an_explained_term_is_fine(self):
+        history = [{"role": "doctor", "text": "Any dysphagia, I mean trouble swallowing? Any dyspnoea?"}]
+        client = FakeClient()
+        client.answer["jargon_terms"] = [{"turn": 1, "term": "dysphagia", "plain_words": "trouble swallowing"},
+                                         {"turn": 1, "term": "dyspnoea", "plain_words": ""}]
+        result = evaluate_session(client, "m", history)
+        self.assertEqual(["dyspnoea"], result["jargon_used"])
+        # an explanation the student never said doesn't count
+        client.answer["jargon_terms"][1]["plain_words"] = "getting out of breath"
+        self.assertEqual(["dyspnoea"], evaluate_session(client, "m", history)["jargon_used"])
+        # explained in the student's next turn
+        history += [{"role": "patient", "text": "Any what?", "emotion": "neutral"},
+                    {"role": "doctor", "text": "Sorry, getting out of breath."}]
+        item = by_id(evaluate_session(client, "m", history))["plain_language"]
+        self.assertEqual("yes", item["rating"])
+        self.assertIn("explained the medical terms you used (dysphagia, dyspnoea)", item["comment"])
+        # code alone sees "I mean" / "which means" right after the term, without the model's help
+        history = [{"role": "doctor", "text": "Any dysphagia, I mean trouble swallowing? Any SOB (short of breath)?"}]
+        self.assertEqual([], evaluate_session(FakeClient(), "m", history)["jargon_used"])
 
     def test_counts(self):
         result = evaluate_session(FakeClient(), "m", HISTORY)  # everything yes except plain language

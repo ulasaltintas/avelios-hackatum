@@ -14,7 +14,7 @@ from __future__ import annotations
 import re
 
 from vip.config import chat_cost
-from vip.jargon import find_jargon
+from vip.jargon import find_jargon, looks_medical
 from vip.openai_api import OpenAIClient
 
 from .history import numbered_transcript, to_turns
@@ -54,7 +54,8 @@ ITEMS = [
      "No unexplained medical jargon in the student's questions and explanations. 'no' only for a technical "
      "medical term that a person without medical training would not know (e.g. 'any dyspnoea?', 'does it "
      "radiate?'). Be lenient: everyday words that non-medical people know are not jargon. Naming the diagnosis "
-     "when telling the patient what you think is wrong is fine (they need to hear its name).", False),
+     "when telling the patient what you think is wrong is fine (they need to hear its name). Also fill "
+     "jargon_terms (see below).", False),
     ("ideas_concerns", "perspective", "Asked about ideas, concerns or expectations", "once",
      "Asks what the patient thinks is going on, what worries them, or what they hope for.", False),
     ("empathy", "perspective", "Showed empathy", "once",
@@ -88,15 +89,24 @@ _RATED = {
     "required": ["evidence_turns", "rating", "comment"],
     "additionalProperties": False,
 }
+_TERM = {
+    "type": "object",
+    "properties": {"turn": {"type": "integer"}, "term": {"type": "string"}, "plain_words": {"type": "string"}},
+    "required": ["turn", "term", "plain_words"],
+    "additionalProperties": False,
+}
 SCHEMA = {
     "type": "object",
-    "properties": {"items": {
-        "type": "object",
-        "properties": {item_id: _RATED for item_id, *_ in ITEMS},
-        "required": [item_id for item_id, *_ in ITEMS],
-        "additionalProperties": False,
-    }},
-    "required": ["items"],
+    "properties": {
+        "jargon_terms": {"type": "array", "items": _TERM},
+        "items": {
+            "type": "object",
+            "properties": {item_id: _RATED for item_id, *_ in ITEMS},
+            "required": [item_id for item_id, *_ in ITEMS],
+            "additionalProperties": False,
+        },
+    },
+    "required": ["jargon_terms", "items"],
     "additionalProperties": False,
 }
 
@@ -115,6 +125,12 @@ Answer "n_a" only where a point says n_a is allowed.
 
 For each point, in this order: evidence_turns, rating, comment. The comment is one short sentence to the
 student ("You ..."): quote their words for a yes, say what was missing for a no.
+
+First, jargon_terms: every medical term (word or abbreviation) the STUDENT used, copied exactly, with its student
+turn. plain_words: if the student also said what it means in everyday words, in that turn or their next
+one, copy those words exactly (for "Any dysphagia, I mean trouble swallowing?" -> "trouble swallowing");
+otherwise "". Leave out the diagnosis's name when the student tells the patient what they think is wrong.
+Empty if there were none.
 
 CHECKLIST
 {items}"""
@@ -222,10 +238,55 @@ def ask_checklist(client: OpenAIClient | None, model: str | None, history: list[
     return raw, chat_cost(model, usage)
 
 
-def _jargon_outside_diagnosis(text: str, names: str) -> list[str]:
-    """Jargon-list terms in the text, except those that are part of a diagnosis name: naming the diagnosis
-    to the patient is fine ("I think this is angina"), using medical terms to ask or explain is not."""
-    return [term for term in find_jargon(text) if term not in names]
+def _contains(text: str, term: str) -> bool:
+    """Whole-word containment, ignoring case and punctuation."""
+    return bool(_norm(term)) and f" {_norm(term)} " in f" {_norm(text)} "
+
+
+# Right after a term, these words start an explanation ("any dysphagia, I mean trouble swallowing?").
+_EXPLAINS = re.compile(r"^\W{0,3}(i mean|which means|meaning|that is|that's|in other words|i\.e\.|as in|"
+                       r"so basically|basically|by that i mean|\()", re.IGNORECASE)
+
+
+def _explained_in_turn(text: str, term: str) -> bool:
+    m = re.search(re.escape(term), text, re.IGNORECASE)
+    return bool(m and _EXPLAINS.search(text[m.end():]))
+
+
+def _jargon(turns: list[dict], model_terms: list, names: str) -> tuple[list[str], list[int], list[str]]:
+    """(unexplained jargon, the student turns with it, jargon the student explained).
+
+    Code finds the terms (vip/jargon.py). The model's jargon_terms add two things: terms code doesn't know,
+    which count only if they really are in that student turn and look medical (so "pastilles" or "vitamins"
+    never count), and whether the student explained a term. Diagnosis names are never jargon: naming the
+    diagnosis to the patient is fine ("I think this is angina"), using medical terms to ask or explain is not."""
+    student = {t["turn"]: t["text"] for t in turns if t["speaker"] == "student"}
+    following = dict(zip(sorted(student), sorted(student)[1:]))  # each student turn -> the student's next one
+
+    def explained_by(turn: int, plain: str) -> bool:
+        """The explanation must really be in that student turn or their next one, and be plain itself."""
+        nearby = student[turn] + " " + student.get(following.get(turn), "")
+        return len(_norm(plain)) >= 4 and _contains(nearby, plain) and not find_jargon(plain)
+
+    said = [(m.get("turn"), str(m.get("term", "")).strip(), str(m.get("plain_words", "")).strip())
+            for m in model_terms if isinstance(m, dict)]
+    said = [(turn, term, explained_by(turn, plain)) for turn, term, plain in said
+            if turn in student and _contains(student[turn], term)]
+    unexplained, cited, explained = [], [], []
+    for turn, text in student.items():
+        found = find_jargon(text)
+        found += [term.lower() for t, term, _ in said
+                  if t == turn and looks_medical(term) and not any(_contains(term, f) for f in found)]
+        for term in dict.fromkeys(found):
+            if names and _contains(names, term):
+                continue
+            if _explained_in_turn(text, term) or any(
+                    t == turn and expl and (_contains(m, term) or _contains(term, m)) for t, m, expl in said):
+                explained.append(term)
+            else:
+                unexplained.append(term)
+                cited.append(turn)
+    return sorted(set(unexplained)), sorted(set(cited)), sorted(set(explained) - set(unexplained))
 
 
 def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bool = False,
@@ -240,17 +301,16 @@ def score_checklist(history: list[dict], raw: dict, cost: float = 0.0, fixed: bo
         rated = {item_id: {"rating": "n_a", "evidence_turns": [], "comment": "There were no student turns to judge."}
                  for item_id, *_ in ITEMS}
     names = " ".join(n for n in (diagnosis_names or []) if n).lower()
+    jargon, cited, explained = _jargon(turns, raw.get("jargon_terms") or [], names)
     plain = rated["plain_language"]
-    quoted = re.findall(r"['\"‘“]([^'\"‘’“”]{3,})['\"’”]", plain["comment"])
-    if plain["rating"] == "no" and names and quoted and all(_norm(q) in _norm(names) for q in quoted):
-        # the model only objected to the diagnosis's own name: naming the diagnosis is fine
-        rated["plain_language"] = {"rating": "yes", "evidence_turns": [],
-                                   "comment": "You used plain language (naming the diagnosis is fine)."}
-    jargon = _jargon_outside_diagnosis(" ".join(t["text"] for t in turns if t["speaker"] == "student"), names)
-    if jargon:  # the jargon list overrules the model: any hit outside a diagnosis name is a "no"
-        cited = [t["turn"] for t in turns if t["speaker"] == "student" and _jargon_outside_diagnosis(t["text"], names)]
+    if jargon:  # code decides point 7: unexplained jargon outside a diagnosis name is a "no"
         rated["plain_language"] = {"rating": "no", "evidence_turns": cited,
                                    "comment": f"You used medical terms without explaining them: {', '.join(jargon)}."}
+    elif plain["rating"] == "no" or (plain["rating"] == "yes" and explained):
+        # the model's "no" named no real medical term (e.g. "pastilles", or the diagnosis's own name): overruled
+        rated["plain_language"] = {"rating": "yes", "evidence_turns": [], "comment": (
+            f"You used plain language and explained the medical terms you used ({', '.join(explained)})."
+            if explained else "You used plain language.")}
 
     checklist = [{"id": item_id, "label": label, "group": group, "rule": rule, **rated[item_id]}
                  for item_id, group, label, rule, _, _ in ITEMS]
