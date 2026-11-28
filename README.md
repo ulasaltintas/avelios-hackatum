@@ -1,3 +1,4 @@
+
 # Avelios Challenge – HackaTUM 2026
 
 Our team's project for the **Avelios** challenge at [HackaTUM 2026](https://hack.tum.de) (TU Munich).
@@ -9,6 +10,7 @@ Our team's project for the **Avelios** challenge at [HackaTUM 2026](https://hack
 Medical students need to practise history-taking and breaking bad news, but simulated-patient actors are expensive and hard to book. The goal is a virtual patient students can **talk to by voice**, any time.
 
 The patient has:
+
 1. **A medical background story:** symptoms, past illnesses, medication and a life story
 2. **A distinct personality:** anxious, chatty, or someone who downplays everything
 3. **A conversation that flows:** it feels like talking to a person, not filling in a form
@@ -17,13 +19,13 @@ It knows the whole case but **reveals facts only when asked**, in lay language (
 
 ### Requirements
 
-| Must have | Nice to have | Not needed |
-|---|---|---|
-| Believable medical background story | Structured patient-history extraction from the talk | Login / user management / polished UI |
-| English speech in and out | Feedback for the student after the talk | Coverage of every medical speciality |
-| Distinct personality, with emotion in the voice | Tool for teachers to create new patients | Business plan or pitch slides |
-| Flowing conversation that reveals facts only when asked | Avatar or facial expressions | |
-| Working demo (recording or live) | | |
+| Must have                                               | Nice to have                                        | Not needed                            |
+| ------------------------------------------------------- | --------------------------------------------------- | ------------------------------------- |
+| Believable medical background story                     | Structured patient-history extraction from the talk | Login / user management / polished UI |
+| English speech in and out                               | Feedback for the student after the talk             | Coverage of every medical speciality  |
+| Distinct personality, with emotion in the voice         | Tool for teachers to create new patients            | Business plan or pitch slides         |
+| Flowing conversation that reveals facts only when asked | Avatar or facial expressions                        |                                       |
+| Working demo (recording or live)                        |                                                     |                                       |
 
 ### Judging criteria
 
@@ -141,30 +143,32 @@ Results show which facts you uncovered, the key ones you missed, the diagnosis (
 with each fact checked against the transcript when the talk ends: ✓ fully said (with the patient's quote),
 ◐ partly said (half credit, with what is missing), ✗ never came up. Quotes are verified in code, so the
 checker cannot invent evidence. In mock mode the patient's own live tracking is used instead.
-With an API key you also get written feedback with the structured history you took. Every turn is logged to
+With an API key you also get written feedback with the structured history you took, and a communication
+checklist (Calgary-Cambridge items, a 1-5 score per group, which emotional cues you picked up; see
+`feedback/SCORING.md`). Every turn is logged to
 `logs/turns.jsonl`, and every results screen (scores, feedback and the full conversation) is saved to
 `logs/results/`.
 
 ### Tools
 
-| Command | What it does | Cost |
-|---|---|---|
-| `python -m unittest discover -s tests -v` | Offline tests, including the full OpenAI path against a fake API | free |
-| `python scripts/evaluate.py` | Checks the patient against the challenge requirements (latency, selective disclosure, consistency incl. a 48-turn conversation, turn-taking, personality, naturalness) with pass/fail criteria; writes `reports/eval_*.md` with every transcript in the `.json` | ~$0.07 |
-| `python scripts/evaluate.py --mock` | The same evaluation as an offline smoke test (no judge) | free |
-| `python scripts/evaluate.py --sample --small --sample-turns 20` | Replays 10 real Fareez interviews (all six areas) against cases extracted from them; reports per interview, separating patient mistakes from case-file gaps (needs the case files: `extract_cases.py --ids ...`) | ~$0.10 |
-| `python scripts/evaluate.py --sample --only CAR0005 MSK0001` | The same for just a few interviews (cheap re-checks after a fix) | ~$0.01 each |
-| `python scripts/evaluate.py --rescore reports/eval_sample_X.json` | Re-scores a saved sample run with the current rules | free |
-| `python scripts/fetch_transcripts.py` | Downloads the three datasets (text only, never audio) into `data/` | free |
-| `python scripts/extract_cases.py --source primock57 --dry-run` | Counts and estimates the cost of turning a dataset (`fareez`, `primock57`, `agentclinic`) into case files | free |
-| `python scripts/extract_cases.py --source primock57` | Creates quote-checked case files in `cases/<dataset>/` (only the ones not done yet; `--overwrite` redoes them) | ~$0.0015 each |
-| `python scripts/fill_missing.py` | Fills a missing age, sex, occupation or allergy default (marked as generated, never medical facts) | free |
-| `python scripts/spend.py` | How much of the API budget the logs show as spent, and the student's wait per turn | free |
-| `python scripts/fetch_symptoms.py` | Textbook symptom lists for 30 conditions (175 cases) from MedlinePlus, each phrase checked word for word against the page -> `reference/textbook_symptoms.json` | free |
-| `python scripts/symptom_probes.py` (`--run --limit 20`) | Asks the patient about each textbook symptom: does it invent symptoms its case doesn't have, contradict its case, or hide real ones? | free plan; `--run` ~$0.002 per case |
-| `python tracing.py` | Every OpenAI call (patient turns, voice, transcription, feedback, generation, extraction) is traced to `logs/traces.jsonl` with its session, case, personality, full prompt, reply, tokens, cost and time; this prints spend and latency by kind and model | free |
-| `python scripts/replay_test.py --case chest_pain_marcus` | Asks the patient the real doctor's questions from CAR0001 and reports contradictions, invented facts, over-sharing, jargon and latency to `reports/` | ~$0.05 |
-| `python scripts/replay_test.py --all-generated --limit 5` | Same for several generated cases | ~$0.1-0.3 |
+| Command                                                                        | What it does                                                                                                                                                                                                                                                        | Cost          |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| `python -m unittest discover -s tests -v`                                    | Offline tests, including the full OpenAI path against a fake API                                                                                                                                                                                                    | free          |
+| `python scripts/evaluate.py`                                                 | Checks the patient against the challenge requirements (latency, selective disclosure, consistency incl. a 48-turn conversation, turn-taking, personality, naturalness) with pass/fail criteria; writes `reports/eval_*.md` with every transcript in the `.json` | ~$0.07        |
+| `python scripts/evaluate.py --mock`                                          | The same evaluation as an offline smoke test (no judge)                                                                                                                                                                                                             | free          |
+| `python scripts/evaluate.py --sample --small --sample-turns 20`              | Replays 10 real Fareez interviews (all six areas) against cases extracted from them; reports per interview, separating patient mistakes from case-file gaps (needs the case files: `extract_cases.py --ids ...`)                                                  | ~$0.10        |
+| `python scripts/evaluate.py --sample --only CAR0005 MSK0001`                 | The same for just a few interviews (cheap re-checks after a fix)                                                                                                                                                                                                    | ~$0.01 each   |
+| `python scripts/evaluate.py --rescore reports/eval_sample_X.json`            | Re-scores a saved sample run with the current rules                                                                                                                                                                                                                 | free          |
+| `python scripts/fetch_transcripts.py`                                        | Downloads the three datasets (text only, never audio) into `data/`                                                                                                                                                                                                | free          |
+| `python scripts/extract_cases.py --source primock57 --dry-run`               | Counts and estimates the cost of turning a dataset (`fareez`, `primock57`, `agentclinic`) into case files                                                                                                                                                     | free          |
+| `python scripts/extract_cases.py --source primock57`                         | Creates quote-checked case files in `cases/<dataset>/` (only the ones not done yet; `--overwrite` redoes them)                                                                                                                                                  | ~$0.0015 each |
+| `python scripts/fill_missing.py`                                             | Fills a missing age, sex, occupation or allergy default (marked as generated, never medical facts)                                                                                                                                                                  | free          |
+| `python scripts/spend.py`                                                    | How much of the API budget the logs show as spent, and the student's wait per turn                                                                                                                                                                                  | free          |
+| `python tracing.py`                                                          | Every OpenAI call (patient turns, voice, transcription, feedback, generation, extraction) is traced to `logs/traces.jsonl` with its session, case, personality, full prompt, reply, tokens, cost and time; this prints spend and latency by kind and model        | free          |
+| `python scripts/replay_test.py --case chest_pain_marcus`                     | Asks the patient the real doctor's questions from CAR0001 and reports contradictions, invented facts, over-sharing, jargon and latency to `reports/`                                                                                                              | ~$0.05        |
+| `python scripts/replay_test.py --all-generated --limit 5`                    | Same for several generated cases                                                                                                                                                                                                                                    | ~$0.1-0.3     |
+| `python -m feedback [logs/results/X.json]`                                   | Prints a finished consultation as a report: turns with emotions and facts, coverage, communication checklist and scores (newest result by default); `--regenerate` re-runs the checklist                                                                          | free / <$0.01 |
+| `python -m feedback --simulate < feedback/samples/asthma_daniel_session.txt` | Grades a scripted conversation (`S:` / `P(worried):` lines) without the patient; add `--fixed-feedback` for no LLM calls at all                                                                                                                               | <$0.01 / free |
 
 Costs are approximate list prices for `gpt-4o-mini`; check https://openai.com/api/pricing and edit
 `vip/config.py` if they change. The scripts read the datasets from `data/` (`scripts/fetch_transcripts.py`), or from
@@ -175,11 +179,11 @@ Costs are approximate list prices for `gpt-4o-mini`; check https://openai.com/ap
 Real-interview cases are extracted from three datasets into `cases/<dataset>/` (committed, so nobody has to
 pay for them again). The raw downloads in `data/` are git-ignored.
 
-| Dataset | What | Licence | Cases |
-|---|---|---|---|
-| [Fareez et al. (2022)](https://doi.org/10.6084/m9.figshare.c.5545842.v1) | 272 simulated OSCE interviews, mostly respiratory | CC0 | `cases/fareez/` |
-| [PriMock57, Korfiatis et al. (2022)](https://github.com/babylonhealth/primock57) | 57 mock primary-care consultations | CC BY 4.0 | `cases/primock57/` |
-| [AgentClinic-MedQA, Schmidgall et al. (2024)](https://github.com/samuelschmidgall/agentclinic) | 215 OSCE-style patient cases | MIT | `cases/agentclinic/` |
+| Dataset                                                                                       | What                                              | Licence   | Cases                  |
+| --------------------------------------------------------------------------------------------- | ------------------------------------------------- | --------- | ---------------------- |
+| [Fareez et al. (2022)](https://doi.org/10.6084/m9.figshare.c.5545842.v1)                       | 272 simulated OSCE interviews, mostly respiratory | CC0       | `cases/fareez/`      |
+| [PriMock57, Korfiatis et al. (2022)](https://github.com/babylonhealth/primock57)               | 57 mock primary-care consultations                | CC BY 4.0 | `cases/primock57/`   |
+| [AgentClinic-MedQA, Schmidgall et al. (2024)](https://github.com/samuelschmidgall/agentclinic) | 215 OSCE-style patient cases                      | MIT       | `cases/agentclinic/` |
 
 Every fact keeps a `source_quote` copied from the original and is dropped if the quote is not found there
 (the PriMock57 clinician note gives only the diagnosis and demographics, the AgentClinic answer key only the
@@ -191,7 +195,8 @@ listed under `generated` in the case file; medical history is never invented.
 ```
 run.py              start the server
 tracing.py          traces every OpenAI call to logs/traces.jsonl; python tracing.py summarises
-vip/                patient session, patient generator, prompts, OpenAI client, voice, feedback, web server
+vip/                patient session, patient generator, prompts, OpenAI client, voice, web server
+feedback/           after the talk: fact coverage, written feedback, communication checklist; python -m feedback
 frontend/           React app (onboarding, chat, voice, results); npm run dev
 web/                one-page browser UI served by python run.py
 cases/              hand-checked case files (asthma_daniel, chest_pain_marcus from Fareez CAR0001)

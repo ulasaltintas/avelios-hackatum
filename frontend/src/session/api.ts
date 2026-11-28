@@ -21,7 +21,7 @@ export type TurnResult = { reply: string; emotion: string; ending: boolean; tran
 /** One spoken piece of the reply (its first sentence, then the rest), in order. */
 export type AudioPiece = { text: string; emotion: string; src: string }
 
-type Fact = { clinical: string; key?: boolean; evidence?: string; missing?: string }
+export type Fact = { clinical: string; key?: boolean; evidence?: string; missing?: string }
 export type Results = {
   coverage: {
     percent: number | null
@@ -40,7 +40,30 @@ export type Results = {
     likely_diagnoses_from_history: string[]
     communication: { open_questions: string; empathy: string; structure: string; jargon_used: string[] }
   }
+  communication?: Communication | null // feedback/checklist.py; missing in older results
   feedback_note: string | null
+}
+
+export type Rating = 'done' | 'partly' | 'not_done' | 'n_a'
+export type CheckItem = {
+  id: string
+  label?: string
+  group: string
+  method: string
+  rating: Rating
+  evidence_turns: number[]
+  comment: string
+}
+export type EmotionMoment = { turn: number; patient_emotion: string; handled: boolean; cues: string[]; comment: string }
+/** The communication checklist: one 1-5 score per group (null when nothing in the group applied). */
+export type Communication = {
+  checklist: CheckItem[]
+  scores: Record<string, number | null>
+  group_labels?: Record<string, string>
+  emotion_moments: EmotionMoment[]
+  cues: { handled: number; raised: number }
+  jargon_used: string[]
+  fixed?: boolean
 }
 
 async function post<T>(path: string, body: unknown): Promise<T> {
@@ -64,8 +87,42 @@ export function createSession(prefs: Preferences): Promise<SessionInfo> {
   return post('/api/session', prefs)
 }
 
-export function endSession(sessionId: string): Promise<Results> {
-  return post('/api/end', { session_id: sessionId })
+/** One slow step of the report (fact check, written feedback, communication checklist). */
+export type ReportStep = { id: string; label: string }
+/** Which steps the server will run and which have finished. They may finish in any order. */
+export type ReportProgress = { steps: ReportStep[]; done: string[] }
+
+/**
+ * End the consultation and get the results. The server streams one event as each step finishes
+ * (vip/server.py end_stream), so onProgress can show real progress during the 30-60 s of LLM calls.
+ */
+export async function endSession(sessionId: string, onProgress?: (p: ReportProgress) => void): Promise<Results> {
+  const res = await fetch('/api/end', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ session_id: sessionId, stream: true }),
+  })
+  if (!res.ok || !res.body) {
+    const data = await res.json().catch(() => ({}))
+    throw new Error(data.error || `Server error ${res.status}`)
+  }
+  let steps: ReportStep[] = []
+  const done: string[] = []
+  let results: Results | null = null
+  for await (const ev of readEvents(res.body)) {
+    if (ev.type === 'steps') {
+      steps = ev.steps
+      onProgress?.({ steps, done: [...done] })
+    } else if (ev.type === 'step_done') {
+      done.push(ev.step)
+      onProgress?.({ steps, done: [...done] })
+    } else if (ev.type === 'done') {
+      const { type: _type, ...rest } = ev // eslint-disable-line @typescript-eslint/no-unused-vars
+      results = rest as Results
+    } else if (ev.type === 'error') throw new Error(ev.error)
+  }
+  if (!results) throw new Error('The connection ended before the report was ready.')
+  return results
 }
 
 type TurnInput = { text?: string; audio_b64?: string; audio_name?: string; interrupted_heard?: string }
