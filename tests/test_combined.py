@@ -39,11 +39,20 @@ def carer_case(**extra):
 
 class DatasetCaseTests(unittest.TestCase):
     def test_all_committed_dataset_cases_load_and_validate(self):
-        self.assertGreaterEqual(len(DATASET), 270)
+        self.assertGreaterEqual(len(DATASET), 230)
         for case in DATASET.values():
             self.assertEqual([], validate_case(case), case["case_id"])
             self.assertIsInstance(case["patient"]["age"], int)
             self.assertIn(case["patient"]["gender"], ("female", "male"), case["case_id"])
+
+    def test_only_patients_of_16_or_older(self):
+        self.assertTrue(all(c["patient"]["age"] >= 16 and c.get("speaker", "patient") == "patient"
+                            for c in DATASET.values()))
+        self.assertGreater(len(list_dataset_cases(min_age=0)), len(DATASET))  # the children are in the files
+        from vip.generator import pick_identity, pick_profile
+        rng = random.Random(3)
+        self.assertTrue(all(pick_identity(None, rng)["age"] >= 16 for _ in range(300)))
+        self.assertGreaterEqual(pick_profile(None, rng, {"name": "Kid A", "age": 9, "gender": "male"})["age"], 16)
 
     def test_age_text_kept_only_where_it_matters(self):
         self.assertEqual(0, age_years("2 and a half months"))
@@ -152,8 +161,8 @@ class ReactOnboardingTests(unittest.TestCase):
             self.assertEqual("downplayer", s["persona"]["persona_id"])
             self.assertIn(s["specialty"], ("Heart & circulation", "Muscles & joints"), s)
             self.assertEqual("gentle", s["difficulty"])
-        _, kid = post(self.base, "/api/session", {"specialties": ["paediatrics"], "personalities": []})
-        self.assertTrue(kid["speaker"] != "patient" or kid["patient"]["age"] < 16, kid)
+        _, old = post(self.base, "/api/session", {"specialties": ["geriatrics"], "personalities": []})
+        self.assertGreaterEqual(old["patient"]["age"], 65, old)
         _, none = post(self.base, "/api/session", {"specialties": ["womens-health"], "personalities": []})
         self.assertTrue(none["real"])
         self.assertIn("No real interviews", none["note"])

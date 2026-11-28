@@ -111,8 +111,8 @@ Without an API key this starts in **mock mode**. For the real patient:
 
 ### Using the React app (`npm run dev`)
 
-The onboarding asks which patients you want to meet (several areas; paediatrics means a child or a parent
-speaking for one, geriatrics 65 or older), what you want to practise, which personalities (or a surprise mix)
+The onboarding asks which patients you want to meet (several areas; geriatrics means 65 or older; every
+patient is 16 or older and speaks for themselves), what you want to practise, which personalities (or a surprise mix)
 and how hard it should be. Each patient is a real recorded interview from those areas. You start the
 conversation: type, or hold the mic button to speak. **Voice on** in the header makes the patient speak
 (OpenAI voice with a key, the browser's voice in mock mode); with voice off the reply appears word by word.

@@ -11,7 +11,7 @@ import random
 import re
 import uuid
 
-from .cases import CATEGORIES, validate_case
+from .cases import CATEGORIES, MIN_PATIENT_AGE, validate_case
 from .config import chat_cost
 from .openai_api import OpenAIClient, OpenAIError
 
@@ -368,11 +368,13 @@ def pick_identity(specialty: str | None, rng: random.Random) -> dict:
     _, _, lo, hi, sex = rng.choice(_pool(specialty))
     gender = {"M": "male", "F": "female"}.get(sex) or rng.choice(["male", "female"])
     return {"name": f"{rng.choice(FIRST_NAMES[gender])} {rng.choice(LAST_NAMES)}",
-            "age": rng.randint(lo, hi), "gender": gender}
+            "age": rng.randint(max(lo, MIN_PATIENT_AGE), hi), "gender": gender}
 
 
 def pick_profile(specialty: str | None, rng: random.Random, identity: dict | None = None) -> dict:
     """The condition (chosen now) plus who the patient is (the given identity, or a new one)."""
+    if identity and identity["age"] < MIN_PATIENT_AGE:
+        identity = None
     identity = identity or pick_identity(specialty, rng)
     fitting = [c for c in _pool(specialty) if _fits(c, identity["age"], identity["gender"])] \
         or [c for c in CONDITIONS if _fits(c, identity["age"], identity["gender"])]

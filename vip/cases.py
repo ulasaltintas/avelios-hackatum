@@ -161,8 +161,14 @@ def normalize_dataset_case(case: dict, dataset: str) -> dict:
     return case
 
 
-def list_dataset_cases(dirs: list[Path] = DATASET_DIRS) -> dict[str, dict]:
-    """The real-interview cases, ready to use. A broken file is skipped, never fatal."""
+# Youngest patient used. Younger patients in the datasets are spoken for by a parent, which confused the
+# patient model (a mother answering "I'm one year old"), so they are left out.
+MIN_PATIENT_AGE = 16
+
+
+def list_dataset_cases(dirs: list[Path] = DATASET_DIRS, min_age: int = MIN_PATIENT_AGE) -> dict[str, dict]:
+    """The real-interview cases, ready to use: patients of min_age or older who speak for themselves.
+    A broken file is skipped, never fatal."""
     cases = {}
     for directory in dirs:
         for path in sorted(Path(directory).glob("*.json")):
@@ -173,6 +179,8 @@ def list_dataset_cases(dirs: list[Path] = DATASET_DIRS) -> dict[str, dict]:
                     raise CaseError("; ".join(errors))
             except (CaseError, ValueError, OSError) as err:
                 print(f"Skipping case file {path.name}: {err}")
+                continue
+            if case["patient"]["age"] < min_age or is_carer(case):
                 continue
             cases[case["case_id"]] = case
     return cases

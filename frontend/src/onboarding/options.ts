@@ -27,7 +27,6 @@ export const SPECIALTIES: Option[] = [
   { id: 'endocrine', label: 'Endocrine & metabolic', hint: '"I\'m thirsty all the time."' },
   { id: 'infectious', label: 'Infectious disease', hint: '"I came back from holiday with a fever."' },
   { id: 'msk', label: 'Musculoskeletal', hint: '"My back went when I lifted a box."' },
-  { id: 'paediatrics', label: 'Paediatrics', hint: 'Talk to a worried parent' },
   { id: 'geriatrics', label: 'Geriatrics', hint: '"I keep forgetting my tablets."' },
   { id: 'womens-health', label: "Women's health", hint: '"My periods have changed."' },
   { id: 'emergency', label: 'Emergency', hint: 'Acute, time-pressured cases' },

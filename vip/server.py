@@ -20,7 +20,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, is_carer, list_cases, list_dataset_cases,
+from .cases import (SPECIALTY_MAP, CaseError, age_years, case_summary, list_cases, list_dataset_cases,
                     list_personas, persona_summary)
 from .config import ROOT, Settings, get_settings
 from .feedback import assess_coverage, coverage, llm_feedback
@@ -158,14 +158,13 @@ class App:
     def real_case_for(self, wanted: list[str]) -> tuple[dict | None, str | None]:
         """A random real-interview case matching any of the onboarding's areas (none chosen = any).
 
-        Areas are main's onboarding ids (cardiology, gastro, ...) or this server's; paediatrics means a
-        child or a carer speaking for one, geriatrics a patient of 65 or older."""
+        Areas are main's onboarding ids (cardiology, gastro, ...) or this server's; geriatrics means a
+        patient of 65 or older. (No paediatrics: patients are MIN_PATIENT_AGE or older.)"""
         areas = {SPECIALTY_MAP.get(w, w) for w in wanted}
 
         def fits(case: dict) -> bool:
             age = age_years(case["patient"].get("age_text") or case["patient"].get("age"))
             return (case.get("specialty") in areas
-                    or ("paediatrics" in areas and (is_carer(case) or (age is not None and age < 16)))
                     or ("geriatrics" in areas and age is not None and age >= 65))
 
         pool = [c for c in self.dataset_cases.values() if not areas or fits(c)]
