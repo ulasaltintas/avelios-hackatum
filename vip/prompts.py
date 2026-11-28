@@ -1,8 +1,27 @@
 """System prompt and JSON schema for the patient brain."""
 from __future__ import annotations
 
+import re
+
 EMOTIONS = ["neutral", "anxious", "worried", "in_pain", "tired", "embarrassed",
             "irritated", "sad", "relieved", "amused"]
+
+# Sounds the patient can make before a reply (an ElevenLabs audio tag, e.g. "[coughs] It's mostly at night.").
+# Tested on eleven_v4_turbo: all of these are performed as sounds ("wheezes" comes out as gasping for breath).
+# Each case only gets the ones its own facts support (allowed_sounds), so a sound never hints at a symptom
+# the patient doesn't have.
+SOUND_CUES = {  # sound: words in the case's facts that justify it
+    "coughs": r"cough|phlegm|sputum|mucus",
+    "clears throat": r"cough|phlegm|sputum|mucus|throat|hoarse",
+    "wheezes": r"wheez|breathless|short of breath|shortness of breath|out of breath|catch my breath|tight chest|chest (?:feels )?tight",
+    "panting": r"breathless|short of breath|shortness of breath|out of breath|catch my breath",
+    "sniffs": r"runny nose|sneez|congest|blocked nose|stuffy|sniff|\bcold\b|\bflu\b",
+    "burps": r"burp|belch|reflux|heartburn|indigestion|bloat|\bwind\b|\bacid",
+    "groans": r"pain|ache|aching|hurt|sore|cramp|agony",
+    "gasps": r"sudden|sharp|stabbing|crushing|severe",
+}
+PERSONA_SOUNDS = {"anxious": ["laughs"], "chatty": ["laughs"], "downplayer": ["laughs"]}  # nervous/easy laugh
+SOUNDS = list(SOUND_CUES) + ["sighs", "laughs"]
 
 # Field order matters: the model writes emotion and delivery first, so the voice can start on the
 # reply's first sentence while the rest is still being written (see vip/streaming.py).
@@ -13,6 +32,10 @@ TURN_SCHEMA = {
         "delivery": {
             "type": "string",
             "description": "Direction for the voice actor for this reply (tone, pace, volume, sighs). Max 12 words.",
+        },
+        "sound": {
+            "type": "string", "enum": [""] + SOUNDS,
+            "description": "One sound made just before the reply (e.g. coughs), or empty. Only from your allowed list.",
         },
         "reply": {"type": "string", "description": "What the patient says out loud."},
         "revealed_fact_ids": {
@@ -28,7 +51,7 @@ TURN_SCHEMA = {
             "description": "True only if the doctor is clearly ending the consultation and this reply is your goodbye.",
         },
     },
-    "required": ["emotion", "delivery", "reply", "revealed_fact_ids", "new_details", "ending"],
+    "required": ["emotion", "delivery", "sound", "reply", "revealed_fact_ids", "new_details", "ending"],
     "additionalProperties": False,
 }
 
@@ -67,6 +90,26 @@ def who_you_are(case: dict) -> tuple[str, str]:
             f"WHO YOU ARE\nYou are the {speaker}, answering the doctor's questions on the patient's behalf.\n"
             f"The patient: {who}. Speak about the patient in the third person, always using {_pronouns(case)}.\n"
             "The case below is what you know about the patient's health.")
+
+
+NEGATED = re.compile(r"^\W*(no|not|denies|denied|absence|absent|without|never|nil|negative)\b", re.IGNORECASE)
+
+
+def allowed_sounds(case: dict, persona: dict) -> list[str]:
+    """Sounds this patient may make: those their CURRENT symptoms support (presenting-complaint facts, not
+    "no cough" negatives or past illnesses), plus a sigh and their personality's sound."""
+    current = [f for f in case["facts"]
+               if f.get("category") == "presenting complaint" and not NEGATED.search(f.get("clinical", ""))]
+    text = " ".join(f"{f.get('clinical', '')} {f.get('lay', '')}" for f in current).lower()
+    found = [sound for sound, cue in SOUND_CUES.items() if re.search(cue, text)]
+    return found + ["sighs"] + PERSONA_SOUNDS.get(persona.get("persona_id", ""), [])
+
+
+def sounds_block(case: dict, persona: dict) -> str:
+    return (f"SOUNDS\nYou can make ONE of these sounds just before a reply: {', '.join(allowed_sounds(case, persona))}.\n"
+            "Use one only when it really fits the moment (a cough when talking about your cough, a groan when the pain "
+            "comes up, a sigh when tired or worried) - most replies have no sound, and never two replies in a row. "
+            "Put it in the sound field, never in the reply text.\n")
 
 
 def build_system_prompt(case: dict, persona: dict, difficulty: str = "realistic") -> str:
@@ -135,10 +178,12 @@ RULES
    question, a worry, a shrug) but AGREE once the doctor gives a reason or reassurance. Never refuse or argue
    more than once. Your personality changes HOW you agree, not WHETHER you agree.
 {DIFFICULTY.get(difficulty, "")}
+{sounds_block(case, persona)}
 OUTPUT
 Return JSON, in this order: emotion (how you feel saying it), delivery (a short direction for the
 voice actor for THIS reply: tone, pace, volume, a sigh or small laugh, e.g. "sighs first, quiet and a bit
-embarrassed"; at most 12 words), reply (what you say), revealed_fact_ids (the id of EVERY fact whose information your reply gives -
+embarrassed"; at most 12 words), sound (one sound from your SOUNDS list before you speak, usually empty),
+reply (what you say), revealed_fact_ids (the id of EVERY fact whose information your reply gives -
 if you answered the doctor's question with a fact, include its id; leave out facts you only hinted at, e.g.
 "really bad headaches" does not give a fact about how long they last), new_details (invented non-medical details, usually empty), ending (true only for your goodbye at the
 very end)."""

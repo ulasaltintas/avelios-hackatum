@@ -111,8 +111,10 @@ class OpenAIVoice:
         return {"text": text, "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": stt_cost(self.settings.stt_model, text)}
 
-    def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "") -> dict:
+    def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "", sound: str = "") -> dict:
         started = time.perf_counter()
+        if sound:  # OpenAI would read a bracketed tag aloud: ask for the sound in the instructions instead
+            delivery = f"{sound} first, then: {delivery}" if delivery else f"{sound} first"
         # WAV: OpenAI's recommended format for the fastest speech (no MP3 encoding step); same price.
         audio = self.client.speech(text, self.settings.tts_model, pick_voice(case, persona),
                                    voice_instructions(case, persona, emotion, delivery), response_format="wav")
@@ -162,10 +164,11 @@ class ElevenLabsVoice:
         return {"text": text, "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": 0.0}  # billed by audio length; not estimated (see config.py)
 
-    def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "") -> dict:
+    def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "", sound: str = "") -> dict:
+        """sound (e.g. "coughs") is performed before the words, as an ElevenLabs audio tag."""
         started = time.perf_counter()
         model = self.settings.elevenlabs_tts_model
-        audio = self.client.speech(text, model, pick_elevenlabs_voice(case))
+        audio = self.client.speech(f"[{sound}] {text}" if sound else text, model, pick_elevenlabs_voice(case))
         return {"audio": audio, "mime": "audio/mpeg", "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": elevenlabs_tts_cost(model, text)}
 

@@ -15,7 +15,7 @@ import uuid
 from .config import Settings, chat_cost
 from .jargon import find_jargon
 from .openai_api import OpenAIClient
-from .prompts import EMOTIONS, GOODBYE_NOTE, TURN_SCHEMA, build_system_prompt, memory_note
+from .prompts import EMOTIONS, GOODBYE_NOTE, TURN_SCHEMA, allowed_sounds, build_system_prompt, memory_note
 
 
 # Questions only the doctor asks. If the model slips into the doctor's role, these sentences are removed.
@@ -97,6 +97,7 @@ class PatientSession:
         self.brain = brain
         self.difficulty = difficulty
         self.system_prompt = build_system_prompt(case, persona, difficulty)
+        self.sounds = allowed_sounds(case, persona)  # e.g. a cough only if this case has a cough
         self.closing = False            # this turn answers the doctor's goodbye
         self.ended = False              # the consultation is over: no more questions
         self.history: list[dict] = []   # {"role": "doctor"|"patient", "text", "emotion"?}
@@ -109,6 +110,14 @@ class PatientSession:
     @property
     def fact_ids(self) -> set[str]:
         return {f["id"] for f in self.case["facts"]}
+
+    def usable_sound(self, sound) -> str:
+        """The sound to make before this reply, or "": only from this case's list, never two replies in a row."""
+        sound = str(sound or "").strip().lower()
+        last = next((t for t in reversed(self.history) if t["role"] == "patient"), None)
+        if sound not in self.sounds or (last and last.get("sound")):
+            return ""
+        return sound
 
     def start(self) -> dict:
         """The doctor opens the consultation: the patient waits silently until spoken to.
@@ -140,6 +149,7 @@ class PatientSession:
             "Sorry... what would you like to know?" if raw_reply else "Sorry, could you say that again?")
         reply = mark_repeat(reply, [t["text"] for t in self.history if t["role"] == "patient"])
         emotion = result.get("emotion") if result.get("emotion") in EMOTIONS else "neutral"
+        sound = "" if self.closing else self.usable_sound(result.get("sound"))
         tagged = [i for i in result.get("revealed_fact_ids", []) if i in self.fact_ids]
         ids = list(dict.fromkeys(tagged + facts_restated(reply, self.case["facts"])))
         newly = [i for i in dict.fromkeys(ids) if i not in self.revealed]
@@ -148,14 +158,14 @@ class PatientSession:
         self.details += added
 
         self.history.append({"role": "doctor", "text": question})
-        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly})
+        self.history.append({"role": "patient", "text": reply, "emotion": emotion, "revealed": newly, "sound": sound})
         cost = chat_cost(model, usage)
         self.cost_usd += cost
         return {
             "reply": reply, "emotion": emotion, "revealed_fact_ids": ids, "newly_revealed": newly,
             "details_added": added, "ending": self._finish_if_closing(bool(result.get("ending"))),
             "role_slip_removed": reply != raw_reply and bool(DOCTOR_QUESTIONS.search(raw_reply)),
-            "delivery": str(result.get("delivery", "")).strip()[:200],
+            "delivery": str(result.get("delivery", "")).strip()[:200], "sound": sound,
             "jargon": find_jargon(reply), "llm_ms": llm_ms, "usage": usage, "cost_usd": cost,
         }
 
