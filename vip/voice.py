@@ -1,4 +1,4 @@
-"""Speech-to-text and emotional text-to-speech via OpenAI."""
+"""Speech-to-text and the patient's voice: ElevenLabs (default when ELEVENLABS_API_KEY is set) or OpenAI."""
 from __future__ import annotations
 
 import os
@@ -6,7 +6,8 @@ import random
 import re
 import time
 
-from .config import Settings, stt_cost, tts_cost
+from .config import Settings, elevenlabs_tts_cost, stt_cost, tts_cost
+from .elevenlabs_api import ElevenLabsClient
 from .openai_api import OpenAIClient
 
 # Each patient gets one voice from the pool for their gender, fixed for the whole talk.
@@ -99,7 +100,7 @@ def voice_instructions(case: dict, persona: dict, emotion: str, delivery: str = 
             "pauses at '...' and dashes, fillers said casually and quickly, never over-enunciated.")
 
 
-class Voice:
+class OpenAIVoice:
     def __init__(self, settings: Settings):
         self.settings = settings
         self.client = OpenAIClient(settings.api_key, settings.base_url)
@@ -117,3 +118,69 @@ class Voice:
                                    voice_instructions(case, persona, emotion, delivery), response_format="wav")
         return {"audio": audio, "mime": "audio/wav", "ms": round((time.perf_counter() - started) * 1000),
                 "cost_usd": tts_cost(self.settings.tts_model, text)}
+
+
+# -- ElevenLabs ---------------------------------------------------------------
+# Voice ids by (gender, age group). Young/adult voices are ElevenLabs' default voices; the older ones come from
+# its public voice library. To change one: ElevenLabs -> Voices -> a voice's menu -> Copy voice ID.
+ELEVENLABS_VOICES = {
+    ("male", "young"): ["TX3LPaxmHKxFdv7VOQHJ", "bIHbv24MWmeRgasZH58o", "UgBBYS2sOqTuMpoF3BR0"],  # Liam, Will, Mark
+    ("male", "adult"): ["nPczCjzI2devNBz1zQrb", "iP95p4xoKVk53GoZ742B", "cjVigY5qzO86Huf0OWal"],  # Brian, Chris, Eric
+    ("male", "older"): ["pqHfZKP75CvOlQylNhV4"],                                            # Bill
+    ("female", "young"): ["cgSgspJ2msm6clMCkdW9", "FGY2WhTYpPnrIDTdsKH5", "EXAVITQu4vr4xnSDxMaL"],  # Jessica, Laura, Sarah
+    ("female", "adult"): ["hpp4J3VqNfWAUOO0d1Us", "XrExE9yKIg1WjnnlVkGX"],                  # Bella, Matilda
+    ("female", "older"): ["jVMsZEw3hfmEAe9OUUtS", "mdpRX5ndZ28fmYwb5P0J"],                  # Nan, Gramma Sherry
+}
+ELEVENLABS_NEUTRAL_VOICE = "SAz9YHcvj6GT2YYXdXww"  # River: gender unknown
+
+
+def age_group(case: dict) -> str:
+    """young (<30), adult, older (60+); a carer counts as an adult."""
+    age = None if _speaker_is_carer(case) else case["patient"].get("age")
+    if not isinstance(age, (int, float)):
+        return "adult"
+    return "young" if age < 30 else "older" if age >= 60 else "adult"
+
+
+def pick_elevenlabs_voice(case: dict) -> str:
+    """Same patient -> same voice, matched to the speaker's gender and age."""
+    pool = ELEVENLABS_VOICES.get((_gender(case), age_group(case))) or [ELEVENLABS_NEUTRAL_VOICE]
+    return random.Random(case["case_id"]).choice(pool)
+
+
+class ElevenLabsVoice:
+    """ElevenLabs Scribe for the doctor, an age- and gender-matched ElevenLabs voice for the patient.
+    The voice carries emotion from the words themselves (no per-line instructions like OpenAI's)."""
+
+    def __init__(self, settings: Settings):
+        self.settings = settings
+        self.client = ElevenLabsClient(settings.elevenlabs_key)
+
+    def transcribe(self, audio: bytes, filename: str) -> dict:
+        started = time.perf_counter()
+        text = self.client.transcribe(audio, filename, self.settings.elevenlabs_stt_model)
+        return {"text": text, "ms": round((time.perf_counter() - started) * 1000),
+                "cost_usd": 0.0}  # billed by audio length; not estimated (see config.py)
+
+    def speak(self, text: str, case: dict, persona: dict, emotion: str, delivery: str = "") -> dict:
+        started = time.perf_counter()
+        model = self.settings.elevenlabs_tts_model
+        audio = self.client.speech(text, model, pick_elevenlabs_voice(case))
+        return {"audio": audio, "mime": "audio/mpeg", "ms": round((time.perf_counter() - started) * 1000),
+                "cost_usd": elevenlabs_tts_cost(model, text)}
+
+    def warm(self, case: dict) -> None:
+        """Library voices take ~10 s on their first use: say one syllable now (about 1 credit) so the
+        patient's first reply is quick. Also opens the connections ahead of time."""
+        try:
+            self.client.warm(2)
+            self.client.speech("Mm.", self.settings.elevenlabs_tts_model, pick_elevenlabs_voice(case))
+        except Exception:  # noqa: BLE001 - only an optimisation
+            pass
+
+
+def Voice(settings: Settings):  # noqa: N802 - kept as the name the server already uses
+    """The configured voice: ElevenLabs or OpenAI."""
+    if settings.voice_provider == "elevenlabs":
+        return ElevenLabsVoice(settings)
+    return OpenAIVoice(settings)

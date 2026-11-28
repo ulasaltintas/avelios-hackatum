@@ -401,7 +401,7 @@ class ServerTests(unittest.TestCase):
     def test_openai_path_with_fake_api(self):
         FakeOpenAI.calls = []
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
-        settings = replace(get_settings(), api_key="test-key", port=0,
+        settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
                            base_url=f"http://127.0.0.1:{fake.server_address[1]}/v1")
         server = start(make_server(settings))
         base = f"http://127.0.0.1:{server.server_address[1]}"
@@ -471,7 +471,7 @@ class ServerTests(unittest.TestCase):
     def test_streamed_turn_speaks_first_sentence_early(self):
         FakeOpenAI.calls = []
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
-        settings = replace(get_settings(), api_key="test-key", port=0,
+        settings = replace(get_settings(), api_key="test-key", port=0, voice_provider="openai",
                            base_url=f"http://127.0.0.1:{fake.server_address[1]}/v1")
         server = start(make_server(settings))
         base = f"http://127.0.0.1:{server.server_address[1]}"

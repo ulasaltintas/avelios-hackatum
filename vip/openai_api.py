@@ -88,6 +88,8 @@ class OpenAIError(RuntimeError):
 
 
 class OpenAIClient:
+    service = "OpenAI"  # name used in error messages (ElevenLabsClient reuses this transport)
+
     def __init__(self, api_key: str, base_url: str = "https://api.openai.com/v1", timeout: float = 60, retries: int = 2):
         if not api_key:
             raise OpenAIError("OPENAI_API_KEY is not set. Put it in .env (see .env.example).")
@@ -107,7 +109,7 @@ class OpenAIClient:
                 if attempt < self.retries:
                     time.sleep(1.5 * (attempt + 1))
                     continue
-                raise OpenAIError(f"The connection to OpenAI broke off: {err or type(err).__name__}") from None
+                raise OpenAIError(f"The connection to {self.service} broke off: {err or type(err).__name__}") from None
         raise OpenAIError("unreachable")
 
     def _key(self) -> tuple[tuple, str]:
@@ -127,11 +129,14 @@ class OpenAIClient:
             except NETWORK_ERRORS:
                 conn.close()
 
+    def _headers(self, content_type: str) -> dict:
+        return {"Authorization": f"Bearer {self.api_key}", "Content-Type": content_type}
+
     def _open(self, path: str, body: bytes, content_type: str) -> _Response:
         """Send the request (retrying before any data arrives) and return the open response."""
         key, base_path = self._key()
         target = f"{base_path}/{path.lstrip('/')}"
-        headers = {"Authorization": f"Bearer {self.api_key}", "Content-Type": content_type}
+        headers = self._headers(content_type)
         attempt = 0
         while True:
             conn, reused = _acquire(key, self.timeout)
@@ -146,7 +151,7 @@ class OpenAIClient:
                     attempt += 1
                     time.sleep(1.5 * attempt)
                     continue
-                raise OpenAIError(f"Could not reach the OpenAI API: {err or type(err).__name__}") from None
+                raise OpenAIError(f"Could not reach the {self.service} API: {err or type(err).__name__}") from None
             if resp.status >= 400:
                 detail = ""
                 try:
@@ -159,7 +164,7 @@ class OpenAIClient:
                     attempt += 1
                     time.sleep(1.5 * attempt)
                     continue
-                raise OpenAIError(f"OpenAI API error {resp.status}: {detail}", resp.status) from None
+                raise OpenAIError(f"{self.service} API error {resp.status}: {detail}", resp.status) from None
             return _Response(key, conn, resp)
 
     def _post_json(self, path: str, payload: dict) -> bytes:

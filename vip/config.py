@@ -35,6 +35,11 @@ class Settings:
     host: str
     port: int
     dataset_dir: Path
+    # Voice: "elevenlabs" (default when ELEVENLABS_API_KEY is set) or "openai". Chat always uses OpenAI.
+    voice_provider: str = "openai"
+    elevenlabs_key: str = ""
+    elevenlabs_stt_model: str = "scribe_v1"
+    elevenlabs_tts_model: str = "eleven_v4_turbo"
 
     @property
     def mock(self) -> bool:
@@ -46,6 +51,9 @@ def get_settings() -> Settings:
     load_env()
     env = os.environ.get
     chat_model = env("OPENAI_MODEL", "gpt-4o-mini")
+    elevenlabs_key = env("ELEVENLABS_API_KEY", "").strip()
+    if elevenlabs_key.startswith("your-"):  # the .env.example placeholder
+        elevenlabs_key = ""
     return Settings(
         api_key=env("OPENAI_API_KEY", "").strip(),
         base_url=env("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/"),
@@ -57,6 +65,10 @@ def get_settings() -> Settings:
         host=env("VIP_HOST", "127.0.0.1"),
         port=int(env("VIP_PORT", "8000")),
         dataset_dir=Path(env("VIP_DATASET_DIR", r"D:\Avelios Dataset")),
+        voice_provider=env("VIP_VOICE", "elevenlabs" if elevenlabs_key else "openai").strip().lower(),
+        elevenlabs_key=elevenlabs_key,
+        elevenlabs_stt_model=env("ELEVENLABS_STT_MODEL", "scribe_v1"),
+        elevenlabs_tts_model=env("ELEVENLABS_MODEL", "eleven_v4_turbo"),
     )
 
 
@@ -83,6 +95,17 @@ def chat_cost(model: str, usage: dict | None) -> float:
 def tts_cost(model: str, text: str) -> float:
     minutes = len(text) / 900  # ~15 spoken characters per second
     return minutes * TTS_PRICE_PER_MIN.get(model, 0.0)
+
+
+# ElevenLabs bills in credits. Text-to-speech: 1 credit per character, half for the turbo/flash/conversational
+# models. USD per credit is approximate (Starter plan: $6 for ~30k credits); set ELEVENLABS_USD_PER_CREDIT to
+# match your plan. Speech-to-text (Scribe) is billed by audio length and not estimated here.
+def elevenlabs_tts_credits(model: str, text: str) -> float:
+    return len(text) * (0.5 if re.search(r"turbo|flash|conversational", model) else 1.0)
+
+
+def elevenlabs_tts_cost(model: str, text: str) -> float:
+    return elevenlabs_tts_credits(model, text) * float(os.environ.get("ELEVENLABS_USD_PER_CREDIT", "0.0002"))
 
 
 def stt_cost(model: str, transcript: str) -> float:
