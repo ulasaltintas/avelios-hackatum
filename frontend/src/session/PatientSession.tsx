@@ -16,6 +16,7 @@ import {
 } from './api'
 import { AudioMeter } from './meter'
 import Orb, { type OrbState } from './Orb'
+import Notes from './Notes'
 import ReportProgress from './ReportProgress'
 import ResultsView from './Results'
 import { Player, Recorder, type Heard } from './voice'
@@ -78,6 +79,9 @@ export default function PatientSession({
   const [reportProgress, setReportProgress] = useState<Progress | null>(null) // steps of the report being written
   const [view, setView] = useState<View>(() => remembered('vip.view', ['chat', 'orb'] as const, 'chat'))
   const [subtitles, setSubtitles] = useState(() => remembered('vip.subtitles', ['on', 'off'] as const, 'on') === 'on')
+  // The student's own notepad: open or closed is remembered; the notes themselves last until the next patient.
+  const [notesOpen, setNotesOpen] = useState(() => remembered('vip.notes', ['open', 'closed'] as const, 'closed') === 'open')
+  const [notes, setNotes] = useState('')
   const meter = useRef(new AudioMeter())
   const [generating, setGenerating] = useState(false) // writing a brand-new patient (10-30 s)
   const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
@@ -120,6 +124,7 @@ export default function PatientSession({
     setResults(null)
     setHint(null)
     setHintsLeft(3) // a new patient: hints start again
+    setNotes('')
     setEmotion('neutral')
     try {
       const st = status ?? (await getStatus())
@@ -313,6 +318,10 @@ export default function PatientSession({
     setView(next)
     remember('vip.view', next)
   }
+  function toggleNotes(open = !notesOpen) {
+    setNotesOpen(open)
+    remember('vip.notes', open ? 'open' : 'closed')
+  }
   function toggleSubtitles() {
     setSubtitles(!subtitles)
     remember('vip.subtitles', subtitles ? 'off' : 'on')
@@ -461,6 +470,17 @@ export default function PatientSession({
               {generating ? 'Writing…' : 'Generate patient'}
             </button>
             <button
+              onClick={() => toggleNotes()}
+              aria-pressed={notesOpen}
+              title={notesOpen ? 'Close your notes' : 'Open a notepad for this consultation'}
+              className={`inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-medium transition ${
+                notesOpen ? 'bg-white/15 text-white' : 'text-white/70 hover:bg-white/5 hover:text-white'
+              }`}
+            >
+              <Icon name="note" className="h-5 w-5" />
+              Notes
+            </button>
+            <button
               onClick={onEditPreferences}
               title="Preferences"
               aria-label="Preferences"
@@ -480,6 +500,8 @@ export default function PatientSession({
         </div>
       </header>
 
+      <div className="flex min-h-0 flex-1">
+      <div className="flex min-w-0 flex-1 flex-col">
       {view === 'chat' ? (
       <main className="flex-1 overflow-y-auto">
         <div className="mx-auto flex max-w-3xl flex-col gap-3 px-4 py-6 sm:px-8">
@@ -670,6 +692,9 @@ export default function PatientSession({
           </div>
         )}
       </form>
+      </div>
+      {notesOpen && <Notes text={notes} onChange={setNotes} onClose={() => toggleNotes(false)} />}
+      </div>
     </div>
   )
 }

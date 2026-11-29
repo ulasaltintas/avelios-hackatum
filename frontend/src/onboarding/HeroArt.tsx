@@ -99,22 +99,6 @@ export default function HeroArt({ className = '' }: { className?: string }) {
           <path d="M386 256Q396 262 406 256" stroke="#1de9b6" strokeWidth="3.5" strokeLinecap="round" fill="none" />
         </g>
 
-        {/* the patient's vitals, a small monitor chip */}
-        <g className="hero-pop" style={delay(1.2)}>
-          <rect x="462" y="330" width="86" height="40" rx="12" fill="#04103a" stroke="#1de9b6" strokeOpacity="0.4" />
-          <path
-            d="M472 352h12l5-10 7 20 5-10h8"
-            stroke="#1de9b6"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            fill="none"
-          />
-          <text x="516" y="356" fontSize="13" fontWeight="700" fill="#f4fbf9">
-            92
-          </text>
-        </g>
-
         {/* the desk */}
         <rect x="0" y="452" width="560" height="48" fill="url(#hero-desk)" />
         <path d="M0 452h560" stroke="url(#hero-desk-edge)" strokeWidth="2" />
