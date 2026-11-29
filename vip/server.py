@@ -335,6 +335,7 @@ class App:
                 started: float) -> dict:
         timings["total"] = round((time.perf_counter() - started) * 1000)
         session.turn_ms.append(timings.get("first_audio", timings["total"]))  # what the student waited
+        self._save_draft(session)  # every answered question is kept, even if the student never asks for feedback
         self._log({"time": time.time(), "session": session.id, "case": session.case["case_id"],
                    "persona": session.persona["persona_id"], "question": text, "reply": answer["reply"],
                    "emotion": answer["emotion"], "delivery": answer["delivery"], "sound": answer.get("sound", ""),
@@ -700,9 +701,18 @@ class App:
         }
         return record
 
+    @classmethod
+    def _save_draft(cls, session: PatientSession) -> str | None:
+        """The consultation so far, saved after every answer (no scoring, no diagnosis, no LLM calls).
+        The finished report later overwrites the same file."""
+        history, _ = session.snapshot()
+        return cls._save_result(session, {
+            "finished": False, "turns": sum(t["role"] == "doctor" for t in history),
+            "hints_used": len(getattr(session, "hints", None) or [])})
+
     @staticmethod
     def _save_result(session: PatientSession, result: dict) -> str | None:
-        """One JSON file per consultation; ending twice overwrites the same file."""
+        """One JSON file per consultation: a draft while it runs, the report once it ends (same file)."""
         p = session.case["patient"]
         stamp = time.strftime("%Y%m%d-%H%M%S", time.localtime(session.created))
         name = "".join(ch if ch.isalnum() else "-" for ch in p["name"]).strip("-")
@@ -710,7 +720,8 @@ class App:
         record = {
             "saved_at": time.strftime("%Y-%m-%d %H:%M:%S"), "session_id": session.id,
             "case_id": session.case["case_id"], "patient": p, "persona": session.persona["persona_id"],
-            "specialty": session.case.get("specialty"), "source": session.case.get("source"), **result,
+            "specialty": session.case.get("specialty"), "source": session.case.get("source"),
+            "finished": True, **result,
         }
         record["conversation"], record["revealed_fact_ids"] = session.snapshot()
         try:

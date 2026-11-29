@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { byPatient, clearHistory, formatDate, keyShare, type HistoryEntry, type Verdict } from './history'
+import { byPatient, clearHistory, formatDate, isFinished, keyShare, type HistoryEntry, type Verdict } from './history'
 
 // The start screen's dashboard: every patient this student has treated (in this browser), with the date of
 // each consultation, the key-point score each time and the trend of the last consultations.
@@ -19,7 +19,7 @@ export default function HistoryDashboard({
 }: {
   entries: HistoryEntry[]
   onOpen: (entry: HistoryEntry) => void
-  onRetry: (entry: HistoryEntry, attempts: number) => void
+  onRetry: (entry: HistoryEntry) => void
   onCleared: () => void
 }) {
   const [confirming, setConfirming] = useState(false)
@@ -29,6 +29,7 @@ export default function HistoryDashboard({
   const recent = scored.slice(-12)
   const avg = recent.length ? recent.reduce((s, e) => s + (keyShare(e) ?? 0), 0) / recent.length : null
   const last = patients[0].latest.treatedAt
+  const unfinished = entries.filter((e) => !isFinished(e)).length
 
   return (
     <section aria-labelledby="history-title" className="mt-16 border-t border-white/10 pt-8">
@@ -63,7 +64,11 @@ export default function HistoryDashboard({
 
       <div className="mt-5 grid gap-3 sm:grid-cols-4">
         <Stat label="Patients treated" value={`${patients.length}`} />
-        <Stat label="Consultations" value={`${entries.length}`} />
+        <Stat
+          label="Consultations"
+          value={`${entries.length}`}
+          hint={unfinished ? `${unfinished} without feedback` : undefined}
+        />
         <Stat
           label="Key points found"
           value={avg === null ? '–' : `${Math.round(avg * 100)}%`}
@@ -91,10 +96,10 @@ export default function HistoryDashboard({
                   onClick={() => onOpen(latest)}
                   className="rounded-full border border-white/20 px-4 py-1.5 text-sm font-medium text-white/80 transition hover:bg-white/5 hover:text-white"
                 >
-                  Last report
+                  {isFinished(latest) ? 'Last report' : 'Last talk'}
                 </button>
                 <button
-                  onClick={() => onRetry(latest, attempts.length)}
+                  onClick={() => onRetry(latest)}
                   className="rounded-full border border-mint/50 px-4 py-1.5 text-sm font-semibold text-mint transition hover:bg-mint/10"
                 >
                   Treat again
@@ -114,7 +119,11 @@ export default function HistoryDashboard({
                       #{i + 1} · <time dateTime={e.treatedAt}>{formatDate(e.treatedAt)}</time>
                     </span>
                     <span className="mt-0.5 text-sm text-white/90">
-                      {e.tooShort ? (
+                      {!isFinished(e) ? (
+                        <span className="text-amber-300/90">
+                          No feedback · {e.turns} {e.turns === 1 ? 'question' : 'questions'}
+                        </span>
+                      ) : e.tooShort ? (
                         <span className="text-white/60">Too short to score</span>
                       ) : (
                         <>

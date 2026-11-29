@@ -89,3 +89,33 @@ test('older servers without case_id still group by patient', () => {
   const s = session('x1', 'ignored'); delete s.case_id
   assert.equal(h.recordConsultation(results([]), s).caseId, 'Marcus Hale|58')
 })
+
+test('a consultation is kept after every answer, even without feedback', () => {
+  store.clear()
+  const s = session('u1', 'case1')
+  h.recordUnfinished(s, 1, 0, new Date('2026-11-29T08:00:00Z'))
+  h.recordUnfinished(s, 4, 1, new Date('2026-11-29T08:05:00Z'))
+  let [e] = h.loadHistory()
+  assert.equal(h.loadHistory().length, 1)
+  assert.deepEqual([e.finished, e.turns, e.hintsUsed], [false, 4, 1])
+  assert.equal(e.treatedAt, '2026-11-29T08:00:00.000Z') // the date it started
+  assert.equal(h.isFinished(e), false)
+  assert.equal(h.keyShare(e), null) // not scored, not in the trend
+
+  // feedback later: the same entry becomes a report, keeping the start date
+  h.recordConsultation(results(['covered', 'covered']), s, new Date('2026-11-29T08:20:00Z'))
+  ;[e] = h.loadHistory()
+  assert.deepEqual([h.loadHistory().length, e.finished, e.keyFound, e.treatedAt], [1, true, 2, '2026-11-29T08:00:00.000Z'])
+
+  // a late turn event never turns a report back into an unfinished talk
+  h.recordUnfinished(s, 5, 1)
+  assert.equal(h.loadHistory()[0].finished, true)
+})
+
+test('older entries without the finished flag count as finished', () => {
+  store.clear()
+  const old = { ...h.summarize(results(['covered']), session('o1', 'case1')) } as any
+  delete old.finished
+  store.set('vip.history', JSON.stringify([old]))
+  assert.equal(h.isFinished(h.loadHistory()[0]), true)
+})

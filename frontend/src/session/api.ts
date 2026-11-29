@@ -56,6 +56,7 @@ export type Results = {
   diagnosis_check?: DiagnosisCheck | null // did the student tell the patient the right diagnosis
   too_short?: boolean // fewer than 3 questions: no feedback is given
   hints_used?: number
+  finished?: boolean // false: a saved consultation that never got feedback (vip/server.py _save_draft)
   feedback_note: string | null
 }
 

@@ -5,14 +5,19 @@ import HistoryDashboard from './session/HistoryDashboard'
 import PatientSession, { type StartFrom } from './session/PatientSession'
 import ResultsView from './session/Results'
 import { getSavedResult, linkedCase, type Results, type SessionInfo } from './session/api'
-import { byPatient, loadHistory, type HistoryEntry } from './session/history'
+import { byPatient, isFinished, loadHistory, recordConsultation, type HistoryEntry } from './session/history'
+import UnfinishedView from './session/UnfinishedView'
 import TeacherPage from './teacher/TeacherPage'
 
-/** A past report reopened from the history, and the attempt before it (for the progress box). */
+type Previous = { results: Results; attempt: number; comparedTo?: number }
+
+/** A past consultation reopened from the history: its report (or, without feedback, just the talk) and the
+ * last attempt before it that has a report (for the progress box). */
 type PastReport = {
+  entry: HistoryEntry
   results: Results
   session: SessionInfo
-  previous: { results: Results; attempt: number } | null
+  previous: Previous | null
   attempts: number // consultations with this patient so far
   latest: HistoryEntry // the most recent of them: "Try again" continues from it
 }
@@ -50,43 +55,57 @@ export default function App() {
     return byPatient(loadHistory()).find((g) => g.key === entry.caseId)?.attempts ?? [entry]
   }
 
-  async function report(entry: HistoryEntry) {
-    const attempts = attemptsOf(entry)
-    const i = attempts.findIndex((e) => e.sessionId === entry.sessionId)
-    const before = i > 0 ? attempts[i - 1] : null
-    const [now, prev] = await Promise.all([
-      getSavedResult(entry.sessionId),
-      before ? getSavedResult(before.sessionId).catch(() => null) : Promise.resolve(null),
-    ])
-    return { now, prev: prev && { results: prev.results, attempt: i }, attempts: attempts.length, latest: attempts[attempts.length - 1] }
+  /** The last attempt with a report among these (for "Your progress"), fetched from the server. */
+  async function lastReport(attempts: HistoryEntry[], attemptNumber: number): Promise<Previous | null> {
+    const j = attempts.map(isFinished).lastIndexOf(true)
+    if (j < 0) return null
+    const saved = await getSavedResult(attempts[j].sessionId).catch(() => null)
+    if (!saved || saved.results.finished === false) return null
+    return { results: saved.results, attempt: attemptNumber, comparedTo: j + 1 }
   }
 
   async function open(entry: HistoryEntry) {
     setNotice(null)
     setLoading(true)
     try {
-      const { now, prev, attempts, latest } = await report(entry)
-      setPast({ ...now, previous: prev, attempts, latest })
+      const attempts = attemptsOf(entry)
+      const i = attempts.findIndex((e) => e.sessionId === entry.sessionId)
+      const [now, previous] = await Promise.all([getSavedResult(entry.sessionId), lastReport(attempts.slice(0, i), i)])
+      setPast({ entry, ...now, previous, attempts: attempts.length, latest: attempts[attempts.length - 1] })
     } catch (e) {
-      setNotice(`Couldn't open that report: ${e instanceof Error ? e.message : String(e)}`)
+      setNotice(`Couldn't open that consultation: ${e instanceof Error ? e.message : String(e)}`)
     } finally {
       setLoading(false)
     }
   }
 
-  async function treatAgain(entry: HistoryEntry, attempts: number, results?: Results) {
+  async function treatAgain(entry: HistoryEntry) {
     setNotice(null)
-    let previous = results ?? null
-    if (!previous) previous = (await getSavedResult(entry.sessionId).catch(() => null))?.results ?? null
-    setStartFrom({ retryOf: entry.sessionId, previous: previous && { results: previous, attempt: attempts } })
+    const attempts = attemptsOf(entry)
+    setStartFrom({ retryOf: entry.sessionId, previous: await lastReport(attempts, attempts.length) })
     setPast(null)
     setPrefs(loadPreferences() ?? DEFAULT_PREFERENCES)
   }
 
   if (teacher) return <TeacherPage />
 
+  if (past && past.results.finished === false) {
+    return (
+      <UnfinishedView
+        session={past.session}
+        conversation={past.results.conversation ?? []}
+        treatedAt={past.entry.treatedAt}
+        onFeedback={(results) => {
+          recordConsultation(results, past.session)
+          void open(past.entry) // reopen it as a report, compared with the attempt before
+        }}
+        onRetry={() => void treatAgain(past.latest)}
+        onHome={home}
+      />
+    )
+  }
+
   if (past) {
-    const { latest } = past
     return (
       <ResultsView
         results={past.results}
@@ -96,9 +115,7 @@ export default function App() {
           setPast(null)
           setPrefs(loadPreferences() ?? DEFAULT_PREFERENCES)
         }}
-        onRetry={() =>
-          void treatAgain(latest, past.attempts, latest.sessionId === past.session.session_id ? past.results : undefined)
-        }
+        onRetry={() => void treatAgain(past.latest)}
         onEditPreferences={() => {
           setPast(null)
           setSetupStart('specialties')
@@ -123,7 +140,7 @@ export default function App() {
             <HistoryDashboard
               entries={history}
               onOpen={(e) => void open(e)}
-              onRetry={(e, n) => void treatAgain(e, n)}
+              onRetry={(e) => void treatAgain(e)}
               onCleared={() => setHistory([])}
             />
           }

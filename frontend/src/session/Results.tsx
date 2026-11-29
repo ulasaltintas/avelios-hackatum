@@ -18,7 +18,7 @@ export default function ResultsView({
 }: {
   results: Results
   session: SessionInfo
-  previous?: { results: Results; attempt: number } | null // the last attempt with this patient ("Try again")
+  previous?: { results: Results; attempt: number; comparedTo?: number } | null // the last attempt with a report ("Try again")
   onNext: () => void
   onRetry: () => void
   onEditPreferences: () => void
@@ -90,7 +90,7 @@ export default function ResultsView({
 
         <main className="mt-6 space-y-5">
           {previous && !tooShort && !previous.results.too_short && (
-            <Progress before={previous.results} now={r} attempt={previous.attempt + 1} />
+            <Progress before={previous.results} now={r} attempt={previous.attempt + 1} from={previous.comparedTo ?? previous.attempt} />
           )}
           {tooShort && <TooShort questions={r.turns} diagnosis={r.diagnosis} />}
 
@@ -359,7 +359,7 @@ function formatScore(n: number): string {
 }
 
 // "Try again": what changed since the last attempt with this patient.
-function Progress({ before, now, attempt }: { before: Results; now: Results; attempt: number }) {
+function Progress({ before, now, attempt, from }: { before: Results; now: Results; attempt: number; from: number }) {
   const kp = (r: Results) => r.coverage.key_points ?? []
   const found = (r: Results) => keyScore(kp(r))
   const comm = (r: Results) => (r.communication?.total ? r.communication : null)
@@ -382,7 +382,7 @@ function Progress({ before, now, attempt }: { before: Results; now: Results; att
     <section className="rounded-2xl border border-mint/30 bg-mint/[0.06] p-5">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h2 className="text-lg font-semibold">Your progress</h2>
-        <span className="text-sm text-white/55">Attempt {attempt - 1} → attempt {attempt}</span>
+        <span className="text-sm text-white/55">Attempt {from} → attempt {attempt}</span>
       </div>
       <div className="mt-3 grid gap-3 sm:grid-cols-3">
         {rows.map((row) => (

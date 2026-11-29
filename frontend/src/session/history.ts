@@ -10,7 +10,8 @@ export type Verdict = 'correct' | 'partly' | 'incorrect' | 'not_stated'
 export type HistoryEntry = {
   sessionId: string
   caseId: string
-  treatedAt: string // ISO date and time the consultation was finished
+  treatedAt: string // ISO date and time of the first answered question
+  finished?: boolean // false: the student left before asking for feedback (older entries: finished)
   patient: { name: string; age: number; ageText: string | null; gender: string }
   specialty: string
   persona: string
@@ -53,12 +54,43 @@ function isEntry(x: unknown): x is HistoryEntry {
   return !!e && typeof e.sessionId === 'string' && typeof e.treatedAt === 'string' && !!e.patient?.name
 }
 
-/** Remember a finished consultation. Ending the same session twice replaces its entry. */
+/** Remember a finished consultation, keeping the date it started. Ending twice replaces its entry. */
 export function recordConsultation(results: Results, session: SessionInfo, now = new Date()): HistoryEntry {
-  const entry = summarize(results, session, now)
-  save([...loadHistory().filter((e) => e.sessionId !== entry.sessionId), entry])
+  const list = loadHistory()
+  const started = list.find((e) => e.sessionId === session.session_id)?.treatedAt
+  const entry = { ...summarize(results, session, now), ...(started ? { treatedAt: started } : {}) }
+  save([...list.filter((e) => e.sessionId !== entry.sessionId), entry])
   return entry
 }
+
+/** Remember a consultation that is still going (after every answered question), so it is kept even if
+ * the student never asks for feedback. A finished entry is never turned back into an unfinished one. */
+export function recordUnfinished(session: SessionInfo, turns: number, hintsUsed: number, now = new Date()) {
+  const list = loadHistory()
+  const old = list.find((e) => e.sessionId === session.session_id)
+  if (old && old.finished !== false) return
+  const p = session.patient
+  const entry: HistoryEntry = {
+    sessionId: session.session_id,
+    caseId: session.case_id ?? `${p.name}|${p.age}`,
+    treatedAt: old?.treatedAt ?? now.toISOString(),
+    finished: false,
+    patient: { name: p.name, age: p.age, ageText: p.age_text, gender: p.gender },
+    specialty: session.specialty,
+    persona: session.persona.label,
+    turns,
+    hintsUsed,
+    tooShort: false,
+    keyFound: null,
+    keyTotal: null,
+    commYes: null,
+    commTotal: null,
+    verdict: null,
+  }
+  save([...list.filter((e) => e.sessionId !== entry.sessionId), entry])
+}
+
+export const isFinished = (e: HistoryEntry) => e.finished !== false
 
 export function forgetConsultation(sessionId: string) {
   save(loadHistory().filter((e) => e.sessionId !== sessionId))
@@ -80,6 +112,7 @@ export function summarize(r: Results, s: SessionInfo, now = new Date()): History
     sessionId: s.session_id,
     caseId: s.case_id ?? `${p.name}|${p.age}`,
     treatedAt: now.toISOString(),
+    finished: true,
     patient: { name: p.name, age: p.age, ageText: p.age_text, gender: p.gender },
     specialty: s.specialty,
     persona: s.persona.label,
@@ -111,7 +144,7 @@ export function byPatient(list: HistoryEntry[]): PatientHistory[] {
 
 /** Key-point share 0..1 of a scored consultation, or null. */
 export function keyShare(e: HistoryEntry): number | null {
-  return !e.tooShort && e.keyTotal ? (e.keyFound ?? 0) / e.keyTotal : null
+  return isFinished(e) && !e.tooShort && e.keyTotal ? (e.keyFound ?? 0) / e.keyTotal : null
 }
 
 export function formatDate(iso: string, withTime = true): string {

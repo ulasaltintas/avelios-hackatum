@@ -447,6 +447,43 @@ class ServerTests(unittest.TestCase):
         finally:
             server.shutdown(); server.server_close()
 
+    def test_every_answer_is_saved_even_without_feedback(self):
+        settings = replace(get_settings(), api_key="", port=0)
+        server = start(make_server(settings))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        try:
+            _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "reserved"})
+            post(base, "/api/turn", {"session_id": s["session_id"], "text": "Where is the pain?"})
+            draft = get(base, f"/api/results/{s['session_id']}")
+            self.assertFalse(draft["finished"])
+            self.assertEqual(1, draft["turns"])
+            self.assertNotIn("diagnosis", draft)  # nothing that would spoil the case before feedback
+            self.assertNotIn("coverage", draft)
+            post_stream(base, {"session_id": s["session_id"], "text": "When did it start?"})  # the app's streamed turns
+            draft = get(base, f"/api/results/{s['session_id']}")
+            self.assertEqual(2, draft["turns"])
+            self.assertEqual(["Where is the pain?", "When did it start?"],
+                             [t["text"] for t in draft["conversation"] if t["role"] == "doctor"])
+            files = list(vip_server.RESULTS_DIR.glob(f"*_{s['session_id'][:8]}.json"))
+            self.assertEqual(1, len(files))
+
+            # feedback later replaces the draft in the same file
+            post(base, "/api/end", {"session_id": s["session_id"]})
+            final = get(base, f"/api/results/{s['session_id']}")
+            self.assertTrue(final["finished"])
+            self.assertIn("coverage", final)
+            self.assertEqual(files, list(vip_server.RESULTS_DIR.glob(f"*_{s['session_id'][:8]}.json")))
+
+            # an unfinished consultation can be treated again after a restart
+            _, u = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "chatty"})
+            post(base, "/api/turn", {"session_id": u["session_id"], "text": "Hello"})
+            vip_server.Handler.app.sessions.clear()
+            code, again = post(base, "/api/session", {"retry_of": u["session_id"]})
+            self.assertEqual(200, code, again)
+            self.assertEqual("chatty", again["persona"]["persona_id"])
+        finally:
+            server.shutdown(); server.server_close()
+
     def test_streamed_end_reports_steps_and_runs_checklist_in_parallel(self):
         FakeOpenAI.calls, FakeOpenAI.delays = [], {"coverage_assessment": 0.6, "communication_checklist": 0.6}
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))

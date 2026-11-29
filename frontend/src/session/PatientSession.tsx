@@ -17,7 +17,7 @@ import { AudioMeter } from './meter'
 import Orb, { type OrbState } from './Orb'
 import ReportProgress from './ReportProgress'
 import ResultsView from './Results'
-import { recordConsultation } from './history'
+import { recordConsultation, recordUnfinished } from './history'
 import { Player, Recorder, type Heard } from './voice'
 
 type Message = { role: 'doctor' | 'patient'; text: string }
@@ -48,7 +48,7 @@ const MOOD_EMOJI: Record<string, string> = {
 }
 
 /** "Try again" from the history page: that session's id and its report, to show the progress. */
-export type StartFrom = { retryOf: string; previous: { results: Results; attempt: number } | null }
+export type StartFrom = { retryOf: string; previous: { results: Results; attempt: number; comparedTo?: number } | null }
 
 export default function PatientSession({
   prefs,
@@ -74,7 +74,7 @@ export default function PatientSession({
   const [speaking, setSpeaking] = useState(false)
   const [results, setResults] = useState<Results | null>(null)
   // "Try again": the report of the previous attempt with the same patient, to show the progress
-  const [previous, setPrevious] = useState<{ results: Results; attempt: number } | null>(null)
+  const [previous, setPrevious] = useState<{ results: Results; attempt: number; comparedTo?: number } | null>(null)
   const [hint, setHint] = useState<Hint | null>(null) // the last hint, or the warning once all 3 are used
   const [hintBusy, setHintBusy] = useState(false)
   // Hints left this consultation. Kept apart from the hint box, so closing the box doesn't reset the count.
@@ -86,6 +86,7 @@ export default function PatientSession({
   const meter = useRef(new AudioMeter())
   const [generating, setGenerating] = useState(false) // writing a brand-new patient (10-30 s)
   const started = useRef(false) // StrictMode runs effects twice in dev; start one session only
+  const asked = useRef(0) // questions answered in this consultation (for the history)
   const bottom = useRef<HTMLDivElement>(null)
   const player = useRef(new Player())
   const recorder = useRef<Recorder | null>(null)
@@ -125,6 +126,7 @@ export default function PatientSession({
     setResults(null)
     setHint(null)
     setHintsLeft(3) // a new patient: hints start again
+    asked.current = 0
     setEmotion('neutral')
     try {
       const st = status ?? (await getStatus())
@@ -210,6 +212,8 @@ export default function PatientSession({
         },
       )
       turn.full = result.reply
+      asked.current += 1
+      recordUnfinished(session, asked.current, 3 - hintsLeft) // kept even if feedback is never asked for
       setEmotion(result.emotion)
       if (!voiced) {
         setLast(result.reply)
