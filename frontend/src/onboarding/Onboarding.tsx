@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import Icon, { type IconName } from '../Icon'
 import Logo from '../Logo'
 import HeroArt from './HeroArt'
@@ -17,9 +17,10 @@ type Props = {
   initial?: Preferences | null
   onComplete: (prefs: Preferences) => void
   startAt?: Step // 'specialties' when the student changes their preferences: no welcome screen
+  dashboard?: ReactNode // the student's history, under the welcome text
 }
 
-export default function Onboarding({ initial, onComplete, startAt = 'welcome' }: Props) {
+export default function Onboarding({ initial, onComplete, startAt = 'welcome', dashboard }: Props) {
   const [step, setStep] = useState<Step>(startAt)
   const [prefs, setPrefs] = useState<Preferences>(initial ?? DEFAULT_PREFERENCES)
 
@@ -39,7 +40,7 @@ export default function Onboarding({ initial, onComplete, startAt = 'welcome' }:
       [key]: p[key].length === options.length ? [] : options.map((o) => o.id),
     }))
 
-  if (step === 'welcome') return <Welcome onStart={next} />
+  if (step === 'welcome') return <Welcome onStart={next} dashboard={dashboard} />
 
   const canContinue =
     (step === 'specialties' && prefs.specialties.length > 0) ||
@@ -131,7 +132,7 @@ export default function Onboarding({ initial, onComplete, startAt = 'welcome' }:
   )
 }
 
-function Welcome({ onStart }: { onStart: () => void }) {
+function Welcome({ onStart, dashboard }: { onStart: () => void; dashboard?: ReactNode }) {
   return (
     <div className="bg-aurora flex min-h-screen flex-col">
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-6 sm:px-8">
@@ -181,6 +182,8 @@ function Welcome({ onStart }: { onStart: () => void }) {
           <Step n={2} icon="search" title="Diagnose" text="The patient only tells what you ask" />
           <Step n={3} icon="clipboard" title="Get feedback" text="Key points, communication, diagnosis" />
         </ol>
+
+        {dashboard}
       </main>
 
       <footer className="mx-auto w-full max-w-6xl px-4 pb-6 sm:px-8">

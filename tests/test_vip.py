@@ -404,6 +404,86 @@ class ServerTests(unittest.TestCase):
         finally:
             server.shutdown(); server.server_close()
 
+    def test_history_reopens_saved_reports_and_retries_after_restart(self):
+        settings = replace(get_settings(), api_key="", port=0)
+        server = start(make_server(settings))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        try:
+            _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "anxious"})
+            self.assertEqual("chest_pain_marcus", s["case_id"])  # the history groups attempts by case
+            post(base, "/api/turn", {"session_id": s["session_id"], "text": "Where is the pain?"})
+            _, end = post(base, "/api/end", {"session_id": s["session_id"]})
+
+            # the history page reopens the report by its session id, with the patient for the results screen
+            saved = get(base, f"/api/results/{s['session_id']}")
+            self.assertEqual(s["session_id"], saved["session_id"])
+            self.assertEqual(end["coverage"], saved["coverage"])
+            self.assertEqual("Where is the pain?", saved["conversation"][0]["text"])
+            self.assertEqual(s["patient"]["name"], saved["session"]["patient"]["name"])
+            self.assertEqual("anxious", saved["session"]["persona"]["persona_id"])
+            self.assertEqual("chest_pain_marcus", saved["session"]["case_id"])
+            for bad in ("0" * 32, "../../etc/passwd", s["session_id"][:8]):
+                with self.assertRaises(urllib.error.HTTPError) as err:
+                    get(base, f"/api/results/{bad}")
+                self.assertEqual(404, err.exception.code)
+
+            # "Treat again" from the history after the session expired (server restarted): same patient, persona
+            vip_server.Handler.app.sessions.clear()
+            code, again = post(base, "/api/session", {"retry_of": s["session_id"], "specialties": ["cardiology"]})
+            self.assertEqual(200, code, again)
+            self.assertNotEqual(s["session_id"], again["session_id"])
+            self.assertEqual(s["patient"]["name"], again["patient"]["name"])
+            self.assertEqual("anxious", again["persona"]["persona_id"])
+
+            # a generated patient is found again in logs/patients
+            _, g = post(base, "/api/session", {"specialty": "any", "persona_id": "reserved"})
+            post(base, "/api/turn", {"session_id": g["session_id"], "text": "Hello, what brings you in?"})
+            post(base, "/api/end", {"session_id": g["session_id"]})
+            vip_server.Handler.app.sessions.clear()
+            code, g2 = post(base, "/api/session", {"retry_of": g["session_id"]})
+            self.assertEqual(200, code, g2)
+            self.assertEqual(g["case_id"], g2["case_id"])
+            self.assertEqual("reserved", g2["persona"]["persona_id"])
+        finally:
+            server.shutdown(); server.server_close()
+
+    def test_every_answer_is_saved_even_without_feedback(self):
+        settings = replace(get_settings(), api_key="", port=0)
+        server = start(make_server(settings))
+        base = f"http://127.0.0.1:{server.server_address[1]}"
+        try:
+            _, s = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "reserved"})
+            post(base, "/api/turn", {"session_id": s["session_id"], "text": "Where is the pain?"})
+            draft = get(base, f"/api/results/{s['session_id']}")
+            self.assertFalse(draft["finished"])
+            self.assertEqual(1, draft["turns"])
+            self.assertNotIn("diagnosis", draft)  # nothing that would spoil the case before feedback
+            self.assertNotIn("coverage", draft)
+            post_stream(base, {"session_id": s["session_id"], "text": "When did it start?"})  # the app's streamed turns
+            draft = get(base, f"/api/results/{s['session_id']}")
+            self.assertEqual(2, draft["turns"])
+            self.assertEqual(["Where is the pain?", "When did it start?"],
+                             [t["text"] for t in draft["conversation"] if t["role"] == "doctor"])
+            files = list(vip_server.RESULTS_DIR.glob(f"*_{s['session_id'][:8]}.json"))
+            self.assertEqual(1, len(files))
+
+            # feedback later replaces the draft in the same file
+            post(base, "/api/end", {"session_id": s["session_id"]})
+            final = get(base, f"/api/results/{s['session_id']}")
+            self.assertTrue(final["finished"])
+            self.assertIn("coverage", final)
+            self.assertEqual(files, list(vip_server.RESULTS_DIR.glob(f"*_{s['session_id'][:8]}.json")))
+
+            # an unfinished consultation can be treated again after a restart
+            _, u = post(base, "/api/session", {"case_id": "chest_pain_marcus", "persona_id": "chatty"})
+            post(base, "/api/turn", {"session_id": u["session_id"], "text": "Hello"})
+            vip_server.Handler.app.sessions.clear()
+            code, again = post(base, "/api/session", {"retry_of": u["session_id"]})
+            self.assertEqual(200, code, again)
+            self.assertEqual("chatty", again["persona"]["persona_id"])
+        finally:
+            server.shutdown(); server.server_close()
+
     def test_streamed_end_reports_steps_and_runs_checklist_in_parallel(self):
         FakeOpenAI.calls, FakeOpenAI.delays = [], {"coverage_assessment": 0.6, "communication_checklist": 0.6}
         fake = start(ThreadingHTTPServer(("127.0.0.1", 0), FakeOpenAI))
