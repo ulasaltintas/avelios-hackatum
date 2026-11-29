@@ -11,6 +11,7 @@ import json
 import mimetypes
 import queue
 import random
+import re
 import sys
 import threading
 import time
@@ -258,8 +259,14 @@ class App:
             persona_id = self.rng.choice(sorted(self.personas))
         persona = self.personas.get(persona_id)
         previous = self.sessions.get(str(body.get("retry_of") or ""))
+        saved = None if previous or not body.get("retry_of") else self._saved_result(str(body["retry_of"]))
         if previous:  # "Try again": the same patient, personality and difficulty (also a generated patient)
             case, persona, difficulty = previous.case, previous.persona, previous.difficulty
+        elif saved:  # "Try again" from the history: that session has expired, so use its saved report
+            case = self._case_by_id(str(saved.get("case_id") or ""))
+            persona = self.personas.get(saved.get("persona")) or persona
+            if not case:
+                raise ApiError("That patient is no longer available.", 404)
         elif body.get("case_id"):  # a fixed case: bundled (tests, replay) or any dataset / teacher case (share links)
             case = self.cases.get(body["case_id"]) or self.dataset_cases.get(body["case_id"])
             if case and case.get("personality") in self.personas and not body.get("persona_id"):
@@ -302,7 +309,7 @@ class App:
                 del self.sessions[sid]
             self.sessions[session.id] = session
         p = case["patient"]
-        return {"session_id": session.id, "note": note, "speaker": case.get("speaker", "patient"),
+        return {"session_id": session.id, "case_id": case["case_id"], "note": note, "speaker": case.get("speaker", "patient"),
                 "real": "_dataset" in case, "difficulty": difficulty,
                 "patient": {"name": p["name"], "age": p["age"], "age_text": p.get("age_text"),
                             "gender": p["gender"], "occupation": p.get("occupation") or ""},
@@ -650,6 +657,49 @@ class App:
         result["conversation"] = history  # for the "Download transcript" button (also saved in the file)
         return result
 
+    def _case_by_id(self, case_id: str) -> dict | None:
+        """A bundled, dataset or teacher case, or a generated patient saved in logs/patients."""
+        case = self.cases.get(case_id) or self.dataset_cases.get(case_id)
+        if case or not re.fullmatch(r"gen_[0-9a-f]+", case_id):
+            return case
+        try:
+            return json.loads((PATIENT_DIR / f"{case_id}.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return None
+
+    @staticmethod
+    def _saved_result(session_id: str) -> dict | None:
+        """The report saved for this session (logs/results), or None. Ids are random, so only the browser
+        that held the consultation knows them."""
+        if not re.fullmatch(r"[0-9a-f]{32}", session_id):
+            return None
+        for path in RESULTS_DIR.glob(f"*_{session_id[:8]}.json"):
+            try:
+                record = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            if record.get("session_id") == session_id:
+                return record
+        return None
+
+    def saved_result(self, session_id: str) -> dict:
+        """A past report for the history page, with what the results screen needs to show the patient."""
+        record = self._saved_result(session_id)
+        if not record:
+            raise ApiError("That report was not found.", 404)
+        p = record.get("patient") or {}
+        persona = self.personas.get(record.get("persona"))
+        record["session"] = {
+            "session_id": session_id, "case_id": record.get("case_id"), "note": None,
+            "speaker": "patient", "real": not str(record.get("case_id") or "").startswith("gen_"), "difficulty": "realistic",
+            "patient": {"name": p.get("name", "Patient"), "age": p.get("age", 0), "age_text": p.get("age_text"),
+                        "gender": p.get("gender", ""), "occupation": p.get("occupation") or ""},
+            "specialty": SPECIALTIES.get(record.get("specialty"), "General"),
+            "persona": persona_summary(persona) if persona else {"persona_id": record.get("persona"),
+                                                                 "label": str(record.get("persona") or "")},
+        }
+        return record
+
     @staticmethod
     def _save_result(session: PatientSession, result: dict) -> str | None:
         """One JSON file per consultation; ending twice overwrites the same file."""
@@ -712,6 +762,11 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(200, self.app.list_cases())
         if path == "/api/teacher/cases":
             return self._json(200, self.app.teacher_cases())
+        if path.startswith("/api/results/"):  # a past report, reopened from the history page
+            try:
+                return self._json(200, self.app.saved_result(path.rsplit("/", 1)[1]))
+            except ApiError as err:
+                return self._json(err.status, {"error": str(err)})
         if path == "/api/identity":  # the next patient's name, age and sex: code only, costs nothing
             specialty = parse_qs(urlsplit(self.path).query).get("specialty", ["any"])[0]
             return self._json(200, self.app.identity(specialty if specialty in SPECIALTIES else "any"))

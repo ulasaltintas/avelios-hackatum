@@ -17,6 +17,7 @@ import { AudioMeter } from './meter'
 import Orb, { type OrbState } from './Orb'
 import ReportProgress from './ReportProgress'
 import ResultsView from './Results'
+import { recordConsultation } from './history'
 import { Player, Recorder, type Heard } from './voice'
 
 type Message = { role: 'doctor' | 'patient'; text: string }
@@ -46,12 +47,17 @@ const MOOD_EMOJI: Record<string, string> = {
   irritated: '😠', sad: '😢', relieved: '😌', amused: '😄',
 }
 
+/** "Try again" from the history page: that session's id and its report, to show the progress. */
+export type StartFrom = { retryOf: string; previous: { results: Results; attempt: number } | null }
+
 export default function PatientSession({
   prefs,
+  startFrom,
   onEditPreferences,
   onHome,
 }: {
   prefs: Preferences
+  startFrom?: StartFrom
   onEditPreferences: () => void
   onHome: () => void
 }) {
@@ -104,9 +110,9 @@ export default function PatientSession({
     setLast(heard ? `${heard} —` : '—')
   }
 
-  async function start(generate = false, retry = false) {
-    const retryOf = retry && session && results ? session.session_id : undefined
-    setPrevious(retryOf && results ? { results, attempt: (previous?.attempt ?? 0) + 1 } : null)
+  async function start(generate = false, retry = false, from?: StartFrom) {
+    const retryOf = from?.retryOf ?? (retry && session && results ? session.session_id : undefined)
+    setPrevious(from ? from.previous : retryOf && results ? { results, attempt: (previous?.attempt ?? 0) + 1 } : null)
     setGenerating(generate)
     player.current.stop()
     window.clearTimeout(cutOffTimer.current)
@@ -150,7 +156,7 @@ export default function PatientSession({
     player.current.onSpeaking = setSpeaking
     if (started.current) return
     started.current = true
-    start()
+    start(false, false, startFrom)
     // eslint-disable-next-line react-hooks/exhaustive-deps -- start once on mount
   }, [])
 
@@ -265,7 +271,9 @@ export default function PatientSession({
     setReportProgress(null)
     setError(null)
     try {
-      setResults(await endSession(session.session_id, setReportProgress))
+      const report = await endSession(session.session_id, setReportProgress)
+      recordConsultation(report, session) // the student's history, with the date it was treated
+      setResults(report)
       setEnded(true)
     } catch (err) {
       setError(`Couldn't write your feedback: ${err instanceof Error ? err.message : String(err)}`)

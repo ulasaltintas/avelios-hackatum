@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import Logo from '../Logo'
 import {
   DEFAULT_PREFERENCES,
@@ -15,9 +15,10 @@ type Props = {
   initial?: Preferences | null
   onComplete: (prefs: Preferences) => void
   startAt?: Step // 'specialties' when the student changes their preferences: no welcome screen
+  dashboard?: ReactNode // the student's history, under the welcome text
 }
 
-export default function Onboarding({ initial, onComplete, startAt = 'welcome' }: Props) {
+export default function Onboarding({ initial, onComplete, startAt = 'welcome', dashboard }: Props) {
   const [step, setStep] = useState<Step>(startAt)
   const [prefs, setPrefs] = useState<Preferences>(initial ?? DEFAULT_PREFERENCES)
 
@@ -37,7 +38,7 @@ export default function Onboarding({ initial, onComplete, startAt = 'welcome' }:
       [key]: p[key].length === options.length ? [] : options.map((o) => o.id),
     }))
 
-  if (step === 'welcome') return <Welcome onStart={next} />
+  if (step === 'welcome') return <Welcome onStart={next} dashboard={dashboard} />
 
   const canContinue =
     (step === 'specialties' && prefs.specialties.length > 0) ||
@@ -129,7 +130,7 @@ export default function Onboarding({ initial, onComplete, startAt = 'welcome' }:
   )
 }
 
-function Welcome({ onStart }: { onStart: () => void }) {
+function Welcome({ onStart, dashboard }: { onStart: () => void; dashboard?: ReactNode }) {
   return (
     <div className="bg-aurora flex min-h-screen flex-col">
       <header className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-8">
@@ -162,6 +163,8 @@ function Welcome({ onStart }: { onStart: () => void }) {
           <Feature title="Real personalities" text="Two patients with the same illness never feel the same." />
           <Feature title="Facts on request" text="Nothing is handed to you. Ask well, learn more." />
         </div>
+
+        {dashboard}
 
         <p className="mt-12 max-w-3xl text-xs leading-relaxed text-white/60">
           Anamnesis is a training simulation for medical education. Patients are simulated and partly AI-generated, may

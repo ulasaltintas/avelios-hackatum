@@ -6,6 +6,7 @@ export type Status = { mode: 'mock' | 'openai'; voice: 'browser' | 'openai' | 'e
 
 export type SessionInfo = {
   session_id: string
+  case_id?: string // older servers don't send it
   patient: { name: string; age: number; age_text: string | null; gender: string; occupation: string }
   speaker: string
   persona: { persona_id: string; label: string }
@@ -54,6 +55,7 @@ export type Results = {
   communication?: Communication | null // feedback/checklist.py; older results have another shape
   diagnosis_check?: DiagnosisCheck | null // did the student tell the patient the right diagnosis
   too_short?: boolean // fewer than 3 questions: no feedback is given
+  hints_used?: number
   feedback_note: string | null
 }
 
@@ -171,6 +173,15 @@ export async function endSession(sessionId: string, onProgress?: (p: ReportProgr
   }
   if (!results) throw new Error('The connection ended before the report was ready.')
   return results
+}
+
+/** A finished report saved on the server, reopened from the history (vip/server.py saved_result). */
+export async function getSavedResult(sessionId: string): Promise<{ results: Results; session: SessionInfo }> {
+  const res = await fetch(`/api/results/${encodeURIComponent(sessionId)}`)
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(data.error || `Server error ${res.status}`)
+  const { session, ...results } = data
+  return { results: results as Results, session: session as SessionInfo }
 }
 
 type TurnInput = { text?: string; audio_b64?: string; audio_name?: string; interrupted_heard?: string }

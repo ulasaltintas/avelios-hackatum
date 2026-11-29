@@ -9,7 +9,8 @@
     "dev:web": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test src/session/__tests__/*.test.ts"
   },
   "dependencies": {
     "jspdf": "2.5.2",
