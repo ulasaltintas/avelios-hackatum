@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import Icon from '../Icon'
+import Logo from '../Logo'
 import type { Preferences } from '../onboarding/options'
 import {
   createSession,
@@ -391,7 +392,11 @@ export default function PatientSession({
       <header className="border-b border-white/10">
         {/* Wraps instead of cutting off: on narrow screens the buttons move below the patient's details. */}
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 py-4 sm:px-8">
-          <div className="shrink-0">
+          <div className="flex shrink-0 items-center gap-3">
+          <button onClick={onHome} title="Back to the start screen" aria-label="Anamnesis home" className="shrink-0">
+            <Logo className="h-9 w-9" />
+          </button>
+          <div>
             <h1 className="text-lg font-semibold whitespace-nowrap [text-wrap:nowrap]">
               {p ? [p.name, age, p.gender].filter(Boolean).join(' · ') : generating ? 'Writing a new patient… (10-30 s)' : 'Finding your patient…'}
             </h1>
@@ -409,7 +414,8 @@ export default function PatientSession({
               </p>
             )}
           </div>
-          <div className="flex shrink-0 flex-wrap gap-2">
+          </div>
+          <div className="flex shrink-0 flex-wrap items-center gap-2">
             <div role="group" aria-label="View" className="flex rounded-full border border-white/15 p-0.5">
               {(['chat', 'orb'] as const).map((v) => (
                 <button
@@ -455,17 +461,20 @@ export default function PatientSession({
               {generating ? 'Writing…' : 'Generate patient'}
             </button>
             <button
-              onClick={onHome}
-              title="Back to the start screen"
-              className="rounded-full px-4 py-2 text-sm font-medium text-white/70 transition hover:bg-white/5 hover:text-white"
+              onClick={onEditPreferences}
+              title="Preferences"
+              aria-label="Preferences"
+              className="grid h-9 w-9 place-items-center rounded-full text-white/70 transition hover:bg-white/5 hover:text-white"
             >
-              Home
+              <Icon name="sliders" className="h-5 w-5" />
             </button>
             <button
-              onClick={onEditPreferences}
-              className="rounded-full px-4 py-2 text-sm font-medium text-white/70 transition hover:bg-white/5 hover:text-white"
+              onClick={onHome}
+              title="Back to the start screen"
+              aria-label="Home"
+              className="grid h-9 w-9 place-items-center rounded-full text-white/70 transition hover:bg-white/5 hover:text-white"
             >
-              Preferences
+              <Icon name="home" className="h-5 w-5" />
             </button>
           </div>
         </div>
