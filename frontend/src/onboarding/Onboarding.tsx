@@ -1,5 +1,7 @@
 import { useState, type ReactNode } from 'react'
+import Icon, { type IconName } from '../Icon'
 import Logo from '../Logo'
+import HeroArt from './HeroArt'
 import {
   DEFAULT_PREFERENCES,
   PERSONALITIES,
@@ -133,45 +135,81 @@ export default function Onboarding({ initial, onComplete, startAt = 'welcome', d
 function Welcome({ onStart, dashboard }: { onStart: () => void; dashboard?: ReactNode }) {
   return (
     <div className="bg-aurora flex min-h-screen flex-col">
-      <header className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-8">
+      <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-6 sm:px-8">
         <Wordmark />
+        <a href="#teacher" className="text-sm font-medium text-white/70 transition hover:text-mint">
+          For teachers
+        </a>
       </header>
 
-      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 pb-16 sm:px-8">
-        <div className="animate-rise max-w-3xl">
-          <h1 className="text-5xl leading-[1.02] font-extrabold sm:text-6xl lg:text-7xl">
-            Your patient is <span className="text-gradient">waiting</span>.
-          </h1>
-          <p className="mt-6 max-w-xl text-lg text-white/70 sm:text-xl">
-            Practise history taking with virtual patients who talk back, worry, downplay and only tell
-            the full story when you ask the right questions. Any time, as often as you want.
-          </p>
+      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center px-4 pb-10 sm:px-8">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-14">
+          <div className="animate-rise">
+            <span className="inline-flex items-center gap-2 rounded-full border border-mint/30 bg-mint/10 px-3 py-1 text-xs font-semibold tracking-wide text-mint uppercase">
+              <span className="h-1.5 w-1.5 rounded-full bg-mint" />
+              AI patient simulator for medical students
+            </span>
+            <h1 className="mt-5 text-5xl leading-[1.02] font-extrabold sm:text-6xl">
+              Practise history taking with an <span className="text-gradient">AI patient</span>.
+            </h1>
+            <p className="mt-5 max-w-lg text-lg text-white/70">
+              Talk by voice or text, make your diagnosis, and get instant feedback on what you missed.
+            </p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-4">
-            <PrimaryButton onClick={onStart} large>
-              Get started
-            </PrimaryButton>
-            <span className="text-sm text-white/65">Takes about a minute</span>
-            <a href="#teacher" className="text-sm font-medium text-mint/80 hover:text-mint">
-              Teacher? Create a patient →
-            </a>
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <button
+                type="button"
+                onClick={onStart}
+                className="inline-flex items-center gap-2 rounded-full bg-mint px-8 py-4 font-semibold text-navy-950 transition hover:bg-mint-soft active:translate-y-px"
+              >
+                Get started
+                <Icon name="arrow" className="h-5 w-5" />
+              </button>
+              <a
+                href="#teacher"
+                className="rounded-full border border-white/20 px-6 py-4 font-medium text-white/85 transition hover:border-mint/50 hover:text-mint"
+              >
+                Create a patient
+              </a>
+            </div>
           </div>
+
+          <HeroArt className="mx-auto w-full max-w-xl drop-shadow-2xl" />
         </div>
 
-        <div className="mt-16 grid gap-x-10 gap-y-6 border-t border-white/10 pt-8 sm:grid-cols-3">
-          <Feature title="Real voice" text="Speak naturally. Interrupt, pause, change topic." />
-          <Feature title="Real personalities" text="Two patients with the same illness never feel the same." />
-          <Feature title="Facts on request" text="Nothing is handed to you. Ask well, learn more." />
-        </div>
+        <ol className="mt-14 grid gap-4 sm:grid-cols-3">
+          <Step n={1} icon="mic" title="Talk" text="Voice or text, like a real consultation" />
+          <Step n={2} icon="search" title="Diagnose" text="The patient only tells what you ask" />
+          <Step n={3} icon="clipboard" title="Get feedback" text="Key points, communication, diagnosis" />
+        </ol>
 
         {dashboard}
-
-        <p className="mt-12 max-w-3xl text-xs leading-relaxed text-white/60">
-          Anamnesis is a training simulation for medical education. Patients are simulated and partly AI-generated, may
-          contain errors, and are not medical advice.
-        </p>
       </main>
+
+      <footer className="mx-auto w-full max-w-6xl px-4 pb-6 sm:px-8">
+        <p className="text-xs text-white/45">
+          A training simulation for medical education. Patients are AI-generated, may contain errors, and are not
+          medical advice.
+        </p>
+      </footer>
     </div>
+  )
+}
+
+function Step({ n, icon, title, text }: { n: number; icon: IconName; title: string; text: string }) {
+  return (
+    <li className="flex items-center gap-4 rounded-2xl border border-white/10 bg-navy-800/40 p-4">
+      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-mint/15 text-mint">
+        <Icon name={icon} className="h-5 w-5" />
+      </span>
+      <span>
+        <span className="block font-semibold">
+          <span className="mr-1.5 text-white/40">{n}</span>
+          {title}
+        </span>
+        <span className="block text-sm text-white/60">{text}</span>
+      </span>
+    </li>
   )
 }
 
@@ -349,15 +387,6 @@ function PrimaryButton({
     >
       {children}
     </button>
-  )
-}
-
-function Feature({ title, text }: { title: string; text: string }) {
-  return (
-    <div>
-      <h3 className="text-lg font-semibold text-mint">{title}</h3>
-      <p className="mt-1 text-white/70">{text}</p>
-    </div>
   )
 }
 
