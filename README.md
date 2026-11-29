@@ -26,7 +26,8 @@ virtual patient that students can **talk to by voice, any time**, and that behav
    difficulty, or let it surprise you.
 2. **Talk.** Press the mic and speak (or type). You open the conversation, as a doctor would. Interrupt the
    patient and they stop. Switch between a chat view and a voice-only view with an animated face whose
-   expression follows the patient's emotion.
+   expression follows the patient's emotion. Open **Notes** to jot things down as you go (or start from an
+   outline of the usual history headings); your notes are only for you, never sent or scored.
 3. **Stuck?** Ask for a hint (3 per patient). A hint says what to ask about next, never the answer.
 4. **End the talk** ("take care, goodbye") and get your **feedback**: which facts you uncovered (each checked
    against the transcript, with the patient's own words as proof), a score on the key points (a point you
@@ -34,6 +35,10 @@ virtual patient that students can **talk to by voice, any time**, and that behav
    and written advice: what went well, what to improve, and example questions to try. You can download it
    as a PDF.
 5. **Try again** with the same patient and see your progress compared with the last attempt.
+6. **Look back.** The start screen lists every patient you treated, with the date of each consultation, your
+   score each time and the trend. Reopen any report, or treat the patient again. Every question is saved as
+   you go, so a talk you left without feedback is kept too, and you can still ask for its feedback later.
+   The history stays in your browser (there are no accounts).
 
 **Teachers** can create their own patients: describe one in plain words ("58-year-old bus driver, crushing
 chest pain on the stairs, smokes, hides that he stopped his statins"), review the case the AI writes, and
@@ -149,6 +154,7 @@ http://127.0.0.1:8000.
 | Command | What it does | Cost |
 |---|---|---|
 | `python -m unittest discover -s tests` | Offline tests, including the full OpenAI path against a fake API | free |
+| `cd frontend && npm test` | Offline tests of the practice history (dates, scores, grouping per patient) | free |
 | `python scripts/evaluate.py` | The requirement tests above; writes a pass/fail report to `reports/` | ~$0.07 |
 | `python scripts/evaluate.py --sample --small --sample-turns 20` | Replays 10 real interviews | ~$0.10 |
 | `python scripts/evaluate_all.py --dry-run` | Shows what the large repeated evaluation would run and cost | free |
@@ -161,7 +167,7 @@ Costs are approximate `gpt-4o-mini` list prices (see `vip/config.py`).
 ## Project layout
 
 ```
-frontend/     the web app (React): setup, conversation, face, hints, feedback, teacher page
+frontend/     the web app (React): setup, conversation, face, hints, notes, feedback, history, teacher page
 vip/          the patient: session and memory, prompts, voice, case generator, teacher tool, web server
 feedback/     after the talk: fact coverage, diagnosis check, communication checklist, written feedback
 cases/        case files: fareez/, primock57/, agentclinic/, teacher/, plus two hand-checked examples
